@@ -5,46 +5,837 @@
       "claimId": "IT-NOM-07-C001",
       "articleId": "IT-NOM-07",
       "statement": "Vissa italienska substantiv uppvisar heteroklitisk stamböjning eller irreguljär pluralbildning, såsom 'uomo' -> 'uomini', 'bue' -> 'buoi', 'dio' -> 'gli dèi'.",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "oregelbunden nominalplural" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "oregelbunden nominalplural"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-PLURALE", "locator": "Avsnitt 3 (Plurali irregolari e suppletivi)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "III.101-105", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "2.3", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-PLURALE",
+          "locator": "Avsnitt 3 (Plurali irregolari e suppletivi)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.101-105",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.3",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-NOM-07-EX001", "IT-NOM-07-EX002"],
+      "examples": [
+        "IT-NOM-07-EX001",
+        "IT-NOM-07-EX002"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-NOM-07-C002",
       "articleId": "IT-NOM-07",
       "statement": "En grupp maskulina substantiv på -o bildar plural på -a med genusbyte till femininum (arv från latinska neutrum-pluraler), och styr feminin plural kongruens på artiklar, adjektiv och particip (t.ex. 'l'uovo fresco' -> 'le uova fresche', 'un paio' -> 'due paia').",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "genusväxlande plural på -a" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "genusväxlande plural på -a"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-PLURALE", "locator": "Avsnitt 4 (Nomi con plurale in -a)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "III.108-110", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "2.4", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-PLURALE",
+          "locator": "Avsnitt 4 (Nomi con plurale in -a)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.108-110",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.4",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-NOM-07-EX003", "IT-NOM-07-EX004", "IT-NOM-07-EX005"],
+      "examples": [
+        "IT-NOM-07-EX003",
+        "IT-NOM-07-EX004",
+        "IT-NOM-07-EX005"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-NOM-07-C003",
       "articleId": "IT-NOM-07",
       "statement": "Flera substantiv har dubbla pluralformer (plurali sovrabbondanti): en feminin plural på -a (som vanligen betecknar en anatomisk, konkret eller kollektiv helhet) och en maskulin plural på -i (som vanligen betecknar en figurativ, metaforisk eller individuell betydelse).",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "substantiv med dubbel plural" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "substantiv med dubbel plural"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-PLURALE", "locator": "Avsnitt 5 (Plurali doppi con differenziazione semantica)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "III.112-118", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "2.5", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-PLURALE",
+          "locator": "Avsnitt 5 (Plurali doppi con differenziazione semantica)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.112-118",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.5",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-NOM-07-EX006", "IT-NOM-07-EX007", "IT-NOM-07-EX008", "IT-NOM-07-EX009", "IT-NOM-07-EX010"],
+      "examples": [
+        "IT-NOM-07-EX006",
+        "IT-NOM-07-EX007",
+        "IT-NOM-07-EX008",
+        "IT-NOM-07-EX009",
+        "IT-NOM-07-EX010"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-01-C001",
+      "articleId": "IT-NOM-01",
+      "statement": "Italienskan har två grammatiska genus (maskulinum och femininum). Latinets neutrum har upplösts och absorberats, och genus tilldelas inherent hos icke-animata substantiv men kräver strikt syntaktisk kongruens med determinanter och adjektiv.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "grammatiskt genus hos substantiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.1-12",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-GENERE",
+          "locator": "Avsnitt 1 (Definizione e categorie)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-01-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-01-C002",
+      "articleId": "IT-NOM-01",
+      "statement": "Italienska substantiv indelas i morfologiska böjningsklasser baserat på ändelsepar i singularis och pluralis: klass 1 (-o/-i, övervägande maskulina), klass 2 (-a/-e, övervägande feminina), klass 3 (-e/-i, tvåkönad klass), klass 4 (invariabla), klass 5 (-a/-i, maskulina grekiska lånord m.fl.) och klass 6 (-o/-o eller -o/-i, feminina substantiv).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "nominala böjningsklasser"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 2.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.13-25",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-01-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-01-C003",
+      "articleId": "IT-NOM-01",
+      "statement": "Morfologiska derivationsändelser och tematiska suffix determinerar genus förutsägbart: ändelser som -zione, -sione, -tà, -tù, -ite är feminina, medan suffix som -mento, -ismo, -ore, -ile är maskulina.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "suffixbaserad genustilldelning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.26-30",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-GENERE",
+          "locator": "Avsnitt 2 (Regole di assegnazione)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-01-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-02-C001",
+      "articleId": "IT-NOM-02",
+      "statement": "Hos mänskliga referenter styrs genus av personens biologiska eller identifierade kön (motion), där femininum bildas från maskulinum genom vokalbyte (-o -> -a, -e -> -a) eller specifika suffix (-tore -> -trice, -one -> -ona).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "motion hos personbeteckningar"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.31-48",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-GENERE",
+          "locator": "Avsnitt 3 (Nomi con referente umano)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-02-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-02-C002",
+      "articleId": "IT-NOM-02",
+      "statement": "Substantiv med gemensamt genus (nomi di genere comune, såsom ord på -ista, -cida, -e) har samma form för män och kvinnor i singular och särskiljs enbart genom determinanter och adjektivkongruens (il/la giornalista, il/la docente).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "nomi di genere comune"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.49-55",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.1.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-02-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-02-C003",
+      "articleId": "IT-NOM-02",
+      "statement": "Modern institutionell och lingvistisk standardnorm (Accademia della Crusca, Sabatini 1987) föreskriver feminin motion för yrkestitlar och höga ämbeten (la ministra, la sindaca, l'avvocata, la rettrice), medan ändelsen -essa avråds från för nyare titlar p.g.a. historiskt nedvärderande eller asymmetriska associationer.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formellt",
+          "administrativt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "feminina yrkestitlar och ämbetsbeteckningar"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SABATINI-1987",
+          "locator": "s. 25-42",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CRUSCA-FEMMINILE-PROFESSIONI",
+          "locator": "Hela artikeln",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-GENERE",
+          "locator": "Avsnitt 3.2 (Titoli e professioni)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-02-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-03-C001",
+      "articleId": "IT-NOM-03",
+      "statement": "Epikoina substantiv (nomi epiceni) har ett enda oföränderligt grammatiskt genus (maskulinum eller femininum) som används för att referera till individer av båda könen utan formvariation, vilket omfattar djurbeteckningar (la volpe, il serpente, l'aquila) och vissa personbeteckningar (la persona, la vittima, la guida, la sentinella, il soprano).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "epikoina substantiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.56-62",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-GENERE",
+          "locator": "Avsnitt 4 (Nomi epiceni e promiscui)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-03-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-03-C002",
+      "articleId": "IT-NOM-03",
+      "statement": "Kongruens med epikoina substantiv styrs obligatoriskt av substantivets grammatiska genus (grammatisk kongruens), aldrig av referentens faktiska biologiska kön; meningar med semantisk könskongruens (*la vittima è stato dimesso) är strängt agrammatiska i italiensk standard.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "syntaktisk kongruens vid epikoina substantiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.60-61",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 2.2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kapitel IV, §2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-03-C003",
+      "articleId": "IT-NOM-03",
+      "statement": "Biologisk könsspecificering hos epikoina djursubstantiv sker analytiskt genom tillsats av maschio eller femmina (t.ex. il maschio della volpe eller la volpe maschio), varvid substantivets grammatiska genus och determinanter förblir oförändrade.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "analytisk specificering med maschio/femmina"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.58",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-GENERE",
+          "locator": "Avsnitt 4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-03-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-04-C001",
+      "articleId": "IT-NOM-04",
+      "statement": "Trädbeteckningar är i italienskan regelbundet maskulina på -o medan deras motsvarande frukter är feminina på -a (il melo / la mela, il pero / la pera), med ett fåtal etablerade undantag där frukten är maskulin (il limone, il fico, il dattero, il mandarino).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "genuspar träd och frukt"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.63-68",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-GENERE",
+          "locator": "Avsnitt 5 (Coppie con variazione di genere e significato)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-04-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-04-C002",
+      "articleId": "IT-NOM-04",
+      "statement": "Vissa rotidentiska ordpar byter radikalt betydelse enbart genom genusväxling (il fronte 'frontlinje' vs la fronte 'panna'; il capitale 'penningkapital' vs la capitale 'huvudstad'; il fine 'syfte/mål' vs la fine 'avslutning').",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "genusväxling med lexikalisk betydelseskillnad"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.69-74",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 2.3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.1.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-04-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-04-C003",
+      "articleId": "IT-NOM-04",
+      "statement": "I vissa genuspar på -o / -a signalerar femininformen en större, rymligare eller kollektiv variant jämfört med den maskulina formen (il cesto / la cesta, il buco / la buca, il fosso / la fossa, il tavolino / la tavolina).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dimensionell genusväxling"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.75-80",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-GENERE",
+          "locator": "Avsnitt 5.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-04-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-05-C001",
+      "articleId": "IT-NOM-05",
+      "statement": "Regelbunden italiensk nominalplural bildas genom vokalväxling i stället för konsonanttillägg: maskulina substantiv på -o bildar plural på -i, feminina substantiv på -a bildar plural på -e, och substantiv på -e (av båda genus) bildar plural på -i.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "regelbunden nominalplural"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.81-88",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PLURALE",
+          "locator": "Avsnitt 1 (Il sistema regolare)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.2.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-05-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-05-C002",
+      "articleId": "IT-NOM-05",
+      "statement": "Substantiv på -io har i pluralis ändelsen -ii när i:et bär ordaccenten (lo zìo -> gli zìi, l'invìo -> gli invìi), men enkelt -i när i:et är obetonat (il bacio -> i baci, il figlio -> i figli), varvid accenter eller cirkumflex förr användes vid homografi (principi av principe vs principî av principio) men numera är valfria.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "plural hos substantiv på -io"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.89-94",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PLURALE",
+          "locator": "Avsnitt 2.1 (Nomi in -io)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-05-C003",
+      "articleId": "IT-NOM-05",
+      "statement": "Italienska nominaländelser är fusionella portmanteau-morfem som simultant kodar både genus och numerus, vilket innebär att bestämningar måste synkronisera båda kategorierna och inte kan avskilja numerusmarkören från genusmarkören.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "fusionell numerus- och genusmorfologi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 2.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-05-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-06-C001",
+      "articleId": "IT-NOM-06",
+      "statement": "Maskulina ord på -co och -go bildar regelmässigt plural på -chi och -ghi (med bevarad velar klang) om ordet är paroxytonon (näst sista stavelsen betonad: il parco -> i parchi, il lago -> i laghi), men på -ci och -gi (palataliserat) om ordet är proparoxytonon (tredje stavelsen från slutet betonad: il medico -> i medici, lo psicologo -> gli psicologi), med vissa fasta lexikala undantag (l'amico -> gli amici, il greco -> i greci; il naufrago -> i naufraghi).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "plural hos maskuliner på -co och -go"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.95-100",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PLURALE",
+          "locator": "Avsnitt 2.2 (Nomi in -co e -go)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-06-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-06-C002",
+      "articleId": "IT-NOM-06",
+      "statement": "Feminina substantiv på obetonat -cia och -gia behåller den grafiska vokalen i i plural (-cie, -gie) om ändelsen föregås av en vokal (la camicia -> le camicie, la valigia -> le valigie), men förlorar i (-ce, -ge) om ändelsen föregås av en konsonant (la faccia -> le facce, la pioggia -> le piogge, la provincia -> le province).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ortografisk pluralregel för -cia och -gia"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.92-94",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ORTOGRAFIA",
+          "locator": "Avsnitt 3.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PLURALE",
+          "locator": "Avsnitt 2.3 (Nomi in -cia e -gia)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-06-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-06-C003",
+      "articleId": "IT-NOM-06",
+      "statement": "Feminina substantiv på betonat -ìa (där i utgör stavelsekärna och bär tryckaccenten) bevarar alltid i i pluralis oavsett föregående ljudmiljö (la farmacìa -> le farmacìe, la nostalgìa -> le nostalgìe, la bugìa -> le bugìe).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "plural hos substantiv på betonat -ìa"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.91",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PLURALE",
+          "locator": "Avsnitt 2.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-06-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

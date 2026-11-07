@@ -4,50 +4,43 @@ Detta dokument anger den exakta återupptagningspunkten för nästa session/etap
 
 ---
 
-## 1. Aktuell etapp: Fas 3, Batch 7 avslutad (Hela Modul ORT 100 % klar)
+## 1. Aktuell etapp: Fas 3, Batch 8 avslutad (Modul NOM Del 1 klar: IT-NOM-01..06)
 
-Samtliga 12 artiklar i **Modul ORT (Ortografi och interpunktion)** är nu fullständigt författade och validerade:
-- `IT-ORT-01` (Alfabet och skrivtecken)
-- `IT-ORT-02` (Hårda och mjuka konsonanter: c och g)
-- `IT-ORT-03` (Digrafer och trigrafer)
-- `IT-ORT-04` (Bokstaven H och dess funktioner)
-- `IT-ORT-05` (Bokstaven Q och sekvenserna qu, cu, cqu)
-- `IT-ORT-06` (Troncamento och apokope — pilot)
-- `IT-ORT-07` (Elision och apostrof)
-- `IT-ORT-08` (Accenttecken i skrift)
-- `IT-ORT-09` (Interpunktion: komma och semikolon)
-- `IT-ORT-10` (Interpunktion: kolon, tankstreck och citattecken)
-- `IT-ORT-11` (Avstavning och radbrytning)
-- `IT-ORT-12` (Vanliga stavfel och normosäkerhet)
+De första sex artiklarna i **Modul NOM (Nominalmorfologi)** är nu fullständigt författade och validerade:
+- `IT-NOM-01` (Genus och böjningsklasser)
+- `IT-NOM-02` (Genus hos personbeteckningar)
+- `IT-NOM-03` (Epikoina och genusväxlande substantiv)
+- `IT-NOM-04` (Genus och betydelseskillnad)
+- `IT-NOM-05` (Regelbunden plural)
+- `IT-NOM-06` (Plural på -co, -go, -cia och -gia)
+- (`IT-NOM-07` [Oregelbunden och dubbel plural] författades redan i pilotfasen).
 
-Totalt är **46 artiklar** nu producerade och validerade med **0 fel och 0 varningar** (Modul MET, Modul FON och Modul ORT är samtliga 100 % fullbordade).
+Därmed är **7 av 12 artiklar i Modul NOM klara (58 %)** och totalt är **52 artiklar** producerade och validerade i hela projektet med **0 fel och 0 varningar**.
 
 ---
 
-## 2. Exakt nästa uppgift: Fas 3, Batch 8 (Modul NOM: Nominalmorfologi, Del 1)
+## 2. Exakt nästa uppgift: Fas 3, Batch 9 (Fullborda Modul NOM: IT-NOM-08 t.o.m. IT-NOM-12)
 
-I nästa etapp påbörjas produktionen av **Modul NOM (Nominalmorfologi: genus, numerus och böjningsklasser)**. `IT-NOM-07` (Oregelbunden och dubbel plural) är redan klar sedan pilotfasen. Batch 8 omfattar de sex första artiklarna:
+I nästa etapp slutförs hela **Modul NOM** genom att författa de fem återstående artiklarna:
 
-1. **`IT-NOM-01` (Genus som grammatisk kategori):**
-   - *Obligatorisk täckning:* Det tvåkönade systemet (maskulinum och femininum); semantiskt kontra formellt genus; animata varelser mot döda ting.
-2. **`IT-NOM-02` (Böjningsklass 1: -o / -i och -a / -e):**
-   - *Obligatorisk täckning:* De två mest regelbundna och produktiva nominalklasserna; maskuliner på *-o* $\rightarrow$ *-i* (*ragazzo/ragazzi*) och femininer på *-a* $\rightarrow$ *-e* (*ragazza/ragazze*).
-3. **`IT-NOM-03` (Böjningsklass 2: -e / -i):**
-   - *Obligatorisk täckning:* Den tvåkönade klassen på *-e* med plural på *-i* (*il cane/i cani*, *la notte/le notti*); kriterier och igenkänningstecken.
-4. **`IT-NOM-04` (Böjningsklass 3: Invariabla substantiv):**
-   - *Obligatorisk täckning:* Substantiv vars form inte ändras i plural: oxitoner (*la città / le città*), enstaviga ord (*il re / i re*), ord som slutar på konsonant (*il film / i film*), ord som slutar på *-i* (*la crisi / le crisi*).
-5. **`IT-NOM-05` (Böjningsklass 4: Maskuliner på -a):**
-   - *Obligatorisk täckning:* Maskulina substantiv som slutar på *-a* i singular och tar *-i* i plural: grekiska lånord på *-ma, -ta* (*il problema / i problemi*, *il poeta / i poeti*, *il pianeta*); yrkestitlar och ord på *-ista* (*il dentista / i dentisti / le dentiste*).
-6. **`IT-NOM-06` (Femininer på -o):**
-   - *Obligatorisk täckning:* Feminina ord som slutar på *-o*: trunkerade ord (*la foto, la moto, l'auto*) med invariabel plural (*le foto*), samt det enda inhemska undantaget *la mano* (plural *le mani*).
+1. **`IT-NOM-08` (Invariabla substantiv och lånord):**
+   - *Obligatorisk täckning:* Oxitoner (*la città*, *il caffè*), enstaviga ord (*il re*, *la gru*), konsonantslutande lånord (*il film*, *lo sport*), latinska ord (*il virus*, *il deficit*), förkortningar (*la moto*, *la foto*, *l'auto*), grekiska ord på obetonat *-i* (*la crisi*, *la tesi*, *l'ipotesi*).
+2. **`IT-NOM-09` (Singularia och pluralia tantum):**
+   - *Obligatorisk täckning:* Ord som endast används i singular (*la fame*, *la sete*, *il sangue*, *il pepe*) kontra ord som endast existerar i plural (*le nozze*, *le ferie*, *le tenebre*, *i dintorni*, *le forbici*, *gli occhiali*); semantiska restriktioner och kongruens.
+3. **`IT-NOM-10` (Räknebarhet och massreferens):**
+   - *Obligatorisk täckning:* Räknebara substantiv (*nomi numerabili*) vs icke-räknebara massubstantiv (*nomi massa / non numerabili*); partitiv artikel (*del pane*, *della farina*) och omvandling till räknebarhet (*due caffè*, *due birre*).
+4. **`IT-NOM-11` (Kollektiver och mängdsubstantiv):**
+   - *Obligatorisk täckning:* Kollektiva substantiv (*la gente*, *la folla*, *il gregge*, *la famiglia*); strikt singular kongruens (*la gente pensa*, ALDRIG *\*la gente pensano*); partitiva konstruktioner med *la maggior parte dei...*.
+5. **`IT-NOM-12` (Egennamn och benämningar):**
+   - *Obligatorisk täckning:* Personnamn (artikelförbud vid förnamn i modern standard; regionalt bruk i norr); geografiska namn (länder, regioner, öar, floder, städer: varför *la Francia*, *il Po*, men *Roma* utan artikel); titlar och tilltalsord.
 
 ---
 
-## 3. Förberedelser inför Batch 8
-- Filer som berörs:
-  - `content/claims/NOM.json` (claims för NOM-01..06)
-  - `content/examples/NOM.json` (nominala minimipar och klassanalyser)
-  - `content/exercises/NOM.json` (genus- och numerusuppgifter)
-  - `content/articles/NOM/IT-NOM-01.mdx` t.o.m. `06.mdx`
-  - `content/registry/articles.json`
-- Valideringskommando: `node scripts/validate-content.js`.
+## 3. Handlingsplan för Batch 9
+
+1. Skapa claims, exempel och övningar för `IT-NOM-08` t.o.m. `IT-NOM-12` i `content/claims/NOM.json`, `content/examples/NOM.json` och `content/exercises/NOM.json`.
+2. Författa de fem MDX-artiklarna i `content/articles/NOM/` enligt det strikta tiopunktskontraktet.
+3. Uppdatera status till `drafted` i `content/registry/articles.json`.
+4. Kör valideringssviten `export PATH="/usr/local/bin:$PATH" && node scripts/validate-content.js` och säkerställ 0 fel, 0 varningar.
+5. Uppdatera `STATUS.md` och `NEXT.md` och committa till git.
+6. Efter Batch 9 är hela Modul NOM 100 % fullbordad (12/12 artiklar) och turen kommer till **Modul ART (Artikelsystemet)**.

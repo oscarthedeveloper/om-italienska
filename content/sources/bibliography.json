@@ -661,6 +661,55 @@
         "IT-ORT-08",
         "IT-ORT-12"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-GENERE",
+      "type": "encyclopedia-entry",
+      "title": "Genere dei nomi",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Anna M. Thornton",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/genere-dei-nomi_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-NOM-01",
+        "IT-NOM-02",
+        "IT-NOM-03",
+        "IT-NOM-04"
+      ]
+    },
+    {
+      "sourceId": "SRC-SABATINI-1987",
+      "type": "book",
+      "title": "Il sessismo nella lingua italiana",
+      "shortTitle": "Raccomandazioni Sabatini",
+      "authors": [
+        "Alma Sabatini"
+      ],
+      "year": 1987,
+      "publisher": "Presidenza del Consiglio dei Ministri",
+      "place": "Roma",
+      "accessStatus": "consultation-available",
+      "notes": "Riktlinjer för icke-sexistiskt språkbruk i förvaltning och media; grunden för modern motion av yrkestitlar i italienskan.",
+      "relevantTo": [
+        "IT-NOM-02"
+      ]
+    },
+    {
+      "sourceId": "SRC-CRUSCA-FEMMINILE-PROFESSIONI",
+      "type": "web-resource",
+      "title": "Il genere dei nomi di professione e delle cariche istituzionali",
+      "author": "Cecilia Robustelli",
+      "year": 2013,
+      "url": "https://accademiadellacrusca.it/it/consulenza/il-genere-dei-nomi-di-professione-e-delle-cariche-istituzionali/328",
+      "publisher": "Accademia della Crusca",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-NOM-02"
+      ]
     }
   ]
 }

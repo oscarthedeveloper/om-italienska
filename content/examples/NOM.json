@@ -4,7 +4,9 @@
     {
       "exampleId": "IT-NOM-07-EX001",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C001"],
+      "claimIds": [
+        "IT-NOM-07-C001"
+      ],
       "italian": "Gli uomini saggi riflettono prima di parlare.",
       "swedish": "Klok män (de visa männen) tänker efter innan de talar.",
       "analysis": "uomo (mask. sing.) -> uomini (mask. pl.): oregelbunden stamförändring och ändelse -i.",
@@ -12,12 +14,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-PLURALE",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-NOM-07-EX002",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C001"],
+      "claimIds": [
+        "IT-NOM-07-C001"
+      ],
       "italian": "Gli antichi greci adoravano molti dèi.",
       "swedish": "De gamla grekerna dyrkade många gudar.",
       "analysis": "dio (mask. sing., art. il) -> gli dèi (mask. pl., art. gli, öppet è med accent).",
@@ -25,12 +33,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-NOM-07-EX003",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C002"],
+      "claimIds": [
+        "IT-NOM-07-C002"
+      ],
       "italian": "Ho comprato sei uova fresche al mercato.",
       "swedish": "Jag har köpt sex färska ägg på marknaden.",
       "analysis": "l'uovo (mask. sing.) -> le uova fresche (fem. pl.): substantivet byter genus och adjektivet fresche kongruerar i femininum plural.",
@@ -38,12 +52,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-PLURALE",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-NOM-07-EX004",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C002"],
+      "claimIds": [
+        "IT-NOM-07-C002"
+      ],
       "italian": "Mi servono due paia di scarpe comode.",
       "swedish": "Jag behöver två par bekväma skor.",
       "analysis": "il paio (mask. sing.) -> le paia (fem. pl.): artikeln le och räkneordet styr pluralis i femininum.",
@@ -51,12 +71,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-NOM-07-EX005",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C002"],
+      "claimIds": [
+        "IT-NOM-07-C002"
+      ],
       "italian": "Centinaia di persone si sono radunate nella piazza.",
       "swedish": "Hundratals personer har samlats på torget.",
       "analysis": "il centinaio (mask.) -> centinaia (fem. pl., substantiv med genusbyte).",
@@ -64,12 +90,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-NOM-07-EX006",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C003"],
+      "claimIds": [
+        "IT-NOM-07-C003"
+      ],
       "italian": "La madre stringeva il bambino tra le braccia.",
       "swedish": "Modern slöt barnet i sina armar.",
       "analysis": "le braccia (fem. pl.): anatomisk plural av braccio (människans armar).",
@@ -77,12 +109,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-PLURALE",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-NOM-07-EX007",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C003"],
+      "claimIds": [
+        "IT-NOM-07-C003"
+      ],
       "italian": "I bracci del fiume sfociano nella laguna.",
       "swedish": "Flodens armar (flodgrenar) mynnar ut i lagunen.",
       "analysis": "i bracci (mask. pl.): metaforisk/icke-anatomisk plural av braccio.",
@@ -90,12 +128,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-PLURALE",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-NOM-07-EX008",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C003"],
+      "claimIds": [
+        "IT-NOM-07-C003"
+      ],
       "italian": "Le antiche mura di Lucca sono ben conservate.",
       "swedish": "Luccas gamla stadsmurar är välbevarade.",
       "analysis": "le mura (fem. pl.): kollektiv/försvarsmässig plural av muro (stadsmurar, fästningsmurar).",
@@ -103,12 +147,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-NOM-07-EX009",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C003"],
+      "claimIds": [
+        "IT-NOM-07-C003"
+      ],
       "italian": "I muri di questa stanza devono essere ritinteggiati.",
       "swedish": "Väggarna i det här rummet måste målas om.",
       "analysis": "i muri (mask. pl.): individuella husväggar eller rumsavgränsningar.",
@@ -116,12 +166,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-NOM-07-EX010",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C003"],
+      "claimIds": [
+        "IT-NOM-07-C003"
+      ],
       "italian": "Dopo l'incidente gli dolevano tutte le ossa, mentre il cane rosicchiava gli ossi della carne.",
       "swedish": "Efter olyckan värkte alla ben i kroppen på honom, medan hunden gnagde på köttbenen.",
       "analysis": "le ossa (fem. pl., människoskelett) vs gli ossi (mask. pl., enskilda djurben).",
@@ -129,7 +185,353 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-01-EX001",
+      "articleId": "IT-NOM-01",
+      "claimIds": [
+        "IT-NOM-01-C001"
+      ],
+      "italian": "Il libro nuovo è sulla tavola rotonda.",
+      "swedish": "Den nya boken ligger på det runda bordet.",
+      "analysis": "libro (mask. sing., klass 1) kongruerar med il och nuovo; tavola (fem. sing., klass 2) kongruerar med la och rotonda.",
+      "context": "Basal nominalfras som illustrerar de två grammatiska genusen och deras obligatoriska kongruens.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-01-EX002",
+      "articleId": "IT-NOM-01",
+      "claimIds": [
+        "IT-NOM-01-C002"
+      ],
+      "italian": "I ragazzi hanno incontrato le ragazze e hanno salutato i docenti.",
+      "swedish": "Pojkarna mötte flickorna och hälsade på lärarna.",
+      "analysis": "ragazzo/ragazzi (klass 1: -o/-i); ragazza/ragazze (klass 2: -a/-e); docente/docenti (klass 3: -e/-i).",
+      "context": "Exempel på de tre vanligaste böjningsklasserna för levande varelser.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-01-EX003",
+      "articleId": "IT-NOM-01",
+      "claimIds": [
+        "IT-NOM-01-C003"
+      ],
+      "italian": "La discussione sulla nuova legge ha provocato un forte risentimento.",
+      "swedish": "Diskussionen om den nya lagen väckte stark bitterhet.",
+      "analysis": "la discussione (suffix -sione ger regelbundet femininum); un forte risentimento (suffix -mento ger maskulinum).",
+      "context": "Derivationssuffix som förutsägbart tilldelar grammatiskt genus.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-02-EX001",
+      "articleId": "IT-NOM-02",
+      "claimIds": [
+        "IT-NOM-02-C001"
+      ],
+      "italian": "L'attore e l'attrice hanno ringraziato il direttore e la direttrice dello spettacolo.",
+      "swedish": "Skådespelaren och skådespelerskan tackade regissören och den kvinnliga teaterchefen.",
+      "analysis": "attore -> attrice och direttore -> direttrice uppvisar den klassiska suffixmotionen -tore -> -trice för kvinnliga aktörer.",
+      "context": "Regelbunden motion hos personbeteckningar och yrken.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-02-EX002",
+      "articleId": "IT-NOM-02",
+      "claimIds": [
+        "IT-NOM-02-C002"
+      ],
+      "italian": "Il bravo giornalista ha intervistato la brava collega.",
+      "swedish": "Den duktige journalisten intervjuade den duktiga kollegan.",
+      "analysis": "Substantiven giornalista och collega är identiska i maskulinum och femininum singular; genus framgår enbart via determinanter och adjektiv.",
+      "context": "Nomi di genere comune med differentierande bestämningar.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-02-EX003",
+      "articleId": "IT-NOM-02",
+      "claimIds": [
+        "IT-NOM-02-C003"
+      ],
+      "italian": "La ministra ha nominato una nuova avvocata generale dello Stato.",
+      "swedish": "Ministern (kvinnlig) utsåg en ny (kvinnlig) generaladvokat för staten.",
+      "analysis": "la ministra och l'avvocata är modern standardformulerad motion i enlighet med Crusca- och Sabatini-rekommendationer (i stället för det maskulina il ministro eller föråldrade la ministressa).",
+      "context": "Samtida institutionellt och mediespråkbruk för höga ämbeten.",
+      "category": "attested",
+      "register": "standard",
+      "source": "SRC-CRUSCA-FEMMINILE-PROFESSIONI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-03-EX001",
+      "articleId": "IT-NOM-03",
+      "claimIds": [
+        "IT-NOM-03-C001"
+      ],
+      "italian": "La volpe e il serpente vivono nello stesso bosco.",
+      "swedish": "Räven och ormen lever i samma skog.",
+      "analysis": "volpe är grammatiskt femininum och serpente är grammatiskt maskulinum, oavsett om referenten är hanne eller hona.",
+      "context": "Epikoina djurnamn med fast grammatiskt genus.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-03-EX002",
+      "articleId": "IT-NOM-03",
+      "claimIds": [
+        "IT-NOM-03-C002"
+      ],
+      "italian": "La vittima, un giovane atleta, è stata soccorsa tempestivamente dai medici.",
+      "swedish": "Offret, en ung friidrottare (manlig), undsattes omedelbart av läkarna.",
+      "analysis": "Substantivet vittima är femininum och styr därför participet stata soccorsa i femininum trots att appositionen un giovane atleta visar att personen är en man.",
+      "context": "Strikt grammatisk kongruens hos epikoina personbeteckningar.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-03-EX003",
+      "articleId": "IT-NOM-03",
+      "claimIds": [
+        "IT-NOM-03-C003"
+      ],
+      "italian": "I biologi hanno curato la femmina del tasso e l'aquila maschio.",
+      "swedish": "Biologerna vårdade grävlinghonan och hanörnen.",
+      "analysis": "Biologiskt kön specificeras analytiskt med maschio eller femmina; substantivens grammatiska genus och artiklar (il tasso, l'aquila) ändras ej.",
+      "context": "Analytisk differentiering av epikoina arter i vetenskaplig och vårdande text.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-04-EX001",
+      "articleId": "IT-NOM-04",
+      "claimIds": [
+        "IT-NOM-04-C001"
+      ],
+      "italian": "Abbiamo piantato un melo in giardino e raccolto molte mele mature.",
+      "swedish": "Vi planterade ett äppelträd i trädgården och plockade många mogna äpplen.",
+      "analysis": "il melo (mask.) betecknar trädet; la mela / le mele (fem.) betecknar frukten.",
+      "context": "Klassisk motsättning mellan fruktträd och frukt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-04-EX002",
+      "articleId": "IT-NOM-04",
+      "claimIds": [
+        "IT-NOM-04-C002"
+      ],
+      "italian": "I soldati avanzavano verso il fronte con il sudore che bagnava la loro fronte.",
+      "swedish": "Soldaterna ryckte fram mot fronten med svett som vätte deras pannor.",
+      "analysis": "il fronte (mask.) = militär front; la fronte (fem.) = anatomisk panna. Samma ordrot och uttal, men skild genus och semantik.",
+      "context": "Semantisk distinktion enbart signalerad av genus.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-04-EX003",
+      "articleId": "IT-NOM-04",
+      "claimIds": [
+        "IT-NOM-04-C003"
+      ],
+      "italian": "Ha preso un piccolo cesto di vimini, mentre la nonna riempiva una grande cesta di mele.",
+      "swedish": "Han tog en liten korg av vide, medan mormodern fyllde en stor packkorg med äpplen.",
+      "analysis": "il cesto (mask.) = standardkorg; la cesta (fem.) = större, vidare korg.",
+      "context": "Storleks- och volymdifferentiering via genus.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-05-EX001",
+      "articleId": "IT-NOM-05",
+      "claimIds": [
+        "IT-NOM-05-C001"
+      ],
+      "italian": "I nuovi libri, le belle case e le grandi città rendono interessante il viaggio.",
+      "swedish": "De nya böckerna, de vackra husen och de stora städerna gör resan intressant.",
+      "analysis": "i libri (-o -> -i), le case (-a -> -e), le grandi (adjektiv på -e -> -i). Regelbunden böjning genom vokalväxling.",
+      "context": "Grundläggande regelbunden pluralbildning hos substantiv och adjektiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-05-EX002",
+      "articleId": "IT-NOM-05",
+      "claimIds": [
+        "IT-NOM-05-C002"
+      ],
+      "italian": "Gli zii hanno mandato molti baci ai loro nipoti.",
+      "swedish": "Farbröderna (morbröderna) skickade många pussar till sina syskonbarn.",
+      "analysis": "lo zìo har betonat i och bildar gli zìi (-ii); il bacio har obetonat i och bildar i baci (enkelt -i).",
+      "context": "Pluralbildning för substantiv på -io med tonviktskontrast.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-PLURALE",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-05-EX003",
+      "articleId": "IT-NOM-05",
+      "claimIds": [
+        "IT-NOM-05-C003"
+      ],
+      "italian": "Quei vecchi ponti collegano i due quartieri storici.",
+      "swedish": "De där gamla broarna förbinder de två historiska stadsdelarna.",
+      "analysis": "Ändelsen -i på ponti och quartieri förmedlar portmanteau både maskulinum och plural och tvingar determinanter och adjektiv till samma dubbla värde (quei, vecchi, i, storici).",
+      "context": "Fusionell kongruens i nominalfraser.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-06-EX001",
+      "articleId": "IT-NOM-06",
+      "claimIds": [
+        "IT-NOM-06-C001"
+      ],
+      "italian": "I medici dell'ospedale hanno visitato i parchi della regione.",
+      "swedish": "Sjukhusets läkare besökte regionens parker.",
+      "analysis": "medico är proparoxytonon (mé-di-co) och får palatalt -ci (medici); parco är paroxytonon (pàr-co) och bevarar velar på -chi (parchi).",
+      "context": "Kontrast mellan proparoxytona och paroxytona ord på -co.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-06-EX002",
+      "articleId": "IT-NOM-06",
+      "claimIds": [
+        "IT-NOM-06-C002"
+      ],
+      "italian": "Hanno comprato due camicie eleganti dopo aver visto le belle spiagge.",
+      "swedish": "De köpte två eleganta skjortor efter att ha sett de vackra stränderna.",
+      "analysis": "camicia föregås av vokal (i) och behåller i i plural (camicie); spiaggia föregås av konsonant (g) och tappar i i plural (spiagge).",
+      "context": "Ortografisk regel för -cia och -gia i pluralis.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-06-EX003",
+      "articleId": "IT-NOM-06",
+      "claimIds": [
+        "IT-NOM-06-C003"
+      ],
+      "italian": "Le farmacie del centro hanno chiarito tutte le bugie diffuse su internet.",
+      "swedish": "Apoteken i centrum redde ut alla lögner som spridits på nätet.",
+      "analysis": "farmacìa och bugìa har betonat i och bildar regelmässigt farmacìe och bugìe med bevarat i.",
+      "context": "Plural hos substantiv på betonat -ìa.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-PLURALE",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

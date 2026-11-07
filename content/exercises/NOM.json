@@ -4,14 +4,28 @@
     {
       "exerciseId": "IT-NOM-07-Q001",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C002"],
+      "claimIds": [
+        "IT-NOM-07-C002"
+      ],
       "type": "multiple-choice",
       "instruction": "Välj rätt adjektivform med hänsyn till substantivets genus och numerus.",
       "prompt": "Ho cucinato delle uova sode e le ho trovate molto ______.",
       "options": [
-        { "text": "buone", "correct": true, "feedback": "Korrekt! 'Uova' är feminin plural och kräver därmed det feminina pluraladjektivet 'buone'." },
-        { "text": "buoni", "correct": false, "feedback": "Fel. 'Uovo' är maskulint i singular, men byter genus till femininum i plural ('le uova'). Maskulint 'buoni' är därför kongruensfel." },
-        { "text": "buona", "correct": false, "feedback": "Fel. 'Buona' är singular, men här är substantivet i plural." }
+        {
+          "text": "buone",
+          "correct": true,
+          "feedback": "Korrekt! 'Uova' är feminin plural och kräver därmed det feminina pluraladjektivet 'buone'."
+        },
+        {
+          "text": "buoni",
+          "correct": false,
+          "feedback": "Fel. 'Uovo' är maskulint i singular, men byter genus till femininum i plural ('le uova'). Maskulint 'buoni' är därför kongruensfel."
+        },
+        {
+          "text": "buona",
+          "correct": false,
+          "feedback": "Fel. 'Buona' är singular, men här är substantivet i plural."
+        }
       ],
       "solution": "buone",
       "explanation": "Substantivet 'uovo' byter genus i plural: 'l'uovo' (mask. sing.) -> 'le uova' (fem. pl.). Alla bestämningar måste kongruera i femininum plural: 'le uova buone'."
@@ -19,14 +33,28 @@
     {
       "exerciseId": "IT-NOM-07-Q002",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C003"],
+      "claimIds": [
+        "IT-NOM-07-C003"
+      ],
       "type": "multiple-choice",
       "instruction": "Välj rätt pluralform utifrån sammanhanget och betydelsen.",
       "prompt": "Il medico mi ha visitato e ha detto che non ho fratture a ______.",
       "options": [
-        { "text": "le braccia", "correct": true, "feedback": "Korrekt! Människans anatomiska armar betecknas med den feminina pluralformen 'le braccia'." },
-        { "text": "i bracci", "correct": false, "feedback": "Fel. 'I bracci' används för icke-anatomiska förgreningar (flodarmar, kranarmar, korsarmar)." },
-        { "text": "i braccia", "correct": false, "feedback": "Fel. 'Braccia' slutar på -a och tar alltid den feminina artikeln 'le'." }
+        {
+          "text": "le braccia",
+          "correct": true,
+          "feedback": "Korrekt! Människans anatomiska armar betecknas med den feminina pluralformen 'le braccia'."
+        },
+        {
+          "text": "i bracci",
+          "correct": false,
+          "feedback": "Fel. 'I bracci' används för icke-anatomiska förgreningar (flodarmar, kranarmar, korsarmar)."
+        },
+        {
+          "text": "i braccia",
+          "correct": false,
+          "feedback": "Fel. 'Braccia' slutar på -a och tar alltid den feminina artikeln 'le'."
+        }
       ],
       "solution": "le braccia",
       "explanation": "Ord med dubbel plural förbehåller vanligen formen på -a (femininum) för kroppsdelar: 'le braccia', 'le membra', 'le ossa'."
@@ -34,13 +62,23 @@
     {
       "exerciseId": "IT-NOM-07-Q003",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C003"],
+      "claimIds": [
+        "IT-NOM-07-C003"
+      ],
       "type": "multiple-choice",
       "instruction": "Vilken pluralform passar bäst för att beskriva Luccas historiska stadsmurar?",
       "prompt": "Abbiamo fatto una passeggiata sopra ______ di Lucca.",
       "options": [
-        { "text": "le mura", "correct": true, "feedback": "Korrekt! Stadsmurar och fästningsmurar betecknas kollektivt med 'le mura'." },
-        { "text": "i muri", "correct": false, "feedback": "Fel. 'I muri' betecknar vanliga väggar i ett rum eller enskilda murar." }
+        {
+          "text": "le mura",
+          "correct": true,
+          "feedback": "Korrekt! Stadsmurar och fästningsmurar betecknas kollektivt med 'le mura'."
+        },
+        {
+          "text": "i muri",
+          "correct": false,
+          "feedback": "Fel. 'I muri' betecknar vanliga väggar i ett rum eller enskilda murar."
+        }
       ],
       "solution": "le mura",
       "explanation": "'Le mura' (fem. pl.) avser historiska stadsmurar eller hemmets väggar som en omslutande enhet ('le mura domestiche')."
@@ -48,17 +86,379 @@
     {
       "exerciseId": "IT-NOM-07-Q004",
       "articleId": "IT-NOM-07",
-      "claimIds": ["IT-NOM-07-C001"],
+      "claimIds": [
+        "IT-NOM-07-C001"
+      ],
       "type": "fill-in-blank",
       "instruction": "Böj substantivet och artikeln till plural.",
       "prompt": "Böj 'l'uomo' till plural: ______",
       "options": [
-        { "text": "gli uomini", "correct": true, "feedback": "Korrekt! 'L'uomo' blir oregelbundet 'gli uomini'." },
-        { "text": "gli uomi", "correct": false, "feedback": "Felaktig form. Formen kräver stamutvidgningen med -in-: 'uomini'." },
-        { "text": "i uomi", "correct": false, "feedback": "Fel artikel och fel pluralform. Ord som börjar på vokal tar artikeln 'gli' i plural." }
+        {
+          "text": "gli uomini",
+          "correct": true,
+          "feedback": "Korrekt! 'L'uomo' blir oregelbundet 'gli uomini'."
+        },
+        {
+          "text": "gli uomi",
+          "correct": false,
+          "feedback": "Felaktig form. Formen kräver stamutvidgningen med -in-: 'uomini'."
+        },
+        {
+          "text": "i uomi",
+          "correct": false,
+          "feedback": "Fel artikel och fel pluralform. Ord som börjar på vokal tar artikeln 'gli' i plural."
+        }
       ],
       "solution": "gli uomini",
       "explanation": "'Uomo' är ett suppletivt/heteroklitiskt substantiv som i plural heter 'uomini' och tar artikeln 'gli' framför vokal."
+    },
+    {
+      "exerciseId": "IT-NOM-01-Q001",
+      "articleId": "IT-NOM-01",
+      "claimIds": [
+        "IT-NOM-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt bestämd artikel och adjektivform för substantivet 'crisi'.",
+      "prompt": "Ieri abbiamo superato ______ momento difficile del governo.",
+      "options": [
+        {
+          "text": "la grave crisi del",
+          "correct": true,
+          "feedback": "Korrekt! 'Crisi' är ett feminint invariabelt substantiv (klass 4, grekiskt ursprung på -i) och kräver därmed feminin artikel 'la' och adjektivkongruens."
+        },
+        {
+          "text": "il grave crisi del",
+          "correct": false,
+          "feedback": "Fel. 'Crisi' är feminint i italienskan (la crisi), inte maskulint."
+        },
+        {
+          "text": "la grava crisi del",
+          "correct": false,
+          "feedback": "Fel. Adjektivet 'grave' hör till klass 3 (-e/-i) och slutar på -e i singularis för båda genus."
+        }
+      ],
+      "solution": "la grave crisi del",
+      "explanation": "Substantiv på obetonat -i med grekiskt ursprung (som crisi, tesi, analisi) är regelbundet feminina och invariabla i plural."
+    },
+    {
+      "exerciseId": "IT-NOM-01-Q002",
+      "articleId": "IT-NOM-01",
+      "claimIds": [
+        "IT-NOM-01-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket genus har substantiv som slutar på derivatsuffixet '-mento'?",
+      "prompt": "Substantiv bildade med suffixet '-mento' (t.ex. risentimento, allineamento, cambiamento) är:",
+      "options": [
+        {
+          "text": "Alltid maskulina",
+          "correct": true,
+          "feedback": "Korrekt! Suffixet '-mento' (från latinets -mentum) bildar uteslutande maskulina substantiv."
+        },
+        {
+          "text": "Alltid feminina",
+          "correct": false,
+          "feedback": "Fel. Feminina är däremot substantiv på -zione, -sione, -tà m.fl."
+        },
+        {
+          "text": "Tvåkönade beroende på sammanhanget",
+          "correct": false,
+          "feedback": "Fel. -mento har fast maskulint genus i standardspråket."
+        }
+      ],
+      "solution": "Alltid maskulina",
+      "explanation": "Derivationssuffix som härstammar från latinets neutra på -mentum har i italienskan regelbundet blivit maskuliner på -o."
+    },
+    {
+      "exerciseId": "IT-NOM-02-Q001",
+      "articleId": "IT-NOM-02",
+      "claimIds": [
+        "IT-NOM-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt feminin motsvarighet till yrkestiteln 'scrittore'.",
+      "prompt": "Dante era un grande scrittore; Elsa Morante è stata una celebre ______ italiana.",
+      "options": [
+        {
+          "text": "scrittrice",
+          "correct": true,
+          "feedback": "Korrekt! Substantiv på -tore bildar regelbundet femininum på -trice (scrittore -> scrittrice, attore -> attrice)."
+        },
+        {
+          "text": "scrittora",
+          "correct": false,
+          "feedback": "Fel. Ändelsen -tore övergår i -trice, inte -tora."
+        },
+        {
+          "text": "scrittoressa",
+          "correct": false,
+          "feedback": "Fel. Ändelsen -essa används inte produktivt på -tore-agentiver."
+        }
+      ],
+      "solution": "scrittrice",
+      "explanation": "Den regelbundna historiska och samtida bildningsregeln för agentivsubstantiv på -tore är femininsuffixet -trice."
+    },
+    {
+      "exerciseId": "IT-NOM-02-Q002",
+      "articleId": "IT-NOM-02",
+      "claimIds": [
+        "IT-NOM-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken form rekommenderar Accademia della Crusca för en kvinna som leder ett ministerium?",
+      "prompt": "När en kvinna innehar ämbetet som minister föreskriver modern italiensk standardnorm formen:",
+      "options": [
+        {
+          "text": "la ministra",
+          "correct": true,
+          "feedback": "Korrekt! Accademia della Crusca och moderna riktlinjer rekommenderar regelbunden motion med ändelse -a: la ministra."
+        },
+        {
+          "text": "il ministro donna",
+          "correct": false,
+          "feedback": "Fel. Konstruktioner med 'donna' som apposition avråds från i modern officiell stil när reguljär motion finns."
+        },
+        {
+          "text": "la ministressa",
+          "correct": false,
+          "feedback": "Fel. Suffixet -essa har ofta pejorativ eller förminskande ton och avråds för politiska ämbeten."
+        }
+      ],
+      "solution": "la ministra",
+      "explanation": "Enligt Cruscas och Sabatinis normer böjs maskuliner på -o regelbundet till -a vid kvinnlig ämbetsinnehavare (ministro -> ministra, sindaco -> sindaca)."
+    },
+    {
+      "exerciseId": "IT-NOM-03-Q001",
+      "articleId": "IT-NOM-03",
+      "claimIds": [
+        "IT-NOM-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj den grammatiskt korrekta meningen.",
+      "prompt": "En manlig turist blev överfallen i parken. Hur uttrycks detta korrekt med substantivet 'la vittima'?",
+      "options": [
+        {
+          "text": "La vittima è stata aggredita da due sconosciuti.",
+          "correct": true,
+          "feedback": "Korrekt! 'Vittima' är ett epikoint substantiv av feminint genus; alla predikat och adjektiv måste kongruera grammatiskt i femininum (stata aggredita) oavsett referentens kön."
+        },
+        {
+          "text": "La vittima è stato aggredito da due sconosciuti.",
+          "correct": false,
+          "feedback": "Fel. Detta kallas 'accordo a senso' och är strängt agrammatiskt i italiensk standard."
+        },
+        {
+          "text": "Il vittima è stato aggredito da due sconosciuti.",
+          "correct": false,
+          "feedback": "Fel. 'Vittima' kan aldrig anta maskulin artikel."
+        }
+      ],
+      "solution": "La vittima è stata aggredita da due sconosciuti.",
+      "explanation": "Epikoina substantiv kräver strikt syntaktisk kongruens med sitt grammatiska genus oavsett den faktiska personens biologiska kön."
+    },
+    {
+      "exerciseId": "IT-NOM-03-Q002",
+      "articleId": "IT-NOM-03",
+      "claimIds": [
+        "IT-NOM-03-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur specificerar man könet hos en han-räv i korrekt italienska?",
+      "prompt": "För att precisera att en räv är av hankön säger man:",
+      "options": [
+        {
+          "text": "la volpe maschio (eller: il maschio della volpe)",
+          "correct": true,
+          "feedback": "Korrekt! Man lägger till 'maschio' till det invariabla epikoina substantivet 'la volpe'."
+        },
+        {
+          "text": "il volpo",
+          "correct": false,
+          "feedback": "Fel. 'Volpo' existerar inte som standardord; volpe kan inte motieras maskulint."
+        },
+        {
+          "text": "il volpe maschio",
+          "correct": false,
+          "feedback": "Fel. 'Volpe' förblir alltid grammatiskt feminint (la volpe), även med maschio."
+        }
+      ],
+      "solution": "la volpe maschio (eller: il maschio della volpe)",
+      "explanation": "Epikoina djurnamn tilldelas inte nytt genus utan differentieras analytiskt med orden maschio respektive femmina."
+    },
+    {
+      "exerciseId": "IT-NOM-04-Q001",
+      "articleId": "IT-NOM-04",
+      "claimIds": [
+        "IT-NOM-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket av följande ordpar bryter mot huvudregeln att träd är maskulina på -o och frukter feminina på -a?",
+      "prompt": "I vilket fall betecknar maskulinum på -o frukten och inte trädet?",
+      "options": [
+        {
+          "text": "il fico (fikonet)",
+          "correct": true,
+          "feedback": "Korrekt! 'Il fico' betecknar både fikonet och fikonträdet (eller så heter trädet 'l'albero di fico'), och frukten har inte feminint genus."
+        },
+        {
+          "text": "la mela / il melo",
+          "correct": false,
+          "feedback": "Fel. Följer huvudregeln: il melo (träd), la mela (frukt)."
+        },
+        {
+          "text": "la pera / il pero",
+          "correct": false,
+          "feedback": "Fel. Följer huvudregeln: il pero (träd), la pera (frukt)."
+        }
+      ],
+      "solution": "il fico (fikonet)",
+      "explanation": "Några vanliga frukter är maskulina på -o eller konsonant, bl.a. il fico, il limone och il mandarino."
+    },
+    {
+      "exerciseId": "IT-NOM-04-Q002",
+      "articleId": "IT-NOM-04",
+      "claimIds": [
+        "IT-NOM-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt artikel för att uttrycka 'syftet / ändamålet med projektet'.",
+      "prompt": "______ principale di questo progetto è ridurre le emissioni inquinanti.",
+      "options": [
+        {
+          "text": "Il fine",
+          "correct": true,
+          "feedback": "Korrekt! 'Il fine' (mask.) betyder mål, avsikt eller syfte, medan 'la fine' (fem.) betyder avslutning eller slut."
+        },
+        {
+          "text": "La fine",
+          "correct": false,
+          "feedback": "Fel. 'La fine' betyder slutet (t.ex. la fine del film), inte målet/syftet."
+        },
+        {
+          "text": "Il fino",
+          "correct": false,
+          "feedback": "Fel. Substantivet heter 'fine', inte 'fino'."
+        }
+      ],
+      "solution": "Il fine",
+      "explanation": "Genusväxlingen hos 'fine' skiljer mellan 'il fine' (scopo, mål) och 'la fine' (conclusione, slut)."
+    },
+    {
+      "exerciseId": "IT-NOM-05-Q001",
+      "articleId": "IT-NOM-05",
+      "claimIds": [
+        "IT-NOM-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt pluralform av substantivet 'lo zio'.",
+      "prompt": "Pluralformen av 'lo zio' stavas och uttalas:",
+      "options": [
+        {
+          "text": "gli zii",
+          "correct": true,
+          "feedback": "Korrekt! Eftersom -i- bär trycket (zìo) bildas pluralen med dubbelt -ii (gli zìi)."
+        },
+        {
+          "text": "i zi",
+          "correct": false,
+          "feedback": "Fel. Kräver artikeln 'gli' före z-, och bevarar tonande vokal -ii."
+        },
+        {
+          "text": "gli zi",
+          "correct": false,
+          "feedback": "Fel. Enkelt -i används endast när -io är obetonat (som bacio -> baci)."
+        }
+      ],
+      "solution": "gli zii",
+      "explanation": "Substantiv på betonat -ío (zìo, pendìo, leggìo) bildar plural på -ìi för att bevara stavelsekärnan."
+    },
+    {
+      "exerciseId": "IT-NOM-05-Q002",
+      "articleId": "IT-NOM-05",
+      "claimIds": [
+        "IT-NOM-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur böjs feminina substantiv på -e i pluralis?",
+      "prompt": "Pluralformen av feminina substantiv på -e (t.ex. la notte, la canzone, la voce) slutar på:",
+      "options": [
+        {
+          "text": "-i (le notti, le canzoni, le voci)",
+          "correct": true,
+          "feedback": "Korrekt! Alla substantiv i klass 3 på -e slutar på -i i pluralis, oavsett om de är maskulina eller feminina."
+        },
+        {
+          "text": "-e (le notte, le canzone, le voce)",
+          "correct": false,
+          "feedback": "Fel. -e är singularformen i klass 3; formerna är inte invariabla."
+        },
+        {
+          "text": "-a (le notta, le canzona, le voca)",
+          "correct": false,
+          "feedback": "Fel. Ändelsen -a förekommer inte som regelbunden plural i denna klass."
+        }
+      ],
+      "solution": "-i (le notti, le canzoni, le voci)",
+      "explanation": "Klass 3-substantiv på -e byter alltid ändelse till -i i plural, oberoende av grammatiskt genus."
+    },
+    {
+      "exerciseId": "IT-NOM-06-Q001",
+      "articleId": "IT-NOM-06",
+      "claimIds": [
+        "IT-NOM-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken är den korrekta pluralformen av substantivet 'l'amico'?",
+      "prompt": "Pluralformen av maskulina 'l'amico' är:",
+      "options": [
+        {
+          "text": "gli amici",
+          "correct": true,
+          "feedback": "Korrekt! Trots att 'amico' är paroxytonon är det ett klassiskt undantag som palataliserar till -ci (gli amici)."
+        },
+        {
+          "text": "gli amichi",
+          "correct": false,
+          "feedback": "Fel. 'Amichi' är en felaktig analogiform; ordet palataliseras i standarditalienska."
+        },
+        {
+          "text": "i amici",
+          "correct": false,
+          "feedback": "Fel. Före vokalljud krävs artikeln 'gli'."
+        }
+      ],
+      "solution": "gli amici",
+      "explanation": "'Amico' (liksom greco -> greci, nemico -> nemici) är ett etablerat undantag från paroxytonregeln för ord på -co."
+    },
+    {
+      "exerciseId": "IT-NOM-06-Q002",
+      "articleId": "IT-NOM-06",
+      "claimIds": [
+        "IT-NOM-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken stavning är ortografiskt korrekt i modern italiensk standard?",
+      "prompt": "Välj rätt pluralform av 'la provincia' och 'la camicia':",
+      "options": [
+        {
+          "text": "le province / le camicie",
+          "correct": true,
+          "feedback": "Korrekt! 'Provincia' har konsonant före -cia och tappar i (province); 'camicia' har vokal före -cia och behåller i (camicie)."
+        },
+        {
+          "text": "le provincie / le camice",
+          "correct": false,
+          "feedback": "Fel. Båda bryter mot den moderna ortografiska standardregeln."
+        },
+        {
+          "text": "le provincie / le camicie",
+          "correct": false,
+          "feedback": "Fel. 'Provincie' med i anses idag föråldrat eller felaktigt i standardspråk."
+        }
+      ],
+      "solution": "le province / le camicie",
+      "explanation": "Regeln lyder: vokal + cia/gia -> -cie/-gie; konsonant + cia/gia -> -ce/-ge."
     }
   ]
 }
