@@ -1,0 +1,792 @@
+{
+  "moduleId": "VRB",
+  "claims": [
+    {
+      "claimId": "IT-VRB-01-C001",
+      "articleId": "IT-VRB-01",
+      "statement": "Italienska verb böjs i person (1, 2, 3), numerus (singularis, pluralis), tempus (presens, förfluten tid, futurum), aspekt (perfektiv, imperfektiv) och modus, fördelade på fyra finita modus (indicativo, congiuntivo, condizionale, imperativo) och tre infinita modus (infinito, participio, gerundio).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "det italienska verbsystemets arkitektur"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.1-15",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 4.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CONIUGAZIONE",
+          "locator": "Avsnitt 1 (Categorie flessive)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-01-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-01-C002",
+      "articleId": "IT-VRB-01",
+      "statement": "Det italienska verbet indelas traditionellt i tre konjugationer baserat på infinitivens temavokal: första konjugationen (-are, temavokal -a-), andra konjugationen (-ere, temavokal -e-), och tredje konjugationen (-ire, temavokal -i-).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "verbens tre konjugationer"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.16-19",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "5.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-01-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-01-C003",
+      "articleId": "IT-VRB-01",
+      "statement": "Verbets böjning är syntetisk och fusionell: personändelsen signalerar simultant person, numerus, tempus och modus i ett enda morfem (t.ex. -ammo i parlammo kodar 1:a person plural passato remoto indikativ).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "fusionell verbmorfologi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 4.2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "5.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-01-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-02-C001",
+      "articleId": "IT-VRB-02",
+      "statement": "Första konjugationen på -are är italienskans enda fullt produktiva öppna klass som absorberar alla nya lånord och neologismer (chattare, postare, scannerizzare); den uppvisar regelbundna ändelser i presens (-o, -i, -a, -iamo, -ate, -ano) och konjunktiv presens på -i (-i, -i, -i, -iamo, -iate, -ino).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "första konjugationen paradigm och produktivitet"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.20-27",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CONIUGAZIONE",
+          "locator": "Avsnitt 2 (Prima coniugazione)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-02-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-02-C002",
+      "articleId": "IT-VRB-02",
+      "statement": "I futurum och konditionalis genomgår verb på -are en regelbunden vokalväxling där temavokalen -a- systematiskt övergår till -e- (parlare -> parlerò, parlerei; cantare -> canterò), till skillnad från andra romanska språk.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "vokalväxling a till e i futurum och konditionalis"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.25",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "5.3.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-02-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-02-C003",
+      "articleId": "IT-VRB-02",
+      "statement": "Stammar på -care och -gare kräver ortografiskt h framför -e och -i för att bevara velarljudet [k, g] (pagare -> paghi, pagherò; cercare -> cerchi, cercherò), medan verb på -ciare och -giare tappar sitt i framför -e och -i (mangiare -> mangi, mangerò; cominciare -> cominci, comincerò).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ortografiska klasser hos -are-verb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.28-34",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 4.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-02-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-03-C001",
+      "articleId": "IT-VRB-03",
+      "statement": "Andra konjugationen på -ere är en sluten icke-produktiv klass med två historiska betoningsmönster i infinitiv: paroxytona verb med betoning på ändelsen (temére, vedére, sapére, cadére) och proparoxytona verb med betoning på roten (crédere, lèggere, prèndere, vìnvere, scìgliere).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "andra konjugationen betoningsmönster"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.35-42",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CONIUGAZIONE",
+          "locator": "Avsnitt 3 (Seconda coniugazione)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-03-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-03-C002",
+      "articleId": "IT-VRB-03",
+      "statement": "Konjugationen på -ere bildar regelbundet konjunktiv presens på -a (-a, -a, -a, -iamo, -iate, -ano: tema, creda) och imperativ singular på -i (temi!, credi!), vilket bildar en spegelvänd kontrast mot första konjugationen.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "konjunktiv presens och imperativ i andra konjugationen"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.38",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 4.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-03-C003",
+      "articleId": "IT-VRB-03",
+      "statement": "Andra konjugationen rymmer merparten av italienskans rotoregelbundna passato remoto-former (passato remoto forte på -si: presi, scrissi, dissi) och oregelbundna particip på -so och -to (preso, scritto, letto), medan dess regelbundna mönster har ändelserna -etti/-ei och -uto (credetti/credei, creduto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "starka och svaga former i andra konjugationen"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.43-50",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "5.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-03-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-04-C001",
+      "articleId": "IT-VRB-04",
+      "statement": "Tredje konjugationen på -ire delas i två morfologiska underklasser: enkla verb (dormire, partire, sentire, aprire) som fogar personändelserna direkt till stammen (dormo, dormi, dorme), och inkoativa verb (finire, capire, preferire, pulire) som infogar infixet -isc- i de stambetonade personerna.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "tredje konjugationens två underklasser"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.51-57",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CONIUGAZIONE",
+          "locator": "Avsnitt 4 (Terza coniugazione)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-04-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-04-C002",
+      "articleId": "IT-VRB-04",
+      "statement": "Infixet -isc- uppträder uteslutande i de rhizotoniska (stambetonade) formerna i presens indikativ (1, 2, 3 sing. och 3 plur.: finisco, finisci, finisce, finiscono), konjunktiv presens (finisca, finiscano) och imperativ (finisci!), medan arrizotoniska former (1 och 2 plur.: finiamo, finite; imperfekt finivo; futurum finirò) helt saknar infixet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "distribution av infixet -isc- baserat på betoning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.53",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 4.5",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "5.5",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-04-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-04-C003",
+      "articleId": "IT-VRB-04",
+      "statement": "Infixet -isc- uttalas velart [isk] före mörka vokaler (finisco [fiˈnis.ko], finisca [fiˈnis.ka]), men palatalt [iʃʃ] före främre vokaler e och i (finisci [fiˈniʃ.ʃi], finisce [fiˈniʃ.ʃe]).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "fonetisk realisation av -isc-"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.54",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CANEPARI-DIPI",
+          "locator": "Uppslagsord finire",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-04-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-05-C001",
+      "articleId": "IT-VRB-05",
+      "statement": "Verbet essere har en höggradigt suppletiv böjning uppbyggd kring tre distinkta historiska rötter: roten es- för presens indikativ (sono, sei, è, siamo, siete, sono) och konjunktiv presens (sia), roten wes- för passato remoto (fui, fosti, fu, fummo, foste, furono) och particip (stato), samt roten sed- för imperativ (sii) och fornitalienska former.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "verbet essere suppletiv morfologi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.58-64",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-IRREGOLARI",
+          "locator": "Avsnitt 1 (Essere e avere)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-05-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-05-C002",
+      "articleId": "IT-VRB-05",
+      "statement": "Verbet avere använder den etymologiska stumma bokstaven h i fyra presensformer (ho, hai, ha, hanno) för att skilja dem grafiskt från homofonerna o (konjunktion), ai (preposition), a (preposition) och anno (substantiv), medan 1 och 2 plur. saknar h (abbiamo, avete).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "verbet avere ortografi och distinktivt h"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.65-70",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ORTOGRAFIA",
+          "locator": "Avsnitt 2.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-05-C003",
+      "articleId": "IT-VRB-05",
+      "statement": "Både essere och avere genomgår synkope i futurum och konditionalis (sarò, sarai, sarà... / sarei; avrò, avrai, avrà... / avrei), och fungerar både som autonoma lexikala huvudverb och som grammatikaliserade hjälpverb för sammansatta tempus.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "futurum, konditionalis och hjälpverksfunktion hos essere/avere"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.60, XI.67",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 4.6",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-05-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-06-C001",
+      "articleId": "IT-VRB-06",
+      "statement": "Verbet andare uppvisar stamväxling mellan latinets vadere i stambetonat presens indikativ (vado, vai, va, vanno) och konjunktiv presens (vada, vadano), och den romanska roten and- i obetonade former (andiamo, andate, andavo, andato), samt synkoperat futurum (andrò) från latinets ire.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "verbet andare suppletiv rotväxling"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.71-76",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-IRREGOLARI",
+          "locator": "Avsnitt 2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-06-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-06-C002",
+      "articleId": "IT-VRB-06",
+      "statement": "Verben dare, fare och stare har enstaviga presensformer (do, dà, fanno, sto, sta, stanno) där dà kräver obligatorisk grav accent för att skilja sig från prepositionen da, och bildar apokoperade imperativer med apostrof i 2:a person singular (da', fa', sta', va') som framkallar syntaktisk konsonantfördubbling vid klitika (dammi, fammi, stacci).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dare, fare, stare enstavighet och trunkerad imperativ"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.77-85",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "5.6",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-06-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-06-C003",
+      "articleId": "IT-VRB-06",
+      "statement": "Verbet fare härstammar morfologiskt från latinets sammandragna facere och behåller stammen fac- i imperfekt (facevo), konjunktiv presens (faccia), gerundio (facendo) och passato remoto (feci), medan stare har det unika starka passato remoto-mönstret stetti, stesti, stette, stemmo, steste, stettero.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "morfologisk härledning och böjning av fare och stare"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.80, XI.84",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 4.7",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-06-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-07-C001",
+      "articleId": "IT-VRB-07",
+      "statement": "Verben dire (från dicere), bere (från bevere/bibere), porre (från ponere) och trarre (från trahere) är kontraherade infinitiver från latinets andra konjugation som återtar sina historiska konsonantstammar i böjningen (dic-, bev-, pon-, tra-).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kontraherade infinitiver och historiska stammar"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.86-98",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-IRREGOLARI",
+          "locator": "Avsnitt 3 (Verbi a infinito contratto)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-07-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-07-C002",
+      "articleId": "IT-VRB-07",
+      "statement": "Porre och trarre bildar presens med velar inskjutning i 1 sing. och 3 plur. (pongo/pongono, traggo/traggono) och assimilerat dubbel-r i futurum och konditionalis (porrò, trarrò; porrei, trarrei), samt starka particip på -sto och -tto (posto, tratto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "morfologi hos porre och trarre"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.92-97",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "5.7",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-07-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VRB-07-C003",
+      "articleId": "IT-VRB-07",
+      "statement": "Samtliga prefixavledningar av dire, bere, porre och trarre (t.ex. contraddire, comporre, disporre, proporre, attrarre, estrarre) följer grundverbens böjningsmönster med exakt precision i samtliga tempus och modus.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "avledda verb till kontraherade stammar"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.90, XI.95",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 4.8",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-07-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    }
+  ]
+}

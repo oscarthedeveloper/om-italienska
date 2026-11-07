@@ -1,0 +1,411 @@
+{
+  "moduleId": "VRB",
+  "exercises": [
+    {
+      "exerciseId": "IT-VRB-01-Q001",
+      "articleId": "IT-VRB-01",
+      "claimIds": [
+        "IT-VRB-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket av följande italienska verbmodus är ett 'modo indefinito' (icke-finit läge som saknar personböjning)?",
+      "prompt": "Vilket av alternativen representerar ett icke-finit modus i italienskan?",
+      "options": [
+        {
+          "text": "Il gerundio (gerundium)",
+          "correct": true,
+          "feedback": "Korrekt! Gerundio (parlando, credendo) är ett icke-finit modus som inte böjs efter person eller numerus."
+        },
+        {
+          "text": "Il congiuntivo (konjunktiv)",
+          "correct": false,
+          "feedback": "Fel. Congiuntivo böjs i samtliga sex personer."
+        },
+        {
+          "text": "Il condizionale (konditionalis)",
+          "correct": false,
+          "feedback": "Fel. Condizionale är ett finit modus."
+        }
+      ],
+      "solution": "Il gerundio (gerundium)",
+      "explanation": "De tre infinita (icke-finita) modusen i italienskan är infinito, participio och gerundio."
+    },
+    {
+      "exerciseId": "IT-VRB-01-Q002",
+      "articleId": "IT-VRB-01",
+      "claimIds": [
+        "IT-VRB-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken temavokal kännetecknar den andra konjugationen?",
+      "prompt": "Verben i andra konjugationen (t.ex. temere, credere) har temavokalen:",
+      "options": [
+        {
+          "text": "-e-",
+          "correct": true,
+          "feedback": "Korrekt! Andra konjugationen kännetecknas av temavokalen -e-."
+        },
+        {
+          "text": "-a-",
+          "correct": false,
+          "feedback": "Fel. -a- är temavokal för första konjugationen (-are)."
+        },
+        {
+          "text": "-i-",
+          "correct": false,
+          "feedback": "Fel. -i- är temavokal för tredje konjugationen (-ire)."
+        }
+      ],
+      "solution": "-e-",
+      "explanation": "Italienskans tre konjugationer definieras av temavokalerna a, e respektive i."
+    },
+    {
+      "exerciseId": "IT-VRB-02-Q001",
+      "articleId": "IT-VRB-02",
+      "claimIds": [
+        "IT-VRB-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad händer med temavokalen hos verb på -are i futurum?",
+      "prompt": "Futurumformen av verbet 'parlare' i första person singular är:",
+      "options": [
+        {
+          "text": "parlerò",
+          "correct": true,
+          "feedback": "Korrekt! Temavokalen -a- övergår regelbundet till -e- i futurum hos verb på -are (parlerò, canterò)."
+        },
+        {
+          "text": "parlarò",
+          "correct": false,
+          "feedback": "Fel. 'Parlarò' är en arkaisk eller dialektal form; standardnormen fordrar parlerò."
+        },
+        {
+          "text": "parlirò",
+          "correct": false,
+          "feedback": "Fel. -i- tillhör tredje konjugationen."
+        }
+      ],
+      "solution": "parlerò",
+      "explanation": "Verb på -are byter temavokal från a till e i futurum och konditionalis."
+    },
+    {
+      "exerciseId": "IT-VRB-02-Q002",
+      "articleId": "IT-VRB-02",
+      "claimIds": [
+        "IT-VRB-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur stavas presensformen av 'pagare' i andra person singular (du betalar)?",
+      "prompt": "Välj den korrekta stavningen:",
+      "options": [
+        {
+          "text": "paghi",
+          "correct": true,
+          "feedback": "Korrekt! Bokstaven h sätts in för att bevara det hårda velara ljudet [g] framför -i: tu paghi."
+        },
+        {
+          "text": "pagi",
+          "correct": false,
+          "feedback": "Fel. 'Pagi' skulle uttalas med mjukt palatalljud [padʒi]."
+        },
+        {
+          "text": "pagghi",
+          "correct": false,
+          "feedback": "Fel. Ingen dubbelteckning."
+        }
+      ],
+      "solution": "paghi",
+      "explanation": "Stammar på -care och -gare skjuter in ett grafiskt h före e och i."
+    },
+    {
+      "exerciseId": "IT-VRB-03-Q001",
+      "articleId": "IT-VRB-03",
+      "claimIds": [
+        "IT-VRB-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket av följande verb har betoningen på stammen (proparoxytonon) i infinitiv?",
+      "prompt": "I vilket verb ligger betoningen på den tredje stavelsen från slutet i infinitiv?",
+      "options": [
+        {
+          "text": "scrivere (scrì-ve-re)",
+          "correct": true,
+          "feedback": "Korrekt! 'Scrivere' är proparoxytonon med betoning på roten scrì-."
+        },
+        {
+          "text": "vedere (ve-dé-re)",
+          "correct": false,
+          "feedback": "Fel. 'Vedere' är paroxytonon med betoning på ändelsen -dé-."
+        },
+        {
+          "text": "sapere (sa-pé-re)",
+          "correct": false,
+          "feedback": "Fel. 'Sapere' har betoning på ändelsen."
+        }
+      ],
+      "solution": "scrivere (scrì-ve-re)",
+      "explanation": "Andra konjugationen delas mellan paroxytona verb (vedére) och proparoxytona verb (lèggere, scrivere)."
+    },
+    {
+      "exerciseId": "IT-VRB-03-Q002",
+      "articleId": "IT-VRB-03",
+      "claimIds": [
+        "IT-VRB-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken vokal kännetecknar konjunktiv presens i andra konjugationen?",
+      "prompt": "Konjunktiv presens för verbet 'temere' i singular (che io/tu/lui...) slutar på:",
+      "options": [
+        {
+          "text": "-a (che io tema)",
+          "correct": true,
+          "feedback": "Korrekt! Andra konjugationen bildar konjunktiv presens på -a (che io tema, creda, scriva)."
+        },
+        {
+          "text": "-i (che io temi)",
+          "correct": false,
+          "feedback": "Fel. -i är ändelsen för första konjugationen (che io parli)."
+        },
+        {
+          "text": "-e (che io teme)",
+          "correct": false,
+          "feedback": "Fel. -e är indikativ presens 3:e person (lui teme)."
+        }
+      ],
+      "solution": "-a (che io tema)",
+      "explanation": "Konjunktiv presens slutar på -a i andra och tredje konjugationerna."
+    },
+    {
+      "exerciseId": "IT-VRB-04-Q001",
+      "articleId": "IT-VRB-04",
+      "claimIds": [
+        "IT-VRB-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "I vilka personer uppträder infixet '-isc-' i presens indikativ hos verbet 'capire'?",
+      "prompt": "Infixet '-isc-' används i:",
+      "options": [
+        {
+          "text": "1, 2, 3 singular och 3 plural (capisco, capisci, capisce, capiscono)",
+          "correct": true,
+          "feedback": "Korrekt! Infixet uppträder endast i de stambetonade (rhizotoniska) personerna."
+        },
+        {
+          "text": "Samtliga sex personer utan undantag",
+          "correct": false,
+          "feedback": "Fel. 1 och 2 plural (capiamo, capite) saknar infixet."
+        },
+        {
+          "text": "Endast i 3:e person singular",
+          "correct": false,
+          "feedback": "Fel. Används även i 1 och 2 singular samt 3 plural."
+        }
+      ],
+      "solution": "1, 2, 3 singular och 3 plural (capisco, capisci, capisce, capiscono)",
+      "explanation": "Infixet -isc- är strikt knutet till stambetonade former."
+    },
+    {
+      "exerciseId": "IT-VRB-04-Q002",
+      "articleId": "IT-VRB-04",
+      "claimIds": [
+        "IT-VRB-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket av följande verb böjs UTAN infixet '-isc-' i presens?",
+      "prompt": "Vilket verb tillhör den enkla underklassen i tredje konjugationen?",
+      "options": [
+        {
+          "text": "dormire (dormo, dormi, dorme)",
+          "correct": true,
+          "feedback": "Korrekt! 'Dormire' är ett rent -ire-verb och tar aldrig infixet -isc- (*dormisco finns inte)."
+        },
+        {
+          "text": "finire (finisco)",
+          "correct": false,
+          "feedback": "Fel. Finire är inkoativt med -isc-."
+        },
+        {
+          "text": "preferire (preferisco)",
+          "correct": false,
+          "feedback": "Fel. Preferire är inkoativt med -isc-."
+        }
+      ],
+      "solution": "dormire (dormo, dormi, dorme)",
+      "explanation": "Verb som dormire, sentire, partire och aprire böjs utan infix."
+    },
+    {
+      "exerciseId": "IT-VRB-05-Q001",
+      "articleId": "IT-VRB-05",
+      "claimIds": [
+        "IT-VRB-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Varför skrivs 'hanno' med bokstaven h i 'Loro hanno fame'?",
+      "prompt": "Bokstaven h i 'hanno' har funktionen att:",
+      "options": [
+        {
+          "text": "Skilja verbformen ortografiskt från substantivet 'anno' (år)",
+          "correct": true,
+          "feedback": "Korrekt! Bokstaven h är stum och fungerar som en visuell diakritisk markör för att undvika homografi."
+        },
+        {
+          "text": "Markera att h-ljudet ska uttalas med aspiration",
+          "correct": false,
+          "feedback": "Fel. Bokstaven h uttalas aldrig på modern italienska."
+        },
+        {
+          "text": "Visa att verbet är transitivt",
+          "correct": false,
+          "feedback": "Fel. Saknar syntaktisk betydelse."
+        }
+      ],
+      "solution": "Skilja verbformen ortografiskt från substantivet 'anno' (år)",
+      "explanation": "H i ho, hai, ha, hanno är en ren ortografisk åtskillnadsmarkör."
+    },
+    {
+      "exerciseId": "IT-VRB-05-Q002",
+      "articleId": "IT-VRB-05",
+      "claimIds": [
+        "IT-VRB-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken historisk latinsk rot ligger bakom passato remoto-formen 'fui' hos verbet essere?",
+      "prompt": "Formen 'fui' härstammar från den indoeuropeiska roten:",
+      "options": [
+        {
+          "text": "*wes- / *bhu- (latinets fui)",
+          "correct": true,
+          "feedback": "Korrekt! 'Fui' härstammar från den urgamla roten för växande och tillblivelse, separat från roten *es-."
+        },
+        {
+          "text": "*sed- (sitta)",
+          "correct": false,
+          "feedback": "Fel. *sed- gav imperativen sii."
+        },
+        {
+          "text": "*hab- (ha)",
+          "correct": false,
+          "feedback": "Fel. Det är roten till avere."
+        }
+      ],
+      "solution": "*wes- / *bhu- (latinets fui)",
+      "explanation": "Essere uppvisar klassisk suppletion mellan rotarna es- och wes-/fu-."
+    },
+    {
+      "exerciseId": "IT-VRB-06-Q001",
+      "articleId": "IT-VRB-06",
+      "claimIds": [
+        "IT-VRB-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Varför har verbet 'dà' (han/hon ger) en grav accent?",
+      "prompt": "Accenten på 'dà' är obligatorisk för att:",
+      "options": [
+        {
+          "text": "Skilja verbformen från prepositionen 'da' (från/hos)",
+          "correct": true,
+          "feedback": "Korrekt! 'Dà' har särskiljande grav accent för att undvika förväxling med prepositionen da."
+        },
+        {
+          "text": "Markera att vokalen är lång",
+          "correct": false,
+          "feedback": "Fel. Vokallängd markeras inte med accent på enstaviga ord."
+        },
+        {
+          "text": "Visa att verbet står i imperativ",
+          "correct": false,
+          "feedback": "Fel. Imperativ skrivs med apostrof: da'!"
+        }
+      ],
+      "solution": "Skilja verbformen från prepositionen 'da' (från/hos)",
+      "explanation": "Dà har särskiljande accent gentemot prepositionen da."
+    },
+    {
+      "exerciseId": "IT-VRB-06-Q002",
+      "articleId": "IT-VRB-06",
+      "claimIds": [
+        "IT-VRB-06-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Varför heter imperfekt av verbet 'fare' just 'facevo'?",
+      "prompt": "Formen 'facevo' förklaras av att:",
+      "options": [
+        {
+          "text": "Verbet härstammar historiskt från det osammandragna latinska 'facere'",
+          "correct": true,
+          "feedback": "Korrekt! Infinitiven 'fare' är en kontraktion av 'facere'; stammen fac- bevaras i imperfekt facevo och gerundio facendo."
+        },
+        {
+          "text": "Det är ett lånord från spanskan",
+          "correct": false,
+          "feedback": "Fel. Arvord direkt från latinet."
+        },
+        {
+          "text": "Det är en analogibildning efter piacere",
+          "correct": false,
+          "feedback": "Fel. Regelbunden historisk utveckling från facere."
+        }
+      ],
+      "solution": "Verbet härstammar historiskt från det osammandragna latinska 'facere'",
+      "explanation": "Facevo bevarar den latinska stammen fac- från facere."
+    },
+    {
+      "exerciseId": "IT-VRB-07-Q001",
+      "articleId": "IT-VRB-07",
+      "claimIds": [
+        "IT-VRB-07-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Från vilken latinsk infinitiv härstammar verbet 'porre'?",
+      "prompt": "Verbet 'porre' är en kontraherad form av latinets:",
+      "options": [
+        {
+          "text": "ponere (med stammen pon-)",
+          "correct": true,
+          "feedback": "Korrekt! Ponere synkoperades till pon're och assimilerades till porre; stammen pon- återfinns i ponevo, ponendo osv."
+        },
+        {
+          "text": "portare (bära)",
+          "correct": false,
+          "feedback": "Fel. Portare är ett separat verb i 1:a konjugationen."
+        },
+        {
+          "text": "posare (ställa ner)",
+          "correct": false,
+          "feedback": "Fel. Posare är ett annat regelbundet verb."
+        }
+      ],
+      "solution": "ponere (med stammen pon-)",
+      "explanation": "Porre härstammar från latinska ponere."
+    },
+    {
+      "exerciseId": "IT-VRB-07-Q002",
+      "articleId": "IT-VRB-07",
+      "claimIds": [
+        "IT-VRB-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur bildas presens i 1:a person singular av verbet 'trarre'?",
+      "prompt": "Formen 'jag drar' heter på italienska:",
+      "options": [
+        {
+          "text": "traggo",
+          "correct": true,
+          "feedback": "Korrekt! Trarre skjuter in en velar konsonant i 1 sing. (traggo) och 3 plur. (traggono)."
+        },
+        {
+          "text": "trao",
+          "correct": false,
+          "feedback": "Fel. Obefintlig form."
+        },
+        {
+          "text": "trarro",
+          "correct": false,
+          "feedback": "Fel. Trarrò är futurum."
+        }
+      ],
+      "solution": "traggo",
+      "explanation": "Trarre bildar presens med velarinskotten traggo och traggono."
+    }
+  ]
+}

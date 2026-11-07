@@ -1,0 +1,404 @@
+{
+  "moduleId": "VRB",
+  "examples": [
+    {
+      "exampleId": "IT-VRB-01-EX001",
+      "articleId": "IT-VRB-01",
+      "claimIds": [
+        "IT-VRB-01-C001"
+      ],
+      "italian": "Noi studiamo la grammatica mentre i professori spiegano la lezione.",
+      "swedish": "Vi studerar grammatiken medan lärarna förklarar lektionen.",
+      "analysis": "studiamo (1 pers. plur. presens indikativ); spiegano (3 pers. plur. presens indikativ). Finita verbformer med kongruens.",
+      "context": "Grundläggande finita verbformer i presens.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-01-EX002",
+      "articleId": "IT-VRB-01",
+      "claimIds": [
+        "IT-VRB-01-C002"
+      ],
+      "italian": "Amare, temere e partire rappresentano le tre coniugazioni italiane.",
+      "swedish": "Amare, temere och partire representerar italienskans tre konjugationer.",
+      "analysis": "am-are (1:a konj., temavokal a); tem-ere (2:a konj., temavokal e); part-ire (3:e konj., temavokal i).",
+      "context": "De tre konjugationernas modellinfinitiver.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-01-EX003",
+      "articleId": "IT-VRB-01",
+      "claimIds": [
+        "IT-VRB-01-C003"
+      ],
+      "italian": "Quando parlammo con il console, capimmo subito la situazione.",
+      "swedish": "När vi talade med konsuln förstod vi genast situationen.",
+      "analysis": "parlammo och capimmo kodar simultant 1 pers. plur. passato remoto indikativ genom ändelsen -ammo och -immo.",
+      "context": "Syntetisk fusionell morfologi i förfluten tid.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-02-EX001",
+      "articleId": "IT-VRB-02",
+      "claimIds": [
+        "IT-VRB-02-C001"
+      ],
+      "italian": "I ragazzi chattano ogni giorno e postano foto sui social network.",
+      "swedish": "Ungdomarna chattar varje dag och lägger upp bilder på sociala nätverk.",
+      "analysis": "chattare och postare är moderna lånord som regelbundet integrerats i första konjugationen (-ano i 3 pers. plur.).",
+      "context": "Första konjugationens produktivitet vid neologismer.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-02-EX002",
+      "articleId": "IT-VRB-02",
+      "claimIds": [
+        "IT-VRB-02-C002"
+      ],
+      "italian": "Domani parlerò con il direttore e canteremo una nuova canzone.",
+      "swedish": "Imorgon kommer jag att tala med direktören och vi kommer att sjunga en ny sång.",
+      "analysis": "parlare -> parlerò (a övergår till e); cantare -> canteremo (a övergår till e).",
+      "context": "Vokalväxling i futurum hos verb på -are.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-02-EX003",
+      "articleId": "IT-VRB-02",
+      "claimIds": [
+        "IT-VRB-02-C003"
+      ],
+      "italian": "Se paghi il conto, io mangio volentieri questo piatto.",
+      "swedish": "Om du betalar notan äter jag gärna den här rätten.",
+      "analysis": "pagare -> paghi (h sätts in för att bevara velar [g]); mangiare -> mangi (i faller bort framför personändelsen -i).",
+      "context": "Ortografiska klasser hos verb på -gare och -giare.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-03-EX001",
+      "articleId": "IT-VRB-03",
+      "claimIds": [
+        "IT-VRB-03-C001"
+      ],
+      "italian": "Dobbiamo temere il freddo e leggere con attenzione le istruzioni.",
+      "swedish": "Vi måste frukta kylan och läsa instruktionerna noggrant.",
+      "analysis": "temére (paroxytonon, accent på -e-) mot lèggere (proparoxytonon, accent på roten lègg-).",
+      "context": "Betoningskontrast i infinitiv i andra konjugationen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-03-EX002",
+      "articleId": "IT-VRB-03",
+      "claimIds": [
+        "IT-VRB-03-C002"
+      ],
+      "italian": "Voglio che tu creda alle mie parole: prendi la tua decisione!",
+      "swedish": "Jag vill att du ska tro på mina ord: fatta ditt beslut!",
+      "analysis": "creda (konjunktiv presens på -a); prendi! (imperativ singular på -i).",
+      "context": "Konjunktiv och imperativ i andra konjugationen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-03-EX003",
+      "articleId": "IT-VRB-03",
+      "claimIds": [
+        "IT-VRB-03-C003"
+      ],
+      "italian": "Ieri presi il treno e ho scritto una lettera importante.",
+      "swedish": "Igår tog jag tåget och jag har skrivit ett viktigt brev.",
+      "analysis": "prendere -> presi (starkt passato remoto); scrivere -> scritto (oregelbundet particip).",
+      "context": "Starka förflutna former i andra konjugationen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-04-EX001",
+      "articleId": "IT-VRB-04",
+      "claimIds": [
+        "IT-VRB-04-C001"
+      ],
+      "italian": "Il bambino dorme profondamente, mentre noi finiamo il lavoro.",
+      "swedish": "Barnet sover djupt, medan vi avslutar arbetet.",
+      "analysis": "dorme (enkelt verb utan infix); finiamo (inkoativt verb, men utan infix i 1 pers. plur.).",
+      "context": "Kontrast mellan enkelt och inkoativt -ire-verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-04-EX002",
+      "articleId": "IT-VRB-04",
+      "claimIds": [
+        "IT-VRB-04-C002"
+      ],
+      "italian": "Io capisco la lezione, ma spero che anche loro capiscano l'importanza del tema.",
+      "swedish": "Jag förstår lektionen, men jag hoppas att även de förstår ämnets betydelse.",
+      "analysis": "capisco och capiscano har stambetoning och kräver infixet -isc-; i arrizotona former som capiamo och capite faller infixet bort.",
+      "context": "Infixets fördelning i presens indikativ och konjunktiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-04-EX003",
+      "articleId": "IT-VRB-04",
+      "claimIds": [
+        "IT-VRB-04-C003"
+      ],
+      "italian": "Lui preferisce il tè, mentre loro preferiscono il caffè.",
+      "swedish": "Han föredrar te, medan de föredrar kaffe.",
+      "analysis": "preferisce uttalas med palatal frikativa [pre.feˈriʃ.ʃe]; preferiscono uttalas med velar ocklusiva [pre.feˈris.ko.no].",
+      "context": "Fonetisk växling av -isc- mellan palatal och velar klang.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CANEPARI-DIPI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-05-EX001",
+      "articleId": "IT-VRB-05",
+      "claimIds": [
+        "IT-VRB-05-C001"
+      ],
+      "italian": "Noi siamo felici di essere qui, come fummo felici l'anno scorso.",
+      "swedish": "Vi är glada över att vara här, precis som vi var glada förra året.",
+      "analysis": "siamo (rot es-) och fummo (rot wes-) exemplifierar den historiska suppletionen hos verbet essere.",
+      "context": "Suppletiv stamväxling i verbet essere.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-05-EX002",
+      "articleId": "IT-VRB-05",
+      "claimIds": [
+        "IT-VRB-05-C002"
+      ],
+      "italian": "Loro hanno una casa al mare e hanno invitato i loro amici.",
+      "swedish": "De har ett hus vid havet och har bjudit in sina vänner.",
+      "analysis": "hanno stavas med stumt h för att skilja verbet från substantivet anno (år).",
+      "context": "Distinktivt h i presens av verbet avere.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-05-EX003",
+      "articleId": "IT-VRB-05",
+      "claimIds": [
+        "IT-VRB-05-C003"
+      ],
+      "italian": "Domani sarò a Roma e avrò molto tempo per visitare i musei.",
+      "swedish": "Imorgon kommer jag att vara i Rom och jag kommer att ha mycket tid att besöka museerna.",
+      "analysis": "sarò och avrò uppvisar synkoperad futurumbildning och fungerar här som självständiga huvudverb.",
+      "context": "Futurumbildning och autonom användning av essere och avere.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-06-EX001",
+      "articleId": "IT-VRB-06",
+      "claimIds": [
+        "IT-VRB-06-C001"
+      ],
+      "italian": "Oggi vado a piedi, ma ieri andavo in macchina e domani andrò in treno.",
+      "swedish": "Idag går jag till fots, men igår åkte jag bil och imorgon åker jag tåg.",
+      "analysis": "vado (rot vad-) vs andavo (rot and-) vs andrò (synkoperat futurum).",
+      "context": "Trestammig suppletion hos verbet andare.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-06-EX002",
+      "articleId": "IT-VRB-06",
+      "claimIds": [
+        "IT-VRB-06-C002"
+      ],
+      "italian": "Marco dà sempre buoni consigli e mi dice: 'Dammi retta e fa' presto!'",
+      "swedish": "Marco ger alltid goda råd och säger till mig: 'Lyssna på mig och skynda dig!'",
+      "analysis": "dà med accent; dammi (da' + mi med syntaktisk konsonantfördubbling); fa' med apostrof i imperativ.",
+      "context": "Enstaviga former, accent och trunkerad imperativ med klitika.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-06-EX003",
+      "articleId": "IT-VRB-06",
+      "claimIds": [
+        "IT-VRB-06-C003"
+      ],
+      "italian": "Mentre facevo colazione, lui stette in silenzio per diversi minuti.",
+      "swedish": "Medan jag åt frukost förblev han tyst under flera minuter.",
+      "analysis": "facevo härstammar från latinska facere; stette är ett starkt passato remoto av stare.",
+      "context": "Historiska stamformer i fare och stare.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-07-EX001",
+      "articleId": "IT-VRB-07",
+      "claimIds": [
+        "IT-VRB-07-C001"
+      ],
+      "italian": "Dicevano che beveva solo acqua minerale durante i pasti.",
+      "swedish": "De sade att han bara drack mineralvatten till måltiderna.",
+      "analysis": "dicevano (stam dic- av dire); beveva (stam bev- av bere). Kontraherade infinitiver som återtar latinska stammar.",
+      "context": "Imperfekt hos kontraherade verb dire och bere.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-07-EX002",
+      "articleId": "IT-VRB-07",
+      "claimIds": [
+        "IT-VRB-07-C002"
+      ],
+      "italian": "Io pongo una domanda e traggo le mie conclusioni: dove porrò i libri?",
+      "swedish": "Jag ställer en fråga och drar mina slutsatser: var ska jag ställa böckerna?",
+      "analysis": "pongo och traggo har velar inskjutning i presens; porrò har dubbel-r i futurum.",
+      "context": "Presens och futurum hos porre och trarre.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-07-EX003",
+      "articleId": "IT-VRB-07",
+      "claimIds": [
+        "IT-VRB-07-C003"
+      ],
+      "italian": "Il compositore ha composto una sinfonia che attrae molti appassionati.",
+      "swedish": "Tonsättaren komponerade en symfoni som lockar många entusiaster.",
+      "analysis": "comporre följer porre (particip composto); attrarre följer trarre (presens attrae).",
+      "context": "Böjning av prefixavledda verb till porre och trarre.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    }
+  ]
+}

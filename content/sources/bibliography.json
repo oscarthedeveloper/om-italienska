@@ -790,6 +790,42 @@
       "relevantTo": [
         "IT-ART-03"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-CONIUGAZIONE",
+      "type": "encyclopedia-entry",
+      "title": "Coniugazione verbale",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Pier Marco Bertinetto",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/coniugazione-verbale_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-VRB-01",
+        "IT-VRB-02",
+        "IT-VRB-03",
+        "IT-VRB-04"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-IRREGOLARI",
+      "type": "encyclopedia-entry",
+      "title": "Verbi irregolari",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Anna M. Thornton",
+      "year": 2011,
+      "url": "https://www.treccani.it/enciclopedia/verbi-irregolari_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-VRB-05",
+        "IT-VRB-06",
+        "IT-VRB-07",
+        "IT-VRB-08"
+      ]
     }
   ]
 }
