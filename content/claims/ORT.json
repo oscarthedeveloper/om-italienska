@@ -1,0 +1,63 @@
+{
+  "moduleId": "ORT",
+  "claims": [
+    {
+      "claimId": "IT-ORT-06-C001",
+      "articleId": "IT-ORT-06",
+      "statement": "Troncamento innebär fonologiskt bortfall av en obetonad slutvokal (eller stavelse) före både konsonant och vokal, och ska i modern standardskrift normalt INTE markeras med apostrof.",
+      "scope": { "period": "modern", "register": ["standard", "skriftnorm"], "region": ["standardnorm"], "construction": "vokalbortfall utan apostrof" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-TRONCAMENTO", "locator": "Avsnitt 1 (Definizione e condizioni)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.82-88", "relation": "supports" }
+      ],
+      "examples": ["IT-ORT-06-EX001", "IT-ORT-06-EX002"],
+      "exceptions": ["po' (poco)", "a mo' di (modo)", "imperativer: va', da', fa', sta', di'"],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-ORT-06-C002",
+      "articleId": "IT-ORT-06",
+      "statement": "Skrivningen av obestämda artikeln 'un' framför maskulina ord på vokal är ett troncamento av 'uno' och stavas utan apostrof (un amico), medan 'un'' framför feminina ord är en elision av 'una' och kräver obligatorisk apostrof (un'amica).",
+      "scope": { "period": "modern", "register": ["standard", "ortografi"], "region": ["standardnorm"], "construction": "obestämd artikel före vokal" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-TRONCAMENTO", "locator": "Avsnitt 2 (un/un')", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.85", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "3.1.2", "relation": "supports" }
+      ],
+      "examples": ["IT-ORT-06-EX003", "IT-ORT-06-EX004", "IT-ORT-06-EX005"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-ORT-06-C003",
+      "articleId": "IT-ORT-06",
+      "statement": "'Qual è' stavas enligt modern norm strikt utan apostrof eftersom 'qual' är en självständig trunkerad form av 'quale' som existerar även framför konsonant; formen med apostrof ('qual'è') betraktas i modern standard som ett ortografiskt fel.",
+      "scope": { "period": "modern", "register": ["standard", "normvård"], "region": ["standardnorm"], "construction": "interrogativt/relativt pronomen quale" },
+      "evidence": [
+        { "sourceId": "SRC-CRUSCA-TRONCAMENTO-QUAL-E", "locator": "Raffaella Setti (2002)", "relation": "supports" },
+        { "sourceId": "SRC-TRECCANI-TRONCAMENTO", "locator": "Avsnitt 3 (Il caso di qual è)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.86", "relation": "supports" }
+      ],
+      "examples": ["IT-ORT-06-EX006", "IT-ORT-06-EX007"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-ORT-06-C004",
+      "articleId": "IT-ORT-06",
+      "statement": "Trunkering av 'poco' skrivs obligatoriskt 'po'' med apostrof (aldrig 'pò' med accent eller 'po' utan tecken); motsvarande apostroferad apokope gäller för specifika imperativer (va', da', fa', sta', di').",
+      "scope": { "period": "modern", "register": ["standard", "ortografi"], "region": ["standardnorm"], "construction": "apostroferad apokope" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-TRONCAMENTO", "locator": "Avsnitt 4 (Apocope con apostrofo)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.88", "relation": "supports" }
+      ],
+      "examples": ["IT-ORT-06-EX008", "IT-ORT-06-EX009", "IT-ORT-06-EX010"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}

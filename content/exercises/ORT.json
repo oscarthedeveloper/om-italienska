@@ -1,0 +1,64 @@
+{
+  "moduleId": "ORT",
+  "exercises": [
+    {
+      "exerciseId": "IT-ORT-06-Q001",
+      "articleId": "IT-ORT-06",
+      "claimIds": ["IT-ORT-06-C002"],
+      "type": "fill-in-blank",
+      "instruction": "Fyll i rätt form av den obestämda artikeln: 'un' eller 'un''.",
+      "prompt": "Ieri ho incontrato ______ vecchio amico d'infanzia.",
+      "options": [
+        { "text": "un", "correct": true, "feedback": "Korrekt! 'Amico' är maskulint; framför maskulina ord på vokal görs ett troncamento till 'un' utan apostrof." },
+        { "text": "un'", "correct": false, "feedback": "Fel. Apostroferat 'un'' används enbart framför feminina ord (elision av una). Att skriva *un' amico är ett vanligt fel." }
+      ],
+      "solution": "un",
+      "explanation": "Maskulina ord som börjar på vokal föregås av 'un' utan apostrof (un amico, un uomo, un albero)."
+    },
+    {
+      "exerciseId": "IT-ORT-06-Q002",
+      "articleId": "IT-ORT-06",
+      "claimIds": ["IT-ORT-06-C003"],
+      "type": "multiple-choice",
+      "instruction": "Vilken stavning är enligt modern officiell standardnorm (Accademia della Crusca / Treccani) korrekt?",
+      "prompt": "Välj den korrekta stavningen av uttrycket för 'Vilken/vad är...':",
+      "options": [
+        { "text": "Qual è il tuo numero di telefono?", "correct": true, "feedback": "Korrekt! 'Qual è' stavas utan apostrof eftersom 'qual' är en trunkerad form som existerar självständigt." },
+        { "text": "Qual'è il tuo numero di telefono?", "correct": false, "feedback": "Fel. 'Qual'è' med apostrof betraktas i modern italiensk standardortografi som ett allvarligt skrivfel." }
+      ],
+      "solution": "Qual è il tuo numero di telefono?",
+      "explanation": "'Qual è' stavas alltid utan apostrof i modern standardnorm. Accademia della Crusca påpekar att 'qual' är en apokope (troncamento), inte en elision."
+    },
+    {
+      "exerciseId": "IT-ORT-06-Q003",
+      "articleId": "IT-ORT-06",
+      "claimIds": ["IT-ORT-06-C004"],
+      "type": "error-analysis",
+      "instruction": "Identifiera felet i meningen nedan.",
+      "prompt": "Meningen lyder: 'Voglio solo un pò di riposo.' Vad är det ortografiska felet?",
+      "options": [
+        { "text": "'pò' är felaktigt skrivet med accent; det ska skrivas med apostrof: 'po''.", "correct": true, "feedback": "Korrekt! 'Po'' är en förkortning (apokope) av 'poco', och ska markeras med apostrof, aldrig med accent." },
+        { "text": "'solo' borde ha förkortats till 'sol'.", "correct": false, "feedback": "Fel. 'Solo' är fullt korrekt här." },
+        { "text": "'riposo' kräver bestämd artikel.", "correct": false, "feedback": "Fel. Efter 'un po' di' används partitiv preposition 'di' utan artikel." }
+      ],
+      "solution": "'pò' är felaktigt skrivet med accent; det ska skrivas med apostrof: 'po''.",
+      "explanation": "Formen 'pò' med grav accent existerar inte i italiensk ortografi. Tecknet markerar bortfall av stavelsen '-co' och är därmed en apostrof: 'po''."
+    },
+    {
+      "exerciseId": "IT-ORT-06-Q004",
+      "articleId": "IT-ORT-06",
+      "claimIds": ["IT-ORT-06-C002"],
+      "type": "multiple-choice",
+      "instruction": "Vilket av följande par innehåller ett ortografiskt fel?",
+      "prompt": "Välj det alternativ som innehåller ett felaktigt stavat ord:",
+      "options": [
+        { "text": "un'isola / un'ingegnere (manlig)", "correct": true, "feedback": "Korrekt identifierat fel! 'Un'ingegnere' är fel om ingenjören är en man (ska vara 'un ingegnere' utan apostrof)." },
+        { "text": "un'isola / un'amica", "correct": false, "feedback": "Båda är korrekta eftersom både isola och amica är feminina ord som kräver elision." },
+        { "text": "un orologio / un amico", "correct": false, "feedback": "Båda är korrekta: maskulina ord på vokal tar 'un' utan apostrof." },
+        { "text": "un problema / una casa", "correct": false, "feedback": "Båda är korrekta obestämda artiklar framför konsonant." }
+      ],
+      "solution": "un'isola / un'ingegnere (manlig)",
+      "explanation": "Framför maskulina ord på vokal skrivs 'un' utan apostrof (un ingegnere). Apostrofen används endast vid feminina ord (un'ingegnere om personen är kvinna)."
+    }
+  ]
+}

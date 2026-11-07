@@ -1,0 +1,2728 @@
+{
+  "version": "1.0",
+  "date": "2026-11-07",
+  "status": "planning-not-verified-language-content",
+  "modules": [
+    {
+      "id": "MET",
+      "title": "Läsanvisning, grammatiska begrepp och metod",
+      "wave": 1,
+      "modulePrerequisites": [],
+      "lessons": [
+        {
+          "id": "IT-MET-01",
+          "title": "Grammatikans omfattning och läsvägar",
+          "requiredCoverage": "Modern italienska, historiska tillägg, norm och bruk; vad fullständighet betyder och hur luckor redovisas.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MET-02",
+          "title": "Form, funktion och betydelse",
+          "requiredCoverage": "Ordklass, fras, satsdel och semantisk roll; skillnaden mellan ordform och konstruktion.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MET-03",
+          "title": "Morfem, stam och böjningsdrag",
+          "requiredCoverage": "Lemma, allomorf, person, genus, numerus, tempus och modus; segmenteringens gränser.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MET-04",
+          "title": "Fraser och konstituens",
+          "requiredCoverage": "Nominal-, verb-, adjektiv-, adverb- och prepositionsfras; ersättnings- och flyttningsprov med begränsningar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MET-05",
+          "title": "Satsens argument och valens",
+          "requiredCoverage": "Subjekt, direkt och indirekt objekt, predikativ och adverbial; obligatoriska och fakultativa komplement.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MET-06",
+          "title": "Språkliga bedömningar",
+          "requiredCoverage": "Grammatiskhet, acceptabilitet, idiomaticitet, stil och register; notation *, ?, # utan sammanblandning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MET-07",
+          "title": "Källkritik och korpusmetod",
+          "requiredCoverage": "Normkälla kontra bruksbelägg; genre, urval, normaliserad frekvens, sökfråga och osäkerhet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MET-08",
+          "title": "Teoretiska analyser",
+          "requiredCoverage": "Traditionell grammatik, dependens och generativa analyser; teorianknutna påståenden märks.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MET-09",
+          "title": "Svensk och italiensk terminologi",
+          "requiredCoverage": "Tvåspråkigt termregister, synonymer och korshänvisningar; undvik falsk en-till-en-mappning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MET-10",
+          "title": "Att analysera en hel text",
+          "requiredCoverage": "Genomarbetad morfologisk, syntaktisk, semantisk och pragmatisk analys med spårbara regel-ID:n.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "FON",
+      "title": "Fonetik, fonologi och prosodi",
+      "wave": 1,
+      "modulePrerequisites": [
+        "MET"
+      ],
+      "lessons": [
+        {
+          "id": "IT-FON-01",
+          "title": "Ljud, bokstav och IPA",
+          "requiredCoverage": "Fonem kontra allofon; bred och snäv transkription; deklarerad uttalsmodell.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-02",
+          "title": "Vokalsystemet",
+          "requiredCoverage": "Betonade och obetonade vokaler, öppet/slutet e och o; regional variation och lexikal osäkerhet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-03",
+          "title": "Konsonantsystemet",
+          "requiredCoverage": "Artikulationsställe, artikulationssätt, tonande/tonlös; italienska och svenska kontraster.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-04",
+          "title": "Enkla och långa konsonanter",
+          "requiredCoverage": "Gemination, betydelseskiljande par och stavelsestruktur; grafem och fonem hålls isär.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-05",
+          "title": "Palataler och affrikator",
+          "requiredCoverage": "gn, gli, sc, c/g och z; längd, distribution och lånord.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-06",
+          "title": "S och z i uttalet",
+          "requiredCoverage": "Tonande och tonlösa realiseringar; lexikala och regionala mönster utan skenbar mekanisk regel.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-07",
+          "title": "Halvvokaler, diftonger och hiatus",
+          "requiredCoverage": "i/u som vokal eller glide; morfologiska gränser och betoning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-08",
+          "title": "Stavelse och fonotax",
+          "requiredCoverage": "Stavelsedelning, konsonantkluster och lånordsanpassning; fonetisk kontra ortografisk delning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-09",
+          "title": "Ordaccent",
+          "requiredCoverage": "Accentplacering, accenthomografer, enclisis och betoningsbevarande; skriftaccent är separat fråga.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-10",
+          "title": "Raddoppiamento fonosintattico",
+          "requiredCoverage": "Utlösare, prosodiska villkor och geografisk variation; åtskillnad från ordintern gemination.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-11",
+          "title": "Sammanhängande tal",
+          "requiredCoverage": "Assimilation, elision, länkning, reduktion och talhastighet; tydlig kontra spontan realisering.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-12",
+          "title": "Intonation och fokus",
+          "requiredCoverage": "Påstående, fråga, kontrast, tema och informationsstruktur; transkriptionskonvention och ljud.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-13",
+          "title": "Uttal för svensktalande",
+          "requiredCoverage": "Vokalkvalitet, kvantitet, aspiration, r, palataler och svensk ordaccent; diagnostiska lyssningspar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-FON-14",
+          "title": "Uttalsnorm och regionala modeller",
+          "requiredCoverage": "Vad som är ortoepi, geografiskt bruk och begripligt inläraruttal; ingen variant får kallas fel enbart för sin region.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "ORT",
+      "title": "Ortografi och interpunktion",
+      "wave": 1,
+      "modulePrerequisites": [
+        "FON"
+      ],
+      "lessons": [
+        {
+          "id": "IT-ORT-01",
+          "title": "Alfabet och grafem",
+          "requiredCoverage": "Inhemska bokstäver, främmande tecken, diakritik och bokstavsnamn.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ORT-02",
+          "title": "C, g, h och i i stavningen",
+          "requiredCoverage": "ch/gh, ci/gi, cie/gie och skriftens relation till böjningen.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ORT-03",
+          "title": "Dubbelteckning",
+          "requiredCoverage": "Konsonantlängd, ordstruktur och vanliga förväxlingar; ingen svensk regelöverföring.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ORT-04",
+          "title": "Grav och akut accent",
+          "requiredCoverage": "è/é, obligatorisk slutaccent, enstavingar och versaler; lexikala kontra grafiska distinktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ORT-05",
+          "title": "Elision och apostrof",
+          "requiredCoverage": "Artiklar, pronomen och prepositioner; obligatoriska, möjliga och olämpliga fall.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ORT-06",
+          "title": "Troncamento och apokope",
+          "requiredCoverage": "un/un’, qual è, buon/buono, bel/bello, po’; gränsen mot elision.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ORT-07",
+          "title": "Stor och liten bokstav",
+          "requiredCoverage": "Titlar, tilltal, institutioner, folk, språk och geografiska namn; redaktionella konventioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ORT-08",
+          "title": "Sammanskrivning och bindestreck",
+          "requiredCoverage": "Lexikalisering, prefix, främmande uttryck och accepterade varianter.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ORT-09",
+          "title": "Komma och satsstruktur",
+          "requiredCoverage": "Restriktivitet, inskott, samordning och satsgränser; förbud och stilval skiljs åt.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ORT-10",
+          "title": "Övriga skiljetecken och anföring",
+          "requiredCoverage": "Punkt, semikolon, kolon, tankstreck, citationstecken och typografiska konventioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ORT-11",
+          "title": "Tal, mått, datum och förkortningar",
+          "requiredCoverage": "Decimaler, klockslag, SI-symboler och ordningstal; skriven och uppläst form.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ORT-12",
+          "title": "Digital text och redaktionell norm",
+          "requiredCoverage": "Apostroftecken, Unicode, citationstecken, länkar och tillgänglig typografi.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "NOM",
+      "title": "Substantiv: genus, numerus och lexikal klass",
+      "wave": 1,
+      "modulePrerequisites": [
+        "MET",
+        "ORT"
+      ],
+      "lessons": [
+        {
+          "id": "IT-NOM-01",
+          "title": "Genus och böjningsklasser",
+          "requiredCoverage": "Maskulinum/femininum; ändelsebaserade mönster med explicit undantagslista.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NOM-02",
+          "title": "Genus hos personbeteckningar",
+          "requiredCoverage": "Biologiskt och grammatiskt genus, gemensamt genus, yrken och samtida bruk.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NOM-03",
+          "title": "Epikoina och genusväxlande substantiv",
+          "requiredCoverage": "Referent kontra form, kongruens och lexikala skillnader.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NOM-04",
+          "title": "Genus och betydelseskillnad",
+          "requiredCoverage": "När genusbyte ger nytt lexem eller annan betydelse; belagda kontrastpar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NOM-05",
+          "title": "Regelbunden plural",
+          "requiredCoverage": "Klasser på -o, -a, -e och produktivitet; genus och numerus separat.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NOM-06",
+          "title": "Plural på -co, -go, -cia och -gia",
+          "requiredCoverage": "Betoning, morfologiska villkor, stavning och lexikala undantag.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NOM-07",
+          "title": "Oregelbunden och dubbel plural",
+          "requiredCoverage": "uomo/uomini, uovo/uova, braccio/braccia/bracci; betydelse och kongruens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NOM-08",
+          "title": "Invariabla substantiv och lånord",
+          "requiredCoverage": "Slutaccent, förkortning, främmande plural och växlande integration.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NOM-09",
+          "title": "Singularia och pluralia tantum",
+          "requiredCoverage": "Massord, parföremål, ämnesnamn och lexikala begränsningar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NOM-10",
+          "title": "Räknebarhet och massreferens",
+          "requiredCoverage": "Typ- och portionstolkning, pluralisering och kvantifiering.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NOM-11",
+          "title": "Kollektiver och mängdsubstantiv",
+          "requiredCoverage": "Lexikalt numerus, semantisk pluralitet och kongruens; länka till AGR.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NOM-12",
+          "title": "Egennamn och benämningar",
+          "requiredCoverage": "Personnamn, ortnamn, titlar, företagsnamn och substantivering.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "ART",
+      "title": "Artiklar och referens",
+      "wave": 1,
+      "modulePrerequisites": [
+        "NOM"
+      ],
+      "lessons": [
+        {
+          "id": "IT-ART-01",
+          "title": "Bestämd artikel: hela paradigmet",
+          "requiredCoverage": "il/lo/l’, la/l’, i/gli/le; fonologiska villkor, bokstavsnamn, lånord och variation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ART-02",
+          "title": "Obestämd artikel",
+          "requiredCoverage": "un/uno, una/un’; genus, initialljud och apostrof.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ART-03",
+          "title": "Preposition och artikel",
+          "requiredCoverage": "Full matris för preposizioni articolate; produktiva och lexikaliserade kombinationer.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ART-04",
+          "title": "Partitiv artikel",
+          "requiredCoverage": "del/dei och övriga former; mängd, existens, negation och alternativ utan artikel.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ART-05",
+          "title": "Nollartikel",
+          "requiredCoverage": "Plural, massord, predikativ, rubriker och fasta konstruktioner; villkor och register.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ART-06",
+          "title": "Definithet och specificitet",
+          "requiredCoverage": "Känd referent, unikhet, situationell och associativ referens; specifik obestämd referent.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ART-07",
+          "title": "Generisk referens",
+          "requiredCoverage": "Art-, individ- och massläsning; jämför bestämd singular, plural och nollartikel.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ART-08",
+          "title": "Possessiv och släktskapsord",
+          "requiredCoverage": "Singular/plural, modifiering, diminutiv, loro och undantag; ingen enkel familjeregel.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ART-09",
+          "title": "Artikel vid namn och geografi",
+          "requiredCoverage": "Personer, regioner, länder, floder, öar, städer och modifierade namn.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ART-10",
+          "title": "Tid, kroppsdelar och vardagskonstruktioner",
+          "requiredCoverage": "Veckodagar, datum, språk, kläder och inalienabel possession.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ART-11",
+          "title": "Artikelns skopus och återupptagning",
+          "requiredCoverage": "Samordning, upprepad artikel och kontrast; delad kontra separat referens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ART-12",
+          "title": "Svensk bestämdhet jämförd med italiensk",
+          "requiredCoverage": "Dubbel bestämdhet, efterställd artikel, generiska uttryck och kontextpar.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "ADJ",
+      "title": "Adjektiv och adjektivfras",
+      "wave": 2,
+      "modulePrerequisites": [
+        "NOM",
+        "ART"
+      ],
+      "lessons": [
+        {
+          "id": "IT-ADJ-01",
+          "title": "Adjektivens böjningsklasser",
+          "requiredCoverage": "Fyra former, två former och invariabla adjektiv; lexikala specialfall.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADJ-02",
+          "title": "Attributiv och predikativ funktion",
+          "requiredCoverage": "Relation till nominalfras och sats; sekundär predikation länkas till VAL.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADJ-03",
+          "title": "Placering före och efter substantivet",
+          "requiredCoverage": "Restriktivitet, värdering, kändhet, informationsstruktur och lexikala begränsningar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADJ-04",
+          "title": "Betydelseskiftande adjektiv",
+          "requiredCoverage": "grande, povero, vecchio, certo och andra belagda kontraster i kontext.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADJ-05",
+          "title": "Bello, buono, grande och santo",
+          "requiredCoverage": "Allomorfi, apokope, fonologiska villkor och egennamn.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADJ-06",
+          "title": "Relationella och kvalificerande adjektiv",
+          "requiredCoverage": "Gradbarhet, position och omtolkning; kategoriernas gränser.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADJ-07",
+          "title": "Komparativ",
+          "requiredCoverage": "più/meno, di/che och likhetsjämförelse; jämförelseledens struktur.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADJ-08",
+          "title": "Superlativ",
+          "requiredCoverage": "Relativ och absolut, -issimo och oregelbundenheter; stil och betydelse.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADJ-09",
+          "title": "Oregelbunden och analytisk gradböjning",
+          "requiredCoverage": "migliore/più buono, maggiore/più grande med lexikala och registermässiga villkor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADJ-10",
+          "title": "Adjektivets komplement",
+          "requiredCoverage": "Preposition, infinitiv och finit bisats; betydelseberoende rektion.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADJ-11",
+          "title": "Samordning och adjektivordning",
+          "requiredCoverage": "Räckvidd, klasser, kommatecken och semantisk struktur.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADJ-12",
+          "title": "Substantivering och nominal ellips",
+          "requiredCoverage": "il bello, i ricchi och utelämnat huvudord; referens och kongruens.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "DET",
+      "title": "Possessiver, demonstrativer och kvantifiering",
+      "wave": 2,
+      "modulePrerequisites": [
+        "ART",
+        "ADJ"
+      ],
+      "lessons": [
+        {
+          "id": "IT-DET-01",
+          "title": "Possessivernas former",
+          "requiredCoverage": "Person, genus/numerus och loro; vad kongruensen syftar på.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DET-02",
+          "title": "Possessivernas syntax",
+          "requiredCoverage": "Artikel, position, predikativ användning och kontrast.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DET-03",
+          "title": "Proprio och altrui",
+          "requiredCoverage": "Bindning, referens, opersonliga konstruktioner och betydelseskillnader.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DET-04",
+          "title": "Demonstrativer",
+          "requiredCoverage": "questo/quello, former, position och pronominell användning; codesto regionalt/historiskt.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DET-05",
+          "title": "Tale, stesso och medesimo",
+          "requiredCoverage": "Identitet, likhet, anafor och emfas; placering och tolkning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DET-06",
+          "title": "Ogni, ciascuno och tutti",
+          "requiredCoverage": "Distributiv och kollektiv kvantifiering; numerus, artikel och räckvidd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DET-07",
+          "title": "Qualche, alcuni och certi",
+          "requiredCoverage": "Form, referens, specificitet och semantisk variation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DET-08",
+          "title": "Qualunque, qualsiasi och chiunque",
+          "requiredCoverage": "Fritt val och koncessiva konstruktioner; modus och kategori.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DET-09",
+          "title": "Molto, poco, tanto, troppo och parecchio",
+          "requiredCoverage": "Determinerande, pronominell och adverbiell funktion med böjningsskillnader.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DET-10",
+          "title": "Nessuno, niente och nulla",
+          "requiredCoverage": "Negationskonkordans, position och polaritetsläsning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DET-11",
+          "title": "Altro, uno och flera obestämda uttryck",
+          "requiredCoverage": "Samspel med artikel och andra bestämningar; l’uno/l’altro.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DET-12",
+          "title": "Kvantifierarnas ordning och skopus",
+          "requiredCoverage": "tutti e due, entrambi, vardera, distributivitet och tvetydiga nominalfraser.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "PRO",
+      "title": "Pronomen och anafor",
+      "wave": 2,
+      "modulePrerequisites": [
+        "DET",
+        "MET"
+      ],
+      "lessons": [
+        {
+          "id": "IT-PRO-01",
+          "title": "Personliga subjektpronomen",
+          "requiredCoverage": "io/tu/lui/lei/noi/voi/loro och övriga stilformer; uttryckt och utelämnat subjekt.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRO-02",
+          "title": "Starka objektpronomen",
+          "requiredCoverage": "me/te/lui/lei och prepositionsfraser; kontrast, fokus och samordning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRO-03",
+          "title": "Svaga objektpronomen",
+          "requiredCoverage": "Hela direkt- och indirektobjektsparadigmet; person, genus och numerus.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRO-04",
+          "title": "Reflexiva och reciproka pronomen",
+          "requiredCoverage": "mi/ti/si/ci/vi, sé och förstärkning; referens och tvetydighet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRO-05",
+          "title": "Lei, voi och Loro som tilltal",
+          "requiredCoverage": "Syntaktisk person, kongruens, versalisering och sociopragmatik.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRO-06",
+          "title": "Gli, le och loro",
+          "requiredCoverage": "Dativformer, singular/plural och norm/register; inga omärkta universella råd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRO-07",
+          "title": "Neutralt lo och propositionsreferens",
+          "requiredCoverage": "Egenskaper, predikativ och hela påståenden som antecedent.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRO-08",
+          "title": "Demonstrativa pronomen",
+          "requiredCoverage": "questo, quello, ciò, costui och colui; stil och konstruktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRO-09",
+          "title": "Interrogativa och exklamativa pronomen",
+          "requiredCoverage": "chi, che, che cosa, cosa, quale och quanto; funktion och variation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRO-10",
+          "title": "Relativa pronomen: inventarium",
+          "requiredCoverage": "che, cui, il quale och chi; fördelning utan att duplicera REL:s konstruktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRO-11",
+          "title": "Anaforisk bindning",
+          "requiredCoverage": "Lokala och långväga relationer, perspektiv, sé och possessiv; teoriberoende analys märks.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRO-12",
+          "title": "Nollsubjekt och referensväxling",
+          "requiredCoverage": "Diskurs, tydlighet, fokus, kontrast och tvetydig tredje person.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "CLI",
+      "title": "Klitiker, ci och ne",
+      "wave": 2,
+      "modulePrerequisites": [
+        "PRO",
+        "VRB"
+      ],
+      "lessons": [
+        {
+          "id": "IT-CLI-01",
+          "title": "Proklis och enklis",
+          "requiredCoverage": "Finit verb, infinitiv, gerundium och imperativ; ordstatus och grafisk fogning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-02",
+          "title": "Klitikernas kombinationsmatris",
+          "requiredCoverage": "Tillåtna kluster, ordning, allomorfi och blockerade kombinationer; inte cartesisk produkt av pronomen.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-03",
+          "title": "Mi blir me: kombinationsformer",
+          "requiredCoverage": "me/te/se/ce/ve, glie- och sammanskrivning; funktion och segmentering.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-04",
+          "title": "Klitisk klättring",
+          "requiredCoverage": "Modaler och andra infinitivkedjor; lexikala tillåtare, barriärer och betydelsevillkor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-05",
+          "title": "Ci som lokativ och anafor",
+          "requiredCoverage": "Plats, komplement med preposition och begränsningar i ersättningen.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-06",
+          "title": "Ci i lexikaliserade konstruktioner",
+          "requiredCoverage": "esserci, volerci, metterci, averci och register; lemma och konstruktion hålls isär.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-07",
+          "title": "Ne som partitiv",
+          "requiredCoverage": "Mängd, underförstått nominalt led, referens och participkongruens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-08",
+          "title": "Ne med di och da",
+          "requiredCoverage": "Prepositionskomplement, ursprung, orsaks- och samtalsfunktion; ersättningens gränser.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-09",
+          "title": "Ci och ne i kluster",
+          "requiredCoverage": "Samspel med objekt och reflexiva former; ordnings- och referensrestriktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-10",
+          "title": "Klitiker och imperativets stavning",
+          "requiredCoverage": "dammelo, dimmelo, glielo; gemination, elision och undantag.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-11",
+          "title": "Pronominala verb och fasta kluster",
+          "requiredCoverage": "andarsene, farcela, prendersela, cavarsela och betydelseberoende böjning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-12",
+          "title": "Etisk och affektiv dativ",
+          "requiredCoverage": "Berördhet, benefaktiv, possession och talarperspektiv; obligatorisk kontra expressiv klitik.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-13",
+          "title": "Klitisk återupptagning och dubblering",
+          "requiredCoverage": "Dislokation kontra neutral dubblering; starka pronomen, fokus och register.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-14",
+          "title": "Klitiker i negativa och komplexa kedjor",
+          "requiredCoverage": "Negation, hjälpverb, passiv och samordning; delningsförbud och variation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-15",
+          "title": "Klitikernas analys och gränsfall",
+          "requiredCoverage": "Argument, morfem och diskursmarkör; konkurrerande analyser med dokumenterat stöd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-CLI-16",
+          "title": "Svensk–italienska ersättningsproblem",
+          "requiredCoverage": "Det, dit, där, om det och därifrån; kontext krävs för facit.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "NUM",
+      "title": "Räkneord och mått",
+      "wave": 2,
+      "modulePrerequisites": [
+        "NOM",
+        "DET"
+      ],
+      "lessons": [
+        {
+          "id": "IT-NUM-01",
+          "title": "Grundtal och sammansättningar",
+          "requiredCoverage": "Böjning, elision, stavning och uttal av sammansatta tal.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NUM-02",
+          "title": "Ordningstal",
+          "requiredCoverage": "Former, förkortningar, kongruens, datum och regentnamn.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NUM-03",
+          "title": "Bråk, procent och decimaler",
+          "requiredCoverage": "Uttryckssätt, konstruktion och numeruskongruens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NUM-04",
+          "title": "Klockslag och tidsangivelser",
+          "requiredCoverage": "Artikel, preposition, singular/plural och muntliga alternativ.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NUM-05",
+          "title": "Datum och årtal",
+          "requiredCoverage": "Ordföljd, artikel, sekel, årtionden och historiska dateringar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NUM-06",
+          "title": "Mått, vikt och valuta",
+          "requiredCoverage": "Enheter, ungefärliga mängder och räknebara/massordskonstruktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NUM-07",
+          "title": "Multiplikativa och kollektiva räkneord",
+          "requiredCoverage": "doppio, triplo, coppia, decina och hundratalsuttryck.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-NUM-08",
+          "title": "Talens nominala syntax",
+          "requiredCoverage": "Mille/mila, milione/miliardo, di-konstruktioner och kvantifiering.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "VRB",
+      "title": "Verbmorfologi och fullständiga paradigm",
+      "wave": 1,
+      "modulePrerequisites": [
+        "MET",
+        "ORT"
+      ],
+      "lessons": [
+        {
+          "id": "IT-VRB-01",
+          "title": "Verbsystemets struktur",
+          "requiredCoverage": "Person, numerus, finit/infinit, tempus, aspekt och modus; italienska originaltermer.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-02",
+          "title": "Konjugation på -are",
+          "requiredCoverage": "Samtliga produktiva enkla former med stavningsklasser och betoning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-03",
+          "title": "Konjugation på -ere",
+          "requiredCoverage": "Betoning, starka former och underklasser; ingen mekanisk enhetsregel.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-04",
+          "title": "Konjugation på -ire",
+          "requiredCoverage": "Med och utan -isc-; lexikal klass och formdistribution.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-05",
+          "title": "Essere och avere",
+          "requiredCoverage": "Fullständiga enkla och sammansatta paradigm, suppletion och accent.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-06",
+          "title": "Andare, dare, fare och stare",
+          "requiredCoverage": "Samtliga relevanta former, alternativa former, imperativ och sammansättningar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-07",
+          "title": "Dire, bere, porre och trarre",
+          "requiredCoverage": "Kontraherade stammar, avledda verb och historiskt motiverad morfologi.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-08",
+          "title": "Modala och högfrekventa oregelbundna verb",
+          "requiredCoverage": "dovere, potere, volere, sapere, venire, uscire, tenere och rimanere.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-09",
+          "title": "Stamväxling och ortografisk växling",
+          "requiredCoverage": "Diftongering, c/g, i och betoning; lista klasser och lexikala undantag.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-10",
+          "title": "Passato remoto: formfamiljer",
+          "requiredCoverage": "Starka stammar, dubbelmönster, -etti/-ei och källstödda varianter.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-11",
+          "title": "Particip: regelbundna och oregelbundna",
+          "requiredCoverage": "Verbala och adjektiviska former; dubbla particip och betydelse/register.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-12",
+          "title": "Defekta och överflödande verb",
+          "requiredCoverage": "Saknade celler, sovrabbondanti och bruklighetsbegränsningar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-13",
+          "title": "Reflexiv och pronominal böjning",
+          "requiredCoverage": "Klitikens funktion, hjälpverb och komplexa kluster; användning ägs av CLI/SI.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-14",
+          "title": "Sammansatta verbformer",
+          "requiredCoverage": "Hjälpverb plus particip; hela tempusmatrisen och realiseringsvillkor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-15",
+          "title": "Verbdatabasens lexikala struktur",
+          "requiredCoverage": "Kanoniskt lemma, betydelse-ID, valens, hjälpverb, variant och form-ID.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VRB-16",
+          "title": "Paradigmöversikt och uppslag",
+          "requiredCoverage": "Alla modus inklusive condizionale samt infinita former; saknad form skiljs från ej granskad.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "AUX",
+      "title": "Hjälpverb och participkongruens",
+      "wave": 2,
+      "modulePrerequisites": [
+        "VRB",
+        "CLI"
+      ],
+      "lessons": [
+        {
+          "id": "IT-AUX-01",
+          "title": "Essere eller avere: principerna",
+          "requiredCoverage": "Transitivitet, intransitivitet, lexikal klass och konstruktionsberoende; ingen rörelseregel som universalie.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AUX-02",
+          "title": "Inackusativa och inergativa verb",
+          "requiredCoverage": "Diagnostik, semantik och teorins gränser; koppla valens till hjälpverb.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AUX-03",
+          "title": "Växlande hjälpverb",
+          "requiredCoverage": "Betydelseskifte, transitiv växling, lexikal och regional variation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AUX-04",
+          "title": "Modalverbens hjälpverb",
+          "requiredCoverage": "Infinitivens klass, konstruktion, klitikplacering och accepterade alternativ.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AUX-05",
+          "title": "Reflexiva och pronominala hjälpverb",
+          "requiredCoverage": "Äkta reflexivt, reciprokt, lexikaliserat och olika si-konstruktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AUX-06",
+          "title": "Particip med essere",
+          "requiredCoverage": "Subjektets genus/numerus, samordning och referent; särskilda konstruktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AUX-07",
+          "title": "Particip med avere och direkt objekt",
+          "requiredCoverage": "Efterställt/föreställt nominalt objekt och obligatorisk/fakultativ/ovanlig kongruens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AUX-08",
+          "title": "Particip med objektklitiker",
+          "requiredCoverage": "lo/la/li/le, mi/ti/ci/vi och ne; lokala villkor och variation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AUX-09",
+          "title": "Particip i passiv och resultativ",
+          "requiredCoverage": "Hjälpverb, adjektivisk tolkning och argumentstruktur.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AUX-10",
+          "title": "Kongruens i opersonliga konstruktioner",
+          "requiredCoverage": "si, predikativ och sammansatta tempus; genus- och numerusvillkor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AUX-11",
+          "title": "Infinitivkedjor och kongruens",
+          "requiredCoverage": "Hjälpverb, modal, kausativ och klitisk klättring; belagda gränsfall.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AUX-12",
+          "title": "Beslutsmatris för hjälpverb och kongruens",
+          "requiredCoverage": "Fullständigt källmärkt beslutsträd; varje gren har positivt fall och gränsfall.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "TAM",
+      "title": "Tempus, aspekt och tidsrelationer",
+      "wave": 2,
+      "modulePrerequisites": [
+        "VRB",
+        "AUX"
+      ],
+      "lessons": [
+        {
+          "id": "IT-TAM-01",
+          "title": "Presente",
+          "requiredCoverage": "Aktuellt, habituellt, generiskt, historiskt och framtida presens; svensk kontrast.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-02",
+          "title": "Passato prossimo",
+          "requiredCoverage": "Bildningens referenslänk, perfekt/resultat och fullbordad dåtid; kontext och region.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-03",
+          "title": "Imperfetto",
+          "requiredCoverage": "Bakgrund, vana, pågående skeende, modal och artig användning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-04",
+          "title": "Passato remoto",
+          "requiredCoverage": "Berättelse, historisk text och regionalt tal; tidsavstånd som otillräcklig ensamregel.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-05",
+          "title": "Trapassato prossimo",
+          "requiredCoverage": "Förfluten referenstid, berättarplan och modaliserat bruk.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-06",
+          "title": "Trapassato remoto",
+          "requiredCoverage": "Bildning, temporala underordningar, litterär distribution och begränsad produktivitet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-07",
+          "title": "Futuro semplice",
+          "requiredCoverage": "Framtid, förmodan, instruktion och medgivande; alternativ med presens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-08",
+          "title": "Futuro anteriore",
+          "requiredCoverage": "Anterioritet, slutsats om dåtid och relativa tidsrelationer.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-09",
+          "title": "Perfektivitet och imperfektivitet",
+          "requiredCoverage": "Händelseperspektiv, avgränsning och berättarfunktion; minimala kontextpar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-10",
+          "title": "Aktionsart",
+          "requiredCoverage": "Tillstånd, aktivitet, prestation och momentana övergångar; tester och blandtyper.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-11",
+          "title": "Progressiva och fasala konstruktioner",
+          "requiredCoverage": "stare + gerundio, stare per, cominciare a, finire di; restriktioner och tidsformer.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-12",
+          "title": "Habituell, iterativ och kontinuativ aspekt",
+          "requiredCoverage": "Bruklighet, upprepning, fortsättning och avbrott; konstruktion kontra lexikal aspekt.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-13",
+          "title": "Aspektuell koercion och tidsadverbial",
+          "requiredCoverage": "In/per/da + tid och mätning; betydelseförskjutning och tillståndsverb.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-14",
+          "title": "Relativ tid och deiktisk förankring",
+          "requiredCoverage": "Talögonblick, händelsetid och referenstid; analysmodell anges.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-15",
+          "title": "Tempusföljd och samtidig giltighet",
+          "requiredCoverage": "Huvudsatsens tempus, anterioritet/samtidighet/posterioritet och undantag.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-16",
+          "title": "Framtid i förfluten tid",
+          "requiredCoverage": "Condizionale composto och alternativ; skillnader mot svenska och andra romanska språk.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-17",
+          "title": "Tempus i berättelse och referat",
+          "requiredCoverage": "Tempusväxling, historiskt presens och fri indirekt stil.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-TAM-18",
+          "title": "Regional och stilistisk tempusvariation",
+          "requiredCoverage": "Belagda mönster för prossimo/remoto och register; inga svepande nord/syd-regler.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "MOD",
+      "title": "Modus, modalitet och imperativ",
+      "wave": 3,
+      "modulePrerequisites": [
+        "TAM",
+        "VAL"
+      ],
+      "lessons": [
+        {
+          "id": "IT-MOD-01",
+          "title": "Modus och modalitet",
+          "requiredCoverage": "Indikativ, congiuntivo, condizionale och imperativ; grammatisk form kontra talarattityd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-02",
+          "title": "Congiuntivo presente",
+          "requiredCoverage": "Formhänvisning, komplementtyper och grundläggande distribution.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-03",
+          "title": "Congiuntivo passato",
+          "requiredCoverage": "Anterioritet och hjälpverb; matristempus och tidsadverbial.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-04",
+          "title": "Congiuntivo imperfetto",
+          "requiredCoverage": "Samtidighet, hypoteticitet och tempusföljd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-05",
+          "title": "Congiuntivo trapassato",
+          "requiredCoverage": "Anterioritet, irrealis och kontrafaktisk tolkning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-06",
+          "title": "Congiuntivo efter styrande predikat",
+          "requiredCoverage": "Vilja, känsla, bedömning, tvivel och faktivitet; lexikala och konstruktionsmässiga villkor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-07",
+          "title": "Indikativ–congiuntivo-växling",
+          "requiredCoverage": "Assertion, negation, fråga, register och betydelse; undvik konjunktiv lika med osäkerhet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-08",
+          "title": "Modus i relativa och adverbiella satser",
+          "requiredCoverage": "Specificitet, sökt referent, framtid och koncessivitet; korshänvisning till REL/SUB.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-09",
+          "title": "Självständigt congiuntivo",
+          "requiredCoverage": "Önskan, uppmaning, tvivel och utrop; diskurs och prosodi.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-10",
+          "title": "Condizionale presente",
+          "requiredCoverage": "Hypotes, artighet, råd, uppgift med reservation och potentialitet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-11",
+          "title": "Condizionale passato",
+          "requiredCoverage": "Orealiserat skeende, framtid i dåtid och refererad uppgift.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-12",
+          "title": "Positiv imperativ",
+          "requiredCoverage": "tu/noi/voi, artigt Lei/Loro, klitiker och oregelbundna former.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-13",
+          "title": "Negativ imperativ",
+          "requiredCoverage": "non + infinitiv vid tu och andra former; alternativa klitikplaceringar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-14",
+          "title": "Modalverb och modal skopus",
+          "requiredCoverage": "dovere/potere/volere/sapere, epistemisk/deontisk/dynamisk läsning och negation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-15",
+          "title": "Modalitet utan modalverb",
+          "requiredCoverage": "Adverb, adjektiv, futurum, konditionalis och diskurs; evidens och reservation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-MOD-16",
+          "title": "Gränsfall och normförändring",
+          "requiredCoverage": "Register, regionalt bruk, ersättningsformer och belagd konkurrens; råd skiljs från beskrivning.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SI",
+      "title": "Reflexivitet, diates och opersonlighet",
+      "wave": 3,
+      "modulePrerequisites": [
+        "AUX",
+        "VAL"
+      ],
+      "lessons": [
+        {
+          "id": "IT-SI-01",
+          "title": "Reflexivt si",
+          "requiredCoverage": "Direkt och indirekt reflexivitet, kroppsdelar, förstärkning och kongruens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-02",
+          "title": "Reciprokt si",
+          "requiredCoverage": "Symmetri, pluralitet och disambiguering med varandra-uttryck.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-03",
+          "title": "Lexikalt pronominala verb",
+          "requiredCoverage": "Obligatorisk klitik, betydelseskiftande verb och lexikal uppslagsstruktur.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-04",
+          "title": "Antikausativ och medelbetydelse",
+          "requiredCoverage": "Spontan förändring, generisk medelkonstruktion och agentrestriktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-05",
+          "title": "Si impersonale",
+          "requiredCoverage": "Person, underförstådd mänsklig referens, objekt och registerbetingade begränsningar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-06",
+          "title": "Si passivante",
+          "requiredCoverage": "Transitivitet, subjekt/objektanalys, numeruskongruens och konkurrerande konstruktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-07",
+          "title": "Ci si och klitikkombinationer",
+          "requiredCoverage": "Reflexivitet ihop med opersonlighet, ordning och exempel med olika verbklasser.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-08",
+          "title": "Si i sammansatta tempus",
+          "requiredCoverage": "Hjälpverb, particip och predikativ; olika si-typer hålls isär.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-09",
+          "title": "Passiv med essere",
+          "requiredCoverage": "Tempus, agentfras, eventiv och stativ tvetydighet; passiverbarhet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-10",
+          "title": "Passiv med venire och andare",
+          "requiredCoverage": "Tidsformsbegränsningar, händelse- och modalbetydelse samt lexikala fall.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-11",
+          "title": "Passiv, resultativ och adjektiviskt particip",
+          "requiredCoverage": "Diagnostiska test, avgränsningsproblem och semantisk analys.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-12",
+          "title": "Alternativa opersonliga konstruktioner",
+          "requiredCoverage": "uno, generiskt tu, tredje person plural och subjektlösa uttryck; pragmatisk skillnad.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-13",
+          "title": "Diatesväxling och valens",
+          "requiredCoverage": "Aktiv/passiv/antikausativ/medel; betydelsebevarande och betydelseförskjutning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SI-14",
+          "title": "Samlad si-diagnostik",
+          "requiredCoverage": "Beslutsmatris med tvetydiga fall, referens, kongruens och dokumenterade analysalternativ.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "VAL",
+      "title": "Valens, rektion och komplex predikation",
+      "wave": 2,
+      "modulePrerequisites": [
+        "MET",
+        "VRB",
+        "PRO"
+      ],
+      "lessons": [
+        {
+          "id": "IT-VAL-01",
+          "title": "Argumentstruktur och semantiska roller",
+          "requiredCoverage": "Agens, tema, experiencer och mottagare; syntax och semantik separat.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-02",
+          "title": "Transitiva och intransitiva användningar",
+          "requiredCoverage": "Absolut bruk, utelämnat objekt, transitiv växling och lexikal betydelse.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-03",
+          "title": "Ditransitivitet och dativ",
+          "requiredCoverage": "Ge/säga-konstruktioner, mottagare, benefaktiv och andra dativfunktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-04",
+          "title": "Verbrektion med a och di",
+          "requiredCoverage": "Lemma- och betydelseberoende nominala och infinita komplement.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-05",
+          "title": "Verbrektion med övriga prepositioner",
+          "requiredCoverage": "in, su, con, da och per; ingen svensk direktöverföring.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-06",
+          "title": "Rektionsväxling och betydelse",
+          "requiredCoverage": "smettere di, pensare a/di och andra källkontrollerade kontraster.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-07",
+          "title": "Piacere och psykologiska verb",
+          "requiredCoverage": "Syntaktiskt subjekt, experiencer, kongruens och lexikal jämförelse.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-08",
+          "title": "Essere, stare och andra kopulor",
+          "requiredCoverage": "Egenskap, tillstånd, förändring och regionala mönster; inte spansk ser/estar-modell.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-09",
+          "title": "Predikativ och småsatser",
+          "requiredCoverage": "Subjekts- och objektspredikativ, sekundär predikation och tempusrelation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-10",
+          "title": "Kausativ med fare",
+          "requiredCoverage": "Infinitiv, argumentrealisering, dativ/ackusativ, agent och klitiker.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-11",
+          "title": "Lasciare och tillåtelsekonstruktioner",
+          "requiredCoverage": "Infinitiv, finita alternativ, ordföljd och betydelseskillnad mot fare.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-12",
+          "title": "Perceptionsverb",
+          "requiredCoverage": "vedere/sentire + infinitiv/particip/gerundium/che; aspekt och argumentstruktur.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-13",
+          "title": "Subjektskontroll och objektskontroll",
+          "requiredCoverage": "Vem som tolkas som infinitivens subjekt; lexikala kontraster och villkor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-14",
+          "title": "Höjning och opersonliga predikat",
+          "requiredCoverage": "sembrare/parere och explicit subjekt; diagnostik och teorianknytning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-15",
+          "title": "Verbperifraser och restrukturering",
+          "requiredCoverage": "Syntaktiska kriterier, hjälpverbsstatus, klitisk klättring och barriärer.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-16",
+          "title": "Funktionsverb och kollokationer",
+          "requiredCoverage": "fare, dare, prendere, avere och substantiv; produktivitet och argument.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-17",
+          "title": "Rörelse, placering och förändring",
+          "requiredCoverage": "andare/venire, portare, mettere, diventare och valens; deixis och betydelse.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAL-18",
+          "title": "Valenslexikonets metod",
+          "requiredCoverage": "Belägg, betydelseindelning, konstruktions-ID och källhänvisning; format för lexikala bilagor.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "INF",
+      "title": "Infinitiv, particip och gerundium",
+      "wave": 3,
+      "modulePrerequisites": [
+        "VAL",
+        "AUX",
+        "TAM"
+      ],
+      "lessons": [
+        {
+          "id": "IT-INF-01",
+          "title": "Infinitivens former och funktioner",
+          "requiredCoverage": "Presente/passato, nominal och verbal användning; argument och negation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-INF-02",
+          "title": "Infinitiv med och utan preposition",
+          "requiredCoverage": "a/di/da/per och noll; styrning av verb, adjektiv och substantiv.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-INF-03",
+          "title": "Infinitivens underförstådda subjekt",
+          "requiredCoverage": "Kontroll, godtycklig referens och möjliga explicita subjekt; begränsningar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-INF-04",
+          "title": "Infinitiv kontra finit bisats",
+          "requiredCoverage": "Subjektsrelation, tempus, modus och betydelseskillnader; inte endast samma subjekt.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-INF-05",
+          "title": "Självständig infinitiv",
+          "requiredCoverage": "Instruktion, rubrik, utrop och frågande bruk; register och prosodi.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-INF-06",
+          "title": "Participio presente",
+          "requiredCoverage": "Produktivitet, lexikalisering, adjektiv och substantiv; moderna och historiska bruk.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-INF-07",
+          "title": "Participio passato",
+          "requiredCoverage": "Verbal/adjektivisk status, attribut och reducerad sats; kongruens länkas till AUX.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-INF-08",
+          "title": "Absoluta participkonstruktioner",
+          "requiredCoverage": "Uttryckt subjekt, anterioritet, kausalitet och register.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-INF-09",
+          "title": "Gerundio semplice",
+          "requiredCoverage": "Samtidighet, sätt, orsak, villkor och predikation; subjektstilldelning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-INF-10",
+          "title": "Gerundio composto",
+          "requiredCoverage": "Anterioritet, hjälpverb och relation till huvudsatsen.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-INF-11",
+          "title": "Gerundium: begränsningar och felanalys",
+          "requiredCoverage": "Dinglande subjekt, efterföljd, koordinationslikt bruk och register; belagda bedömningar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-INF-12",
+          "title": "Klitiker och infinita former",
+          "requiredCoverage": "Enklis, infinitivens slut-e, sammansatta former och negation; hänvisa till CLI-matrisen.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "PRE",
+      "title": "Prepositioner och prepositionsfraser",
+      "wave": 2,
+      "modulePrerequisites": [
+        "ART",
+        "VAL"
+      ],
+      "lessons": [
+        {
+          "id": "IT-PRE-01",
+          "title": "Prepositionssystemets struktur",
+          "requiredCoverage": "Enkla, artikulerade och komplexa former; argument kontra adverbial.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-02",
+          "title": "Di",
+          "requiredCoverage": "Possession, ursprung, material, ämne, mått, jämförelse och nominala komplement.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-03",
+          "title": "A",
+          "requiredCoverage": "Mål, plats, mottagare, tid, sätt, pris och lexikal styrning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-04",
+          "title": "Da",
+          "requiredCoverage": "Utgångspunkt, hos, funktion, egenskap, agent och da + infinitiv.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-05",
+          "title": "In",
+          "requiredCoverage": "Rum, destination, tid, transport, tillstånd och artikelsamspel.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-06",
+          "title": "Con, su, per, tra och fra",
+          "requiredCoverage": "Instrument, sällskap, ämne, syfte, distribution, intervall och lexikala skillnader.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-07",
+          "title": "Rumsrelationer och rörelse",
+          "requiredCoverage": "a/in/da, statisk/dynamisk tolkning, orttyper och deiktisk orientering.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-08",
+          "title": "Tidsrelationer",
+          "requiredCoverage": "da/per/in/tra, sedan, i/på/om tid och ankare; samspel med tempus.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-09",
+          "title": "Komplexa prepositioner",
+          "requiredCoverage": "davanti a, vicino a, invece di, rispetto a och andra mönster; val av komplement.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-10",
+          "title": "Preposition plus pronomen",
+          "requiredCoverage": "Starka former, sammandragningar, emphatisk referens och undantag.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-11",
+          "title": "Prepositionens utelämning och upprepning",
+          "requiredCoverage": "Samordning, mått, nominala uttryck och tolkningsskillnader.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-12",
+          "title": "Rektion hos substantiv och adjektiv",
+          "requiredCoverage": "Lexikala listor med betydelse-ID och exempel; delad datakälla med VAL/ADJ.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-13",
+          "title": "Prepositionsfrasens interna syntax",
+          "requiredCoverage": "Modifiering, komplementtyper, koordination och möjliga lager.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-PRE-14",
+          "title": "Svenska prepositionsfällor",
+          "requiredCoverage": "I/på/till/från/hos/av/för och idiomatiska val; kontext krävs.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "ADV",
+      "title": "Adverb och partiklar",
+      "wave": 2,
+      "modulePrerequisites": [
+        "ADJ",
+        "TAM"
+      ],
+      "lessons": [
+        {
+          "id": "IT-ADV-01",
+          "title": "Adverbens klasser",
+          "requiredCoverage": "Sätt, tid, plats, grad, sats och diskurs; funktion kontra ordklass.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADV-02",
+          "title": "Adverb på -mente",
+          "requiredCoverage": "Bildning, basadjektiv, samordning, betoning och semantiska begränsningar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADV-03",
+          "title": "Adverbiella adjektiv",
+          "requiredCoverage": "Parlare piano och andra lexikala konstruktioner; böjning och räckvidd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADV-04",
+          "title": "Adverbets placering",
+          "requiredCoverage": "Verbfras, hjälpverb, satsadverbial, fokus och informationsstruktur.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADV-05",
+          "title": "Tidsadverb",
+          "requiredCoverage": "già, ancora, appena, ormai, sempre, mai och aspektuella kontraster.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADV-06",
+          "title": "Plats och riktning",
+          "requiredCoverage": "qui/qua/lì/là, dentro/fuori, su/giù och förstärkning; deixis och region.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADV-07",
+          "title": "Grad och mängd",
+          "requiredCoverage": "molto, tanto, troppo, abbastanza, piuttosto och kvantifiering av olika kategorier.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADV-08",
+          "title": "Jämförande adverb",
+          "requiredCoverage": "più/meno, meglio/peggio och syntaktiska jämförelseled.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADV-09",
+          "title": "Fokuspartiklar",
+          "requiredCoverage": "anche, pure, solo, perfino, persino, neanche och räckvidd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADV-10",
+          "title": "Satsadverb och modalpartiklar",
+          "requiredCoverage": "forse, probabilmente, certo, mica och talarattityd; register.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADV-11",
+          "title": "Affirmation, respons och interjektion",
+          "requiredCoverage": "sì/no, già, ecco, magari och flerfunktionalitet i kontext.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-ADV-12",
+          "title": "Adverbiella fraser och lexikalisering",
+          "requiredCoverage": "Flerordsenheter, variation och grammatikalisering; register och betydelse-ID.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SYN",
+      "title": "Satsstruktur och ordföljd",
+      "wave": 3,
+      "modulePrerequisites": [
+        "VAL",
+        "CLI",
+        "ADV"
+      ],
+      "lessons": [
+        {
+          "id": "IT-SYN-01",
+          "title": "Den enkla satsens arkitektur",
+          "requiredCoverage": "Subjekt, predikat, objekt och adverbial; konstituens och dependens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-02",
+          "title": "Neutral ordföljd och variation",
+          "requiredCoverage": "SVO och andra ordningar med kontext, prosodi och informationsstruktur.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-03",
+          "title": "Preverbalt och postverbalt subjekt",
+          "requiredCoverage": "Verbklass, fokus, presentering och definithet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-04",
+          "title": "Objektens ordning",
+          "requiredCoverage": "Fulla nominalfraser, klitiker, tunga led och informationsstruktur.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-05",
+          "title": "Nullsubjekt och expletiv",
+          "requiredCoverage": "Tillåtelse, tolkning, väder och existential; skillnad mot svenska det.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-06",
+          "title": "Presentativa och existentiella satser",
+          "requiredCoverage": "c’è/ci sono, ecco, esserci och samspel med referens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-07",
+          "title": "Vänsterdislokation",
+          "requiredCoverage": "Tema, klitisk återupptagning, preposition och diskurskontext.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-08",
+          "title": "Högerdislokation",
+          "requiredCoverage": "Återupptagning, eftertanke, prosodi och skriftspråksrepresentation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-09",
+          "title": "Hängande tema",
+          "requiredCoverage": "Anacoluto och tema utan satsintern syntaktisk position; skilj från dislokation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-10",
+          "title": "Fokusfrontning och kontrast",
+          "requiredCoverage": "Prosodi, klitiker, presupposition och kontextvillkor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-11",
+          "title": "Utbrytning och pseudoutbrytning",
+          "requiredCoverage": "È X che, quello che och tidsutbrytningar; restriktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-12",
+          "title": "Långväga beroenden",
+          "requiredCoverage": "Fråge- och relativberoenden, inbäddning och öbegränsningar; analysens status.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-13",
+          "title": "Samordning",
+          "requiredCoverage": "Fraser/satser, delade led, asymmetri och kongruens; ingen enkel strykregel.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-14",
+          "title": "Ellips",
+          "requiredCoverage": "Nominal och verbal ellips, gapping, fragment och återställbarhet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-15",
+          "title": "Insatser och parentetiska satser",
+          "requiredCoverage": "Syntaktisk integration, prosodi, interpunktion och talarperspektiv.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SYN-16",
+          "title": "Inbäddning och komplexitet",
+          "requiredCoverage": "Rekursion, tyngd, extraposition och tydlig analys av längre autentiska texter.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "AGR",
+      "title": "Kongruens och nominalfrasens gränsfall",
+      "wave": 3,
+      "modulePrerequisites": [
+        "NOM",
+        "ADJ",
+        "AUX",
+        "SYN"
+      ],
+      "lessons": [
+        {
+          "id": "IT-AGR-01",
+          "title": "Subjekt–verb-kongruens",
+          "requiredCoverage": "Person/numerus, avstånd, inversion och attraktion.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AGR-02",
+          "title": "Samordnade subjekt",
+          "requiredCoverage": "Personhierarki, singular/plural och distributiv tolkning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AGR-03",
+          "title": "Kollektiver och partitiva subjekt",
+          "requiredCoverage": "Kärnord kontra semantisk pluralitet; bruk, norm och kontext.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AGR-04",
+          "title": "Predikativ kongruens",
+          "requiredCoverage": "Adjektiv, substantiv, formell Lei och referentens genus.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AGR-05",
+          "title": "Adjektiv vid flera substantiv",
+          "requiredCoverage": "Samordning, genusblandning, position och räckvidd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AGR-06",
+          "title": "Apposition",
+          "requiredCoverage": "Restriktiv och lös apposition, genus/numerus och typografisk integration.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AGR-07",
+          "title": "Mått-, mängd- och behållarfraser",
+          "requiredCoverage": "Un gruppo di, un chilo di och huvudordets status; kongruens och läsning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AGR-08",
+          "title": "Nominalfrasens lager",
+          "requiredCoverage": "Artikel, kvantifierare, possessiv, adjektiv, komplement och relativsats.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AGR-09",
+          "title": "Namn och titlar i nominalfrasen",
+          "requiredCoverage": "Apposition, modifiering, artikel och geografiska konstruktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-AGR-10",
+          "title": "Kongruenskonflikt och variation",
+          "requiredCoverage": "Grammatiskt genus, referent, distans och sociolexikala faktorer; källmärkt bedömning.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SUB",
+      "title": "Bisatser och periodbyggnad",
+      "wave": 3,
+      "modulePrerequisites": [
+        "MOD",
+        "INF",
+        "SYN"
+      ],
+      "lessons": [
+        {
+          "id": "IT-SUB-01",
+          "title": "Underordningens typer",
+          "requiredCoverage": "Komplement, relativ och adverbiell sats; finit och infinit realisering.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-02",
+          "title": "Che-satser",
+          "requiredCoverage": "Subjekt, objekt, predikativ och nominalt komplement; modus och utelämning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-03",
+          "title": "Infinitivkomplement",
+          "requiredCoverage": "Styrning, preposition, kontroll och finit alternativ; korslänk till VAL/INF.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-04",
+          "title": "Indirekta frågor",
+          "requiredCoverage": "Total/partiell fråga, se, frågeord, modus och ordföljd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-05",
+          "title": "Temporala satser",
+          "requiredCoverage": "Quando, mentre, prima che/di, dopo che och finché; anterioritet och negation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-06",
+          "title": "Kausala satser",
+          "requiredCoverage": "Perché, poiché, siccome och fokus, känd information och position.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-07",
+          "title": "Finala satser",
+          "requiredCoverage": "Per/perché/affinché, infinitiv/finit sats och subjektsrelation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-08",
+          "title": "Konsekutiva satser",
+          "requiredCoverage": "Così/tanto/tale…che och implicita konstruktioner; grad och följd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-09",
+          "title": "Koncessiva satser",
+          "requiredCoverage": "Benché, sebbene, anche se, pur och ändå-relation; modus och fakticitet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-10",
+          "title": "Modala och instrumentella satser",
+          "requiredCoverage": "Come, come se, senza, gerundium och sättsrelation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-11",
+          "title": "Komparativa satser",
+          "requiredCoverage": "Di quanto, che, come och ellips; modus, grad och skopus.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-12",
+          "title": "Proportionella och korrelativa konstruktioner",
+          "requiredCoverage": "Più…più, quanto…tanto och parallell förändring.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-13",
+          "title": "Exklusiva, exceptiva och restriktiva satser",
+          "requiredCoverage": "Tranne che, a meno che, salvo och se non; negation och villkor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SUB-14",
+          "title": "Textens bisatshierarki",
+          "requiredCoverage": "Flera inbäddningar, referens och tidsrelationer; analyserade perioder.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "REL",
+      "title": "Relativsatser",
+      "wave": 3,
+      "modulePrerequisites": [
+        "PRO",
+        "SUB"
+      ],
+      "lessons": [
+        {
+          "id": "IT-REL-01",
+          "title": "Restriktiva och appositiva relativsatser",
+          "requiredCoverage": "Referens, presupposition, prosodi och interpunktion.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REL-02",
+          "title": "Che som relativ",
+          "requiredCoverage": "Subjekt/objekt, begränsningar och konkurrerande talspråksbruk.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REL-03",
+          "title": "Cui med och utan preposition",
+          "requiredCoverage": "Rektion, dativ och formellt bruk; konkreta restriktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REL-04",
+          "title": "Il quale-paradigmet",
+          "requiredCoverage": "Genus/numerus, preposition och disambiguering; användningsfördelning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REL-05",
+          "title": "Possessiv relativ med cui",
+          "requiredCoverage": "Artikelns kongruens, antecedentens roll och intern nominal struktur.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REL-06",
+          "title": "Dove och relativa adverb",
+          "requiredCoverage": "Rum, abstrakt antecedent och register; formellt alternativ.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REL-07",
+          "title": "Fria och huvudlösa relativsatser",
+          "requiredCoverage": "Chi, quanto, quel che och semantisk tolkning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REL-08",
+          "title": "Modus i relativsats",
+          "requiredCoverage": "Specificitet, sökt referent, superlativ och negation; betydelseskiftning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REL-09",
+          "title": "Relativ infinitiv",
+          "requiredCoverage": "Da/a + infinitiv, modalitet och underförstått subjekt.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REL-10",
+          "title": "Relativkedjor och återupptagning",
+          "requiredCoverage": "Långväga beroende, lucka, resumptiv och register; normativa råd särredovisas.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "HYP",
+      "title": "Villkor, frågor och satshandlingar",
+      "wave": 3,
+      "modulePrerequisites": [
+        "MOD",
+        "SUB"
+      ],
+      "lessons": [
+        {
+          "id": "IT-HYP-01",
+          "title": "Periodi ipotetici: systemet",
+          "requiredCoverage": "Öppet, potentiellt och kontrafaktiskt villkor; tid kontra modal distans.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HYP-02",
+          "title": "Reala och öppna villkor",
+          "requiredCoverage": "Se + indikativ, framtida referens och olika huvudsatsformer.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HYP-03",
+          "title": "Potentiella villkor",
+          "requiredCoverage": "Congiuntivo imperfetto och condizionale; nutid och framtid.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HYP-04",
+          "title": "Kontrafaktiska dåtidsvillkor",
+          "requiredCoverage": "Congiuntivo trapassato och condizionale passato; tidsrelation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HYP-05",
+          "title": "Blandade villkor",
+          "requiredCoverage": "Dåtida orsak/nutida följd och övriga tidskombinationer.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HYP-06",
+          "title": "Villkor utanför se-mallen",
+          "requiredCoverage": "Purché, a patto che, se mai, se non och implicita villkor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HYP-07",
+          "title": "Kontrafaktisk imperfekt",
+          "requiredCoverage": "Talad och narrativ användning, register och begränsningar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HYP-08",
+          "title": "Indirekt, metalingvistiskt och irrelevant villkor",
+          "requiredCoverage": "Om jag får säga så, även om och oavsett om; villkor på yttrandet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HYP-09",
+          "title": "Ja/nej-frågor",
+          "requiredCoverage": "Prosodi, ordföljd, polaritet, responsförväntan och alternativfrågor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HYP-10",
+          "title": "Frågeordsfrågor",
+          "requiredCoverage": "Placering, inversion, fokus, echo och flera frågeord; ingen spansk mekanisk överföring.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HYP-11",
+          "title": "Retoriska frågor och negativa frågor",
+          "requiredCoverage": "Förväntat svar, artighet, presupposition och pragmatisk tolkning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HYP-12",
+          "title": "Utrop, önskningar och instruktioner",
+          "requiredCoverage": "Che/quanto, nominala utrop och finita/infinita konstruktioner; samspel med modus.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEM",
+      "title": "Semantik, negation och informationsstruktur",
+      "wave": 4,
+      "modulePrerequisites": [
+        "SYN",
+        "MOD",
+        "DET"
+      ],
+      "lessons": [
+        {
+          "id": "IT-SEM-01",
+          "title": "Negationens syntax",
+          "requiredCoverage": "Non och lednegation, placering, räckvidd och samspel med klitiker.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-02",
+          "title": "Negationskonkordans",
+          "requiredCoverage": "Nessuno, niente/nulla, mai och andra negativa uttryck före/efter verbet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-03",
+          "title": "Mica, affatto, neppure och andra negatorer",
+          "requiredCoverage": "Betydelse, position, polaritet och register.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-04",
+          "title": "Negativ polaritet och fritt val",
+          "requiredCoverage": "Licensiering under fråga, villkor och negation; lexikala restriktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-05",
+          "title": "Expletiv negation",
+          "requiredCoverage": "Fruktan, jämförelse och finché non; variant och betydelse måste beläggas.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-06",
+          "title": "Kvantifiering och räckvidd",
+          "requiredCoverage": "Alla/någon, negation och modalitet; tvetydighet i kontext.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-07",
+          "title": "Definithet, specificitet och existens",
+          "requiredCoverage": "Semantisk fördjupning med artikel och modus; hänvisa till huvudregler.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-08",
+          "title": "Presupposition och faktivitet",
+          "requiredCoverage": "Utlösare, negationstest och projektion; begränsningar i diagnostiken.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-09",
+          "title": "Tema, rema och fokus",
+          "requiredCoverage": "Givet/nytt, omtalad referent, kontrast och prosodiskt fokus.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-10",
+          "title": "Fokuspartiklarnas semantik",
+          "requiredCoverage": "Alternativ, skalor och association med fokus; skopuspar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-11",
+          "title": "Deixis och perspektiv",
+          "requiredCoverage": "Person, rum, tid och andare/venire; referat och talarcentrum.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-12",
+          "title": "Modalitet och evidentialitet",
+          "requiredCoverage": "Möjlighet, nödvändighet, sannolikhet och källmarkering; form kontra funktion.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-13",
+          "title": "Generisk och episodisk predikation",
+          "requiredCoverage": "Art, vana, tillstånd och enskild händelse; konstruktionens betydelse.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SEM-14",
+          "title": "Ambiguitet och tolkning",
+          "requiredCoverage": "Lexikal, strukturell och pragmatisk flertydighet; omformulering som diagnostik.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "DIS",
+      "title": "Text, samtal och pragmatik",
+      "wave": 4,
+      "modulePrerequisites": [
+        "SEM",
+        "SUB"
+      ],
+      "lessons": [
+        {
+          "id": "IT-DIS-01",
+          "title": "Textbindning och referenskedjor",
+          "requiredCoverage": "Anafor, deixis, ellips och referentintroduktion i hela texter.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DIS-02",
+          "title": "Sambandsmarkörer",
+          "requiredCoverage": "Alltså, däremot, dessutom och italienska uttryck; relation, position och register.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DIS-03",
+          "title": "Diskurspartiklar",
+          "requiredCoverage": "Beh, cioè, insomma, allora, ecco, dai och flerfunktionalitet i samtal.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DIS-04",
+          "title": "Talhandlingar och indirekthet",
+          "requiredCoverage": "Begäran, erbjudande, råd, vägran och underförstådd avsikt.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DIS-05",
+          "title": "Tilltal och artighet",
+          "requiredCoverage": "Tu/Lei/voi, social relation, institutionell kontext och omförhandling.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DIS-06",
+          "title": "Samtalsstruktur",
+          "requiredCoverage": "Turtagning, respons, reparation, avbrott och återkoppling med transkriptionsnyckel.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DIS-07",
+          "title": "Talad syntax",
+          "requiredCoverage": "Fragment, omtag, anakolut, dislokation och projektion; skillnad mellan konstruktioner.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DIS-08",
+          "title": "Direkt och indirekt anföring",
+          "requiredCoverage": "Pronomen, tids- och rumsdeixis, tempus och modus.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DIS-09",
+          "title": "Fritt indirekt tal",
+          "requiredCoverage": "Perspektiv, litterär berättelse och tempus; gräns mot direkt/indirekt anföring.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DIS-10",
+          "title": "Citat och rapporterad uppgift",
+          "requiredCoverage": "Quotativ, reservation, condizionale och källans ansvar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DIS-11",
+          "title": "Texttyper och informationspackning",
+          "requiredCoverage": "Dialog, berättelse, beskrivning, argumentation och instruktion.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-DIS-12",
+          "title": "Analyserade samtal och texter",
+          "requiredCoverage": "Sammanhängande material med morfologi, syntaktiska strukturer och pragmatisk kommentar.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "WOR",
+      "title": "Ordbildning och lexikal grammatik",
+      "wave": 4,
+      "modulePrerequisites": [
+        "NOM",
+        "ADJ",
+        "VRB"
+      ],
+      "lessons": [
+        {
+          "id": "IT-WOR-01",
+          "title": "Böjning kontra avledning",
+          "requiredCoverage": "Morfem, lexem, produktivitet, blockering och lexikalisering.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-WOR-02",
+          "title": "Nominala suffix",
+          "requiredCoverage": "Agent, handling, egenskap, plats och kollektiv; form och betydelseskillnader.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-WOR-03",
+          "title": "Adjektiviska suffix",
+          "requiredCoverage": "Relation, möjlighet och egenskap; allomorfi och produktivitet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-WOR-04",
+          "title": "Verbavledning",
+          "requiredCoverage": "Prefix, suffix, parasynthesis och valensförändring; belagda klasser.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-WOR-05",
+          "title": "Prefixation",
+          "requiredCoverage": "Negation, repetition, grad och riktning; form, bindning och stavning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-WOR-06",
+          "title": "Alterati och expressiv morfologi",
+          "requiredCoverage": "-ino, -etto, -one, -accio och kombinationer; pragmatik och lexikalisering.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-WOR-07",
+          "title": "Sammansättningar",
+          "requiredCoverage": "N+N, V+N, A+N och andra typer; huvudord och plural.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-WOR-08",
+          "title": "Konversion och substantivering",
+          "requiredCoverage": "Infinitiv, adjektiv och andra ordklasser; produktiv kontra etablerad form.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-WOR-09",
+          "title": "Förkortning och nybildning",
+          "requiredCoverage": "Akronym, klippning, blend och digitala nyord; genus och numerus.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-WOR-10",
+          "title": "Lånord och integration",
+          "requiredCoverage": "Böjning, stavning, genus och italienska avledningar på främmande bas.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-WOR-11",
+          "title": "Morfologisk allomorfi",
+          "requiredCoverage": "Latinska och inhemska stammar, fonologisk växling och morfologisk transparens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-WOR-12",
+          "title": "Lexikala konstruktioner och idiom",
+          "requiredCoverage": "Kollokation, fast fras och produktivt mönster; avgränsning mot fullständig ordbok.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "VAR",
+      "title": "Variation, norm och register",
+      "wave": 4,
+      "modulePrerequisites": [
+        "DIS",
+        "FON"
+      ],
+      "lessons": [
+        {
+          "id": "IT-VAR-01",
+          "title": "Italienskans varietetslandskap",
+          "requiredCoverage": "Standard, neostandard, regional italienska och lokala romanska språk; tydliga begreppsgränser.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAR-02",
+          "title": "Regional fonetik och prosodi",
+          "requiredCoverage": "Centrala isoglosser och variation utan stereotyper; källor och ljudmodell.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAR-03",
+          "title": "Regional morfosyntax",
+          "requiredCoverage": "Tempus, hjälpverb, objekt, artiklar och klitiker; omfattning och lokal evidens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAR-04",
+          "title": "Talad och skriven italienska",
+          "requiredCoverage": "Konstruktioners distribution, planeringsvillkor och mellanformer.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAR-05",
+          "title": "Formell och informell grammatik",
+          "requiredCoverage": "Pronomen, modus, nominalisering och textorganisation; konkreta råd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAR-06",
+          "title": "Italienska i Schweiz",
+          "requiredCoverage": "Institutionellt och regionalt bruk; kontaktspråk och relevanta grammatiska skillnader.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAR-07",
+          "title": "Andra geografiska och sociala bruk",
+          "requiredCoverage": "Diaspora, kontakt, generation och sociolekt; täckningsgränser och evidens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAR-08",
+          "title": "Inkluderande språk och könsreferens",
+          "requiredCoverage": "Yrkesbeteckningar, kongruens och grafiska förslag; norm, debatt och bruk hålls isär.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAR-09",
+          "title": "Digital kommunikation",
+          "requiredCoverage": "Chatt, meddelanden, respons, interpunktion och skriftlikt tal.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAR-10",
+          "title": "Akademisk och administrativ grammatik",
+          "requiredCoverage": "Nominalstil, passiv, opersonlighet, periodbyggnad och begriplighet.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAR-11",
+          "title": "Normförändring och tveksamhetsfall",
+          "requiredCoverage": "Giusto/sbagliato, variant och stigmatism; datera rekommendationer.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-VAR-12",
+          "title": "Variationens evidensregister",
+          "requiredCoverage": "Region, tid, genre, antal belägg, källa och alternativa analyser; undvik ospecificerat talspråk.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "HIS",
+      "title": "Historisk och litterär italienska",
+      "wave": 5,
+      "modulePrerequisites": [
+        "VAR",
+        "WOR"
+      ],
+      "lessons": [
+        {
+          "id": "IT-HIS-01",
+          "title": "Från latin till italienska",
+          "requiredCoverage": "Ljud-, böjnings- och syntaxförändringar som förklarar moderna mönster.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HIS-02",
+          "title": "Italienskans historiska stadier",
+          "requiredCoverage": "Periodisering, texturval och regionala skriftspråk; moderna normer projiceras inte bakåt.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HIS-03",
+          "title": "Historisk nominalmorfologi",
+          "requiredCoverage": "Genus, plural, artiklar, possessiv och pronomen; läsigenkänning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HIS-04",
+          "title": "Historisk verbmorfologi",
+          "requiredCoverage": "Former som ei/egli, avea, veggio och andra belagda paradigmvarianter med datering.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HIS-05",
+          "title": "Historisk klitiksyntax",
+          "requiredCoverage": "Enklis/proklis, placeringsvillkor och äldre kluster; skilda historiska system.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HIS-06",
+          "title": "Historisk satsstruktur",
+          "requiredCoverage": "V2-liknande mönster, inversion, nullsubjekt och bisatser; teori och belägg.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HIS-07",
+          "title": "Litterär morfosyntax",
+          "requiredCoverage": "Apokope, ellips, stilomkastning och poetiskt register; läsarstöd.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HIS-08",
+          "title": "Historisk negation och relativbildning",
+          "requiredCoverage": "Förändring, grammatikalisering och jämförelse med nutid.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HIS-09",
+          "title": "Metrik och prosodiska licenser",
+          "requiredCoverage": "Sinalefe, dialefe, synizes och versrelaterade former; avgränsad läsgrammatik.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-HIS-10",
+          "title": "Kommenterade historiska texter",
+          "requiredCoverage": "Daterad originaltext med modern parafras, svensk översättning och regelhänvisning; klarerat material.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SVE",
+      "title": "Svensk–italiensk kontrast och felanalys",
+      "wave": 4,
+      "modulePrerequisites": [
+        "SYN",
+        "MOD",
+        "PRE"
+      ],
+      "lessons": [
+        {
+          "id": "IT-SVE-01",
+          "title": "Subjektstvång och ordföljd",
+          "requiredCoverage": "Svensk V2 och obligatoriskt subjekt kontra italienska informationsvillkor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SVE-02",
+          "title": "Bestämdhet och nominalfras",
+          "requiredCoverage": "Dubbel bestämdhet, possessiv, kroppsdel och generisk referens.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SVE-03",
+          "title": "Genus och kongruens",
+          "requiredCoverage": "Två olika genussystem, referent och form; ingen svensk neutrumkategori överförs.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SVE-04",
+          "title": "Dåtid och aspekt",
+          "requiredCoverage": "Svenskt preteritum/perfekt kontra italienska val i samma situation.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SVE-05",
+          "title": "Framtid, skulle och modalitet",
+          "requiredCoverage": "Olika italienska realiseringar av svenska framtids- och modaluttryck.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SVE-06",
+          "title": "Att, om och som",
+          "requiredCoverage": "Infinitivmarkör, komplementerare, fråga, villkor och relativ; kontextberoende översättning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SVE-07",
+          "title": "Man, sig och passiv",
+          "requiredCoverage": "Si-systemet, uno, generiskt subjekt och passiv; samma svenska uttryck kan kräva olika analyser.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SVE-08",
+          "title": "Det, där och pronominell ersättning",
+          "requiredCoverage": "Lo, ci, ne, starka pronomen och noll; referensvillkor.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SVE-09",
+          "title": "Prepositioner och valens",
+          "requiredCoverage": "Svenska konstruktioner som leder till italienska rektionsfel; lexikal kontroll.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SVE-10",
+          "title": "Betydelse och falska vänner",
+          "requiredCoverage": "Grammatiskt relevanta ordval och konstruktioner; uppslagsord är inte full översättningsnyckel.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SVE-11",
+          "title": "Svenska transferfel i uttal och skrift",
+          "requiredCoverage": "Kvantitet, betoning, apostrof och diakritik med diagnostik.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-SVE-12",
+          "title": "Feltypologi och åtgärd",
+          "requiredCoverage": "Fel-ID, orsak, motexempel, förklaring och riktad repetition; belagda kontra förutsagda fel.",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "REF",
+      "title": "Referensverktyg och syntes",
+      "wave": 5,
+      "modulePrerequisites": [
+        "HIS",
+        "SVE"
+      ],
+      "lessons": [
+        {
+          "id": "IT-REF-01",
+          "title": "Verbparadigm och böjningsindex",
+          "requiredCoverage": "Lemma, betydelse, modus/tempus, variant, hjälpverb och källstatus; datagenererad vy.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REF-02",
+          "title": "Rektions- och valensindex",
+          "requiredCoverage": "Sök på italienskt lemma, preposition, komplementtyp och svensk funktion.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REF-03",
+          "title": "Klitik- och si-index",
+          "requiredCoverage": "Kluster, ersättningsfunktion, placeringsvillkor, kongruens och tvetydiga fall.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REF-04",
+          "title": "Konstruktionsregister",
+          "requiredCoverage": "Formbaserad och funktionsbaserad åtkomst; varje konstruktion har kanonisk ägare.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REF-05",
+          "title": "Termregister svenska–italienska",
+          "requiredCoverage": "Definition, synonymer, teorianknytning och dubbelriktade hänvisningar.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REF-06",
+          "title": "Tveksamhetsfall A–Ö",
+          "requiredCoverage": "Källstödda alternativ, råd, register, geografisk giltighet och senaste granskning.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REF-07",
+          "title": "Sammanfattande beslutsträd",
+          "requiredCoverage": "Artikel, hjälpverb, particip, tempus, modus och klitik; genereras ur granskade regler.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REF-08",
+          "title": "Fullständigt analyserade moderna texter",
+          "requiredCoverage": "Minst dialog, berättelse, argumentation, instruktion, formell text och nyhet; tydlig rättighetsstatus.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REF-09",
+          "title": "Forskningsfrågor och öppna problem",
+          "requiredCoverage": "Kända kunskapsluckor, oenighet och prioriterad undersökningslista.",
+          "status": "planned"
+        },
+        {
+          "id": "IT-REF-10",
+          "title": "Bibliografi och granskningshistorik",
+          "requiredCoverage": "Verk, upplagor, sidor/paragrafer, åtkomstdatum, korpusversion och rättelselogg.",
+          "status": "planned"
+        }
+      ]
+    }
+  ],
+  "lessonCount": 396
+}

@@ -1,0 +1,62 @@
+{
+  "moduleId": "FON",
+  "claims": [
+    {
+      "claimId": "IT-FON-04-C001",
+      "articleId": "IT-FON-04",
+      "statement": "Konsonantlängd (gemination) är distinktiv och betydelseskiljande i italienska mellan vokaler; skillnaden mellan enkel och lång konsonant kan utgöra minimala par med helt olika semantisk betydelse.",
+      "scope": { "period": "modern", "register": ["standard", "talat", "skrivet"], "region": ["pan-italienska med florentinsk/centralsydlig bas"], "construction": "intervokalisk konsonant" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-GEMINAZIONE", "locator": "Avsnitt 1 (Definizione e natura fonologica)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.32-35", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "1.3 (Consonant length)", "relation": "supports" }
+      ],
+      "examples": ["IT-FON-04-EX001", "IT-FON-04-EX002", "IT-FON-04-EX003", "IT-FON-04-EX004"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-FON-04-C002",
+      "articleId": "IT-FON-04",
+      "statement": "Stavelse- och vokalstrukturen förändras vid gemination: enkel intervokalisk konsonant inleder nästa stavelse vilket ger en öppen betonad föregående stavelse med lång vokal [Vː.C], medan en geminata delas över stavelsegränsen [VC.C], vilket stänger föregående stavelse och gör föregående vokal kort.",
+      "scope": { "period": "modern", "register": ["standard", "fonetik"], "region": ["standardnorm"], "construction": "stavelsestruktur i betonad stavelse" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-CONSONANTI", "locator": "Avsnitt 2 (Geminazione e struttura sillabica)", "relation": "supports" },
+        { "sourceId": "SRC-TRECCANI-GEMINAZIONE", "locator": "Avsnitt 2", "relation": "supports" }
+      ],
+      "examples": ["IT-FON-04-EX005", "IT-FON-04-EX006"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-FON-04-C003",
+      "articleId": "IT-FON-04",
+      "statement": "Fem konsonantljud är i standarditalienskt uttal intrinsiskt långa (geminerade) i intervokaliskt läge även när de stavas med enkel bokstav: /ɲ/ (gn), /ʎ/ (gli), /ʃ/ (sc före e/i), /ts/ (z) och /dz/ (z).",
+      "scope": { "period": "modern", "register": ["standard", "ortoepi"], "region": ["standardnorm"], "construction": "fonemintervokaliskt" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-CONSONANTI", "locator": "Avsnitt 3 (Consonanti ad allungamento intrinseco)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.34", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "1.3.1", "relation": "supports" }
+      ],
+      "examples": ["IT-FON-04-EX007", "IT-FON-04-EX008", "IT-FON-04-EX009"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-FON-04-C004",
+      "articleId": "IT-FON-04",
+      "statement": "Svensktalande överför ofta svensk komplementär längd felaktigt genom att antingen inte hålla ut italienska dubbelkonsonanter tillräckligt länge (vilket riskerar missförstånd mellan minimala par) eller förkorta enkelkonsonanter efter korta vokaler.",
+      "scope": { "period": "modern", "register": ["kontrastiv pedagogik"], "region": ["kontrast italienska-svenska"], "construction": "fonologisk interferens" },
+      "evidence": [
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "1.3.2", "relation": "supports" }
+      ],
+      "examples": ["IT-FON-04-EX010"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}

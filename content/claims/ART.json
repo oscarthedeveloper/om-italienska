@@ -1,0 +1,65 @@
+{
+  "moduleId": "ART",
+  "claims": [
+    {
+      "claimId": "IT-ART-08-C001",
+      "articleId": "IT-ART-08",
+      "statement": "Bestämd artikel utelämnas framför possessiv determinator endast när ett släktskapsord står i singularis, är omodifierat, står i grundform (ej altererat) och föregås av annat possessiv än 'loro' (t.ex. 'mio padre', 'mia sorella').",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "possessiv med släktskapsord i singular" },
+      "evidence": [
+        { "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA", "locator": "Matilde Paoli (2004)", "relation": "supports" },
+        { "sourceId": "SRC-TRECCANI-POSSESSIVI", "locator": "Avsnitt 2 (Nomi di parentela)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "IV.12-14", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "4.2.1", "relation": "supports" }
+      ],
+      "examples": ["IT-ART-08-EX001", "IT-ART-08-EX002"],
+      "exceptions": ["loro", "plural", "modifiering", "alterazione"],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-ART-08-C002",
+      "articleId": "IT-ART-08",
+      "statement": "Bestämd artikel är obligatorisk framför possessiva konstruktioner med släktskapsord så snart substantivet står i pluralis ('i miei fratelli') eller när possessivet är 'loro' ('il loro padre').",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "plural och loro vid släktskap" },
+      "evidence": [
+        { "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA", "locator": "Avsnitt om plural och loro", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "IV.15", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "4.2.2", "relation": "supports" }
+      ],
+      "examples": ["IT-ART-08-EX003", "IT-ART-08-EX004", "IT-ART-08-EX005"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-ART-08-C003",
+      "articleId": "IT-ART-08",
+      "statement": "Bestämd artikel återkommer obligatoriskt om släktskapsordet modifieras av ett adjektiv ('la mia cara madre'), en relativsats, eller har en altererad form såsom diminutiv eller pejorativ ('il mio fratellino', 'la mia sorellina').",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "modifierat eller altererat släktskapsord" },
+      "evidence": [
+        { "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA", "locator": "Avsnitt om modificazioni ed alterazioni", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "IV.16", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "4.2.3", "relation": "supports" }
+      ],
+      "examples": ["IT-ART-08-EX006", "IT-ART-08-EX007", "IT-ART-08-EX008"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-ART-08-C004",
+      "articleId": "IT-ART-08",
+      "statement": "Keldjurs- och affektiva termer för föräldrar ('papà', 'mamma', 'babbo') kräver i standardnorm artikel ('il mio papà', 'la mia mamma'), även om norditalienskt regionalt talspråk tenderar att utelämna den ('mio papà').",
+      "scope": { "period": "modern", "register": ["standard vs regional variation"], "region": ["standard kontra norra Italien"], "construction": "affektiva föräldrabeteckningar" },
+      "evidence": [
+        { "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA", "locator": "Avsnitt om papà, mamma, babbo", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "IV.17", "relation": "supports" }
+      ],
+      "examples": ["IT-ART-08-EX009", "IT-ART-08-EX010"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}

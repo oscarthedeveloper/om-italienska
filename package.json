@@ -1,0 +1,20 @@
+{
+  "name": "om-italienska",
+  "version": "1.0.0",
+  "description": "Om-Italienska — en självständigt författad digital vetenskaplig och pedagogisk referensgrammatik på svenska.",
+  "private": true,
+  "scripts": {
+    "validate": "node scripts/validate-content.js",
+    "test": "node scripts/validate-content.js"
+  },
+  "keywords": [
+    "italienska",
+    "grammatik",
+    "italiano",
+    "grammatica",
+    "lingvistik",
+    "svenska"
+  ],
+  "author": "Om-Italienska Redaktionen",
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,50 @@
+{
+  "moduleId": "NOM",
+  "claims": [
+    {
+      "claimId": "IT-NOM-07-C001",
+      "articleId": "IT-NOM-07",
+      "statement": "Vissa italienska substantiv uppvisar heteroklitisk stamböjning eller irreguljär pluralbildning, såsom 'uomo' -> 'uomini', 'bue' -> 'buoi', 'dio' -> 'gli dèi'.",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "oregelbunden nominalplural" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-PLURALE", "locator": "Avsnitt 3 (Plurali irregolari e suppletivi)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "III.101-105", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "2.3", "relation": "supports" }
+      ],
+      "examples": ["IT-NOM-07-EX001", "IT-NOM-07-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-NOM-07-C002",
+      "articleId": "IT-NOM-07",
+      "statement": "En grupp maskulina substantiv på -o bildar plural på -a med genusbyte till femininum (arv från latinska neutrum-pluraler), och styr feminin plural kongruens på artiklar, adjektiv och particip (t.ex. 'l'uovo fresco' -> 'le uova fresche', 'un paio' -> 'due paia').",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "genusväxlande plural på -a" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-PLURALE", "locator": "Avsnitt 4 (Nomi con plurale in -a)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "III.108-110", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "2.4", "relation": "supports" }
+      ],
+      "examples": ["IT-NOM-07-EX003", "IT-NOM-07-EX004", "IT-NOM-07-EX005"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-NOM-07-C003",
+      "articleId": "IT-NOM-07",
+      "statement": "Flera substantiv har dubbla pluralformer (plurali sovrabbondanti): en feminin plural på -a (som vanligen betecknar en anatomisk, konkret eller kollektiv helhet) och en maskulin plural på -i (som vanligen betecknar en figurativ, metaforisk eller individuell betydelse).",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "substantiv med dubbel plural" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-PLURALE", "locator": "Avsnitt 5 (Plurali doppi con differenziazione semantica)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "III.112-118", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "2.5", "relation": "supports" }
+      ],
+      "examples": ["IT-NOM-07-EX006", "IT-NOM-07-EX007", "IT-NOM-07-EX008", "IT-NOM-07-EX009", "IT-NOM-07-EX010"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}

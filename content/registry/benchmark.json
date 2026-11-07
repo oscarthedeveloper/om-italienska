@@ -1,0 +1,70 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-11-07",
+  "comparisons": {
+    "forebilder": {
+      "omTyska": {
+        "totalGrammarArticles": 195,
+        "depthArticles": 83,
+        "status": "reference-baseline"
+      },
+      "omSpanska": {
+        "totalGrammarArticles": 205,
+        "depthArticles": 85,
+        "status": "reference-baseline"
+      }
+    },
+    "referenceWorks": [
+      {
+        "id": "REF-GGIC",
+        "title": "Grande grammatica italiana di consultazione",
+        "authors": [
+          "Lorenzo Renzi",
+          "Giampaolo Salvi",
+          "Anna Cardinaletti"
+        ],
+        "volumes": 3,
+        "publisher": "il Mulino",
+        "accessStatus": "consultation-available",
+        "role": "Primary syntactic and morphosyntactic baseline"
+      },
+      {
+        "id": "REF-SERIANNI",
+        "title": "Grammatica italiana. Italiano comune e lingua letteraria",
+        "authors": [
+          "Luca Serianni",
+          "Alberto Castelvecchi"
+        ],
+        "publisher": "UTET / Garzanti",
+        "accessStatus": "consultation-available",
+        "role": "Traditional reference, written standard, norm and literary history"
+      },
+      {
+        "id": "REF-MAIDEN",
+        "title": "A Reference Grammar of Modern Italian",
+        "authors": [
+          "Martin Maiden",
+          "Cecilia Robustelli"
+        ],
+        "edition": "2nd ed.",
+        "publisher": "Routledge",
+        "accessStatus": "consultation-available",
+        "role": "Pedagogical reference and contemporary usage"
+      },
+      {
+        "id": "REF-TRECCANI-EI",
+        "title": "Enciclopedia dell’Italiano",
+        "publisher": "Istituto della Enciclopedia Italiana Treccani",
+        "accessStatus": "online-accessible",
+        "role": "Specialist entries for phonology, syntax, regional variation and sociolinguistics"
+      },
+      {
+        "id": "REF-CRUSCA",
+        "title": "Accademia della Crusca - Consulenza linguistica e Italiano digitale",
+        "publisher": "Accademia della Crusca",
+        "accessStatus": "online-accessible",
+        "role": "Normative advisory, doubtful cases, usage controversies"
+      }
+    ]
+  }
+}

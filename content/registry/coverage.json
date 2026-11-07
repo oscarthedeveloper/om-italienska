@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-11-07",
+  "summary": {
+    "totalArticles": 396,
+    "level0_missing": 396,
+    "level1_mentioned": 0,
+    "level2_explained": 0,
+    "level3_nuanced": 0,
+    "level4_verified": 0
+  },
+  "dimensions": [
+    "form",
+    "distribution",
+    "betydelse",
+    "pragmatik",
+    "begransningar",
+    "undantag",
+    "variation",
+    "svensk_kontrast",
+    "belagg",
+    "diagnostik"
+  ],
+  "articles": {}
+}

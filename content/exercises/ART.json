@@ -1,0 +1,63 @@
+{
+  "moduleId": "ART",
+  "exercises": [
+    {
+      "exerciseId": "IT-ART-08-Q001",
+      "articleId": "IT-ART-08",
+      "claimIds": ["IT-ART-08-C001", "IT-ART-08-C002"],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt alternativ för att fylla i luckorna: med eller utan bestämd artikel?",
+      "prompt": "Oggi vado a trovare ______ zio, mentre domani visiterò ______ zii che abitano a Firenze.",
+      "options": [
+        { "text": "mio / i miei", "correct": true, "feedback": "Korrekt! 'Mio zio' står i singular omodifierat (nollartikel), medan 'i miei zii' står i plural och kräver artikel." },
+        { "text": "il mio / i miei", "correct": false, "feedback": "Fel. 'Il mio zio' är felaktigt i singularis eftersom släktskapsord i singular inte tar artikel." },
+        { "text": "mio / miei", "correct": false, "feedback": "Fel. I pluralis är bestämd artikel ('i') obligatorisk: 'i miei zii'." }
+      ],
+      "solution": "mio / i miei",
+      "explanation": "Släktskapsord i singular utan modifiering tar ingen artikel ('mio zio'), men i pluralis återkommer artikeln obligatoriskt ('i miei zii')."
+    },
+    {
+      "exerciseId": "IT-ART-08-Q002",
+      "articleId": "IT-ART-08",
+      "claimIds": ["IT-ART-08-C002"],
+      "type": "fill-in-blank",
+      "instruction": "Fyll i rätt form med possessivet 'loro'.",
+      "prompt": "Ieri ho conosciuto ______ madre. (deras mor)",
+      "options": [
+        { "text": "la loro", "correct": true, "feedback": "Korrekt! Possessivet 'loro' kräver alltid bestämd artikel, även framför släktskapsord i singular: 'la loro madre'." },
+        { "text": "loro", "correct": false, "feedback": "Fel. 'Loro madre' utan artikel är felaktigt; 'loro' kan aldrig stå utan artikel i modern italienska." }
+      ],
+      "solution": "la loro",
+      "explanation": "'Loro' är ett undantag från regeln om nollartikel vid släktskap. Det kräver alltid artikel: 'il loro padre', 'la loro madre'."
+    },
+    {
+      "exerciseId": "IT-ART-08-Q003",
+      "articleId": "IT-ART-08",
+      "claimIds": ["IT-ART-08-C003"],
+      "type": "multiple-choice",
+      "instruction": "Vad händer med artikeln när ordet 'sorella' förses med ett diminutivsuffix (-ina)?",
+      "prompt": "Hur översätts 'min lillasyster' korrekt?",
+      "options": [
+        { "text": "la mia sorellina", "correct": true, "feedback": "Korrekt! Diminutiver och andra altererade former kräver obligatoriskt att artikeln återkommer." },
+        { "text": "mia sorellina", "correct": false, "feedback": "Fel. Utan artikel ('mia sorellina') är formen inkorrekt; nollartikel gäller endast grundformer utan suffix." }
+      ],
+      "solution": "la mia sorellina",
+      "explanation": "När ett släktskapsord altereras med suffix (som diminutiv -ino/-ina eller pejorativ -astro/-astra) upphör nollartikelregeln och bestämd artikel måste sättas ut."
+    },
+    {
+      "exerciseId": "IT-ART-08-Q004",
+      "articleId": "IT-ART-08",
+      "claimIds": ["IT-ART-08-C003"],
+      "type": "error-analysis",
+      "instruction": "Identifiera felet i följande mening.",
+      "prompt": "Meningen lyder: 'Mio caro fratello mi ha aiutato molto.' Vad saknas?",
+      "options": [
+        { "text": "Bestämd artikel 'Il' saknas: eftersom 'fratello' modifieras av adjektivet 'caro' måste artikeln sättas ut ('Il mio caro fratello').", "correct": true, "feedback": "Korrekt! Adjektivmodifiering upphäver undantaget för släktskapsord." },
+        { "text": "'caro' måste alltid placeras efter substantivet.", "correct": false, "feedback": "Fel. 'Caro' kan stå framför substantivet." },
+        { "text": "Verbformen 'ha aiutato' är felaktig.", "correct": false, "feedback": "Fel. Verbet är helt korrekt bildat med avere." }
+      ],
+      "solution": "Bestämd artikel 'Il' saknas ('Il mio caro fratello').",
+      "explanation": "Så snart ett släktskapsord modifieras av ett adjektiv (före eller efter) är bestämd artikel obligatorisk: 'il mio caro fratello', 'il mio fratello maggiore'."
+    }
+  ]
+}

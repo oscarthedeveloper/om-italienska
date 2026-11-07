@@ -1,0 +1,64 @@
+{
+  "moduleId": "NOM",
+  "exercises": [
+    {
+      "exerciseId": "IT-NOM-07-Q001",
+      "articleId": "IT-NOM-07",
+      "claimIds": ["IT-NOM-07-C002"],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt adjektivform med hänsyn till substantivets genus och numerus.",
+      "prompt": "Ho cucinato delle uova sode e le ho trovate molto ______.",
+      "options": [
+        { "text": "buone", "correct": true, "feedback": "Korrekt! 'Uova' är feminin plural och kräver därmed det feminina pluraladjektivet 'buone'." },
+        { "text": "buoni", "correct": false, "feedback": "Fel. 'Uovo' är maskulint i singular, men byter genus till femininum i plural ('le uova'). Maskulint 'buoni' är därför kongruensfel." },
+        { "text": "buona", "correct": false, "feedback": "Fel. 'Buona' är singular, men här är substantivet i plural." }
+      ],
+      "solution": "buone",
+      "explanation": "Substantivet 'uovo' byter genus i plural: 'l'uovo' (mask. sing.) -> 'le uova' (fem. pl.). Alla bestämningar måste kongruera i femininum plural: 'le uova buone'."
+    },
+    {
+      "exerciseId": "IT-NOM-07-Q002",
+      "articleId": "IT-NOM-07",
+      "claimIds": ["IT-NOM-07-C003"],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt pluralform utifrån sammanhanget och betydelsen.",
+      "prompt": "Il medico mi ha visitato e ha detto che non ho fratture a ______.",
+      "options": [
+        { "text": "le braccia", "correct": true, "feedback": "Korrekt! Människans anatomiska armar betecknas med den feminina pluralformen 'le braccia'." },
+        { "text": "i bracci", "correct": false, "feedback": "Fel. 'I bracci' används för icke-anatomiska förgreningar (flodarmar, kranarmar, korsarmar)." },
+        { "text": "i braccia", "correct": false, "feedback": "Fel. 'Braccia' slutar på -a och tar alltid den feminina artikeln 'le'." }
+      ],
+      "solution": "le braccia",
+      "explanation": "Ord med dubbel plural förbehåller vanligen formen på -a (femininum) för kroppsdelar: 'le braccia', 'le membra', 'le ossa'."
+    },
+    {
+      "exerciseId": "IT-NOM-07-Q003",
+      "articleId": "IT-NOM-07",
+      "claimIds": ["IT-NOM-07-C003"],
+      "type": "multiple-choice",
+      "instruction": "Vilken pluralform passar bäst för att beskriva Luccas historiska stadsmurar?",
+      "prompt": "Abbiamo fatto una passeggiata sopra ______ di Lucca.",
+      "options": [
+        { "text": "le mura", "correct": true, "feedback": "Korrekt! Stadsmurar och fästningsmurar betecknas kollektivt med 'le mura'." },
+        { "text": "i muri", "correct": false, "feedback": "Fel. 'I muri' betecknar vanliga väggar i ett rum eller enskilda murar." }
+      ],
+      "solution": "le mura",
+      "explanation": "'Le mura' (fem. pl.) avser historiska stadsmurar eller hemmets väggar som en omslutande enhet ('le mura domestiche')."
+    },
+    {
+      "exerciseId": "IT-NOM-07-Q004",
+      "articleId": "IT-NOM-07",
+      "claimIds": ["IT-NOM-07-C001"],
+      "type": "fill-in-blank",
+      "instruction": "Böj substantivet och artikeln till plural.",
+      "prompt": "Böj 'l'uomo' till plural: ______",
+      "options": [
+        { "text": "gli uomini", "correct": true, "feedback": "Korrekt! 'L'uomo' blir oregelbundet 'gli uomini'." },
+        { "text": "gli uomi", "correct": false, "feedback": "Felaktig form. Formen kräver stamutvidgningen med -in-: 'uomini'." },
+        { "text": "i uomi", "correct": false, "feedback": "Fel artikel och fel pluralform. Ord som börjar på vokal tar artikeln 'gli' i plural." }
+      ],
+      "solution": "gli uomini",
+      "explanation": "'Uomo' är ett suppletivt/heteroklitiskt substantiv som i plural heter 'uomini' och tar artikeln 'gli' framför vokal."
+    }
+  ]
+}
