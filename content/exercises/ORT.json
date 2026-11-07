@@ -271,6 +271,198 @@
       ],
       "solution": "Det beror på etymologi: scuola och cuore tillhör en sluten grupp historiska rotord som behållit latinets cu framför vokal, medan qu är den allmänna regeln framför vokal.",
       "explanation": "Skillnaden mellan qu och cu framför vokal är historisk/etymologisk och måste läras in som en lexikal lista."
+    },
+    {
+      "exerciseId": "IT-ORT-07-Q001",
+      "articleId": "IT-ORT-07",
+      "claimIds": [
+        "IT-ORT-07-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå skillnaden mellan elision och apokope vid obestämd artikel.",
+      "prompt": "Varför stavas 'un amico' utan apostrof medan 'un'amica' måste stavas med apostrof?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Eftersom 'un' i 'un amico' är en apokope av maskulina 'uno' (som fungerar även före konsonant: un libro), medan 'un'' i 'un'amica' är en elision av feminina 'una' (som tappar a enbart före vokal).",
+          "correct": true,
+          "feedback": "Exakt! Maskulina un är en självständig form som inte kräver vokal efter sig; feminina una kräver apostrof vid elision."
+        },
+        {
+          "id": "opt-2",
+          "text": "Eftersom maskulina ord aldrig får ha apostrof i italienskan.",
+          "correct": false,
+          "feedback": "Fel. Maskulina ord har apostrof vid bestämd artikel: l'amico."
+        },
+        {
+          "id": "opt-3",
+          "text": "Eftersom un'amica är ett sammansatt substantiv.",
+          "correct": false,
+          "feedback": "Nej, artikel och substantiv är två separata ord."
+        }
+      ],
+      "solution": "Eftersom 'un' i 'un amico' är en apokope av maskulina 'uno' (som fungerar även före konsonant: un libro), medan 'un'' i 'un'amica' är en elision av feminina 'una' (som tappar a enbart före vokal).",
+      "explanation": "Apokope kräver ingen vokal för att existera (un libro / un amico), medan elision är vokalbetingat och markeras med apostrof (un'amica)."
+    },
+    {
+      "exerciseId": "IT-ORT-08-Q001",
+      "articleId": "IT-ORT-08",
+      "claimIds": [
+        "IT-ORT-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera otillåten accent på enstaviga ord.",
+      "prompt": "Vilken av följande italienska meningar innehåller ett felaktigt accentuerat enstavigt ord?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Lui fà sempre quello che vuole.",
+          "correct": true,
+          "feedback": "Helt rätt! Verbet fa (från fare) har ingen homofon och får ALDRIG skrivas med accent (*fà är fel)."
+        },
+        {
+          "id": "opt-2",
+          "text": "Lui ha detto di sì.",
+          "correct": false,
+          "feedback": "Korrekt mening: sì (ja) ska ha accent för att skiljas från si (sig)."
+        },
+        {
+          "id": "opt-3",
+          "text": "Lui dà un libro a Maria.",
+          "correct": false,
+          "feedback": "Korrekt mening: dà (ger) ska ha accent för att skiljas från da (från)."
+        }
+      ],
+      "solution": "Lui fà sempre quello che vuole.",
+      "explanation": "Orden fa, va, sa, sto, re, tre, blu skrivs utan accent eftersom det inte finns några homofoner att förväxla dem med."
+    },
+    {
+      "exerciseId": "IT-ORT-09-Q001",
+      "articleId": "IT-ORT-09",
+      "claimIds": [
+        "IT-ORT-09-C001"
+      ],
+      "type": "error-analysis",
+      "instruction": "Identifiera interpunktionsfelet i en italiensk mening.",
+      "prompt": "Vad är det grammatiska felet i meningen: 'Il nuovo studente arrivato dalla Svezia, parla un ottimo italiano.'?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Kommat är felaktigt placerat mellan satsens subjekt och finit verb.",
+          "correct": true,
+          "feedback": "Korrekt! I italiensk norm är det strängt förbjudet att sätta ett ensamt komma mellan subjektet och dess predikat."
+        },
+        {
+          "id": "opt-2",
+          "text": "Svezia borde skrivas med liten bokstav.",
+          "correct": false,
+          "feedback": "Nej, landnamnet Svezia ska ha stor bokstav."
+        },
+        {
+          "id": "opt-3",
+          "text": "Parla borde stå i konjunktiv.",
+          "correct": false,
+          "feedback": "Nej, indikativ presens är fullständigt korrekt här."
+        }
+      ],
+      "solution": "Kommat är felaktigt placerat mellan satsens subjekt och finit verb.",
+      "explanation": "Ett ensamt komma får aldrig bryta förbindelsen mellan subjektet och verbet i italiensk interpunktion."
+    },
+    {
+      "exerciseId": "IT-ORT-10-Q001",
+      "articleId": "IT-ORT-10",
+      "claimIds": [
+        "IT-ORT-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Korrekt placering av kolon (due punti).",
+      "prompt": "I vilket av följande fall är användningen av kolon felaktig enligt italienska skrivregler?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Alla festa ho incontrato: Marco, Luca e Giulia.",
+          "correct": true,
+          "feedback": "Utmärkt! Kolon får inte skjutas in direkt mellan verbet (ho incontrato) och dess direkta objekt."
+        },
+        {
+          "id": "opt-2",
+          "text": "Alla festa ho incontrato tre persone: Marco, Luca e Giulia.",
+          "correct": false,
+          "feedback": "Detta är korrekt: kolon följer efter ett överordnat introducerande led (tre persone)."
+        },
+        {
+          "id": "opt-3",
+          "text": "Marco mi disse: «Arrivo subito».",
+          "correct": false,
+          "feedback": "Detta är korrekt: kolon introducerar direkt anföring."
+        }
+      ],
+      "solution": "Alla festa ho incontrato: Marco, Luca e Giulia.",
+      "explanation": "Kolon får inte bryta den direkta valensbindningen mellan ett transitivt verb och dess objekt; det krävs ett introducerande samlingsord."
+    },
+    {
+      "exerciseId": "IT-ORT-11-Q001",
+      "articleId": "IT-ORT-11",
+      "claimIds": [
+        "IT-ORT-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa italienska avstavningsregler vid radslut.",
+      "prompt": "Hur ska det italienska ordet 'finestrella' avstavas korrekt enligt officiell skolnorm vid radslut?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "fi-ne-strel-la",
+          "correct": true,
+          "feedback": "Perfekt! s impura förs till följande stavelse (stre), och dubbelkonsonanten ll delas (strel-la)."
+        },
+        {
+          "id": "opt-2",
+          "text": "fin-es-trel-la",
+          "correct": false,
+          "feedback": "Fel. Skolregeln förbjuder att dela på fi-ne och kräver att s hålls med t."
+        },
+        {
+          "id": "opt-3",
+          "text": "fi-nes-trel-la",
+          "correct": false,
+          "feedback": "Fel. s impura får inte lämnas i föregående stavelse vid avstavning."
+        }
+      ],
+      "solution": "fi-ne-strel-la",
+      "explanation": "Italiensk avstavningsnorm kräver att s före konsonant alltid flyttas till nästa rad, och att dubbelkonsonanter delas."
+    },
+    {
+      "exerciseId": "IT-ORT-12-Q001",
+      "articleId": "IT-ORT-12",
+      "claimIds": [
+        "IT-ORT-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera den enda korrekta stavningen bland vanliga felstavningar.",
+      "prompt": "Vilken av följande meningar har 100 % korrekt stavning enligt Accademia della Crusca?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Qual è il motivo per cui non prendi un po' di riposo?",
+          "correct": true,
+          "feedback": "Helt rätt! 'qual è' stavas UTAN apostrof och 'un po'' stavas MED apostrof."
+        },
+        {
+          "id": "opt-2",
+          "text": "Qual'è il motivo per cui non prendi un po' di riposo?",
+          "correct": false,
+          "feedback": "Felstavat: qual'è med apostrof är ett allvarligt fel."
+        },
+        {
+          "id": "opt-3",
+          "text": "Qual è il motivo per cui non prendi un pò di riposo?",
+          "correct": false,
+          "feedback": "Felstavat: un pò med accent är fel; det ska vara apostrof (un po')."
+        }
+      ],
+      "solution": "Qual è il motivo per cui non prendi un po' di riposo?",
+      "explanation": "Accademia della Crusca föreskriver strikt 'qual è' (apokope utan apostrof) och 'un po'' (apokope med apostrof)."
     }
   ]
 }

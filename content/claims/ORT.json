@@ -392,6 +392,271 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-07"
       }
+    },
+    {
+      "claimId": "IT-ORT-07-C001",
+      "articleId": "IT-ORT-07",
+      "statement": "Elision är det obligatoriska eller fakultativa bortfallet av en obetonad slutvokal framför ett vokalinitialt ord och markeras alltid med apostrof; elision skiljer sig från apokope (troncamento) som kan ske före konsonant och normalt inte tar apostrof (un amico utan apostrof vs un'amica med apostrof; qual è utan apostrof).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortografi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "elision och apostrof"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-ELISIONE",
+          "locator": "Definizione e condizioni",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CRUSCA-TRONCAMENTO-QUAL-E",
+          "locator": "Differenza tra elisione e troncamento",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§115-120)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ORT-07-EX001",
+        "IT-ORT-07-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ORT-08-C001",
+      "articleId": "IT-ORT-08",
+      "statement": "Italiensk ortografi skiljer mellan akut accent (´) för slutna vokaler (/e/) och grav accent (`) för öppna vokaler (/ɛ, ɔ/) samt på a, i, u; grafisk accent är obligatorisk på flerstaviga oxitoner (città, perché, caffè), på sammansatta monosyllaber (ventitré), samt på nio specifika enstaviga homografer (dà, dì, è, là, lì, né, sé, sì, tè); enstaviga ord utan homograffara skrivs utan accent.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortografi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "skriftliga accenter"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-CRUSCA-ACCENTO",
+          "locator": "Regole dell'accento grafico",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§53-68)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ORTOGRAFIA",
+          "locator": "Accento grafico",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ORT-08-EX001",
+        "IT-ORT-08-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ORT-09-C001",
+      "articleId": "IT-ORT-09",
+      "statement": "Italiensk interpunktion styrs av syntaktisk struktur: komma avgränsar samordnade led, inskjutna bisatser, vokativ och dislokationer, men är strikt förbjudet mellan subjekt och predikat samt mellan finit verb och direkt objekt; semikolon markerar en syntaktisk paus mellan satser med starkt semantiskt samband.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "interpunktion"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "komma och semikolon"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-PUNTEGGIATURA",
+          "locator": "La virgola e il punto e virgola",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. II (§1-25)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 1 (Punteggiatura e sintassi)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ORT-09-EX001",
+        "IT-ORT-09-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ORT-10-C001",
+      "articleId": "IT-ORT-10",
+      "statement": "Kolon (due punti) introducerar förklaringar, konsekvenser, listor eller direkt anföring, men får inte skilja ett verb från dess nödvändiga komplement; italiensk dialog och citat använder traditionellt vinkelcitattecken (« ») eller tankstreck (lineetta) vid replikskiften.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "interpunktion"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "kolon, tankstreck och citattecken"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-PUNTEGGIATURA",
+          "locator": "Due punti, virgolette e trattini",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. II (§26-45)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-DARCHILLE-2010",
+          "locator": "Kapitel 5 (I segni interpuntivi)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ORT-10-EX001",
+        "IT-ORT-10-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ORT-11-C001",
+      "articleId": "IT-ORT-11",
+      "statement": "Ortografisk avstavning vid radslut (divisione in sillabe) följer officiella regler: dubbelkonsonanter och cq delas alltid (gat-to, ac-qua); s impura förs alltid till följande stavelse (pa-sta, fi-ne-stra); digrafer och trigrafer får aldrig delas (fi-glio, ba-gno); diftonger hålls odelade medan hiatus tillåter avstavning.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "avstavning"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "avstavningsregler"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-SILLABA",
+          "locator": "Divisione sillabica ortografica",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§46-52)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "Kap. 1.7 (Word division)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ORT-11-EX001",
+        "IT-ORT-11-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ORT-12-C001",
+      "articleId": "IT-ORT-12",
+      "statement": "Analys av högfrekventa stavfel visar systematiska felkällor bland talare och inlärare: sammanblandning av elision och apokope (qual'è mot qual è, un pò mot un po'); obefogade accenter på enstaviga ord (dò, fà, stò för do, fa, sto); samt felaktig sammanskrivning eller särskrivning (avvolte för a volte, c'è ne för ce n'è); Crusca och Treccani utgör normativ referens.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "felanalys",
+          "språkvård"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "vanliga stavfel och norm"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-CRUSCA-TRONCAMENTO-QUAL-E",
+          "locator": "Qual è senza apostrofo",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-DARCHILLE-2010",
+          "locator": "Kapitel 5 (Errori comuni nell'ortografia)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ORTOGRAFIA",
+          "locator": "Errori e incertezze grafiche",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ORT-12-EX001",
+        "IT-ORT-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

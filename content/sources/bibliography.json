@@ -630,6 +630,37 @@
       "relevantTo": [
         "IT-ORT-05"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-PUNTEGGIATURA",
+      "type": "encyclopedia-entry",
+      "title": "Punteggiatura",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Bice Mortara Garavelli",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/punteggiatura_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-ORT-09",
+        "IT-ORT-10"
+      ]
+    },
+    {
+      "sourceId": "SRC-CRUSCA-ACCENTO",
+      "type": "consulenza-linguistica",
+      "title": "Sull'uso dell'accento grafico in italiano",
+      "author": "Raffaella Setti",
+      "organization": "Accademia della Crusca",
+      "year": 2011,
+      "url": "https://accademiadellacrusca.it/it/consulenza/accento-grafico/",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-ORT-08",
+        "IT-ORT-12"
+      ]
     }
   ]
 }

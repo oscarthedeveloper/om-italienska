@@ -380,6 +380,234 @@
         "reviewer": "internal-model",
         "date": "2026-11-07"
       }
+    },
+    {
+      "exampleId": "IT-ORT-07-EX001",
+      "articleId": "IT-ORT-07",
+      "claimIds": [
+        "IT-ORT-07-C001"
+      ],
+      "italian": "un amico (maskulinum, ingen apostrof) vs un'amica (femininum, obligatorisk apostrof)",
+      "swedish": "en vän (mask.) vs en väninna (fem.) - un är en apokope av uno och tar ingen apostrof; un' är en elision av una och kräver apostrof",
+      "analysis": "Klassisk ortografisk distinktion mellan apokope (maskulinum) och elision (femininum).",
+      "context": "Elision vs apokope vid obestämd artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CRUSCA-TRONCAMENTO-QUAL-E",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-07-EX002",
+      "articleId": "IT-ORT-07",
+      "claimIds": [
+        "IT-ORT-07-C001"
+      ],
+      "italian": "d'accordo, tutt'al più, senz'altro, l'ho visto, c'è",
+      "swedish": "överens, på sin höjd, utan tvekan, jag har sett honom/det, det finns (fasta uttryck och klitiker med obligatorisk elision)",
+      "analysis": "Obligatorisk elision i lexikaliserade fraser och pronominalklitiker framför vokal.",
+      "context": "Fasta uttryck med apostrof.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-ELISIONE",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-08-EX001",
+      "articleId": "IT-ORT-08",
+      "claimIds": [
+        "IT-ORT-08-C001"
+      ],
+      "italian": "perché (sluten e -> akut accent) vs caffè (öppen e -> grav accent); città, virtù, così",
+      "swedish": "varför (akut ´) vs kaffe (grav `); stad, dygd, så (grav accent på a, u, i)",
+      "analysis": "Skriftlig åtskillnad mellan akut och grav accent på slutna respektive öppna vokaler.",
+      "context": "Akut vs grav skriftaccent.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CRUSCA-ACCENTO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-08-EX002",
+      "articleId": "IT-ORT-08",
+      "claimIds": [
+        "IT-ORT-08-C001"
+      ],
+      "italian": "è/e, dà/da, sì/si, lì/li, là/la, né/ne, sé/se, tè/te, dì/di vs fa, va, sa, sto, tre, blu",
+      "swedish": "de nio distinktivt accentuerade monosyllaberna mot enstaviga ord utan accent",
+      "analysis": "Det slutna systemet av nio enstaviga ord med obligatorisk särskiljande accent i italienskan.",
+      "context": "Monosyllaber med och utan accent.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-09-EX001",
+      "articleId": "IT-ORT-09",
+      "claimIds": [
+        "IT-ORT-09-C001"
+      ],
+      "italian": "*Il professore di linguistica italiana, ha spiegato la lezione -> Il professore di linguistica italiana ha spiegato la lezione",
+      "swedish": "Professorn i italiensk lingvistik förklarade lektionen (det är strängt förbjudet att sätta komma mellan subjekt och finit verb)",
+      "analysis": "Syntaktiskt grundförbud i italiensk interpunktion: ingen kommapaus får klyva kärnans subjekt-predikat-relation.",
+      "context": "Förbud mot komma mellan subjekt och verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-PUNTEGGIATURA",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-09-EX002",
+      "articleId": "IT-ORT-09",
+      "claimIds": [
+        "IT-ORT-09-C001"
+      ],
+      "italian": "A Mario, non ho detto nulla; Marco, vieni qui!",
+      "swedish": "Till Mario sa jag ingenting; Marco, kom hit! (obligatoriskt komma vid vänsterdislokerat tema och vid tilltal/vokativ)",
+      "analysis": "Korrekt användning av komma för att markera informationsstrukturell topikalisering och vokativ.",
+      "context": "Komma vid dislokation och vokativ.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-10-EX001",
+      "articleId": "IT-ORT-10",
+      "claimIds": [
+        "IT-ORT-10-C001"
+      ],
+      "italian": "Ho comprato tre cose: pane, vino e formaggio vs *Ho comprato: pane, vino e formaggio",
+      "swedish": "Jag köpte tre saker: bröd, vin och ost (kolon får inte skjutas in direkt mellan finit verb och dess direkta objekt)",
+      "analysis": "Syntaktisk regel för kolon: måste föregås av en fullständig sats eller ett överordnat introducerande led.",
+      "context": "Korrekt placering av kolon.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-PUNTEGGIATURA",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-10-EX002",
+      "articleId": "IT-ORT-10",
+      "claimIds": [
+        "IT-ORT-10-C001"
+      ],
+      "italian": "«Vieni subito», disse Marco oppure — Vieni subito —, disse Marco",
+      "swedish": "Kom genast, sa Marco (användning av italienska vinkelcitattecken caporali eller tankstreck i litterär dialog)",
+      "analysis": "Italienska typografiska konventioner för replikanföring och direkt tal.",
+      "context": "Citattecken och dialogstreck.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-DARCHILLE-2010",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-11-EX001",
+      "articleId": "IT-ORT-11",
+      "claimIds": [
+        "IT-ORT-11-C001"
+      ],
+      "italian": "pa-sta, te-sto, fi-ne-stra vs ac-qua, nac-que, gat-to",
+      "swedish": "pasta, text, fönster (s impura förs alltid till följande stavelse) vs vatten, föddes, katt (cq och dubbelkonsonant delas)",
+      "analysis": "Ortografiska avstavningsregler vid radslut enligt italiensk norm.",
+      "context": "Avstavning vid s impura och geminater.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-SILLABA",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-11-EX002",
+      "articleId": "IT-ORT-11",
+      "claimIds": [
+        "IT-ORT-11-C001"
+      ],
+      "italian": "mon-ta-gna, fi-glio, sci-vo-la-re vs po-e-ta, ma-e-stro",
+      "swedish": "berg, son, glida (digrafer/trigrafer får aldrig delas) vs poet, lärare (hiatus tillåter avstavning)",
+      "analysis": "Odelbarhet hos digrafer mot tillåten delning vid hiatus i italiensk avstavning.",
+      "context": "Avstavning av digrafer och hiatus.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-12-EX001",
+      "articleId": "IT-ORT-12",
+      "claimIds": [
+        "IT-ORT-12-C001"
+      ],
+      "italian": "qual è (senza apostrofo!) vs un po' (con apostrofo!); *qual'è e *un pò sono errori gravi",
+      "swedish": "vilken är (utan apostrof) vs lite (med apostrof) - två av italienskans allra vanligaste stavfel",
+      "analysis": "Ortoepisk norm för qual è och un po' fastställd av Accademia della Crusca.",
+      "context": "De klassiska stavfelen qual è och un po'.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CRUSCA-TRONCAMENTO-QUAL-E",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-12-EX002",
+      "articleId": "IT-ORT-12",
+      "claimIds": [
+        "IT-ORT-12-C001"
+      ],
+      "italian": "a posto (due parole) vs apposto (participio di apporre); d'altronde vs tutt'al più",
+      "swedish": "i ordning (två ord) vs fäst/placerad (particip av apporre); dessutom vs på sin höjd",
+      "analysis": "Särskrivning kontra sammanskrivning av vanliga fasta italienska uttryck.",
+      "context": "Särskrivningsfällor.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-DARCHILLE-2010",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

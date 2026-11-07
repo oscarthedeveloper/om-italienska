@@ -1,0 +1,166 @@
+---
+id: "IT-ORT-08"
+title: "Accenttecken i skrift"
+slug: "accenttecken-i-skrift"
+module: "ORT"
+wave: 1
+prerequisites: ["IT-ORT-01", "IT-FON-02", "IT-FON-09"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-ORT-08-C001"]
+sources: ["SRC-CRUSCA-ACCENTO", "SRC-SERIANNI-1989", "SRC-TRECCANI-ORTOGRAFIA"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-07"
+---
+
+# Accenttecken i skrift (L'accento grafico acuto e grave)
+
+## 1. Situation: Akut mot grav – och bokstäverna som luras
+
+När vi skriver på italienska stöter vi på två olika typer av skrivna accenttecken:
+- Den **akuta accenten (`´`)**: lutar uppåt åt höger, som i *perché*, *affinché*, *ventitré*.
+- Den **grava accenten (`` ` ``)**: lutar nedåt åt höger, som i *caffè*, *è*, *città*, *però*, *virtù*.
+
+I svenskan använder vi i stort sett endast akut accent (som i *idé*, *armé*), och många svenskar lutar därför av gammal vana alla accenter åt samma håll när de skriver italienska.
+
+Men i italiensk ortografi är lutningen inte en formsak: den signalerar **vokalens öppningsgrad** och skiljer mellan sluten och öppen klang. Än viktigare är reglerna för **vilka ord som överhuvudtaget får ha accent**:
+- Varför måste ordet *dà* (han ger) ha accent, medan *fa* (han gör) absolut **inte får ha accent** (*fà* är ett grovt stavfel!)?
+- Varför stavas *tre* utan accent, medan *ventitré* måste ha accent?
+
+Frågan artikeln besvarar är: *När är grafisk accent obligatorisk i italienskan, hur skiljer man mellan akut och grav accent, vilka är de nio enstaviga orden som kräver accent, och varför är accenter på fa, va, sa och sto strängt förbjudna?*
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel (Det italienska skriftaccentsystemet):**  
+> 1. **Akut accent (`´`) kontra Grav accent (`` ` ``):**  
+>    - **Akut accent (`é`, `ó`):** Anger **sluten vokal** (/e/, /o/). Används obligatoriskt i ord som slutar på slutet *e*: *perché, poiché, affinché, benché, ventitré*.  
+>    - **Grav accent (`è`, `ò`, `à`, `ì`, `ù`):** Anger **öppen vokal** (/ɛ/, /ɔ/) samt används konsekvent på vokalerna *a, i, u* där ingen öppningskontrast finns: *caffè, tè, cioè, però, città, così, virtù*.  
+> 2. **Obligatorisk grafisk accent:**  
+>    Accenten **måste** skrivas ut i tre fall:  
+>    - På alla **flerstaviga ord med betoning på sista stavelsen (*parole tronche*)**: *città, università, partirà, finì*.  
+>    - På **flerstaviga sammansättningar** vars sista led är ett enstavigt ord: *ventitré* (av *tre*), *nontiscordardimé* (av *me*), *vicere* (av *re*).  
+>    - På exakt **nio enstaviga homografer (*i nove monosillabi*)** för att förhindra sammanblandning med obetonade ord:  
+>      $$\text{dà, dì, è, là, lì, né, sé, sì, tè}$$  
+> 3. **Strikt förbud mot accent på enstaviga ord utan homografer:**  
+>    Enstaviga ord som saknar homofoner skrivs **alltid utan accent**:  
+>    $$\text{fa, va, sa, sto, sta, do, re, tre, blu, su, fu}$$  
+>    Att skriva *\*fà*, *\*và*, *\*stò*, *\*dò* eller *\*tré* är allvarliga ortografiska fel i modern standarditalienska!
+
+---
+
+## 3. Analyserat grundexempel
+
+Vi granskar kontrasterna mellan akut och grav accent samt homografparet:
+
+<div className="example-box" lang="it">
+  <p className="it-text"><strong>1. Akut vs Grav accent: perché [perˈke] (sluten e -> akut) vs caffè [kafˈfɛ] (öppen e -> grav)<br/>2. De nio monosyllaberna vs förbudet: è/e, dà/da, sì/si, lì/li, là/la, né/ne, sé/se, tè/te, dì/di vs fa, va, sa, sto, tre, blu</strong></p>
+  <p className="sv-text"><em>1. perché har slutet e och kräver akut accent; caffè har öppet e och kräver grav accent. På a, i, u används alltid grav accent (città, così, virtù).<br/>2. De nio monosyllaberna bär accent för att skiljas från sina obetonade dubbelgångare; fa och va har inga dubbelgångare och får aldrig accent.</em></p>
+</div>
+
+---
+
+## 4. Akut kontra grav accent på bokstaven E
+
+Bokstaven *e* är det enda grafem där valet mellan akut och grav accent signalerar en fonologisk skillnad i standarditalienska:
+
+```mermaid
+flowchart TD
+    E["Slutbetonat -e (Parole tronche in -e)"]
+    E --> AKUT["Akut accent: -é<br/>(Slutet ljud /e/)"]
+    E --> GRAV["Grav accent: -è<br/>(Öppet ljud /ɛ/)"]
+    AKUT --> A1["Alla sammansättningar med 'ché':<br/>perché, poiché, giacché, affinché, benché"]
+    AKUT --> A2["Sammansättningar med 'tre':<br/>ventitré, trentatré, quarantatré"]
+    AKUT --> A3["Förflutna verbformer i pass. remoto:<br/>ripeté, poté, temé, credé"]
+    GRAV --> G1["Främmande lånord och substantiv:<br/>caffè, tè, canapè, narghilè"]
+    GRAV --> G2["Kopulan essere presens 3:e pers.:<br/>è (han/hon/den/det är)"]
+    GRAV --> G3["Trunkerade former och namn:<br/>cioè, noè, mosè"]
+```
+
+---
+
+## 5. De nio enstaviga orden med obligatorisk accent
+
+För att skilja ord med helt olika grammatiska funktioner kräver italiensk ortografi att följande nio enstaviga ord **alltid förses med grav accent** (med undantag för *sé* och *né* som vanligen skrivs med akut):
+
+| Accentuerat ord (med accent) | Betydelse & Ordklass | Oaccentuerat ord (utan accent) | Betydelse & Ordklass |
+| :--- | :--- | :--- | :--- |
+| **è** | är (verb, presens av *essere*) | **e** | och (konjunktion) |
+| **dà** | ger (verb, presens av *dare*) | **da** | från / hos (preposition) |
+| **dì** | dag (substantiv: *il dì*) | **di** | av / från (preposition) |
+| **sì** | ja (bekräftande adverb) | **si** | sig (reflexivt klitiskt pronomen) |
+| **lì** | där (adverb för nära plats) | **li** | dem (maskulint objektpronomen) |
+| **là** | där borta (adverb för fjärran plats) | **la** | henne / den / bestämd artikel |
+| **tè** | te (substantiv: drycken) | **te** | dig (betonat personligt pronomen) |
+| **sé** | sig själv (starkt pronomen) | **se** | om (villkorskonjunktion) |
+| **né** | varken / inte heller (konjunktion) | **ne** | därav / därifrån (partitiv klitiker) |
+
+> [!NOTE]
+> För pronomet **sé** tillåter vissa äldre grammatikor att accenten utelämnas framför *stesso* (*se stesso*), eftersom sammanhanget förhindrar förväxling med konjunktionen *se*. Accademia della Crusca rekommenderar dock idag konsekvent accent även där: **sé stesso**.
+
+---
+
+## 6. Förbudszonen: Enstaviga ord som ALDRIG tar accent
+
+Ett av de vanligaste felen bland infödda italienare på sociala medier och i vardaglig skrift är att sätta accent på enstaviga verbformer:
+- *\*fà* $\rightarrow$ **FEL!** Rätt form är **fa** (*Lui fa il medico*).
+- *\*và* $\rightarrow$ **FEL!** Rätt form är **va** (*Lui va a scuola*).
+- *\*stò* $\rightarrow$ **FEL!** Rätt form är **sto** (*Io sto bene*).
+- *\*stà* $\rightarrow$ **FEL!** Rätt form är **sta** (*Lui sta a casa*).
+- *\*dò* $\rightarrow$ **FEL!** Rätt form är **do** (*Io do un libro*).
+- *\*sà* $\rightarrow$ **FEL!** Rätt form är **sa** (*Lui non sa niente*).
+- *\*fù* $\rightarrow$ **FEL!** Rätt form är **fu** (*Dante fu un poeta*).
+- *\*tré* $\rightarrow$ **FEL!** Rätt form är **tre** (*Ho tre figli*).
+- *\*blù* $\rightarrow$ **FEL!** Rätt form är **blu** (*Il cielo blu*).
+- *\*sù* $\rightarrow$ **FEL!** Rätt form är **su** (*Salire su*).
+
+*(Kom ihåg: Endast dà (ger) tar accent, för att skiljas från prepositionen da. Verbet do har ingen homofon och skrivs alltid utan accent).*
+
+---
+
+## 7. Flerstaviga sammansättningar med enstavigt slutord
+
+När ett enstavigt ord som i sig självt saknar accent fogas samman till ett flerstavigt ord och hamnar i slutbetonad position, **måste det få accent**:
+
+- *tre* (utan accent) $\rightarrow$ **ventitré**, **trentatré**, **quarantatré** (med akut accent).
+- *re* (utan accent) $\rightarrow$ **viceré** (vicekung).
+- *blu* (utan accent) $\rightarrow$ **rossoblù** (med grav accent).
+- *su* (utan accent) $\rightarrow$ **lassù**, **quassù** (med grav accent).
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+| Svensk tangentbordsvana | Italiensk ortografisk verklighet | Råd för svensktalande |
+| :--- | :--- | :--- |
+| Svenskt tangentbord har en lättillgänglig tangent för akut accent (´). | Italienskan använder **grav accent (`` ` ``) på majoriteten av orden**: *caffè, città, è, così*. | Lär dig snabbkommandot för grav accent (på Mac: tangenten bredvid backsteg med shift; på PC: AltGr + knapp). |
+| Skriva apostrof istället för accent vid versalt È (*E'*). | *E'* är ett nödfall från skrivmaskinstiden. I modern text skrivs alltid **È** med riktig accent. | Använd Alt+0200 på PC eller Option+Shift+E på Mac för att skriva **È**. |
+| Sätta accent på *fa* och *va* av gammal vana. | Dessa ord har inga homofoner och tar **aldrig accent**. | Skriv alltid **fa**, **va**, **sta**, **sto** utan accent. |
+
+---
+
+## 9. Diagnostisk träning och checklista
+
+När du granskar accenter i italiensk text:
+1. **Slutar ordet på ett betonat e?**  
+   - Är det en sammansättning med *-ché* eller *-tre*? $\rightarrow$ Skriv **akut accent (`-é`)**: *perché, ventitré*.  
+   - Är det ett substantiv eller verbet är (*è*)? $\rightarrow$ Skriv **grav accent (`-è`)**: *caffè, è, cioè*.
+2. **Slutar ordet på betonat a, i, o, u?** $\rightarrow$ Skriv alltid **grav accent**: *città, così, però, virtù*.
+3. **Är det ett enstavigt ord?** Kontrollera de nio orden: *dà, dì, è, là, lì, né, sé, sì, tè*. Alla andra enstaviga ord (*fa, va, sto, do, tre*) skrivs **helt utan accent**!
+
+---
+
+## 10. Sammanfattning och källor
+
+- **Akut (´) vs Grav (`):** Akut för slutet *e* (*perché*); grav för öppet *e* (*caffè*) samt på *a, i, o, u* (*città, virtù*).
+- **Parole tronche:** Flerstaviga slutbetonade ord kräver obligatorisk accent.
+- **De nio homograferna:** Endast nio enstaviga ord bär accent för att skiljas från obetonade former.
+- **Förbud:** *Fa, va, sa, sto, do, fu, tre, blu, su* skrivs aldrig med accent.
+
+### Källhänvisningar:
+- **Accademia della Crusca:** Raffaella Setti, *Sull'uso dell'accento grafico in italiano* (Consulenza linguistica, 2011).
+- **Luca Serianni:** *Grammatica italiana* (UTET, 1989), Kapitel I: *Fonetica e grafematica* (§53–68: *L'accento grafico*).
+- **Treccani Enciclopedia dell'Italiano:** Luca Serianni, *Ortografia* (2010), avsnitt om *accento acuto e grave*.

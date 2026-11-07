@@ -1,0 +1,180 @@
+---
+id: "IT-ORT-11"
+title: "Avstavning och radbrytning"
+slug: "avstavning-och-radbrytning"
+module: "ORT"
+wave: 1
+prerequisites: ["IT-ORT-01", "IT-FON-07", "IT-FON-08"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-ORT-11-C001"]
+sources: ["SRC-TRECCANI-SILLABA", "SRC-SERIANNI-1989", "SRC-MAIDEN-2007"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-07"
+---
+
+# Avstavning och radbrytning (Divisione in sillabe e a capo)
+
+## 1. Situation: Hur man bryter ord vid radslut i italienskan
+
+När man skriver eller layoutar en italiensk text för hand eller i ett ordbehandlingsprogram uppstår vid radslut frågan om hur ord ska delas:
+- Varför avstavas *pasta* som **pa-sta** och inte som i svenskan *pas-ta*?
+- Varför avstavas *acqua* som **ac-qua**?
+- Får man dela på digraferna *gn* (*mon-tagna*) eller *gl* (*fi-glio*)?
+- Hur hanteras ord som har apostrof (*l'amico*, *dell'albero*) när raden tar slut precis vid apostrofen?
+
+I italienskan är avstavning vid radslut (*andare a capo*) inte ett område för fri tolkning. Språket har officiella, kodifierade ortografiska regler fastställda i den italienska skolgrammatiken och ordbokstraditionen.
+
+Dessa regler skiljer sig på flera punkter från både germansk avstavningslogik och ren akustisk-fonetisk stavelsedelning.
+
+Frågan artikeln besvarar är: *Vilka är de sex officiella reglerna för italiensk avstavning, hur hanteras konsonantkluster med "s impura", varför delas sekvensen cq som en dubbelkonsonant, och hur hanterar vi apostroferade ord vid radslut?*
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel (De sex italienska avstavningsreglerna):**  
+> Vid radslut delas italienska ord strikt efter följande principer:  
+> 1. **Enkel konsonant mellan vokaler:** Förs alltid till den efterföljande stavelsen (*ca-ne, ma-no, ta-vo-lo*).  
+> 2. **Dubbelkonsonanter och gruppen `<cq>`:** **Delas alltid mitt itu** (*gat-to, pas-sa-re, ac-qua, nac-que, ac-qui-sto*).  
+> 3. **Konsonantgrupper med "s impura" (s + konsonant):** Förs **alltid odelade till den andra raden** (*pa-sta, te-sto, ca-sto, fi-ne-stra, di-scu-te-re*).  
+> 4. **Digrafer och trigrafer:** Får **aldrig delas** (*ba-gno, fi-glio, fa-scia, chi-lo, ma-ghe*).  
+> 5. **Diftonger och triftonger:** Får **aldrig brytas upp** (*pao-lo, pie-de, fiu-me, buo-no, guai*).  
+> 6. **Hiatus (två självständiga vokaler):** **Får delas** mellan raderna (*po-e-ta, ma-e-stro, pa-u-ra, vi-a*).
+
+---
+
+## 3. Analyserat grundexempel
+
+Vi undersöker de kritiska fallen i autentisk avstavning:
+
+<div className="example-box" lang="it">
+  <p className="it-text"><strong>1. s impura och cq: pa-sta, te-sto, fi-ne-stra vs ac-qua, nac-que, gat-to<br/>2. Digrafer och hiatus: mon-ta-gna, fi-glio, sci-vo-la-re vs po-e-ta, ma-e-stro, pa-u-ra</strong></p>
+  <p className="sv-text"><em>1. s före konsonant flyttas alltid till nästa rad (pa-sta); cq och geminater delas däremot i mitten (ac-qua, gat-to).<br/>2. Digraferna gn, gl, sc får aldrig brytas (*fi-glio); hiatus med två fulla vokaler delas däremot naturligt (po-e-ta).</em></p>
+</div>
+
+---
+
+## 4. De sex avstavningsreglerna i detalj
+
+### Regel 1: Enkel konsonant följer med vokalen
+En ensam konsonant mellan två vokaler bildar alltid stavelse med den följande vokalen:
+- *a-mo-re*
+- *ba-si-li-ca*
+- *ge-ne-ra-le*
+
+### Regel 2: Dubbelkonsonanter och CQ delas alltid
+Alla dubbelskrivna konsonanter delas så att den första stannar på raden och den andra flyttas ned:
+- *pal-la*, *ter-ra*, *ros-so*, *tut-to*, *sac-co*.  
+Bokstavsgruppen `<cq>` fungerar ortografiskt som en dubbelkonsonant och delas konsekvent:
+- *ac-qua*, *ac-qui-sta-re*, *nac-que*, *tac-que*.
+
+```mermaid
+flowchart LR
+    subgraph Delas["DELAS ALLTID"]
+        D1["Dubbelkonsonant: gat - to"]
+        D2["Gruppen CQ: ac - qua"]
+        D3["Likvida/Nasal + konsonant: por - ta, can - to"]
+    end
+    subgraph DelasEj["FÅR ALDRIG DELAS"]
+        N1["s impura: pa - sta, fi - ne - stra"]
+        N2["Digrafer: ba - gno, fi - glio"]
+        N3["Diftonger: pie - de, fiu - me"]
+    end
+```
+
+### Regel 3: "S impura" flyttas till höger
+Detta är den största skillnaden mot svensk avstavning. I italiensk skola gäller regeln att om ett konsonantkluster kan inleda ett italienskt ord (*st-* som i *stella*, *sp-* som i *spada*, *str-* som i *strada*), ska **hela klustret flyttas till den följande raden**:
+- *pa-**sta*** (inte *\*pas-ta*)
+- *te-**sto*** (inte *\*tes-to*)
+- *fi-ne-**stra*** (inte *\*fi-nes-tra*)
+- *di-**spo-sto*** (inte *\*dis-pos-to*)
+- *re-**spi-ro*** (inte *\*res-pi-ro*)
+
+### Regel 4: Andra konsonantkluster (Likvida och Nasaler)
+Om två olika konsonanter möts och den första är en likvida (*l, r*) eller en nasal (*m, n*), delas klustret mitt itu:
+- *por-ta*, *car-ta*, *al-to*, *cal-do*.
+- *cam-po*, *pon-te*, *den-te*, *ban-co*.
+Om klustret består av en klusil + likvida (*pr, tr, cr, br, dr, gr, pl, bl, cl, gl*) hålls det samman:
+- *ca-pra*, *pe-tra*, *li-bro*, *qua-dro*, *a-pri-re*.
+
+---
+
+## 5. Digrafer, trigrafer, diftonger och hiatus
+
+### Digrafer får ALDRIG brytas:
+De flerbokstavskombinationer som representerar ett enda ljud ([IT-ORT-03](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/ORT/IT-ORT-03.mdx)) får under inga omständigheter avstavas:
+- *ba-**gno*** (aldrig *\*bag-no*)
+- *fi-**glio*** (aldrig *\*fig-lio*)
+- *fa-**scia*** (aldrig *\*fas-cia*)
+- *oc-**chio*** (här delas dubbelkonsonanten *c-ch*, men själva *chi* hålls samman: *oc-chio*)
+
+### Diftonger vs Hiatus:
+- **Diftonger hålls samman:**  
+  *fiu-me*, *pau-sa*, *sei-ce-nto*, *chieu-sa*.
+- **Hiatus delas:**  
+  När två vokaler bildar två separata stavelsekärnor (t.ex. vid betoning på *i/u* eller vid starka vokaler) kan ordet delas mellan dem:  
+  *po-e-ta*, *ma-e-stro*, *pa-u-ra*, *le-o-ne*, *re-a-le*.
+
+---
+
+## 6. Den besvärliga apostrofen vid radslut
+
+Vad gör man om ett ord med apostrof (*l'amico*, *dell'albero*, *un'altra*) hamnar precis vid slutet av raden?
+
+Accademia della Crusca och modern förlagspraxis anger följande hierarki:
+1. **Bästa lösningen (Rekommenderas):**  
+   Undvik avstavning vid apostrofen genom att flytta hela det apostroferade paret till nästa rad:  
+   *(Rad 1: ... incontrai)* $\rightarrow$ *(Rad 2: l'amico di Marco).*
+2. **Tillåten lösning (Om radbrytning är oundviklig):**  
+   Lämna apostrofen i slutet av raden och flytta substantivet till nästa rad **utan bindestreck**:  
+   *«... andai con **l'**»*  
+   *«**amico** di mio padre.»*
+3. **Förbjuden lösning:**  
+   Att sätta både apostrof och bindestreck (*\*l'-amico*) är ett typografiskt fel.  
+   Att återställa den fulla vokalen (*\*lo- amico*) är förlegat och avråds i modern text.
+
+---
+
+## 7. Prefixavstavning: Etymologi kontra Fonetik
+
+I ord med klassiska prefix (*in-, dis-, sub-, trans-*) kan det uppstå en konflikt mellan ordets historiska delar och dess fonetiska stavelser:
+- Ordet *disuguale* är sammansatt av *dis-* + *uguale*.
+- Skolgrammatiken godkänner idag **strikt fonetisk delning**:  
+  *di-su-gua-le* (eftersom enkel konsonant mellan vokaler förs till höger).  
+  Den etymologiska delningen (*dis-uguale*) tolereras men är mindre vanlig i modern praxis.
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+| Svensk avstavningsregel | Italiensk officiell avstavningsnorm | Typiskt fel |
+| :--- | :--- | :--- |
+| Svenskan delar konsonantkluster med s (*pas-ta*, *fäns-ter*). | Italienskan flyttar s och hela konsonantklustret till höger. | *\*pas-ta* $\rightarrow$ Rätt: **pa-sta**. |
+| Svenskar delar gärna digrafer (*bag-no*). | Italienska digrafer får **aldrig delas**. | *\*bag-no* $\rightarrow$ Rätt: **ba-gno**. |
+| Svenskar glömmer att dela gruppen *cq* (*a-cqua*). | *cq* fungerar som geminata och **måste delas**. | *\*a-cqua* $\rightarrow$ Rätt: **ac-qua**. |
+
+---
+
+## 9. Diagnostisk träning och checklista
+
+När du avstavar vid radslut:
+1. **Finns det dubbelkonsonant eller cq?** Dela mitt itu: *gat-to, ac-qua*.
+2. **Finns det s + konsonant (*s impura*)?** Flytta hela gruppen till nästa rad: *pa-sta, fi-ne-stra*.
+3. **Finns det gn, gl eller sc?** Bryt dem aldrig: *ba-gno, fi-glio, pe-sce*.
+4. **Finns det en diftong?** Håll vokalerna tillsammans: *fiu-me, pie-de*.
+
+---
+
+## 10. Sammanfattning och källor
+
+- **pa-sta-regeln:** *s impura* inleder alltid den efterföljande stavelsen.
+- **ac-qua-regeln:** *cq* och dubbelkonsonanter delas alltid vid radslut.
+- **Odelbara enheter:** Digrafer (*gn, gl, sc*) och diftonger bryts aldrig.
+
+### Källhänvisningar:
+- **Treccani Enciclopedia dell'Italiano:** Pietro Maturi, *Sillaba* (2010), avsnitt om *divisione sillabica ortografica*.
+- **Luca Serianni:** *Grammatica italiana* (UTET, 1989), Kapitel I: *Fonetica e grafematica* (§46–52: *La divisione in sillabe*).
+- **Martin Maiden & Cecilia Robustelli:** *A Reference Grammar of Modern Italian* (Hodder Arnold, 2007), Kapitel 1.7 (*Word Division at Line-Endings*).
