@@ -1,0 +1,165 @@
+---
+id: "IT-FON-02"
+title: "Vokalsystemet"
+slug: "vokalsystemet"
+module: "FON"
+wave: 1
+prerequisites: ["IT-FON-01"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-FON-02-C001"]
+sources: ["SRC-TRECCANI-VOCALI", "SRC-SERIANNI-1989", "SRC-CANEPARI-DIPI"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-07"
+---
+
+# Vokalsystemet (Il sistema vocalico)
+
+## 1. Situation: Fem skriftvokaler – men sju språkljud
+
+I det italienska alfabetet finns bara fem vokaltecken: **a, e, i, o, u**. Varje svensk som börjar läsa italienska antar därför spontant att språket har fem enkla vokalljud.
+
+Men så snart man lyssnar på infödda talare eller slår upp ord i en ordbok upptäcker man att bokstäverna *e* och *o* kan uttalas på två radikalt olika sätt:
+- *e* kan uttalas **slutet** ([e], som i svenskans *se*) eller **öppet** ([ɛ], som i svenskans *sätt*).
+- *o* kan uttalas **slutet** ([o], som i svenskans *bo*) eller **öppet** ([ɔ], som i svenskans *boll*).
+
+Dessa är inte bara estetiska nyanser; de är distinkta fonem som kan ändra ordets betydelse helt:  
+Att uttala *pésca* med slutet *e* betyder "fiske", medan *pèsca* med öppet *e* betyder "persika".
+
+Frågan artikeln besvarar är: *Hur fungerar italienskans sjuvokalssystem i betonad stavelse, varför krymper systemet till fem vokaler i obetonad stavelse, och hur hanterar vi den regionala variationen i öppet och slutet uttal?*
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel (Vokalsystemets asymmetri: Betonat vs Obetonat):**  
+> Italienskans vokalsystem är asymmetriskt beroende på ordets betoning:  
+> 1. **I betonad stavelse (*vocali toniche*):** Standarditalienskan har **sju vokalfonem** (*sistema eptavocalico*):  
+>    $$\text{/i, e, ɛ, a, ɔ, o, u/}$$  
+>    Kontrasten mellan slutet /e/ och öppet /ɛ/, samt mellan slutet /o/ och öppet /ɔ/, är **fonematisk och betydelseskiljande**.  
+> 2. **I obetonad stavelse (*vocali atone*):** Vokalsystemet reduceras till **fem vokaler** (*sistema pentavocalico*):  
+>    $$\text{/i, e, a, o, u/}$$  
+>    I obetonad ställning **neutraliseras** skillnaden mellan öppet och slutet uttal: *e* och *o* realiseras uteslutande som halvslutna [e] och [o].
+
+---
+
+## 3. Analyserat grundexempel
+
+Vi granskar de klassiska minimala paren för vokalöppningsgrad i standarditalienska:
+
+<div className="example-box" lang="it">
+  <p className="it-text"><strong>1. pésca /ˈpeska/ [ˈpeːska] (il pescare) vs pèsca /ˈpɛska/ [ˈpɛːska] (il frutto)<br/>2. bótte /ˈbotte/ [ˈbotte] (recipiente per vino) vs bòtte /ˈbɔtte/ [ˈbɔtte] (percosse)</strong></p>
+  <p className="sv-text"><em>1. Fiske (slutet e) vs persika (öppet e).<br/>2. Vintunna/fat (slutet o) vs stryk/slag (öppet o).</em></p>
+</div>
+
+### Fler betydelsebärande minimipar:
+- **vénti** /ˈventi/ (tjugo, slutet e) vs **vènti** /ˈvɛnti/ (vindar, öppet e)
+- **ésso** /ˈesso/ (det/den, slutet e) vs **èsso** (finns ej) vs **è** /ɛ/ (är, öppet e)
+- **cólto** /ˈkolto/ (bildad, slutet o) vs **còlto** /ˈkɔlto/ (plockad/drabbad, öppet o)
+- **scópo** /ˈskopo/ (syfte, slutet o) vs **scòpo** /ˈskɔpo/ (jag sopar, öppet o)
+
+---
+
+## 4. Den italienska vokaltriangeln
+
+Artikulatoriskt representeras italienskans sju betonade vokaler i en klassisk vokalpyramid eller trapetsoid:
+
+```mermaid
+flowchart TD
+    subgraph Pyramid["Italienskans sjuvokalssystem (Betonad stavelse)"]
+        direction TB
+        A["/i/ (sluten, främre)<br/>vino [ˈviːno]"] --- B["/u/ (sluten, bakre rundad)<br/>luna [ˈluːna]"]
+        C["/e/ (halvsluten, främre)<br/>sera [ˈseːra]"] --- D["/o/ (halvsluten, bakre rundad)<br/>sole [ˈsoːle]"]
+        E["/ɛ/ (halvöppen, främre)<br/>festa [ˈfɛsta]"] --- F["/ɔ/ (halvöppen, bakre rundad)<br/>notte [ˈnɔtte]"]
+        G["/a/ (öppen, central)<br/>casa [ˈkaːza]"]
+    end
+    A --> C --> E --> G
+    B --> D --> F --> G
+```
+
+### Beskrivning av vokalkvaliteterna:
+- **/i/**: Sluten, främre orundad vokal. Mycket spänd artikulation.
+- **/e/** (slutet e): Halvsluten, främre orundad vokal. Tungan är högre upp i munhålan.
+- **/ɛ/** (öppet e): Halvöppen, främre orundad vokal. Käken är mer sänkt.
+- **/a/**: Låg central öppen vokal. Den mest öppna vokalen i systemet.
+- **/ɔ/** (öppet o): Halvöppen, bakre rundad vokal. Öppen munöppning med läpprundning.
+- **/o/** (slutet o): Halvsluten, bakre rundad vokal. Snäv läpprundning och upphöjd baktunga.
+- **/u/**: Sluten, bakre rundad vokal. Mycket spänd läpprundning.
+
+---
+
+## 5. Vokalneutralisering i obetonade stavelser
+
+När betoningen flyttas från en rot till ett suffix (t.ex. vid böjning eller avledning) förlorar vokalen sin fonologiska öppningskontrast:
+
+- *pèsca* [ˈpɛːska] (persika, öppet /ɛ/) $\rightarrow$ *pescheto* [pesˈkeːto] (persikoträdgård, slutet [e]).
+- *bòtte* [ˈbɔtte] (stryk, öppet /ɔ/) $\rightarrow$ *bottata* [botˈtaːta] (rapp/slag, slutet [o]).
+- *vuòle* [ˈvwɔːle] (han/hon vill, diftong med öppet /ɔ/) $\rightarrow$ *voléte* [voˈleːte] (ni vill, obetonat slutet [o]).
+
+> [!NOTE]
+> I obetonad ställning kallas denna reduktion för **vokalneutralisering**. Det finns aldrig öppet [ɛ] eller öppet [ɔ] i obetonad stavelse i standarditalienska.
+
+---
+
+## 6. Grafisk markering: Akut och grav accent
+
+I vanlig italiensk löpande text markeras betoning endast när ordet är **oxitonalt** (betonat på sista stavelsen: *parlò*, *perché*, *caffè*). Då görs en strikt ortografisk skillnad:
+
+| Accenttecken | Namn | Funktion | Exempel |
+| :--- | :--- | :--- | :--- |
+| **`´` (Akut accent)** | *Accento acuto* | Anger **sluten** vokal (/e/, /o/). | *perché* (/perˈke/), *affinché*, *ventitré* |
+| **``` ` ``` (Grav accent)** | *Accento grave* | Anger **öppen** vokal (/ɛ/, /ɔ/) samt på /a, i, u/. | *caffè* (/kafˈfɛ/), *tè* (/ˈtɛ/), *però* (/peˈrɔ/), *città*, *così*, *più* |
+
+I ordböcker och pedagogiska grammatikor används dessa accenter dessutom inuti ord för att vägleda inläraren: *bótte* (sluten) vs *bòtte* (öppen).
+
+---
+
+## 7. Regional variation och lexikal osäkerhet
+
+Även om ordboken kodifierar exakt vilket ord som har öppet eller slutet ljud, är vokalöppningsgraden det område i italienskan som uppvisar störst regional variation:
+
+1. **Norditalienska (Milano, Venedig, Piemonte):**  
+   - Saknar ofta toskanskans öppna /ɛ/ och /ɔ/ i vissa positioner, eller öppnar dem tvärtom där toskanskan sluter dem.
+   - Säger ofta *béne* [ˈbeːne] med slutet *e* (där standarden föreskriver *bène* [ˈbɛːne]).
+2. **Rom och centralitalienska:**  
+   - Stor överensstämmelse med klassisk toskansk norm, men med tendens till mer öppna vokaler i vissa suffix.
+3. **Syditalienska (Neapel, Sicilien):**  
+   - De sicilianska och kalabriska grunddialekterna hade historiskt endast ett tre- eller femvokalssystem utan fonematisk skillnad mellan öppet och slutet *e/o*. I syditaliensk regional standard tenderar *e* och *o* därför att vara mer öppna i många ord.
+
+> [!IMPORTANT]
+> För en svensktalande är det inte katastrofalt om man råkar säga ett slutet *e* istället för ett öppet *e*; sammanhanget gör alltid meningen begriplig. Däremot är medvetenheten om kontrasten avgörande för att förstå infödda talare och uppnå ett idiomatiskt uttal.
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+| Svenskt vokalsystem | Italienskt vokalsystem | Typiskt svenskt misstag |
+| :--- | :--- | :--- |
+| Svenskan har **rundade främre vokaler**: /y/, /œ/ (ö), /ʉ/ (u). | Italienskan saknar helt rundade främre vokaler. | Svenskar uttalar italienskt *u* som svenskt *u* ([ʉː]). Italienskt *u* ska uttalas som svenskt **o** i *bo* ([uː]). |
+| Svenskan har **vokalreduktion** (obetonade vokaler blir ofta schwa [ə] eller försvagas: *pojke* [ˈpɔjkə]). | Italienska obetonade vokaler förblir **fullt artikulerade och rena** (*ragazzo* har ett tydligt, rent [o] i slutet, aldrig *[ragatsə]*). | Att "mumla" eller svälja slutvokaler. Slutvokalen måste hållas kristallklar! |
+| Svenskan har långa diftongerande vokaler (*se* tenderar mot [eɪ]). | Italienska vokaler är **rena monoftonger**. | Undvik att glida på vokalen (diftongering) i ord som *bene* eller *cosa*. |
+
+---
+
+## 9. Diagnostisk träning och checklista
+
+När du lyssnar på eller uttalar en italiensk vokal:
+1. Är vokalen **betonad eller obetonad**? Om den är obetonad finns bara fem möjligheter, och *e/o* uttalas alltid slutet.
+2. Om vokalen är **betonad e eller o**: Kontrollera ordbokens accentering (*é* sluten vs *è* öppen).
+3. Håll slutvokalen ren: Uttala slutvokalen i *Roma*, *tempo*, *cane* med full artikulation utan schwa-tendens.
+4. Se upp för bokstaven *u*: Runda läpparna som för ett svenskt *o* i *sol*, aldrig som ett svenskt *u* i *hus*.
+
+---
+
+## 10. Sammanfattning och källor
+
+- **Sju toniska vokaler:** /i, e, ɛ, a, ɔ, o, u/ bildar betydelseskiljande par i betonad stavelse.
+- **Fem atona vokaler:** I obetonad stavelse neutraliseras öppningsgraden till /i, e, a, o, u/.
+- **Renhet:** Italienska vokaler är rena monoftonger utan vokalreduktion till schwa.
+
+### Källhänvisningar:
+- **Treccani Enciclopedia dell'Italiano:** Pier Marco Bertinetto, *Vocali* (2010).
+- **Luca Serianni:** *Grammatica italiana* (UTET, 1989), Kapitel I: *Fonetica e grafematica* (§15–28).
+- **Luciano Canepari:** *Dizionario di pronuncia italiana (DiPI)* (Zanichelli, 2009), Vokaltabell och regionala transkriptioner.

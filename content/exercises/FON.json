@@ -4,13 +4,23 @@
     {
       "exerciseId": "IT-FON-04-Q001",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C001"],
+      "claimIds": [
+        "IT-FON-04-C001"
+      ],
       "type": "multiple-choice",
       "instruction": "Välj rätt ord utifrån meningssammanhanget med hänsyn till konsonantlängd och betydelse.",
       "prompt": "Ieri ho visto un magnifico ______ tirato da due cavalli neri.",
       "options": [
-        { "text": "carro", "correct": true, "feedback": "Korrekt! 'Carro' [ˈkar.ro] med dubbelt r betyder kärra/vagn." },
-        { "text": "caro", "correct": false, "feedback": "Fel. 'Caro' [ˈkaː.ro] med enkelt r betyder 'kär', 'dyr' eller 'vän', inte vagn." }
+        {
+          "text": "carro",
+          "correct": true,
+          "feedback": "Korrekt! 'Carro' [ˈkar.ro] med dubbelt r betyder kärra/vagn."
+        },
+        {
+          "text": "caro",
+          "correct": false,
+          "feedback": "Fel. 'Caro' [ˈkaː.ro] med enkelt r betyder 'kär', 'dyr' eller 'vän', inte vagn."
+        }
       ],
       "solution": "carro",
       "explanation": "Carro (kärra) och caro (kär/dyr) utgör ett klassiskt minimalt par där konsonantens längd avgör ordets betydelse."
@@ -18,14 +28,28 @@
     {
       "exerciseId": "IT-FON-04-Q002",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C002"],
+      "claimIds": [
+        "IT-FON-04-C002"
+      ],
       "type": "multiple-choice",
       "instruction": "Hur påverkas den föregående betonade vokalen i ordet 'fatto' jämfört med 'fato'?",
       "prompt": "Vad händer med vokalen [a] i 'fatto' [ˈfat.to]?",
       "options": [
-        { "text": "Den är kort eftersom den första konsonanten i geminatan stänger stavelsen [fat-to].", "correct": true, "feedback": "Korrekt! Geminatan delas mellan stavelserna, vilket gör den första stavelsen sluten och vokalen kort." },
-        { "text": "Den är lång eftersom italienska vokaler alltid förlängs före dubbelkonsonant.", "correct": false, "feedback": "Fel. Det är tvärtom: i öppna stavelser (fato [fa-to]) blir vokalen lång, men i slutna stavelser (fatto [fat-to]) blir vokalen kort." },
-        { "text": "Den är identisk i längd med vokalen i 'fato'.", "correct": false, "feedback": "Fel. Fato har lång vokal [aː], medan fatto har kort vokal [a]." }
+        {
+          "text": "Den är kort eftersom den första konsonanten i geminatan stänger stavelsen [fat-to].",
+          "correct": true,
+          "feedback": "Korrekt! Geminatan delas mellan stavelserna, vilket gör den första stavelsen sluten och vokalen kort."
+        },
+        {
+          "text": "Den är lång eftersom italienska vokaler alltid förlängs före dubbelkonsonant.",
+          "correct": false,
+          "feedback": "Fel. Det är tvärtom: i öppna stavelser (fato [fa-to]) blir vokalen lång, men i slutna stavelser (fatto [fat-to]) blir vokalen kort."
+        },
+        {
+          "text": "Den är identisk i längd med vokalen i 'fato'.",
+          "correct": false,
+          "feedback": "Fel. Fato har lång vokal [aː], medan fatto har kort vokal [a]."
+        }
       ],
       "solution": "Den är kort eftersom den första konsonanten i geminatan stänger stavelsen [fat-to].",
       "explanation": "Italiensk vokalisation styrs av stavelseöppenhet: betonad vokal i öppen stavelse blir fonetiskt lång, medan betonad vokal i sluten stavelse (framför geminata) förblir kort."
@@ -33,15 +57,33 @@
     {
       "exerciseId": "IT-FON-04-Q003",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C003"],
+      "claimIds": [
+        "IT-FON-04-C003"
+      ],
       "type": "multiple-choice",
       "instruction": "Vilket av följande ord uttalas med intrinsiskt lång (geminerad) konsonant i standarditalienska trots att det stavas med enbart EN bokstav?",
       "prompt": "Vilket ord har ett långt konsonantuttal som inte syns i stavningen?",
       "options": [
-        { "text": "spazio", "correct": true, "feedback": "Korrekt! Bokstaven z mellan vokaler uttalas som en lång affrikata [ˈspat.tsjo]." },
-        { "text": "casa", "correct": false, "feedback": "Fel. Konsonanten s i casa uttalas enkel [ˈkaː.sa]." },
-        { "text": "muro", "correct": false, "feedback": "Fel. Konsonanten r i muro uttalas enkel [ˈmuː.ro]." },
-        { "text": "pane", "correct": false, "feedback": "Fel. Konsonanten n i pane uttalas enkel [ˈpaː.ne]." }
+        {
+          "text": "spazio",
+          "correct": true,
+          "feedback": "Korrekt! Bokstaven z mellan vokaler uttalas som en lång affrikata [ˈspat.tsjo]."
+        },
+        {
+          "text": "casa",
+          "correct": false,
+          "feedback": "Fel. Konsonanten s i casa uttalas enkel [ˈkaː.sa]."
+        },
+        {
+          "text": "muro",
+          "correct": false,
+          "feedback": "Fel. Konsonanten r i muro uttalas enkel [ˈmuː.ro]."
+        },
+        {
+          "text": "pane",
+          "correct": false,
+          "feedback": "Fel. Konsonanten n i pane uttalas enkel [ˈpaː.ne]."
+        }
       ],
       "solution": "spazio",
       "explanation": "De fem konsonanterna /ɲ/ (gn), /ʎ/ (gli), /ʃ/ (sc), /ts/ (z) och /dz/ (z) är alltid intrinsiskt långa i intervokaliskt läge i standarduttal."
@@ -49,17 +91,159 @@
     {
       "exerciseId": "IT-FON-04-Q004",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C004"],
+      "claimIds": [
+        "IT-FON-04-C004"
+      ],
       "type": "error-analysis",
       "instruction": "Identifiera det fonologiska felet i följande svenskinspirerade uttal.",
       "prompt": "En svensk inlärare uttalar ordet 'notte' som [ˈnɔː.te]. Vad har gått fel?",
       "options": [
-        { "text": "Inläraren har uttalat enkelt t och förlängt vokalen, vilket gör att ordet låter som 'note' (anteckningar/toner) istället för 'notte' (natt).", "correct": true, "feedback": "Korrekt! Dubbeltecknat t måste artikuleras med tydlig förlängning [ˈnɔt.te]." },
-        { "text": "Inläraren har glömt att betona sista stavelsen.", "correct": false, "feedback": "Fel. Notte betonas på första stavelsen." },
-        { "text": "Vokalen o ska alltid uttalas som svenskt u.", "correct": false, "feedback": "Fel. Italienskt o uttalas som öppet eller slutet o, aldrig svenskt u [ʉ]." }
+        {
+          "text": "Inläraren har uttalat enkelt t och förlängt vokalen, vilket gör att ordet låter som 'note' (anteckningar/toner) istället för 'notte' (natt).",
+          "correct": true,
+          "feedback": "Korrekt! Dubbeltecknat t måste artikuleras med tydlig förlängning [ˈnɔt.te]."
+        },
+        {
+          "text": "Inläraren har glömt att betona sista stavelsen.",
+          "correct": false,
+          "feedback": "Fel. Notte betonas på första stavelsen."
+        },
+        {
+          "text": "Vokalen o ska alltid uttalas som svenskt u.",
+          "correct": false,
+          "feedback": "Fel. Italienskt o uttalas som öppet eller slutet o, aldrig svenskt u [ʉ]."
+        }
       ],
       "solution": "Inläraren har uttalat enkelt t och förlängt vokalen, vilket gör att ordet låter som 'note' istället för 'notte'.",
       "explanation": "I italienska är konsonantlängden betydelseskiljande. Om konsonanten förkortas tolkas ordet som det minimala paret 'note'."
+    },
+    {
+      "exerciseId": "IT-FON-01-Q001",
+      "articleId": "IT-FON-01",
+      "claimIds": [
+        "IT-FON-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan fonem, allofon och grafem.",
+      "prompt": "Varför räknas det velara n-ljudet [ŋ] i italienska banco som en allofon och inte som ett självständigt fonem?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Eftersom det kan bytas ut mot [m] för att skapa ett nytt ord.",
+          "correct": false,
+          "feedback": "Nej, att byta till [m] skapar andra ord men visar inte att [ŋ] är distinktivt i sig."
+        },
+        {
+          "id": "opt-2",
+          "text": "Eftersom [ŋ] och [n] befinner sig i komplementär distribution och aldrig bildar betydelseskiljande minimala par i italienskan.",
+          "correct": true,
+          "feedback": "Helt rätt! [ŋ] uppträder uteslutande framför velara konsonanter (/k, g/) och kan aldrig ändra ett ords betydelse självständigt."
+        },
+        {
+          "id": "opt-3",
+          "text": "Eftersom bokstaven n alltid skrivs med samma tecken i alfabetet.",
+          "correct": false,
+          "feedback": "Skriften (grafemet) är inte avgörande för den fonologiska analysen."
+        }
+      ],
+      "solution": "Eftersom [ŋ] och [n] befinner sig i komplementär distribution och aldrig bildar betydelseskiljande minimala par i italienskan.",
+      "explanation": "Ett fonem definieras av sin förmåga att skapa betydelseskillnad i minimala par. [ŋ] är i italienskan en rent kontextbetingad allofon av /n/."
+    },
+    {
+      "exerciseId": "IT-FON-02-Q001",
+      "articleId": "IT-FON-02",
+      "claimIds": [
+        "IT-FON-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera villkoret för italienskans vokalöppningsgrad.",
+      "prompt": "I vilka stavelser kan skillnaden mellan öppet e (/ɛ/) och slutet e (/e/) särskilja betydelsen hos två italienska ord?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Endast i betonad stavelse.",
+          "correct": true,
+          "feedback": "Korrekt! I obetonade stavelser neutraliseras kontrasten och reduceras till det slutna /e/."
+        },
+        {
+          "id": "opt-2",
+          "text": "I alla stavelser, både betonade och obetonade.",
+          "correct": false,
+          "feedback": "Felaktigt. I obetonad ställning finns bara fem vokaler (/i, e, a, o, u/)."
+        },
+        {
+          "id": "opt-3",
+          "text": "Endast i ordslut framför vokal.",
+          "correct": false,
+          "feedback": "Nej, ordslut neutraliseras också om de är obetonade."
+        }
+      ],
+      "solution": "Endast i betonad stavelse.",
+      "explanation": "Italienskans sjuvokalssystem gäller strikt i betonad stavelse; i obetonad stavelse finns endast fem vokalfonem."
+    },
+    {
+      "exerciseId": "IT-FON-03-Q001",
+      "articleId": "IT-FON-03",
+      "claimIds": [
+        "IT-FON-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera den centrala uttalsfällan för svensktalande vid italienska klusiler.",
+      "prompt": "Vad skiljer uttalet av tonlösa klusiler (p, t, k) i italienskan från standardsvenskt uttal?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Italienska klusiler uttalas helt utan aspiration (luftstöt), medan svenska klusiler är starkt aspirerade i uddljud.",
+          "correct": true,
+          "feedback": "Exakt! Aspiration ([pʰ, tʰ, kʰ]) är ett av de tydligaste tecknen på utländsk accent för svensktalande."
+        },
+        {
+          "id": "opt-2",
+          "text": "Italienska klusiler är alltid tonande i början av ord.",
+          "correct": false,
+          "feedback": "Nej, p, t, k förblir tonlösa."
+        },
+        {
+          "id": "opt-3",
+          "text": "Italienska klusiler uttalas alltid som frikativor.",
+          "correct": false,
+          "feedback": "Nej, frikativisering förekommer dialektalt (toskansk gorgia) men hör inte till neutral standard."
+        }
+      ],
+      "solution": "Italienska klusiler uttalas helt utan aspiration (luftstöt), medan svenska klusiler är starkt aspirerade i uddljud.",
+      "explanation": "Svenskt tal uttalas [tʰɑːl], medan italienskt tale uttalas [ˈtaːle] med ren ocklusion och omedelbar röststart."
+    },
+    {
+      "exerciseId": "IT-FON-05-Q001",
+      "articleId": "IT-FON-05",
+      "claimIds": [
+        "IT-FON-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera konsonanter med inneboende (intrinsisk) gemination.",
+      "prompt": "Vilka konsonantljud i standarditalienskan realiseras alltid som långa (geminerade) när de står mellan två vokaler inuti ett ord, även om de stavas med enkel bokstav?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "/ɲ/ (gn), /ʎ/ (gli), /ʃ/ (sc) samt affrikatorna /t͡s/ och /d͡z/ (z).",
+          "correct": true,
+          "feedback": "Utmärkt! Dessa fem fonem har automatisk intrinsisk längd i intervokalisk position."
+        },
+        {
+          "id": "opt-2",
+          "text": "Endast /r/ och /l/.",
+          "correct": false,
+          "feedback": "Nej, /r/ och /l/ kontrasterar som enkla mot dubbla (caro vs carro, pala vs palla)."
+        },
+        {
+          "id": "opt-3",
+          "text": "/m/, /n/ och /p/.",
+          "correct": false,
+          "feedback": "Nej, dessa kräver dubbelskrivning (mm, nn, pp) för att vara långa."
+        }
+      ],
+      "solution": "/ɲ/ (gn), /ʎ/ (gli), /ʃ/ (sc) samt affrikatorna /t͡s/ och /d͡z/ (z).",
+      "explanation": "Dessa fem konsonantfonem är intrinsiskt geminerade intervokaliskt i standarditalienskt uttal."
     }
   ]
 }

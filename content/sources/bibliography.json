@@ -475,6 +475,38 @@
       "relevantTo": [
         "IT-MET-07"
       ]
+    },
+    {
+      "sourceId": "SRC-CANEPARI-DIPI",
+      "type": "dictionary-pronunciation",
+      "title": "Dizionario di pronuncia italiana (DiPI online)",
+      "shortTitle": "Canepari DiPI",
+      "authors": [
+        "Luciano Canepari"
+      ],
+      "publisher": "Zanichelli",
+      "place": "Bologna",
+      "year": 2009,
+      "url": "https://www.dipionline.it/",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "notes": "Kanonisk uttalsordbok för modern italienska med fonetisk transkription (IPA och canIPA) för modern neutral standard och regionala varianter."
+    },
+    {
+      "sourceId": "SRC-TRECCANI-VOCALI",
+      "type": "encyclopedia-entry",
+      "title": "Vocali",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Pier Marco Bertinetto",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/vocali_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-FON-01",
+        "IT-FON-02"
+      ]
     }
   ]
 }

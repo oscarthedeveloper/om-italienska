@@ -5,58 +5,340 @@
       "claimId": "IT-FON-04-C001",
       "articleId": "IT-FON-04",
       "statement": "Konsonantlängd (gemination) är distinktiv och betydelseskiljande i italienska mellan vokaler; skillnaden mellan enkel och lång konsonant kan utgöra minimala par med helt olika semantisk betydelse.",
-      "scope": { "period": "modern", "register": ["standard", "talat", "skrivet"], "region": ["pan-italienska med florentinsk/centralsydlig bas"], "construction": "intervokalisk konsonant" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "talat",
+          "skrivet"
+        ],
+        "region": [
+          "pan-italienska med florentinsk/centralsydlig bas"
+        ],
+        "construction": "intervokalisk konsonant"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-GEMINAZIONE", "locator": "Avsnitt 1 (Definizione e natura fonologica)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.32-35", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "1.3 (Consonant length)", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-GEMINAZIONE",
+          "locator": "Avsnitt 1 (Definizione e natura fonologica)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "I.32-35",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "1.3 (Consonant length)",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-FON-04-EX001", "IT-FON-04-EX002", "IT-FON-04-EX003", "IT-FON-04-EX004"],
+      "examples": [
+        "IT-FON-04-EX001",
+        "IT-FON-04-EX002",
+        "IT-FON-04-EX003",
+        "IT-FON-04-EX004"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-FON-04-C002",
       "articleId": "IT-FON-04",
       "statement": "Stavelse- och vokalstrukturen förändras vid gemination: enkel intervokalisk konsonant inleder nästa stavelse vilket ger en öppen betonad föregående stavelse med lång vokal [Vː.C], medan en geminata delas över stavelsegränsen [VC.C], vilket stänger föregående stavelse och gör föregående vokal kort.",
-      "scope": { "period": "modern", "register": ["standard", "fonetik"], "region": ["standardnorm"], "construction": "stavelsestruktur i betonad stavelse" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "fonetik"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "stavelsestruktur i betonad stavelse"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-CONSONANTI", "locator": "Avsnitt 2 (Geminazione e struttura sillabica)", "relation": "supports" },
-        { "sourceId": "SRC-TRECCANI-GEMINAZIONE", "locator": "Avsnitt 2", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-CONSONANTI",
+          "locator": "Avsnitt 2 (Geminazione e struttura sillabica)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-GEMINAZIONE",
+          "locator": "Avsnitt 2",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-FON-04-EX005", "IT-FON-04-EX006"],
+      "examples": [
+        "IT-FON-04-EX005",
+        "IT-FON-04-EX006"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-FON-04-C003",
       "articleId": "IT-FON-04",
       "statement": "Fem konsonantljud är i standarditalienskt uttal intrinsiskt långa (geminerade) i intervokaliskt läge även när de stavas med enkel bokstav: /ɲ/ (gn), /ʎ/ (gli), /ʃ/ (sc före e/i), /ts/ (z) och /dz/ (z).",
-      "scope": { "period": "modern", "register": ["standard", "ortoepi"], "region": ["standardnorm"], "construction": "fonemintervokaliskt" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortoepi"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "fonemintervokaliskt"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-CONSONANTI", "locator": "Avsnitt 3 (Consonanti ad allungamento intrinseco)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.34", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "1.3.1", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-CONSONANTI",
+          "locator": "Avsnitt 3 (Consonanti ad allungamento intrinseco)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "I.34",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "1.3.1",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-FON-04-EX007", "IT-FON-04-EX008", "IT-FON-04-EX009"],
+      "examples": [
+        "IT-FON-04-EX007",
+        "IT-FON-04-EX008",
+        "IT-FON-04-EX009"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-FON-04-C004",
       "articleId": "IT-FON-04",
       "statement": "Svensktalande överför ofta svensk komplementär längd felaktigt genom att antingen inte hålla ut italienska dubbelkonsonanter tillräckligt länge (vilket riskerar missförstånd mellan minimala par) eller förkorta enkelkonsonanter efter korta vokaler.",
-      "scope": { "period": "modern", "register": ["kontrastiv pedagogik"], "region": ["kontrast italienska-svenska"], "construction": "fonologisk interferens" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "kontrastiv pedagogik"
+        ],
+        "region": [
+          "kontrast italienska-svenska"
+        ],
+        "construction": "fonologisk interferens"
+      },
       "evidence": [
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "1.3.2", "relation": "supports" }
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "1.3.2",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-FON-04-EX010"],
+      "examples": [
+        "IT-FON-04-EX010"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-FON-01-C001",
+      "articleId": "IT-FON-01",
+      "statement": "Italienskans uttalsbeskrivning kräver strikt åtskillnad mellan grafem (skrifttecken), fonem (abstrakta betydelseskiljande enheter / /) och telefoner/allofoner (konkreta ljud [ ]); standardmodellen är modern neutral standarditalienska (italiano neutro moderno).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortoepi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "fonem-grafem-korrespondens"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-CANEPARI-DIPI",
+          "locator": "Inledning om fonetisk modell",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§1-14)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "Kap. 1.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-01-EX001",
+        "IT-FON-01-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-FON-02-C001",
+      "articleId": "IT-FON-02",
+      "statement": "Standarditalienskan har ett sjuvokalssystem i betonad stavelse (/i, e, ɛ, a, ɔ, o, u/) och ett femvokalssystem i obetonad stavelse (/i, e, a, o, u/); skillnaden mellan öppet och slutet e (/ɛ/ vs /e/) samt o (/ɔ/ vs /o/) är fonematisk i betonad stavelse men neutraliseras i obetonad ställning.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortoepi"
+        ],
+        "region": [
+          "centralitalienska / neutraliserad standard"
+        ],
+        "construction": "vokalsystem"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-VOCALI",
+          "locator": "Il sistema eptavocalico",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§15-28)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CANEPARI-DIPI",
+          "locator": "Vokalschema",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-02-EX001",
+        "IT-FON-02-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-FON-03-C001",
+      "articleId": "IT-FON-03",
+      "statement": "Italienskans konsonantsystem har 23 fonem; klusilerna (/p, t, k, b, d, g/) är oaspirerade, och koronala konsonanter (/t, d, n, l/) är apiko-dentala med direkt tungspetskontakt mot övre framtänderna, till skillnad från svenskans alveolara artikulation.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortoepi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "konsonantsystem"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-CONSONANTI",
+          "locator": "Articolazione delle consonanti",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§29-45)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "Kap. 1.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-03-EX001",
+        "IT-FON-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-FON-05-C001",
+      "articleId": "IT-FON-05",
+      "statement": "De fem italienska konsonanterna /ɲ/ (gn), /ʎ/ (gli), /ʃ/ (sc), /t͡s/ (z sorda) och /d͡z/ (z sonora) är i standarduttal intrinsiskt geminerade (långa) i intervokalisk ställning inuti ett ord, oavsett om de skrivs med enkelt eller dubbelt grafem.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortoepi"
+        ],
+        "region": [
+          "pan-italienska baserad på toskansk/romersk fonologi"
+        ],
+        "construction": "intrinsisk gemination"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-GEMINAZIONE",
+          "locator": "Geminazione intrinseca",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§34)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CANEPARI-DIPI",
+          "locator": "Intrinsiskt långa konsonanter",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-05-EX001",
+        "IT-FON-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

@@ -4,7 +4,9 @@
     {
       "exampleId": "IT-FON-04-EX001",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C001"],
+      "claimIds": [
+        "IT-FON-04-C001"
+      ],
       "italian": "Il fato non ha deciso per noi.",
       "swedish": "Ödet har inte bestämt åt oss.",
       "analysis": "fato [ˈfaː.to]: enkel konsonant /t/, öppen föregående stavelse med lång vokal [aː].",
@@ -12,12 +14,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-GEMINAZIONE",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-FON-04-EX002",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C001"],
+      "claimIds": [
+        "IT-FON-04-C001"
+      ],
       "italian": "È un fatto accertato da tutti.",
       "swedish": "Det är ett faktum som bekräftats av alla.",
       "analysis": "fatto [ˈfat.to]: lång konsonant /tː/, stängd första stavelse med kort vokal [a].",
@@ -25,12 +33,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-GEMINAZIONE",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-FON-04-EX003",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C001"],
+      "claimIds": [
+        "IT-FON-04-C001"
+      ],
       "italian": "Ho molta sete dopo la corsa.",
       "swedish": "Jag är väldigt törstig (har mycket törst) efter löprundan.",
       "analysis": "sete [ˈseː.te]: enkel konsonant /t/, långt slutet [eː].",
@@ -38,12 +52,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-FON-04-EX004",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C001"],
+      "claimIds": [
+        "IT-FON-04-C001"
+      ],
       "italian": "Ci vediamo alle sette di sera.",
       "swedish": "Vi ses klockan sju på kvällen.",
       "analysis": "sette [ˈsɛt.te]: lång konsonant /tː/, kort öppet [ɛ].",
@@ -51,12 +71,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-FON-04-EX005",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C002"],
+      "claimIds": [
+        "IT-FON-04-C002"
+      ],
       "italian": "Prendi la pala in giardino.",
       "swedish": "Ta spaden i trädgården.",
       "analysis": "pala [ˈpaː.la]: enkel /l/, stavelseindelning pa-la, vokal [aː].",
@@ -64,12 +90,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CONSONANTI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-FON-04-EX006",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C002"],
+      "claimIds": [
+        "IT-FON-04-C002"
+      ],
       "italian": "I bambini giocano con la palla.",
       "swedish": "Barnen leker med bollen.",
       "analysis": "palla [ˈpal.la]: geminerad /lː/, stavelseindelning pal-la, vokal [a].",
@@ -77,12 +109,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CONSONANTI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-FON-04-EX007",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C003"],
+      "claimIds": [
+        "IT-FON-04-C003"
+      ],
       "italian": "Vado a fare un bagno caldo.",
       "swedish": "Jag ska gå och ta ett varmt bad.",
       "analysis": "bagno [ˈbaɲ.ɲo]: fonemet /ɲ/ uttalas alltid långt mellan vokaler trots enkel bokstavskombination gn.",
@@ -90,12 +128,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-FON-04-EX008",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C003"],
+      "claimIds": [
+        "IT-FON-04-C003"
+      ],
       "italian": "Mio figlio studia all'università.",
       "swedish": "Min son studerar vid universitetet.",
       "analysis": "figlio [ˈfiʎ.ʎo]: palatal lateral /ʎ/ är alltid intrinsiskt lång i intervokaliskt läge.",
@@ -103,12 +147,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-FON-04-EX009",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C003"],
+      "claimIds": [
+        "IT-FON-04-C003"
+      ],
       "italian": "C'è poco spazio in questa stanza.",
       "swedish": "Det finns lite utrymme i det här rummet.",
       "analysis": "spazio [ˈspat.tsjo]: affrikatan /ts/ är i intervokaliskt läge alltid fonetiskt lång trots enkel z i skrift.",
@@ -116,12 +166,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CONSONANTI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-FON-04-EX010",
       "articleId": "IT-FON-04",
-      "claimIds": ["IT-FON-04-C004"],
+      "claimIds": [
+        "IT-FON-04-C004"
+      ],
       "italian": "Questa è una bella copia dell'originale.",
       "swedish": "Detta är en fin kopia av originalet.",
       "analysis": "copia [ˈkɔː.pja] vs coppia [ˈkɔp.pja] (ett par). Svensktalande måste hålla /p/ kort i copia men dubbla det tydligt i coppia.",
@@ -129,7 +185,163 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-01-EX001",
+      "articleId": "IT-FON-01",
+      "claimIds": [
+        "IT-FON-01-C001"
+      ],
+      "italian": "casa [ˈkaːza] vs cena [ˈt͡ʃeːna]",
+      "swedish": "hus vs middag (bokstaven <c> representerar två helt olika fonem /k/ och /t͡ʃ/ beroende på efterföljande vokal)",
+      "analysis": "Illustration av grafem-fonem-relation: ett enda skrifttecken <c> kodar två distinkta fonem.",
+      "context": "Fonem vs grafem.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-01-EX002",
+      "articleId": "IT-FON-01",
+      "claimIds": [
+        "IT-FON-01-C001"
+      ],
+      "italian": "banco [ˈbaŋko] vs mano [ˈmaːno]",
+      "swedish": "bank/bänk vs hand (fonemet /n/ har den velara allofonen [ŋ] framför velar konsonant)",
+      "analysis": "Illustration av allofonisk variation: [ŋ] och [n] är varianter av samma fonem /n/ i italienskan och kan inte bilda minimala par.",
+      "context": "Allofonisk distribution.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CANEPARI-DIPI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-02-EX001",
+      "articleId": "IT-FON-02",
+      "claimIds": [
+        "IT-FON-02-C001"
+      ],
+      "italian": "pésca /ˈpeska/ [ˈpeːska] (il pescare) vs pèsca /ˈpɛska/ [ˈpɛːska] (il frutto)",
+      "swedish": "fiske (med slutet e) vs persika (med öppet e)",
+      "analysis": "Minimalt par som bevisar att /e/ och /ɛ/ är två separata fonem i standarditalienska i betonad stavelse.",
+      "context": "Öppet vs slutet e.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-02-EX002",
+      "articleId": "IT-FON-02",
+      "claimIds": [
+        "IT-FON-02-C001"
+      ],
+      "italian": "bótte /ˈbotte/ (recipiente per vino) vs bòtte /ˈbɔtte/ (percosse)",
+      "swedish": "tunna/fat (slutet o) vs stryk/slag (öppet o)",
+      "analysis": "Minimalt par som bevisar att /o/ och /ɔ/ är två separata fonem i standarditalienska i betonad stavelse.",
+      "context": "Öppet vs slutet o.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-VOCALI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-03-EX001",
+      "articleId": "IT-FON-03",
+      "claimIds": [
+        "IT-FON-03-C001"
+      ],
+      "italian": "pane [ˈpaːne], tempo [ˈtɛmpo], casa [ˈkaːza]",
+      "swedish": "bröd, tid, hus (oaspirerade klusiler [p, t, k] utan det luftflöde som hörs i svenskt p, t, k)",
+      "analysis": "Artikulatorisk kontrast mot germanska språk: italienska tonlösa klusiler saknar aspiration i alla ställningar.",
+      "context": "Klusilartikulation.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CANEPARI-DIPI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-03-EX002",
+      "articleId": "IT-FON-03",
+      "claimIds": [
+        "IT-FON-03-C001"
+      ],
+      "italian": "notte [ˈnɔtte], dare [ˈdaːre]",
+      "swedish": "natt, ge (äkta apiko-dentala konsonanter där tungspetsen rör övre framtändernas baksida)",
+      "analysis": "Artikulationsställe: italienskt /t/ och /d/ är strikt dentala, till skillnad från svenskans alveolara uttal.",
+      "context": "Dentalt artikulationsställe.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CONSONANTI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-05-EX001",
+      "articleId": "IT-FON-05",
+      "claimIds": [
+        "IT-FON-05-C001"
+      ],
+      "italian": "figlio [ˈfiʎʎo], ragno [ˈraɲɲo], pesce [ˈpeʃʃe]",
+      "swedish": "son, spindel, fisk (trots enkel konsonantgrafik uttalas /ʎ, ɲ, ʃ/ alltid förlängda mellan vokaler)",
+      "analysis": "Intrinsisk gemination: dessa tre palatala fonem har fonetiskt lång realisation [ʎʎ, ɲɲ, ʃʃ] i intervokalisk position.",
+      "context": "Palatal intrinsisk gemination.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-GEMINAZIONE",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-05-EX002",
+      "articleId": "IT-FON-05",
+      "claimIds": [
+        "IT-FON-05-C001"
+      ],
+      "italian": "piazza [ˈpjat͡st͡sa] vs mezzo [ˈmɛd͡zd͡zo]",
+      "swedish": "torg (tonlös affrikata /t͡s/) vs halv/mitten (tonande affrikata /d͡z/)",
+      "analysis": "De två z-affrikatorna är intrinsiskt långa [t͡st͡s, d͡zd͡z] mellan vokaler; valet mellan tonlös och tonande är lexikalt betingat.",
+      "context": "Affrikator i uttalet.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

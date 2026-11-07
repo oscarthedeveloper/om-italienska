@@ -4,44 +4,39 @@ Detta dokument anger den exakta återupptagningspunkten för nästa session/etap
 
 ---
 
-## 1. Aktuell etapp: Fas 3, Batch 2 avslutad (Modul MET 100 % klar)
+## 1. Aktuell etapp: Fas 3, Batch 3 avslutad (FON 01, 02, 03, 05 klara)
 
-Samtliga 10 metod- och begreppsartiklar i Modul MET är nu fullständigt författade och validerade:
-- `IT-MET-01` (Grammatikans omfattning och läsvägar)
-- `IT-MET-02` (Form, funktion och betydelse)
-- `IT-MET-03` (Morfem, stam och böjningsdrag)
-- `IT-MET-04` (Fraser och konstituens)
-- `IT-MET-05` (Satsens argument och valens)
-- `IT-MET-06` (Språkliga bedömningar)
-- `IT-MET-07` (Källkritik och korpusmetod)
-- `IT-MET-08` (Teoretiska analyser)
-- `IT-MET-09` (Svensk och italiensk terminologi)
-- `IT-MET-10` (Att analysera en hel text)
+Följande artiklar i Modul FON (Fonetik och prosodi) har författats och validerats:
+- `IT-FON-01` (Ljud, bokstav och IPA)
+- `IT-FON-02` (Vokalsystemet)
+- `IT-FON-03` (Konsonantsystemet)
+- `IT-FON-04` (Enkla och långa konsonanter — sedan pilotfasen)
+- `IT-FON-05` (Palataler och affrikator)
 
-Totalt är **22 artiklar** (12 piloter + 10 MET) nu producerade och validerade med **0 fel och 0 varningar**.
+Totalt är **26 artiklar** nu producerade och validerade med **0 fel och 0 varningar**.
 
 ---
 
-## 2. Exakt nästa uppgift: Fas 3, Batch 3 (Modul FON: Fonetik och prosodi, Del 1)
+## 2. Exakt nästa uppgift: Fas 3, Batch 4 (Modul FON: Fonetik och prosodi, Del 2)
 
-I nästa etapp påbörjas produktionen av **Modul FON (Fonetik och prosodi)**. `IT-FON-04` är redan färdigställd sedan pilotfasen. Batch 3 omfattar de fyra första grundläggande artiklarna:
+I nästa etapp fortsätter vi produktionen av Modul FON med nästa grupp om fyra artiklar:
 
-1. **`IT-FON-01` (Ljud, bokstav och IPA):**
-   - *Obligatorisk täckning:* Fonem kontra allofon; bred och snäv transkription; deklarerad uttalsmodell (standarditalienska baserad på neutraliserat toskanskt uttal / RAI-norm).
-2. **`IT-FON-02` (Vokalsystemet):**
-   - *Obligatorisk täckning:* Det italienska sjuvokalsystemet i betonad stavelse (/i, e, ɛ, a, ɔ, o, u/) och femvokalsystemet i obetonad stavelse (/i, e, a, o, u/); öppet vs slutet e och o; regional variation och minimala par.
-3. **`IT-FON-03` (Konsonantsystemet):**
-   - *Obligatorisk täckning:* Artikulationsställe, artikulationssätt, tonande/tonlös; fullständig IPA-konsonantmatris; kontrastiva skillnader mot svenskt konsonantinventarium.
-4. **`IT-FON-05` (Palataler och affrikator):**
-   - *Obligatorisk täckning:* De specifika italienska palatalljuden /ɲ/ (*gn*), /ʎ/ (*gli*), /ʃ/ (*sc*), affrikatorna /t͡s, d͡z/ (*z*) och /t͡ʃ, d͡ʒ/ (*c, g* framför e/i); deras inneboende intervokaliska längd och distribution.
+1. **`IT-FON-06` (S och z i uttalet):**
+   - *Obligatorisk täckning:* Tonande och tonlösa realiseringar ([s] vs [z], [t͡s] vs [d͡z]); lexikala och regionala mönster utan skenbar mekanisk regel; intervokaliskt s i norr kontra söder.
+2. **`IT-FON-07` (Halvvokaler, diftonger och hiatus):**
+   - *Obligatorisk täckning:* /i/ och /u/ som vokal eller glide (/j, w/); stigande vs fallande diftonger; triftonger och hiatus; betoningsgränser (*fiume* vs *farmacìa* vs *paura*).
+3. **`IT-FON-08` (Stavelse och fonotax):**
+   - *Obligatorisk täckning:* Stavelsestruktur (ansats, kärna, koda), konsonantkluster, stavelsedelning (*sillabazione*) fonetiskt kontra ortografiskt; lånordsanpassning.
+4. **`IT-FON-09` (Ordaccent):**
+   - *Obligatorisk täckning:* Dynamisk tryckaccent; ordklasser efter betoningsplacering (*parole piane, tronche, sdrucciole, bisdrucciole*); accentbetingade homografer (*ancora* vs *ancòra*); enklis och betoningsbevarande.
 
 ---
 
-## 3. Förberedelser inför Batch 3
+## 3. Förberedelser inför Batch 4
 - Filer som berörs:
-  - `content/claims/FON.json` (utöka med claims för FON-01, 02, 03, 05)
-  - `content/examples/FON.json` (utöka med fonetiska minimipar och IPA-transkriptioner)
-  - `content/exercises/FON.json` (utöka med lyssnings- och transkriptionsövningar)
-  - `content/articles/FON/IT-FON-01.mdx`, `02.mdx`, `03.mdx`, `05.mdx`
+  - `content/claims/FON.json` (claims för FON-06, 07, 08, 09)
+  - `content/examples/FON.json` (exempel och IPA-analyser)
+  - `content/exercises/FON.json` (pedagogiska uppgifter)
+  - `content/articles/FON/IT-FON-06.mdx`, `07.mdx`, `08.mdx`, `09.mdx`
   - `content/registry/articles.json`
 - Valideringskommando: `node scripts/validate-content.js`.
