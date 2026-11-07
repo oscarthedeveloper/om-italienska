@@ -455,6 +455,296 @@
       ],
       "solution": "abbia (konjunktiv)",
       "explanation": "Icke-specifik obestämd referens samspelar direkt med konjunktiv i italiensk syntax."
+    },
+    {
+      "exerciseId": "IT-ART-07-Q001",
+      "articleId": "IT-ART-07",
+      "claimIds": [
+        "IT-ART-07-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur översätts 'Hundar skäller när de hör ljud' korrekt till italienska med generisk referens?",
+      "prompt": "Välj den grammatiskt korrekta meningen:",
+      "options": [
+        {
+          "text": "I cani abbaiano quando sentono rumori.",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan kräver bestämd artikel vid generiska påståenden i plural (i cani)."
+        },
+        {
+          "text": "Cani abbaiano quando sentono rumori.",
+          "correct": false,
+          "feedback": "Fel. Att utelämna artikeln i plural generiska satser är en typisk svensk interferens."
+        },
+        {
+          "text": "Dei cani abbaiano quando sentono rumori.",
+          "correct": false,
+          "feedback": "Fel. 'Dei cani' är partitiv artikel och betyder 'några specifika hundar', inte hundar som art."
+        }
+      ],
+      "solution": "I cani abbaiano quando sentono rumori.",
+      "explanation": "Generiska utsagor i italienskan fordrar bestämd artikel i antingen pluralis (i cani) eller singularis (il cane)."
+    },
+    {
+      "exerciseId": "IT-ART-07-Q002",
+      "articleId": "IT-ART-07",
+      "claimIds": [
+        "IT-ART-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur översätts ordspråket 'Tid är pengar' till italienska?",
+      "prompt": "Det korrekta italienska uttrycket lyder:",
+      "options": [
+        {
+          "text": "Il tempo è denaro.",
+          "correct": true,
+          "feedback": "Korrekt! Både 'il tempo' (med artikel) och 'denaro' (som predikativt massord) illustrerar standardnormen."
+        },
+        {
+          "text": "Tempo è denaro.",
+          "correct": false,
+          "feedback": "Fel. 'Tempo' kan inte stå naket som subjekt i en generisk sats i italienskan."
+        },
+        {
+          "text": "Un tempo è denaro.",
+          "correct": false,
+          "feedback": "Fel. 'Un tempo' betyder 'förr i tiden'."
+        }
+      ],
+      "solution": "Il tempo è denaro.",
+      "explanation": "Abstrakta begrepp som fungerar som subjekt kräver obligatorisk bestämd artikel i italienskan."
+    },
+    {
+      "exerciseId": "IT-ART-09-Q001",
+      "articleId": "IT-ART-09",
+      "claimIds": [
+        "IT-ART-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad händer med stadsnamnet 'Roma' när det förses med adjektivet 'antica'?",
+      "prompt": "Frasen 'det antika Rom' heter på italienska:",
+      "options": [
+        {
+          "text": "la Roma antica",
+          "correct": true,
+          "feedback": "Korrekt! När ett stadsnamn förses med ett modifierande attribut återinförs den bestämda artikeln obligatoriskt (la Roma antica)."
+        },
+        {
+          "text": "Roma antica",
+          "correct": false,
+          "feedback": "Fel. Utan artikel låter det ofullständigt och oidiomatiskt i standardstil."
+        },
+        {
+          "text": "il Roma antico",
+          "correct": false,
+          "feedback": "Fel. Stadsnamn är feminina i italienskan (la Roma)."
+        }
+      ],
+      "solution": "la Roma antica",
+      "explanation": "Stadsnamn som annars har nollartikel återfår bestämd artikel när de modifieras av adjektiv eller attribut."
+    },
+    {
+      "exerciseId": "IT-ART-09-Q002",
+      "articleId": "IT-ART-09",
+      "claimIds": [
+        "IT-ART-09-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken form är korrekt vid direkt tilltal till en professor?",
+      "prompt": "När du hälsar på professor Rossi i korridoren säger du:",
+      "options": [
+        {
+          "text": "Buongiorno, professor Rossi!",
+          "correct": true,
+          "feedback": "Korrekt! I direkt tilltal (vokativ) faller artikeln bort framför titeln: professor Rossi!"
+        },
+        {
+          "text": "Buongiorno, il professor Rossi!",
+          "correct": false,
+          "feedback": "Fel. Artikeln får aldrig sättas ut i direkt tilltal."
+        },
+        {
+          "text": "Buongiorno, professore Rossi!",
+          "correct": false,
+          "feedback": "Fel. Professore apokoperas regelbundet till professor framför efternamn."
+        }
+      ],
+      "solution": "Buongiorno, professor Rossi!",
+      "explanation": "Titlar tar bestämd artikel i omtal (il professor Rossi ha detto), men artikeln faller obligatoriskt bort i tilltal."
+    },
+    {
+      "exerciseId": "IT-ART-10-Q001",
+      "articleId": "IT-ART-10",
+      "claimIds": [
+        "IT-ART-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad innebär det om en italienare säger 'La domenica vado al mare'?",
+      "prompt": "Frasen 'La domenica vado al mare' betyder:",
+      "options": [
+        {
+          "text": "Varje söndag (vanemässigt på söndagarna) åker jag till havet",
+          "correct": true,
+          "feedback": "Korrekt! Bestämd artikel framför en veckodag signalerar en repetitiv vana ('på söndagarna')."
+        },
+        {
+          "text": "Nu på söndag (en specifik söndag) ska jag åka till havet",
+          "correct": false,
+          "feedback": "Fel. För en specifik söndag används nollartikel: 'Domenica vado al mare'."
+        },
+        {
+          "text": "I söndags åkte jag till havet",
+          "correct": false,
+          "feedback": "Fel. Satsen står i presens."
+        }
+      ],
+      "solution": "Varje söndag (vanemässigt på söndagarna) åker jag till havet",
+      "explanation": "Bestämd artikel framför veckodagar kodar vanemässig handling (il lunedì, la domenica)."
+    },
+    {
+      "exerciseId": "IT-ART-10-Q002",
+      "articleId": "IT-ART-10",
+      "claimIds": [
+        "IT-ART-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur uttrycks 'Jag tvättar mina händer' naturligt på italienska?",
+      "prompt": "Välj den korrekta och idiomatiska italienska meningen:",
+      "options": [
+        {
+          "text": "Mi lavo le mani.",
+          "correct": true,
+          "feedback": "Korrekt! Vid kroppsdelar (inalienabel possession) används reflexivt pronomen och bestämd artikel, aldrig possessivpronomen."
+        },
+        {
+          "text": "Lavo le mie mani.",
+          "correct": false,
+          "feedback": "Fel. Att använda possessivt pronomen här är en anglicism/svecism som uppfattas som onaturlig i italienskan."
+        },
+        {
+          "text": "Mi lavo mani.",
+          "correct": false,
+          "feedback": "Fel. Saknar obligatorisk bestämd artikel."
+        }
+      ],
+      "solution": "Mi lavo le mani.",
+      "explanation": "Kroppsdelar styrs av inalienabel possession: klitiskt reflexivt pronomen + bestämd artikel."
+    },
+    {
+      "exerciseId": "IT-ART-11-Q001",
+      "articleId": "IT-ART-11",
+      "claimIds": [
+        "IT-ART-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur många personer syftar frasen 'il segretario e tesoriere dell'associazione' på?",
+      "prompt": "I meningen 'Abbiamo applaudito il segretario e tesoriere dell'associazione':",
+      "options": [
+        {
+          "text": "En enda person som innehar båda funktionerna",
+          "correct": true,
+          "feedback": "Korrekt! När två substantiv delar en enda artikel syftar de på samma referent."
+        },
+        {
+          "text": "Två olika personer (en sekreterare och en kassör)",
+          "correct": false,
+          "feedback": "Fel. Om två personer avsågs hade artikeln upprepats: 'il segretario e il tesoriere'."
+        },
+        {
+          "text": "Hela styrelsen kollektivt",
+          "correct": false,
+          "feedback": "Fel. Konstruktionen är singular."
+        }
+      ],
+      "solution": "En enda person som innehar båda funktionerna",
+      "explanation": "Delad artikel indikerar referentiell identitet (en person med dubbla roller)."
+    },
+    {
+      "exerciseId": "IT-ART-11-Q002",
+      "articleId": "IT-ART-11",
+      "claimIds": [
+        "IT-ART-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Varför måste artikeln upprepas i frasen 'il fratello e la sorella'?",
+      "prompt": "Artikeln måste upprepas framför 'sorella' eftersom:",
+      "options": [
+        {
+          "text": "Substantiven har olika grammatiskt genus (maskulinum vs femininum)",
+          "correct": true,
+          "feedback": "Korrekt! Vid skiljaktigt genus kan en artikel inte ha skopus över båda orden; artikeln måste sättas ut vid varje led."
+        },
+        {
+          "text": "Det rör sig om släktskapsord",
+          "correct": false,
+          "feedback": "Fel. Regeln gäller alla substantiv med olika genus oavsett semantik."
+        },
+        {
+          "text": "Det är frivilligt att upprepa artikeln",
+          "correct": false,
+          "feedback": "Fel. '*Il fratello e sorella' är strikt agrammatiskt."
+        }
+      ],
+      "solution": "Substantiven har olika grammatiskt genus (maskulinum vs femininum)",
+      "explanation": "Skilda genus kräver separata kongruerande artiklar."
+    },
+    {
+      "exerciseId": "IT-ART-12-Q001",
+      "articleId": "IT-ART-12",
+      "claimIds": [
+        "IT-ART-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken strukturell skillnad skiljer svenskans 'den nya bilen' från italienskans 'la nuova macchina'?",
+      "prompt": "Skillnaden mellan 'den nya bilen' och 'la nuova macchina' är att:",
+      "options": [
+        {
+          "text": "Svenskan har dubbel bestämdhet (fristående artikel + slutartikel), medan italienskan endast har en enkel prenominal artikel",
+          "correct": true,
+          "feedback": "Korrekt! Svenskan markerar bestämdhet två gånger (den + -en), medan italienskan har en enda determinant framför frasen."
+        },
+        {
+          "text": "Italienskan saknar bestämd artikel vid adjektiv",
+          "correct": false,
+          "feedback": "Fel. Artikeln 'la' står framför adjektivet."
+        },
+        {
+          "text": "Svenskan saknar bestämd artikel",
+          "correct": false,
+          "feedback": "Fel. 'Den' är en bestämd artikel."
+        }
+      ],
+      "solution": "Svenskan har dubbel bestämdhet (fristående artikel + slutartikel), medan italienskan endast har en enkel prenominal artikel",
+      "explanation": "Svensk dubbel bestämdhet kontrasterar mot italiensk enkel bestämd artikel."
+    },
+    {
+      "exerciseId": "IT-ART-12-Q002",
+      "articleId": "IT-ART-12",
+      "claimIds": [
+        "IT-ART-12-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken mening är en korrekt italiensk översättning av 'Katter sover mycket'?",
+      "prompt": "Hur översätts 'Katter sover mycket' utan att begå ett interferensfel?",
+      "options": [
+        {
+          "text": "I gatti dormono molto.",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan kräver bestämd artikel vid generisk plural (i gatti), där svenskan har nollartikel (katter)."
+        },
+        {
+          "text": "Gatti dormono molto.",
+          "correct": false,
+          "feedback": "Fel. Direkta översättningar från svensk nollartikel är ett typiskt språkfel på italienska."
+        },
+        {
+          "text": "Dei gatti dormono molto.",
+          "correct": false,
+          "feedback": "Fel. Betyder 'några katter sover mycket', inte katter i allmänhet."
+        }
+      ],
+      "solution": "I gatti dormono molto.",
+      "explanation": "Generisk plural kräver bestämd artikel i italienskan."
     }
   ]
 }

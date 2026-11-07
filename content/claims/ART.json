@@ -861,6 +861,571 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-07"
       }
+    },
+    {
+      "claimId": "IT-ART-07-C001",
+      "articleId": "IT-ART-07",
+      "statement": "Italienskan kodar regelmässigt generisk referens (påståenden om en hel art, klass eller kategori) med bestämd artikel, antingen i singularis (il cane è fedele) som representant för arten, eller i pluralis (i cani sono fedeli), till skillnad från svenskan som i plural regelmässigt har nollartikel (hundar är trogna).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "generisk referens med bestämd artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kapitel V, §1.3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.1.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-07-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-07-C002",
+      "articleId": "IT-ART-07",
+      "statement": "Abstrakta substantiv och massubstantiv med universell eller allmängiltig referens kräver obligatoriskt bestämd artikel i italienskan (La vita è breve; L'oro è un metallo prezioso; Il tempo vola), där svenskan regelmässigt har nollartikel (Livet är kort; Guld är en ädelmetall).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "generiska massord och abstrakt med bestämd artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.4",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-07-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-07-C003",
+      "articleId": "IT-ART-07",
+      "statement": "Obestämd artikel i singularis kan också uttrycka generisk referens när individen betraktas som en godtycklig prototypisk representant för klassen (Un cane ha bisogno di affetto = vilken hund som helst behöver tillgivenhet).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "generisk referens med obestämd artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kapitel V, §3.2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-07-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-09-C001",
+      "articleId": "IT-ART-09",
+      "statement": "Geografiska namn på städer, som normalt står utan bestämd artikel (Roma, Firenze), återfår obligatoriskt bestämd artikel när de förses med ett modifierande attribut eller tidsbestämning (la Roma antica, la splendida Firenze del Rinascimento).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "bestämd artikel vid modifierade stadsnamn"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.39",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-09-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-09-C002",
+      "articleId": "IT-ART-09",
+      "statement": "En liten grupp suveräna stater och öar står regelmässigt utan bestämd artikel i italienskan (San Marino, Monaco, Cipro, Malta, Cuba), till skillnad från det stora flertalet länder som obligatoriskt tar artikel (l'Italia, la Francia).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "länder och öar utan artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.41",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.2.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-09-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-09-C003",
+      "articleId": "IT-ART-09",
+      "statement": "Titlar, yrken och hedersbenämningar tar obligatoriskt bestämd artikel när de föregår ett efternamn i refererande funktion (il presidente Rossi, il professor Bianchi), men tappar artikeln när de föregås av förnamn eller används i direkt tilltal (Professor Rossi, venga pure; Papa Francesco).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "artikelbruk vid titlar och personnamn"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.46-49",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.2.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-09-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-10-C001",
+      "articleId": "IT-ART-10",
+      "statement": "Vid veckodagar signalerar bestämd artikel vanemässig eller repetitiv handling (il lunedì = varje måndag, på måndagarna), medan nollartikel signalerar en specifik enskild tidpunkt (lunedì prossimo = nu på måndag).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "veckodagar med och utan artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.31",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.2.5",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-10-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-10-C002",
+      "articleId": "IT-ART-10",
+      "statement": "Vid inalienabel possession (kroppsdelar, personliga tillhörigheter och klädesplagg) använder italienskan reflexivt eller personligt dativpronomen tillsammans med bestämd artikel i stället för possessivt pronomen (mi lavo le mani, si toglie il cappotto, gli fa male la testa; ALDRIG *lavo le mie mani).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "inalienabel possession med bestämd artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.33",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kapitel V, §2.4",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.1.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-10-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-10-C003",
+      "articleId": "IT-ART-10",
+      "statement": "Tidsuttryck för klockslag och datum kräver obligatoriskt bestämd artikel (sono le tre; è l'una; il 5 maggio; nel 2026), liksom språknamn som objekt (studio l'italiano), med undantag för efter verbet parlare och prepositionen in där nollartikel är etablerad (parlo italiano, in italiano).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "klockslag, datum och språk med artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.32, IV.35",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.2.6",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-10-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-11-C001",
+      "articleId": "IT-ART-11",
+      "statement": "Vid samordning av två eller flera substantiv signalerar upprepad artikel två separata entiteter (il direttore e l'insegnante = två personer), medan en gemensam delad artikel indikerar en enda referent med dubbla roller (il direttore e insegnante Marco = en person med båda uppdragen).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "artikelns skopus vid samordning och referensidentitet"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.53-56",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kapitel V, §4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-11-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-11-C002",
+      "articleId": "IT-ART-11",
+      "statement": "När samordnade substantiv har olika genus eller numerus måste artikeln upprepas obligatoriskt framför varje led (il padre e la madre, i ragazzi e le ragazze; ALDRIG *il padre e madre eller *i ragazzi e ragazze).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "obligatorisk upprepning vid skilt genus eller numerus"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.54",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.4.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-11-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-11-C003",
+      "articleId": "IT-ART-11",
+      "statement": "Vid prepositionsfraser med samordning upprepas i regel både preposition och artikel för tydlighet och symmetri (nel parco e nella piazza, con il padre e con la madre), medan utelämnande av den andra prepositionen ger starkare semantisk sammansvetsning (con il padre e la madre).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "skopus vid samordnade prepositionsfraser"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.16",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-11-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-12-C001",
+      "articleId": "IT-ART-12",
+      "statement": "Svenskans dubbla bestämdhet (den stora boken, det nya huset) kontrasterar med italienskans strikt enkla prenominala artikelstruktur (il grande libro, la nuova casa), där substantivet aldrig förses med efterställd böjningsartikel.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kontrast dubbel bestämdhet vs enkel artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-12-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-12-C002",
+      "articleId": "IT-ART-12",
+      "statement": "Medan svenskan uttrycker bestämdhet enklitiskt i substantivets slut (boken, staden) saknar italienskan suffixartiklar och förlitar sig helt på proklitiska determinanter framför nominalfrasen (il libro, la città).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kontrast proklitisk vs enklitisk artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.1-2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-12-C003",
+      "articleId": "IT-ART-12",
+      "statement": "Den största interferensfällan mellan svenska och italienska rör generiska pluraler och abstrakter, där svenskan systematiskt använder nollartikel (bilar förorenar; tid är pengar) medan italienskan obligatoriskt fordrar bestämd artikel (le automobili inquinano; il tempo è denaro).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "interferens svensk nollartikel vs italiensk artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.3-4",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-12-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

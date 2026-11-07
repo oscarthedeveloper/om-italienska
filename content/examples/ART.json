@@ -532,6 +532,291 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-07"
       }
+    },
+    {
+      "exampleId": "IT-ART-07-EX001",
+      "articleId": "IT-ART-07",
+      "claimIds": [
+        "IT-ART-07-C001"
+      ],
+      "italian": "Il cane è un animale fedele, ma i gatti amano la solitudine.",
+      "swedish": "Hunden är ett troget djur, men katter älskar ensamhet.",
+      "analysis": "il cane använder singular bestämd artikel för att representera hela hundarten; i gatti använder plural bestämd artikel med samma generiska funktion.",
+      "context": "Generisk referens i singular och plural.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-07-EX002",
+      "articleId": "IT-ART-07",
+      "claimIds": [
+        "IT-ART-07-C002"
+      ],
+      "italian": "L'onestà è una virtù rara e il tempo vola via inesorabile.",
+      "swedish": "Ärlighet är en sällsynt dygd och tiden flyger obönhörligt iväg.",
+      "analysis": "l'onestà och il tempo kräver obligatorisk bestämd artikel i italienskan vid abstrakt och universell referens.",
+      "context": "Abstrakta substantiv och universella begrepp med generisk artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-07-EX003",
+      "articleId": "IT-ART-07",
+      "claimIds": [
+        "IT-ART-07-C003"
+      ],
+      "italian": "Un buon soldato deve saper mantenere il sangue freddo in ogni circostanza.",
+      "swedish": "En god soldat måste kunna behålla lugnet under alla omständigheter.",
+      "analysis": "un buon soldato fungerar som en prototypisk representant för hela soldatkategorin (obestämd generisk referens).",
+      "context": "Generisk funktion hos obestämd artikel.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-09-EX001",
+      "articleId": "IT-ART-09",
+      "claimIds": [
+        "IT-ART-09-C001"
+      ],
+      "italian": "Abbiamo camminato per le vie della Roma antica e della Firenze rinascimentale.",
+      "swedish": "Vi promenerade på gatorna i det antika Rom och renässansens Florens.",
+      "analysis": "Roma och Firenze tar normalt nollartikel, men när de förses med attributen antica och rinascimentale återinförs artikeln obligatoriskt (della Roma antica).",
+      "context": "Modifierade stadsnamn med bestämd artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-09-EX002",
+      "articleId": "IT-ART-09",
+      "claimIds": [
+        "IT-ART-09-C002"
+      ],
+      "italian": "Hanno trascorso le vacanze tra San Marino, Cipro e Cuba.",
+      "swedish": "De tillbringade semestern mellan San Marino, Cypern och Kuba.",
+      "analysis": "San Marino, Cipro och Cuba hör till de sällsynta stats- och önamn som i italienskan står utan bestämd artikel.",
+      "context": "Undantag: länder och öar utan artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-09-EX003",
+      "articleId": "IT-ART-09",
+      "claimIds": [
+        "IT-ART-09-C003"
+      ],
+      "italian": "Il professor Bianchi ha accolto gli studenti dicendo: 'Buongiorno, professore!'",
+      "swedish": "Professor Bianchi tog emot studenterna och sade: 'God morgon, professor!'",
+      "analysis": "il professor Bianchi tar artikel i omtal (tredje person), men tappar den i direkt tilltal (vokativ: buongiorno, professore!).",
+      "context": "Artikelsättning vid titlar i omtal kontra tilltal.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-10-EX001",
+      "articleId": "IT-ART-10",
+      "claimIds": [
+        "IT-ART-10-C001"
+      ],
+      "italian": "Il lunedì vado sempre in palestra, ma lunedì prossimo rimarrò a casa.",
+      "swedish": "På måndagarna (varje måndag) går jag alltid till gymmet, men nu på måndag stannar jag hemma.",
+      "analysis": "il lunedì med artikel anger vanemässig upprepning; lunedì prossimo utan artikel anger en specifik punkt i tiden.",
+      "context": "Veckodagar med och utan bestämd artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-10-EX002",
+      "articleId": "IT-ART-10",
+      "claimIds": [
+        "IT-ART-10-C002"
+      ],
+      "italian": "Prima di mangiare mi lavo le mani e mi tolgo la giacca.",
+      "swedish": "Innan jag äter tvättar jag händerna och tar av mig jackan.",
+      "analysis": "mi lavo le mani och mi tolgo la giacca använder reflexivt pronomen och bestämd artikel; possessivt pronomen (le mie mani) är felaktigt vid inalienabel possession.",
+      "context": "Inalienabel possession vid kroppsdelar och kläder.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-10-EX003",
+      "articleId": "IT-ART-10",
+      "claimIds": [
+        "IT-ART-10-C003"
+      ],
+      "italian": "L'esame comincia alle nove e studiamo l'italiano dal 2024.",
+      "swedish": "Tentamen börjar klockan nio och vi läser italienska sedan 2024.",
+      "analysis": "alle nove (artikel vid klockslag); l'italiano (artikel vid språk som objekt); dal 2024 (preposizione articolata vid årtal).",
+      "context": "Klockslag, årtal och språk med artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-11-EX001",
+      "articleId": "IT-ART-11",
+      "claimIds": [
+        "IT-ART-11-C001"
+      ],
+      "italian": "Ieri ho parlato con il direttore e l'insegnante, poi ho incontrato il compositore e pianista Verdi.",
+      "swedish": "Igår talade jag med rektorn och läraren (två personer), sedan träffade jag kompositören och pianisten Verdi (en person med båda rollerna).",
+      "analysis": "il direttore e l'insegnante (två artiklar = två personer); il compositore e pianista (en gemensam artikel = en och samma person).",
+      "context": "Skopus för bestämd artikel och referensidentitet.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-11-EX002",
+      "articleId": "IT-ART-11",
+      "claimIds": [
+        "IT-ART-11-C002"
+      ],
+      "italian": "Sul palco sono saliti il padre e la madre, seguiti dai ragazzi e dalle ragazze.",
+      "swedish": "Upp på scenen steg fadern och modern, följda av pojkarna och flickorna.",
+      "analysis": "När koordinerade substantiv har skilda genus (padre [m] vs madre [f]) eller numerus krävs obligatorisk upprepning av artikeln framför varje led.",
+      "context": "Obligatorisk artikelupprepning vid skiljaktigt genus/numerus.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-11-EX003",
+      "articleId": "IT-ART-11",
+      "claimIds": [
+        "IT-ART-11-C003"
+      ],
+      "italian": "I turisti passeggiavano nel parco e nella piazza adiacente.",
+      "swedish": "Turisterna promenerade i parken och på det intilliggande torget.",
+      "analysis": "Upprepning av nel och nella ger rytmisk och syntaktisk fullständighet i koordinerade prepositionsfraser.",
+      "context": "Skopus vid preposizioni articolate i samordning.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-12-EX001",
+      "articleId": "IT-ART-12",
+      "claimIds": [
+        "IT-ART-12-C001"
+      ],
+      "italian": "La nuova casa e il vecchio ponte sono stati fotografati da molti turisti.",
+      "swedish": "Det nya huset och den gamla bron fotograferades av många turister.",
+      "analysis": "Svenskan har dubbel bestämdhet (det nya hus-et); italienskan har strikt enkel prenominal artikel (la nuova casa).",
+      "context": "Kontrast mellan svensk dubbel bestämdhet och italiensk enkel bestämd artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-12-EX002",
+      "articleId": "IT-ART-12",
+      "claimIds": [
+        "IT-ART-12-C002"
+      ],
+      "italian": "Prendi la chiave e apri la porta.",
+      "swedish": "Ta nyckeln och öppna dörren.",
+      "analysis": "Svensk efterställd böjningsartikel (-n, -en) motsvaras i italienskan av fristående framförställd artikel (la chiave, la porta).",
+      "context": "Prenominal vs enklitisk artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-12-EX003",
+      "articleId": "IT-ART-12",
+      "claimIds": [
+        "IT-ART-12-C003"
+      ],
+      "italian": "I bambini hanno bisogno di affetto e la salute è la cosa più importante.",
+      "swedish": "Barn behöver tillgivenhet och hälsa är det viktigaste av allt.",
+      "analysis": "Svensk nollartikel i plural (barn) och vid abstrakt (hälsa) motsvaras i italienskan obligatoriskt av bestämd artikel (i bambini, la salute).",
+      "context": "Svensk nollartikel kontra italiensk obligatorisk generisk artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

@@ -4,43 +4,52 @@ Detta dokument anger den exakta återupptagningspunkten för nästa session/etap
 
 ---
 
-## 1. Aktuell etapp: Fas 3, Batch 10 avslutad (Modul ART Del 1 klar: IT-ART-01..06)
+## 1. Aktuell etapp: Fas 3, Batch 11 avslutad (Hela Modul ART 100 % fullbordad)
 
-De första sex artiklarna i **Modul ART (Artikelsystemet)** är nu fullständigt författade och validerade:
+Samtliga 12 artiklar i **Modul ART (Artikelsystemet och referens)** är nu fullständigt författade och validerade:
 - `IT-ART-01` (Bestämd artikel: hela paradigmet)
 - `IT-ART-02` (Obestämd artikel)
 - `IT-ART-03` (Preposition och artikel)
 - `IT-ART-04` (Partitiv artikel)
 - `IT-ART-05` (Nollartikel)
 - `IT-ART-06` (Definithet och specificitet)
-- (`IT-ART-08` [Possessiv och släktskap] författades redan i pilotfasen).
+- `IT-ART-07` (Generisk referens)
+- `IT-ART-08` (Possessiv och släktskapsord — pilot)
+- `IT-ART-09` (Artikel vid namn och geografi)
+- `IT-ART-10` (Tid, kroppsdelar och vardagskonstruktioner)
+- `IT-ART-11` (Artikelns skopus och återupptagning)
+- `IT-ART-12` (Svensk bestämdhet jämförd med italiensk)
 
-Därmed är **7 av 12 artiklar i Modul ART klara (58 %)** och totalt är **63 artiklar** producerade och validerade i hela projektet med **0 fel och 0 varningar**. Fyra hela moduler (**MET**, **FON**, **ORT**, **NOM**) är sedan tidigare 100 % fullbordade.
-
----
-
-## 2. Exakt nästa uppgift: Fas 3, Batch 11 (Fullborda Modul ART: IT-ART-07 samt IT-ART-09 t.o.m. IT-ART-12)
-
-I nästa etapp slutförs hela **Modul ART** till 100 % genom att författa de fem återstående artiklarna:
-
-1. **`IT-ART-07` (Generisk referens):**
-   - *Obligatorisk täckning:* Art-, individ- och massläsning; varför italienskan kräver bestämd artikel vid universella satser (*Il cane è fedele*, *I gatti amano il caldo*); jämförelse med nollartikel och plural.
-2. **`IT-ART-09` (Artikel vid namn och geografi):**
-   - *Obligatorisk täckning:* Fördjupning i geografisk och historisk onomastik: länder, öar, sjöar, floder, bergskedjor, stadsnamn med inbyggd artikel (*l'Aquila*, *la Spezia*), och efternamn.
-3. **`IT-ART-10` (Tid, kroppsdelar och vardagskonstruktioner):**
-   - *Obligatorisk täckning:* Veckodagar (*il lunedì* = varje måndag vs *lunedì* = på måndag); klockslag (*sono le tre*); inalienabel possession vid kroppsdelar och klädesplagg (*mi lavo le mani*, inte *\*le mie mani*; *si toglie il cappotto*).
-4. **`IT-ART-11` (Artikelns skopus och återupptagning):**
-   - *Obligatorisk täckning:* Samordning av nominalfraser (*il padre e la madre* vs *i padri e madri*); upprepad artikel för distinkta referenter vs delad artikel för en och samma entitet (*l'amico e collega* = samma person).
-5. **`IT-ART-12` (Svensk bestämdhet jämförd med italiensk):**
-   - *Obligatorisk täckning:* Kontrastiv genomgång av svenskans dubbla bestämdhet (*den stora boken*), efterställd slutartikel (*boken*), och italienskans strikt prenominala enkla determinanter; felanalys och översättningsstrategier.
+Fem hela moduler är därmed **100 % klara**: **MET (10/10)**, **FON (14/14)**, **ORT (12/12)**, **NOM (12/12)** och **ART (12/12)**.  
+Totalt är **68 artiklar** producerade och validerade med **0 fel och 0 varningar**.
 
 ---
 
-## 3. Handlingsplan för Batch 11
+## 2. Exakt nästa uppgift: Fas 3, Batch 12 (Modul VRB: Verbsystemets kärna, Del 1: IT-VRB-01 t.o.m. IT-VRB-07)
 
-1. Lägg till claims, exempel och övningar för de fem artiklarna i `content/claims/ART.json`, `content/examples/ART.json` och `content/exercises/ART.json`.
-2. Författa de fem MDX-artiklarna i `content/articles/ART/` enligt tiopunktskontraktet.
+I nästa etapp påbörjas den sista modulen i Produktionsvåg 1: **Modul VRB (Verbsystemets kärna: böjningsklasser, finita/infinita former och regelbunden morfologi)**. Denna modul omfattar 14 artiklar. Batch 12 täcker de sju första artiklarna:
+
+1. **`IT-VRB-01` (De tre regelbundna konjugationerna: -are, -ere, -ire):**
+   - *Obligatorisk täckning:* Temavokaler (*a*, *e*, *i*), personändelser i presens indikativ, stammorfologi.
+2. **`IT-VRB-02` (Verben på -ire med infixet -isc-):**
+   - *Obligatorisk täckning:* Inkoativa verb (*finire*, *capire*, *preferire* vs *dormire*, *partire*); betoningsmönster i presens indikativ och konjunktiv.
+3. **`IT-VRB-03` (Ortografiska anpassningar vid verbstamsändelser: -care, -gare, -ciare, -giare):**
+   - *Obligatorisk täckning:* Bevarande av velar (*pagare* $\rightarrow$ *paghi*) och bortfall av överflödigt *i* (*mangiare* $\rightarrow$ *mangi*).
+4. **`IT-VRB-04` (Verben essere och avere: fullständigt paradigm och funktion):**
+   - *Obligatorisk täckning:* Suppletiv morfologi, rötter från latin (*esse*, *sedere*, *habere*), autonom användning som huvudverb.
+5. **`IT-VRB-05` (Passato prossimo med regelbundna particip):**
+   - *Obligatorisk täckning:* Bildning av perfekt particip på *-ato*, *-uto*, *-ito*; val av hjälpverb med transitiva och intransitiva verb.
+6. **`IT-VRB-06` (Imperfetto: bildning och morfologi):**
+   - *Obligatorisk täckning:* De karaktäristiska v-ändelserna (*-avo*, *-evo*, *-ivo*); regelbundenhet kontra de historiska oregelbundna (*ero*, *facevo*, *dicevo*, *bevevo*).
+7. **`IT-VRB-07` (Futuro semplice: bildning och stamförändringar):**
+   - *Obligatorisk täckning:* Framtida ändelser (*-rò, -rai, -rà...*); synkope (*andare* $\rightarrow$ *andrò*, *dovere* $\rightarrow$ *dovrò*); assimilerade dubbelkonsonanter (*venire* $\rightarrow$ *verrò*, *volere* $\rightarrow$ *vorrò*).
+
+---
+
+## 3. Handlingsplan för Batch 12
+
+1. Skapa claims, exempel och övningar för `IT-VRB-01` t.o.m. `IT-VRB-07` i `content/claims/VRB.json`, `content/examples/VRB.json` och `content/exercises/VRB.json`.
+2. Författa MDX-artiklarna i `content/articles/VRB/` enligt det strikta tiopunktskontraktet.
 3. Uppdatera status till `drafted` i `content/registry/articles.json`.
 4. Kör valideringssviten `export PATH="/usr/local/bin:$PATH" && node scripts/validate-content.js`.
 5. Uppdatera `STATUS.md` och `NEXT.md` och committa till git.
-6. Efter Batch 11 är Modul ART 100 % klar och turen i Våg 1 kommer till den stora verbmodulen **VRB (Verbsystemets kärna)**!
