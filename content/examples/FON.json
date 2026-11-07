@@ -342,6 +342,158 @@
         "reviewer": "internal-model",
         "date": "2026-11-07"
       }
+    },
+    {
+      "exampleId": "IT-FON-06-EX001",
+      "articleId": "IT-FON-06",
+      "claimIds": [
+        "IT-FON-06-C001"
+      ],
+      "italian": "sbaglio [ˈzbaʎʎo] vs rosa [ˈrɔːza] vs casa [ˈkaːsa] / [ˈkaːza]",
+      "swedish": "misstag (tonande [z] före tonande b) vs ros (tonande [z] mellan vokaler) vs hus (traditionellt tonlöst i söder/Florens, tonande i norr och modern neutral standard)",
+      "analysis": "Illustration av s-distribution: obligatorisk assimilation framför tonande konsonant och geografisk variation i intervokalisk ställning.",
+      "context": "S-distribution.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CANEPARI-DIPI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-06-EX002",
+      "articleId": "IT-FON-06",
+      "claimIds": [
+        "IT-FON-06-C001"
+      ],
+      "italian": "stazione [statˈt͡sjoːne] vs organizzare [orɡanidˈd͡zaːre]",
+      "swedish": "station (tonlös affrikata /t͡s/ i -zione) vs organisera (tonande affrikata /d͡z/ i -izzare)",
+      "analysis": "Morfologiskt förutsägbart uttal av affrikatan z i produktiva italienska suffix.",
+      "context": "Z-suffixregler.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-07-EX001",
+      "articleId": "IT-FON-07",
+      "claimIds": [
+        "IT-FON-07-C001"
+      ],
+      "italian": "fiume [ˈfjuːme] vs paura [paˈuːra]",
+      "swedish": "flod (stigande diftong [ju] i en stavelse) vs rädsla (hiatus [a.u] över två stavelser)",
+      "analysis": "Kontrast mellan diftong (där obetonat i fungerar som halvvokal [j]) och hiatus (där betonat u bildar egen stavelsekärna).",
+      "context": "Diftong vs hiatus.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-DITTONGO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-07-EX002",
+      "articleId": "IT-FON-07",
+      "claimIds": [
+        "IT-FON-07-C001"
+      ],
+      "italian": "baita [ˈbajta] vs farmacia [farmaˈt͡ʃiːa]",
+      "swedish": "fjällstuga (fallande diftong [aj]) vs apotek (hiatus [i.a] med betoning på i)",
+      "analysis": "Fallande diftong med halvvokal i koda vs hiatus utlöst av ordaccent på suffixet -ìa.",
+      "context": "Fallande diftong och hiatus.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-08-EX001",
+      "articleId": "IT-FON-08",
+      "claimIds": [
+        "IT-FON-08-C001"
+      ],
+      "italian": "castello: fonetiskt [kasˈtɛl.lo] vs ortografiskt ca-stel-lo",
+      "swedish": "slott (fonetiskt tillhör s den första stavelsens koda, medan italiensk skolavstavning för s till följande stavelse)",
+      "analysis": "Åtskillnad mellan akustisk-fonetisk stavelsegräns och konventionell ortografisk avdelning.",
+      "context": "Stavelsedelning.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-SILLABA",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-08-EX002",
+      "articleId": "IT-FON-08",
+      "claimIds": [
+        "IT-FON-08-C001"
+      ],
+      "italian": "pane [ˈpaː.ne] vs panna [ˈpan.na]",
+      "swedish": "bröd (öppen stavelse -> lång vokal [aː]) vs grädde (sluten stavelse -> kort vokal [a] + lång konsonant [nː])",
+      "analysis": "Kompensatorisk kvantitet i italiensk stavelsestruktur: betonad vokal förlängs endast i öppen stavelse.",
+      "context": "Vokallängd i öppen stavelse.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CANEPARI-DIPI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-09-EX001",
+      "articleId": "IT-FON-09",
+      "claimIds": [
+        "IT-FON-09-C001"
+      ],
+      "italian": "àncora [ˈaŋkora] (attrezzo navale) vs ancòra [aŋˈkoːra] (di nuovo)",
+      "swedish": "ankare (proparoxiton, betoning på första stavelsen) vs ännu/igen (paroxiton, betoning på näst sista stavelsen)",
+      "analysis": "Minimalt par där betoningspositionen ensam avgör ordets lexikala identitet och betydelse.",
+      "context": "Accentminimala par.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-ACCENTO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-09-EX002",
+      "articleId": "IT-FON-09",
+      "claimIds": [
+        "IT-FON-09-C001"
+      ],
+      "italian": "dimentica [diˈmentika] -> dimenticatene [diˈmentikatene]",
+      "swedish": "glöm! -> glöm det åt dig! (basverbets accent stannar på första stavelsen trots två enklitiska pronomen)",
+      "analysis": "Enklisens lag: italienska klitiker flyttar inte det finita verbets primära tryckaccent, vilket ger upphov till bisdrucciole.",
+      "context": "Enklis och betoning.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

@@ -507,6 +507,51 @@
         "IT-FON-01",
         "IT-FON-02"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-ACCENTO",
+      "type": "encyclopedia-entry",
+      "title": "Accento",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Pietro Maturi",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/accento_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-FON-09"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-DITTONGO",
+      "type": "encyclopedia-entry",
+      "title": "Dittongo",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Pier Marco Bertinetto",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/dittongo_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-FON-07"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-SILLABA",
+      "type": "encyclopedia-entry",
+      "title": "Sillaba",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Pietro Maturi",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/sillaba_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-FON-08"
+      ]
     }
   ]
 }

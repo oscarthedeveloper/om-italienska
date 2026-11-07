@@ -339,6 +339,183 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-07"
       }
+    },
+    {
+      "claimId": "IT-FON-06-C001",
+      "articleId": "IT-FON-06",
+      "statement": "Grafemen <s> och <z> realiseras antingen tonlöst ([s], [t͡s]) eller tonande ([z], [d͡z]); <s> framför tonande konsonant assimileras obligatoriskt till tonande [z], medan intervokaliskt <s> uppvisar regional polarisering (tonande i norr, tonlöst i söder, och lexikalt i toskansk standard); grafemet <z> följer produktiva suffixmönster (-zione = [tt͡s], -izzare = [dd͡z]).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortoepi",
+          "regional variation"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "sibilanter och affrikator"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-CONSONANTI",
+          "locator": "Sibilanti e affricate",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§36-44)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CANEPARI-DIPI",
+          "locator": "S och Z uttal",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-06-EX001",
+        "IT-FON-06-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-FON-07-C001",
+      "articleId": "IT-FON-07",
+      "statement": "De slutna vokalerna /i/ och /u/ fungerar i obetonad ställning intill en vokal som halvvokaler/approximanter ([j] och [w]) och bildar stigande diftonger eller fallande diftonger; när huvudbetoningen faller på /i/ eller /u/ bryts diftongen till hiatus med två separata stavelser.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortoepi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "diftonger och hiatus"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-DITTONGO",
+          "locator": "Definizione e tipologia",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§22-28)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "Kap. 1.1 (Semivowels)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-07-EX001",
+        "IT-FON-07-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-FON-08-C001",
+      "articleId": "IT-FON-08",
+      "statement": "Italienskans stavelsestruktur följer universella sonoritetsprinciper; vid stavelsedelning hålls fonetisk stavelsegräns isär från skolortografisk avstavning; betonade vokaler är automatiskt fonetiskt långa i öppna stavelser ([ˈpaː.ne]) men korta i slutna stavelser ([ˈpan.na]).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortoepi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "stavelsestruktur och fonotax"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-SILLABA",
+          "locator": "Struttura sillabica e quantita",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§46-52)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CANEPARI-DIPI",
+          "locator": "Syllabification and length",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-08-EX001",
+        "IT-FON-08-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-FON-09-C001",
+      "articleId": "IT-FON-09",
+      "statement": "Italienskans ordaccent (accento tonico) är en fri, rörlig och distinktiv tryckaccent som särskiljer accentminimala par (t.ex. ancora vs ancòra); ord indelas efter betoningsposition i parole piane, tronche, sdrucciole och bisdrucciole; enklitiska pronomina flyttar inte basordets accent.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortoepi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "ordaccent och enklis"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-ACCENTO",
+          "locator": "Natura e funzioni dell accento",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§53-68)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "Kap. 1.4 (Stress)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-09-EX001",
+        "IT-FON-09-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

@@ -244,6 +244,134 @@
       ],
       "solution": "/ɲ/ (gn), /ʎ/ (gli), /ʃ/ (sc) samt affrikatorna /t͡s/ och /d͡z/ (z).",
       "explanation": "Dessa fem konsonantfonem är intrinsiskt geminerade intervokaliskt i standarditalienskt uttal."
+    },
+    {
+      "exerciseId": "IT-FON-06-Q001",
+      "articleId": "IT-FON-06",
+      "claimIds": [
+        "IT-FON-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera regeln för uttalet av grafemet <s>.",
+      "prompt": "I vilket av följande sammanhang är uttalet av grafemet <s> obligatoriskt tonande ([z]) i all standarditalienska?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Omedelbart före en tonande konsonant (t.ex. sbaglio, svelto, sdoganare).",
+          "correct": true,
+          "feedback": "Helt rätt! Framför tonande konsonanter (/b, d, g, v, m, n, l, r/) assimileras <s> alltid till tonande [z]."
+        },
+        {
+          "id": "opt-2",
+          "text": "I början av ord före vokal (t.ex. sole, sale).",
+          "correct": false,
+          "feedback": "Fel. I absolut uddljud före vokal är <s> alltid tonlöst [s]."
+        },
+        {
+          "id": "opt-3",
+          "text": "I slutet av lånord (t.ex. autobus, gas).",
+          "correct": false,
+          "feedback": "Nej, i ordslut är <s> normalt tonlöst [s]."
+        }
+      ],
+      "solution": "Omedelbart före en tonande konsonant (t.ex. sbaglio, svelto, sdoganare).",
+      "explanation": "Regressiv tonassimilation gör att /s/ framför tonande konsonanter obligatoriskt realiseras som tonande [z]."
+    },
+    {
+      "exerciseId": "IT-FON-07-Q001",
+      "articleId": "IT-FON-07",
+      "claimIds": [
+        "IT-FON-07-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan diftong och hiatus i italienska ord.",
+      "prompt": "Varför räknas vokalsekvensen i italienska farmacia som hiatus medan fiume innehåller en diftong?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Eftersom betoningen i farmacia faller på vokalen i (farmacì-a), vilket gör den till en självständig stavelsekärna.",
+          "correct": true,
+          "feedback": "Korrekt! När betoningen faller på /i/ eller /u/ kan den inte fungera som glidande halvvokal, utan bildar hiatus över två stavelser."
+        },
+        {
+          "id": "opt-2",
+          "text": "Eftersom farmacia är ett grekiskt lånord och lånord aldrig har diftonger.",
+          "correct": false,
+          "feedback": "Fel. Grekiska ord kan ha diftonger om betoningen inte bryter dem."
+        },
+        {
+          "id": "opt-3",
+          "text": "Eftersom bokstaven c framför i alltid skapar hiatus.",
+          "correct": false,
+          "feedback": "Nej, konsonanten påverkar inte diftongeringen i vokalkärnan."
+        }
+      ],
+      "solution": "Eftersom betoningen i farmacia faller på vokalen i (farmacì-a), vilket gör den till en självständig stavelsekärna.",
+      "explanation": "Betoning på en sluten vokal intill en annan vokal bryter diftongeringen och tvingar fram hiatus."
+    },
+    {
+      "exerciseId": "IT-FON-08-Q001",
+      "articleId": "IT-FON-08",
+      "claimIds": [
+        "IT-FON-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå sambandet mellan stavelseöppning och vokallängd.",
+      "prompt": "Varför har vokalen a i italienska pane långt uttal ([aː]) medan samma vokal i panna har kort uttal ([a])?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "I pane står vokalen i en öppen stavelse (pa-ne), medan den i panna står i en sluten stavelse (pan-na).",
+          "correct": true,
+          "feedback": "Utmärkt! Italienska betonade vokaler är automatiskt långa i öppna icke-slutstavelser, men korta i slutna stavelser."
+        },
+        {
+          "id": "opt-2",
+          "text": "Eftersom pane har färre bokstäver än panna.",
+          "correct": false,
+          "feedback": "Bokstavsantalet är inte den fonologiska orsaken."
+        },
+        {
+          "id": "opt-3",
+          "text": "Eftersom pane är ett substantiv och panna är ett adjektiv.",
+          "correct": false,
+          "feedback": "Båda är substantiv; ordklass påverkar inte stavelsekvantiteten."
+        }
+      ],
+      "solution": "I pane står vokalen i en öppen stavelse (pa-ne), medan den i panna står i en sluten stavelse (pan-na).",
+      "explanation": "Italienskans stavelsefonotax föreskriver kompensatorisk längd: en stavelse har antingen lång vokal och kort konsonant ([ˈpaː.ne]) eller kort vokal och lång konsonant ([ˈpan.na])."
+    },
+    {
+      "exerciseId": "IT-FON-09-Q001",
+      "articleId": "IT-FON-09",
+      "claimIds": [
+        "IT-FON-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera betoningsmönster vid enklis.",
+      "prompt": "Vilken typ av betoningsmönster uppstår när två klitiska pronomen hakas på imperativen dimentica (-> dimenticatene)?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Parola bisdrucciola (betoning på fjärde stavelsen från slutet).",
+          "correct": true,
+          "feedback": "Exakt! di-MÈN-ti-ca-te-ne behåller basverbets accent på men, vilket hamnar fyra stavelser bakåt."
+        },
+        {
+          "id": "opt-2",
+          "text": "Parola tronca (betoning på sista stavelsen).",
+          "correct": false,
+          "feedback": "Nej, enklis flyttar inte accenten till sista stavelsen."
+        },
+        {
+          "id": "opt-3",
+          "text": "Parola piana (betoning på näst sista stavelsen).",
+          "correct": false,
+          "feedback": "Nej, klitikerna flyttar inte primärodet till te."
+        }
+      ],
+      "solution": "Parola bisdrucciola (betoning på fjärde stavelsen från slutet).",
+      "explanation": "Eftersom enklitiska pronomen inte flyttar verbets primärbetoning, leder kombinationen av en proparoxiton (dimentica) med två klitiker till en bisdrucciola (di-mèn-ti-ca-te-ne)."
     }
   ]
 }

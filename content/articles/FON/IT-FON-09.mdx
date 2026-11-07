@@ -1,0 +1,160 @@
+---
+id: "IT-FON-09"
+title: "Ordaccent"
+slug: "ordaccent"
+module: "FON"
+wave: 1
+prerequisites: ["IT-FON-01", "IT-FON-02", "IT-FON-08"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-FON-09-C001"]
+sources: ["SRC-TRECCANI-ACCENTO", "SRC-SERIANNI-1989", "SRC-MAIDEN-2007"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-07"
+---
+
+# Ordaccent (Accento tonico ed enclisi)
+
+## 1. Situation: Var hamnar trycket – och vad händer när man gissar fel?
+
+I språk som finska, tjeckiska eller ungerska är betoningen helt förutsägbar: trycket faller alltid på ordets allra första stavelse. I franskan faller trycket regelbundet på den sista stavelsen i en fras.
+
+I italienskan finns ingen sådan mekanisk garanti. Italienskans ordaccent (*accento tonico*) är **fri, dynamisk och distinktiv**:
+- Säger du **àncora** [ˈaŋkora] talar du om ett *fartygsankare*.
+- Säger du **ancòra** [aŋˈkoːra] betyder det *ännu, fortfarande, igen*.
+- Säger du **prìncipi** [ˈprint͡ʃipi] talar du om *furstar/prinsar*.
+- Säger du **princìpi** [prinˈt͡ʃiːpi] talar du om *moraliska grundprinciper*.
+
+Än mer fascinerande blir det när pronomen hakas på verb i befallningar: i *dimenticatene* (glöm det!) ligger betoningen hela fyra stavelser från slutet!
+
+Frågan artikeln besvarar är: *Hur fungerar italienskans dynamiska tryckaccent, vilka är de fyra traditionella betoningsklasserna (piane, tronche, sdrucciole, bisdrucciole), hur påverkar enklis ordets rytm, och varför får vi inte förväxla tonisk accent med grafisk skriftaccent?*
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel (Den italienska ordaccentens natur och klassificering):**  
+> 1. **Dynamisk tryckaccent:**  
+>    Italienskans ordaccent är en ren **tryckaccent (*accento intensivo*)** som kännetecknas av ökad ljudstyrka, högre tonhöjd och vokalens förlängning i öppna stavelser. Den har ingen tonal ordaccent (som svenskans grav accent).  
+> 2. **Klassificering efter stavelseposition:**  
+>    Varje flerstavigt italienskt ord tillhör en av följande fyra kategorier (räknat bakifrån):  
+>    - **Parole tronche (oxitoner):** Betonade på **sista stavelsen** (*città, virtù, parlò*). Kräver obligatorisk skriftaccent.  
+>    - **Parole piane (paroxitoner):** Betonade på **näst sista stavelsen** (*pa-ne, ca-sa, par-la-re*). Detta är den absolut vanligaste typen (ca 80 % av ordförrådet).  
+>    - **Parole sdrucciole (proparoxitoner):** Betonade på **tredje stavelsen från slutet** (*ta-vo-lo, me-di-co, fa-ci-le*).  
+>    - **Parole bisdrucciole (preproparoxitoner):** Betonade på **fjärde stavelsen från slutet**. Förekommer i 3:e person plural presens av vissa verb (*a-bi-ta-no, te-le-fo-na-no*) samt vid enklis.  
+> 3. **Enklisens bevarandelag:**  
+>    Klitiska pronomina (*mi, ti, lo, la, ci, vi, ne*) som hakas på ett verb flyttar **aldrig** basverbets primära tryckaccent: *pòrtalo* [ˈpɔrtalo], *dimentìcatene* [diˈmentikatene].
+
+---
+
+## 3. Analyserat grundexempel
+
+Vi undersöker accentminimala par och enklis i autentisk analys:
+
+<div className="example-box" lang="it">
+  <p className="it-text"><strong>1. Minimalt par: àncora [ˈaŋkora] (attrezzo navale) vs ancòra [aŋˈkoːra] (di nuovo)<br/>2. Enklis: dimentica [diˈmentika] -> dimenticatene [diˈmentikatene]</strong></p>
+  <p className="sv-text"><em>1. àncora är proparoxiton (betoning på första stavelsen); ancòra är paroxiton (betoning på näst sista stavelsen).<br/>2. Vid tillägg av de två klitikerna te och ne förskjuts inte betoningen; den stannar på stavelsen men, vilket skapar en bisdrucciola.</em></p>
+</div>
+
+### Fler belysande minimala par:
+- **capitano** [kapiˈtaːno] (kapten, *parola piana*) vs **capitano** [ˈkaːpitano] (de inträffar, *parola sdrucciola*) vs **capitanò** [kapitaˈnɔ] (han ledde, *parola tronca*)
+- **subito** [ˈsuːbito] (genast, *parola sdrucciola*) vs **subìto** [suˈbiːto] (uthärdat/drabbat, particip av *subire*, *parola piana*)
+- **legge** [ˈlɛdd͡ʒe] (lag, *parola piana*) vs **legge** [ˈledd͡ʒe] (han läser, *parola piana* med sluten vokal)
+- **abito** [ˈaːbito] (kostym/klädsel, *parola sdrucciola*) vs **abito** [aˈbiːto] (jag bor, *parola piana*)
+
+---
+
+## 4. De fyra betoningsklasserna i översikt
+
+```mermaid
+flowchart LR
+    subgraph Klasser["De fyra italienska betoningsklasserna"]
+        direction TB
+        T["1. Parole tronche<br/>(Betoning på sista stavelsen)<br/>città, caffè, partirà"]
+        P["2. Parole piane (~80 %)<br/>(Betoning på näst sista stavelsen)<br/>milano, lavoro, vedere"]
+        S["3. Parole sdrucciole<br/>(Betoning på 3:e stavelsen bakifrån)<br/>musica, camera, celebre"]
+        B["4. Parole bisdrucciole<br/>(Betoning på 4:e stavelsen bakifrån)<br/>indicano, telefonano, mandamelo"]
+    end
+```
+
+### Statistisk fördelning i italienskan:
+1. **Parole piane (näst sista stavelsen):** Den absoluta normen i språket. Om du inte vet var ett italienskt ord betonas är sannolikheten cirka 80 % att det är betonat på näst sista stavelsen.
+2. **Parole sdrucciole:** Mycket frekventa i det latinska arvet, men orsak till osäkerhet för utlänningar eftersom skriften inte markerar dem (*origine, periodo, replica, secolo*).
+3. **Parole tronche:** Historiskt uppkomna genom apokope (*cittade* $\rightarrow$ *città*, *virtute* $\rightarrow$ *virtù*) eller i framtidsformer (*parlerò, farà*).
+
+---
+
+## 5. Enklis: Hur pronomina förlänger ordet bakåt
+
+När klitiska objektpronomina hakas på en imperativ, infinitiv eller gerundium smälter de samman grafiskt med verbet till ett enda ortografiskt ord:
+
+- **Imperativ med ett pronomen:**  
+  *porta* [ˈpɔrta] + *lo* $\rightarrow$ **pòrtalo** [ˈpɔrtalo] (*parola sdrucciola*)
+- **Imperativ med två pronomen:**  
+  *porta* [ˈpɔrta] + *me* + *lo* $\rightarrow$ **pòrtamelo** [ˈpɔrtamelo] (*parola bisdrucciola*)
+- **Imperativ av sdrucciola med två pronomen:**  
+  *ordina* [ˈordina] + *me* + *lo* $\rightarrow$ **òrdinamelo** [ˈordinamelo] (*parola trisdrucciola*, betoning på 5:e stavelsen från slutet!).
+
+> [!IMPORTANT]
+> Lägg märke till att den italienska tryckaccenten sitter som cementerad på verbets stamvokal. Den vandrar **aldrig** med pronomina bakåt i ordet.
+
+---
+
+## 6. Tonisk accent kontra grafisk skriftaccent
+
+Ett av de vanligaste missförstånden bland inlärare är att förväxla språkljudets betoning (*accento tonico*) med det skrivna tecknet på papperet (*accento grafico*):
+
+| Begrepp | Vad är det? | Var finns det? | När skrivs det ut i text? |
+| :--- | :--- | :--- | :--- |
+| **Accento tonico (hörbar betoning)** | Den fysiologiska tryckaccenten som hörs med örat. | Finns i **varje** flerstavigt italienskt ord utan undantag. | Markeras inte i normal text (endast i lexikon: *àncora*). |
+| **Accento grafico (skrivet tecken)** | Det fysiska diakritiska tecknet (`´` eller `` ` ``) ovanför en vokal. | Finns endast i specifika skriftliga positioner. | **Obligatoriskt:**<br/>1. På alla flerstaviga ord betonade på sista stavelsen (*città, perché*).<br/>2. På specifika enstaviga homografer för att undvika förväxling (*dà* verb vs *da* prep; *è* verb vs *e* konj; *sì* ja vs *si* pronomen). |
+
+---
+
+## 7. Homografer som skiljs av accent i skrift
+
+För att undvika missförstånd i skrift har italienskan en sluten grupp enstaviga ord där grafisk accent är strikt obligatorisk:
+
+- **è** (är, verb) vs **e** (och, konjunktion)
+- **dà** (ger, verb) vs **da** (från, preposition) vs **da'** (ge!, imperativ med apokope)
+- **lì / là** (där, adverb) vs **li / la** (dem/henne, pronomen)
+- **sì** (ja, adverb) vs **si** (sig, klitiskt pronomen)
+- **tè** (te, dryck) vs **te** (dig, betonat pronomen)
+- **sé** (sig själv, starkt pronomen) vs **se** (om, konjunktion)
+- **né** (varken/inte heller) vs **ne** (därav, partitiv klitiker)
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+| Svensk betoningsvana | Italiensk betoningsverklighet | Råd till svensktalande |
+| :--- | :--- | :--- |
+| **Svensk tvåtoppsaccent (grav accent):** Svenskar uttalar flerstaviga ord med en musikalisk melodi som går upp och ner (*àn-den* vs *án-den*). | Italienskan har **bara en enda skarp trycktopp per ord**. | Tänk på betoning som ren kraft/volym och vokalöppning, inte som en sjungande melodikurva. |
+| **Gissa på förstatryck:** Svenskar betonar spontant första stavelsen i långa ord. | Flertalet italienska ord är **parole piane** (tryck på näst sista stavelsen). | När du tvekar: lägg trycket på näst sista stavelsen (*Milàno*, *domàni*, *ragàzzo*). |
+| **Att flytta accenten vid klitiker:** Man frestas att flytta trycket till klitiken (*"portàlo"*). | Basordets betoning är **orubblig** (*pòrtalo*). | Håll fast stamvokalens tryck som ett ankare när du lägger till ändelser. |
+
+---
+
+## 9. Diagnostisk träning och checklista
+
+När du läser ett okänt italienskt ord:
+1. **Har ordet ett skrivet accenttecken på slutet?** Då är det en *parola tronca* (*caffè, università*) – lägg allt tryck på sista stavelsen!
+2. **Är ordet omarkerat?** Testa näst sista stavelsen (80 % chans).
+3. **Kontrollera i ordbok:** Om ordet är en *parola sdrucciola* (*origine, periodo*), lär dig det som en fast ljudbild.
+4. **Vid sammansatta imperativer:** Håll kvar verbets ursprungliga betoning (*dì-me-lo, fàt-te-lo*).
+
+---
+
+## 10. Sammanfattning och källor
+
+- **Fri tryckaccent:** Italienskans ordaccent är distinktiv och skiljer minimala par (*àncora* vs *ancòra*).
+- **Fyra klasser:** Tronche (sista), piane (näst sista, ~80 %), sdrucciole (tredje bakifrån) och bisdrucciole (fjärde bakifrån).
+- **Enklis:** Klitiska pronomina flyttar aldrig basordets primära accent.
+- **Skriftaccent:** Obligatorisk på flerstaviga slutbetonade ord och distinktiva enstaviga homografer (*è, dà, lì, sì*).
+
+### Källhänvisningar:
+- **Treccani Enciclopedia dell'Italiano:** Pietro Maturi, *Accento* (2010).
+- **Luca Serianni:** *Grammatica italiana* (UTET, 1989), Kapitel I: *Fonetica e grafematica* (§53–68: *L'accento*).
+- **Martin Maiden & Cecilia Robustelli:** *A Reference Grammar of Modern Italian* (Hodder Arnold, 2007), Kapitel 1.4 (*Stress*).
