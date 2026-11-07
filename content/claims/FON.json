@@ -516,6 +516,229 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-07"
       }
+    },
+    {
+      "claimId": "IT-FON-10-C001",
+      "articleId": "IT-FON-10",
+      "statement": "Raddoppiamento fonosintattico (RF) är en prosodiskt och historiskt betingad förlängning av ordinitial konsonant efter specifika utlösare (starka enstaviga ord, oxitoner, samt vissa paroxitoner som come, dove, qualche); RF är obligatoriskt i toskansk, romersk och neutral standard men saknas i spontant norditalienskt regionalt tal.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortoepi",
+          "regional variation"
+        ],
+        "region": [
+          "central- och syditalienska / neutral standard"
+        ],
+        "construction": "raddoppiamento fonosintattico"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-RADDOPPIAMENTO",
+          "locator": "Definizione e condizioni fonotattiche",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§69-78)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CANEPARI-DIPI",
+          "locator": "Regole del rafforzamento",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-10-EX001",
+        "IT-FON-10-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-FON-11-C001",
+      "articleId": "IT-FON-11",
+      "statement": "I sammanhängande tal genomgår yttranden systematiska reduktioner, kontextuell assimilation, elision och länkning över ordgränser, medan italienska vokaler till skillnad från germanska språk behåller ren klang utan reduktion till schwa.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "spontant tal",
+          "allegro-stil"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "fonetik i sammanhängande tal"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-CANEPARI-DIPI",
+          "locator": "Fonotattica della catena parlata",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-DARCHILLE-2010",
+          "locator": "Kapitel 4 (Il parlato)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-KIPARLA-CORPUS",
+          "locator": "Fonetisk variation i talspråk",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-11-EX001",
+        "IT-FON-11-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-FON-12-C001",
+      "articleId": "IT-FON-12",
+      "statement": "Italienskans intonationskonturer förmedlar modalitet och informationsstruktur: påståenden har fallande kadens, polära ja/nej-frågor har markant stigande slutkontur, frågeordsfrågor har oftast fallande kontur, och kontrastivt fokus markeras med melodisk expansion och tonhöjdstopp.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "talat"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "intonation och fokus"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-INTONAZIONE",
+          "locator": "Profili intonativi dell italiano",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "Kap. 1.5 (Intonation)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CANEPARI-DIPI",
+          "locator": "Intonazione enunciativa e interrogativa",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-12-EX001",
+        "IT-FON-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-FON-13-C001",
+      "articleId": "IT-FON-13",
+      "statement": "Svensktalande uppvisar förutsägbara interferenser vid italienskt uttal: aspiration av klusiler (p, t, k), tonal grav accent på flerstaviga ord, reduktion av obetonade vokaler till schwa, supradental bildning vid r + dental, samt felläsning av palataler (gn, gl) och affrikatan z.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "didaktik",
+          "kontrastiv fonetik"
+        ],
+        "region": [
+          "italienska för svenskspråkiga"
+        ],
+        "construction": "uttalsinterferens"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-CANEPARI-DIPI",
+          "locator": "Pronuncia per stranieri",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§1-45)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "Kap. 1.1-1.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-13-EX001",
+        "IT-FON-13-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-FON-14-C001",
+      "articleId": "IT-FON-14",
+      "statement": "Modern italiensk uttalsnorm rymmer ett spektrum från traditionell ortoepi via modern neutral standard (italiano neutro moderno) till bildade regionala varianter (nordlig, romersk, sydlig); ingen regional variant får stämplas som felaktig enbart på grund av sitt geografiska ursprung.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "sociolingvistik",
+          "ortoepi",
+          "standard"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "regional uttalsvariation"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERRUTO-1987",
+          "locator": "Kap. 2 (La differenziazione regionale)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-DARCHILLE-2010",
+          "locator": "Kap. 4 (Varietà regionali)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CANEPARI-DIPI",
+          "locator": "Le pronunce regionali",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-FON-14-EX001",
+        "IT-FON-14-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

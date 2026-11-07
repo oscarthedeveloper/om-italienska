@@ -494,6 +494,196 @@
         "reviewer": "internal-model",
         "date": "2026-11-07"
       }
+    },
+    {
+      "exampleId": "IT-FON-10-EX001",
+      "articleId": "IT-FON-10",
+      "claimIds": [
+        "IT-FON-10-C001"
+      ],
+      "italian": "a casa [ak ˈkaːza], tre cani [trek ˈkaːni], è vero [ɛv ˈveːro], va bene [vab ˈbɛːne]",
+      "swedish": "hemma (till huset), tre hundar, det är sant, det blir bra (starka enstaviga ord utlöser automatisk förlängning av efterföljande konsonant i standarduttal)",
+      "analysis": "Illustration av raddoppiamento fonosintattico (RF) utlöst av starka enstaviga ord i talflödet.",
+      "context": "Raddoppiamento med enstaviga ord.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-RADDOPPIAMENTO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-10-EX002",
+      "articleId": "IT-FON-10",
+      "claimIds": [
+        "IT-FON-10-C001"
+      ],
+      "italian": "andò via [anˈdɔv ˈviːa], caffè nero [kafˈfɛn ˈneːro], soprattutto, davvero, chissà",
+      "swedish": "han gick sin väg, svart kaffe, framför allt, verkligen, vem vet (RF utlöst av oxitoner samt sammanskrivna ord med synlig ortografisk gemination)",
+      "analysis": "RF utlöst av slutbetonade ord samt historisk lexikalisering med synlig dubbelkonsonant i skrift.",
+      "context": "Oxiton-RF och lexikalisering.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-11-EX001",
+      "articleId": "IT-FON-11",
+      "claimIds": [
+        "IT-FON-11-C001"
+      ],
+      "italian": "lento: [o ˈvisto un ˈfilm] vs allegro: [l‿o ˈvisto ˈjɛːri]",
+      "swedish": "långsamt och formellt mot snabbt och spontant tal med obruten vokalbindning utan glottisstöt",
+      "analysis": "Sammanhängande tal i italienskan binds med legato utan den glottala ocklusion [ʔ] som är vanlig i tyska och svenska.",
+      "context": "Legato i sammanhängande tal.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CANEPARI-DIPI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-11-EX002",
+      "articleId": "IT-FON-11",
+      "claimIds": [
+        "IT-FON-11-C001"
+      ],
+      "italian": "non posso [nom ˈpɔsso] vs con te [kon ˈte]",
+      "swedish": "jag kan inte vs med dig (sandhi-assimilation av nasal över ordgräns i snabbt tal)",
+      "analysis": "Fonetisk anpassning av nasal i stavelsekoda vid övergång till nästa ord.",
+      "context": "Sandhi-assimilation.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-DARCHILLE-2010",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-12-EX001",
+      "articleId": "IT-FON-12",
+      "claimIds": [
+        "IT-FON-12-C001"
+      ],
+      "italian": "Arriva domani. (H* L%) vs Arriva domani? (L* H%)",
+      "swedish": "Han kommer imorgon (fallande intonation) vs Kommer han imorgon? (skarp stigande melodikurva på sista stavelsen)",
+      "analysis": "Intonationsmässig kontrast mellan deklarativt påstående och polär ja/nej-fråga med identisk syntaktisk ordföljd.",
+      "context": "Deklarativ vs interrogativ intonation.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-INTONAZIONE",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-12-EX002",
+      "articleId": "IT-FON-12",
+      "claimIds": [
+        "IT-FON-12-C001"
+      ],
+      "italian": "MARCO ha chiamato (non Luca) vs Marco ha CHIAMATO (ha fatto proprio la telefonata)",
+      "swedish": "MARCO har ringt (inte Luca) vs Marco har faktiskt RINGT (inte bara skrivit)",
+      "analysis": "Kontrastivt fokus realiserat genom tonalt lyft och durationell förstärkning av det fokuserade konstituentet.",
+      "context": "Kontrastivt fokus.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-13-EX001",
+      "articleId": "IT-FON-13",
+      "claimIds": [
+        "IT-FON-13-C001"
+      ],
+      "italian": "pane [ˈpaːne] (inte *[pʰaːnə]) och tempo [ˈtɛmpo] (inte *[tʰɛmpʊ])",
+      "swedish": "bröd och tid (italienska kräver strikt oaspirerad klusil och ren obetonad slutvokal)",
+      "analysis": "Klassisk svensk brytningsfälla: aspiration av p/t och vokalreduktion av slutvokalen till schwa.",
+      "context": "Svensk interferens vid klusiler och vokaler.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CANEPARI-DIPI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-13-EX002",
+      "articleId": "IT-FON-13",
+      "claimIds": [
+        "IT-FON-13-C001"
+      ],
+      "italian": "porta [ˈpɔrta] (inte *[pʰɔʈa]) och lasagna [laˈzaɲɲa] (inte *[laˈsaɡna])",
+      "swedish": "dörr (rullande r + apiko-dentalt t utan retroflex) och lasagne (palatal nasal [ɲɲ] utan hårt g)",
+      "analysis": "Svensk interferens: tendens till supradental konsonant och felläsning av digrafen gn.",
+      "context": "Supradentaler och palataler.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-14-EX001",
+      "articleId": "IT-FON-14",
+      "claimIds": [
+        "IT-FON-14-C001"
+      ],
+      "italian": "bene: [ˈbeːne] (nordligt slutet e) vs [ˈbɛːne] (toskanskt öppet e); cosa: [ˈkɔːza] (nordligt tonande s) vs [ˈkɔːsa] (toskanskt/romerskt tonlöst s)",
+      "swedish": "bra och sak (regionala modeller som båda accepteras i bildat tal i Italien)",
+      "analysis": "Sociolingvistisk variation i regional standard: det norditalienska mönstret har stark prestige i medier medan toskanska bevarar traditionell ortoepi.",
+      "context": "Regionala uttalsmodeller.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERRUTO-1987",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-FON-14-EX002",
+      "articleId": "IT-FON-14",
+      "claimIds": [
+        "IT-FON-14-C001"
+      ],
+      "italian": "gorgia toscana: la casa [la ˈhaːsa] (dialektalt/lokalt) vs standard [la ˈkaːza] / [la ˈkaːsa]",
+      "swedish": "toskansk spirantisering (gorgia) räknas som dialektalt drag och ingår inte i neutral standard",
+      "analysis": "Avgränsning mellan regional accent och subnormativa dialektdrag i modern italienska.",
+      "context": "Dialektdrag vs neutral standard.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-DARCHILLE-2010",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

@@ -1,0 +1,175 @@
+---
+id: "IT-FON-11"
+title: "Sammanhängande tal"
+slug: "sammanhangande-tal"
+module: "FON"
+wave: 1
+prerequisites: ["IT-FON-01", "IT-FON-03", "IT-FON-08", "IT-FON-10"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-FON-11-C001"]
+sources: ["SRC-CANEPARI-DIPI", "SRC-DARCHILLE-2010", "SRC-KIPARLA-CORPUS"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-07"
+---
+
+# Sammanhängande tal (Fonetica della catena parlata)
+
+## 1. Situation: Talets flöde är inte en rad isolerade ord
+
+När vi slår upp ord i en ordbok ser vi dem isolerade:
+- *non* [non]
+- *posso* [ˈpɔsso]
+- *andare* [anˈdaːre]
+- *a* [a]
+- *Roma* [ˈroːma]
+
+Men när en italienare yttrar hela meningen i ett spontant samtal:
+> *Non posso andare a Roma.*
+
+låter det inte som fem separata ordblock med pauser emellan. Det låter som en enda obruten akustisk våg:
+> `[nom ˈpɔsso anˈdaːre a ˈrroːma]`
+
+Här har tre saker hänt i talflödet:
+1. Nasalen i *non* har assimilerats till ett bilabialt [m] framför *p*.
+2. Slutvokalen i *andare* binds sömlöst in i prepositionen *a* utan minsta avbrott.
+3. Prepositionen *a* utlöser raddoppiamento fonosintattico och dubblerar r-ljudet i *Roma*.
+
+Frågan artikeln besvarar är: *Hur fungerar italienskans sammanhängande talflöde (catena parlata), vad skiljer långsam formell stil (lento) från snabbt vardagstal (allegro), hur hanteras sandhi-assimilationer, och varför länkas italienska vokaler utan den glottisstöt som är vanlig i svenskan?*
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel (Talflödesdynamik och gränsöverskridande fonetik):**  
+> I sammanhängande italienskt tal styrs yttrandet av tre grundprinciper för talflödet (*catena parlata*):  
+> 1. **Legato och resyllabifiering (Enchaînement):**  
+>    Italienskt talflöde är strikt kontinuerligt (*legato*). En konsonant i slutet av ett ord länkas omedelbart som ansats till följande ords initiala vokal (*un amico* [u.na.ˈmiː.ko]). Språket saknar den glottala ocklusionen/stöten ([ʔ]) som i germanska språk avskiljer vokalinitiala ord.  
+> 2. **Sandhi och gränsassimilation:**  
+>    Konsonanter i ordslut assimileras till efterföljande konsonants artikulationsställe och ton:  
+>    - Nasalen /n/ anpassar sig: *in barca* [im ˈbarka], *in piedi* [im ˈpjɛːdi], *con Carlo* [koŋ ˈkarlo].  
+>    - Sibilanten /s/ sonoriseras: *autobus pieno* [ˈawtobus ˈpjɛːno] ([s]) vs *autobus bianco* [ˈawtobuz ˈbjaŋko] ([z]).  
+> 3. **Bevarande av vokalkvalitet vid talhastighet (*allegro*-stil):**  
+>    Även vid hög talhastighet behåller italienska obetonade vokaler sin monoftongiska renhet och spänst; de reduceras **aldrig** till svenskt eller engelskt neutralt schwa ([ə]).
+
+---
+
+## 3. Analyserat grundexempel
+
+Vi jämför långsam formell stil med snabbt sammanhängande tal:
+
+<div className="example-box" lang="it">
+  <p className="it-text"><strong>1. Lento vs Allegro: [o ˈvisto un ˈfilm] (lento) vs [l‿o ˈvisto ˈjɛːri] (allegro)<br/>2. Sandhi-assimilation: non posso [nom ˈpɔsso] vs con te [kon ˈte]</strong></p>
+  <p className="sv-text"><em>1. I snabb allegro-stil länkas orden i en obruten vokalbåge utan glottisstöt eller hackighet.<br/>2. Nasalen i non blir bilabialt [m] framför det labiala p i posso; framför dentalt t i con te förblir den dentalt [n].</em></p>
+</div>
+
+### Fler autentiska talflödesobservationer:
+- *San Paolo* uttalas [sam ˈpaːolo] (nasalen assimileras till [m]).
+- *Per favore* uttalas [per faˈvoːre], men i snabbt talspråk tenderar obetonat e att reduceras till en minimal övergång.
+- *È inutile* länkas sömlöst: [ɛ iˈnuːtile] $\rightarrow$ [ɛjˈnuːtile].
+
+---
+
+## 4. Länkning (Legato) och frånvaro av glottisstöt
+
+I germanska språk som svenska, tyska och engelska inleds ord som börjar på vokal ofta med en **glottisstöt (knarransats, [ʔ])**:
+- Svenska: *ett äpple* uttalas ofta med ett tydligt hack mellan orden: `[ɛt ʔɛplə]`.
+- Tyska: *ein Apfel* `[ʔaɪn ʔapfl̩]`.
+
+I italienskan är en sådan glottisstöt helt främmande:
+
+```mermaid
+flowchart LR
+    subgraph Germansk["Svenskt/Germanskt talmönster (Hackigt / Glottalt)"]
+        G1["Ord 1: ho"] --> G_STOP["[ʔ] Glottisstöt"] --> G2["Ord 2: aperto"]
+    end
+    subgraph Italiensk["Italienskt talmönster (Obrutet Legato)"]
+        I1["Ord 1: ho"] ===|Mjuk vokalövergång| I2["Ord 2: aperto"]
+    end
+```
+
+Italienskan glider mjukt från en vokal till nästa: *ho aperto* [o aˈpɛrto] eller [waˈpɛrto]. Att hugga av talet med glottala stötar är ett av de mest avslöjande tecknen på utländsk brytning.
+
+---
+
+## 5. Sandhi: Assimilation över ordgränser
+
+Termen *sandhi* (från sanskrit för "sammanfogning") betecknar fonetiska förändringar som inträffar vid ordgränser:
+
+### 1. Nasalassimilation vid ordgräns:
+När ord som slutar på nasal (*non, con, in, un, san*) möter nästa ords begynnelsekonsonant anpassar sig nasalen mekaniskt:
+- Före **bilabial (/p, b, m/)**: /n/ blir **[m]** (*in banca* [im ˈbaŋka], *un mese* [um ˈmeːze]).
+- Före **labiodental (/f, v/)**: /n/ blir **[ɱ]** (*in fretta* [iɱ ˈfretta], *con voi* [koɱ ˈvɔj]).
+- Före **velar (/k, g/)**: /n/ blir **[ŋ]** (*un cane* [uŋ ˈkaːne], *in gita* [iŋ ˈd͡ʒiːta]).
+- Före **dental (/t, d, s/)**: /n/ förblir **[n]** (*in treno* [in ˈtrɛːno]).
+
+### 2. Tonassimilation för slutkonsonant:
+I lånord eller apokoperade former som slutar på *s*:
+- *autobus per Roma* $\rightarrow$ [s] (före tonlöst *p*).
+- *autobus da Roma* $\rightarrow$ [z] (före tonande *d*).
+
+---
+
+## 6. Vad försvinner i snabbt tal? (Elision och synkope)
+
+I snabb *allegro*-stil (vardagligt konversationstal som studerats i KIParla-korpuset) genomgår språket förutsägbara lättnader:
+
+1. **Vokalsynkope vid identiska vokaler:**  
+   När två likadana vokaler möts över ordgräns smälter de samman till en enda vokal med normal längd:  
+   *andata a casa* $\rightarrow$ *andat'a casa* [anˈdaːta ˈkaːza].
+2. **Klitikreduktioner:**  
+   *ce l'ho* [t͡ʃeˈlɔ] uttalas som en enda fonetisk enhet; *me ne vado* [meneˈvaːdo].
+3. **Apokope av infinitiver framför klitiker:**  
+   *voler fare* $\rightarrow$ *voler fare*; *far vedere* (i stället för *fare vedere*).
+
+---
+
+## 7. Talhastighetens gräns: Varför italienskan aldrig får schwa
+
+I germanska språk leder ökad talhastighet till massiv vokalreduktion:
+- Engelska *photograph* (/oʊ/) blir i *photography* till schwa (/ə/).
+- Svenska *flickor* [ˈflɪkːʊr] blir i snabbt tal ofta [ˈflɪkər].
+
+I standarditalienska sker **aldrig** denna typ av vokalreduktion:
+- En obetonad vokal kan förkortas i tid, men dess **artikulatoriska position förblir distinkt**.
+- Ett obetonat *a* i *ragazza* förblir ett öppet centralt [a], aldrig ett slappt schwa [ə].
+- Ett obetonat *o* i *amico* förblir ett rundat slutet [o], aldrig [ʊ] eller [ə].
+
+> [!CAUTION]
+> Dialekter i södra Italien (Neapel, Bari) har förvisso utvecklat slut-schwa (*[naˈpulə]*), men i **standarditalienska och modern neutral standard är schwa strängt uteslutet**.
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+| Svensk talvana | Italiensk realitet i talflödet | Råd för svensktalande |
+| :--- | :--- | :--- |
+| **Glottal ansats:** Att göra pauser och knarrljud mellan ord som börjar på vokal. | Italienskan kräver **ett sömlöst legato**. | Låt rösten flöda oavbrutet från slutet av ord 1 till början av ord 2: *sono andato* [sonowanˈdaːto]. |
+| **Mumlande slutvokaler:** Att slappa av i läpparna och låta slutvokaler bli till ett otydligt schwa. | Italienska slutvokaler är **betydelseskiljande** (genus/numerus) och måste hållas spända. | Behåll läpparnas rundning ända till slutet i ord som *tempo, libro, ragazzo*. |
+| **Styckevis avläsning:** Att läsa text ord för ord utan sandhi. | I italienskt tal binds konsonanter och vokaler i **frasvisa fonetiska block**. | Läs hela fraser på ett andetag, inte ord för ord. |
+
+---
+
+## 9. Diagnostisk träning och checklista
+
+När du övar sammanhängande italienskt tal:
+1. **Andas i fraser, inte mellan ord:** Håll röstbanden igång genom hela syntagmet.
+2. **Kolla nasalerna:** Låt nasalen anpassa sig naturligt till nästa ords första konsonant (*in banca* $\rightarrow$ *im banca*).
+3. **Ingen glottisstöt:** Kontrollera att det inte finns något klick eller knarr när du säger *l'amico*, *è arrivato*, *ho aperto*.
+4. **Behåll slutvokalens klang:** Ge ordets sista vokal samma kärlek och spänst som den första!
+
+---
+
+## 10. Sammanfattning och källor
+
+- **Catena parlata:** Talet är en kontinuerlig kedja där ordens gränser samspelar fonetiskt.
+- **Obrutet legato:** Frånvaron av glottisstöt ([ʔ]) skapar italienskans flytande klang.
+- **Sandhi:** Nasaler och sibilanter assimileras automatiskt till efterföljande ljud.
+- **Ingen schwa:** Italienska obetonade vokaler förblir rena och spända oavsett talhastighet.
+
+### Källhänvisningar:
+- **Luciano Canepari:** *Dizionario di pronuncia italiana (DiPI)* (Zanichelli, 2009), kapitel om sammanhängande tal och sandhi.
+- **Paolo D'Achille:** *L'italiano contemporaneo* (il Mulino, 2010), Kapitel 4: *Il parlato e i tratti fonetici dell'uso comune*.
+- **KIParla Corpus:** Mauri et al. (2019), studier av talhastighet och fonetisk variation i samtida talspråk.

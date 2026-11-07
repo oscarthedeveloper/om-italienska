@@ -552,6 +552,36 @@
       "relevantTo": [
         "IT-FON-08"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-RADDOPPIAMENTO",
+      "type": "encyclopedia-entry",
+      "title": "Raddoppiamento sintattico",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Michele Loporcaro",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/raddoppiamento-sintattico_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-FON-10"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-INTONAZIONE",
+      "type": "encyclopedia-entry",
+      "title": "Intonazione",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Pier Marco Bertinetto",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/intonazione_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-FON-12"
+      ]
     }
   ]
 }

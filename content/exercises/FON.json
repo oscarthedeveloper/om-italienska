@@ -372,6 +372,166 @@
       ],
       "solution": "Parola bisdrucciola (betoning på fjärde stavelsen från slutet).",
       "explanation": "Eftersom enklitiska pronomen inte flyttar verbets primärbetoning, leder kombinationen av en proparoxiton (dimentica) med två klitiker till en bisdrucciola (di-mèn-ti-ca-te-ne)."
+    },
+    {
+      "exerciseId": "IT-FON-10-Q001",
+      "articleId": "IT-FON-10",
+      "claimIds": [
+        "IT-FON-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera utlösare för raddoppiamento fonosintattico (RF).",
+      "prompt": "Vilken av följande fraser uppvisar obligatorisk konsonantdubblering i standarduttal?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "a casa (uttalas [ak ˈkaːza]).",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen a är ett starkt enstavigt ord som obligatoriskt utlöser RF."
+        },
+        {
+          "id": "opt-2",
+          "text": "il cane (uttalas [il ˈkaːne]).",
+          "correct": false,
+          "feedback": "Fel. Artikeln il är en obetonad klitiker som slutar på konsonant och utlöser inte RF."
+        },
+        {
+          "id": "opt-3",
+          "text": "di sera (uttalas [di ˈseːra]).",
+          "correct": false,
+          "feedback": "Fel. Prepositionen di är en svag, obetonad form och utlöser inte RF i modern standard."
+        }
+      ],
+      "solution": "a casa (uttalas [ak ˈkaːza]).",
+      "explanation": "Starka toniska enstaviga ord (som prepositionen a) utlöser obligatorisk RF på efterföljande konsonant."
+    },
+    {
+      "exerciseId": "IT-FON-11-Q001",
+      "articleId": "IT-FON-11",
+      "claimIds": [
+        "IT-FON-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå länkning i italienskt sammanhängande tal.",
+      "prompt": "Vad skiljer italienskans sätt att binda samman ord som slutar och börjar på vokal (t.ex. l'amico, ho aperto) från germanska språk som tyska och svenska?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Italienskan länkar vokalerna med mjukt legato utan glottisstöt ([ʔ]), medan germanska språk ofta sätter in en hård glottal ansats.",
+          "correct": true,
+          "feedback": "Utmärkt! Det italienska talflödet är ett kontinuerligt legato där vokalerna binds mjukt samman."
+        },
+        {
+          "id": "opt-2",
+          "text": "Italienskan raderar alltid den andra vokalen.",
+          "correct": false,
+          "feedback": "Nej, andra vokalen raderas inte; det sker elision av den första vid bestämd artikel, eller diftongering."
+        },
+        {
+          "id": "opt-3",
+          "text": "Italienskan sätter alltid in ett hörbart [h] mellan vokalerna.",
+          "correct": false,
+          "feedback": "Nej, bokstaven h är stum och något h-ljud produceras inte."
+        }
+      ],
+      "solution": "Italienskan länkar vokalerna med mjukt legato utan glottisstöt ([ʔ]), medan germanska språk ofta sätter in en hård glottal ansats.",
+      "explanation": "Det italienska talet saknar glottal klusil ([ʔ]), vilket ger språket dess flytande legatokaraktär."
+    },
+    {
+      "exerciseId": "IT-FON-12-Q001",
+      "articleId": "IT-FON-12",
+      "claimIds": [
+        "IT-FON-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera intonationskonturen i en italiensk ja/nej-fråga.",
+      "prompt": "Hur skiljer sig intonationskurvan i den italienska frågan 'Vieni anche tu?' från ett vanligt påstående med samma ord?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Frågan har en markant stigande tonhöjdskontur på sista stavelsen (L* H%), medan påståendet har fallande kadens.",
+          "correct": true,
+          "feedback": "Helt rätt! Eftersom italienskan har fri ordföljd och inte kräver omvänd ordföljd vid frågor, bär intonationen hela frågans funktionella funktion."
+        },
+        {
+          "id": "opt-2",
+          "text": "Frågan har en helt platt tonhöjd.",
+          "correct": false,
+          "feedback": "Nej, en platt intonation låter monotont och onaturligt."
+        },
+        {
+          "id": "opt-3",
+          "text": "Frågan faller kraftigt redan i första ordet.",
+          "correct": false,
+          "feedback": "Nej, frågeintonationen reser sig mot slutet."
+        }
+      ],
+      "solution": "Frågan har en markant stigande tonhöjdskontur på sista stavelsen (L* H%), medan påståendet har fallande kadens.",
+      "explanation": "Polära ja/nej-frågor i italienskan signaleras primärt genom en stigande slutmelodi eftersom ordföljden ofta är identisk med ett påstående."
+    },
+    {
+      "exerciseId": "IT-FON-13-Q001",
+      "articleId": "IT-FON-13",
+      "claimIds": [
+        "IT-FON-13-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera den vanligaste svenska interferensen vid slutvokaler.",
+      "prompt": "Vilket uttal av det italienska ordet 'ragazzo' avslöjar omedelbart en svensk talare med germansk accent?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Att slutvokalen -o försvagas till ett otydligt schwa [ə] eller ett slappt [ʊ] istället för ett rent, spänt [o].",
+          "correct": true,
+          "feedback": "Precis! Svensk vokalreduktion i obetonad ställning är en av de starkaste accentmarkörerna."
+        },
+        {
+          "id": "opt-2",
+          "text": "Att rullande r uttalas för starkt.",
+          "correct": false,
+          "feedback": "Ett kraftigt rullande r är tvärtom mycket välkommet i italienskan!"
+        },
+        {
+          "id": "opt-3",
+          "text": "Att dubbel-z uttalas som en affrikata.",
+          "correct": false,
+          "feedback": "Att uttala z som [t͡st͡s] är fullständigt korrekt italienska."
+        }
+      ],
+      "solution": "Att slutvokalen -o försvagas till ett otydligt schwa [ə] eller ett slappt [ʊ] istället för ett rent, spänt [o].",
+      "explanation": "Italienska obetonade vokaler måste hållas rena och spända; de reduceras aldrig till schwa."
+    },
+    {
+      "exerciseId": "IT-FON-14-Q001",
+      "articleId": "IT-FON-14",
+      "claimIds": [
+        "IT-FON-14-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå modern sociolingvistisk syn på regionala uttalsmodeller.",
+      "prompt": "Hur betraktar modern italiensk språkvetenskap det faktum att en talare från Milano uttalar 'casa' med tonande [z] medan en talare från Rom uttalar det med tonlöst [s]?",
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Båda varianterna är fullt legitima och speglar etablerade regionala standarder i bildat tal.",
+          "correct": true,
+          "feedback": "Korrekt! I modern sociolingvistik döms ingen variant ut som felaktig enbart på grund av regional härkomst."
+        },
+        {
+          "id": "opt-2",
+          "text": "Endast det toskanska uttalet är tillåtet enligt lag.",
+          "correct": false,
+          "feedback": "Det finns ingen lagstiftning om uttal i Italien."
+        },
+        {
+          "id": "opt-3",
+          "text": "Båda formerna räknas som grova språkfel och man måste använda engelskt uttal.",
+          "correct": false,
+          "feedback": "Orimligt alternativ."
+        }
+      ],
+      "solution": "Båda varianterna är fullt legitima och speglar etablerade regionala standarder i bildat tal.",
+      "explanation": "Modern italienska rymmer regional variation inom ramen för det bildade bruket (italiano colto regionale)."
     }
   ]
 }
