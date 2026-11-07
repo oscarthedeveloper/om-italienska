@@ -389,6 +389,43 @@
         "IT-SYN-07",
         "IT-DIS-02"
       ]
+    },
+    {
+      "sourceId": "SRC-DARCHILLE-2010",
+      "type": "book",
+      "title": "L'italiano contemporaneo",
+      "shortTitle": "D'Achille (2010)",
+      "authors": [
+        "Paolo D'Achille"
+      ],
+      "publisher": "il Mulino",
+      "place": "Bologna",
+      "year": 2010,
+      "isbn": "978-8815138330",
+      "accessStatus": "consultation-available",
+      "relevantTo": [
+        "IT-MET-01",
+        "IT-VAR-01"
+      ]
+    },
+    {
+      "sourceId": "SRC-BERRUTO-1987",
+      "type": "book",
+      "title": "Sociolinguistica dell'italiano contemporaneo",
+      "shortTitle": "Berruto (1987)",
+      "authors": [
+        "Gaetano Berruto"
+      ],
+      "publisher": "La Nuova Italia Scientifica / Carocci",
+      "place": "Roma",
+      "year": 1987,
+      "isbn": "978-8843067008",
+      "accessStatus": "consultation-available",
+      "relevantTo": [
+        "IT-MET-01",
+        "IT-VAR-01",
+        "IT-VAR-02"
+      ]
     }
   ]
 }

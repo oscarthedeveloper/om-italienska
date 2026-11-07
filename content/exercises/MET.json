@@ -1,0 +1,79 @@
+{
+  "moduleId": "MET",
+  "exercises": [
+    {
+      "exerciseId": "IT-MET-01-Q001",
+      "articleId": "IT-MET-01",
+      "claimIds": ["IT-MET-01-C001"],
+      "type": "multiple-choice",
+      "instruction": "Vilken skillnad råder enligt italiensk sociolingvistik mellan 'italiano standard tradizionale' och 'italiano neostandard'?",
+      "prompt": "Vad kännetecknar 'italiano neostandard' i modern italienska?",
+      "options": [
+        { "text": "Det är den samtida riksitalienska som i tal och medier har tagit upp drag som tidigare räknades som informella eller regionala (t.ex. 'lui' som subjekt istället för 'egli', och vänsterdislokationer).", "correct": true, "feedback": "Korrekt! Neostandard är den faktiska levande standardnorm som beskrivs av Berruto och D'Achille." },
+        { "text": "Det är en dialekt som endast talas i Rom.", "correct": false, "feedback": "Fel. Neostandard är ett riksspråkligt fenomen, inte en lokal dialekt." },
+        { "text": "Det är en förenklad italienska som skapats av språkinlärare på internet.", "correct": false, "feedback": "Fel. Neostandard är infödda talares gemensamma normförskjutning." }
+      ],
+      "solution": "Det är den samtida riksitalienskan som integrerat drag som tidigare sågs som subnormativa.",
+      "explanation": "Termen neostandard (introducerad av Gaetano Berruto) fångar den faktiska moderna bruksnormen i skrift och tal."
+    },
+    {
+      "exerciseId": "IT-MET-02-Q001",
+      "articleId": "IT-MET-02",
+      "claimIds": ["IT-MET-02-C001"],
+      "type": "multiple-choice",
+      "instruction": "Identifiera den semantiska rollen för det grammatiska subjektet i meningen: 'Il vento ha aperto la finestra.'",
+      "prompt": "Vilken semantisk roll har 'il vento'?",
+      "options": [
+        { "text": "Causa (Orsak / Icke-avsiktlig kraft)", "correct": true, "feedback": "Korrekt! Vinden har inte medveten avsikt (vilket en agent har), utan fungerar som en naturkraft/orsak." },
+        { "text": "Agente (Agent)", "correct": false, "feedback": "Fel. En agent förutsätter medvetenhet och vilja hos en levande varelse." },
+        { "text": "Paziente (Patiens)", "correct": false, "feedback": "Fel. Fönstret ('la finestra') är patiens, inte vinden." }
+      ],
+      "solution": "Causa (Orsak)",
+      "explanation": "Detta visar varför grammatisk form, syntaktisk satsdel (subjekt) och semantisk roll måste hållas isär."
+    },
+    {
+      "exerciseId": "IT-MET-03-Q001",
+      "articleId": "IT-MET-03",
+      "claimIds": ["IT-MET-03-C001"],
+      "type": "multiple-choice",
+      "instruction": "Vad kallas det morfologiska fenomenet när olika ordrötter kombineras i samma böjningsparadigm (såsom 'vado' vs 'andiamo')?",
+      "prompt": "Vilken term betecknar detta fenomen?",
+      "options": [
+        { "text": "Suppletion (suppletivismo)", "correct": true, "feedback": "Korrekt! Suppletion innebär att historiskt helt olika rötter fyller ut samma grammatiska paradigm." },
+        { "text": "Elision", "correct": false, "feedback": "Fel. Elision är ett fonologiskt/ortografiskt vokalbortfall." },
+        { "text": "Geminering", "correct": false, "feedback": "Fel. Geminering avser konsonantförlängning." }
+      ],
+      "solution": "Suppletion (suppletivismo)",
+      "explanation": "Suppletion i italienskan syns tydligt i verb som 'andare' (vado/andiamo) och substantiv som 'uomo/uomini'."
+    },
+    {
+      "exerciseId": "IT-MET-04-Q001",
+      "articleId": "IT-MET-04",
+      "claimIds": ["IT-MET-04-C001"],
+      "type": "multiple-choice",
+      "instruction": "Vilket test bevisar att '[in quel vecchio ristorante]' utgör en enda syntagmatisk konstituent i meningen 'Abbiamo cenato in quel vecchio ristorante ieri'?",
+      "prompt": "Vilket diagnostiskt test visar frasens enhet?",
+      "options": [
+        { "text": "Flyttningstestet ('In quel vecchio ristorante abbiamo cenato ieri') och ersättningstestet med proformen 'lì' ('Abbiamo cenato lì ieri').", "correct": true, "feedback": "Korrekt! Konstituenter rör sig och ersätts som sammanhållna block." },
+        { "text": "Att alla ord i frasen börjar på samma bokstav.", "correct": false, "feedback": "Felaktigt och irrelevant." }
+      ],
+      "solution": "Flyttningstestet och ersättningstestet med proform.",
+      "explanation": "En fras (syntagm) kännetecknas av att dess delar förflyttas och ersätts gemensamt i satsschemat."
+    },
+    {
+      "exerciseId": "IT-MET-05-Q001",
+      "articleId": "IT-MET-05",
+      "claimIds": ["IT-MET-05-C001"],
+      "type": "multiple-choice",
+      "instruction": "Hur många valensargument (aktanter) kräver verbet 'regalare' för att bilda en fullständig kärnsats?",
+      "prompt": "Vilken valensklass tillhör 'regalare'?",
+      "options": [
+        { "text": "Trivalent (treställt): kräver subjekt (givare), direkt objekt (gåva) och indirekt objekt (mottagare).", "correct": true, "feedback": "Korrekt! Någon ger något till någon ('Marco regala un libro a Maria')." },
+        { "text": "Bivalent (tvåställt).", "correct": false, "feedback": "Fel. Utan mottagare är regala semantiskt ofullständigt." },
+        { "text": "Monovalent (enställt).", "correct": false, "feedback": "Fel. Monovalenta verb kräver endast subjekt (t.ex. dormire, nascere)." }
+      ],
+      "solution": "Trivalent (treställt).",
+      "explanation": "Valensteorin delar in verb i avalenta, monovalenta, bivalenta och trivalenta beroende på hur många aktanter verbet öppnar platser för."
+    }
+  ]
+}

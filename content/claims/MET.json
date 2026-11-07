@@ -1,0 +1,76 @@
+{
+  "moduleId": "MET",
+  "claims": [
+    {
+      "claimId": "IT-MET-01-C001",
+      "articleId": "IT-MET-01",
+      "statement": "Om-Italienska beskriver i första hand modern italienska i skrift och tal längs Berrutos sociolingvistiska modell, med tydlig åtskillnad mellan kodifierad standard, neostandard, register och regional italienska; historiska former avgränsas som särskilda tillägg.",
+      "scope": { "period": "modern", "register": ["metodologi", "översikt"], "region": ["pan-italienska"], "construction": "variationsmodell" },
+      "evidence": [
+        { "sourceId": "SRC-BERRUTO-1987", "locator": "Kapitel 1-2 (L'architettura dell'italiano contemporaneo)", "relation": "supports" },
+        { "sourceId": "SRC-DARCHILLE-2010", "locator": "Kapitel 1 (La lingua italiana oggi)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "Inledning (§1-15)", "relation": "supports" }
+      ],
+      "examples": ["IT-MET-01-EX001", "IT-MET-01-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-MET-02-C001",
+      "articleId": "IT-MET-02",
+      "statement": "Grammatisk analys kräver strikt åtskillnad mellan ordform (morfologisk enhet), syntaktisk funktion (satsdel såsom subjekt eller objekt) och semantisk roll (agent, patiens, tema, recipient); samma form kan realisera olika funktioner beroende på konstruktion.",
+      "scope": { "period": "modern", "register": ["metodologi"], "region": ["standardnorm"], "construction": "form, funktion och betydelse" },
+      "evidence": [
+        { "sourceId": "SRC-SALVI-VANELLI-2004", "locator": "Kapitel 1 (Categorie e funzioni)", "relation": "supports" },
+        { "sourceId": "SRC-GGIC", "locator": "Vol 1, Inledning (§1.1-1.3)", "relation": "supports" }
+      ],
+      "examples": ["IT-MET-02-EX001", "IT-MET-02-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-MET-03-C001",
+      "articleId": "IT-MET-03",
+      "statement": "Italienskans böjningsmorfologi bygger på stam och böjningsändelser där allomorfi och suppletion uppträder regelbundet i böjningsdrag som genus, numerus, person, tempus och modus; morfologisk segmentering har gränser vid fusionerade formativ.",
+      "scope": { "period": "modern", "register": ["metodologi", "morfologi"], "region": ["standardnorm"], "construction": "morfologisk analys" },
+      "evidence": [
+        { "sourceId": "SRC-SALVI-VANELLI-2004", "locator": "Kapitel 2 (Morfologia e allomorfia)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "Kapitel III och XI", "relation": "supports" }
+      ],
+      "examples": ["IT-MET-03-EX001", "IT-MET-03-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-MET-04-C001",
+      "articleId": "IT-MET-04",
+      "statement": "Fraser (sintagmi: SN, SV, SA, SAvv, SP) är hierarkiska konstituenter strukturerade kring ett huvud; konstituens bevisas genom diagnostiska test som förflyttning, ersättning (proform), isolering och koordinering.",
+      "scope": { "period": "modern", "register": ["metodologi", "syntax"], "region": ["standardnorm"], "construction": "konstituensanalys och syntagm" },
+      "evidence": [
+        { "sourceId": "SRC-GGIC", "locator": "Vol 1, Kap. I sintagmi", "relation": "supports" },
+        { "sourceId": "SRC-SALVI-VANELLI-2004", "locator": "Kapitel 3 (La struttura del sintagma)", "relation": "supports" }
+      ],
+      "examples": ["IT-MET-04-EX001", "IT-MET-04-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-MET-05-C001",
+      "articleId": "IT-MET-05",
+      "statement": "Satsens kärna bestäms av verbets valens: verb klassificeras efter antal obligatoriska argument (aktanter: avalenta, monovalenta, bivalenta, trivalenta); omständigheter som tid, plats och sätt fungerar som fakultativa cirkomstanser (adverbial).",
+      "scope": { "period": "modern", "register": ["metodologi", "valens"], "region": ["standardnorm"], "construction": "valens och argumentstruktur" },
+      "evidence": [
+        { "sourceId": "SRC-SALVI-VANELLI-2004", "locator": "Kapitel 4 (Valenza verbale ed elementi nucleari)", "relation": "supports" },
+        { "sourceId": "SRC-GGIC", "locator": "Vol 1, Kap. La frase nucleare", "relation": "supports" }
+      ],
+      "examples": ["IT-MET-05-EX001", "IT-MET-05-EX002", "IT-MET-05-EX003"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}

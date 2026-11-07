@@ -1,44 +1,47 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 7 november 2026 · Etapp: Fas 2 fullbordad (Samtliga 12 pilotartiklar färdiga och validerade)
+Uppdaterad: 7 november 2026 · Etapp: Fas 3 inledd (Produktionsvåg 1, Batch 1: Modul MET)
 
 ## 1. Övergripande lägesbild
 
 - **Arbetsyta:** `/Users/oscarpagerup/Desktop/Git Repo/Om-Italienska`
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
-- **Aktuell fas:** **Fas 2 fullbordad** (12 av 12 pilotartiklar färdigställda). Redo för storskalig produktion (Fas 3: Våg 1).
+- **Aktuell fas:** **Fas 3 (Produktionsvåg 1: Grundsystem)** påbörjad. **17 artiklar** färdigställda och validerade (12 piloter + 5 i MET).
 
 ## 2. Status per artikelgrupp och fas
 
-| Fas | Omfattning | Planerat | Utkastat | Källkontrollerat | Språkgranskat (Internt) | Validerat |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| **Pilot Batch 1** | FON-04, ORT-06, NOM-07, ART-08 | 4 | 4 | 4 | 4 | 4 |
-| **Pilot Batch 2** | CLI-02, CLI-07, AUX-08, TAM-09 | 4 | 4 | 4 | 4 | 4 |
-| **Pilot Batch 3** | MOD-07, SI-06, VAL-10, SYN-07 | 4 | 4 | 4 | 4 | 4 |
-| **PILOT SUMMA** | **De 12 specificerade piloterna** | **12** | **12** | **12** | **12** | **12** |
-| **Våg 1 (rest)** | MET, FON, ORT, NOM, ART, VRB (72 kvar) | 72 | 0 | 0 | 0 | 0 |
-| **Våg 2 (rest)** | ADJ, DET, PRO, CLI, NUM, AUX, TAM, VAL, PRE, ADV (125 kvar) | 125 | 0 | 0 | 0 | 0 |
-| **Våg 3 (rest)** | MOD, SI, INF, SYN, AGR, SUB, REL, HYP (97 kvar) | 97 | 0 | 0 | 0 | 0 |
-| **Våg 4** | SEM, DIS, WOR, VAR, SVE (62 artiklar) | 62 | 0 | 0 | 0 | 0 |
-| **Våg 5** | HIS, REF (20 artiklar) | 20 | 0 | 0 | 0 | 0 |
-| **TOTALT** | 31 moduler | **396** | **12** | **12** | **12** | **12** |
+| Fas / Modulgrupp | Omfattning | Planerat | Utkastat | Källkontrollerat | Språkgranskat (Internt) | Validerat |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| **Piloterna (Fas 2)** | 12 specificerade artiklar | 12 | 12 | 12 | 12 | 12 |
+| **Våg 1: MET (Metod & begrepp)** | IT-MET-01 t.o.m. IT-MET-05 | 5 | 5 | 5 | 5 | 5 |
+| **Våg 1: MET (rest)** | IT-MET-06 t.o.m. IT-MET-10 | 5 | 0 | 0 | 0 | 0 |
+| **Våg 1: FON (rest)** | 13 artiklar (FON-04 klar i pilot) | 13 | 0 | 0 | 0 | 0 |
+| **Våg 1: ORT (rest)** | 11 artiklar (ORT-06 klar i pilot) | 11 | 0 | 0 | 0 | 0 |
+| **Våg 1: NOM (rest)** | 13 artiklar (NOM-07 klar i pilot) | 13 | 0 | 0 | 0 | 0 |
+| **Våg 1: ART (rest)** | 11 artiklar (ART-08 klar i pilot) | 11 | 0 | 0 | 0 | 0 |
+| **Våg 1: VRB (Verbsystem)** | 14 artiklar | 14 | 0 | 0 | 0 | 0 |
+| **Våg 2 (rest)** | ADJ, DET, PRO, CLI, NUM, AUX, TAM, VAL, PRE, ADV | 125 | 0 | 0 | 0 | 0 |
+| **Våg 3 (rest)** | MOD, SI, INF, SYN, AGR, SUB, REL, HYP | 97 | 0 | 0 | 0 | 0 |
+| **Våg 4** | SEM, DIS, WOR, VAR, SVE | 62 | 0 | 0 | 0 | 0 |
+| **Våg 5** | HIS, REF | 20 | 0 | 0 | 0 | 0 |
+| **TOTALT** | 31 moduler | **396** | **17** | **17** | **17** | **17** |
 
 ## 3. Grindstatus (Quality Gates)
 
 - **G0: Ägarskap och schema:** PASS. Alla 396 ID:n validerade utan dubbletter; modulberoenden cykelfria; JSON-scheman etablerade.
-- **G1: Faktisk täckning:** PASS för samtliga 12 pilotartiklar. Alla stipulerade fenomen (gemination, troncamento, dubbelplural, släktskap, kluster, ne, participkongruens, aspekt, congiuntivo, si passivante, kausativ och vänsterdislokation) täcks fullständigt utan förenklingar.
-- **G2: Källor:** PASS. 23 källor registrerade. Renzi, Salvi, Cardinaletti (GGIC), Serianni, Maiden & Robustelli, Bertinetto, Treccani samt Accademia della Crusca konsulterade och explicit refererade med avsnitt/kapitel.
+- **G1: Faktisk täckning:** PASS för samtliga 17 producerade artiklar. Samtliga obligatoriska delfenomen i MET (omfattning/läsvägar, form/funktion/betydelse, morfem/allomorfi, frasstruktur/konstituens, valens/argument) täcks fullständigt.
+- **G2: Källor:** PASS. 25 källor registrerade. Renzi et al. (GGIC), Salvi & Vanelli, Serianni, Maiden & Robustelli, Berruto, D'Achille, Bertinetto, Treccani och Crusca.
 - **G3: Språk:** PASS (internt granskat av assistenten). Extern expertgranskning redovisas ärligt som *pending*.
-- **G4: Exempel och facit:** PASS. Samtliga 98 exempel och 44 övningsuppgifter har kanonisk koppling, motiverade distraktorer och pedagogisk återkoppling.
+- **G4: Exempel och facit:** PASS. Samtliga 109 exempel och 49 övningsuppgifter har kanonisk koppling, motiverade distraktorer och pedagogisk återkoppling.
 - **G5: Integration:** PASS. Valideringssviten (`scripts/validate-content.js`) körs med **0 fel och 0 varningar**.
-- **G6: Användning:** Förberett för webbgränssnitt / Next.js-app.
+- **G6: Användning:** Förberett för webbapplikation.
 - **G7: Jämförelse och release:** Planerad till slutrevision.
 
-## 4. Nyckeltal (Efter pilotens fullbordande)
+## 4. Nyckeltal (Kumulativt efter Fas 3, Batch 1)
 
-- Verifierade källor i bibliografi: **23 st**.
-- Registrerade påståenden (`claimId`): **38 st**.
-- Granskade språkexempel (`exampleId`): **98 st** (~8,2 exempel/artikel, rikligt med minimala par).
-- Granskade övningar (`exerciseId`): **44 st** (fleravalsfrågor, luckor, transformation och felanalys).
-- Fullständigt författade MDX-artiklar: **12 st** (100 % av piloten).
+- Verifierade källor i bibliografi: **25 st**.
+- Registrerade påståenden (`claimId`): **43 st**.
+- Granskade språkexempel (`exampleId`): **109 st**.
+- Granskade övningar (`exerciseId`): **49 st**.
+- Fullständigt författade MDX-artiklar: **17 st**.

@@ -327,11 +327,11 @@
       "slug": "grammatikans-omfattning-och-lasvagar",
       "requiredCoverage": "Modern italienska, historiska tillägg, norm och bruk; vad fullständighet betyder och hur luckor redovisas.",
       "modulePrerequisites": [],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -343,11 +343,11 @@
       "slug": "form-funktion-och-betydelse",
       "requiredCoverage": "Ordklass, fras, satsdel och semantisk roll; skillnaden mellan ordform och konstruktion.",
       "modulePrerequisites": [],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -359,11 +359,11 @@
       "slug": "morfem-stam-och-bojningsdrag",
       "requiredCoverage": "Lemma, allomorf, person, genus, numerus, tempus och modus; segmenteringens gränser.",
       "modulePrerequisites": [],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -375,11 +375,11 @@
       "slug": "fraser-och-konstituens",
       "requiredCoverage": "Nominal-, verb-, adjektiv-, adverb- och prepositionsfras; ersättnings- och flyttningsprov med begränsningar.",
       "modulePrerequisites": [],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -391,11 +391,11 @@
       "slug": "satsens-argument-och-valens",
       "requiredCoverage": "Subjekt, direkt och indirekt objekt, predikativ och adverbial; obligatoriska och fakultativa komplement.",
       "modulePrerequisites": [],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
