@@ -582,6 +582,54 @@
       "relevantTo": [
         "IT-FON-12"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-ORTOGRAFIA",
+      "type": "encyclopedia-entry",
+      "title": "Ortografia",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Luca Serianni",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/ortografia_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-ORT-01",
+        "IT-ORT-02",
+        "IT-ORT-04",
+        "IT-ORT-05"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-DIGRAMMI",
+      "type": "encyclopedia-entry",
+      "title": "Digramma",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Pietro Maturi",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/digramma_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-ORT-02",
+        "IT-ORT-03"
+      ]
+    },
+    {
+      "sourceId": "SRC-CRUSCA-CU-QU",
+      "type": "consulenza-linguistica",
+      "title": "Sulla grafia delle parole con cu e qu",
+      "author": "Raffaella Setti",
+      "organization": "Accademia della Crusca",
+      "year": 2012,
+      "url": "https://accademiadellacrusca.it/it/consulenza/cu-e-qu/",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-ORT-05"
+      ]
     }
   ]
 }

@@ -4,7 +4,9 @@
     {
       "exampleId": "IT-ORT-06-EX001",
       "articleId": "IT-ORT-06",
-      "claimIds": ["IT-ORT-06-C001"],
+      "claimIds": [
+        "IT-ORT-06-C001"
+      ],
       "italian": "Buongiorno signor Rossi, come sta?",
       "swedish": "God morgon herr Rossi, hur mår ni?",
       "analysis": "buon (troncamento av buono) före konsonant g; ingen apostrof.",
@@ -12,12 +14,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-TRONCAMENTO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ORT-06-EX002",
       "articleId": "IT-ORT-06",
-      "claimIds": ["IT-ORT-06-C001"],
+      "claimIds": [
+        "IT-ORT-06-C001"
+      ],
       "italian": "È stato un bel giorno per tutti noi.",
       "swedish": "Det var en vacker/fin dag för oss alla.",
       "analysis": "bel (troncamento av bello) framför konsonant g; ingen apostrof.",
@@ -25,12 +33,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-TRONCAMENTO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ORT-06-EX003",
       "articleId": "IT-ORT-06",
-      "claimIds": ["IT-ORT-06-C002"],
+      "claimIds": [
+        "IT-ORT-06-C002"
+      ],
       "italian": "Marco è un amico fidato.",
       "swedish": "Marco är en pålitlig vän.",
       "analysis": "un amico: 'un' är troncamento av uno i maskulinum; stavas UTAN apostrof.",
@@ -38,12 +52,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ORT-06-EX004",
       "articleId": "IT-ORT-06",
-      "claimIds": ["IT-ORT-06-C002"],
+      "claimIds": [
+        "IT-ORT-06-C002"
+      ],
       "italian": "Giulia è un'amica leale.",
       "swedish": "Giulia är en lojal väninna.",
       "analysis": "un'amica: 'un'' är elision av una i femininum; stavas MED obligatorisk apostrof.",
@@ -51,12 +71,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ORT-06-EX005",
       "articleId": "IT-ORT-06",
-      "claimIds": ["IT-ORT-06-C002"],
+      "claimIds": [
+        "IT-ORT-06-C002"
+      ],
       "italian": "Ho visto un albero secolare.",
       "swedish": "Jag såg ett månghundraårigt träd.",
       "analysis": "un albero: maskulint ord, troncamento, aldrig apostrof (*un'albero är felaktigt).",
@@ -64,12 +90,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ORT-06-EX006",
       "articleId": "IT-ORT-06",
-      "claimIds": ["IT-ORT-06-C003"],
+      "claimIds": [
+        "IT-ORT-06-C003"
+      ],
       "italian": "Qual è la strada giusta per il centro?",
       "swedish": "Vilken är den rätta vägen till centrum?",
       "analysis": "qual è: skrivs utan apostrof enligt modern norm (Crusca/Treccani/Serianni).",
@@ -77,12 +109,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-TRONCAMENTO-QUAL-E",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ORT-06-EX007",
       "articleId": "IT-ORT-06",
-      "claimIds": ["IT-ORT-06-C003"],
+      "claimIds": [
+        "IT-ORT-06-C003"
+      ],
       "italian": "Non so qual sia la ragione principale.",
       "swedish": "Jag vet inte vilken som är den främsta anledningen.",
       "analysis": "qual sia: troncamento av quale framför konsonant s; bevisar att qual fungerar självständigt utan apostrof.",
@@ -90,12 +128,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-TRONCAMENTO-QUAL-E",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ORT-06-EX008",
       "articleId": "IT-ORT-06",
-      "claimIds": ["IT-ORT-06-C004"],
+      "claimIds": [
+        "IT-ORT-06-C004"
+      ],
       "italian": "Vorrei un po' di zucchero nel caffè.",
       "swedish": "Jag skulle vilja ha lite socker i kaffet.",
       "analysis": "po' (av poco): kräver obligatorisk apostrof; *pò med accent och *po utan tecken är ortografiska fel.",
@@ -103,12 +147,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-TRONCAMENTO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ORT-06-EX009",
       "articleId": "IT-ORT-06",
-      "claimIds": ["IT-ORT-06-C004"],
+      "claimIds": [
+        "IT-ORT-06-C004"
+      ],
       "italian": "Fa' attenzione quando attraversi la strada!",
       "swedish": "Var (gör) uppmärksam när du korsar gatan!",
       "analysis": "fa' (imperativ av fare i 2:a person singular): stavas med apostrof för att markera apokope från fai/face.",
@@ -116,12 +166,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ORT-06-EX010",
       "articleId": "IT-ORT-06",
-      "claimIds": ["IT-ORT-06-C004"],
+      "claimIds": [
+        "IT-ORT-06-C004"
+      ],
       "italian": "Di' sempre la verità ai tuoi genitori.",
       "swedish": "Säg alltid sanningen till dina föräldrar.",
       "analysis": "di' (imperativ av dire): stavas med apostrof; särskiljs därmed från prepositionen di och substantivet dì (dag).",
@@ -129,7 +185,201 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-01-EX001",
+      "articleId": "IT-ORT-01",
+      "claimIds": [
+        "IT-ORT-01-C001"
+      ],
+      "italian": "albergo, quadro, zaino vs jeans, kiwi, whisky, xenofobia, yogurt",
+      "swedish": "hotell, tavla, ryggsäck (inhemska 21 bokstäver) vs jeans, kiwi, whisky, främlingsfientlighet, yoghurt (lånordsbokstäver j, k, w, x, y)",
+      "analysis": "Det italienska alfabetets 21 grundbokstäver mot de fem lånordsbokstäverna.",
+      "context": "Alfabetets sammansättning.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-ORTOGRAFIA",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-01-EX002",
+      "articleId": "IT-ORT-01",
+      "claimIds": [
+        "IT-ORT-01-C001"
+      ],
+      "italian": "uno scrittore svedese, il primo maggio, martedì prossimo",
+      "swedish": "en svensk författare, första maj, nästa tisdag (gemener i nationalitetsord, månader och veckodagar)",
+      "analysis": "Ortografisk kontrast: italienska använder gemener där svenskan eller engelskan ofta har versaler.",
+      "context": "Små bokstäver (minuscole).",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-02-EX001",
+      "articleId": "IT-ORT-02",
+      "claimIds": [
+        "IT-ORT-02-C001"
+      ],
+      "italian": "chilo [ˈkiːlo], amiche [aˈmiːke] vs spaghetti [spaˈɡetti], ghiro [ˈɡiːro]",
+      "swedish": "kilo, väninnor vs spaghetti, sjusovare (diakritiskt h bevarar hårt uttal [k] och [ɡ] framför e och i)",
+      "analysis": "Diakritisk funktion hos h: förhindrar palatalisering framför främre vokaler.",
+      "context": "Hårt c och g med h.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-DIGRAMMI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-02-EX002",
+      "articleId": "IT-ORT-02",
+      "claimIds": [
+        "IT-ORT-02-C001"
+      ],
+      "italian": "ciao [ˈt͡ʃaːo], giorno [ˈd͡ʒorno], camicia [kaˈmiːt͡ʃa]",
+      "swedish": "hej/då, dag, skjorta (diakritiskt i framför a, o, u ger mjukt affrikatauttal [t͡ʃ] och [d͡ʒ] utan att i uttalas)",
+      "analysis": "Diakritisk funktion hos i: fungerar som mjukgörare framför bakre/öppna vokaler och är fonetiskt stumt.",
+      "context": "Mjukt c och g med stumt i.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-03-EX001",
+      "articleId": "IT-ORT-03",
+      "claimIds": [
+        "IT-ORT-03-C001"
+      ],
+      "italian": "lavagna [laˈvaɲɲa], foglia [ˈfɔʎʎa] vs glicine [ˈɡliːt͡ʃine], negligente [neɡliˈd͡ʒɛnte]",
+      "swedish": "svarta tavlan, löv (digrafer gn och gl med palatalljud) vs blåregn, försumlig (lärda ord där gl uttalas separat som g+l)",
+      "analysis": "Digrafernas kanoniska palatalisering mot etymologiska undantag i lärda ord.",
+      "context": "Digrafer och undantag.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-DIGRAMMI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-03-EX002",
+      "articleId": "IT-ORT-03",
+      "claimIds": [
+        "IT-ORT-03-C001"
+      ],
+      "italian": "sciarpa [ˈʃarpa], sciopero [ˈʃɔːpero], figliolo [fiʎˈʎɔːlo]",
+      "swedish": "halsduk, strejk, lille son (trigrafer sci och gli framför vokal där i är rent diakritiskt)",
+      "analysis": "Trigrafstruktur i italiensk ortografi där bokstaven i endast markerar palatalt uttal.",
+      "context": "Trigrafer framför vokal.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-04-EX001",
+      "articleId": "IT-ORT-04",
+      "claimIds": [
+        "IT-ORT-04-C001"
+      ],
+      "italian": "io ho (o), tu hai (ai), lui ha (a), loro hanno (anno)",
+      "swedish": "jag har (eller), du har (till pl.), han har (till/i), de har (år) - bokstaven h skiljer verbformerna från homofonerna",
+      "analysis": "Ortografisk särskiljningsfunktion hos h för att undvika grafisk sammanblandning av homofoner i skrift.",
+      "context": "Avere-formerna med h.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-ORTOGRAFIA",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-04-EX002",
+      "articleId": "IT-ORT-04",
+      "claimIds": [
+        "IT-ORT-04-C001"
+      ],
+      "italian": "ah! oh! eh già! boh! ahimè!",
+      "swedish": "ack! åh! javisst! vem vet! ack ve! (h placeras efter vokalen i interjektioner)",
+      "analysis": "Expressiv och differentierande funktion hos h i italienska utropsord.",
+      "context": "Interjektioner med h.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-05-EX001",
+      "articleId": "IT-ORT-05",
+      "claimIds": [
+        "IT-ORT-05-C001"
+      ],
+      "italian": "quadro, questo, qui vs cuore, scuola, cuoco, cuoio",
+      "swedish": "tavla, denna, här (qu + vokal) vs hjärta, skola, kock, läder (historiska rotord med cu + vokal)",
+      "analysis": "Den ortografiska fördelningen mellan qu och cu framför vokal: etymologisk härledning.",
+      "context": "Qu vs Cu framför vokal.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CRUSCA-CU-QU",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ORT-05-EX002",
+      "articleId": "IT-ORT-05",
+      "claimIds": [
+        "IT-ORT-05-C001"
+      ],
+      "italian": "acqua [ˈakkwa], acquistare [akkwisˈtaːre], nacque [ˈnakkwe] vs soqquadro, taccuino",
+      "swedish": "vatten, köpa/förvärva, föddes (reguljär geminering cqu) vs oreda/kaos (enda ordet med qqu) och anteckningsbok (med ccu)",
+      "analysis": "Geminering av [kw]: cqu är den absoluta huvudregeln; soqquadro och taccuino är isolerade undantag.",
+      "context": "Geminering med cqu och undantag.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

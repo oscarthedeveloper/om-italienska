@@ -5,59 +5,393 @@
       "claimId": "IT-ORT-06-C001",
       "articleId": "IT-ORT-06",
       "statement": "Troncamento innebär fonologiskt bortfall av en obetonad slutvokal (eller stavelse) före både konsonant och vokal, och ska i modern standardskrift normalt INTE markeras med apostrof.",
-      "scope": { "period": "modern", "register": ["standard", "skriftnorm"], "region": ["standardnorm"], "construction": "vokalbortfall utan apostrof" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "skriftnorm"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "vokalbortfall utan apostrof"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-TRONCAMENTO", "locator": "Avsnitt 1 (Definizione e condizioni)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.82-88", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-TRONCAMENTO",
+          "locator": "Avsnitt 1 (Definizione e condizioni)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "I.82-88",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-ORT-06-EX001", "IT-ORT-06-EX002"],
-      "exceptions": ["po' (poco)", "a mo' di (modo)", "imperativer: va', da', fa', sta', di'"],
+      "examples": [
+        "IT-ORT-06-EX001",
+        "IT-ORT-06-EX002"
+      ],
+      "exceptions": [
+        "po' (poco)",
+        "a mo' di (modo)",
+        "imperativer: va', da', fa', sta', di'"
+      ],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-ORT-06-C002",
       "articleId": "IT-ORT-06",
       "statement": "Skrivningen av obestämda artikeln 'un' framför maskulina ord på vokal är ett troncamento av 'uno' och stavas utan apostrof (un amico), medan 'un'' framför feminina ord är en elision av 'una' och kräver obligatorisk apostrof (un'amica).",
-      "scope": { "period": "modern", "register": ["standard", "ortografi"], "region": ["standardnorm"], "construction": "obestämd artikel före vokal" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortografi"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "obestämd artikel före vokal"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-TRONCAMENTO", "locator": "Avsnitt 2 (un/un')", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.85", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "3.1.2", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-TRONCAMENTO",
+          "locator": "Avsnitt 2 (un/un')",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "I.85",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.1.2",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-ORT-06-EX003", "IT-ORT-06-EX004", "IT-ORT-06-EX005"],
+      "examples": [
+        "IT-ORT-06-EX003",
+        "IT-ORT-06-EX004",
+        "IT-ORT-06-EX005"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-ORT-06-C003",
       "articleId": "IT-ORT-06",
       "statement": "'Qual è' stavas enligt modern norm strikt utan apostrof eftersom 'qual' är en självständig trunkerad form av 'quale' som existerar även framför konsonant; formen med apostrof ('qual'è') betraktas i modern standard som ett ortografiskt fel.",
-      "scope": { "period": "modern", "register": ["standard", "normvård"], "region": ["standardnorm"], "construction": "interrogativt/relativt pronomen quale" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "normvård"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "interrogativt/relativt pronomen quale"
+      },
       "evidence": [
-        { "sourceId": "SRC-CRUSCA-TRONCAMENTO-QUAL-E", "locator": "Raffaella Setti (2002)", "relation": "supports" },
-        { "sourceId": "SRC-TRECCANI-TRONCAMENTO", "locator": "Avsnitt 3 (Il caso di qual è)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.86", "relation": "supports" }
+        {
+          "sourceId": "SRC-CRUSCA-TRONCAMENTO-QUAL-E",
+          "locator": "Raffaella Setti (2002)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-TRONCAMENTO",
+          "locator": "Avsnitt 3 (Il caso di qual è)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "I.86",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-ORT-06-EX006", "IT-ORT-06-EX007"],
+      "examples": [
+        "IT-ORT-06-EX006",
+        "IT-ORT-06-EX007"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-ORT-06-C004",
       "articleId": "IT-ORT-06",
       "statement": "Trunkering av 'poco' skrivs obligatoriskt 'po'' med apostrof (aldrig 'pò' med accent eller 'po' utan tecken); motsvarande apostroferad apokope gäller för specifika imperativer (va', da', fa', sta', di').",
-      "scope": { "period": "modern", "register": ["standard", "ortografi"], "region": ["standardnorm"], "construction": "apostroferad apokope" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortografi"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "apostroferad apokope"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-TRONCAMENTO", "locator": "Avsnitt 4 (Apocope con apostrofo)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "I.88", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-TRONCAMENTO",
+          "locator": "Avsnitt 4 (Apocope con apostrofo)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "I.88",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-ORT-06-EX008", "IT-ORT-06-EX009", "IT-ORT-06-EX010"],
+      "examples": [
+        "IT-ORT-06-EX008",
+        "IT-ORT-06-EX009",
+        "IT-ORT-06-EX010"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ORT-01-C001",
+      "articleId": "IT-ORT-01",
+      "statement": "Det italienska standardalfabetet omfattar exakt 21 inhemska bokstäver samt 5 traditionellt främmande bokstäver (j, k, w, x, y) för lånord; versaler (maiuscole) används efter punkt och vid egennamn, medan nationalitetsadjektiv, veckodagar och månader till skillnad från svenskan och engelskan skrivs med liten begynnelsebokstav.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortografi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "alfabet och versaler"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-ORTOGRAFIA",
+          "locator": "L'alfabeto e l'uso delle maiuscole",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§79-88)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "Kap. 1.6 (Capital letters)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ORT-01-EX001",
+        "IT-ORT-01-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ORT-02-C001",
+      "articleId": "IT-ORT-02",
+      "statement": "Bokstäverna <c> och <g> har två grundläggande ljudvärden: velara klusiler (/k, ɡ/) framför a, o, u och framför diakritiskt h (ch, gh framför e, i), samt palatala affrikator (/t͡ʃ, d͡ʒ/) framför e, i och framför diakritiskt i (ci, gi framför a, o, u där i är stumt).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortografi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "c och g grafematik"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-DIGRAMMI",
+          "locator": "I suoni di c e g",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§89-96)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "Kap. 1.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ORT-02-EX001",
+        "IT-ORT-02-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ORT-03-C001",
+      "articleId": "IT-ORT-03",
+      "statement": "Italiensk ortografi använder sju fasta flerbokstavskombinationer (ch, gh, ci, gi, sc/sci, gn, gl/gli) för att representera enkla fonem; i i sekvenserna framför vokal är ett rent diakritiskt tecken och uttalas inte; i lärda ord av grekiskt/latinskt ursprung uttalas gl som separat [ɡl].",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortografi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "digrafer och trigrafer"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-DIGRAMMI",
+          "locator": "Digrammi e trigrammi dell'italiano",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§97-103)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "Kap. 1.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ORT-03-EX001",
+        "IT-ORT-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ORT-04-C001",
+      "articleId": "IT-ORT-04",
+      "statement": "Bokstaven <h> är fonetiskt stum i modern italienska och har fyra ortografiska funktioner: diakrit i ch/gh, särskiljande tecken i presensformerna av avere (ho, hai, ha, hanno vs o, ai, a, anno), expressiv markör i interjektioner (ah, oh, eh, boh), samt grafisk relikt i moderna lånord.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortografi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "bokstaven h funktioner"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-ORTOGRAFIA",
+          "locator": "L'uso della h",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§104-108)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-DARCHILLE-2010",
+          "locator": "Kapitel 5 (L'ortografia)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ORT-04-EX001",
+        "IT-ORT-04-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ORT-05-C001",
+      "articleId": "IT-ORT-05",
+      "statement": "Sekvensen [kw] stavas med <qu> framför vokal och med <cu> framför konsonant, med undantag för en sluten grupp etymologiska rotord med cu framför vokal (cuore, scuola, cuoco, cuocere, cuoio, innocuo, proficuo); förlängningen [kkw] stavas reguljärt <cqu> (acqua, acquistare), medan qqu endast finns i soqquadro och ccu i taccuino.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "ortografi"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "stavning med qu, cu, cqu"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-CRUSCA-CU-QU",
+          "locator": "Consulenza cu e qu",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Kap. I (§109-114)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ORTOGRAFIA",
+          "locator": "Grafia di qu e cu",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ORT-05-EX001",
+        "IT-ORT-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

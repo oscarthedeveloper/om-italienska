@@ -1,0 +1,171 @@
+---
+id: "IT-ORT-02"
+title: "Hårda och mjuka konsonanter: c och g"
+slug: "harda-och-mjuka-konsonanter-c-och-g"
+module: "ORT"
+wave: 1
+prerequisites: ["IT-ORT-01", "IT-FON-01", "IT-FON-03"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-ORT-02-C001"]
+sources: ["SRC-TRECCANI-DIGRAMMI", "SRC-SERIANNI-1989", "SRC-MAIDEN-2007"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-07"
+---
+
+# Hårda och mjuka konsonanter: c och g (Suoni duri e dolci di C e G)
+
+## 1. Situation: Den italienska stavningens viktigaste korsväg
+
+För varje svensktalande som lär sig italienska är stavningsreglerna kring bokstäverna `c` och `g` den absolut viktigaste tröskeln att behärska.
+
+När en svensk ser ett ord som:
+- *spaghetti* vill man ibland uttala det med mjukt ljud som på engelska,
+- *bruschetta* läses felaktigt som *"bruschetta"* med sje-ljud,
+- *amica* (väninna) heter i plural *amiche*, medan *amico* (vän) i plural heter *amici*.
+
+Varför dyker ett *h* plötsligt upp i *amiche* men inte i *amici*?  
+Varför stavas *ciao* med ett *i* som inte ens uttalas?
+
+Svaret är att italienskan löser ett grundläggande ortografiskt dilemma: bokstäverna `c` och `g` måste kunna representera **både hårda klusiler (/k, ɡ/) och mjuka affrikator (/t͡ʃ, d͡ʒ/)** framför samtliga språkets vokaler. För att lyckas med detta använder italienskan bokstäverna **h** och **i** som **diakritiska tecken (styrtecken)**.
+
+Frågan artikeln besvarar är: *Hur fungerar matrisen för hårda och mjuka c och g, hur bevaras stamljudet vid pluralbildning och verbböjning, och hur undviker vi de klassiska felläsningarna av ch, gh, ci och gi?*
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel (Stavningsmatrisen för C och G):**  
+> Bokstäverna `<c>` och `<g>` styrs strikt av den efterföljande bokstaven:  
+> 1. **Hårt uttal (velara klusiler /k/ och /ɡ/):**  
+>    - Direkt framför **a, o, u** samt framför konsonant (*casa, cosa, cura, crema, gatto, gola, gusto, grande*).  
+>    - Framför **e** och **i** krävs det **diakritiska tecknet `<h>`**: `<ch>` (/k/) och `<gh>` (/ɡ/) (*chilo, che, spaghetti, ghiro*).  
+> 2. **Mjukt uttal (postalveolara affrikator /t͡ʃ/ och /d͡ʒ/):**  
+>    - Direkt framför **e** och **i** (*cena, cinema, gente, giro*).  
+>    - Framför **a, o, u** krävs det **diakritiska tecknet `<i>`**: `<ci>` (/t͡ʃ/) och `<gi>` (/d͡ʒ/) (*ciao, cioccolato, ciurma, giardino, giorno, giusto*).  
+>    - I dessa kombinationer är bokstaven **i rent stum**; dess enda uppgift är att signalera mjukt uttal.
+
+---
+
+## 3. Analyserat grundexempel
+
+Vi granskar de diakritiska styrtecknen i autentiska ordpar:
+
+<div className="example-box" lang="it">
+  <p className="it-text"><strong>1. Diakritiskt h (bevarar hårt ljud): chilo [ˈkiːlo], amiche [aˈmiːke] vs spaghetti [spaˈɡetti], ghiro [ˈɡiːro]<br/>2. Diakritiskt i (bevarar mjukt ljud): ciao [ˈt͡ʃaːo], giorno [ˈd͡ʒorno], camicia [kaˈmiːt͡ʃa]</strong></p>
+  <p className="sv-text"><em>1. Utan h skulle amice uttalas mjukt (*[aˈmiːt͡ʃe]*); h skjuts in för att bevara stammens hårda k-ljud från amica.<br/>2. Bokstaven i i ciao och giorno uttalas inte som en separat vokal; den är en ortografisk markör som mjukar upp c och g.</em></p>
+</div>
+
+---
+
+## 4. Den kompletta korsmatrisen
+
+Följande tabell visar hur alla kombinationer av hårt och mjukt uttal stavas framför italienskans fem vokalljud:
+
+| Vokalljud | Hårt C (/k/) | Mjukt C (/t͡ʃ/) | Hårt G (/ɡ/) | Mjukt G (/d͡ʒ/) |
+| :---: | :--- | :--- | :--- | :--- |
+| **a** | **ca** (*casa*) | **cia** (*ciao*) | **ga** (*gatto*) | **gia** (*giardino*) |
+| **e** | **che** (*che, amiche*) | **ce** (*cena, cento*) | **ghe** (*spaghetti*) | **ge** (*gente, gelato*) |
+| **i** | **chi** (*chilo, chiavi*) | **ci** (*cinema, amici*) | **ghi** (*ghiro, funghi*) | **gi** (*giro, pagina*) |
+| **o** | **co** (*cosa, poco*) | **cio** (*cioccolato*) | **go** (*gola, pago*) | **gio** (*giorno, gioco*) |
+| **u** | **cu** (*cura, cuore*) | **ciu** (*ciuffo, ciurma*) | **gu** (*gusto, guida*) | **giu** (*giusto, giudice*) |
+
+---
+
+## 5. Grafematisk funktion hos H och I
+
+```mermaid
+flowchart TD
+    subgraph Styrtecken["Diakritiska tecken i italiensk ortografi"]
+        H["Bokstaven H<br/>(Hårdgörare)"]
+        I["Bokstaven I<br/>(Mjukgörare)"]
+    end
+    H -->|framför e och i| HK["ch = /k/ (amiche)<br/>gh = /ɡ/ (spaghetti)"]
+    I -->|framför a, o, u| MA["ci = /t͡ʃ/ (ciao)<br/>gi = /d͡ʒ/ (giorno)"]
+```
+
+### När är 'i' stumt, och när är det en riktig vokal?
+Detta är en klassisk svårighet för inlärare:
+1. **Stumt diakritiskt i:**  
+   När *ci* eller *gi* står framför en annan vokal och stavelsen **inte är betonad på i**:  
+   - *ciao* [ˈt͡ʃaːo] (stumt i)  
+   - *cioccolato* [t͡ʃokkoˈlaːto] (stumt i)  
+   - *giovane* [ˈd͡ʒoːvane] (stumt i)
+2. **Fullt uttalat betonat i:**  
+   När betoningen (*accento tonico*) faller direkt på *i*:  
+   - *farmacìa* [farmaˈt͡ʃiːa] (full vokal med hiatus!)  
+   - *magìa* [maˈd͡ʒiːa] (full vokal med hiatus!)  
+   - *bugìa* [buˈd͡ʒiːa] (full vokal med hiatus!)
+
+---
+
+## 6. Morfologisk tillämpning: Bevarande av stamljud
+
+Denna ortografiska mekanism blir akut vid böjning av substantiv, adjektiv och verb:
+
+### 1. Feminina ord på *-ca* och *-ga*:
+Feminina ord bevarar alltid stamljudets hårdhet i plural. Eftersom pluraländelsen är *-e*, **måste ett h skjutas in**:
+- *l'ami**ca*** $\rightarrow$ *le ami**che*** (väninnor)
+- *la bar**ca*** $\rightarrow$ *le bar**che*** (båtar)
+- *la colle**ga*** $\rightarrow$ *le colle**ghe*** (kvinnliga kollegor)
+- *l'alber**ga*** $\rightarrow$ *le alber**ghe*** (härbärgen)
+
+### 2. Verbböjning i 1:a konjugationen (-are):
+Verb med stam på *-c* eller *-g* behåller hårt uttal i presens framför ändelserna *-i* (tu) och *-iamo* (noi). Därför skjuts ett *h* in:
+- *cer**care*** $\rightarrow$ *tu cer**chi***, *noi cer**chiamo***
+- *pa**gare*** $\rightarrow$ *tu pa**ghi***, *noi pa**ghiamo***
+
+### 3. Maskulina ord på *-co* och *-go*:
+Här finns en historisk klyfta:
+- Ord med betoning på näst sista stavelsen (*piane*) behåller oftast hårt ljud med *h*:  
+  *il fuo**co*** $\rightarrow$ *i fuo**chi***, *il luo**go*** $\rightarrow$ *i luo**ghi***, *il fun**go*** $\rightarrow$ *i fun**ghi***.  
+  *(Undantag: amico $\rightarrow$ amici, nemico $\rightarrow$ nemici).*
+- Ord med betoning på tredje stavelsen från slutet (*sdrucciole*) palataliseras oftast till mjukt *ci/gi* utan *h*:  
+  *il medi**co*** $\rightarrow$ *i medi**ci***, *il psi-colo**go*** $\rightarrow$ *i psicolo**gi***.
+
+---
+
+## 7. Minimala par för C och G
+
+| Hårt ljud (Klusil) | Mjukt ljud (Affrikata) | Kontrastanalys |
+| :--- | :--- | :--- |
+| **chilo** [ˈkiːlo] (kilo) | **cielo** [ˈt͡ʃɛːlo] (himmel) | /k/ med h vs /t͡ʃ/ med mjuk vokal. |
+| **chiamare** [kjaˈmaːre] (ringa/kalla) | **ciambella** [t͡ʃamˈbɛlla] (sockerkaka) | /k/ framför glide vs mjukt /t͡ʃ/. |
+| **ghiro** [ˈɡiːro] (sjusovare) | **giro** [ˈd͡ʒiːro] (varv/promenad) | /ɡ/ med h vs /d͡ʒ/ med i. |
+| **cura** [ˈkuːra] (vård/omsorg) | **ciurma** [ˈt͡ʃurma] (besättning) | /k/ direkt före u vs /t͡ʃ/ med diakritiskt i. |
+| **gara** [ˈɡaːra] (tävling) | **giara** [ˈd͡ʒaːra] (krus/urna) | /ɡ/ direkt före a vs /d͡ʒ/ med diakritiskt i. |
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+| Svensk stavningsreflex | Italiensk ortografisk verklighet | Råd för svensktalande |
+| :--- | :--- | :--- |
+| Svenskar läser *ch* som tje-ljud eller sje-ljud (som i *choklad* eller tyska *ich*). | Italienskt *ch* är **alltid ett hårt [k]**! | Tänk på *ch* som en hård klusil: *bruschetta* = [brusˈketta], *chianti* = [ˈkjanti], *chilo* = [ˈkiːlo]. Aldrig sje-ljud! |
+| Svenskar glömmer *h* i plural av feminina ord (*amice* istället för *amiche*). | Utan *h* ändras uttalet till mjukt *ci* [ˈt͡ʃi]. | Lägg alltid till *h* i plural av ord på *-ca* och *-ga* (*amiche, colleghe*). |
+| Svenskar uttalar *i* i *ciao* och *giardino* som en full vokal (*"tsi-ao"*). | Bokstaven *i* är **helt stum** framför *a, o, u*. | Säg *tja-o* och *djar-di-no* i en enda stavelse. |
+
+---
+
+## 9. Diagnostisk träning och checklista
+
+När du läser eller skriver orden med *c* och *g*:
+1. **Vad följer efter c eller g?** Om det är *e* eller *i* är grundregeln **mjukt** ([t͡ʃ, d͡ʒ]).
+2. **Vill du ha hårt uttal framför e eller i?** Skjut in ett **h** (*che, chi, ghe, ghi*).
+3. **Vill du ha mjukt uttal framför a, o, u?** Skjut in ett **i** (*cia, cio, ciu, gia, gio, giu*).
+4. **Verbböjning:** Kom ihåg *cerco* $\rightarrow$ *cerchi*, *pago* $\rightarrow$ *paghi*.
+
+---
+
+## 10. Sammanfattning och källor
+
+- **Hård klusil (/k, ɡ/):** *ca, co, cu* samt *che, chi, ghe, ghi* med diakritiskt *h*.
+- **Mjuk affrikata (/t͡ʃ, d͡ʒ/):** *ce, ci, ge, gi* samt *cia, cio, ciu, gia, gio, giu* med diakritiskt stumt *i*.
+- **Morfologisk konsekvens:** *h* skjuts in för att bevara rotens hårdhet i feminina pluraler och verbböjningar.
+
+### Källhänvisningar:
+- **Treccani Enciclopedia dell'Italiano:** Pietro Maturi, *Digramma* (2010), avsnitt om *digrammi con c e g*.
+- **Luca Serianni:** *Grammatica italiana* (UTET, 1989), Kapitel I: *Fonetica e grafematica* (§89–96: *I suoni di c e g*).
+- **Martin Maiden & Cecilia Robustelli:** *A Reference Grammar of Modern Italian* (Hodder Arnold, 2007), Kapitel 1.2 (*Consonants and Orthography*).
