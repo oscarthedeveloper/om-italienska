@@ -5,61 +5,862 @@
       "claimId": "IT-ART-08-C001",
       "articleId": "IT-ART-08",
       "statement": "Bestämd artikel utelämnas framför possessiv determinator endast när ett släktskapsord står i singularis, är omodifierat, står i grundform (ej altererat) och föregås av annat possessiv än 'loro' (t.ex. 'mio padre', 'mia sorella').",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "possessiv med släktskapsord i singular" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "possessiv med släktskapsord i singular"
+      },
       "evidence": [
-        { "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA", "locator": "Matilde Paoli (2004)", "relation": "supports" },
-        { "sourceId": "SRC-TRECCANI-POSSESSIVI", "locator": "Avsnitt 2 (Nomi di parentela)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "IV.12-14", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "4.2.1", "relation": "supports" }
+        {
+          "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
+          "locator": "Matilde Paoli (2004)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-POSSESSIVI",
+          "locator": "Avsnitt 2 (Nomi di parentela)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.12-14",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.2.1",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-ART-08-EX001", "IT-ART-08-EX002"],
-      "exceptions": ["loro", "plural", "modifiering", "alterazione"],
+      "examples": [
+        "IT-ART-08-EX001",
+        "IT-ART-08-EX002"
+      ],
+      "exceptions": [
+        "loro",
+        "plural",
+        "modifiering",
+        "alterazione"
+      ],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-ART-08-C002",
       "articleId": "IT-ART-08",
       "statement": "Bestämd artikel är obligatorisk framför possessiva konstruktioner med släktskapsord så snart substantivet står i pluralis ('i miei fratelli') eller när possessivet är 'loro' ('il loro padre').",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "plural och loro vid släktskap" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "plural och loro vid släktskap"
+      },
       "evidence": [
-        { "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA", "locator": "Avsnitt om plural och loro", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "IV.15", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "4.2.2", "relation": "supports" }
+        {
+          "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
+          "locator": "Avsnitt om plural och loro",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.15",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.2.2",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-ART-08-EX003", "IT-ART-08-EX004", "IT-ART-08-EX005"],
+      "examples": [
+        "IT-ART-08-EX003",
+        "IT-ART-08-EX004",
+        "IT-ART-08-EX005"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-ART-08-C003",
       "articleId": "IT-ART-08",
       "statement": "Bestämd artikel återkommer obligatoriskt om släktskapsordet modifieras av ett adjektiv ('la mia cara madre'), en relativsats, eller har en altererad form såsom diminutiv eller pejorativ ('il mio fratellino', 'la mia sorellina').",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "modifierat eller altererat släktskapsord" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "modifierat eller altererat släktskapsord"
+      },
       "evidence": [
-        { "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA", "locator": "Avsnitt om modificazioni ed alterazioni", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "IV.16", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "4.2.3", "relation": "supports" }
+        {
+          "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
+          "locator": "Avsnitt om modificazioni ed alterazioni",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.16",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.2.3",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-ART-08-EX006", "IT-ART-08-EX007", "IT-ART-08-EX008"],
+      "examples": [
+        "IT-ART-08-EX006",
+        "IT-ART-08-EX007",
+        "IT-ART-08-EX008"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-ART-08-C004",
       "articleId": "IT-ART-08",
       "statement": "Keldjurs- och affektiva termer för föräldrar ('papà', 'mamma', 'babbo') kräver i standardnorm artikel ('il mio papà', 'la mia mamma'), även om norditalienskt regionalt talspråk tenderar att utelämna den ('mio papà').",
-      "scope": { "period": "modern", "register": ["standard vs regional variation"], "region": ["standard kontra norra Italien"], "construction": "affektiva föräldrabeteckningar" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard vs regional variation"
+        ],
+        "region": [
+          "standard kontra norra Italien"
+        ],
+        "construction": "affektiva föräldrabeteckningar"
+      },
       "evidence": [
-        { "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA", "locator": "Avsnitt om papà, mamma, babbo", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "IV.17", "relation": "supports" }
+        {
+          "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
+          "locator": "Avsnitt om papà, mamma, babbo",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.17",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-ART-08-EX009", "IT-ART-08-EX010"],
+      "examples": [
+        "IT-ART-08-EX009",
+        "IT-ART-08-EX010"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-01-C001",
+      "articleId": "IT-ART-01",
+      "statement": "Bestämd artikel i italienskan har ett allomorfsystem styrt av efterföljande ords fonologiska inledning: maskulinum singular har il före enkel konsonant (il cane), lo före s+konsonant, z, gn, ps, pn, x samt halvkonsonanter (lo studente, lo zio, lo psicologo, lo yogurt), och l' före vokal (l'amico).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "bestämd artikel singular allomorfi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.2-11",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ARTICOLO",
+          "locator": "Avsnitt 1 (Allomorfia dell'articolo)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-01-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-01-C002",
+      "articleId": "IT-ART-01",
+      "statement": "I maskulinum plural motsvaras il av i (i libri), medan lo och l' obligatoriskt motsvaras av gli (gli studenti, gli zii, gli amici); femininum har la i singular (eliderat till l' före vokal) och le i plural (där le amiche normalt inte elideras i modern standard).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "bestämd artikel plural paradigm"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.8-15",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-01-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-01-C003",
+      "articleId": "IT-ART-01",
+      "statement": "Artikelvalet styrs strikt av det omedelbart intilliggande ordets initialljud i nominalfrasen, vilket innebär att ett inskjutet adjektiv förändrar artikelformen (il libro -> lo splendido libro; lo studente -> il bravo studente).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "syntaktisk närhetsallomorfi för bestämd artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.6",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ARTICOLO",
+          "locator": "Avsnitt 1.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-01-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-02-C001",
+      "articleId": "IT-ART-02",
+      "statement": "Obestämd artikel i maskulinum har formen uno före s+konsonant, z, gn, ps, pn, x och halvkonsonanter (uno studente, uno zio), och un före alla övriga konsonanter samt före vokaler (un libro, un amico); formen un före vokal är en apokope (trunkering) och skrivs aldrig med apostrof.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "obestämd artikel maskulinum och apokope"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.16-19",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ARTICOLO",
+          "locator": "Avsnitt 2 (Articolo indeterminativo)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-02-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-02-C002",
+      "articleId": "IT-ART-02",
+      "statement": "Obestämd artikel i femininum har formen una före konsonant (una casa, una studentessa), och elideras obligatoriskt till un' med apostrof före vokal (un'amica, un'isola), vilket gör apostrofen till en distinktiv genusmarkör vid könsneutrala vokalord (un insegnante [m] vs un'insegnante [f]).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "obestämd artikel femininum och elision"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.18",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.1.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-02-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-02-C003",
+      "articleId": "IT-ART-02",
+      "statement": "Obestämd artikel saknar morfologiska pluralformer i italienskan; obestämd pluralis uttrycks funktionellt genom partitiv artikel (dei, degli, delle), genom obestämda determinanter (alcuni, qualche + singular), eller genom nollartikel.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "pluralersättningar för obestämd artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ARTICOLO",
+          "locator": "Avsnitt 2.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-02-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-03-C001",
+      "articleId": "IT-ART-03",
+      "statement": "Prepositionerna a, di, da, in, su smälter obligatoriskt samman med efterföljande bestämd artikel och bildar preposizioni articolate enligt ett fullständigt morfologiskt paradigm (al, del, dal, nel, sul osv.), där artikelns allomorfiregler (lo/l'/gli/la/le) bevaras exakt.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "preposizioni articolate paradigm"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.2-15",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PREPOSIZIONI-ARTICOLATE",
+          "locator": "Avsnitt 1 (Il sistema)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-03-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-03-C002",
+      "articleId": "IT-ART-03",
+      "statement": "Prepositionen con bildar i modern skriven standarditalienska separata fraser med artikeln (con il, con i, con lo); sammandragna former som col och coi är tillåtna i talspråk och litterär stil men är inte obligatoriska, medan per, tra, fra förblir strikt oskrivna och osammansmälta i standardnormen (per il, tra i).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "con, per, tra, fra med bestämd artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.14",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PREPOSIZIONI-ARTICOLATE",
+          "locator": "Avsnitt 2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-03-C003",
+      "articleId": "IT-ART-03",
+      "statement": "Preposizioni articolate används obligatoriskt när substantivet kräver bestämd artikel, men ersätts av enkel preposition (preposizione semplice) när substantivet står utan artikel (vado a scuola vs vado alla scuola elementare del quartiere).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "val mellan enkel och sammandragen preposition"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.4",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-03-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-04-C001",
+      "articleId": "IT-ART-04",
+      "statement": "Partitiv artikel bildas av prepositionen di sammandragen med bestämd artikel (del, dello, dell', della, dei, degli, delle) och fungerar syntaktiskt som en obestämd kvantifikator för icke-räknebara massord i singular (del pane = lite bröd) och för räknebara ord i plural (dei libri = några böcker).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "partitiv artikel morfologi och funktion"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.20-24",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PARTITIVO",
+          "locator": "Avsnitt 1 (Definizione)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.2.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-04-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-04-C002",
+      "articleId": "IT-ART-04",
+      "statement": "Partitiv artikel undviks i regel i nekande satser, där nollartikel föredras i neutral stil (Non bevo vino, inte *Non bevo del vino), samt efter prepositioner där prepositionen di skulle dubbleras kakofoniskt (*parlare di dei problemi -> parlare di alcuni problemi).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "restriktioner för partitiv artikel vid negation och prepositioner"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.23",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PARTITIVO",
+          "locator": "Avsnitt 2.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-04-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-04-C003",
+      "articleId": "IT-ART-04",
+      "statement": "Partitiv artikel kontrasterar med analytiska kvantifikatorer som un po' di (vid massord) och qualche (styr alltid singular: qualche libro) samt indefinitpronomenet alcuni/alcune (styr plural: alcuni libri).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kontrast mellan partitiv artikel och andra kvantifikatorer"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.2.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-04-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-05-C001",
+      "articleId": "IT-ART-05",
+      "statement": "Nollartikel (utelämnande av artikel) är obligatorisk eller starkt normerad vid omodifierade predikativa yrkesbeteckningar och roller (è avvocato, fa il medico), i fasta verbalidiom (avere fame, aver paura, far festa), samt i fasta prepositionsfraser för plats och färdmedel (in treno, a piedi, a casa, a scuola).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "nollartikel vid predikativ och fasta fraser"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.26-30",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ARTICOLO",
+          "locator": "Avsnitt 4 (Assenza dell'articolo)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-05-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-05-C002",
+      "articleId": "IT-ART-05",
+      "statement": "I uppräkningar, rubriker, ordlistor och telegramliknande instruktioner utelämnas artikeln regelbundet för att ge koncis framställning eller kollektiv/abstrakt verkan (Donne, uomini e bambini attendevano; Apertura uffici).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "journalistik"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "nollartikel i rubriker och uppräkningar"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.28-29",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-05-C003",
+      "articleId": "IT-ART-05",
+      "statement": "När en predikatsfyllnad eller ett substantiv i en fast fras förses med ett modifierande adjektiv eller attribut återinförs artikeln regelmässigt (È avvocato -> È un avvocato bravissimo; Avere fame -> Avere una fame da lupi).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "återinförande av artikel vid modifiering"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.27",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.2.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-05-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-06-C001",
+      "articleId": "IT-ART-06",
+      "statement": "Bestämd artikel kodar semantiskt definithet genom att signalera att referenten är identifierbar för lyssnaren via direkt anaforisk återupptagning (un uomo -> l'uomo), unikhet i universum eller kontexten (il sole, il sindaco), eller delad situativ närvaro (apri la finestra).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "definithet och identifierbarhet"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kapitel V, §1-2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ARTICOLO",
+          "locator": "Avsnitt 3 (Valori semantici)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-06-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-06-C002",
+      "articleId": "IT-ART-06",
+      "statement": "Associativ anafora (anafora associativa) tillåter bestämd artikel vid en nyintroducerad entitet som semantiskt aktiveras av ett tidigare nämnt substantiv (Abbiamo comprato un'auto nuova, ma il motore non funzionava).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "associativ anafora med bestämd artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kapitel V, §2.3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.1.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-06-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-ART-06-C003",
+      "articleId": "IT-ART-06",
+      "statement": "Obestämd artikel skiljer pragmatiskt mellan specifik referens (talaren har en bestämd individ i åtanke: Cerco una segretaria, si chiama Anna) och icke-specifik referens (vilken individ som helst som uppfyller kriteriet: Cerco una segretaria qualsiasi).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "specifik kontra icke-specifik obestämd referens"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kapitel V, §3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ART-06-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

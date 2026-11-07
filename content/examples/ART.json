@@ -4,7 +4,9 @@
     {
       "exampleId": "IT-ART-08-EX001",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C001"],
+      "claimIds": [
+        "IT-ART-08-C001"
+      ],
       "italian": "Mio padre lavora come ingegnere a Milano.",
       "swedish": "Min far arbetar som ingenjör i Milano.",
       "analysis": "mio padre: singular, omodifierat, grundform; ingen artikel sätts ut (*il mio padre är felaktigt i standarditalienska).",
@@ -12,12 +14,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ART-08-EX002",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C001"],
+      "claimIds": [
+        "IT-ART-08-C001"
+      ],
       "italian": "Ho telefonato a mia sorella ieri sera.",
       "swedish": "Jag ringde till min syster igår kväll.",
       "analysis": "mia sorella: feminint släktskapsord i singularis, nollartikel efter preposition a.",
@@ -25,12 +33,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ART-08-EX003",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C002"],
+      "claimIds": [
+        "IT-ART-08-C002"
+      ],
       "italian": "I miei fratelli vivono entrambi all'estero.",
       "swedish": "Mina bröder bor båda utomlands.",
       "analysis": "i miei fratelli: pluralis kräver obligatoriskt bestämd artikel i (*miei fratelli är ogrammatiskt).",
@@ -38,12 +52,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ART-08-EX004",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C002"],
+      "claimIds": [
+        "IT-ART-08-C002"
+      ],
       "italian": "Conosco bene il loro padre.",
       "swedish": "Jag känner deras far väl.",
       "analysis": "il loro padre: possessivet 'loro' kräver alltid bestämd artikel, även vid släktskap i singular.",
@@ -51,12 +71,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ART-08-EX005",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C002"],
+      "claimIds": [
+        "IT-ART-08-C002"
+      ],
       "italian": "La loro madre insegna matematica al liceo.",
       "swedish": "Deras mor undervisar i matematik på gymnasiet.",
       "analysis": "la loro madre: artikeln la är obligatorisk framför loro.",
@@ -64,12 +90,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ART-08-EX006",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C003"],
+      "claimIds": [
+        "IT-ART-08-C003"
+      ],
       "italian": "Ricordo sempre la mia cara nonna.",
       "swedish": "Jag minns alltid min kära mormor/farmor.",
       "analysis": "la mia cara nonna: adjektivet 'cara' modifierar släktskapsordet; artikeln 'la' återkommer obligatoriskt.",
@@ -77,12 +109,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ART-08-EX007",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C003"],
+      "claimIds": [
+        "IT-ART-08-C003"
+      ],
       "italian": "Il mio fratello maggiore ha trent'anni.",
       "swedish": "Min äldre bror är trettio år gammal.",
       "analysis": "il mio fratello maggiore: efterställt adjektiv 'maggiore' återinför bestämd artikel 'il'.",
@@ -90,12 +128,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ART-08-EX008",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C003"],
+      "claimIds": [
+        "IT-ART-08-C003"
+      ],
       "italian": "Il mio fratellino gioca a calcio nel cortile.",
       "swedish": "Min lillebror leker/spelar fotboll på gården.",
       "analysis": "il mio fratellino: diminutiv suffix (-ino) återinför obligatorisk bestämd artikel 'il'.",
@@ -103,12 +147,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ART-08-EX009",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C004"],
+      "claimIds": [
+        "IT-ART-08-C004"
+      ],
       "italian": "Il mio papà torna tardi dall'ufficio.",
       "swedish": "Min pappa kommer hem sent från kontoret.",
       "analysis": "il mio papà: affektiv benämning med slutbetoning kräver i standardnormen artikel 'il'.",
@@ -116,12 +166,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-ART-08-EX010",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C004"],
+      "claimIds": [
+        "IT-ART-08-C004"
+      ],
       "italian": "Ho chiesto un consiglio alla mia mamma.",
       "swedish": "Jag bad min mamma om ett råd.",
       "analysis": "alla mia mamma: sammandragen artikel (a + la) framför affektiv form 'mamma'.",
@@ -129,7 +185,353 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-01-EX001",
+      "articleId": "IT-ART-01",
+      "claimIds": [
+        "IT-ART-01-C001"
+      ],
+      "italian": "Il cane abbaiava allo studente, mentre lo zio leggeva il libro.",
+      "swedish": "Hunden skällde på studenten, medan morbrodern läste boken.",
+      "analysis": "il före konsonant (il cane, il libro); lo före s+konsonant (lo studente) och z (lo zio).",
+      "context": "Fonologisk allomorfi i maskulinum singular.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-01-EX002",
+      "articleId": "IT-ART-01",
+      "claimIds": [
+        "IT-ART-01-C002"
+      ],
+      "italian": "I ragazzi hanno incontrato gli studenti e le amiche in piazza.",
+      "swedish": "Pojkarna mötte studenterna och väninnorna på torget.",
+      "analysis": "i ragazzi (plural av il); gli studenti (plural av lo); le amiche (plural av l'amica).",
+      "context": "Pluralformer av bestämd artikel för maskulinum och femininum.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-01-EX003",
+      "articleId": "IT-ART-01",
+      "claimIds": [
+        "IT-ART-01-C003"
+      ],
+      "italian": "Ha comprato il nuovo zaino e lo splendido orologio.",
+      "swedish": "Han köpte den nya ryggsäcken och det fantastiska armbandsuret.",
+      "analysis": "il nuovo zaino (nuovo börjar på n- -> il, trots att zaino börjar på z-); lo splendido orologio (splendido börjar på s+konsonant -> lo, trots att orologio börjar på vokal).",
+      "context": "Artikelns anpassning efter intilliggande ord i nominalfrasen.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-ARTICOLO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-02-EX001",
+      "articleId": "IT-ART-02",
+      "claimIds": [
+        "IT-ART-02-C001"
+      ],
+      "italian": "Abbiamo incontrato un amico e uno psicologo.",
+      "swedish": "Vi träffade en vän och en psykolog.",
+      "analysis": "un amico (maskulint ord på vokal har un utan apostrof, apokope); uno psicologo (ord på ps- kräver uno).",
+      "context": "Allomorfi för obestämd artikel i maskulinum.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-02-EX002",
+      "articleId": "IT-ART-02",
+      "claimIds": [
+        "IT-ART-02-C002"
+      ],
+      "italian": "Nel nostro istituto lavorano un insegnante appassionato e un'insegnante severa.",
+      "swedish": "På vårt institut arbetar en engagerad manlig lärare och en sträng kvinnlig lärare.",
+      "analysis": "un insegnante utan apostrof markerar maskulinum; un'insegnante med apostrof markerar femininum via elision.",
+      "context": "Apostrofen som genusmarkör vid könsneutrala ord på vokal.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-02-EX003",
+      "articleId": "IT-ART-02",
+      "claimIds": [
+        "IT-ART-02-C003"
+      ],
+      "italian": "Ho comprato dei libri e qualche rivista interessante.",
+      "swedish": "Jag köpte några böcker och ett par intressanta tidskrifter.",
+      "analysis": "dei libri (partitiv artikel som plural till un libro); qualche rivista (obestämd kvantifikator som styr singular).",
+      "context": "Pluralmotsvarigheter till obestämd artikel.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-03-EX001",
+      "articleId": "IT-ART-03",
+      "claimIds": [
+        "IT-ART-03-C001"
+      ],
+      "italian": "Siamo andati dal medico, poi abbiamo parlato allo studente nel cortile.",
+      "swedish": "Vi gick till läkaren, sedan talade vi med studenten på innergården.",
+      "analysis": "dal (da + il), allo (a + lo), nel (in + il). Sammandragningen anpassar sig efter efterföljande ords fonetik.",
+      "context": "Preposizioni articolate i full funktion.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-03-EX002",
+      "articleId": "IT-ART-03",
+      "claimIds": [
+        "IT-ART-03-C002"
+      ],
+      "italian": "Ha viaggiato con il treno e ha camminato per la città tra i turisti.",
+      "swedish": "Han reste med tåget och promenerade genom staden bland turisterna.",
+      "analysis": "con il (särskrivet i modern standardnorm), per la och tra i (aldrig sammansmälta).",
+      "context": "Prepositioner som inte sammansmälter i standarditalienska.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-PREPOSIZIONI-ARTICOLATE",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-03-EX003",
+      "articleId": "IT-ART-03",
+      "claimIds": [
+        "IT-ART-03-C003"
+      ],
+      "italian": "I ragazzi vanno a scuola ogni mattina, ma oggi sono andati alla scuola di musica.",
+      "swedish": "Ungdomarna går till skolan varje morgon, men idag gick de till musikskolan.",
+      "analysis": "a scuola (enkel preposition i fast uttryck utan artikel) vs alla scuola di musica (bestämd preposition vid modifierat substantiv).",
+      "context": "Kontrast mellan enkel och sammandragen preposition.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-04-EX001",
+      "articleId": "IT-ART-04",
+      "claimIds": [
+        "IT-ART-04-C001"
+      ],
+      "italian": "Vorrei del pane fresco e delle mele mature, per favore.",
+      "swedish": "Jag skulle vilja ha lite färskt bröd och några mogna äpplen, tack.",
+      "analysis": "del pane (partitiv artikel singular för massord); delle mele (partitiv artikel plural för räknebart ord).",
+      "context": "Partitiv artikel vid massord och räknebara substantiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-04-EX002",
+      "articleId": "IT-ART-04",
+      "claimIds": [
+        "IT-ART-04-C002"
+      ],
+      "italian": "Non bevo vino durante i pasti e non ho parlato di problemi personali.",
+      "swedish": "Jag dricker inte vin till måltiderna och jag talade inte om personliga problem.",
+      "analysis": "Non bevo vino (nollartikel vid negation i stället för del vino); di problemi (enkel preposition för att undvika kakofoniska *di dei problemi).",
+      "context": "Restriktioner för partitiv artikel i nekande satser och efter prepositionen di.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-PARTITIVO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-04-EX003",
+      "articleId": "IT-ART-04",
+      "claimIds": [
+        "IT-ART-04-C003"
+      ],
+      "italian": "Ho invitato alcuni colleghi e ho comprato un po' di formaggio.",
+      "swedish": "Jag bjöd in några kollegor och köpte lite ost.",
+      "analysis": "alcuni colleghi (ersätter dei colleghi); un po' di formaggio (ersätter del formaggio).",
+      "context": "Alternativa kvantifikatorer till den partitiva artikeln.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-05-EX001",
+      "articleId": "IT-ART-05",
+      "claimIds": [
+        "IT-ART-05-C001"
+      ],
+      "italian": "Mio fratello è avvocato e va sempre al lavoro in bicicletta.",
+      "swedish": "Min bror är advokat och cyklar alltid till jobbet.",
+      "analysis": "è avvocato (nollartikel vid omodifierad yrkesroll som predikatsfyllnad); in bicicletta (nollartikel vid färdmedel).",
+      "context": "Nollartikel vid predikativa yrken och transportmedel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-05-EX002",
+      "articleId": "IT-ART-05",
+      "claimIds": [
+        "IT-ART-05-C002"
+      ],
+      "italian": "Chiusura uffici per ferie estive: uomini e donne cercano informazioni all'ingresso.",
+      "swedish": "Kontoren stängda för sommarsemester: män och kvinnor söker information vid ingången.",
+      "analysis": "Chiusura uffici (nollartikel i rubrik); uomini e donne (nollartikel i koordinerad uppräkning).",
+      "context": "Nollartikel i rubrikstil och samordnade nominalpar.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-05-EX003",
+      "articleId": "IT-ART-05",
+      "claimIds": [
+        "IT-ART-05-C003"
+      ],
+      "italian": "Mio fratello è un avvocato civilista molto stimato in città.",
+      "swedish": "Min bror är en mycket uppskattad civilrättsadvokat i staden.",
+      "analysis": "När predikatsfyllnaden avvocato modifieras av civilista och molto stimato återinförs artikeln obligatoriskt (un avvocato...).",
+      "context": "Återinförande av artikel vid modifiering av predikatsfyllnad.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-06-EX001",
+      "articleId": "IT-ART-06",
+      "claimIds": [
+        "IT-ART-06-C001"
+      ],
+      "italian": "C'era un cane nel giardino; il cane sembrava stanco ma tranquillo.",
+      "swedish": "Det fanns en hund i trädgården; hunden verkade trött men lugn.",
+      "analysis": "un cane (första omnämnande, obestämd referent) -> il cane (anaforisk återupptagning, bestämd referent).",
+      "context": "Anaforisk övergång från indefinit till definit referens.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-06-EX002",
+      "articleId": "IT-ART-06",
+      "claimIds": [
+        "IT-ART-06-C002"
+      ],
+      "italian": "Abbiamo comprato una casa antica, ma il tetto deve essere restaurato subito.",
+      "swedish": "Vi köpte ett gammalt hus, men taket måste restaureras omedelbart.",
+      "analysis": "il tetto introduceras direkt med bestämd artikel tack vare associativ anafora till casa antica (ett hus har prototypiskt ett tak).",
+      "context": "Associativ anafora via semantiskt schema.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-ART-06-EX003",
+      "articleId": "IT-ART-06",
+      "claimIds": [
+        "IT-ART-06-C003"
+      ],
+      "italian": "Cerco una guida che conosca bene la città medievale.",
+      "swedish": "Jag söker en guide som känner till medeltidsstaden väl.",
+      "analysis": "una guida har icke-specifik referens, vilket i bisatsen framkallar konjunktiv (conosca) snarare än indikativ.",
+      "context": "Icke-specifik obestämd referens i relation till modus.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

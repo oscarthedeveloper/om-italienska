@@ -4,14 +4,29 @@
     {
       "exerciseId": "IT-ART-08-Q001",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C001", "IT-ART-08-C002"],
+      "claimIds": [
+        "IT-ART-08-C001",
+        "IT-ART-08-C002"
+      ],
       "type": "multiple-choice",
       "instruction": "Välj rätt alternativ för att fylla i luckorna: med eller utan bestämd artikel?",
       "prompt": "Oggi vado a trovare ______ zio, mentre domani visiterò ______ zii che abitano a Firenze.",
       "options": [
-        { "text": "mio / i miei", "correct": true, "feedback": "Korrekt! 'Mio zio' står i singular omodifierat (nollartikel), medan 'i miei zii' står i plural och kräver artikel." },
-        { "text": "il mio / i miei", "correct": false, "feedback": "Fel. 'Il mio zio' är felaktigt i singularis eftersom släktskapsord i singular inte tar artikel." },
-        { "text": "mio / miei", "correct": false, "feedback": "Fel. I pluralis är bestämd artikel ('i') obligatorisk: 'i miei zii'." }
+        {
+          "text": "mio / i miei",
+          "correct": true,
+          "feedback": "Korrekt! 'Mio zio' står i singular omodifierat (nollartikel), medan 'i miei zii' står i plural och kräver artikel."
+        },
+        {
+          "text": "il mio / i miei",
+          "correct": false,
+          "feedback": "Fel. 'Il mio zio' är felaktigt i singularis eftersom släktskapsord i singular inte tar artikel."
+        },
+        {
+          "text": "mio / miei",
+          "correct": false,
+          "feedback": "Fel. I pluralis är bestämd artikel ('i') obligatorisk: 'i miei zii'."
+        }
       ],
       "solution": "mio / i miei",
       "explanation": "Släktskapsord i singular utan modifiering tar ingen artikel ('mio zio'), men i pluralis återkommer artikeln obligatoriskt ('i miei zii')."
@@ -19,13 +34,23 @@
     {
       "exerciseId": "IT-ART-08-Q002",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C002"],
+      "claimIds": [
+        "IT-ART-08-C002"
+      ],
       "type": "fill-in-blank",
       "instruction": "Fyll i rätt form med possessivet 'loro'.",
       "prompt": "Ieri ho conosciuto ______ madre. (deras mor)",
       "options": [
-        { "text": "la loro", "correct": true, "feedback": "Korrekt! Possessivet 'loro' kräver alltid bestämd artikel, även framför släktskapsord i singular: 'la loro madre'." },
-        { "text": "loro", "correct": false, "feedback": "Fel. 'Loro madre' utan artikel är felaktigt; 'loro' kan aldrig stå utan artikel i modern italienska." }
+        {
+          "text": "la loro",
+          "correct": true,
+          "feedback": "Korrekt! Possessivet 'loro' kräver alltid bestämd artikel, även framför släktskapsord i singular: 'la loro madre'."
+        },
+        {
+          "text": "loro",
+          "correct": false,
+          "feedback": "Fel. 'Loro madre' utan artikel är felaktigt; 'loro' kan aldrig stå utan artikel i modern italienska."
+        }
       ],
       "solution": "la loro",
       "explanation": "'Loro' är ett undantag från regeln om nollartikel vid släktskap. Det kräver alltid artikel: 'il loro padre', 'la loro madre'."
@@ -33,13 +58,23 @@
     {
       "exerciseId": "IT-ART-08-Q003",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C003"],
+      "claimIds": [
+        "IT-ART-08-C003"
+      ],
       "type": "multiple-choice",
       "instruction": "Vad händer med artikeln när ordet 'sorella' förses med ett diminutivsuffix (-ina)?",
       "prompt": "Hur översätts 'min lillasyster' korrekt?",
       "options": [
-        { "text": "la mia sorellina", "correct": true, "feedback": "Korrekt! Diminutiver och andra altererade former kräver obligatoriskt att artikeln återkommer." },
-        { "text": "mia sorellina", "correct": false, "feedback": "Fel. Utan artikel ('mia sorellina') är formen inkorrekt; nollartikel gäller endast grundformer utan suffix." }
+        {
+          "text": "la mia sorellina",
+          "correct": true,
+          "feedback": "Korrekt! Diminutiver och andra altererade former kräver obligatoriskt att artikeln återkommer."
+        },
+        {
+          "text": "mia sorellina",
+          "correct": false,
+          "feedback": "Fel. Utan artikel ('mia sorellina') är formen inkorrekt; nollartikel gäller endast grundformer utan suffix."
+        }
       ],
       "solution": "la mia sorellina",
       "explanation": "När ett släktskapsord altereras med suffix (som diminutiv -ino/-ina eller pejorativ -astro/-astra) upphör nollartikelregeln och bestämd artikel måste sättas ut."
@@ -47,17 +82,379 @@
     {
       "exerciseId": "IT-ART-08-Q004",
       "articleId": "IT-ART-08",
-      "claimIds": ["IT-ART-08-C003"],
+      "claimIds": [
+        "IT-ART-08-C003"
+      ],
       "type": "error-analysis",
       "instruction": "Identifiera felet i följande mening.",
       "prompt": "Meningen lyder: 'Mio caro fratello mi ha aiutato molto.' Vad saknas?",
       "options": [
-        { "text": "Bestämd artikel 'Il' saknas: eftersom 'fratello' modifieras av adjektivet 'caro' måste artikeln sättas ut ('Il mio caro fratello').", "correct": true, "feedback": "Korrekt! Adjektivmodifiering upphäver undantaget för släktskapsord." },
-        { "text": "'caro' måste alltid placeras efter substantivet.", "correct": false, "feedback": "Fel. 'Caro' kan stå framför substantivet." },
-        { "text": "Verbformen 'ha aiutato' är felaktig.", "correct": false, "feedback": "Fel. Verbet är helt korrekt bildat med avere." }
+        {
+          "text": "Bestämd artikel 'Il' saknas: eftersom 'fratello' modifieras av adjektivet 'caro' måste artikeln sättas ut ('Il mio caro fratello').",
+          "correct": true,
+          "feedback": "Korrekt! Adjektivmodifiering upphäver undantaget för släktskapsord."
+        },
+        {
+          "text": "'caro' måste alltid placeras efter substantivet.",
+          "correct": false,
+          "feedback": "Fel. 'Caro' kan stå framför substantivet."
+        },
+        {
+          "text": "Verbformen 'ha aiutato' är felaktig.",
+          "correct": false,
+          "feedback": "Fel. Verbet är helt korrekt bildat med avere."
+        }
       ],
       "solution": "Bestämd artikel 'Il' saknas ('Il mio caro fratello').",
       "explanation": "Så snart ett släktskapsord modifieras av ett adjektiv (före eller efter) är bestämd artikel obligatorisk: 'il mio caro fratello', 'il mio fratello maggiore'."
+    },
+    {
+      "exerciseId": "IT-ART-01-Q001",
+      "articleId": "IT-ART-01",
+      "claimIds": [
+        "IT-ART-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt bestämd artikel i singularis för substantivet 'gnocco'.",
+      "prompt": "Ieri al ristorante ho ordinato ______ fatto in casa con sugo di pomodoro.",
+      "options": [
+        {
+          "text": "lo gnocco",
+          "correct": true,
+          "feedback": "Korrekt! Ord som börjar på konsonantklustret 'gn-' kräver maskulin artikel 'lo' i singular."
+        },
+        {
+          "text": "il gnocco",
+          "correct": false,
+          "feedback": "Fel. 'Il' kan inte användas framför gn-."
+        },
+        {
+          "text": "l'gnocco",
+          "correct": false,
+          "feedback": "Fel. Elision sker endast framför vokalljud."
+        }
+      ],
+      "solution": "lo gnocco",
+      "explanation": "Före gn-, s+konsonant, z, ps, pn, x och halvkonsonanter krävs alltid den maskulina artikeln lo i singular."
+    },
+    {
+      "exerciseId": "IT-ART-01-Q002",
+      "articleId": "IT-ART-01",
+      "claimIds": [
+        "IT-ART-01-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken artikelform är korrekt när ett adjektiv skjuts in framför substantivet 'zaino'?",
+      "prompt": "Välj rätt bestämd artikel i frasen: '______ nuovo zaino di Marco è molto pesante.'",
+      "options": [
+        {
+          "text": "Il",
+          "correct": true,
+          "feedback": "Korrekt! Artikelvalet styrs av det omedelbart efterföljande ordet; eftersom 'nuovo' börjar på enkel konsonant väljs 'il' (inte 'lo', trots att zaino börjar på z-)."
+        },
+        {
+          "text": "Lo",
+          "correct": false,
+          "feedback": "Fel. 'Lo' används endast om det omedelbart följande ordet börjar på z, s+konsonant etc."
+        },
+        {
+          "text": "L'",
+          "correct": false,
+          "feedback": "Fel. 'Nuovo' börjar inte på vokal."
+        }
+      ],
+      "solution": "Il",
+      "explanation": "Italienska artiklar styrs av intilliggande fonetik: lo zaino -> il nuovo zaino."
+    },
+    {
+      "exerciseId": "IT-ART-02-Q001",
+      "articleId": "IT-ART-02",
+      "claimIds": [
+        "IT-ART-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken stavning är ortografiskt korrekt i maskulinum framför vokal?",
+      "prompt": "Välj den korrekta italienska meningen:",
+      "options": [
+        {
+          "text": "Ho incontrato un amico al cinema.",
+          "correct": true,
+          "feedback": "Korrekt! Maskulinum har 'un' utan apostrof (apokope), eftersom formen 'un' existerar självständigt framför konsonant (un libro)."
+        },
+        {
+          "text": "Ho incontrato un'amico al cinema.",
+          "correct": false,
+          "feedback": "Fel. 'Un'' med apostrof är uteslutande femininum (elision av una). Att sätta apostrof på maskulint 'un' är ett allvarligt stavfel."
+        },
+        {
+          "text": "Ho incontrato uno amico al cinema.",
+          "correct": false,
+          "feedback": "Fel. 'Uno' används inte framför vokal i modern standard."
+        }
+      ],
+      "solution": "Ho incontrato un amico al cinema.",
+      "explanation": "Maskulint 'un' framför vokal skrivs aldrig med apostrof (un amico); apostrofen är reserverad för feminint 'un'' (un'amica)."
+    },
+    {
+      "exerciseId": "IT-ART-02-Q002",
+      "articleId": "IT-ART-02",
+      "claimIds": [
+        "IT-ART-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur markerar man att en läkare är en kvinna vid ordet 'insegnante'?",
+      "prompt": "För att skriftligt ange att en lärare är en kvinna skriver man:",
+      "options": [
+        {
+          "text": "un'insegnante",
+          "correct": true,
+          "feedback": "Korrekt! Apostrofen visar att ordet föregås av eliderat femininum 'una' (un'insegnante)."
+        },
+        {
+          "text": "un insegnante",
+          "correct": false,
+          "feedback": "Fel. 'Un insegnante' utan apostrof signalerar en manlig lärare."
+        },
+        {
+          "text": "una insegnante",
+          "correct": false,
+          "feedback": "Fel. Framför vokal elideras una obligatoriskt till un'."
+        }
+      ],
+      "solution": "un'insegnante",
+      "explanation": "Apostrofen fungerar som en syntaktisk genusmarkör: un insegnante (man) vs un'insegnante (kvinna)."
+    },
+    {
+      "exerciseId": "IT-ART-03-Q001",
+      "articleId": "IT-ART-03",
+      "claimIds": [
+        "IT-ART-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt sammandragen preposition för 'in' + 'gli zaini'.",
+      "prompt": "I libri sono stati messi ______ degli studenti.",
+      "options": [
+        {
+          "text": "negli zaini",
+          "correct": true,
+          "feedback": "Korrekt! In + gli bildar regelbundet 'negli'."
+        },
+        {
+          "text": "nei zaini",
+          "correct": false,
+          "feedback": "Fel. 'Nei' motsvarar in + i, men zaini kräver gli (alltså negli)."
+        },
+        {
+          "text": "in gli zaini",
+          "correct": false,
+          "feedback": "Fel. In sammandras obligatoriskt med bestämd artikel."
+        }
+      ],
+      "solution": "negli zaini",
+      "explanation": "Preposizioni articolate bevarar artikelns allomorfi: in + gli -> negli."
+    },
+    {
+      "exerciseId": "IT-ART-03-Q002",
+      "articleId": "IT-ART-03",
+      "claimIds": [
+        "IT-ART-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur kombineras prepositionen 'per' med artikeln 'il' i modern standarditalienska?",
+      "prompt": "Prepositionen 'per' och artikeln 'il' skrivs i modern standardsakprosa:",
+      "options": [
+        {
+          "text": "per il (särskrivet)",
+          "correct": true,
+          "feedback": "Korrekt! 'Per' sammandras inte i modern standarditalienska: per il, per la, per i."
+        },
+        {
+          "text": "pel (sammansmält)",
+          "correct": false,
+          "feedback": "Fel. 'Pel' är föråldrat och arkaiskt."
+        },
+        {
+          "text": "pol (sammansmält)",
+          "correct": false,
+          "feedback": "Fel. Obefintlig form."
+        }
+      ],
+      "solution": "per il (särskrivet)",
+      "explanation": "Prepositionerna per, tra och fra förblir alltid särskrivna från artikeln i modern italiensk standardnorm."
+    },
+    {
+      "exerciseId": "IT-ART-04-Q001",
+      "articleId": "IT-ART-04",
+      "claimIds": [
+        "IT-ART-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken funktion fyller frasen 'del pane' i meningen 'Ho comprato del pane'?",
+      "prompt": "I meningen 'Ho comprato del pane' fungerar 'del' som:",
+      "options": [
+        {
+          "text": "Partitiv artikel som uttrycker en obestämd mängd av ett massubstantiv",
+          "correct": true,
+          "feedback": "Korrekt! 'Del' fungerar som obestämd artikel för massordet pane (lite bröd)."
+        },
+        {
+          "text": "Preposition som anger ägarskap eller ursprung",
+          "correct": false,
+          "feedback": "Fel. I denna kontext är det ett direkt objekt med partitiv artikel."
+        },
+        {
+          "text": "Bestämd artikel i genitiv",
+          "correct": false,
+          "feedback": "Fel. Italienskan har inga kasusböjningar."
+        }
+      ],
+      "solution": "Partitiv artikel som uttrycker en obestämd mängd av ett massubstantiv",
+      "explanation": "Partitiv artikel bildas med di + artikel och fungerar som obestämd mängdmarkör."
+    },
+    {
+      "exerciseId": "IT-ART-04-Q002",
+      "articleId": "IT-ART-04",
+      "claimIds": [
+        "IT-ART-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur uttrycker man naturligast 'Jag dricker inte kaffe' i neutral italiensk standard?",
+      "prompt": "Välj den mest naturliga standardkonstruktionen:",
+      "options": [
+        {
+          "text": "Non bevo caffè.",
+          "correct": true,
+          "feedback": "Korrekt! I nekande satser används regelmässigt nollartikel i stället för partitiv artikel i neutral stil."
+        },
+        {
+          "text": "Non bevo del caffè.",
+          "correct": false,
+          "feedback": "Mindre naturligt. 'Del caffè' i nekande sats används endast vid stark kontrastiv betoning."
+        },
+        {
+          "text": "Non bevo un caffè.",
+          "correct": false,
+          "feedback": "Betyder snarare 'jag dricker inte en enda kopp kaffe'."
+        }
+      ],
+      "solution": "Non bevo caffè.",
+      "explanation": "Vid negation föredras nollartikel framför partitiv artikel i standarditalienska."
+    },
+    {
+      "exerciseId": "IT-ART-05-Q001",
+      "articleId": "IT-ART-05",
+      "claimIds": [
+        "IT-ART-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Varför saknas artikel i 'Mio zio è medico'?",
+      "prompt": "I satsen 'Mio zio è medico' saknas artikel eftersom:",
+      "options": [
+        {
+          "text": "Omodifierade predikativa yrkesbeteckningar normalt tar nollartikel i italienskan",
+          "correct": true,
+          "feedback": "Korrekt! När en yrkesroll fungerar som ren predikatsfyllnad utan adjektiv används nollartikel (è medico, è professore)."
+        },
+        {
+          "text": "Substantivet 'medico' är ett egennamn",
+          "correct": false,
+          "feedback": "Fel. Medico är ett appellativ."
+        },
+        {
+          "text": "Substantivet 'medico' är invariabelt",
+          "correct": false,
+          "feedback": "Fel. Medico bildar plural medici."
+        }
+      ],
+      "solution": "Omodifierade predikativa yrkesbeteckningar normalt tar nollartikel i italienskan",
+      "explanation": "Predikatsfyllnader för yrken står utan artikel så länge de inte modifieras av ett adjektiv."
+    },
+    {
+      "exerciseId": "IT-ART-05-Q002",
+      "articleId": "IT-ART-05",
+      "claimIds": [
+        "IT-ART-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad händer med artikeln när man lägger till 'famoso' till predikativet 'medico'?",
+      "prompt": "Hur uttrycks 'Min farbror är en berömd läkare' korrekt?",
+      "options": [
+        {
+          "text": "Mio zio è un medico famoso.",
+          "correct": true,
+          "feedback": "Korrekt! När predikativet förses med ett modifierande adjektiv (famoso) måste obestämd artikel sättas ut (un medico famoso)."
+        },
+        {
+          "text": "Mio zio è medico famoso.",
+          "correct": false,
+          "feedback": "Fel. Att utesluta artikel vid modifierat predikativ är onaturligt/agrammatiskt i standarditalienska."
+        },
+        {
+          "text": "Mio zio è il medico famoso.",
+          "correct": false,
+          "feedback": "Fel. Bestämd artikel ändrar betydelsen till 'den berömde läkaren'."
+        }
+      ],
+      "solution": "Mio zio è un medico famoso.",
+      "explanation": "Modifiering av predikatsfyllnaden bryter nollartikelregeln och kräver obestämd artikel."
+    },
+    {
+      "exerciseId": "IT-ART-06-Q001",
+      "articleId": "IT-ART-06",
+      "claimIds": [
+        "IT-ART-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad kallas fenomenet när 'il motore' får bestämd artikel trots att det nämns för första gången i 'Abbiamo comprato un'auto nuova, ma il motore non funzionava'?",
+      "prompt": "I meningen ovan kallas mekanismen:",
+      "options": [
+        {
+          "text": "Associativ anafora (anafora associativa)",
+          "correct": true,
+          "feedback": "Korrekt! 'Il motore' är semantiskt associerat till begreppet 'auto', vilket gör det direkt identifierbart och definit."
+        },
+        {
+          "text": "Generisk referens",
+          "correct": false,
+          "feedback": "Fel. Syftar på motorn i den specifika bilen, inte motorer i allmänhet."
+        },
+        {
+          "text": "Deiktisk referens",
+          "correct": false,
+          "feedback": "Fel. Referensen är textuell och konceptuell, inte fysiskt pekande."
+        }
+      ],
+      "solution": "Associativ anafora (anafora associativa)",
+      "explanation": "Associativ anafora aktiverar bestämd artikel för delar som naturligt hör till en tidigare introducerad helhet."
+    },
+    {
+      "exerciseId": "IT-ART-06-Q002",
+      "articleId": "IT-ART-06",
+      "claimIds": [
+        "IT-ART-06-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket modus framkallas typiskt i en relativsats när den obestämda nominalfrasen är icke-specifik?",
+      "prompt": "I 'Cerco un appartamento che ______ un bel balcone' (vilken lägenhet som helst duger):",
+      "options": [
+        {
+          "text": "abbia (konjunktiv)",
+          "correct": true,
+          "feedback": "Korrekt! Icke-specifik referens ('vilken som helst') framkallar konjunktiv (abbia) i relativsatsen."
+        },
+        {
+          "text": "ha (indikativ)",
+          "correct": false,
+          "feedback": "Fel. Indikativ (ha) signalerar att talaren har en specifik, redan existerande lägenhet i åtanke."
+        },
+        {
+          "text": "avrà (futurum)",
+          "correct": false,
+          "feedback": "Fel. Futurum används inte för att uttrycka icke-specifikt önskemål på detta sätt."
+        }
+      ],
+      "solution": "abbia (konjunktiv)",
+      "explanation": "Icke-specifik obestämd referens samspelar direkt med konjunktiv i italiensk syntax."
     }
   ]
 }
