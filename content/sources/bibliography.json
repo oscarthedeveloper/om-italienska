@@ -710,6 +710,52 @@
       "relevantTo": [
         "IT-NOM-02"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-PROPRI",
+      "type": "encyclopedia-entry",
+      "title": "Nomi propri",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Enzo Caffarelli",
+      "year": 2011,
+      "url": "https://www.treccani.it/enciclopedia/nomi-propri_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-NOM-12"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-MASSA",
+      "type": "encyclopedia-entry",
+      "title": "Massa, nomi di",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Maria Grossmann",
+      "year": 2011,
+      "url": "https://www.treccani.it/enciclopedia/nomi-di-massa_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-NOM-09",
+        "IT-NOM-10"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-COLLETTIVI",
+      "type": "encyclopedia-entry",
+      "title": "Collettivi, nomi",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Maria Grossmann",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/collettivi-nomi_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-NOM-11"
+      ]
     }
   ]
 }

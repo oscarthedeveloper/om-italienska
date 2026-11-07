@@ -532,6 +532,291 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-07"
       }
+    },
+    {
+      "exampleId": "IT-NOM-08-EX001",
+      "articleId": "IT-NOM-08",
+      "claimIds": [
+        "IT-NOM-08-C001"
+      ],
+      "italian": "Le città storiche affrontano gravi crisi economiche.",
+      "swedish": "De historiska städerna genomgår svåra ekonomiska kriser.",
+      "analysis": "città (ossitonon) och crisi (grekiskt på obetonat -i) är invariabla i plural; pluralis markeras enbart genom artiklarna le och adjektiven storiche och gravi.",
+      "context": "Inhemska invariabla substantiv i plural.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-08-EX002",
+      "articleId": "IT-NOM-08",
+      "claimIds": [
+        "IT-NOM-08-C002"
+      ],
+      "italian": "I ragazzi hanno visto tre film e poi si sono fermati in due bar del centro.",
+      "swedish": "Ungdomarna såg tre filmer och stannade sedan på två barer i centrum.",
+      "analysis": "film och bar slutar på konsonant och förblir helt invariabla i pluralis i standarditalienska (aldrig *films eller *bars).",
+      "context": "Konsonantslutande lånord i pluralis.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-08-EX003",
+      "articleId": "IT-NOM-08",
+      "claimIds": [
+        "IT-NOM-08-C003"
+      ],
+      "italian": "Abbiamo scattato molte foto alle vecchie moto d'epoca.",
+      "swedish": "Vi tog många bilder på de gamla veteranmotorcyklarna.",
+      "analysis": "foto (av fotografia) och moto (av motocicletta) är avkortade ord och behåller sin form oförändrad i pluralis.",
+      "context": "Avkortade substantiv (accorciamenti) i pluralis.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-09-EX001",
+      "articleId": "IT-NOM-09",
+      "claimIds": [
+        "IT-NOM-09-C001"
+      ],
+      "italian": "I viaggiatori avevano molta fame e una sete insopportabile.",
+      "swedish": "Resenärerna kände stor hunger och en outhärdlig törst.",
+      "analysis": "fame och sete är typiska singularia tantum som saknar reguljär pluralis; kvantifiering görs med molta eller adekvata måttsord.",
+      "context": "Abstrakta tillstånd som singularia tantum.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-09-EX002",
+      "articleId": "IT-NOM-09",
+      "claimIds": [
+        "IT-NOM-09-C002"
+      ],
+      "italian": "Le nozze di Marco e Chiara sono state celebrate durante le ferie estive.",
+      "swedish": "Marcos och Chiaras bröllop firades under sommarsemestern.",
+      "analysis": "nozze och ferie är pluralia tantum och förekommer enbart i pluralis med plural verb- och adjektivkongruens.",
+      "context": "Händelser och perioder som pluralia tantum.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-09-EX003",
+      "articleId": "IT-NOM-09",
+      "claimIds": [
+        "IT-NOM-09-C003"
+      ],
+      "italian": "Queste forbici sono affilate, ma ho comprato anche un paio di occhiali nuovo.",
+      "swedish": "Den här saxen är vass, men jag köpte även ett nytt par glasögon.",
+      "analysis": "forbici kräver direkt plural kongruens (queste, affilate, sono); un paio di occhiali överför singular kongruens till un paio nuovo.",
+      "context": "Syntaktisk kongruens vid parföremål och analytisk singularisering.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-10-EX001",
+      "articleId": "IT-NOM-10",
+      "claimIds": [
+        "IT-NOM-10-C001"
+      ],
+      "italian": "Ho comprato tre libri in libreria, ma a casa mancava il pane.",
+      "swedish": "Jag köpte tre böcker i bokhandeln, men hemma saknades bröd.",
+      "analysis": "libro är ett räknebart substantiv och kan ta kardinaltalet tre; pane är ett massubstantiv och kan inte direkt kombineras med talord utan måttsenhet (due chili di pane).",
+      "context": "Distinktion mellan räknebart och icke-räknebart substantiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-10-EX002",
+      "articleId": "IT-NOM-10",
+      "claimIds": [
+        "IT-NOM-10-C002"
+      ],
+      "italian": "Vorrei del formaggio e un po' d'acqua fresca, grazie.",
+      "swedish": "Jag skulle vilja ha lite ost och lite friskt vatten, tack.",
+      "analysis": "del formaggio använder partitiv artikel för att beteckna en obestämd del av en massubstans.",
+      "context": "Kvantifiering av massord med partitiv artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-10-EX003",
+      "articleId": "IT-NOM-10",
+      "claimIds": [
+        "IT-NOM-10-C003"
+      ],
+      "italian": "Al bar abbiamo ordinato due caffè e poi abbiamo assaggiato i migliori vini della Toscana.",
+      "swedish": "På baren beställde vi två koppar kaffe och smakade sedan på Toscanas bästa viner.",
+      "analysis": "due caffè konverterar massordet caffè till portionsbetydelse; i migliori vini konverterar vino till kvaliteter/sorter i plural.",
+      "context": "Rekategorisering av massord genom portionering och sortering.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-MASSA",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-11-EX001",
+      "articleId": "IT-NOM-11",
+      "claimIds": [
+        "IT-NOM-11-C001"
+      ],
+      "italian": "La gente dice sempre che quella famiglia è molto unita.",
+      "swedish": "Folk säger alltid att den där familjen är mycket sammansvetsad.",
+      "analysis": "la gente och la famiglia är kollektiva singularsubstantiv som tvingar verben dice och è till singularis (agrammatiskt med *dicono eller *sono).",
+      "context": "Strikt grammatisk singular kongruens vid kollektivsubstantiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-11-EX002",
+      "articleId": "IT-NOM-11",
+      "claimIds": [
+        "IT-NOM-11-C002"
+      ],
+      "italian": "La maggior parte dei partecipanti ha approvato (eller: hanno approvato) la proposta.",
+      "swedish": "Majoriteten av deltagarna godkände förslaget.",
+      "analysis": "Vid kvantifierande kollektivord i partitiv kontext tolererar standarditalienska både singular verbform (ha approvato, formell överensstämmelse) och plural (hanno approvato, semantisk kongruens).",
+      "context": "Variation i syntaktisk kontra semantisk kongruens vid partitiva mängdfraser.",
+      "category": "attested",
+      "register": "standard",
+      "source": "SRC-TRECCANI-COLLETTIVI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-11-EX003",
+      "articleId": "IT-NOM-11",
+      "claimIds": [
+        "IT-NOM-11-C003"
+      ],
+      "italian": "Le diverse squadre hanno presentato i loro progetti alle folle radunate in piazza.",
+      "swedish": "De olika lagen presenterade sina projekt för folkmassorna som samlats på torget.",
+      "analysis": "squadre och folle är regelbundna pluralformer av de kollektiva substantiven squadra och folla.",
+      "context": "Pluralisering av kollektiva enheter.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-12-EX001",
+      "articleId": "IT-NOM-12",
+      "claimIds": [
+        "IT-NOM-12-C001"
+      ],
+      "italian": "Mario ha salutato Francesca davanti alla biblioteca.",
+      "swedish": "Mario hälsade på Francesca utanför biblioteket.",
+      "analysis": "I standarditalienska saknar förnamn regelmässigt bestämd artikel (aldrig *il Mario eller *la Francesca i riksspråk).",
+      "context": "Personnamn i standarditalienska utan artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-12-EX002",
+      "articleId": "IT-NOM-12",
+      "claimIds": [
+        "IT-NOM-12-C002"
+      ],
+      "italian": "L'Italia e la Francia si affacciano sul Mediterraneo, ma Roma e Parigi non toccano il mare.",
+      "swedish": "Italien och Frankrike vetter mot Medelhavet, men Rom och Paris rör inte vid havet.",
+      "analysis": "Länderna Italia och Francia tar obligatoriskt bestämd artikel, liksom havet il Mediterraneo; städerna Roma och Parigi står utan artikel.",
+      "context": "Geografiska egennamn: länder och hav med artikel mot städer utan artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-NOM-12-EX003",
+      "articleId": "IT-NOM-12",
+      "claimIds": [
+        "IT-NOM-12-C003"
+      ],
+      "italian": "Il Manzoni ha scritto un capolavoro amato da tutti i Rossi.",
+      "swedish": "Manzoni skrev ett mästerverk som älskas av hela familjen Rossi.",
+      "analysis": "il Manzoni använder historisk litterär artikel vid efternamn; i Rossi använder pluralartikel för att referera till hela familjen.",
+      "context": "Kulturpersonligheter och familjer med bestämd artikel vid efternamn.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-PROPRI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }

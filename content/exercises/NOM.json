@@ -459,6 +459,296 @@
       ],
       "solution": "le province / le camicie",
       "explanation": "Regeln lyder: vokal + cia/gia -> -cie/-gie; konsonant + cia/gia -> -ce/-ge."
+    },
+    {
+      "exerciseId": "IT-NOM-08-Q001",
+      "articleId": "IT-NOM-08",
+      "claimIds": [
+        "IT-NOM-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj den korrekta pluralfrasen för det engelska lånordet 'film'.",
+      "prompt": "Ieri sera alla cineteca abbiamo visto tre ______ d'autore.",
+      "options": [
+        {
+          "text": "film",
+          "correct": true,
+          "feedback": "Korrekt! Moderna lånord på konsonant är invariabla i standarditalienska och får inte engelskt -s i plural."
+        },
+        {
+          "text": "films",
+          "correct": false,
+          "feedback": "Fel. Att lägga till plural-s (*films) på lånord är felaktigt i italiensk standard."
+        },
+        {
+          "text": "filmi",
+          "correct": false,
+          "feedback": "Fel. 'Filmi' är en obefintlig hybridform."
+        }
+      ],
+      "solution": "film",
+      "explanation": "Konsonantslutande lånord förblir invariabla i italiensk plural: il film -> i film, lo sport -> gli sport."
+    },
+    {
+      "exerciseId": "IT-NOM-08-Q002",
+      "articleId": "IT-NOM-08",
+      "claimIds": [
+        "IT-NOM-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur böjs det avkortade feminina substantivet 'la foto' i plural?",
+      "prompt": "Pluralformen av 'la foto' (kortform av fotografia) är:",
+      "options": [
+        {
+          "text": "le foto",
+          "correct": true,
+          "feedback": "Korrekt! Avkortade ord behåller sin förkortade singularform oförändrad i plural: le foto."
+        },
+        {
+          "text": "le fote",
+          "correct": false,
+          "feedback": "Fel. Avkortade ord böjs inte med klassisk feminin pluraländelse -e."
+        },
+        {
+          "text": "le foti",
+          "correct": false,
+          "feedback": "Fel. Ordformen ändras inte alls i plural."
+        }
+      ],
+      "solution": "le foto",
+      "explanation": "Avkortade substantiv som la foto, la moto och l'auto är invariabla i plural och ändrar endast artikel: le foto, le moto, le auto."
+    },
+    {
+      "exerciseId": "IT-NOM-09-Q001",
+      "articleId": "IT-NOM-09",
+      "claimIds": [
+        "IT-NOM-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket av följande ord är ett pluralia tantum i italienskan?",
+      "prompt": "Vilket substantiv existerar uteslutande i pluralform i normal standarditalienska?",
+      "options": [
+        {
+          "text": "le nozze (bröllopet)",
+          "correct": true,
+          "feedback": "Korrekt! 'Nozze' är ett klassiskt pluralia tantum som saknar singularform (*la nozza finns inte)."
+        },
+        {
+          "text": "la festa (festen)",
+          "correct": false,
+          "feedback": "Fel. 'Festa' har den regelbundna pluralformen 'le feste'."
+        },
+        {
+          "text": "il matrimonio (äktenskapet/bröllopet)",
+          "correct": false,
+          "feedback": "Fel. 'Matrimonio' bildar regelbunden plural 'i matrimoni'."
+        }
+      ],
+      "solution": "le nozze (bröllopet)",
+      "explanation": "'Le nozze' används enbart i pluralis för att beteckna ett bröllop, i likhet med le ferie och le tenebre."
+    },
+    {
+      "exerciseId": "IT-NOM-09-Q002",
+      "articleId": "IT-NOM-09",
+      "claimIds": [
+        "IT-NOM-09-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt kongruensform för substantivet 'forbici'.",
+      "prompt": "Dove sono le mie forbici? ______ sul tavolo pochi minuti fa.",
+      "options": [
+        {
+          "text": "Erano",
+          "correct": true,
+          "feedback": "Korrekt! 'Forbici' är ett pluralia tantum (feminint plural) och kräver därför verb i plural (erano)."
+        },
+        {
+          "text": "Era",
+          "correct": false,
+          "feedback": "Fel. 'Era' är singular, men forbici är grammatiskt plural."
+        },
+        {
+          "text": "È stato",
+          "correct": false,
+          "feedback": "Fel. Kräver pluralform (sono state)."
+        }
+      ],
+      "solution": "Erano",
+      "explanation": "Parföremål som le forbici och gli occhiali styr obligatorisk plural kongruens i satsen."
+    },
+    {
+      "exerciseId": "IT-NOM-10-Q001",
+      "articleId": "IT-NOM-10",
+      "claimIds": [
+        "IT-NOM-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket av följande ord är ett massubstantiv som inte kan räknas direkt med grundtal?",
+      "prompt": "Vilket substantiv kan INTE direkt föregås av räkneordet 'due' utan måttenhet?",
+      "options": [
+        {
+          "text": "farina",
+          "correct": true,
+          "feedback": "Korrekt! 'Farina' (mjöl) är ett massubstantiv; man måste säga 'due chili di farina' eller 'due pacchi di farina'."
+        },
+        {
+          "text": "mela",
+          "correct": false,
+          "feedback": "Fel. 'Mela' är räknebart: due mele."
+        },
+        {
+          "text": "bottiglia",
+          "correct": false,
+          "feedback": "Fel. 'Bottiglia' är räknebart: due bottiglie."
+        }
+      ],
+      "solution": "farina",
+      "explanation": "Massubstantiv betecknar kontinuerliga ämnen och kan inte kombineras direkt med räkneord utan mellanliggande måttsenhet."
+    },
+    {
+      "exerciseId": "IT-NOM-10-Q002",
+      "articleId": "IT-NOM-10",
+      "claimIds": [
+        "IT-NOM-10-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad innebär det när man beställer 'due caffè' på en italiensk bar?",
+      "prompt": "Uttrycket 'due caffè' är ett exempel på:",
+      "options": [
+        {
+          "text": "Portionstolkning (rekategorisering från massord till räknebar serveringsenhet)",
+          "correct": true,
+          "feedback": "Korrekt! Massordet 'caffè' konverteras semantiskt till att betyda 'två koppar kaffe'."
+        },
+        {
+          "text": "Ett grammatiskt fel som borde heta 'due caffé'",
+          "correct": false,
+          "feedback": "Fel. Konstruktionen är helt standard och grammatiskt etablerad."
+        },
+        {
+          "text": "Ett pluralia tantum",
+          "correct": false,
+          "feedback": "Fel. Caffè är inte pluralia tantum."
+        }
+      ],
+      "solution": "Portionstolkning (rekategorisering från massord till räknebar serveringsenhet)",
+      "explanation": "När massubstantiv för drycker kombineras med talord sker en systematisk rekategorisering till portionsenheter."
+    },
+    {
+      "exerciseId": "IT-NOM-11-Q001",
+      "articleId": "IT-NOM-11",
+      "claimIds": [
+        "IT-NOM-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj den grammatiskt korrekta meningen med 'la gente'.",
+      "prompt": "Hur uttrycks 'Folk är glada över nyheten' korrekt på standarditalienska?",
+      "options": [
+        {
+          "text": "La gente è contenta della notizia.",
+          "correct": true,
+          "feedback": "Korrekt! 'La gente' är ett grammatiskt singularsubstantiv och kräver strikt singular verb och adjektiv (è contenta)."
+        },
+        {
+          "text": "La gente sono contenti della notizia.",
+          "correct": false,
+          "feedback": "Fel. Detta är ett grovt kongruensfel på italienska; gente kan aldrig ta plural verb."
+        },
+        {
+          "text": "Le genti sono contente della notizia.",
+          "correct": false,
+          "feedback": "Fel. 'Le genti' är poetiskt/arkaiskt och betyder 'folkslagen/nationerna', inte vardagligt 'folk'."
+        }
+      ],
+      "solution": "La gente è contenta della notizia.",
+      "explanation": "Kollektiva substantiv kräver strikt singular grammatisk kongruens i standarditalienska oavsett hur många individer gruppen rymmer."
+    },
+    {
+      "exerciseId": "IT-NOM-11-Q002",
+      "articleId": "IT-NOM-11",
+      "claimIds": [
+        "IT-NOM-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken kongruensform är tillåten i meningen 'La maggior parte dei turisti ______ già partiti'?",
+      "prompt": "I partitiva mängdkonstruktioner som 'La maggior parte dei turisti...':",
+      "options": [
+        {
+          "text": "Både 'era già partita' och 'erano già partiti' är acceptabla i samtida språkbruk",
+          "correct": true,
+          "feedback": "Korrekt! Standarditalienska tillåter både syntaktisk kongruens med huvudet (la maggior parte era) och semantisk attraktion till det partitiva pluralledet (erano partiti)."
+        },
+        {
+          "text": "Endast maskulin singular 'era partito' är tillåten",
+          "correct": false,
+          "feedback": "Fel. Huvudordet parte är feminint, så maskulin singular är utesluten."
+        },
+        {
+          "text": "Plural kongruens är strängt förbjuden i alla register",
+          "correct": false,
+          "feedback": "Fel. Plural kongruens (accordo a senso) är välbelagd och allmänt accepterad vid just partitiva mängduttryck."
+        }
+      ],
+      "solution": "Både 'era già partita' och 'erano già partiti' är acceptabla i samtida språkbruk",
+      "explanation": "Partitiva konstruktioner med kollektiver/mängduttryck bildar ett klassiskt undantag där semantisk plural kongruens tolereras bredvid formell singular."
+    },
+    {
+      "exerciseId": "IT-NOM-12-Q001",
+      "articleId": "IT-NOM-12",
+      "claimIds": [
+        "IT-NOM-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken fras följer modern rikssvensk/italiensk standardnorm för förnamn?",
+      "prompt": "Hur presenterar man i skriftlig neutral standard att Anna har kommit?",
+      "options": [
+        {
+          "text": "Anna è arrivata.",
+          "correct": true,
+          "feedback": "Korrekt! I modern neutral standard används personnamn utan bestämd artikel."
+        },
+        {
+          "text": "L'Anna è arrivata.",
+          "correct": false,
+          "feedback": "Fel. Att sätta bestämd artikel före kvinnliga förnamn är ett regionalt norditalienskt drag som avråds i neutral standardstil."
+        },
+        {
+          "text": "La Anna è arrivata.",
+          "correct": false,
+          "feedback": "Fel. Både regionalt och med bristande elision."
+        }
+      ],
+      "solution": "Anna è arrivata.",
+      "explanation": "Enligt modern italiensk standardnorm ska förnamn på personer inte ha bestämd artikel."
+    },
+    {
+      "exerciseId": "IT-NOM-12-Q002",
+      "articleId": "IT-NOM-12",
+      "claimIds": [
+        "IT-NOM-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket av följande geografiska namn kräver bestämd artikel i italienskan?",
+      "prompt": "Vilket geografiskt namn har obligatorisk bestämd artikel i 'Vado in ______' vs 'Visito ______'?",
+      "options": [
+        {
+          "text": "la Francia (Frankrike)",
+          "correct": true,
+          "feedback": "Korrekt! Länder och regioner har regelbundet bestämd artikel i italienskan (la Francia, l'Italia)."
+        },
+        {
+          "text": "Roma (Rom)",
+          "correct": false,
+          "feedback": "Fel. Stadsnamn står som huvudregel utan bestämd artikel."
+        },
+        {
+          "text": "Milano (Milano)",
+          "correct": false,
+          "feedback": "Fel. Stadsnamn står utan artikel."
+        }
+      ],
+      "solution": "la Francia (Frankrike)",
+      "explanation": "Länder och större geografiska områden kräver bestämd artikel (la Francia, l'Italia), medan städer normalt saknar artikel (Roma, Milano)."
     }
   ]
 }

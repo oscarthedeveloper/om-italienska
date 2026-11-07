@@ -4,43 +4,50 @@ Detta dokument anger den exakta återupptagningspunkten för nästa session/etap
 
 ---
 
-## 1. Aktuell etapp: Fas 3, Batch 8 avslutad (Modul NOM Del 1 klar: IT-NOM-01..06)
+## 1. Aktuell etapp: Fas 3, Batch 9 avslutad (Hela Modul NOM 100 % fullbordad)
 
-De första sex artiklarna i **Modul NOM (Nominalmorfologi)** är nu fullständigt författade och validerade:
+Samtliga 12 artiklar i **Modul NOM (Nominalmorfologi: genus, numerus och lexikal klass)** är nu fullständigt författade och validerade:
 - `IT-NOM-01` (Genus och böjningsklasser)
 - `IT-NOM-02` (Genus hos personbeteckningar)
 - `IT-NOM-03` (Epikoina och genusväxlande substantiv)
 - `IT-NOM-04` (Genus och betydelseskillnad)
 - `IT-NOM-05` (Regelbunden plural)
 - `IT-NOM-06` (Plural på -co, -go, -cia och -gia)
-- (`IT-NOM-07` [Oregelbunden och dubbel plural] författades redan i pilotfasen).
+- `IT-NOM-07` (Oregelbunden och dubbel plural — pilot)
+- `IT-NOM-08` (Invariabla substantiv och lånord)
+- `IT-NOM-09` (Singularia och pluralia tantum)
+- `IT-NOM-10` (Räknebarhet och massreferens)
+- `IT-NOM-11` (Kollektiver och mängdsubstantiv)
+- `IT-NOM-12` (Egennamn och benämningar)
 
-Därmed är **7 av 12 artiklar i Modul NOM klara (58 %)** och totalt är **52 artiklar** producerade och validerade i hela projektet med **0 fel och 0 varningar**.
-
----
-
-## 2. Exakt nästa uppgift: Fas 3, Batch 9 (Fullborda Modul NOM: IT-NOM-08 t.o.m. IT-NOM-12)
-
-I nästa etapp slutförs hela **Modul NOM** genom att författa de fem återstående artiklarna:
-
-1. **`IT-NOM-08` (Invariabla substantiv och lånord):**
-   - *Obligatorisk täckning:* Oxitoner (*la città*, *il caffè*), enstaviga ord (*il re*, *la gru*), konsonantslutande lånord (*il film*, *lo sport*), latinska ord (*il virus*, *il deficit*), förkortningar (*la moto*, *la foto*, *l'auto*), grekiska ord på obetonat *-i* (*la crisi*, *la tesi*, *l'ipotesi*).
-2. **`IT-NOM-09` (Singularia och pluralia tantum):**
-   - *Obligatorisk täckning:* Ord som endast används i singular (*la fame*, *la sete*, *il sangue*, *il pepe*) kontra ord som endast existerar i plural (*le nozze*, *le ferie*, *le tenebre*, *i dintorni*, *le forbici*, *gli occhiali*); semantiska restriktioner och kongruens.
-3. **`IT-NOM-10` (Räknebarhet och massreferens):**
-   - *Obligatorisk täckning:* Räknebara substantiv (*nomi numerabili*) vs icke-räknebara massubstantiv (*nomi massa / non numerabili*); partitiv artikel (*del pane*, *della farina*) och omvandling till räknebarhet (*due caffè*, *due birre*).
-4. **`IT-NOM-11` (Kollektiver och mängdsubstantiv):**
-   - *Obligatorisk täckning:* Kollektiva substantiv (*la gente*, *la folla*, *il gregge*, *la famiglia*); strikt singular kongruens (*la gente pensa*, ALDRIG *\*la gente pensano*); partitiva konstruktioner med *la maggior parte dei...*.
-5. **`IT-NOM-12` (Egennamn och benämningar):**
-   - *Obligatorisk täckning:* Personnamn (artikelförbud vid förnamn i modern standard; regionalt bruk i norr); geografiska namn (länder, regioner, öar, floder, städer: varför *la Francia*, *il Po*, men *Roma* utan artikel); titlar och tilltalsord.
+Fyra hela moduler är därmed **100 % klara**: **MET (10/10)**, **FON (14/14)**, **ORT (12/12)** och **NOM (12/12)**.  
+Totalt är **57 artiklar** producerade och validerade med **0 fel och 0 varningar**.
 
 ---
 
-## 3. Handlingsplan för Batch 9
+## 2. Exakt nästa uppgift: Fas 3, Batch 10 (Modul ART: Artikelsystemet, Del 1: IT-ART-01 t.o.m. IT-ART-06)
 
-1. Skapa claims, exempel och övningar för `IT-NOM-08` t.o.m. `IT-NOM-12` i `content/claims/NOM.json`, `content/examples/NOM.json` och `content/exercises/NOM.json`.
-2. Författa de fem MDX-artiklarna i `content/articles/NOM/` enligt det strikta tiopunktskontraktet.
+I nästa etapp påbörjas produktionen av **Modul ART (Artikelsystemet)**. `IT-ART-08` (Possessiv och släktskap) är redan färdigställd sedan pilotfasen. Batch 10 omfattar de sex första artiklarna i modulen:
+
+1. **`IT-ART-01` (Bestämd artikel: former och allomorfikriterier):**
+   - *Obligatorisk täckning:* *il, lo, la, i, gli, le*; fonologiska distributionsvillkor (*lo/gli* före *s* + konsonant, *z*, *gn*, *ps*, *pn*, *x*, halvvokaler).
+2. **`IT-ART-02` (Obestämd artikel: former och allomorfi):**
+   - *Obligatorisk täckning:* *un, uno, una, un'*; apostrofering och distribution; maskulint *un* (apokope) vs feminint *un'* (elision).
+3. **`IT-ART-03` (Partitiv artikel: del, dello, della osv.):**
+   - *Obligatorisk täckning:* Morfologi (*di* + bestämd artikel); funktion som obestämd pluralis och masskvantifierare; semantisk distribution.
+4. **`IT-ART-04` (Generisk referens och bestämd artikel):**
+   - *Obligatorisk täckning:* Varför italienskan använder bestämd artikel vid universella påståenden (*Il cane è fedele*, *I gatti amano il caldo*) till skillnad från svenskan.
+5. **`IT-ART-05` (Nollartikel och dess grammatiska villkor):**
+   - *Obligatorisk täckning:* När artikel utelämnas (predikatsfyllnader, idiomer, uppräkningar, rubriker, fasta fraser).
+6. **`IT-ART-06` (Prepositioner sammandragna med artikel: preposizioni articolate):**
+   - *Obligatorisk täckning:* Den kompletta sammandragningsmatrisen för *a, di, da, in, su* (samt arkaiska/talspråkliga *con/per*).
+
+---
+
+## 3. Handlingsplan för Batch 10
+
+1. Lägg till claims, exempel och övningar för `IT-ART-01` t.o.m. `IT-ART-06` i `content/claims/ART.json`, `content/examples/ART.json` och `content/exercises/ART.json`.
+2. Författa MDX-artiklarna i `content/articles/ART/` enligt tiopunktskontraktet.
 3. Uppdatera status till `drafted` i `content/registry/articles.json`.
-4. Kör valideringssviten `export PATH="/usr/local/bin:$PATH" && node scripts/validate-content.js` och säkerställ 0 fel, 0 varningar.
+4. Validera med `export PATH="/usr/local/bin:$PATH" && node scripts/validate-content.js`.
 5. Uppdatera `STATUS.md` och `NEXT.md` och committa till git.
-6. Efter Batch 9 är hela Modul NOM 100 % fullbordad (12/12 artiklar) och turen kommer till **Modul ART (Artikelsystemet)**.

@@ -836,6 +836,591 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-07"
       }
+    },
+    {
+      "claimId": "IT-NOM-08-C001",
+      "articleId": "IT-NOM-08",
+      "statement": "Inhemska invariabla substantiv ändrar inte form i pluralis; kategorin omfattar ord med slutaccent (ossitoni som la città -> le città, il caffè -> i caffè), enstaviga ord (il re -> i re, lo sci -> gli sci), samt ord på obetonat -i av grekiskt ursprung (la crisi -> le crisi, l'analisi -> le analisi).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "invariabla inhemska substantiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.106-112",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PLURALE",
+          "locator": "Avsnitt 4 (Nomi invariabili)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-08-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-08-C002",
+      "articleId": "IT-NOM-08",
+      "statement": "Moderna lånord som slutar på konsonant (il film, lo sport, il bar, il computer) är regelmässigt invariabla i standarditalienska (i film, gli sport, i bar); pluralmorfem från källspråket (*i films, *gli sports) räknas som felaktiga eller opassande hyperkorrektioner.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "invariabla konsonantslutande lånord"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.113-118",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PLURALE",
+          "locator": "Avsnitt 4.2 (Forestierismi)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-08-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-08-C003",
+      "articleId": "IT-NOM-08",
+      "statement": "Avkortade substantiv (accorciamenti som la foto av fotografia, la moto av motocicletta, l'auto av automobile, il cinema av cinematografo) förblir oförändrade i pluralis (le foto, le moto, le auto, i cinema).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "avkortade substantiv i plural"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.111",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.3.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-08-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-09-C001",
+      "articleId": "IT-NOM-09",
+      "statement": "Singularia tantum är substantiv som normalt saknar pluralform och endast förekommer i singularis, vilket innefattar abstrakta tillstånd och känslor (la fame, la sete, il sonno, il coraggio), kemiska grundämnen och ämnesnamn (l'oro, il ferro, l'idrogeno, il sangue), samt unika kosmiska eller geografiska entiteter (l'universo, l'equatore).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "singularia tantum"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.125-131",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-MASSA",
+          "locator": "Avsnitt 2 (Restrizioni numeriche)",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-09-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-09-C002",
+      "articleId": "IT-NOM-09",
+      "statement": "Pluralia tantum är substantiv som enbart existerar och används i pluralis, vilket omfattar tvådelade redskap och parföremål (le forbici, gli occhiali, i pantaloni, le pinze), samt händelser, ritualer och geografiska omgivningar (le nozze, le ferie, le tenebre, i dintorni, le esequie).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "pluralia tantum"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.132-138",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 2.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-09-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-09-C003",
+      "articleId": "IT-NOM-09",
+      "statement": "Pluralia tantum kräver obligatoriskt plural kongruens hos artiklar, adjektiv och verb (queste forbici sono molto affilate); singularisering kan endast uppnås analytiskt via måttsordet un paio di (un paio di forbici), vilket överför den grammatiska singularisen till ordet paio.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "syntaktisk kongruens vid pluralia tantum"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.135",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.3.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-09-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-10-C001",
+      "articleId": "IT-NOM-10",
+      "statement": "Italienskan skiljer mellan räknebara substantiv (nomi numerabili/discreti), som kan kombineras direkt med räkneord och indefinit artikel (un libro, due penne), och icke-räknebara massubstantiv (nomi massa/non numerabili), som betecknar kontinuerlig materia eller substans och inte kan räknas direkt utan måttsenheter (*due acque, *tre pani).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "distinktion räknebar vs massa"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 2.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-MASSA",
+          "locator": "Avsnitt 1 (Definizione)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kapitel IV, §3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-10-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-10-C002",
+      "articleId": "IT-NOM-10",
+      "statement": "Massubstantiv kvantifieras i obestämd form antingen med nollartikel (comprare pane) eller med partitiv artikel (comprare del pane), vilken syntaktiskt fungerar som en indefinit kvantitetsmarkör för icke-diskreta storheter.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "partitiv artikel och nollartikel vid massubstantiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.20-25",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 2.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-10-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-10-C003",
+      "articleId": "IT-NOM-10",
+      "statement": "Massubstantiv kan rekategoriseras (konverteras) till räknebara substantiv för att uttrycka standardiserade serveringsportioner (due caffè, tre birre) eller specifika sorter och kvaliteter (i vini piemontesi, i formaggi della Toscana).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "rekategorisering av massord till räknebara"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-MASSA",
+          "locator": "Avsnitt 3 (Pluralizzazione e 'portioning')",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-10-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-11-C001",
+      "articleId": "IT-NOM-11",
+      "statement": "Kollektiva substantiv (nomi collettivi som la famiglia, la folla, la gente, il gregge, la squadra) är morfologiskt singulara och kräver obligatoriskt singular grammatisk kongruens med verb, adjektiv och particip (la gente dice, la famiglia è partita); semantisk plural kongruens (*la gente pensano) är ett gravt fel i standarditalienska.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "grammatisk kongruens vid kollektiva substantiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.139-142",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-COLLETTIVI",
+          "locator": "Avsnitt 1-2 (Accordo grammaticale)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 2.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-11-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-11-C002",
+      "articleId": "IT-NOM-11",
+      "statement": "I partitiva konstruktioner med ett kvantifierande kollektivord eller mängduttryck följt av en plural prepositionfras (la maggior parte degli studenti, un gruppo di ragazzi) tolererar italiensk standard både singular kongruens med huvudet och plural semantisk kongruens (la maggior parte ha votato / hanno votato).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "partitiv kongruens vid mängduttryck"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "V.12-16",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ACCORDO",
+          "locator": "Avsnitt 2 (Accordo a senso)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kapitel IV, §2.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-11-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-11-C003",
+      "articleId": "IT-NOM-11",
+      "statement": "Kollektiva substantiv kan själva bilda regelbunden pluralis när flera enheter eller grupper avses (le famiglie, le folle, i greggi, le squadre), vilket skiljer dem från massubstantiv och singularia tantum.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "pluralisering av kollektiva substantiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-COLLETTIVI",
+          "locator": "Avsnitt 3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "2.1.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-11-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-12-C001",
+      "articleId": "IT-NOM-12",
+      "statement": "I modern standarditalienska används personnamn (förnamn) regelmässigt utan bestämd artikel (Mario ha telefonato, Ho salutato Francesca); användning av bestämd artikel framför kvinnliga eller manliga förnamn (la Francesca, il Mario) är ett regionalt norditalienskt och toskanskt drag som avråds i neutral rikssvensk/italiensk stil.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "bestämd artikel vid personnamn"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.31-36",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PROPRI",
+          "locator": "Avsnitt 2 (Antroponimi e articolo)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Kapitel 3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-12-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-12-C002",
+      "articleId": "IT-NOM-12",
+      "statement": "Geografiska egennamn (länder, regioner, kontinenter, stora öar, floder, berg, sjöar) kräver obligatoriskt bestämd artikel i standardspråk (l'Italia, la Toscana, il Po, le Alpi, il Garda), medan städer och mindre öar står utan artikel (Roma, Firenze, Capri, Ischia), med fasta etymologiska undantag (l'Aquila, la Spezia, il Cairo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "bestämd artikel vid geografiska namn"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.37-45",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PROPRI",
+          "locator": "Avsnitt 3 (Toponimi)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "3.2.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-NOM-12-C003",
+      "articleId": "IT-NOM-12",
+      "statement": "Efternamn på historiska kulturpersonligheter tar traditionellt bestämd artikel (il Manzoni, il Petrarca, l'Ariosto) och efternamn i plural betecknar hela familjen (i Rossi, i Medici), medan yrkestitlar och hederstitlar tappar artikeln när de föregås av förnamn eller används i vokativ (Signor Rossi, Dottor Bianchi).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "artikelbruk vid efternamn och titlar"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.46-52",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PROPRI",
+          "locator": "Avsnitt 2.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NOM-12-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     }
   ]
 }
