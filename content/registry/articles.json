@@ -407,11 +407,11 @@
       "slug": "sprakliga-bedomningar",
       "requiredCoverage": "Grammatiskhet, acceptabilitet, idiomaticitet, stil och register; notation *, ?, # utan sammanblandning.",
       "modulePrerequisites": [],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -423,11 +423,11 @@
       "slug": "kallkritik-och-korpusmetod",
       "requiredCoverage": "Normkälla kontra bruksbelägg; genre, urval, normaliserad frekvens, sökfråga och osäkerhet.",
       "modulePrerequisites": [],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -439,11 +439,11 @@
       "slug": "teoretiska-analyser",
       "requiredCoverage": "Traditionell grammatik, dependens och generativa analyser; teorianknutna påståenden märks.",
       "modulePrerequisites": [],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -455,11 +455,11 @@
       "slug": "svensk-och-italiensk-terminologi",
       "requiredCoverage": "Tvåspråkigt termregister, synonymer och korshänvisningar; undvik falsk en-till-en-mappning.",
       "modulePrerequisites": [],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -471,11 +471,11 @@
       "slug": "att-analysera-en-hel-text",
       "requiredCoverage": "Genomarbetad morfologisk, syntaktisk, semantisk och pragmatisk analys med spårbara regel-ID:n.",
       "modulePrerequisites": [],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -543,11 +543,11 @@
       "modulePrerequisites": [
         "MET"
       ],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -831,11 +831,11 @@
       "modulePrerequisites": [
         "FON"
       ],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -1072,11 +1072,11 @@
         "MET",
         "ORT"
       ],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {
@@ -1311,11 +1311,11 @@
       "modulePrerequisites": [
         "NOM"
       ],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
       }
     },
     {

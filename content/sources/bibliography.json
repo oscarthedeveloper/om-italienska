@@ -426,6 +426,55 @@
         "IT-VAR-01",
         "IT-VAR-02"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-GRAMMATICALITA",
+      "type": "encyclopedia-entry",
+      "title": "Grammaticalità e accettabilità",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Michele Prandi",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/grammaticalita-e-accettabilita_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-MET-06"
+      ]
+    },
+    {
+      "sourceId": "SRC-UNIBO-CORIS",
+      "type": "corpus-resource",
+      "title": "CORIS/CODIS: Corpus di Italiano Scritto Contemporaneo",
+      "organization": "Università di Bologna",
+      "authors": [
+        "Rossella Rossini Favretti",
+        "Fabio Tamburini",
+        "Alberto Cristiani"
+      ],
+      "year": 2001,
+      "url": "https://site.unibo.it/llis/it/risorse-linguistiche/coris-corpus-di-italiano-scritto-contemporaneo",
+      "accessStatus": "online-accessible",
+      "relevantTo": [
+        "IT-MET-07"
+      ]
+    },
+    {
+      "sourceId": "SRC-KIPARLA-CORPUS",
+      "type": "corpus-resource",
+      "title": "KIParla: Corpus del parlato italiano contemporaneo",
+      "organization": "Università di Bologna e Università di Torino",
+      "authors": [
+        "Silvia Ballarè",
+        "Cristiana De Santis",
+        "Massimo Cerruti"
+      ],
+      "year": 2020,
+      "url": "https://kiparla.it/",
+      "accessStatus": "online-accessible",
+      "relevantTo": [
+        "IT-MET-07"
+      ]
     }
   ]
 }

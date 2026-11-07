@@ -74,6 +74,77 @@
       ],
       "solution": "Trivalent (treställt).",
       "explanation": "Valensteorin delar in verb i avalenta, monovalenta, bivalenta och trivalenta beroende på hur många aktanter verbet öppnar platser för."
+    },
+    {
+      "exerciseId": "IT-MET-06-Q001",
+      "articleId": "IT-MET-06",
+      "claimIds": ["IT-MET-06-C001"],
+      "type": "multiple-choice",
+      "instruction": "Vad betyder notationssymbolen asterisk (*) i modern vetenskaplig lingvistik?",
+      "prompt": "Vad signalerar asterisken (*) framför ett italienskt exempel?",
+      "options": [
+        { "text": "Att konstruktionen är ogrammatisk (bryter mot språkets inre regelsystem och avvisas av infödda talare).", "correct": true, "feedback": "Korrekt! Asterisk markerar strikt systemogrammatikalitet." },
+        { "text": "Att meningen är särskilt vacker eller poetisk.", "correct": false, "feedback": "Fel. Asterisk är en avvikelse- eller rekonstruktionsmarkör." },
+        { "text": "Att meningen är hämtad från en specifik ordbok.", "correct": false, "feedback": "Fel." }
+      ],
+      "solution": "Ogrammatisk form.",
+      "explanation": "Symbolen * är standardnotation för ogrammatiska konstruktioner i deskriptiv grammatik."
+    },
+    {
+      "exerciseId": "IT-MET-07-Q001",
+      "articleId": "IT-MET-07",
+      "claimIds": ["IT-MET-07-C001"],
+      "type": "multiple-choice",
+      "instruction": "Varför räcker det inte med råa absoluta träfftal när man jämför två grammatiska konstruktioner i olika korpusar?",
+      "prompt": "Vad krävs för att en korpusjämförelse ska vara vetenskapligt giltig?",
+      "options": [
+        { "text": "Frekvenserna måste normaliseras (t.ex. träffar per miljon ord) och baseras på jämförbara genrer och urval.", "correct": true, "feedback": "Korrekt! Normalisering och genrekontroll är grunden för korpuslingvistik." },
+        { "text": "Man behöver bara räkna antalet sidor i den tjockaste boken.", "correct": false, "feedback": "Fel." }
+      ],
+      "solution": "Normaliserad frekvens per miljon ord och genrekontroll.",
+      "explanation": "Råa träfftal speglar bara datamängdens storlek; normaliserad frekvens krävs för vetenskaplig jämförelse."
+    },
+    {
+      "exerciseId": "IT-MET-08-Q001",
+      "articleId": "IT-MET-08",
+      "claimIds": ["IT-MET-08-C001"],
+      "type": "multiple-choice",
+      "instruction": "Hur förhåller sig dependensgrammatik (valensteori) till traditionell 'analisi logica'?",
+      "prompt": "Vad är fördelen med dependensgrammatikens kärnsatsbegrepp?",
+      "options": [
+        { "text": "Den skiljer strikt mellan obligatoriska argument som styrs av verbet (subjekt, objekt) och fria adverbial (tid, plats, sätt), vilket förhindrar den traditionella modellens oändliga lista över odefinierade 'komplement'.", "correct": true, "feedback": "Korrekt! Valensteorin strukturerar satsen rationellt kring verbets bindningskrav." },
+        { "text": "Den avskaffar verbet helt och hållet ur satsen.", "correct": false, "feedback": "Fel. Verbet är i själva verket centrum i dependensgrammatiken." }
+      ],
+      "solution": "Skiljer obligatoriska argument från fria adverbial.",
+      "explanation": "Dependensgrammatikens styrka är att den definierar satskärnan utifrån verbets valens."
+    },
+    {
+      "exerciseId": "IT-MET-09-Q001",
+      "articleId": "IT-MET-09",
+      "claimIds": ["IT-MET-09-C001"],
+      "type": "multiple-choice",
+      "instruction": "Varför kan italienskans 'passato prossimo' inte rakt av likställas med svenskans 'perfekt'?",
+      "prompt": "Vilken skillnad finns i användningen mellan passato prossimo och svenskt perfekt?",
+      "options": [
+        { "text": "Passato prossimo fungerar i modern italienska även som perfektiv dåtid med specifika tidsadverbial ('Ieri ho visto Marco'), där svenskan strikt kräver preteritum ('Igår såg jag Marco', inte *'Igår har jag sett Marco').", "correct": true, "feedback": "Korrekt! Passato prossimo täcker både svenskt perfekt och preteritum." },
+        { "text": "Passato prossimo kan bara användas om framtida händelser.", "correct": false, "feedback": "Fel. Det är en dåtidsform." }
+      ],
+      "solution": "Passato prossimo kan kombineras med tidsangivelser för avslutad dåtid ('ieri').",
+      "explanation": "Detta är en klassisk terminologisk fälla: italienskans passato prossimo är inte en ren motsvarighet till svenskt perfekt."
+    },
+    {
+      "exerciseId": "IT-MET-10-Q001",
+      "articleId": "IT-MET-10",
+      "claimIds": ["IT-MET-10-C001"],
+      "type": "error-analysis",
+      "instruction": "Identifiera bristen i en analys som enbart räknar ordklasser i en mening.",
+      "prompt": "Varför räcker inte en ren ordklassmärkning ('substantiv, verb, adjektiv') för att förstå en autentisk italiensk text?",
+      "options": [
+        { "text": "Därför att ordklass bara beskriver enskilda ord; den missar frasstrukturer, hierarki, informationsstruktur (tema/rema) och pragmatiska referensbindningar.", "correct": true, "feedback": "Korrekt! En fullödig textanalys kräver morfologi, syntax, semantik och pragmatik." },
+        { "text": "Därför att ordklasser inte existerar i italienska.", "correct": false, "feedback": "Fel. Ordklasser existerar." }
+      ],
+      "solution": "Ordklasser missar hierarki, frasstruktur och informationsstruktur.",
+      "explanation": "Fullständig textförståelse kräver flernivåanalys från morfem till diskurs."
     }
   ]
 }

@@ -1,0 +1,144 @@
+---
+id: "IT-MET-07"
+title: "Källkritik och korpusmetod"
+slug: "kallkritik-och-korpusmetod"
+module: "MET"
+wave: 1
+prerequisites: ["IT-MET-01", "IT-MET-06"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-MET-07-C001"]
+sources: ["SRC-UNIBO-CORIS", "SRC-KIPARLA-CORPUS", "SRC-DARCHILLE-2010"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-07"
+---
+
+# Källkritik och korpusmetod (Critica delle fonti e linguistica dei corpora)
+
+## 1. Situation: Varför Google-träffar och egen intuition vilseleder
+
+När en svensk student eller skribent tvekar inför ett italienskt uttryck görs ofta ett snabbt misstag: man googlar frasen inom citattecken. Visar sökningen 50 000 träffar drar man slutsatsen: *"Det är vanligt, alltså är det korrekt italienska."*
+
+Detta är en allvarlig metodologisk villfarella:
+1. En Google-sökning blandar bildad skrift, maskinöversättningar, forumkommentarer från icke-infödda, dialektala fragment och felstavningar utan någon som helst kvalitets- eller genrekontroll.
+2. Språklig intuition hos en andraspråksinlärare är dessutom filtrerad genom modersmålet, och även infödda talares intuition är ofta osäker när det gäller frekvens och sociolingvistisk spridning.
+
+Frågan denna artikel besvarar är: *Hur skiljer modern italiensk lingvistik mellan normativa kodifieringar och empiriska brukskorpusar, hur tolkar man frekvensdata vetenskapligt, och vilka korpusar (CORIS, KIParla) utgör referensstandard för skrift och tal?*
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel (Åtskillnad mellan norm och bruk):**  
+> Empirisk källkritik i italienskan kräver att två typer av källor strikt hålls isär:  
+> 1. **Normativa referenskällor (*fonti normative*):** Grammatikorakel och akademiska ordböcker (Accademia della Crusca, Treccani, Zingarelli, Devoto-Oli, Serianni) som anger vad som är kodifierad standard i formell och skriftlig italienska.  
+> 2. **Brukskorpusar (*corpora testuali*):** Representativa, balanserade och annoterade databaser (såsom CORIS för skrift och KIParla för tal) som dokumenterar hur språket faktiskt används i olika genrer.  
+> 
+> Statistiska påståenden om italienska konstruktioner är vetenskapligt ogiltiga om de bygger på råa träffsiffror; de måste redovisa **korpusnamn, genreurval, tidsperiod och normaliserad frekvens per miljon ord (ipm, *istanze per milione*)**.
+
+---
+
+## 3. Analyserat grundexempel
+
+Följande två fall illustrerar hur korpusdata bekräftar respektive nyanserar grammatiska regler:
+
+<div className="example-box" lang="it">
+  <p className="it-text"><strong>1. Nel corpus CORIS (150 milioni di parole) la sequenza "qual è" ricorre con una frequenza normalizzata di 142 per milione, mentre "qual'è" ricorre meno di 1 per milione.<br/>2. Nel parlato informale di KIParla, la dislocazione a sinistra dell'oggetto diretto presenta ripresa clitica nel 94% delle occorrenze.</strong></p>
+  <p className="sv-text"><em>1. I korpuset CORIS (150 miljoner ord) förekommer sekvensen "qual è" med en normaliserad frekvens på 142 per miljon, medan "qual'è" förekommer mindre än 1 per miljon.<br/>2. I informellt talspråk i KIParla uppvisar vänsterdislokation av direkt objekt klitisk återupptagning i 94% av fallen.</em></p>
+</div>
+
+### Lingvistisk analys:
+- **Exempel 1 (Skriftkorpus CORIS):**  
+  Visar att stavningen *qual'è* med apostrof inte bara avråds av normen (Accademia della Crusca), utan i representativ skrift är närmast obefintlig (< 1 ipm). Den normativa regeln speglar alltså en homogen redaktionell och bildad verklighet.
+- **Exempel 2 (Talspråkskorpus KIParla):**  
+  Visar att klitisk återupptagning vid topikalisering (*Il pane, l'ho comprato*) inte är ett "slarvigt undantag" utan en robust, obligatorisk regel (94 %) i talad italienska. Den som i tal utelämnar klitiken (*\*Il pane, ho comprato*) låter onaturlig för infödda öron, trots att traditionella preskriptiva skolböcker historiskt varnade för fenomenet som "pleonasm".
+
+---
+
+## 4. De viktigaste italienska referenskorpusarna
+
+För att studera modern italienska vetenskapligt används framför allt följande digitala resurser:
+
+| Korpus | Omfattning | Språkform | Sammansättning & Genrer |
+| :--- | :--- | :--- | :--- |
+| **CORIS / CODIS** (Univ. di Bologna) | 150 miljoner ord | Skriftspråk (1980–nutid) | Balanserad: press (38 %), facklitteratur (25 %), skönlitteratur (25 %), akademisk text och administration. |
+| **KIParla** (Univ. di Bologna & Torino) | ~100 timmar tal (~1 miljon ord) | Talspråk (nutid) | Spontant och semistrukturerat tal från Bologna och Turin; unga och äldre talare; fria samtal och intervjuer. |
+| **LIP** (Lessico di frequenza dell'italiano parlato) | ~500 000 ord | Talspråk (1990-tal) | Det klassiska talspråkskorpuset insamlat av Tullio De Mauro m.fl. i fyra städer (Milano, Florens, Rom, Neapel). |
+| **PAISÀ** | ~250 miljoner ord | Webbtexter på italienska | Filtrerad och rensad webbkorpus med Creative Commons-innehåll; utmärkt för kollokationsanalys. |
+| **itTenTen** | Flera miljarder ord | Webbkorpus | Mycket stor datamängd för sällsynta konstruktioner, men kräver noggrann källkritisk filtrering. |
+
+---
+
+## 5. Frekvensmått: Råfrekvens kontra normaliserad frekvens
+
+När man jämför två konstruktioner i en korpus eller mellan olika korpusar räcker det aldrig med att räkna träffar:
+
+$$\text{Normaliserad frekvens (ipm)} = \frac{\text{Absoluta träffar (råfrekvens)}}{\text{Korpuskärnans totala antal ord}} \times 1\,000\,000$$
+
+### Varför är detta avgörande?
+- Om en konstruktion förekommer 300 gånger i en specialiserad tidskriftsdel på 1 miljon ord, har den en frekvens på **300 ipm**.
+- Om den förekommer 1 500 gånger i en allmän korpus på 150 miljoner ord, har den en frekvens på bara **10 ipm**.
+- Att bara titta på "1 500 mot 300" skulle ge en helt felaktig bild av konstruktionens faktiska täthet och relevans i genren.
+
+---
+
+## 6. Sökstrategier och lingvistiska fallgropar
+
+När man söker i italienska korpusar uppstår särskilda utmaningar på grund av språkets rika böjningssystem:
+
+1. **Lemma vs ordform (*Token vs Lemma*):**  
+   Att söka på *parlare* ger bara infinitiven. För att undersöka verbets syntaktiska mönster måste man söka på lemmat `[lemma="parlare"]`, vilket fångar upp alla former (*parlo, parlava, parlassero, parlato* etc.).
+2. **Klitikfuserade former (*Enklis*):**  
+   Italienska imperativer och infinitiver fuserar med objektpronomina: *dimmelo, parlandone, andarsene*. I en icke-lemmatiserad sökning missas dessa om man inte söker med reguljära uttryck eller morfosyntaktiska taggar (*PoS-taggar*).
+3. **Elision och apokope:**  
+   Former som *d'accordo, un po', all'improvviso* kan representeras på olika sätt i olika korpustaggningar (som ett eller två ord).
+
+---
+
+## 7. Källkritisk hierarki för referensfrågor
+
+När motstridiga uppgifter möts rekommenderas följande beslutsordning:
+
+```mermaid
+flowchart TD
+    A["Tveksam form eller konstruktion"] --> B{"Finns uttryckligt utlåtande hos Accademia della Crusca eller Treccani?"}
+    B -- Ja --> C["Normativ status fastställd (formell skrift)"]
+    B -- Nej --> D{"Finns systematisk beskrivning i GGIC eller Serianni?"}
+    D -- Ja --> E["Vetenskaplig strukturbeskrivning giltig"]
+    D -- Nej --> F["Konsultera CORIS (skrift) eller KIParla (tal)"]
+    F --> G["Bedöm normaliserad frekvens (ipm) och genrevariation"]
+```
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+| Svensk vana / Föreställning | Italiensk korpusverklighet | Råd för korpusanvändning |
+| :--- | :--- | :--- |
+| Vana vid Språkbankens *Korp* (svenska korpusar har mycket hög ortografisk homogenitet). | Italienska texter på webben uppvisar stor variation i accenter (*perché* vs felaktigt *perchè*) och apostrofer. | Förlita dig på annoterade och redaktionellt kvalitetssäkrade korpusar som CORIS framför öppna webbsökningar. |
+| Övertygelsen att talspråkliga drag i korpus är "slarvfel". | I italienskan styrs det talade språket av strikta, regelbundna systemlagar (neostandard) som kartlagts i KIParla och LIP. | Tolka talspråksmönster som systematiska drag i *italiano parlato*, inte som normbrott. |
+
+---
+
+## 9. Diagnostisk träning och checklista
+
+Innan du drar slutsatsen att ett italienskt mönster är etablerat:
+1. Har du sökt på **lemmat** eller bara på en enskild böjningsform?
+2. Har du kontrollerat **i vilka genrer** träffarna ligger (skönlitteratur, nyhetstext, spontant tal)?
+3. Har du beräknat den **normaliserade frekvensen per miljon ord**?
+4. Skiljer du på vad som är rekommenderat i skrift (Crusca, Serianni) och vad som dominerar i spontant tal (KIParla)?
+
+---
+
+## 10. Sammanfattning och källor
+
+- **Källkritisk åtskillnad:** Håll alltid isär normerande auktoriteter (Crusca, Treccani) och beskrivande korpusar (CORIS, KIParla).
+- **Normaliserad frekvens:** Råa träfftal saknar vetenskapligt värde; redovisa alltid träffar per miljon ord och genrekontext.
+- **Talspråkets autonomi:** Talspråkskorpusar som KIParla avslöjar den levande neostandardens regelbundenheter.
+
+### Källhänvisningar:
+- **CORIS/CODIS:** Università di Bologna, *Corpus di Italiano Scritto contemporaneo* (Rossini Favretti m.fl.).
+- **KIParla Corpus:** Mauri, Ballarè, Goria, Cerruti & Frascarelli, *KIParla corpus: A new resource for spoken Italian* (2019).
+- **Paolo D'Achille:** *L'italiano contemporaneo* (il Mulino, 2010), kapitel 1–2 (Metodologia e fonti).

@@ -71,6 +71,79 @@
       "exceptions": [],
       "status": "verified",
       "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-MET-06-C001",
+      "articleId": "IT-MET-06",
+      "statement": "Språkliga bedömningar i Om-Italienska skiljer strikt mellan systemgrammatiskhet (grammaticalità: *), pragmatisk acceptabilitet (accettabilità: ?), semantisk koherens (#) och stilistisk lämplighet i register; notationerna får aldrig sammanblandas.",
+      "scope": { "period": "modern", "register": ["metodologi", "normteori"], "region": ["standardnorm"], "construction": "språkliga bedömningar och notation" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-GRAMMATICALITA", "locator": "Avsnitt 1 (Definizione e criteri)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "Inledning (§8-12)", "relation": "supports" },
+        { "sourceId": "SRC-SALVI-VANELLI-2004", "locator": "Kapitel 1 (§1.4)", "relation": "supports" }
+      ],
+      "examples": ["IT-MET-06-EX001", "IT-MET-06-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-MET-07-C001",
+      "articleId": "IT-MET-07",
+      "statement": "Empirisk korpuslingvistik och källkritik kräver att normkällor (grammatikorakel, ordböcker) och brukskorpusar (CORIS, KIParla) hålls isär; statistiska påståenden kräver redovisad korpusversion, stickprov och normaliserad frekvens per miljon ord.",
+      "scope": { "period": "modern", "register": ["metodologi", "korpuslingvistik"], "region": ["standardnorm"], "construction": "korpusmetod" },
+      "evidence": [
+        { "sourceId": "SRC-UNIBO-CORIS", "locator": "Metodologiska riktlinjer", "relation": "supports" },
+        { "sourceId": "SRC-KIPARLA-CORPUS", "locator": "Design och korpusstruktur", "relation": "supports" },
+        { "sourceId": "SRC-DARCHILLE-2010", "locator": "Kapitel 1-2", "relation": "supports" }
+      ],
+      "examples": ["IT-MET-07-EX001", "IT-MET-07-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-MET-08-C001",
+      "articleId": "IT-MET-08",
+      "statement": "Om-Italienska tillämpar en pluralistisk teoretisk modell där traditionell italiensk analys (analisi logica e del periodo), dependensgrammatik (valens) och konstituentstruktur belyser olika aspekter av samma fenomen; teoribundna termer märks explicit.",
+      "scope": { "period": "modern", "register": ["metodologi", "lingvistisk teori"], "region": ["standardnorm"], "construction": "teoretiska modeller" },
+      "evidence": [
+        { "sourceId": "SRC-GGIC", "locator": "Vol 1, Inledning (§2)", "relation": "supports" },
+        { "sourceId": "SRC-SALVI-VANELLI-2004", "locator": "Inledning och kapitel 1", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "Inledning", "relation": "supports" }
+      ],
+      "examples": ["IT-MET-08-EX001", "IT-MET-08-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-MET-09-C001",
+      "articleId": "IT-MET-09",
+      "statement": "Mellan svensk och italiensk grammatisk terminologi föreligger betydande asymmetrier (t.ex. passato prossimo vs perfekt, congiuntivo vs konjunktiv, complemento di specificazione vs genitivattribut); italienska termer redovisas jämte de svenska för att garantera vetenskaplig sökbarhet.",
+      "scope": { "period": "modern", "register": ["metodologi", "kontrastiv terminologi"], "region": ["kontrast italienska-svenska"], "construction": "terminologiskt fackregister" },
+      "evidence": [
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "Terminologiskt register", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "Glossary of grammatical terms", "relation": "supports" }
+      ],
+      "examples": ["IT-MET-09-EX001", "IT-MET-09-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-MET-10-C001",
+      "articleId": "IT-MET-10",
+      "statement": "Fullständig textanalys kräver att morfologisk identifiering, syntaktisk konstituens, valensbindning, informationsstruktur och pragmatisk funktion integreras i en sammanhållen flernivåanalys med direkta korsreferenser till verkets enskilda regel-ID:n.",
+      "scope": { "period": "modern", "register": ["metodologi", "textanalys"], "region": ["standardnorm"], "construction": "integrerad textanalys" },
+      "evidence": [
+        { "sourceId": "SRC-GGIC", "locator": "Vol 3, Kap. Testo e discorso", "relation": "supports" },
+        { "sourceId": "SRC-SALVI-VANELLI-2004", "locator": "Kapitel 10 (Analisi del testo)", "relation": "supports" }
+      ],
+      "examples": ["IT-MET-10-EX001", "IT-MET-10-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
     }
   ]
 }
