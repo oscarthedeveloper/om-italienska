@@ -1,0 +1,51 @@
+{
+  "moduleId": "AUX",
+  "claims": [
+    {
+      "claimId": "IT-AUX-08-C001",
+      "articleId": "IT-AUX-08",
+      "statement": "I sammansatta tempus med hjälpverbet avere är participkongruens i genus och numerus strikt OBLIGATORISK när verbet föregås av tredje personens direkta objektklitiker (lo, la, li, le) eller partitiva 'ne' (t.ex. 'l'ho vista', 'li ho comprati').",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "particip med lo/la/li/le/ne" },
+      "evidence": [
+        { "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO", "locator": "Raffaella Setti (2004)", "relation": "supports" },
+        { "sourceId": "SRC-TRECCANI-ACCORDO", "locator": "Avsnitt 2.1 (Clitici di 3a persona)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.18-20", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "9.5.1", "relation": "supports" }
+      ],
+      "examples": ["IT-AUX-08-EX001", "IT-AUX-08-EX002", "IT-AUX-08-EX003"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-AUX-08-C002",
+      "articleId": "IT-AUX-08",
+      "statement": "När verbet föregås av första eller andra personens direkta objektklitiker (mi, ti, ci, vi) är participkongruens FAKULTATIV i modern standard: både kongruens ('ci ha visti/e') och oförändrad neutral form på -o ('ci ha visto') är grammatiskt accepterade.",
+      "scope": { "period": "modern", "register": ["standard", "formellt vs neostandard"], "region": ["standardnorm"], "construction": "particip med mi/ti/ci/vi direkta" },
+      "evidence": [
+        { "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO", "locator": "Sektion om 1a och 2a person", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.21", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "9.5.2", "relation": "supports" }
+      ],
+      "examples": ["IT-AUX-08-EX004", "IT-AUX-08-EX005"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-AUX-08-C003",
+      "articleId": "IT-AUX-08",
+      "statement": "Participkongruens är STRIKT BLOCKERAD vid indirekta dativklitiker (mi, ti, gli, le, ci, vi med betydelsen 'åt/för någon'); participet måste förbli i oföränderlig maskulin singularform på -o (t.ex. 'Le ho parlato', aldrig *'Le ho parlata').",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "particip med dativklitiker" },
+      "evidence": [
+        { "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO", "locator": "Sektion om pronomi indiretti", "relation": "supports" },
+        { "sourceId": "SRC-TRECCANI-ACCORDO", "locator": "Avsnitt 2.3", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.22", "relation": "supports" }
+      ],
+      "examples": ["IT-AUX-08-EX006", "IT-AUX-08-EX007", "IT-AUX-08-EX008"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}

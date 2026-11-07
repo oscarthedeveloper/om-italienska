@@ -59,6 +59,19 @@
       "notes": "Modern strukturell och deskriptiv framställning."
     },
     {
+      "sourceId": "SRC-BERTINETTO-1986",
+      "type": "book",
+      "title": "Tempo e aspetto nel verbo italiano. Il sistema dell'indicativo",
+      "shortTitle": "Bertinetto (1986)",
+      "authors": ["Pier Marco Bertinetto"],
+      "publisher": "il Mulino",
+      "place": "Bologna",
+      "year": 1986,
+      "isbn": "978-8815012005",
+      "accessStatus": "consultation-available",
+      "notes": "Standardreferensverk för tempus och aspekt i det italienska verbsystemet."
+    },
+    {
       "sourceId": "SRC-TRECCANI-CONSONANTI",
       "type": "encyclopedia-entry",
       "title": "Consonanti",
@@ -137,6 +150,58 @@
       "relevantTo": ["IT-ART-08", "IT-DET-05"]
     },
     {
+      "sourceId": "SRC-TRECCANI-CLITICI",
+      "type": "encyclopedia-entry",
+      "title": "Pronomi clitici",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Anna Cardinaletti",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/pronomi-clitici_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": ["IT-CLI-01", "IT-CLI-02", "IT-CLI-07", "IT-AUX-08"]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-PARTITIVO",
+      "type": "encyclopedia-entry",
+      "title": "Partitivo",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Giampaolo Salvi",
+      "year": 2011,
+      "url": "https://www.treccani.it/enciclopedia/partitivo_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": ["IT-CLI-07", "IT-ART-07"]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-ACCORDO",
+      "type": "encyclopedia-entry",
+      "title": "Accordo",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Michele Loporcaro",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/accordo_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": ["IT-AUX-08", "IT-AGR-01"]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-ASPETTO",
+      "type": "encyclopedia-entry",
+      "title": "Aspetto verbale",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Pier Marco Bertinetto",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/aspetto-verbale_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": ["IT-TAM-09", "IT-TAM-01"]
+    },
+    {
       "sourceId": "SRC-CRUSCA-TRONCAMENTO-QUAL-E",
       "type": "web-advisory",
       "title": "Sull'esatta grafia di qual è",
@@ -159,6 +224,18 @@
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
       "relevantTo": ["IT-ART-08"]
+    },
+    {
+      "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+      "type": "web-advisory",
+      "title": "Accordo del participio passato con il pronome oggetto",
+      "organization": "Accademia della Crusca",
+      "authors": ["Raffaella Setti"],
+      "year": 2004,
+      "url": "https://accademiadellacrusca.it/it/consulenza/accordo-del-participio-passato/123",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": ["IT-AUX-08", "IT-CLI-07"]
     }
   ]
 }

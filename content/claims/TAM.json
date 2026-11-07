@@ -1,0 +1,52 @@
+{
+  "moduleId": "TAM",
+  "claims": [
+    {
+      "claimId": "IT-TAM-09-C001",
+      "articleId": "IT-TAM-09",
+      "statement": "Motsättningen mellan passato prossimo/remoto och imperfetto är i första hand aspektuell: perfektiv aspekt betraktar situationen globalt som en avgränsad och avslutad händelse ('utifrån'), medan imperfektiv aspekt betraktar den i dess förlopp utan fokus på början eller slut ('inifrån').",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "aspektuell opposition i dåtid" },
+      "evidence": [
+        { "sourceId": "SRC-BERTINETTO-1986", "locator": "Kapitel 2 (L'aspetto verbale)", "relation": "supports" },
+        { "sourceId": "SRC-TRECCANI-ASPETTO", "locator": "Avsnitt 1 (Definizione e distinzioni aspettuali)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.37-45", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "10.2", "relation": "supports" }
+      ],
+      "examples": ["IT-TAM-09-EX001", "IT-TAM-09-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-TAM-09-C002",
+      "articleId": "IT-TAM-09",
+      "statement": "Imperfetto täcker tre centrala imperfektiva funktioner: progressivitet (pågående handling i referenspunkten), habitualitet (upprepade vanor) och kontinuerlig bakgrundsbeskrivning (tillstånd, miljö, känslor).",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "imperfettos funktioner" },
+      "evidence": [
+        { "sourceId": "SRC-BERTINETTO-1986", "locator": "Kapitel 3 (I valori dell'imperfetto)", "relation": "supports" },
+        { "sourceId": "SRC-TRECCANI-ASPETTO", "locator": "Avsnitt 2 (Imperfettivo: progressivo, abituale, continuo)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.40-42", "relation": "supports" }
+      ],
+      "examples": ["IT-TAM-09-EX003", "IT-TAM-09-EX004", "IT-TAM-09-EX005"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-TAM-09-C003",
+      "articleId": "IT-TAM-09",
+      "statement": "Aspektvalet förändrar den semantiska tolkningen av samma lexikala verb: statiska verb som sapere, conoscere och modala verb som volere, dovere skiftar betydelse från kontinuerligt tillstånd i imperfetto till punktuell/ingressiv förändring eller genomförd handling i passato prossimo.",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "minimala par statiska och modala verb" },
+      "evidence": [
+        { "sourceId": "SRC-BERTINETTO-1986", "locator": "Kapitel 4 (Verbi stativi e modali)", "relation": "supports" },
+        { "sourceId": "SRC-TRECCANI-ASPETTO", "locator": "Avsnitt 3 (Azione e statività)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.44", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "10.2.3", "relation": "supports" }
+      ],
+      "examples": ["IT-TAM-09-EX006", "IT-TAM-09-EX007", "IT-TAM-09-EX008", "IT-TAM-09-EX009", "IT-TAM-09-EX010"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}

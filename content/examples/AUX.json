@@ -1,0 +1,109 @@
+{
+  "moduleId": "AUX",
+  "examples": [
+    {
+      "exampleId": "IT-AUX-08-EX001",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C001"],
+      "italian": "Hai visto Chiara stamattina? — Sì, l'ho vista al bar.",
+      "swedish": "Såg du Chiara i morse? — Ja, jag såg henne på kaféet.",
+      "analysis": "l'ho vista: klitiken la elideras till l' framför ho; participet vista böjs obligatoriskt i femininum singular (-a) i kongruens med Chiara.",
+      "context": "Obligatorisk kongruens med feminint ackusativpronomen i singular.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-AUX-08-EX002",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C001"],
+      "italian": "I documenti importanti? Li ho stampati e messi sulla scrivania.",
+      "swedish": "De viktiga dokumenten? Jag har skrivit ut dem och lagt dem på skrivbordet.",
+      "analysis": "li ho stampati e messi: ackusativklitiken li (mask. pl.) styr obligatorisk maskulin pluralkongruens (-i) på båda participen stampati och messi.",
+      "context": "Obligatorisk kongruens med ackusativklitik i maskulin plural.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-AUX-08-EX003",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C001"],
+      "italian": "Le chiavi dell'ufficio? Le ho cercate dappertutto.",
+      "swedish": "Kontorsnycklarna? Jag har letat efter dem överallt.",
+      "analysis": "le ho cercate: ackusativklitiken le (fem. pl.) styr obligatorisk kongruens på cercate (-e).",
+      "context": "Obligatorisk kongruens med ackusativklitik i feminin plural.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-AUX-08-EX004",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C002"],
+      "italian": "Paolo ci ha visti ieri in centro. / Paolo ci ha visto ieri in centro.",
+      "swedish": "Paolo såg oss igår i centrum.",
+      "analysis": "ci ha visti (kongruens i mask. pl.) eller ci ha visto (oföränderlig neutral form): båda är fullt accepterade i modern italienska.",
+      "context": "Fakultativ kongruens med 1:a person plural direkt objekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-AUX-08-EX005",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C002"],
+      "italian": "Maria, tuo fratello ti ha chiamata? / ...ti ha chiamato?",
+      "swedish": "Maria, ringde (ropade) din bror på dig?",
+      "analysis": "ti ha chiamata (kongruens med kvinnlig samtalspartner) eller ti ha chiamato (oförändrad form): båda godkända.",
+      "context": "Fakultativ kongruens med 2:a person singular direkt objekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-AUX-08-EX006",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C003"],
+      "italian": "Ho incontrato Maria e le ho parlato del nostro progetto.",
+      "swedish": "Jag träffade Maria och talade med henne (åt henne) om vårt projekt.",
+      "analysis": "le ho parlato: 'le' är indirekt dativklitik ('a lei'); participet förblir i neutralt maskulinum singular (-o); *le ho parlata är ogrammatiskt.",
+      "context": "Strikt blockerad kongruens vid dativklitik.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-AUX-08-EX007",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C003"],
+      "italian": "Ho visto i miei colleghi e gli ho spiegato la situazione.",
+      "swedish": "Jag såg mina kollegor och förklarade situationen för dem.",
+      "analysis": "gli ho spiegato: 'gli' är dativ; participet spiegato slutar på -o oavsett att colleghi är plural.",
+      "context": "Dativklitik i plural utan kongruens.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-AUX-08-EX008",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C003"],
+      "italian": "Ci ha telefonato ieri sera per darci la notizia.",
+      "swedish": "Hon/han ringde (till) oss igår kväll för att ge oss nyheten.",
+      "analysis": "ci ha telefonato: telefonare styr indirekt objekt (telefonare a qualcuno); därför ingen kongruens (*ci ha telefonati är fel).",
+      "context": "Verb med dativstyrning.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    }
+  ]
+}

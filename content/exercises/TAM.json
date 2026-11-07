@@ -1,0 +1,61 @@
+{
+  "moduleId": "TAM",
+  "exercises": [
+    {
+      "exerciseId": "IT-TAM-09-Q001",
+      "articleId": "IT-TAM-09",
+      "claimIds": ["IT-TAM-09-C001", "IT-TAM-09-C002"],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt verbform utifrån den aspektuella rollen i satsen: pågående bakgrund kontra punktuell händelse.",
+      "prompt": "Mentre noi ______ la cena, improvvisamente è andata via la luce.",
+      "options": [
+        { "text": "preparavamo", "correct": true, "feedback": "Korrekt! Matlagningen utgör en pågående bakgrundshandling i imperfetto ('preparavamo') när ljuset plötsligt slocknar." },
+        { "text": "abbiamo preparato", "correct": false, "feedback": "Fel. 'Abbiamo preparato' är perfektivt och betecknar en avslutad helhet, vilket strider mot bindeordet 'mentre' (medan)." }
+      ],
+      "solution": "preparavamo",
+      "explanation": "Vid tidsbisatser med 'mentre' (medan) används imperfetto för att uttrycka den pågående process under vilken en punktuell händelse inträffar."
+    },
+    {
+      "exerciseId": "IT-TAM-09-Q002",
+      "articleId": "IT-TAM-09",
+      "claimIds": ["IT-TAM-09-C003"],
+      "type": "multiple-choice",
+      "instruction": "Vilken betydelse har verbet 'sapere' i meningen: 'Ieri ho saputo la verità'?",
+      "prompt": "Vad betyder 'ho saputo' i den här kontexten?",
+      "options": [
+        { "text": "Jag fick veta / fick reda på (punkten då kunskapen mottogs).", "correct": true, "feedback": "Korrekt! I passato prossimo får 'sapere' en ingressiv/punktuell betydelse ('fick reda på')." },
+        { "text": "Jag visste sedan länge (pågående tillstånd).", "correct": false, "feedback": "Fel. Den betydelsen uttrycks med imperfetto: 'Sapevo la verità'." }
+      ],
+      "solution": "Jag fick veta / fick reda på.",
+      "explanation": "Perfektiv aspekt på statiska verb fokuserar på övergången till tillståndet: 'ho saputo' = fick veta, 'ho conosciuto' = lärde känna."
+    },
+    {
+      "exerciseId": "IT-TAM-09-Q003",
+      "articleId": "IT-TAM-09",
+      "claimIds": ["IT-TAM-09-C001"],
+      "type": "fill-in-blank",
+      "instruction": "Välj rätt form av 'studiare' för en tidsavgränsad handling: 'Ieri ho studiato / studiavo per tre ore'.",
+      "prompt": "Ieri ______ per tre ore senza interruzioni.",
+      "options": [
+        { "text": "ho studiato", "correct": true, "feedback": "Korrekt! Tidsbestämningen 'per tre ore' sätter en tydlig avgränsning kring handlingen, vilket kräver perfektiv aspekt (passato prossimo)." },
+        { "text": "studiavo", "correct": false, "feedback": "Fel. Adverbial med 'per + tidsrymd' kräver perfektiv form när perioden är avslutad." }
+      ],
+      "solution": "ho studiato",
+      "explanation": "När en handling har en uttrycklig tidsbegränsning ('per tre ore', 'da lunedì a venerdì') används passato prossimo, inte imperfetto."
+    },
+    {
+      "exerciseId": "IT-TAM-09-Q004",
+      "articleId": "IT-TAM-09",
+      "claimIds": ["IT-TAM-09-C003"],
+      "type": "multiple-choice",
+      "instruction": "Vilken nyansskillnad råder mellan 'Dovevo partire' och 'Ho dovuto partire'?",
+      "prompt": "I vilken av meningarna vet vi med säkerhet att personen faktiskt reste iväg?",
+      "options": [
+        { "text": "I 'Ho dovuto partire': passato prossimo uttrycker att nödvändigheten ledde till en fullbordad handling.", "correct": true, "feedback": "Korrekt! 'Ho dovuto' innebär att handlingen de facto genomfördes." },
+        { "text": "I 'Dovevo partire': imperfetto uttrycker att handlingen med säkerhet genomfördes.", "correct": false, "feedback": "Fel. 'Dovevo partire' uttrycker enbart förpliktelsen/planen ('jag skulle resa'), och lämnar öppet om det verkligen blev av." }
+      ],
+      "solution": "I 'Ho dovuto partire'.",
+      "explanation": "Modala verb i passato prossimo ('ho dovuto', 'ho voluto') signalerar att handlingen fullbordades i verkligheten, medan imperfetto ('dovevo', 'volevo') enbart beskriver förutsättningen eller önskan."
+    }
+  ]
+}

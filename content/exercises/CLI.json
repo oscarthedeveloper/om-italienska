@@ -1,0 +1,65 @@
+{
+  "moduleId": "CLI",
+  "exercises": [
+    {
+      "exerciseId": "IT-CLI-02-Q001",
+      "articleId": "IT-CLI-02",
+      "claimIds": ["IT-CLI-02-C001"],
+      "type": "transformation",
+      "instruction": "Ersätt de understrukna objekten med ett kombinerat klitikkluster: 'Presto il libro a te.'",
+      "prompt": "Presto il libro (ack.) a te (dat.). -> ______ presto.",
+      "options": [
+        { "text": "Te lo", "correct": true, "feedback": "Korrekt! Dativ 'ti' blir allomorfiskt 'te' och föregår maskulin ackusativ 'lo'." },
+        { "text": "Ti lo", "correct": false, "feedback": "Fel. 'Ti' måste ändras till 'te' framför 'lo'." },
+        { "text": "Lo ti", "correct": false, "feedback": "Fel. I italienska föregår dativklitiken alltid ackusativklitiken." }
+      ],
+      "solution": "Te lo",
+      "explanation": "Klitikordningen är Dativ + Ackusativ, och 'ti' genomgår allomorfi till 'te': 'Te lo presto'."
+    },
+    {
+      "exerciseId": "IT-CLI-02-Q002",
+      "articleId": "IT-CLI-02",
+      "claimIds": ["IT-CLI-02-C002"],
+      "type": "multiple-choice",
+      "instruction": "Hur kombineras dativ till Maria ('a lei' = le) med ackusativ ('la mela' = la)?",
+      "prompt": "Do la mela a Maria. -> ______ do.",
+      "options": [
+        { "text": "Gliela", "correct": true, "feedback": "Korrekt! Både maskulint och feminint dativ i 3:e person blir 'glie-' och skrivs ihop med ackusativen: 'gliela'." },
+        { "text": "Le la", "correct": false, "feedback": "Fel. 'Le la' existerar inte; 'le' ersätts av 'glie-' i kluster." },
+        { "text": "Glie la", "correct": false, "feedback": "Fel. Tredje persons kluster skrivs alltid ihop som ett enda ord: 'gliela'." }
+      ],
+      "solution": "Gliela",
+      "explanation": "I 3:e persons kluster ersätts både 'gli' och 'le' av 'glie-' som sammanskrivs med 'lo/la/li/le/ne': 'gliela'."
+    },
+    {
+      "exerciseId": "IT-CLI-07-Q001",
+      "articleId": "IT-CLI-07",
+      "claimIds": ["IT-CLI-07-C002"],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt participform i sammansatt tid med partitivt 'ne'.",
+      "prompt": "Quante lettere hai scritto stamattina? -> Ne ho ______ tre.",
+      "options": [
+        { "text": "scritte", "correct": true, "feedback": "Korrekt! 'Lettere' är feminin plural; 'ne' kräver obligatorisk participkongruens: 'scritte'." },
+        { "text": "scritto", "correct": false, "feedback": "Fel. Vid partitivt 'ne' är neutral participform med 'avere' ett allvarligt fel; participet måste kongruera med det refererade substantivet." },
+        { "text": "scritti", "correct": false, "feedback": "Fel genus. 'Lettera' är ett feminint substantiv ('le lettere')." }
+      ],
+      "solution": "scritte",
+      "explanation": "Partitivt 'ne' kräver obligatorisk böjning av dåtidsparticipet efter det substantiv det ersätter: 'ne ho scritte tre'."
+    },
+    {
+      "exerciseId": "IT-CLI-07-Q002",
+      "articleId": "IT-CLI-07",
+      "claimIds": ["IT-CLI-07-C001", "IT-CLI-07-C002"],
+      "type": "error-analysis",
+      "instruction": "Identifiera felet i svarsmeningen nedan.",
+      "prompt": "Fråga: 'Hai comprato dei panini?' Svar: 'Sì, ho comprati due.' Vad är fel?",
+      "options": [
+        { "text": "Partitivklitiken 'ne' saknas: man måste säga 'Sì, ne ho comprati due'.", "correct": true, "feedback": "Korrekt! När en delmängd anges med räkneord måste det underförstådda substantivet ersättas av 'ne'." },
+        { "text": "'comprati' borde vara 'comprato'.", "correct": false, "feedback": "Om 'ne' sätts in är 'comprati' helt korrekt form." },
+        { "text": "'due' måste föregås av bestämd artikel.", "correct": false, "feedback": "Fel. Räkneordet tar ingen artikel här." }
+      ],
+      "solution": "Partitivklitiken 'ne' saknas ('Sì, ne ho comprati due').",
+      "explanation": "Till skillnad från svenskan kan man inte utelämna det partitiva ledet: 'Jag köpte två' kräver italienskt 'Ne ho comprati due'."
+    }
+  ]
+}

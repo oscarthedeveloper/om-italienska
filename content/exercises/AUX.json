@@ -1,0 +1,64 @@
+{
+  "moduleId": "AUX",
+  "exercises": [
+    {
+      "exerciseId": "IT-AUX-08-Q001",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C001"],
+      "type": "fill-in-blank",
+      "instruction": "Böj verbet 'vedere' i dåtid med hänsyn till ackusativklitiken: 'Hai visto Giulia?'",
+      "prompt": "— Hai visto Giulia? — Sì, l'ho ______ ieri sera.",
+      "options": [
+        { "text": "vista", "correct": true, "feedback": "Korrekt! Giulia är femininum singular, så klitiken 'la' (här eliderad till l') kräver obligatorisk kongruens: 'vista'." },
+        { "text": "visto", "correct": false, "feedback": "Fel. Framför 3:e personens direkta objektklitiker är kongruens obligatorisk i italienska; *l'ho visto kan bara syfta på en man." }
+      ],
+      "solution": "vista",
+      "explanation": "När verbet föregås av direkt objektklitik i 3:e person (lo/la/li/le) måste dåtidsparticipet kongruera: 'l'ho vista'."
+    },
+    {
+      "exerciseId": "IT-AUX-08-Q002",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C001"],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt participform för maskulinum plural.",
+      "prompt": "Questi libri? Li ho ______ tutti l'anno scorso.",
+      "options": [
+        { "text": "letti", "correct": true, "feedback": "Korrekt! 'Li' är maskulin plural, vilket kräver ändelsen '-i': 'letti'." },
+        { "text": "letto", "correct": false, "feedback": "Fel. 'Li' tillåter inte neutral form på '-o'." },
+        { "text": "lette", "correct": false, "feedback": "Fel genus. 'Libro' är maskulint." }
+      ],
+      "solution": "letti",
+      "explanation": "Ackusativklitiken 'li' tvingar fram maskulin pluralis på participet: 'li ho letti'."
+    },
+    {
+      "exerciseId": "IT-AUX-08-Q003",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C003"],
+      "type": "error-analysis",
+      "instruction": "Identifiera felet i meningen: 'Ho visto Maria e le ho telefonata.'",
+      "prompt": "Vad är felet i meningen ovan?",
+      "options": [
+        { "text": "'telefonata' är felaktigt böjd i femininum; eftersom 'le' är ett indirekt dativobjekt ('a lei') måste participet sluta på -o: 'le ho telefonato'.", "correct": true, "feedback": "Korrekt! Dativklitiker styr aldrig kongruens på participet." },
+        { "text": "'le' borde bytas ut mot 'la'.", "correct": false, "feedback": "Fel. 'Telefonare' tar dativobjekt ('telefonare a qualcuno'), så 'le' är rätt pronomen." },
+        { "text": "'visto' borde vara 'vista'.", "correct": false, "feedback": "Fel. När objektet Maria står efter verbet sker ingen kongruens: 'Ho visto Maria'." }
+      ],
+      "solution": "'telefonata' är felaktigt böjd; det ska vara 'le ho telefonato'.",
+      "explanation": "Indirekta objekt (dativ) blockerar participkongruens. Det heter alltid 'le ho parlato', 'le ho telefonato', 'le ho risposto'."
+    },
+    {
+      "exerciseId": "IT-AUX-08-Q004",
+      "articleId": "IT-AUX-08",
+      "claimIds": ["IT-AUX-08-C002"],
+      "type": "multiple-choice",
+      "instruction": "Hur bedömer modern italiensk norm meningen: 'I nostri amici ci hanno chiamato ieri'?",
+      "prompt": "Är formen 'chiamato' godkänd med 'ci' (oss)?",
+      "options": [
+        { "text": "Ja, fullt godkänd. Med 1:a och 2:a person (mi, ti, ci, vi) är kongruens fakultativ; både 'ci hanno chiamato' och 'ci hanno chiamati' är korrekta.", "correct": true, "feedback": "Korrekt! Enligt Accademia della Crusca och Serianni är kongruens vid mi/ti/ci/vi valfri i modern standard." },
+        { "text": "Nej, det är ett allvarligt grammatiskt fel; det måste alltid heta 'ci hanno chiamati'.", "correct": false, "feedback": "Fel. Kongruens är inte strikt tvingande vid 1:a och 2:a person i modernt språkbruk." },
+        { "text": "Nej, 'chiamare' tar hjälpvärdet essere.", "correct": false, "feedback": "Fel. Chiamare böjs med avere i aktiv diates." }
+      ],
+      "solution": "Ja, fullt godkänd. Med mi/ti/ci/vi är kongruens fakultativ.",
+      "explanation": "Till skillnad från 3:e person (lo/la/li/le) är kongruensen vid 1:a och 2:a persons direkta objektklitiker valfri i modern italienska."
+    }
+  ]
+}

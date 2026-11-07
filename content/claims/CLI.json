@@ -1,0 +1,81 @@
+{
+  "moduleId": "CLI",
+  "claims": [
+    {
+      "claimId": "IT-CLI-02-C001",
+      "articleId": "IT-CLI-02",
+      "statement": "När två klitiska pronomen kombineras föregår det indirekta objektet (dativ) alltid det direkta objektet (ackusativ) eller partitiva 'ne', och klitikerna mi, ti, ci, vi samt reflexiva si ändrar allomorfiskt sitt -i till -e (me lo, te la, ce ne, ve li, se lo).",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "klitikkluster dativ + ackusativ" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-CLITICI", "locator": "Avsnitt 2 (Combinazione dei clitici)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "VII.52-58", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "6.3", "relation": "supports" }
+      ],
+      "examples": ["IT-CLI-02-EX001", "IT-CLI-02-EX002", "IT-CLI-02-EX003"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-CLI-02-C002",
+      "articleId": "IT-CLI-02",
+      "statement": "Tredje persons dativklitiker gli (mask.) och le (fem., samt artigt Le) ersätts i kluster av den gemensamma formen glie-, som förenas i ett enda ord med ackusativklitiken eller ne (glielo, gliela, glieli, gliele, gliene).",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "tredje persons dativkluster" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-CLITICI", "locator": "Avsnitt 2.1 (glielo, gliene)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "VII.55", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "6.3.2", "relation": "supports" }
+      ],
+      "examples": ["IT-CLI-02-EX004", "IT-CLI-02-EX005"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-CLI-02-C003",
+      "articleId": "IT-CLI-02",
+      "statement": "Klitiksystemet är inte en kartesisk produkt: kombinationer av två första-/andra persons objekt (*mi ti, *ti ci) samt identiska klitiker (*ci ci) är syntaktiskt blockerade; sekvensen av reflexivt si före opersonligt si realiseras obligatoriskt som 'ci si'.",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "blockerade klitikkombinationer och ci si" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-CLITICI", "locator": "Avsnitt 3 (Restrizioni e combinazioni bloccate)", "relation": "supports" },
+        { "sourceId": "SRC-GGIC", "locator": "Vol 1, Kap. Klitiker", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "VII.58", "relation": "supports" }
+      ],
+      "examples": ["IT-CLI-02-EX006", "IT-CLI-02-EX007"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-CLI-07-C001",
+      "articleId": "IT-CLI-07",
+      "statement": "Klitiken 'ne' fungerar som partitiv ersättare för ett nominalt huvudord modifierat av ett kvantitetsuttryck (räkneord, mängdadverb, obestämt pronomen), varvid det kvantifierande ledet kvarstår i satsen medan 'ne' upptar klitisk position.",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "partitivt ne vid kvantitet" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-PARTITIVO", "locator": "Avsnitt 3 (Il clitico ne)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "VII.62-65", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "6.8.1", "relation": "supports" }
+      ],
+      "examples": ["IT-CLI-07-EX001", "IT-CLI-07-EX002", "IT-CLI-07-EX003"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-CLI-07-C002",
+      "articleId": "IT-CLI-07",
+      "statement": "I sammansatta tempus med hjälpverbet avere styr partitivt 'ne' obligatorisk kongruens hos dåtidsparticipet i överensstämmelse med genus och numerus hos det refererade substantivet (t.ex. 'Quante mele hai comprato? Ne ho comprate tre').",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "participkongruens med partitivt ne" },
+      "evidence": [
+        { "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO", "locator": "Sektion om ne partitivo", "relation": "supports" },
+        { "sourceId": "SRC-TRECCANI-ACCORDO", "locator": "Avsnitt 2.2 (Accordo con ne)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.24", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "9.5.3", "relation": "supports" }
+      ],
+      "examples": ["IT-CLI-07-EX004", "IT-CLI-07-EX005", "IT-CLI-07-EX006"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}
