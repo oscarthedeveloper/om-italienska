@@ -1,0 +1,154 @@
+---
+id: "IT-VAL-10"
+title: "Kausativ med fare"
+slug: "kausativ-med-fare"
+module: "VAL"
+wave: 2
+prerequisites: ["IT-VAL-01", "IT-INF-01"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-VAL-10-C001", "IT-VAL-10-C002", "IT-VAL-10-C003"]
+sources: ["SRC-TRECCANI-CAUSATIVE", "SRC-SERIANNI-1989", "SRC-MAIDEN-2007", "SRC-GGIC"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-07"
+---
+
+# Kausativ med fare (La costruzione causativa fare + infinito)
+
+## 1. Situation: Att få någon att göra något eller låta göra något
+
+På svenska använder vi verben **låta** eller **få** när vi föranleder en handling:  
+- *"Jag fick barnet att skratta."*  
+- *"Jag lät mekanikern reparera bilen."*  
+- *"Jag lät reparera bilen (av någon)."*
+
+I italienskan bildas denna struktur med verbet **fare + infinitiv** (*costruzione causativa*). Men hur fungerar grammatiken bakom kulisserna? Varför heter det plötsligt *Lo faccio ridere* med ackusativ (*lo*), men *Gli faccio riparare la macchina* med dativ (*gli*)? Och vem gör egentligen vad när flera personer nämns i samma mening?
+
+Frågan artikeln besvarar är: *Hur styrs argumentstrukturen och kasusvalet (ackusativ kontra dativ) för agenten i italienska kausativkonstruktioner, varför är klitikklättring obligatorisk, och hur löser prepositionen 'da' strukturell tvetydighet?*
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel:**  
+> I konstruktionen **fare + infinitiv** bildar de två verben ett syntaktiskt komplex där kasus hos **den som utför infinitivhandlingen (agenten)** avgörs strikt av infinitivens egen transitivitet:  
+> 1. **Intransitiv infinitiv (saknar direkt objekt):** Agenten tar den lediga ackusativplatsen och realiseras som **direkt objekt** (*ackusativ: lo, la, li, le*):  
+>    *Faccio entrare Maria* $\rightarrow$ **La faccio entrare** (Jag låter henne stiga in).  
+> 2. **Transitiv infinitiv (har redan ett eget direkt objekt):** Eftersom ackusativplatsen är upptagen av infinitivens objekt, tvingas agenten till nästa lediga syntaktiska position: **indirekt objekt** (*dativ med 'a': gli, le*):  
+>    *Faccio riparare la macchina a Marco* $\rightarrow$ **Gli faccio riparare la macchina** (Jag låter honom reparera bilen).  
+> 3. **Obligatorisk klitikklättring:** Alla klitiska pronomen måste **klättra framför det böjda hjälpverbet *fare***:  
+>    *Gliela faccio riparare* (inte \**Faccio riparargliela*).
+
+---
+
+## 3. Analyserat grundexempel
+
+<div className="example-box" lang="it">
+  <p className="it-text"><strong>Il professore ha fatto entrare gli studenti e ha fatto leggere loro un testo antico.</strong></p>
+  <p className="sv-text"><em>Professorn lät studenterna stiga in (intransitivt, ackusativ) och lät dem läsa en gammal text (transitivt, dativ).</em></p>
+</div>
+
+### Valensanalys av de två kausativa satserna:
+1. **ha fatto entrare gli studenti:**
+   - Infinitiv: *entrare* (intransitivt rörelseverb, har inget eget objekt).
+   - Agent: *gli studenti*.
+   - Kasus: **Ackusativ**. Ersatt med pronomen blir det: *Li ha fatti entrare*.
+2. **ha fatto leggere loro un testo antico:**
+   - Infinitiv: *leggere* (transitivt verb).
+   - Infinitivens objekt: *un testo antico* (upptar ackusativplatsen!).
+   - Agent: *gli studenti* $\rightarrow$ tvingas till **Dativ** (*a loro / loro*).
+   - Med klitiker före *fare*: *Gliel'ha fatto leggere*.
+
+---
+
+## 4. Kasus- och argumentfördelningsmatris
+
+| Infinitivens typ | Exempelkonstruktion | Agentens kasus | Pronominal form |
+| :--- | :--- | :--- | :--- |
+| **Intransitiv** | *Faccio piangere il bambino.* | **Ackusativ** (Direkt) | **Lo faccio piangere.** |
+| **Intransitiv** | *Faccio uscire le ragazze.* | **Ackusativ** (Direkt) | **Le faccio uscire.** |
+| **Transitiv med objekt** | *Faccio scrivere una lettera a Paolo.* | **Dativ** (Indirekt) | **Gli faccio scrivere una lettera.** |
+| **Transitiv med objekt** | *Faccio pulire la stanza a Maria.* | **Dativ** (Indirekt) | **Le faccio pulire la stanza.** |
+| **Transitiv med båda objekten klitiska** | *Faccio pulire la stanza a Maria.* | **Dativ + Ackusativ** | **Gliela faccio pulire.** |
+
+---
+
+## 5. Agentens markör: Skillnaden mellan *a* och *da*
+
+När agenten är utskriven med substantiv kan den introduceras med antingen **a** eller **da**:
+
+1. **Prepositionen *a* (Standard agent):**  
+   Markerar att agenten är en aktiv förmedlare som instrueras att utföra handlingen:  
+   *Ho fatto riparare la bicicletta **a mio fratello**.* (Jag bad/lät min bror laga cykeln).
+2. **Prepositionen *da* (Passivliknande agent / Entydighet):**  
+   Används särskilt när infinitiven i sig är ett verb som redan styr ett dativled med *a* (*dare qualcosa a qualcuno*, *consegnare a qualcuno*). Utan *da* skulle två led med *a* kollidera och skapa total förvirring:  
+   - Tvetydigt: *\*Ho fatto consegnare il pacco a Maria a Paolo.* (Vem levererade till vem?).  
+   - Entydigt: **Ho fatto consegnare il pacco a Maria da Paolo.** (Paolo var agenten som levererade till Maria).
+3. **Utesluten agent (Ospecificerad kausativ):**  
+   Ofta nämns inte agenten alls om den är irrelevant för sammanhanget:  
+   *Ho fatto tagliare i capelli.* (Jag lät klippa håret / klippte mig – underförstått av en frisör).  
+   *Faccio costruire una casa.* (Jag låter bygga ett hus).
+
+---
+
+## 6. Klitikklättring och participkongruens
+
+### Klitikernas placering:
+I motsats till vad som gäller vid vanliga modala verb (där klitiken antingen kan stå före hjälpverbet eller fästas efter infinitiven: *lo posso fare* eller *posso farlo*), är klitikklättring i kausativa satser med *fare* **obligatorisk i modern standardnorm**:
+- **Lo faccio riparare** (Korrekt).
+- *\*Faccio ripararlo* (Avvisas i modern standarditalienska).
+
+### Participkongruens i dåtid (*passato prossimo*):
+När hjälpverbet *fare* står i sammansatt dåtid och föregås av en 3:e persons ackusativklitik:
+- Om klitiken representerar **agenten till en intransitiv infinitiv**, kongruerar *fatto/a/i/e*:  
+  *Maria? L'ho fatt**a** entrare.*  
+  *I ragazzi? Li ho fatt**i** sedere.*
+- Om klitiken representerar **infinitivens direkta objekt**, kan kongruens ske med objektet:  
+  *La lettera? Gliel'ho fatt**a** leggere.* (eller oförändrat *fatto* i modern neostandard).
+
+---
+
+## 7. Kausativ med *lasciare*
+
+Verbet **lasciare** (låta / tillåta) följer i princip exakt samma kausativa mekanism som *fare*:
+- Intransitiv: *Lascio dormire il cane* $\rightarrow$ **Lo lascio dormire**.
+- Transitiv: *Lascio mangiare la torta ai bambini* $\rightarrow$ **Lascio loro mangiare la torta** / **Gliela lascio mangiare**.
+
+Vid *lasciare* är dock enklis (att sätta klitiken på infinitiven) något mer frekvent i informellt bruk (*lascialo fare* vs *lascia fare a lui*).
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+| Svensk mening | Italiensk kausativ | Vanligt misstag |
+| :--- | :--- | :--- |
+| "Jag låter honom tala." (*tala* är intransitivt). | *Lo faccio parlare.* | Att använda dativ: \**Gli faccio parlare* (fel!). |
+| "Jag låter honom äta äpplet." (*äta* är transitivt). | *Gli faccio mangiare la mela.* | Att använda ackusativ: \**Lo faccio mangiare la mela* (fel!). |
+| "Jag lät reparera den." | *L'ho fatta riparare.* | Att placera pronomet sist: \**Ho fatto ripararla*. |
+
+---
+
+## 9. Diagnostisk träning och checklista
+
+När du bygger en kausativsats med *fare*:
+1. Titta på **infinitiven**: Har den ett eget objekt i ackusativ?
+   - **NEJ (intransitivt verb):** Personen du påverkar är **ackusativ** (*lo, la, li, le*).
+   - **JA (transitivt verb med sakobjekt):** Personen du påverkar blir **dativ** (*a Marco, gli, le*).
+2. Sätt alltid dina klitiska pronomen **framför verbet fare** (*glielo faccio vedere*).
+
+---
+
+## 10. Sammanfattning och källor
+
+- **Intransitiv infinitiv:** Agenten blir direkt ackusativobjekt (*la faccio ridere*).
+- **Transitiv infinitiv:** Agenten blir indirekt dativobjekt med *a* (*le faccio leggere la lettera*).
+- **Prepositionen *da*:** Används för agenten vid risk för tvetydighet gentemot infinitivens egna komplement.
+- **Klitikklättring:** Strikt obligatorisk före *fare* (*glielo faccio fare*).
+
+### Källhänvisningar:
+- **Treccani Enciclopedia dell'Italiano:** Anna Cardinaletti, *Costruzioni causative* (2010).
+- **Luca Serianni:** *Grammatica italiana* (1989), kapitel XI (§82–88).
+- **Lorenzo Renzi, Giampaolo Salvi & Anna Cardinaletti:** *Grande grammatica italiana di consultazione*, vol. II.
+- **Martin Maiden & Cecilia Robustelli:** *A Reference Grammar of Modern Italian* (2007), kapitel 12 (§12.3).

@@ -1,0 +1,83 @@
+{
+  "moduleId": "SI",
+  "examples": [
+    {
+      "exampleId": "IT-SI-06-EX001",
+      "articleId": "IT-SI-06",
+      "claimIds": ["IT-SI-06-C001"],
+      "italian": "In questo negozio si vende frutta fresca.",
+      "swedish": "I den här butiken säljs färsk frukt / säljer man färsk frukt.",
+      "analysis": "si vende frutta: frutta är singularis; verbet står i 3:e person singular.",
+      "context": "Si passivante med singularsubjekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-SI",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-SI-06-EX002",
+      "articleId": "IT-SI-06",
+      "claimIds": ["IT-SI-06-C001"],
+      "italian": "In Italia si mangiano molti spaghetti a pranzo.",
+      "swedish": "I Italien äts mycket spaghetti till lunch / äter man mycket spaghetti.",
+      "analysis": "si mangiano spaghetti: spaghetti är grammatiskt pluralt; verbet mangiano står obligatoriskt i 3:e person plural (*si mangia spaghetti är subnormativt).",
+      "context": "Si passivante med pluralkongruens.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-CRUSCA-SI",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-SI-06-EX003",
+      "articleId": "IT-SI-06",
+      "claimIds": ["IT-SI-06-C002"],
+      "italian": "Durante la conferenza si sono discusse questioni importanti.",
+      "swedish": "Under konferensen diskuterades viktiga frågor.",
+      "analysis": "si sono discusse: passato prossimo med essere; participet discusse kongruerar obligatoriskt i femininum plural (-e) med questioni.",
+      "context": "Si passivante i sammansatt tid.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-SI-06-EX004",
+      "articleId": "IT-SI-06",
+      "claimIds": ["IT-SI-06-C002"],
+      "italian": "Ieri si è lavorato fino a tardi per completare il progetto.",
+      "swedish": "Igår arbetade man (arbetades det) sent för att slutföra projektet.",
+      "analysis": "si è lavorato: si impersonale med intransitivt verb; participet lavorato förblir i neutralt maskulinum singular (-o).",
+      "context": "Si impersonale i sammansatt tid (kontrast).",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-SI",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-SI-06-EX005",
+      "articleId": "IT-SI-06",
+      "claimIds": ["IT-SI-06-C003"],
+      "italian": "Le mele? Vengono vendute al mercato ogni giovedì.",
+      "swedish": "Äpplena? De säljs på marknaden varje torsdag.",
+      "analysis": "Vengono vendute: vanlig perifer passiv med venire; si passivante kan inte kombineras med klitiska ackusativpronomen (*se le vendono är ogrammatiskt).",
+      "context": "Konkurrerande passiv vid pronominalisering.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-SI-06-EX006",
+      "articleId": "IT-SI-06",
+      "claimIds": ["IT-SI-06-C003"],
+      "italian": "Non si possono fare queste cose in pubblico.",
+      "swedish": "Man kan inte göra sådana saker offentligt / Sådana saker får inte göras offentligt.",
+      "analysis": "si possono fare queste cose: modalt hjälpverb potere i plural i kongruens med pluralobjektet queste cose.",
+      "context": "Si passivante med modalt hjälpverb.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    }
+  ]
+}

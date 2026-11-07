@@ -1,0 +1,61 @@
+{
+  "moduleId": "MOD",
+  "exercises": [
+    {
+      "exerciseId": "IT-MOD-07-Q001",
+      "articleId": "IT-MOD-07",
+      "claimIds": ["IT-MOD-07-C001"],
+      "type": "multiple-choice",
+      "instruction": "Vilket modus är obligatoriskt i standarditalienska efter ett emotionellt uttryck som 'Sono contento che...'?",
+      "prompt": "Sono contento che tu ______ superato l'esame con successo.",
+      "options": [
+        { "text": "abbia", "correct": true, "feedback": "Korrekt! Känslouttryck ('sono contento che') kräver congiuntivo ('abbia superato') i standardspråket, även om händelsen är ett fullbordat faktum." },
+        { "text": "hai", "correct": false, "feedback": "Fel. Indikativ 'hai' efter känslouttryck bryter mot standardnormen." }
+      ],
+      "solution": "abbia",
+      "explanation": "Detta visar varför 'konjunktiv = osäkerhet' är felaktigt: att tentan är godkänd är ett faktum, men den känslomässiga värderingen styr congiuntivo."
+    },
+    {
+      "exerciseId": "IT-MOD-07-Q002",
+      "articleId": "IT-MOD-07",
+      "claimIds": ["IT-MOD-07-C002"],
+      "type": "multiple-choice",
+      "instruction": "Vilken nyansskillnad uppstår med verbet 'ammettere' mellan indikativ och congiuntivo?",
+      "prompt": "Vad innebär det om talaren säger: 'Ammettiamo che sia vero' jämfört med 'Ammetto che è vero'?",
+      "options": [
+        { "text": "'Ammettiamo che sia vero' är ett hypotetiskt antagande för resonemangets skull ('låt oss anta'), medan 'Ammetto che è vero' är ett faktiskt erkännande ('jag tillstår').", "correct": true, "feedback": "Korrekt! Congiuntivo skapar en hypotetisk premiss medan indikativ bekräftar ett faktum." },
+        { "text": "Båda betyder exakt samma sak; valet är rent stilistiskt.", "correct": false, "feedback": "Fel. Modusvalet ändrar verbets semantiska betydelse." }
+      ],
+      "solution": "Hypotetiskt antagande kontra faktiskt erkännande.",
+      "explanation": "Verbet 'ammettere' uppvisar semantisk växling: med congiuntivo betyder det 'anta hypotetiskt', med indikativ 'tillstå ett faktum'."
+    },
+    {
+      "exerciseId": "IT-MOD-07-Q003",
+      "articleId": "IT-MOD-07",
+      "claimIds": ["IT-MOD-07-C003"],
+      "type": "fill-in-blank",
+      "instruction": "Välj mellan 'ha' (indikativ) och 'abbia' (congiuntivo) för en icke-specifik sökt person.",
+      "prompt": "Cerchiamo un collaboratore che ______ esperienza nel settore commerciale (chiunque soddisfi il requisito).",
+      "options": [
+        { "text": "abbia", "correct": true, "feedback": "Korrekt! När referenten i en relativsats är ospecifik eller hypotetisk ('vem som helst som...') krävs congiuntivo." },
+        { "text": "ha", "correct": false, "feedback": "Fel. Indikativ 'ha' skulle signalera att man söker en specifik, redan identifierad person." }
+      ],
+      "solution": "abbia",
+      "explanation": "I relativa satser uttrycker congiuntivo icke-specificitet och hypotetisk karaktär: 'che abbia esperienza'."
+    },
+    {
+      "exerciseId": "IT-MOD-07-Q004",
+      "articleId": "IT-MOD-07",
+      "claimIds": ["IT-MOD-07-C001"],
+      "type": "error-analysis",
+      "instruction": "Analysera felet i följande påstående om italiensk grammatik.",
+      "prompt": "En lärobok skriver: 'Congiuntivo används alltid när man är osäker, och indikativ används alltid när man är säker.' Hur motbevisas detta?",
+      "options": [
+        { "text": "Genom att 'forse' (kanske) tar indikativ trots total osäkerhet, medan 'sono felice che' (jag är glad att) tar congiuntivo trots 100% säkerhet.", "correct": true, "feedback": "Korrekt! Detta är de klassiska lingvistiska motbevisen mot den naiva osäkerhetsregeln." },
+        { "text": "Genom att congiuntivo aldrig används i dåtid.", "correct": false, "feedback": "Fel. Congiuntivo har både passato och trapassato." }
+      ],
+      "solution": "'Forse' tar indikativ trots osäkerhet, medan faktiva känslosatser tar congiuntivo trots säkerhet.",
+      "explanation": "Italienskans congiuntivo styrs av matrisverbets semantiska klass (faktiv, volitiv, epistemisk) och satsstruktur, inte av talarens psykologiska säkerhetsgrad."
+    }
+  ]
+}

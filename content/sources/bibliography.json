@@ -7,13 +7,32 @@
       "type": "book-multi-volume",
       "title": "Grande grammatica italiana di consultazione",
       "shortTitle": "GGIC",
-      "authors": ["Lorenzo Renzi", "Giampaolo Salvi", "Anna Cardinaletti"],
+      "authors": [
+        "Lorenzo Renzi",
+        "Giampaolo Salvi",
+        "Anna Cardinaletti"
+      ],
       "publisher": "il Mulino",
       "place": "Bologna",
       "volumes": [
-        { "volume": 1, "subtitle": "La frase. I contraenti della frase. I sintagmi", "year": 1988, "isbn": "978-8815019042" },
-        { "volume": 2, "subtitle": "I sintagmi verbale, aggettivale, avverbiale. La subordinazione", "year": 1991, "isbn": "978-8815032553" },
-        { "volume": 3, "subtitle": "Tipi di frase, deissi, formazione delle parole", "year": 1995, "isbn": "978-8815048400" }
+        {
+          "volume": 1,
+          "subtitle": "La frase. I contraenti della frase. I sintagmi",
+          "year": 1988,
+          "isbn": "978-8815019042"
+        },
+        {
+          "volume": 2,
+          "subtitle": "I sintagmi verbale, aggettivale, avverbiale. La subordinazione",
+          "year": 1991,
+          "isbn": "978-8815032553"
+        },
+        {
+          "volume": 3,
+          "subtitle": "Tipi di frase, deissi, formazione delle parole",
+          "year": 1995,
+          "isbn": "978-8815048400"
+        }
       ],
       "accessStatus": "consultation-available",
       "notes": "Kanonisk vetenskaplig referensgrammatik för italienska i tre volymer."
@@ -23,7 +42,10 @@
       "type": "book",
       "title": "Grammatica italiana. Italiano comune e lingua letteraria",
       "shortTitle": "Serianni (1989)",
-      "authors": ["Luca Serianni", "Alberto Castelvecchi"],
+      "authors": [
+        "Luca Serianni",
+        "Alberto Castelvecchi"
+      ],
       "publisher": "UTET / Garzanti",
       "place": "Torino / Milano",
       "year": 1989,
@@ -36,7 +58,10 @@
       "type": "book",
       "title": "A Reference Grammar of Modern Italian",
       "shortTitle": "Maiden & Robustelli (2007)",
-      "authors": ["Martin Maiden", "Cecilia Robustelli"],
+      "authors": [
+        "Martin Maiden",
+        "Cecilia Robustelli"
+      ],
       "edition": "2nd ed.",
       "publisher": "Routledge",
       "place": "London / New York",
@@ -50,7 +75,10 @@
       "type": "book",
       "title": "Nuova grammatica italiana",
       "shortTitle": "Salvi & Vanelli (2004)",
-      "authors": ["Giampaolo Salvi", "Laura Vanelli"],
+      "authors": [
+        "Giampaolo Salvi",
+        "Laura Vanelli"
+      ],
       "publisher": "il Mulino",
       "place": "Bologna",
       "year": 2004,
@@ -63,7 +91,9 @@
       "type": "book",
       "title": "Tempo e aspetto nel verbo italiano. Il sistema dell'indicativo",
       "shortTitle": "Bertinetto (1986)",
-      "authors": ["Pier Marco Bertinetto"],
+      "authors": [
+        "Pier Marco Bertinetto"
+      ],
       "publisher": "il Mulino",
       "place": "Bologna",
       "year": 1986,
@@ -82,7 +112,10 @@
       "publisher": "Istituto della Enciclopedia Italiana Treccani",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-FON-03", "IT-FON-04"]
+      "relevantTo": [
+        "IT-FON-03",
+        "IT-FON-04"
+      ]
     },
     {
       "sourceId": "SRC-TRECCANI-GEMINAZIONE",
@@ -95,7 +128,9 @@
       "publisher": "Istituto della Enciclopedia Italiana Treccani",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-FON-04"]
+      "relevantTo": [
+        "IT-FON-04"
+      ]
     },
     {
       "sourceId": "SRC-TRECCANI-TRONCAMENTO",
@@ -108,7 +143,9 @@
       "publisher": "Istituto della Enciclopedia Italiana Treccani",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-ORT-06"]
+      "relevantTo": [
+        "IT-ORT-06"
+      ]
     },
     {
       "sourceId": "SRC-TRECCANI-ELISIONE",
@@ -121,7 +158,10 @@
       "publisher": "Istituto della Enciclopedia Italiana Treccani",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-ORT-05", "IT-ORT-06"]
+      "relevantTo": [
+        "IT-ORT-05",
+        "IT-ORT-06"
+      ]
     },
     {
       "sourceId": "SRC-TRECCANI-PLURALE",
@@ -134,7 +174,9 @@
       "publisher": "Istituto della Enciclopedia Italiana Treccani",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-NOM-07"]
+      "relevantTo": [
+        "IT-NOM-07"
+      ]
     },
     {
       "sourceId": "SRC-TRECCANI-POSSESSIVI",
@@ -147,7 +189,10 @@
       "publisher": "Istituto della Enciclopedia Italiana Treccani",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-ART-08", "IT-DET-05"]
+      "relevantTo": [
+        "IT-ART-08",
+        "IT-DET-05"
+      ]
     },
     {
       "sourceId": "SRC-TRECCANI-CLITICI",
@@ -160,7 +205,12 @@
       "publisher": "Istituto della Enciclopedia Italiana Treccani",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-CLI-01", "IT-CLI-02", "IT-CLI-07", "IT-AUX-08"]
+      "relevantTo": [
+        "IT-CLI-01",
+        "IT-CLI-02",
+        "IT-CLI-07",
+        "IT-AUX-08"
+      ]
     },
     {
       "sourceId": "SRC-TRECCANI-PARTITIVO",
@@ -173,7 +223,10 @@
       "publisher": "Istituto della Enciclopedia Italiana Treccani",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-CLI-07", "IT-ART-07"]
+      "relevantTo": [
+        "IT-CLI-07",
+        "IT-ART-07"
+      ]
     },
     {
       "sourceId": "SRC-TRECCANI-ACCORDO",
@@ -186,7 +239,10 @@
       "publisher": "Istituto della Enciclopedia Italiana Treccani",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-AUX-08", "IT-AGR-01"]
+      "relevantTo": [
+        "IT-AUX-08",
+        "IT-AGR-01"
+      ]
     },
     {
       "sourceId": "SRC-TRECCANI-ASPETTO",
@@ -199,43 +255,140 @@
       "publisher": "Istituto della Enciclopedia Italiana Treccani",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-TAM-09", "IT-TAM-01"]
+      "relevantTo": [
+        "IT-TAM-09",
+        "IT-TAM-01"
+      ]
     },
     {
       "sourceId": "SRC-CRUSCA-TRONCAMENTO-QUAL-E",
       "type": "web-advisory",
       "title": "Sull'esatta grafia di qual è",
       "organization": "Accademia della Crusca",
-      "authors": ["Raffaella Setti"],
+      "authors": [
+        "Raffaella Setti"
+      ],
       "year": 2002,
       "url": "https://accademiadellacrusca.it/it/consulenza/sull-esatta-grafia-di-qual-e/25",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-ORT-06"]
+      "relevantTo": [
+        "IT-ORT-06"
+      ]
     },
     {
       "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
       "type": "web-advisory",
       "title": "L'uso dell'articolo con i nomi di parentela accompagnati da un possessivo",
       "organization": "Accademia della Crusca",
-      "authors": ["Matilde Paoli"],
+      "authors": [
+        "Matilde Paoli"
+      ],
       "year": 2004,
       "url": "https://accademiadellacrusca.it/it/consulenza/l-uso-dell-articolo-con-i-nomi-di-parentela-accompagnati-da-un-possessivo/95",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-ART-08"]
+      "relevantTo": [
+        "IT-ART-08"
+      ]
     },
     {
       "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
       "type": "web-advisory",
       "title": "Accordo del participio passato con il pronome oggetto",
       "organization": "Accademia della Crusca",
-      "authors": ["Raffaella Setti"],
+      "authors": [
+        "Raffaella Setti"
+      ],
       "year": 2004,
       "url": "https://accademiadellacrusca.it/it/consulenza/accordo-del-participio-passato/123",
       "accessStatus": "online-verified",
       "accessDate": "2026-11-07",
-      "relevantTo": ["IT-AUX-08", "IT-CLI-07"]
+      "relevantTo": [
+        "IT-AUX-08",
+        "IT-CLI-07"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-CONGIUNTIVO",
+      "type": "encyclopedia-entry",
+      "title": "Congiuntivo",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Luca Serianni",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/congiuntivo_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-MOD-01",
+        "IT-MOD-07"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-SI",
+      "type": "encyclopedia-entry",
+      "title": "Si impersonale e passivante",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Giampaolo Salvi",
+      "year": 2011,
+      "url": "https://www.treccani.it/enciclopedia/si-impersonale-e-passivante_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-SI-01",
+        "IT-SI-06"
+      ]
+    },
+    {
+      "sourceId": "SRC-CRUSCA-SI",
+      "type": "web-advisory",
+      "title": "Usi e funzioni del pronome clitico si",
+      "organization": "Accademia della Crusca",
+      "authors": [
+        "Raffaella Setti"
+      ],
+      "year": 2002,
+      "url": "https://accademiadellacrusca.it/it/consulenza/usi-e-funzioni-del-pronome-clitico-emsiem/173",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-SI-01",
+        "IT-SI-06"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-CAUSATIVE",
+      "type": "encyclopedia-entry",
+      "title": "Costruzioni causative",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Anna Cardinaletti",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/costruzioni-causative_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-VAL-10",
+        "IT-INF-05"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-DISLOCAZIONI",
+      "type": "encyclopedia-entry",
+      "title": "Dislocazioni",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Massimo Palermo",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/dislocazioni_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-07",
+      "relevantTo": [
+        "IT-SYN-07",
+        "IT-DIS-02"
+      ]
     }
   ]
 }

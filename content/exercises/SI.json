@@ -1,0 +1,63 @@
+{
+  "moduleId": "SI",
+  "exercises": [
+    {
+      "exerciseId": "IT-SI-06-Q001",
+      "articleId": "IT-SI-06",
+      "claimIds": ["IT-SI-06-C001"],
+      "type": "fill-in-blank",
+      "instruction": "Böj verbet 'vendere' i rätt form i en konstruktion med si passivante.",
+      "prompt": "In quella libreria si ______ (vendere) molti libri rari.",
+      "options": [
+        { "text": "vendono", "correct": true, "feedback": "Korrekt! 'Molti libri rari' är pluralt grammatiskt subjekt, så verbet måste stå i 3:e person plural: 'si vendono'." },
+        { "text": "vende", "correct": false, "feedback": "Fel. 'Si vende' är singularis och kan inte kongruera med pluralen 'molti libri'." }
+      ],
+      "solution": "vendono",
+      "explanation": "Vid si passivante fungerar det nominella ledet som grammatiskt subjekt. När det står i plural måste verbet stå i plural: 'si vendono libri'."
+    },
+    {
+      "exerciseId": "IT-SI-06-Q002",
+      "articleId": "IT-SI-06",
+      "claimIds": ["IT-SI-06-C002"],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt form av dåtidsparticipet i sammansatt tid.",
+      "prompt": "Ieri alla riunione si sono ______ (prendere) decisioni difficili.",
+      "options": [
+        { "text": "prese", "correct": true, "feedback": "Korrekt! 'Decisioni' är feminin plural; i si passivante kongruerar participet: 'si sono prese'." },
+        { "text": "preso", "correct": false, "feedback": "Fel. 'Preso' är oförändrad maskulin form; si passivante kräver feminin pluralkongruens med 'decisioni'." },
+        { "text": "presi", "correct": false, "feedback": "Fel genus. 'Decisione' är feminint ('le decisioni')." }
+      ],
+      "solution": "prese",
+      "explanation": "I sammansatta tider kräver si passivante att dåtidsparticipet kongruerar med subjektet: 'si sono prese decisioni'."
+    },
+    {
+      "exerciseId": "IT-SI-06-Q003",
+      "articleId": "IT-SI-06",
+      "claimIds": ["IT-SI-06-C001", "IT-SI-06-C002"],
+      "type": "error-analysis",
+      "instruction": "Identifiera felet i meningen nedan.",
+      "prompt": "Meningen lyder: 'In quel ristorante si mangia delle ottime pizze.' Vad är det grammatiska felet?",
+      "options": [
+        { "text": "Verbet står i singular ('si mangia') trots att subjektet 'delle ottime pizze' är plural; det måste heta 'si mangiano delle ottime pizze'.", "correct": true, "feedback": "Korrekt! Kongruensen är obligatorisk i standardnormen." },
+        { "text": "'pizze' måste föregås av bestämd artikel.", "correct": false, "feedback": "Fel. Partitiv artikel ('delle') är fullt möjlig här." },
+        { "text": "Verbet mangia kräver hjälpvärdet essere.", "correct": false, "feedback": "Fel. I presens används verbet direkt med si." }
+      ],
+      "solution": "Verbet måste stå i plural ('si mangiano') i överensstämmelse med 'pizze'.",
+      "explanation": "Eftersom 'pizze' är plural måste si passivante ha verb i 3:e person plural: 'si mangiano pizze'."
+    },
+    {
+      "exerciseId": "IT-SI-06-Q004",
+      "articleId": "IT-SI-06",
+      "claimIds": ["IT-SI-06-C003"],
+      "type": "multiple-choice",
+      "instruction": "Hur uttrycks meningen 'Äpplena? De säljs på torget' korrekt om man vill ersätta 'äpplena' med ett klitiskt pronomen?",
+      "prompt": "Kan man säga '*Le mele? Se le vendono al mercato' med si passivante?",
+      "options": [
+        { "text": "Nej, si passivante kan inte kombinera med klitiska ackusativpronomen (*se le vendono är ogrammatiskt); man måste använda vanlig passiv ('Vengono vendute') eller personlig aktiv form.", "correct": true, "feedback": "Korrekt! Denna restriktion är grundläggande i italiensk syntax." },
+        { "text": "Ja, 'se le vendono' är fullständigt normal och korrekt standarditalienska.", "correct": false, "feedback": "Fel. Sekvensen si + ackusativklitik är syntaktiskt blockerad i passiv betydelse." }
+      ],
+      "solution": "Nej, si passivante kan inte kombinera med klitiska ackusativpronomen; använd 'Vengono vendute'.",
+      "explanation": "Klitikkluster som *se lo, *se la kan bara ha reflexiv eller opersonlig tolkning, inte passiverande. Vid pronominalisering krävs passiv med venire/essere."
+    }
+  ]
+}

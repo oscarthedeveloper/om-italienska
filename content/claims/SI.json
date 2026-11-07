@@ -1,0 +1,51 @@
+{
+  "moduleId": "SI",
+  "claims": [
+    {
+      "claimId": "IT-SI-06-C001",
+      "articleId": "IT-SI-06",
+      "statement": "'Si passivante' bildas uteslutande med transitiva verb med ett uttryckligt nominellt argument i 3:e person; det nominella ledet fungerar syntaktiskt som grammatiskt subjekt, vilket tvingar verbet till strikt numeruskongruens i 3:e person singular eller plural (t.ex. 'si vende una casa' vs 'si vendono due case').",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "si passivante med numeruskongruens" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-SI", "locator": "Avsnitt 1 (Il si passivante)", "relation": "supports" },
+        { "sourceId": "SRC-CRUSCA-SI", "locator": "Raffaella Setti (2002)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.49-55", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "8.3", "relation": "supports" }
+      ],
+      "examples": ["IT-SI-06-EX001", "IT-SI-06-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-SI-06-C002",
+      "articleId": "IT-SI-06",
+      "statement": "I sammansatta tider med hjälpverbet essere kongruerar dåtidsparticipet i si passivante obligatoriskt i genus och numerus med det nominella subjektet (t.ex. 'ieri si sono vendute tre case'), till skillnad från opersonligt si (si impersonale) där participet förblir i maskulinum singularis ('ieri si è lavorato molto').",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "sammansatta tider med si passivante vs si impersonale" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-SI", "locator": "Avsnitt 2 (Tempi composti e accordo del participio)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.52", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "8.3.2", "relation": "supports" }
+      ],
+      "examples": ["IT-SI-06-EX003", "IT-SI-06-EX004"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-SI-06-C003",
+      "articleId": "IT-SI-06",
+      "statement": "'Si passivante' blockeras och kan inte kombineras med 3:e personens direkta objektklitiker (*se le vendono är ogrammatiskt); i sådana kontexter krävs en vanlig perifer passiv (vengono vendute) eller en aktiv personlig konstruktion.",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "restriktioner med klitiska pronomen" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-SI", "locator": "Avsnitt 3 (Restrizioni pronominali)", "relation": "supports" },
+        { "sourceId": "SRC-GGIC", "locator": "Vol 2, Kap. Si passivante", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.54", "relation": "supports" }
+      ],
+      "examples": ["IT-SI-06-EX005", "IT-SI-06-EX006"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}

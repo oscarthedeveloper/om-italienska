@@ -1,0 +1,50 @@
+{
+  "moduleId": "MOD",
+  "claims": [
+    {
+      "claimId": "IT-MOD-07-C001",
+      "articleId": "IT-MOD-07",
+      "statement": "Växlingen mellan indikativ och congiuntivo styrs i modern italienska av epistemisk assertion, styrande matrisverb och register, snarare än en förenklad regel om 'faktisk säkerhet kontra osäkerhet' (faktiva emotionella satser tar congiuntivo trots säkerhet, medan 'forse' tar indikativ).",
+      "scope": { "period": "modern", "register": ["standard", "registervariation"], "region": ["standardnorm"], "construction": "indikativ-congiuntivo-växling" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-CONGIUNTIVO", "locator": "Avsnitt 1 (Natura e funzione del congiuntivo)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XIV.40-48", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "11.1-11.2", "relation": "supports" }
+      ],
+      "examples": ["IT-MOD-07-EX001", "IT-MOD-07-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-MOD-07-C002",
+      "articleId": "IT-MOD-07",
+      "statement": "Flera matrisverb uppvisar minimala par med semantisk betydelseväxling: ammettere (tillstå faktum [ind.] vs anta hypotetiskt [congiuntivo]), capire (inse faktum [ind.] vs ha förståelse för [congiuntivo]), pensare (mental fokusering [ind.] vs åsikt/antagande [congiuntivo]).",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "semantisk växling i bisats" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-CONGIUNTIVO", "locator": "Avsnitt 2 (Verbi a doppia reggenza)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XIV.49-53", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "11.3", "relation": "supports" }
+      ],
+      "examples": ["IT-MOD-07-EX003", "IT-MOD-07-EX004", "IT-MOD-07-EX005"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-MOD-07-C003",
+      "articleId": "IT-MOD-07",
+      "statement": "I relativa bisatser markerar växlingen mellan indikativ och congiuntivo skillnaden mellan specifik/faktisk referent (indikativ) och icke-specifik/hypotetisk referent (congiuntivo), t.ex. 'cerco una segretaria che sa / sappia lo svedese'.",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "relativa bisatser med specifikt/ospecifikt korrelat" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-CONGIUNTIVO", "locator": "Avsnitt 3 (Congiuntivo nelle relative)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XIV.56", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "11.4", "relation": "supports" }
+      ],
+      "examples": ["IT-MOD-07-EX006", "IT-MOD-07-EX007"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}

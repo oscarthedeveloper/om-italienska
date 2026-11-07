@@ -1,0 +1,63 @@
+{
+  "moduleId": "SYN",
+  "exercises": [
+    {
+      "exerciseId": "IT-SYN-07-Q001",
+      "articleId": "IT-SYN-07",
+      "claimIds": ["IT-SYN-07-C002"],
+      "type": "fill-in-blank",
+      "instruction": "Fyll i den obligatoriska klitiska återupptagningen vid vänsterdislokation: 'La pizza, ______ mangio stasera.'",
+      "prompt": "La pizza, ______ mangio volentieri stasera.",
+      "options": [
+        { "text": "la", "correct": true, "feedback": "Korrekt! När det direkta objektet 'la pizza' dislokeras till vänster är ackusativklitiken 'la' obligatorisk." },
+        { "text": "le", "correct": false, "feedback": "Fel genus/numerus. 'Pizza' är femininum singularis." },
+        { "text": "lo", "correct": false, "feedback": "Fel genus. 'Pizza' är feminint." }
+      ],
+      "solution": "la",
+      "explanation": "I modern italienska kräver vänsterdislokerade direkta objekt en återupptagande klitik: 'La pizza, la mangio'."
+    },
+    {
+      "exerciseId": "IT-SYN-07-Q002",
+      "articleId": "IT-SYN-07",
+      "claimIds": ["IT-SYN-07-C002"],
+      "type": "multiple-choice",
+      "instruction": "Vad är den pragmatiska skillnaden mellan 'Il pane, l'ho comprato' och 'IL PANE ho comprato (senza clitico)'?",
+      "prompt": "Hur skiljer sig meningen med klitik från meningen utan klitik?",
+      "options": [
+        { "text": "Meningen med klitik ('l'ho comprato') är en neutral vänsterdislokation där 'il pane' är samtalsämne (tema); meningen utan klitik ('IL PANE ho comprato') är en kontrastiv fokusplacering som betonar brödet i motsats till något annat.", "correct": true, "feedback": "Korrekt! Klitiken skiljer topikalisation från kontrastiv fokalisation." },
+        { "text": "Meningen utan klitik är ett allvarligt grammatiskt fel i alla sammanhang.", "correct": false, "feedback": "Fel. Konstruktionen utan klitik är möjlig som kontrastivt fokus med stark emfas ('Bröd köpte jag, inte mjölk!')." }
+      ],
+      "solution": "Vänsterdislokation (tema) kontra kontrastiv fokusplacering (rema).",
+      "explanation": "Klitikåterupptagningen markerar att det inledande ledet är givet tema (vad vi talar om), medan avsaknad av klitik med stark accent markerar nytt kontrastivt fokus."
+    },
+    {
+      "exerciseId": "IT-SYN-07-Q003",
+      "articleId": "IT-SYN-07",
+      "claimIds": ["IT-SYN-07-C003"],
+      "type": "multiple-choice",
+      "instruction": "Vilket klitiskt pronomen återtar ett lokativt komplement som flyttats till vänster?",
+      "prompt": "A Napoli, ______ vado spesso durante le vacanze.",
+      "options": [
+        { "text": "ci", "correct": true, "feedback": "Korrekt! Lokativa prepositionsfraser ('a Napoli') återtas med klitiken 'ci'." },
+        { "text": "ne", "correct": false, "feedback": "Fel. 'Ne' används för ursprung ('därifrån') eller genitiv/partitiv, inte destination ('dit')." },
+        { "text": "la", "correct": false, "feedback": "Fel. 'La' är ett direkt ackusativpronomen." }
+      ],
+      "solution": "ci",
+      "explanation": "Platskomplement med 'a' dislokeras med lokativt 'ci': 'A Napoli, ci vado spesso'."
+    },
+    {
+      "exerciseId": "IT-SYN-07-Q004",
+      "articleId": "IT-SYN-07",
+      "claimIds": ["IT-SYN-07-C003"],
+      "type": "error-analysis",
+      "instruction": "Identifiera felet i följande påstående om subjektsdislokation.",
+      "prompt": "Ett påstående lyder: 'När subjektet dislokeras till vänster i standarditalienska återtas det med subjektsklitiken *il eller *lo.' Varför är detta fel?",
+      "options": [
+        { "text": "Standarditalienskan saknar helt subjektsklitiker; subjektet dislokeras enbart med intonationspaus och utan pronomen ('Marco, è arrivato ieri').", "correct": true, "feedback": "Korrekt! Italienska är ett pro-drop-språk utan subjektsklitiker i standardvarieteten." },
+        { "text": "Subjektsklitiken heter alltid 'lui', aldrig 'il'.", "correct": false, "feedback": "'Lui' är ett starkt toniskt pronomen, inte en klitik." }
+      ],
+      "solution": "Standarditalienska har inga subjektsklitiker.",
+      "explanation": "Till skillnad från norditalienska dialekter (där subjektsklitiker finns) har standarditalienska ingen klitisk återupptagning för grammatiskt subjekt."
+    }
+  ]
+}

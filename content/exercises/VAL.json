@@ -1,0 +1,61 @@
+{
+  "moduleId": "VAL",
+  "exercises": [
+    {
+      "exerciseId": "IT-VAL-10-Q001",
+      "articleId": "IT-VAL-10",
+      "claimIds": ["IT-VAL-10-C001"],
+      "type": "multiple-choice",
+      "instruction": "Ersätt agenten 'il bambino' med ett klitiskt pronomen i kausativsatsen: 'Faccio dormire il bambino.'",
+      "prompt": "Faccio dormire il bambino. -> ______ faccio dormire.",
+      "options": [
+        { "text": "Lo", "correct": true, "feedback": "Korrekt! Eftersom 'dormire' är ett intransitivt verb realiseras agenten som direkt ackusativobjekt: 'Lo faccio dormire'." },
+        { "text": "Gli", "correct": false, "feedback": "Fel. 'Gli' är dativ; dativ används endast som agent när infinitiven redan har ett eget direkt ackusativobjekt." }
+      ],
+      "solution": "Lo",
+      "explanation": "Vid intransitiva infinitiver i kausativkonstruktion blir agenten ackusativobjekt ('lo/la/li/le'): 'Lo faccio dormire'."
+    },
+    {
+      "exerciseId": "IT-VAL-10-Q002",
+      "articleId": "IT-VAL-10",
+      "claimIds": ["IT-VAL-10-C001"],
+      "type": "multiple-choice",
+      "instruction": "Ersätt agenten 'a Marco' med ett klitiskt pronomen: 'Faccio leggere il testo a Marco.'",
+      "prompt": "Faccio leggere il testo a Marco. -> ______ faccio leggere il testo.",
+      "options": [
+        { "text": "Gli", "correct": true, "feedback": "Korrekt! Eftersom 'leggere' har det direkta objektet 'il testo' realiseras agenten Marco som indirekt dativobjekt: 'Gli faccio leggere il testo'." },
+        { "text": "Lo", "correct": false, "feedback": "Fel. Ackusativplatsen är redan upptagen av 'il testo'; Marco måste vara dativ ('gli')." }
+      ],
+      "solution": "Gli",
+      "explanation": "När infinitiven är transitiv med eget ackusativobjekt blir agenten dativ ('a qualcuno' -> 'gli/le'): 'Gli faccio leggere il testo'."
+    },
+    {
+      "exerciseId": "IT-VAL-10-Q003",
+      "articleId": "IT-VAL-10",
+      "claimIds": ["IT-VAL-10-C003"],
+      "type": "error-analysis",
+      "instruction": "Identifiera felet i placeringen av pronomen i meningen nedan.",
+      "prompt": "Meningen lyder: '*Faccio ripararlo al meccanico.' Hur måste klitiken placeras i standardkausativ?",
+      "options": [
+        { "text": "Klitiken måste klättra framför 'fare': 'Lo faccio riparare al meccanico'.", "correct": true, "feedback": "Korrekt! I italiensk kausativ med fare är klitikklättring strikt obligatorisk." },
+        { "text": "Klitiken ska ersättas av 'ne'.", "correct": false, "feedback": "Fel. 'Lo' är rätt pronomen men felplacerat." }
+      ],
+      "solution": "Klitiken måste klättra före fare: 'Lo faccio riparare al meccanico'.",
+      "explanation": "I kausativa konstruktioner med 'fare' bildar verben en syntaktisk enhet där klitiker obligatoriskt fäster före det finita verbet 'fare'."
+    },
+    {
+      "exerciseId": "IT-VAL-10-Q004",
+      "articleId": "IT-VAL-10",
+      "claimIds": ["IT-VAL-10-C002"],
+      "type": "multiple-choice",
+      "instruction": "Varför används 'da' istället för 'a' i meningen: 'Il giudice ha fatto restituire la refurtiva alla vittima dal ladro'?",
+      "prompt": "Vilken är funktionen hos prepositionen 'da' här?",
+      "options": [
+        { "text": "Att förhindra förväxling: eftersom infinitiven 'restituire' redan har ett dativobjekt ('alla vittima'), introduceras agenten ('il ladro') med 'da'.", "correct": true, "feedback": "Korrekt! Utan 'da' skulle det bli två på varandra följande led med 'a' ('alla vittima al ladro'), vilket skapar total tvetydighet." },
+        { "text": "'da' är obligatoriskt vid alla verb som börjar på r.", "correct": false, "feedback": "Felaktigt och orimligt påstående." }
+      ],
+      "solution": "För att förhindra tvetydighet gentemot infinitivens eget dativobjekt.",
+      "explanation": "Prepositionen 'da' används för agenten när infinitiven själv styr ett dativled med 'a', vilket skapar klarhet kring vem som gör vad."
+    }
+  ]
+}

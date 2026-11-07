@@ -1,0 +1,96 @@
+{
+  "moduleId": "MOD",
+  "examples": [
+    {
+      "exampleId": "IT-MOD-07-EX001",
+      "articleId": "IT-MOD-07",
+      "claimIds": ["IT-MOD-07-C001"],
+      "italian": "Sono davvero felice che tu sia qui con noi stasera.",
+      "swedish": "Jag är verkligen glad att du är här med oss ikväll.",
+      "analysis": "sia: congiuntivo i faktiv emotionell bisats; händelsen är 100% verklig och känd, men styrs av subjektiv värdering.",
+      "context": "Motbevis mot regeln 'konjunktiv = osäkerhet'.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CONGIUNTIVO",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-MOD-07-EX002",
+      "articleId": "IT-MOD-07",
+      "claimIds": ["IT-MOD-07-C001"],
+      "italian": "Forse domani piove, non ne sono affatto sicuro.",
+      "swedish": "Kanske regnar det imorgon, jag är inte alls säker på det.",
+      "analysis": "piove: indikativ trots extrem osäkerhet; modalt adverb forse styr indikativ.",
+      "context": "Motbevis mot regeln 'indikativ = säkerhet'.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-MOD-07-EX003",
+      "articleId": "IT-MOD-07",
+      "claimIds": ["IT-MOD-07-C002"],
+      "italian": "Ammetto che ho fatto un errore grave.",
+      "swedish": "Jag tillstår/erkänner att jag har gjort ett allvarligt misstag.",
+      "analysis": "ho fatto: indikativ; ammettere betyder här 'tillstå ett faktum'.",
+      "context": "Minimalt kontrastpar med ammettere (indikativ).",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CONGIUNTIVO",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-MOD-07-EX004",
+      "articleId": "IT-MOD-07",
+      "claimIds": ["IT-MOD-07-C002"],
+      "italian": "Ammettiamo pure che sia vero, cosa cambierebbe?",
+      "swedish": "Låt oss anta att det vore sant, vad skulle det ändra?",
+      "analysis": "sia: congiuntivo; ammettere betyder här 'anta hypotetiskt för resonemangets skull'.",
+      "context": "Minimalt kontrastpar med ammettere (congiuntivo).",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CONGIUNTIVO",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-MOD-07-EX005",
+      "articleId": "IT-MOD-07",
+      "claimIds": ["IT-MOD-07-C002"],
+      "italian": "Capisco che sei stanco dopo il viaggio, ma capisco anche che tu voglia finire il lavoro.",
+      "swedish": "Jag förstår (inser faktumet) att du är trött efter resan, men jag har också förståelse för att du vill avsluta arbetet.",
+      "analysis": "sei (faktum, indikativ) vs voglia (subjektiv förståelse för intention, congiuntivo) i samma mening med capire.",
+      "context": "Dubbel styrning i kontrast i samma sats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-MOD-07-EX006",
+      "articleId": "IT-MOD-07",
+      "claimIds": ["IT-MOD-07-C003"],
+      "italian": "Cerco una segretaria che sa lo svedese: si chiama Anna.",
+      "swedish": "Jag söker en (den) sekreterare som kan svenska: hon heter Anna.",
+      "analysis": "sa: indikativ i relativsats; referenten är specifik, existerande och känd.",
+      "context": "Relativsats med specifik referent.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-MOD-07-EX007",
+      "articleId": "IT-MOD-07",
+      "claimIds": ["IT-MOD-07-C003"],
+      "italian": "Cerco una segretaria che sappia lo svedese, ma finora non ho trovato nessuno.",
+      "swedish": "Jag söker en sekreterare som kan svenska (vem som helst med den kompetensen), men hittills har jag inte hittat någon.",
+      "analysis": "sappia: congiuntivo i relativsats; referenten är ospecifik/hypotetisk (öppen sökmängd).",
+      "context": "Relativsats med icke-specifik referent.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    }
+  ]
+}

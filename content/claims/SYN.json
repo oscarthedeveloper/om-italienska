@@ -1,0 +1,50 @@
+{
+  "moduleId": "SYN",
+  "claims": [
+    {
+      "claimId": "IT-SYN-07-C001",
+      "articleId": "IT-SYN-07",
+      "statement": "Vänsterdislokation (dislocazione a sinistra) är en grundläggande informationsstrukturell konstruktion i italienska där ett led flyttas till satsens absoluta vänsterposition för att etableras som tema/topik (vad satsen handlar om), följt av rema/kommentar i resten av satsen.",
+      "scope": { "period": "modern", "register": ["standard", "talspråk och skrift"], "region": ["pan-italienska"], "construction": "vänsterdislokation och informationsstruktur" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-DISLOCAZIONI", "locator": "Avsnitt 1 (Definizione e valori informativi)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "II.26-30", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "14.2", "relation": "supports" }
+      ],
+      "examples": ["IT-SYN-07-EX001", "IT-SYN-07-EX002"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-SYN-07-C002",
+      "articleId": "IT-SYN-07",
+      "statement": "När ett direkt ackusativobjekt vänsterdislokeras är en klitisk återupptagning (ripresa clitica med lo, la, li, le) strikt OBLIGATORISK i modern italienska ('Questo libro, l'ho letto ieri'); en mening utan klitik tolkas antingen som kontrastiv fokusplacering med starkt emfatiskt tryck eller som arkaisk.",
+      "scope": { "period": "modern", "register": ["standard", "neostandard"], "region": ["standardnorm"], "construction": "klitisk återupptagning vid direkt objekt" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-DISLOCAZIONI", "locator": "Avsnitt 2 (Ripresa con clitico)", "relation": "supports" },
+        { "sourceId": "SRC-GGIC", "locator": "Vol 3, Kap. Tipi di frase e dislocazioni", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "II.27", "relation": "supports" }
+      ],
+      "examples": ["IT-SYN-07-EX003", "IT-SYN-07-EX004"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-SYN-07-C003",
+      "articleId": "IT-SYN-07",
+      "statement": "Prepositionella komplement kan vänsterdislokeras med bevarad preposition och återtas med motsvarande pro-former: dativ med 'gli/le' ('A Marco, gli ho parlato'), lokativ med 'ci' ('A Roma, ci vado domani') och partitiv/prepositionell med 'ne' ('Di questo, ne riparleremo'); subjektet saknar däremot klitisk återupptagning i standardspråket.",
+      "scope": { "period": "modern", "register": ["standard", "neostandard"], "region": ["standardnorm"], "construction": "prepositionella komplement och asymmetri mot subjekt" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-DISLOCAZIONI", "locator": "Avsnitt 3 (Dislocazione di complementi indiretti)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "II.28-29", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "14.2.2", "relation": "supports" }
+      ],
+      "examples": ["IT-SYN-07-EX005", "IT-SYN-07-EX006", "IT-SYN-07-EX007"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}

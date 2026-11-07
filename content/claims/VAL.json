@@ -1,0 +1,50 @@
+{
+  "moduleId": "VAL",
+  "claims": [
+    {
+      "claimId": "IT-VAL-10-C001",
+      "articleId": "IT-VAL-10",
+      "statement": "I kausativkonstruktionen 'fare + infinitiv' styrs agentens grammatiska form av infinitivens valens: om infinitiven är intransitiv realiseras agenten som direkt objekt (ackusativ: 'faccio entrare Maria' -> 'la faccio entrare'), medan om infinitiven är transitiv och har ett direkt objekt realiseras agenten som indirekt objekt (dativ med 'a': 'faccio riparare la macchina al meccanico' -> 'gli faccio riparare la macchina').",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "kausativ fare + infinitiv argumentstruktur" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-CAUSATIVE", "locator": "Avsnitt 1 (Struttura argomentale della causativa)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.82-85", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "12.3", "relation": "supports" }
+      ],
+      "examples": ["IT-VAL-10-EX001", "IT-VAL-10-EX002", "IT-VAL-10-EX003"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-VAL-10-C002",
+      "articleId": "IT-VAL-10",
+      "statement": "När infinitiven i en kausativkonstruktion har både direkt och indirekt objekt kan agenten introduceras med prepositionen 'da' istället för 'a' för att undvika strukturell tvetydighet (t.ex. 'ho fatto consegnare il pacco a Marco da Paolo' = Paolo levererade paketet till Marco).",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "agent med da i kausativa" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-CAUSATIVE", "locator": "Avsnitt 2 (Agenti con a vs da)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.86", "relation": "supports" },
+        { "sourceId": "SRC-GGIC", "locator": "Vol 2, Kap. Kausativ", "relation": "supports" }
+      ],
+      "examples": ["IT-VAL-10-EX004", "IT-VAL-10-EX005"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    },
+    {
+      "claimId": "IT-VAL-10-C003",
+      "articleId": "IT-VAL-10",
+      "statement": "Klitikpronomina som hör till infinitiven måste obligatoriskt klättra (clitic climbing) och placeras före det finita verbet 'fare', och kan kombineras i kluster (t.ex. 'gliela faccio riparare' = jag låter honom reparera den; '*faccio riparargliela' är blockerat i standardstrukturen).",
+      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "klitikklättring vid fare + infinitiv" },
+      "evidence": [
+        { "sourceId": "SRC-TRECCANI-CAUSATIVE", "locator": "Avsnitt 3 (Risalita del clitico)", "relation": "supports" },
+        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.87", "relation": "supports" },
+        { "sourceId": "SRC-MAIDEN-2007", "locator": "12.3.3", "relation": "supports" }
+      ],
+      "examples": ["IT-VAL-10-EX006", "IT-VAL-10-EX007"],
+      "exceptions": [],
+      "status": "verified",
+      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+    }
+  ]
+}

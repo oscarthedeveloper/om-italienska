@@ -1,0 +1,96 @@
+{
+  "moduleId": "VAL",
+  "examples": [
+    {
+      "exampleId": "IT-VAL-10-EX001",
+      "articleId": "IT-VAL-10",
+      "claimIds": ["IT-VAL-10-C001"],
+      "italian": "Ho fatto ridere i bambini con una battuta spiritosa.",
+      "swedish": "Jag fick barnen att skratta med ett kvickt skämt.",
+      "analysis": "ridere är intransitivt; agenten 'i bambini' realiseras som direkt ackusativobjekt.",
+      "context": "Intransitiv infinitiv i kausativ.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CAUSATIVE",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-VAL-10-EX002",
+      "articleId": "IT-VAL-10",
+      "claimIds": ["IT-VAL-10-C001"],
+      "italian": "Maria era stanca e l'ho fatta riposare.",
+      "swedish": "Maria var trött och jag lät henne vila.",
+      "analysis": "l'ho fatta riposare: ackusativklitiken la (l') representerar agenten till intransitiva riposare; participet fatta kongruerar i femininum.",
+      "context": "Klitikackusativ vid intransitiv infinitiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-VAL-10-EX003",
+      "articleId": "IT-VAL-10",
+      "claimIds": ["IT-VAL-10-C001"],
+      "italian": "Faccio leggere questo articolo agli studenti.",
+      "swedish": "Jag låter studenterna läsa den här artikeln.",
+      "analysis": "leggere är transitivt (direkt objekt = questo articolo); agenten 'agli studenti' realiseras som indirekt dativobjekt med prepositionen 'a'.",
+      "context": "Transitiv infinitiv med agent i dativ.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CAUSATIVE",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-VAL-10-EX004",
+      "articleId": "IT-VAL-10",
+      "claimIds": ["IT-VAL-10-C002"],
+      "italian": "Ho fatto riparare il rubinetto dall'idraulico.",
+      "swedish": "Jag lät rörmokaren reparera kranen / Jag fick kranen reparerad av rörmokaren.",
+      "analysis": "dall'idraulico: agenten introduceras med 'da' i passivliknande funktion.",
+      "context": "Kausativ med agent prepositionsfras 'da'.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-VAL-10-EX005",
+      "articleId": "IT-VAL-10",
+      "claimIds": ["IT-VAL-10-C002"],
+      "italian": "Il professore ha fatto consegnare il premio a Marco da Giovanni.",
+      "swedish": "Professorn lät Giovanni överlämna priset till Marco.",
+      "analysis": "a Marco (mottagare/dativ) vs da Giovanni (agent); 'da' eliminerar tvetydighet när två argument annars skulle haft prepositionen 'a'.",
+      "context": "Tvetydighetslösning med 'da'.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-VAL-10-EX006",
+      "articleId": "IT-VAL-10",
+      "claimIds": ["IT-VAL-10-C003"],
+      "italian": "Se Marco vuole quel libro, glielo faccio avere domani.",
+      "swedish": "Om Marco vill ha den där boken, ser jag till att han får den (låter jag honom få den) imorgon.",
+      "analysis": "glielo faccio avere: klitikklustret glielo (dativ gli + ackusativ lo) klättrar obligatoriskt före hjälpverbet faccio.",
+      "context": "Klitikklättring med kluster i kausativ.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    },
+    {
+      "exampleId": "IT-VAL-10-EX007",
+      "articleId": "IT-VAL-10",
+      "claimIds": ["IT-VAL-10-C003"],
+      "italian": "Quel film era molto triste: mi ha fatto piangere.",
+      "swedish": "Den där filmen var väldigt sorglig: den fick mig att gråta.",
+      "analysis": "mi ha fatto piangere: ackusativklitiken mi klättrar före det finita verbet ha fatto.",
+      "context": "Intransitiv kausativ med klättrad klitik.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CAUSATIVE",
+      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+    }
+  ]
+}
