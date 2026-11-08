@@ -399,6 +399,519 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-07"
       }
+    },
+    {
+      "exampleId": "IT-VRB-08-EX001",
+      "articleId": "IT-VRB-08",
+      "claimIds": [
+        "IT-VRB-08-C001"
+      ],
+      "italian": "Voglio uscire subito perché devo prendere il treno.",
+      "swedish": "Jag vill gå ut genast eftersom jag måste ta tåget.",
+      "analysis": "voglio (1 sing. presens av volere); devo (1 sing. presens av dovere). Modala verb som styr infinitiver.",
+      "context": "Vardaglig handling med modala hjälpverb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-08-EX002",
+      "articleId": "IT-VRB-08",
+      "claimIds": [
+        "IT-VRB-08-C002"
+      ],
+      "italian": "Marco viene spesso qui e tiene sempre la porta aperta.",
+      "swedish": "Marco kommer ofta hit och håller alltid dörren öppen.",
+      "analysis": "viene (3 sing. diftongerat av venire); tiene (3 sing. diftongerat av tenere). Parallell stamväxling.",
+      "context": "Parallella mönster i venire och tenere.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-08-EX003",
+      "articleId": "IT-VRB-08",
+      "claimIds": [
+        "IT-VRB-08-C003"
+      ],
+      "italian": "Oggi esco prima dal lavoro, ma loro rimangono in ufficio fino a tardi.",
+      "swedish": "Idag går jag tidigare från jobbet, men de stannar kvar på kontoret till sent.",
+      "analysis": "esco (stambetonat es- från uscire); rimangono (velart inskott -g- från rimanere).",
+      "context": "Högfrekventa oregelbundna verb i presens.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-09-EX001",
+      "articleId": "IT-VRB-09",
+      "claimIds": [
+        "IT-VRB-09-C001"
+      ],
+      "italian": "Lui si siede sulla sedia, mentre noi ci sediamo per terra.",
+      "swedish": "Han sätter sig på stolen, medan vi sätter oss på golvet.",
+      "analysis": "siede (stambetonad diftong ie); sediamo (ändelsebetonad monoftong e). Vokalväxling.",
+      "context": "Stamväxling genom historisk diftongering.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-09-EX002",
+      "articleId": "IT-VRB-09",
+      "claimIds": [
+        "IT-VRB-09-C002"
+      ],
+      "italian": "Se cerchi bene, trovi il documento e poi paghi la tassa.",
+      "swedish": "Om du letar noga hittar du dokumentet och sedan betalar du avgiften.",
+      "analysis": "cerchi (cercare + i -> chi); paghi (pagare + i -> ghi). Grafiskt h för att bevara velarljud.",
+      "context": "Ortografisk anpassning för velarer.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-ORTOGRAFIA",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-09-EX003",
+      "articleId": "IT-VRB-09",
+      "claimIds": [
+        "IT-VRB-09-C003"
+      ],
+      "italian": "Mario mangia la mela, mentre tu invii la lettera.",
+      "swedish": "Mario äter äpplet, medan du skickar brevet.",
+      "analysis": "mangia (obetonat i faller bort framför i i tu mangi); invii (betonat i bevaras som ii i tu invii).",
+      "context": "Ortografisk reglering av verb på -iare.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-10-EX001",
+      "articleId": "IT-VRB-10",
+      "claimIds": [
+        "IT-VRB-10-C001"
+      ],
+      "italian": "Dante scrisse la Commedia nel Trecento, e noi leggemmo quei versi a scuola.",
+      "swedish": "Dante skrev Komedin på 1300-talet, och vi läste de verserna i skolan.",
+      "analysis": "scrisse (3 sing. stark passato remoto med rotbetoning); leggemmo (1 plur. med ändelsebetoning).",
+      "context": "Asymmetriskt 1-3-3-betoningsmönster.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-10-EX002",
+      "articleId": "IT-VRB-10",
+      "claimIds": [
+        "IT-VRB-10-C002"
+      ],
+      "italian": "Quando conobbi quel professore, piacque subito a tutti gli studenti.",
+      "swedish": "När jag lärde känna den professorn, föll han genast alla studenter i smaken.",
+      "analysis": "conobbi (geminerat b i conoscere); piacque (velart cqu i piacere).",
+      "context": "Konsonantfamiljer i passato remoto.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-IRREGOLARI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-10-EX003",
+      "articleId": "IT-VRB-10",
+      "claimIds": [
+        "IT-VRB-10-C003"
+      ],
+      "italian": "Il negoziante vendé (o vendette) la bottega e cedé l'attività.",
+      "swedish": "Handlaren sålde butiken och överlät verksamheten.",
+      "analysis": "vendé / vendette (svag 3 sing. passato remoto med parallella varianter på -é och -ette).",
+      "context": "Dubbelformer i 2:a konjugationens svaga passato remoto.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-11-EX001",
+      "articleId": "IT-VRB-11",
+      "claimIds": [
+        "IT-VRB-11-C001"
+      ],
+      "italian": "Abbiamo comprato il pane, abbiamo venduto la casa e siamo partiti all'alba.",
+      "swedish": "Vi har köpt brödet, vi har sålt huset och vi har rest i gryningen.",
+      "analysis": "comprato (-ato, 1 konj); venduto (-uto, 2 konj); partiti (-ito, 3 konj). Regelbundna particip.",
+      "context": "Regelbundna participändelser för de tre konjugationerna.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-11-EX002",
+      "articleId": "IT-VRB-11",
+      "claimIds": [
+        "IT-VRB-11-C002"
+      ],
+      "italian": "Un sorriso splendente illuminava il viso del cantante.",
+      "swedish": "Ett strålande leende lyste upp sångarens ansikte.",
+      "analysis": "splendente (participio presente som adjektiv); cantante (participio presente som substantiv).",
+      "context": "Presens particips nominala funktion i modernt språk.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-11-EX003",
+      "articleId": "IT-VRB-11",
+      "claimIds": [
+        "IT-VRB-11-C003"
+      ],
+      "italian": "Hanno seppellito il tesoro, ma il corpo rimase a lungo sepolto.",
+      "swedish": "De har begravt skatten, men kroppen förblev länge begravd.",
+      "analysis": "seppellito (svagt verbalt particip i sammansatt tid); sepolto (kort adjektiviskt particip).",
+      "context": "Dubbla particip med funktionell fördelning.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-12-EX001",
+      "articleId": "IT-VRB-12",
+      "claimIds": [
+        "IT-VRB-12-C001"
+      ],
+      "italian": "Lui suole fare una passeggiata ogni mattina dopo il caffè.",
+      "swedish": "Han brukar ta en promenad varje morgon efter kaffet.",
+      "analysis": "suole (3 sing. presens av solere). Defekt verb som saknar förflutna och framtida former.",
+      "context": "Användning av defekta verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-12-EX002",
+      "articleId": "IT-VRB-12",
+      "claimIds": [
+        "IT-VRB-12-C002"
+      ],
+      "italian": "Il tramonto arrossa il cielo, mentre la ragazza arrossisce per la timidezza.",
+      "swedish": "Solnedgången rödfärgar himlen, medan flickan rodnar av blyghet.",
+      "analysis": "arrossa (från arrossare, transitivt); arrossisce (från arrossire, inkoativt intransitivt).",
+      "context": "Överflödande verb med semantisk differentiering.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-IRREGOLARI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-12-EX003",
+      "articleId": "IT-VRB-12",
+      "claimIds": [
+        "IT-VRB-12-C003"
+      ],
+      "italian": "Ieri è piovuto (o ha piovuto) tutto il giorno senza interruzione.",
+      "swedish": "Igår regnade det hela dagen utan avbrott.",
+      "analysis": "è piovuto / ha piovuto (opersonligt väderverb med valfritt hjälpverb essere eller avere).",
+      "context": "Opersonliga meteorologiska verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-13-EX001",
+      "articleId": "IT-VRB-13",
+      "claimIds": [
+        "IT-VRB-13-C001"
+      ],
+      "italian": "Chiara si è svegliata alle sette e si è lavata con cura.",
+      "swedish": "Chiara vaknade klockan sju och tvättade sig noggrant.",
+      "analysis": "si è svegliata, si è lavata (reflexivt klitikon si + essere + feminin participkongruens -a).",
+      "context": "Reflexiv böjning med hjälpverbet essere.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-13-EX002",
+      "articleId": "IT-VRB-13",
+      "claimIds": [
+        "IT-VRB-13-C002"
+      ],
+      "italian": "I due vecchi amici si sono incontrati in piazza e si sono abbracciati.",
+      "swedish": "De två gamla vännerna träffades på torget och kramade om varandra.",
+      "analysis": "si sono incontrati / abbracciati (reciprok reflexivitet med plural participkongruens -i).",
+      "context": "Reciproka verb med participkongruens.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-13-EX003",
+      "articleId": "IT-VRB-13",
+      "claimIds": [
+        "IT-VRB-13-C003"
+      ],
+      "italian": "Gli studenti si sono accorti dell'errore e si sono vergognati del ritardo.",
+      "swedish": "Studenterna märkte felet och skämdes över förseningen.",
+      "analysis": "si sono accorti / vergognati (intrinsikalt pronominala verb utan icke-reflexiv variant).",
+      "context": "Intrinsikala pronominalverb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-14-EX001",
+      "articleId": "IT-VRB-14",
+      "claimIds": [
+        "IT-VRB-14-C001"
+      ],
+      "italian": "Luca ha mangiato una mela, ma Lucia è andata al mercato.",
+      "swedish": "Luca har ätit ett äpple, men Lucia har gått till marknaden.",
+      "analysis": "ha mangiato (transitivt med avere, oböjt -o); è andata (rörelseverb med essere, feminint kongruerat -a).",
+      "context": "Grundläggande dikotomi i sammansatta tempus.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-14-EX002",
+      "articleId": "IT-VRB-14",
+      "claimIds": [
+        "IT-VRB-14-C002"
+      ],
+      "italian": "Ieri abbiamo camminato a lungo, ma siamo arrivati stanchi.",
+      "swedish": "Igår promenerade vi länge, men vi kom fram trötta.",
+      "analysis": "abbiamo camminato (oergativt intransitivt med avere); siamo arrivati (oackusativt intransitivt med essere).",
+      "context": "Oergativa kontra oackusativa intransitiva verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-14-EX003",
+      "articleId": "IT-VRB-14",
+      "claimIds": [
+        "IT-VRB-14-C003"
+      ],
+      "italian": "Quei libri? Li ho letti tutti durante le vacanze.",
+      "swedish": "De där böckerna? Jag har läst dem alla under semestern.",
+      "analysis": "li ho letti (klitiskt direkt objekt li utlöser obligatorisk maskulin plural participkongruens -i).",
+      "context": "Obligatorisk participkongruens vid föregående direkt klitikon.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-15-EX001",
+      "articleId": "IT-VRB-15",
+      "claimIds": [
+        "IT-VRB-15-C001"
+      ],
+      "italian": "Lemma: andare; valenza: bivalente intransitivo [Subj, PrepP]; ausiliare: essere; basi: vad- (rizotonica), and- (arrizotonica).",
+      "swedish": "Lemma: gå; valens: tvåställig intransitiv [Subj, PrepP]; hjälpverb: vara; baser: vad- (rhizotonisk), and- (arrhizotonisk).",
+      "analysis": "Formell representation av lexikal post i grammatikdatabasen.",
+      "context": "Lexikografisk modellering av italienska verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-15-EX002",
+      "articleId": "IT-VRB-15",
+      "claimIds": [
+        "IT-VRB-15-C002"
+      ],
+      "italian": "Il treno è salito in montagna; Mario ha salito le scale a due a due.",
+      "swedish": "Tåget har åkt upp i bergen; Mario har gått uppför trapporna två och två.",
+      "analysis": "salire med essere i intransitiv rörelsekontext; salire med avere i transitiv objektkontext.",
+      "context": "Bivalent hjälpverbsväxling i lexikonet.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-15-EX003",
+      "articleId": "IT-VRB-15",
+      "claimIds": [
+        "IT-VRB-15-C003"
+      ],
+      "italian": "La lezione è continuata per due ore; Il professore ha continuato la spiegazione.",
+      "swedish": "Lektionen fortsatte i två timmar; Professorn fortsatte förklaringen.",
+      "analysis": "continuare som intransitiv förändring (essere) kontra transitiv process (avere).",
+      "context": "Lexikal disambiguering vid dubbel transistivitet.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-16-EX001",
+      "articleId": "IT-VRB-16",
+      "claimIds": [
+        "IT-VRB-16-C001"
+      ],
+      "italian": "Se avessi tempo, leggerei volentieri quel romanzo italiano.",
+      "swedish": "Om jag hade tid, skulle jag gärna läsa den italienska romanen.",
+      "analysis": "avessi (congiuntivo imperfetto); leggerei (condizionale presente). Hel integrerad paradigmmatris.",
+      "context": "Koppling mellan modus i hypotetiska strukturer.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-16-EX002",
+      "articleId": "IT-VRB-16",
+      "claimIds": [
+        "IT-VRB-16-C002"
+      ],
+      "italian": "La lemmatizzazione riconosce che 'dimmelo' è la seconda persona dell'imperativo di 'dire' con 'mi' e 'lo'.",
+      "swedish": "Lemmatiseringen känner igen att 'dimmelo' är andra personen singularis av imperativen av 'dire' med 'mi' och 'lo'.",
+      "analysis": "di' + mi + lo -> dimmelo med raddoppiamento sintattico och klitiska pronomina.",
+      "context": "Digital lemmatisering och morfologisk analys.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VRB-16-EX003",
+      "articleId": "IT-VRB-16",
+      "claimIds": [
+        "IT-VRB-16-C003"
+      ],
+      "italian": "Tutti i verbi regolari condividono le stesse desinenze per ciascun tempo e modo.",
+      "swedish": "Alla regelbundna verb delar samma ändelser för varje tempus och modus.",
+      "analysis": "Systematisk morfologisk organisation i 7 modus.",
+      "context": "Övergripande paradigmstruktur.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

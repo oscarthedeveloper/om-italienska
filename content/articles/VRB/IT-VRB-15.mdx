@@ -1,0 +1,205 @@
+---
+id: "IT-VRB-15"
+title: "Verbdatabasens lexikala struktur"
+slug: "verbdatabasens-lexikala-struktur"
+module: "VRB"
+wave: 1
+prerequisites: ["IT-MET-01", "IT-VRB-01", "IT-VRB-08", "IT-VRB-14"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-VRB-15-C001", "IT-VRB-15-C002", "IT-VRB-15-C003"]
+sources: ["SRC-SALVI-VANELLI-2004", "SRC-MAIDEN-2007", "SRC-GGIC", "SRC-SERIANNI-1989"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-08"
+---
+
+# Verbdatabasens lexikala struktur (La modellizzazione lessicale e computazionale del verbo)
+
+## 1. Situation: Hur man bygger en digital referensgrammatik för verb
+
+I ett modernt digitalt grammatikverk som **Om-Italienska** räcker det inte med att beskriva verbregler i löpande text. För att driva interaktiva övningar, dynamiska uppslagstabeller och automatiserade morfologiska analyser krävs en rigorös datastruktur – ett formellt schema för hur italienska verb representeras i en databas.
+
+Ett sådant system måste kunna hantera:
+- Hur fångar man böjningsklassen för regelbundna verb utan dataduplicering?
+- Hur modellerar man höggradigt oregelbundna och suppletiva verb som *andare*, *essere* och *venire* så att varje böjd form kan härledas deterministiskt?
+- Hur representeras verbets syntaktiska valens (antalet argument) och valet av hjälpverb?
+- Vad gör man med bivalenta verb som *salire* eller *continuare*, som kan ta antingen *essere* eller *avere* beroende på om de används transitivt eller intransitivt?
+
+Denna artikel presenterar den formella lexikaliska arkitekturen för den italienska verbdatabasen.
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel:**  
+> 1. **Den fundamentala verbpostens schema:**  
+>    Varje verbpost i den lexikala databasen definieras av en JSON-struktur med följande obligatoriska fält:  
+>    - `lemma`: Den kanoniska infinitivformen (*andare, credere, finire*).  
+>    - `conjugationClass`: Böjningsklasskod (`1`, `2a`, `2b`, `3a`, `3b`).  
+>    - `root`: Verbroten (*parl-, dorm-, fin-*).  
+>    - `themeVowel`: Temavokal (*a, e, i*).  
+>    - `auxiliary`: Obligatoriskt hjälpverb (`"essere"`, `"avere"`, `"bivalente"`).  
+>    - `valency`: Syntaktisk valensram (`"monovalente"`, `"bivalente_transitivo"`, `"bivalente_intransitivo"`, `"trivalente"`).  
+> 2. **De sex morfologiska baserna för oregelbundna verb:**  
+>    För att deterministiskt generera ett fullständigt oregelbundet italienskt verbparadigm fordrar beräkningslingvistiken lagring av **sex morfologiska baser**:  
+>    1. **Bas 1 (Presens rhizotonisk):** För 1, 2, 3s och 3p presens indikativ/konjunktiv (*vado, esco, posso*).  
+>    2. **Bas 2 (Presens arrhizotonisk):** För 1 och 2p presens indikativ samt infinitiv (*and-, usc-, pot-*).  
+>    3. **Bas 3 (Imperfektbas):** För imperfekt indikativ/konjunktiv och gerundio (*facev-, dicev-, bevev-*).  
+>    4. **Bas 4 (Passato remoto-bas):** Den starka stammen för 1s, 3s och 3p i passato remoto (*fec-, pres-, sepp-*).  
+>    5. **Bas 5 (Futurumbas):** Stammen för futurum och konditionalis (*andr-, vorr-, sapr-*).  
+>    6. **Bas 6 (Participbas):** Stammen för perfektparticipet (*fatt-, pres-, rimast-*).  
+> 3. **Bivalenta verb och subposter:**  
+>    Verb med dubbel transistivitet och växlande hjälpverb (*salire, scendere, passare, continuare, guarire*) får inte klumpas ihop till en enda diffus post. De måste modelleras som **separata lexikala subposter** med unika ID:n för att säkerställa korrekt generering av sammansatta tempus och participkongruens.
+
+---
+
+## 3. Analyserat grundexempel och grammatisk analys
+
+Låt oss studera hur verbet *salire* (att gå upp / bestiga) representeras i databasen:
+
+$$\begin{aligned}
+\text{\textbf{Post A (intransitiv):}} \quad & \textit{Il treno è salito in montagna.} \quad (\text{aux: essere, valens: bivalent intransitiv}) \\
+\text{\textbf{Post B (transitiv):}} \quad & \textit{Mario ha salito le scale.} \quad (\text{aux: avere, valens: bivalent transitiv})
+\end{aligned}$$
+
+```json
+{
+  "verbId": "VRB-LEX-SALIRE-01",
+  "lemma": "salire",
+  "senseId": "intransitivo_movimento",
+  "conjugationClass": "3a",
+  "auxiliary": "essere",
+  "valency": {
+    "type": "bivalente_intransitivo",
+    "subject": "NP",
+    "prepositionalComplement": "a / in + NP"
+  },
+  "bases": {
+    "pres_rhiz": "salg-",
+    "pres_arrhiz": "sal-",
+    "imperfetto": "saliv-",
+    "passato_remoto": "sal-ii",
+    "futuro": "salir-",
+    "participio": "salit-"
+  }
+}
+```
+
+### 3.1. Varför räcker inte traditionella ändelsetabeller?
+
+I traditionella tryckta grammatikor listas ofta bara en infinitiv och några få böjda former. För datorstödd språkbearbetning (NLP) eller en interaktiv webbapplikation skapar detta allvarliga problem:
+- Om systemet bara känner till infinitiven *sapere*, hur kan det veta att imperfekt heter *sapevo* (regelbundet), medan passato remoto heter *seppi* (starkt) och futurum heter *saprò* (synkoperat)?
+- Om systemet inte har en explicit valensmodell, hur kan det varna en student som skriver \**il ragazzo è mangiato la mela* istället för *ha mangiato*?
+
+Genom att använda modellen med de **sex morfologiska baserna** kan en enda generisk algoritm producera samtliga 97 former i det aktiva och passiva paradigmet utan att behöva hårdkoda varje enskild böjningsform manuellt.
+
+---
+
+## 4. Ortografisk och fonologisk struktur
+
+### 4.1. Representation av fonologiska attribut i databasen
+
+För att möjliggöra syntetiskt tal (text-to-speech) och korrekt fonetisk transkription måste verbdatabasen också lagra prosodisk och fonematisk information:
+- **Kvalitet på e och o:** Databasen taggar om rotvokalerna är slutna (/e/, /o/) eller öppna (/ɛ/, /ɔ/). Exempelvis taggas *chiedere* med öppen rotvokal /ˈkjɛː.de.re/, medan *vedere* taggas med sluten rotvokal /veˈdeː.re/.
+- **Sibilantens tonande status:** Stammar på *-s-* taggas för tonlös /s/ (som i *pensare*) kontra tonande /z/ (som i *svegliare*).
+- **Affrikator:** Geminerade affrikator i stammen taggas fonematiskt (t.ex. *leggere* som /ˈlɛd.dʒe.re/).
+
+---
+
+## 5. Morfologiska paradigm och tabeller
+
+### 5.1. Matris över de sex morfologiska baserna för nyckelverb
+
+| Lemma | Bas 1 (Presens rhiz.) | Bas 2 (Presens arrhiz.) | Bas 3 (Imperfekt) | Bas 4 (Passato remoto) | Bas 5 (Futurum) | Bas 6 (Particip) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **parlare** | parl- | parl- | parlav- | parl-ai | parler- | parlat- |
+| **scrivere** | scriv- | scriv- | scrivev- | scriss- | scriver- | scritt- |
+| **andare** | vad- | and- | andav- | and-ai | andr- | andat- |
+| **volere** | vogl- / vuol- | vol- | volev- | voll- | vorr- | volut- |
+| **venire** | veng- / vien- | ven- | veniv- | venn- | verr- | venut- |
+| **rimanere** | rimang- / riman- | riman- | rimanev- | rimas- | rimarr- | rimast- |
+| **dire** | dic- | dic- / dit- | dicev- | diss- | dir- | dett- |
+| **fare** | facci- / fa- | fac- / fat- | facev- | fec- | far- | fatt- |
+
+---
+
+## 6. Autentiska språkexempel
+
+Följande exempel illustrerar hur den lexikala databasmodellen löser konkreta språkliga strukturer:
+
+- `IT-VRB-15-EX001`: *Lemma: andare; valens: bivalent intransitiv [Subj, PrepP]; aux: essere; stammar: vad- (rhiz), and- (arrhiz).*  
+  **Svenska:** Formell definition av verbet *andare* i databasen.  
+  **Analys:** Demonstrerar hur syntaktiska argument, hjälpverb och suppletiva stambaser sammanförs i en enhetlig post.
+- `IT-VRB-15-EX002`: *Il treno è salito in montagna; Mario ha salito le scale a due a due.*  
+  **Svenska:** Tåget åkte upp i bergen; Mario gick uppför trapporna två och två.  
+  **Analys:** Visar nödvändigheten av att skilja intransitiva och transitiva instanser av bivalenta verb i databasens register.
+- `IT-VRB-15-EX003`: *La lezione è continuata per due ore; Il professore ha continuato la spiegazione.*  
+  **Svenska:** Lektionen fortsatte i två timmar; Professorn fortsatte förklaringen.  
+  **Analys:** *continuare* med *essere* i oackusativ aspekt kontra *continuare* med *avere* i transitiv processaspekt.
+
+---
+
+## 7. Pedagogiska övningar
+
+Kontrollera dina kunskaper om verbdatabasens struktur:
+
+### Övning 1: Bivalent verbspecifikation i lexikonet
+`IT-VRB-15-Q001`  
+Varför måste ett verb som *salire* modelleras med bivalent lexikal specifikation i en verbdatabas?
+- A) **Eftersom det kan ta både *essere* (intransitiv rörelse: *è salito*) och *avere* (transitiv: *ha salito le scale*).** *(Korrekt)*
+- B) Eftersom det har två olika infinitivändelser (*-are* och *-ire*).
+- C) Eftersom det är ett defekt verb som saknar particip.
+- D) Eftersom det alltid böjs reflexivt.
+
+*Förklaring:* Ett verb som kan uppträda både transitivt och intransitivt måste ha differentierade specifikationer för valens och hjälpverb för att förhindra syntaktiska fel i databasgenereringen.
+
+### Övning 2: De sex morfologiska baserna
+`IT-VRB-15-Q002`  
+Hur många fundamentala morfologiska baser fordras för att deterministiskt generera ett fullständigt oregelbundet italienskt verbparadigm?
+- A) **Sex baser** (rhizotonisk presens, arrhizotonisk presens, imperfekt, passato remoto, futurum och particip). *(Korrekt)*
+- B) Bara en enda infinitivbas.
+- C) Tolv baser.
+- D) Tjugoen baser.
+
+*Förklaring:* Genom att lagra dessa sex morfologiska baser kan samtliga tider och former i indikativ, konjunktiv, konditionalis och de infinita modusen härledas algoritmiskt.
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+När svenskspråkiga inlärare möter den italienska lexikonstrukturen uppstår ofta förvirring kring:
+
+1. **Valens och transitivitet:**  
+   På svenska kan många verb användas transitivt eller intransitivt utan att hjälpverbet förändras: "han har ökat takten" och "takten har ökat" använder båda verbet "ha". På italienska kräver intransitiv förändring **essere** (*il ritmo è aumentato*), medan transitiv påvekan kräver **avere** (*lui ha aumentato il ritmo*).
+2. **Prepositionsstyrda komplement:**  
+   I databasen specificeras vilken preposition verbet fordrar framför en efterföljande infinitiv:
+   - *cominciare **a** fare* (börja göra)
+   - *finire **di** fare* (sluta göra)
+   - *provare **a** fare* (försöka göra)  
+   Att använda fel preposition (\**cominciare di fare*) är ett av de mest frekventa felen hos inlärare.
+
+---
+
+## 9. Kulturell och historisk kontext
+
+Utvecklingen av digitala italienska verbdatabaser har en rik tradition vid italienska universitet och forskningsinstitut, från Tullio De Mauros banbrytande arbete med *GRADIT* (Grande dizionario italiano dell'uso) till CNR:s lingvistiska databaser i Pisa. 
+
+Att koda italienskans morfologi i beräkningsbara modeller har visat hur matematisk och regelbunden den toskanska grammatiken i själva verket är: under ytan av hundratals "oregelbundenheter" råder en strikt historisk logik som låter sig beskrivas i precisa algoritmiska formler.
+
+---
+
+## 10. Sammanfattning och källor
+
+### Sammanfattning
+- **Lexikal post:** Varje verb i databasen definieras av lemma, böjningsklass, rot, temavokal, hjälpverb (*essere/avere/bivalente*) och syntaktisk valensram.
+- **Sex baser:** Oregelbundna verb modelleras deterministiskt genom sex morfologiska baser: rhizotonisk presens, arrhizotonisk presens, imperfekt, passato remoto, futurum och particip.
+- **Subposter vid bivalens:** Verb med skiftande transitivitet och hjälpverb (*salire, continuare, passare*) separeras i distinkta lexikala subposter.
+- **Fonetisk metadata:** Slutna/öppna vokaler och konsonantkvaliteter kodas för att stödja talsyntes och fonologisk analys.
+
+### Källhänvisningar
+- **Salvi & Vanelli (2004):** *Nuova grammatica italiana*, kapitel 4.1 (Morfologia e basi flessive).
+- **Renzi, Salvi & Cardinaletti (GGIC, 1988):** *Grande grammatica italiana di consultazione*, vol. I, kapitel 1 (La struttura del sintagma verbale e la valenza).
+- **Maiden & Robustelli (2007):** *A Reference Grammar of Modern Italian*, kapitel 6 (Verb stems and morphological patterns).
+- **Serianni (1989):** *Grammatica italiana*, kap. XI (Il verbo), §§ 1–25.

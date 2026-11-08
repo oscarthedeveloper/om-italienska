@@ -1,0 +1,226 @@
+---
+id: "IT-VRB-16"
+title: "Paradigmöversikt och uppslag"
+slug: "paradigmoversikt-och-uppslag"
+module: "VRB"
+wave: 1
+prerequisites: ["IT-MET-01", "IT-VRB-01", "IT-VRB-05", "IT-VRB-14", "IT-VRB-15"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-VRB-16-C001", "IT-VRB-16-C002", "IT-VRB-16-C003"]
+sources: ["SRC-SERIANNI-1989", "SRC-SALVI-VANELLI-2004", "SRC-MAIDEN-2007", "SRC-GGIC"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-08"
+---
+
+# Paradigmöversikt och uppslag (La tavola sinottica dei paradigmi e la consultazione)
+
+## 1. Situation: Den kompletta kartan över italienskans alla verbformer
+
+När man studerar eller arbetar professionellt med italienska uppstår ständigt behovet av att slå upp en verbform eller få en omedelbar överblick över ett helt paradigm. 
+
+Ett komplett italienskt verb är inte bara "presens, dåtid och framtid" – det är ett arkitektoniskt system bestående av:
+- **Fyra finita modus:** *Indicativo* (indikativ), *Congiuntivo* (konjunktiv), *Condizionale* (konditionalis) och *Imperativo* (imperativ).
+- **Tre infinita modus:** *Infinito* (infinitiv), *Participio* (particip) och *Gerundio* (gerundium).
+- Totalt **21 temporala och modala böjningskategorier** i aktiven, fördelade på enkla och sammansatta tider.
+
+Samtidigt ställs den som söker i digitala ordböcker inför komplexa utmaningar:
+- Hur slår man upp en form som *dimmelo* eller *andatosene*, där verbet smält samman med flera klitiska pronomen?
+- Hur hanteras apokoperade former som *vuol dire* eller *andar via*?
+- Hur skiljer en digital grammatik mellan en form som **faktiskt saknas** (i ett defekt verb) och en form som **ännu inte granskats** i databasen?
+
+Denna avslutande artikel i Modul VRB ger den fullständiga synoptiska översikten över det italienska verbparadigmet och metodiken för morfologisk uppslagning.
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel:**  
+> 1. **Den fullständiga synoptiska paradigmmatrisen:**  
+>    Ett fullständigt aktivt italienskt verbparadigm omfattar 7 modus och 21 tids- och moduskategorier:  
+>    - **Indicativo (8 tider):**  
+>      *Enkla:* Presente, Imperfetto, Passato remoto, Futuro semplice.  
+>      *Sammansatta:* Passato prossimo, Trapassato prossimo, Trapassato remoto, Futuro anteriore.  
+>    - **Congiuntivo (4 tider):**  
+>      *Enkla:* Presente, Imperfetto.  
+>      *Sammansatta:* Passato, Trapassato.  
+>    - **Condizionale (2 tider):**  
+>      *Enkelt:* Presente.  
+>      *Sammansatt:* Passato.  
+>    - **Imperativo (1 tid):**  
+>      *Enkelt:* Presente (2s, 1p, 2p; samt formella artighetsformer ur konjunktiv).  
+>    - **Modi indefiniti (6 kategorier):**  
+>      *Infinito:* Presente, Passato.  
+>      *Participio:* Presente, Passato.  
+>      *Gerundio:* Presente, Passato.  
+> 2. **Konditionalis presens som integrerad framtidsbas:**  
+>    *Condizionale presente* bildas obligatoriskt ur **samma stam som futurum** (*parler-, creder-, partir-, andr-, vorr-*), men med de sex personändelserna ur perfekt av *habere*:  
+>    $$\textbf{-ei, -esti, -ebbe, -emmo, -este, -ebbero}$$  
+> 3. **Deterministisk digital lemmatisering och uppslag:**  
+>    Morfologisk uppslagning i databasen följer en tre-stegs avskalningsprocess (*unwrapping algorithm*):  
+>    1. **Klitiskanalys:** Identifiera och avskilja enklitiska pronomina (*dimmelo* $\rightarrow$ *di'* + *mi* + *lo*).  
+>    2. **Apokop- och trunkeringsåterställning:** Normalisera avhuggna stammar (*vuol* $\rightarrow$ *vuole*, *andar* $\rightarrow$ *andare*).  
+>    3. **Basmappning:** Matcha den isolerade formen mot databasens sex morfologiska baser för att returnera kanoniskt lemma, modus, tempus, person och numerus.  
+> 4. **Distinktionen defekt kontra icke-verifierad cell:**  
+>    I en vetenskaplig grammatikdatabas måste en tom cell differentieras strikt:  
+>    - `DEFECTIVE_GAP`: Formen existerar bevisligen inte i språket (t.ex. futurum av *solere*).  
+>    - `UNVERIFIED_DATA`: Formen är teoretiskt tänkbar men saknar belägg i korpus.
+
+---
+
+## 3. Analyserat grundexempel och grammatisk analys
+
+Låt oss studera hur de olika modusen samspelar i en komplex hypotetisk och temporal period:
+
+$$\text{\textit{Se avessi saputo che saresti venuto prima, ti avrei aspettato leggendo un libro in biblioteca.}}$$
+
+```
+[Se avessi saputo]        Congiuntivo trapassato (hypotes i det förflutna: sapere)
+[che saresti venuto]      Condizionale passato (framtid i förfluten tid: venire med essere)
+[prima]                   Tidsadverbial
+[ti avrei aspettato]      Condizionale passato (huvudsatsens apodosis: aspettare med avere + klitikon ti)
+[leggendo un libro]       Gerundio presente (samtidighetsaspekt: leggere)
+[in biblioteca]           Rumsadverbial
+```
+
+### 3.1. Konditionalisens arkitektur
+
+Konditionalis bildades historiskt på samma sätt som futurum: genom en sammansättning av infinitiv och hjälpverbet *avere*. 
+- Futurum använde presens av *avere*: *cantare + habeo* $\rightarrow$ *canterò*.
+- Konditionalis använde vulgärlatinets perfektform \**hebi* / \**habui*: *cantare + hebui* $\rightarrow$ **canterei**.
+
+Detta förklarar varför futurum och konditionalis är "tvillingtempus" i det italienska språket. Om ett verb har en synkoperad eller oregelbunden stam i futurum, har det **alltid exakt samma oregelbundenhet i konditionalis**:
+- *andare* $\rightarrow$ *andrò* $\leftrightarrow$ *andrei*
+- *volere* $\rightarrow$ *vorrò* $\leftrightarrow$ *vorrei*
+- *venire* $\rightarrow$ *verrò* $\leftrightarrow$ *verrei*
+- *rimanere* $\rightarrow$ *rimarrò* $\leftrightarrow$ *rimarrei*
+
+---
+
+## 4. Ortografisk och fonologisk struktur
+
+### 4.1. Ändelsebetoning i konjunktiv och konditionalis
+
+- **Konditionalis presens:** Alla personer har fast ordbetoning på ändelsens första vokal:  
+  *parler-**è**-i*, *parler-**è**-sti*, *parler-**è**-bbe*, *parler-**èm**-mo*, *parler-**è**-ste*, *parler-**èb**-bero*.  
+  Observera att 1 person plural har dubbelt **-mm-** (*parleremmo*), vilket skiljer den från futurum som har ett enkelt *-m-* (*parleremo*).
+- **Konjunktiv imperfekt:** Kännetecknas av det långa, tonlösa sibilantklustret **-ss-** [sː]:  
+  *parlassi, parlasse, parlassimo, parlatse, parlassero*.
+
+---
+
+## 5. Morfologiska paradigm och tabeller
+
+### 5.1. Den kompletta synoptiska tavlan: *parlare* (1:a konjugationen)
+
+#### Finita modus
+
+| Modus | Tempus | 1 sing. (io) | 2 sing. (tu) | 3 sing. (lui/lei) | 1 plur. (noi) | 2 plur. (voi) | 3 plur. (loro) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Indicativo** | Presente | parlo | parli | parla | parliamo | parlate | parlano |
+| **Indicativo** | Imperfetto | parlavo | parlavi | parlava | parlavamo | parlavate | parlavano |
+| **Indicativo** | Passato remoto | parlai | parlasti | parlò | parlammo | parlaste | parlarono |
+| **Indicativo** | Futuro semplice | parlerò | parlerai | parlerà | parleremo | parlerete | parleranno |
+| **Indicativo** | Passato prossimo | ho parlato | hai parlato | ha parlato | abbiamo parlato| avete parlato | hanno parlato |
+| **Indicativo** | Trapassato pross.| avevo parlato| avevi parlato| aveva parlato| avevamo parlato| avevate parlato| avevano parlato|
+| **Indicativo** | Trapassato rem. | ebbi parlato | avesti parlato| ebbe parlato | avemmo parlato| aveste parlato | ebbero parlato |
+| **Indicativo** | Futuro anteriore | avrò parlato | avrai parlato| avrà parlato | avremo parlato | avrete parlato | avranno parlato |
+| **Congiuntivo** | Presente | parli | parli | parli | parliamo | parliate | parlino |
+| **Congiuntivo** | Imperfetto | parlassi | parlassi | parlasse | parlassimo | parlaste | parlassero |
+| **Congiuntivo** | Passato | abbia parlato| abbia parlato| abbia parlato| abbiamo parlato| abbiate parlato| abbiano parlato|
+| **Congiuntivo** | Trapassato | avessi parlato| avessi parlato| avesse parlato| avessimo parlato| aveste parlato| avessero parlato|
+| **Condizionale**| Presente | parlerei | parleresti | parlerebbe | parleremmo | parlereste | parlerebbero |
+| **Condizionale**| Passato | avrei parlato| avresti parlato| avrebbe parlato| avremmo parlato| avreste parlato| avrebbero parlato|
+| **Imperativo** | Presente | — | parla! | (parli) | parliamo! | parlate! | (parlino) |
+
+#### Infinita modus
+
+| Modus | Forma semplice (Presente) | Forma composta (Passato) |
+| :--- | :--- | :--- |
+| **Infinito** | parlare | avere parlato |
+| **Participio** | parlante (plur. parlanti) | parlato (parlata, parlati, parlate) |
+| **Gerundio** | parlando | avendo parlato |
+
+---
+
+## 6. Autentiska språkexempel
+
+Följande exempel illustrerar den synoptiska paradigmöversikten i autentisk kontext:
+
+- `IT-VRB-16-EX001`: *Se avessi tempo, leggerei volentieri quel romanzo italiano.*  
+  **Svenska:** Om jag hade tid, skulle jag gärna läsa den italienska romanen.  
+  **Analys:** *avessi* (congiuntivo imperfetto) uttrycker hypotes; *leggerei* (condizionale presente) uttrycker den betingade handlingen. Fullständigt samspel mellan modus.
+- `IT-VRB-16-EX002`: *La lemmatizzazione riconosce che 'dimmelo' è la seconda persona dell'imperativo di 'dire' con 'mi' e 'lo'.*  
+  **Svenska:** Lemmatiseringen känner igen att 'dimmelo' är andra personen singularis av imperativen av 'dire' med 'mi' och 'lo'.  
+  **Analys:** Algoritmisk avskalning av klitika (*di'* + *mi* + *lo* med *raddoppiamento sintattico*).
+- `IT-VRB-16-EX003`: *Tutti i verbi regolari condividono le stesse desinenze per ciascun tempo e modo.*  
+  **Svenska:** Alla regelbundna verb delar samma ändelser för varje tempus och modus.  
+  **Analys:** Systematisk morfologisk organisation över 21 tids- och moduskategorier i den italienska paradigmmatrisen.
+
+---
+
+## 7. Pedagogiska övningar
+
+Kontrollera din förståelse av paradigmöversikten:
+
+### Övning 1: Konditionalisens stam
+`IT-VRB-16-Q001`  
+Vilken stam delar konditionalis presens (*condizionale presente*) obligatoriskt med i det italienska verbsystemet?
+- A) **Futurumstammen** (t.ex. *canter-, vedr-, partir-, vorr-*). *(Korrekt)*
+- B) Presensstammen (*cant-, ved-, part-, volg-*).
+- C) Passato remoto-stammen (*cantav-, vid-, partii-, voll-*).
+- D) Infinitivstammen utan temavokal.
+
+*Förklaring:* Konditionalis bildas historiskt och synkront ur exakt samma modifierade stam som futurum (*andrò / andrei*, *vorrò / vorrei*).
+
+### Övning 2: Finita modus i italienskan
+`IT-VRB-16-Q002`  
+Hur många finita modus (*modi finiti*) ingår i det italienska verbsystemet?
+- A) **Fyra stycken** (indicativo, congiuntivo, condizionale, imperativo). *(Korrekt)*
+- B) Tre stycken (konditionalis räknas som underkategori till indikativ).
+- C) Sju stycken (inklusive infinitiv, particip och gerundio).
+- D) Två stycken (aktivum och passivum).
+
+*Förklaring:* Det italienska verbsystemet har fyra finita lägen (som böjs efter person och numerus) och tre infinita lägen (som saknar personböjning).
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+Svensktalande användare av italienska uppslagsverk stöter ofta på följande problem:
+
+1. **Förväxling av *parleremo* och *parleremmo*:**  
+   Skillnaden mellan ett och två *m* är monumental:
+   - *Parleremo* (ett m) = Futurum: "Vi kommer att tala".
+   - *Parleremmo* (två m) = Konditionalis: "Vi skulle tala".  
+   I svenskan finns ingen liknande konsonantkontrast mellan framtid och betingelse.
+2. **Konditionalis i bisatser med "om":**  
+   På svenska kan man säga "om jag skulle ha tid". På italienska är det absolut förbjudet att sätta konditionalis efter villkorskonjunktionen *se* – här krävs obligatoriskt **congiuntivo imperfetto**: *Se avessi tempo* (aldrig \**Se avrei tempo*).
+3. **Uppslagning av oregelbundna former:**  
+   När en student stöter på former som *seppi*, *colse*, *spense* eller *trasse*, kan man inte hitta dem i en vanlig alfabetisk ordlista utan att känna till deras infinitiver (*sapere, cogliere, spegnere, trarre*). En digital referensgrammatik måste därför tillhandahålla direkt sökbarhet på samtliga böjda former.
+
+---
+
+## 9. Kulturell och historisk kontext
+
+Striden om italienskans modus och tempus har engagerat Italiens främsta intellektuella i århundraden, från Pietro Bembos *Prose nelle quali si ragiona della volgar lingua* (1525) till Accademia della Cruscas normerande ordböcker. 
+
+Medan andra europeiska språk har avvecklat eller kraftigt reducerat konjunktiven och passiva omskrivningar, har italienskan bevarat en enastående rikedom av modala nyanser. Att behärska skillnaden mellan *credo che sia vero* (konjunktiv) och *so che è vero* (indikativ), eller mellan *se potessi* (hypotes) och *se posso* (realitet), är själva adelsmärket för en kultiverad italiensk språkanvändare.
+
+---
+
+## 10. Sammanfattning och källor
+
+### Sammanfattning
+- **7 modus och 21 kategorier:** 4 finita modus (indikativ, konjunktiv, konditionalis, imperativ) och 3 infinita (infinitiv, particip, gerundio).
+- **Konditionalis:** Delar stam med futurum och använder ändelserna *-ei, -esti, -ebbe, -emmo, -este, -ebbero*.
+- **Lemmatisering:** Digital uppslagning kräver en trestegsalgoritm: avskiljning av enklitika (*dimmelo* $\rightarrow$ *di' + mi + lo*), apokopåterställning och basmappning.
+- **Kvalitetsgrind:** Äkta luckor i defekta verb särskiljs från databastekniskt overifierade former.
+
+### Källhänvisningar
+- **Serianni (1989):** *Grammatica italiana*, kap. XI (Il verbo), §§ 1–15 (Quadro sinottico della coniugazione).
+- **Salvi & Vanelli (2004):** *Nuova grammatica italiana*, kapitel 4.1 (I modi e i tempi del verbo italiano).
+- **Maiden & Robustelli (2007):** *A Reference Grammar of Modern Italian*, kapitel 6 och appendix (Verb tables).
+- **Renzi, Salvi & Cardinaletti (GGIC, 1988–1995):** *Grande grammatica italiana di consultazione*, vol. I–III.

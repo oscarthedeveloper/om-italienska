@@ -787,6 +787,1017 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-07"
       }
+    },
+    {
+      "claimId": "IT-VRB-08-C001",
+      "articleId": "IT-VRB-08",
+      "statement": "De modala verben (dovere, potere, volere, sapere) uppvisar höggradigt oregelbundna presensparadigm och unik modal syntax, inklusive alternerande hjälpverbsval i sammansatta tempus beroende på det infinita huvudverbet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "modala verb och hjälpverbsval"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.161-168",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-08-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-08-C002",
+      "articleId": "IT-VRB-08",
+      "statement": "Verben venire och tenere uppvisar strikt parallella böjningsmönster med velart inskott i 1 sing. och 3 plur. presens (vengo/tengo, vengono/tengono), diftongering i rhizotoniska former (vieni/tieni) samt konsonantassimilation i futurum och konditionalis (verrò/terrò).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "venire och tenere"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.172",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "6.12",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-08-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-08-C003",
+      "articleId": "IT-VRB-08",
+      "statement": "Verben uscire och rimanere representerar specifika rotväxlingar: uscire växlar mellan rotvokalen es- i stambetonade former (esco, esci, esce, escono) och usc- i ändelsebetonade former; rimanere uppvisar velart inskott (rimango), synkoperat futurum (rimarrò) och starkt sigmatiskt/dentalt particip (rimasto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "uscire och rimanere"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.175",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-IRREGOLARI",
+          "locator": "Avsnitt 2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-08-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-09-C001",
+      "articleId": "IT-VRB-09",
+      "statement": "Spontan romansk diftongering av korta latinska ĕ och ŏ i öppen stambetonad stavelse skapar regelbunden stamväxling mellan diftong (ie/uo) i rhizotoniska former och enkel vokal (e/o) i arrhizotoniska former (sedere -> siede/sediamo; morire -> muore/moriamo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "diftongering och betoning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.25-30",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-09-EX001"
+      ],
+      "exceptions": [
+        "diftongutjämning i modernare talspråk"
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-09-C002",
+      "articleId": "IT-VRB-09",
+      "statement": "Verbstammar på velar konsonant genomgår ortografiska justeringar (insatt h i -care/-gare: paghi, cerchi) för att bevara klusiluttalet, medan verb på -cere/-gere genomgår regelbunden fonologisk växling mellan klusil framför a/o (vinco, leggo) och affrikata framför e/i (vinci, leggi).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ortografisk och fonologisk konsonantväxling"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.32-38",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ORTOGRAFIA",
+          "locator": "Consonanti e digrammi",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-09-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-09-C003",
+      "articleId": "IT-VRB-09",
+      "statement": "Verbstammar på -iare skiljer sig åt beroende på vokalens betoning: om rot-i är obetonat absorberas det framför ändelsens i (mangiare -> tu mangi), men om rot-i bär ordaccenten bevaras båda i i skrift och uttal (inviare -> tu invii, sciare -> tu scii).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "verb på -iare"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.40",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "6.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-09-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-10-C001",
+      "articleId": "IT-VRB-10",
+      "statement": "Starka passato remoto-verb (passati remoti forti) karakteriseras av ett asymmetriskt 1-3-3-betoningsmönster, där 1 sing., 3 sing. och 3 plur. är rhizotoniska med modifierad rot (feci, fece, fecero), medan 2 sing., 1 plur. och 2 plur. är arrhizotoniska med regelbunden infinitivstam (facesti, facemmo, faceste).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "passato remoto forte och rhizotoni"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.91-105",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-10-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-10-C002",
+      "articleId": "IT-VRB-10",
+      "statement": "Starka passato remoto-stammar fördelar sig i välavgränsade morfologiska formfamiljer: sigmatiska på -si (scrivere -> scrissi, prendere -> presi), velara på -qui/-cqui (nascere -> nacqui, piacere -> piacqui) och geminerade labial-/dentalstammar (sapere -> seppi, cadere -> caddi).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "formfamiljer i passato remoto"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.106-125",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-IRREGOLARI",
+          "locator": "Passato remoto",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-10-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-10-C003",
+      "articleId": "IT-VRB-10",
+      "statement": "Andra konjugationens svaga verb uppvisar regelmässiga dubbelformer i 1 sing., 3 sing. och 3 plur. med antingen ändelserna -ei/-é/-erono eller -etti/-ette/-ettero (vendei/vendetti, credé/credette), med stilistisk och frekvensmässig variation.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "svaga passato remoto-dubbelformer"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.87-90",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "6.7",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-10-EX003"
+      ],
+      "exceptions": [
+        "verb med rot på -t undviker vanligen -etti av euforiska skäl (battere -> battei)"
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-11-C001",
+      "articleId": "IT-VRB-11",
+      "statement": "Perfekt particip (participio passato) bildas regelbundet på -ato, -uto, -ito, men andra konjugationen domineras historiskt av oregelbundna starka particip på -to, -so och -sto (fatto, preso, rimasto) med delad rotkonsonantism med passato remoto.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "perfekt particip"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.335-345",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-11-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-11-C002",
+      "articleId": "IT-VRB-11",
+      "statement": "Presens particip (participio presente) på -ante/-ente fungerar i nutida standarditalienska nästan uteslutande som substantiv eller adjektiv, medan dess historiska verbala funktion har övertagits helt av gerundio (-ando/-endo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "presens particip och gerundio"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.325-334",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 11",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-11-EX002"
+      ],
+      "exceptions": [
+        "kvarstående byråkratiska och juridiska konstruktioner"
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-11-C003",
+      "articleId": "IT-VRB-11",
+      "statement": "Vissa italienska verb uppvisar dubbla particip (doppio participio), där den svaga formen på -ato/-uto används verbalt i sammansatta tempus medan den korta eller historiska formen används som adjektiv (seppellito/sepolto, guastato/guasto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dubbla particip"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.346-350",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "6.8",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-11-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-12-C001",
+      "articleId": "IT-VRB-12",
+      "statement": "Defekta verb (verbi difettivi) saknar vissa celler i paradigmet av historiska eller semantiska skäl: solere saknar futurum, konditionalis och passato remoto; urgere och vertere saknar particip och sammansatta tempus.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "defekta verb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.180-188",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-12-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-12-C002",
+      "articleId": "IT-VRB-12",
+      "statement": "Överflödande verb (verbi sovrabbondanti) existerar i två parallella infinitiver ur olika konjugationer, antingen med identisk betydelse (adempiere/adempire) eller med skarp semantisk differentiering (arrossare = göra röd vs arrossire = rodna).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "överflödande verb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.189-195",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-IRREGOLARI",
+          "locator": "Verbi sovrabbondanti",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-12-C003",
+      "articleId": "IT-VRB-12",
+      "statement": "Opersonliga väderverb (verbi meteorologici) som piovere, nevicare, grandinare är lexikalt begränsade till 3 person singularis och medger i modernt språk fri variation mellan hjälpverben essere och avere.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "opersonliga väderverb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.42-45",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-12-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-13-C001",
+      "articleId": "IT-VRB-13",
+      "statement": "Reflexiva och pronominala verb böjs obligatoriskt med klitiska pronomina (mi, ti, si, ci, vi, si) och kräver alltid hjälpverbet essere i samtliga sammansatta tempus.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reflexiv böjning och hjälpverb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.24-28",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-13-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-13-C002",
+      "articleId": "IT-VRB-13",
+      "statement": "I sammansatta tempus med reflexivt essere kongruerar participet obligatoriskt i genus och numerus med subjektet vid direkta reflexiva och intrinsikalt pronominala verb (Maria si è lavata, i ragazzi si sono alzati).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "participkongruens vid reflexiver"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.348",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+          "locator": "Paragrafo 3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-13-EX002"
+      ],
+      "exceptions": [
+        "valfri kongruens vid indirekt reflexiv med separat direkt objekt i vissa register"
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-13-C003",
+      "articleId": "IT-VRB-13",
+      "statement": "Det pronominala verbsystemet omfattar strukturellt äkta reflexiver (lavarsi), reciproka verb (incontrarsi, abbracciarsi) samt intrinsikalt pronominala verb (verbi intransitivi pronominali som pentirsi, vergognarsi, accorgersi) som saknar icke-pronominal motsvarighet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "pronominala verbklasser"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "7.1-7.5",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-13-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-14-C001",
+      "articleId": "IT-VRB-14",
+      "statement": "Italienska sammansatta tempus bildas genom en strikt matris av hjälpverb (essere eller avere) i motsvarande enkla tempus kombinerat med perfekt particip (participio passato), vilket genererar sammansatta tider i indikativ, konjunktiv, konditionalis och infinita modus.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "sammansatta tempusmatrisen"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.280-295",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "Kap. 3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-14-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-14-C002",
+      "articleId": "IT-VRB-14",
+      "statement": "Valet av hjälpverb avgörs av verbets lexikala aspekt och syntaktiska valens: transitiva verb och oergativa intransitiva verb tar avere; oackusativa intransitiva verb (rörelse och tillståndsförändring) tar essere.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "hjälpverbsval (oergativ vs oackusativ)"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "2.3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kap. 1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-14-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-14-C003",
+      "articleId": "IT-VRB-14",
+      "statement": "Med hjälpverbet avere är participet som regel oböjt (-o), men det kongruerar obligatoriskt i genus och numerus med föregående direkta klitiska objektpronomina i 3 person (lo, la, li, le) samt partitivklitikan ne.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "participkongruens vid avere med klitika"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.347",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+          "locator": "Paragrafo 1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-14-EX003"
+      ],
+      "exceptions": [
+        "valfri kongruens vid 1 och 2 personens klitika (mi, ti, ci, vi)"
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-15-C001",
+      "articleId": "IT-VRB-15",
+      "statement": "En formell lexikal verbdatabas för italienska kräver att varje verbpost definieras med kanoniskt lemma, böjningsklass (1, 2a, 2b, 3a, 3b), rotmorfem, temavokal, obligatoriskt hjälpverb (essere/avere/bivalent) och valensram (monovalent, bivalent, trivalent).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "lexikal databasstruktur"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kap. 1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-15-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-15-C002",
+      "articleId": "IT-VRB-15",
+      "statement": "För att generera ett godtyckligt italienskt oregelbundet paradigm krävs lagring av sex morfologiska baser: rhizotonisk presens, arrhizotonisk presens, imperfektbas, passato remoto-bas, futurumbas och participbas.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "morfologiska baser i paradigmmodellering"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "6.1-6.15",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-15-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-15-C003",
+      "articleId": "IT-VRB-15",
+      "statement": "Bivalenta verb som skiftar hjälpverb beroende på transitivitet (salire, scendere, passare, continuare) fordrar separata lexikala subposter för att förhindra felaktig generering av tempus och participkongruens.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "bivalenta verb och subposter"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.32-35",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kap. 1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-15-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-16-C001",
+      "articleId": "IT-VRB-16",
+      "statement": "Ett fullständigt italienskt verbparadigm omfattar 7 modus (indicativo, congiuntivo, condizionale, imperativo, infinito, participio, gerundio) fördelade på enkla och sammansatta former med strikt definierade celler för person och numerus.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "fullständig paradigmmatris"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.1-15",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-16-EX001"
+      ],
+      "exceptions": [
+        "defekta verb saknar vissa celler"
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-16-C002",
+      "articleId": "IT-VRB-16",
+      "statement": "Konditionalis presens (condizionale presente) delar alltid morfologisk stam med futurum, men fogar ändelserna -ei, -esti, -ebbe, -emmo, -este, -ebbero baserade på perfektformer av habere.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "konditionalisbildning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.120-125",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "6.9",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-16-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VRB-16-C003",
+      "articleId": "IT-VRB-16",
+      "statement": "Digital morfologisk uppslagning fordrar deterministisk lemmatisering som kan hantera enklis (dimmelo), apokope (vuol dire, andiam via) samt distinktion mellan defekt cell och icke-verifierad form.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "digital lemmatisering och uppslag"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "6.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VRB-16-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

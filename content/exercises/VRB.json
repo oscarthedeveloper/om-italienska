@@ -406,6 +406,528 @@
       ],
       "solution": "traggo",
       "explanation": "Trarre bildar presens med velarinskotten traggo och traggono."
+    },
+    {
+      "exerciseId": "IT-VRB-08-Q001",
+      "articleId": "IT-VRB-08",
+      "claimIds": [
+        "IT-VRB-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera den korrekta stambetonade formen av verbet uscire.",
+      "prompt": "Vilken rotvokal uppvisar verbet 'uscire' i stambetonade presensformer (forme rizotoniche)?",
+      "options": [
+        {
+          "text": "es- (t.ex. esco, esci, esce)",
+          "correct": true,
+          "feedback": "Korrekt! I stambetonade personer växlar vokalen till es-, medan ändelsebetonade former har usc- (usciamo, uscite)."
+        },
+        {
+          "text": "usc- (t.ex. usco, usci, usce)",
+          "correct": false,
+          "feedback": "Fel. Formerna *usco och *usce existerar inte i modern italienska."
+        },
+        {
+          "text": "isc- (t.ex. isco, isci, isce)",
+          "correct": false,
+          "feedback": "Fel. Infixet -isc- hör till tredje konjugationens inkoativa klass, inte till uscire."
+        }
+      ],
+      "solution": "es- (t.ex. esco, esci, esce)",
+      "explanation": "Verbet uscire härstammar från latinets exire och har rotvokalen es- i alla stambetonade presensformer."
+    },
+    {
+      "exerciseId": "IT-VRB-08-Q002",
+      "articleId": "IT-VRB-08",
+      "claimIds": [
+        "IT-VRB-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt futurumform för verbet venire.",
+      "prompt": "Hur bildas futurum av verbet 'venire' i första person singularis?",
+      "options": [
+        {
+          "text": "verrò",
+          "correct": true,
+          "feedback": "Korrekt! Konsonantklustret -nr- assimilerades historiskt till dubbelkonsonanten -rr- (venire-ò -> ven'rò -> verrò)."
+        },
+        {
+          "text": "venirò",
+          "correct": false,
+          "feedback": "Fel. Temavokalen synkoperas och konsonanten assimileras obligatoriskt."
+        },
+        {
+          "text": "venerò",
+          "correct": false,
+          "feedback": "Fel. *Venerò förekommer inte."
+        }
+      ],
+      "solution": "verrò",
+      "explanation": "Både venire och tenere synkoperar temavokalen i futurum och assimilerar n till r, vilket ger verrò och terrò."
+    },
+    {
+      "exerciseId": "IT-VRB-09-Q001",
+      "articleId": "IT-VRB-09",
+      "claimIds": [
+        "IT-VRB-09-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förklara den ortografiska skillnaden mellan tu mangi och tu invii.",
+      "prompt": "Varför skrivs 'tu mangi' med ett i, medan 'tu invii' skrivs med två i?",
+      "options": [
+        {
+          "text": "I mangiare är i obetonat och absorberas, medan i inviare bär ordaccenten och bevaras.",
+          "correct": true,
+          "feedback": "Korrekt! I inviare faller betoning på i (io invìo), vilket gör att ändelsens i inte absorberas (tu invìi)."
+        },
+        {
+          "text": "Det är ett godtyckligt undantag i italiensk rättskrivning.",
+          "correct": false,
+          "feedback": "Fel. Det styrs helt av fonologisk betoning."
+        },
+        {
+          "text": "Inviare är ett franskt lånord.",
+          "correct": false,
+          "feedback": "Fel. Inviare är ett genuint latinskt/romanskt verb."
+        }
+      ],
+      "solution": "I mangiare är i obetonat och absorberas, medan i inviare bär ordaccenten och bevaras.",
+      "explanation": "Ett obetonat rot-i absorberas alltid framför böjningsändelsens i, medan ett betonat i obligatoriskt behålls i skrift och uttal."
+    },
+    {
+      "exerciseId": "IT-VRB-09-Q002",
+      "articleId": "IT-VRB-09",
+      "claimIds": [
+        "IT-VRB-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera diftongeringen i verbet morire.",
+      "prompt": "I vilka personer uppträder diftongen 'uo' i presens indikativ av 'morire'?",
+      "options": [
+        {
+          "text": "I alla stambetonade personer (io muoio, tu muori, lui muore, loro muoiono).",
+          "correct": true,
+          "feedback": "Korrekt! Diftongeringen uo uppträder uteslutande när ordets betoning faller på stammen."
+        },
+        {
+          "text": "I samtliga sex personer i paradigmet.",
+          "correct": false,
+          "feedback": "Fel. 1 och 2 person plural är ändelsebetonade och har monoftong: moriamo, morite."
+        },
+        {
+          "text": "Enbart i första person singularis.",
+          "correct": false,
+          "feedback": "Fel. Diftongen finns i alla rhizotoniska former."
+        }
+      ],
+      "solution": "I alla stambetonade personer (io muoio, tu muori, lui muore, loro muoiono).",
+      "explanation": "Diftongering av latinskt kort o och e uppträder i italienskan enbart i stambetonad öppen stavelse."
+    },
+    {
+      "exerciseId": "IT-VRB-10-Q001",
+      "articleId": "IT-VRB-10",
+      "claimIds": [
+        "IT-VRB-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera betoningsmönstret i ett starkt passato remoto.",
+      "prompt": "Vilka personer i ett starkt passato remoto (passato remoto forte) har stambetoning (forme rizotoniche)?",
+      "options": [
+        {
+          "text": "1 person singular, 3 person singular och 3 person plural (1-3-3-mönstret).",
+          "correct": true,
+          "feedback": "Korrekt! Formerna feci, fece, fecero är stambetonade, medan facesti, facemmo, faceste är ändelsebetonade."
+        },
+        {
+          "text": "Samtliga personer i singularis.",
+          "correct": false,
+          "feedback": "Fel. 2 person singularis (facesti) är alltid ändelsebetonad."
+        },
+        {
+          "text": "Bara 1 person singularis.",
+          "correct": false,
+          "feedback": "Fel. 3 person singular och 3 person plural delar samma stambetonade bas."
+        }
+      ],
+      "solution": "1 person singular, 3 person singular och 3 person plural (1-3-3-mönstret).",
+      "explanation": "Alla starka passati remoti i italienskan följer den fixa asymmetrin 1-3-3 med rotbetoning i io, lui/lei och loro."
+    },
+    {
+      "exerciseId": "IT-VRB-10-Q002",
+      "articleId": "IT-VRB-10",
+      "claimIds": [
+        "IT-VRB-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm formfamiljen för passato remoto av nascere.",
+      "prompt": "Vilken konsonantisk rotförändring uppvisar passato remoto av 'nascere' (io nacqui)?",
+      "options": [
+        {
+          "text": "En labiovelar stam på -cqu- (velar formfamilj).",
+          "correct": true,
+          "feedback": "Korrekt! Nascere bildar nacqui, nacque, nacquero ur latinets nati-stam och analogi med piacqui."
+        },
+        {
+          "text": "En sigmatisk stam på -si.",
+          "correct": false,
+          "feedback": "Fel. Sigmatisk stam har t.ex. scrivere -> scrissi."
+        },
+        {
+          "text": "En dental stam på -etti.",
+          "correct": false,
+          "feedback": "Fel. Nascere har starkt passato remoto, inte svagt på -etti."
+        }
+      ],
+      "solution": "En labiovelar stam på -cqu- (velar formfamilj).",
+      "explanation": "Verben nascere, piacere, tacere och giacere bildar passato remoto med labiovelar konsonantism på -cqui."
+    },
+    {
+      "exerciseId": "IT-VRB-11-Q001",
+      "articleId": "IT-VRB-11",
+      "claimIds": [
+        "IT-VRB-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm funktionen för italienskans participio presente i modern italienska.",
+      "prompt": "Vilken är den primära syntaktiska funktionen för presens particip (participio presente) i dagens italienska?",
+      "options": [
+        {
+          "text": "Den fungerar i första hand som adjektiv eller substantiv (t.ex. un libro interessante, il cantante).",
+          "correct": true,
+          "feedback": "Korrekt! Den rent verbala funktionen uttrycks i modernt språk med gerundio (-ando, -endo)."
+        },
+        {
+          "text": "Den bildar sammansatta pågående tempus tillsammans med stare.",
+          "correct": false,
+          "feedback": "Fel. Pågående tempus bildas med stare + gerundio (sto parlando)."
+        },
+        {
+          "text": "Den används för att bilda passivum.",
+          "correct": false,
+          "feedback": "Fel. Passivum bildas med perfekt particip (essere + participio passato)."
+        }
+      ],
+      "solution": "Den fungerar i första hand som adjektiv eller substantiv (t.ex. un libro interessante, il cantante).",
+      "explanation": "Presens particip har i standarditalienska nästan helt förlorat sin verbala satsbildande roll och lexico-syntaktiskt övergått till adjektiv och nominaler."
+    },
+    {
+      "exerciseId": "IT-VRB-11-Q002",
+      "articleId": "IT-VRB-11",
+      "claimIds": [
+        "IT-VRB-11-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt particip för verbet seppellire i verbal kontext.",
+      "prompt": "Vilket particip av 'seppellire' används som verbal form i sammansatta tempus (t.ex. 'de har begravt skatten')?",
+      "options": [
+        {
+          "text": "seppellito",
+          "correct": true,
+          "feedback": "Korrekt! Hanno seppellito il tesoro. Den korta formen 'sepolto' används främst som adjektiv (il corpo sepolto)."
+        },
+        {
+          "text": "sepolto",
+          "correct": false,
+          "feedback": "Fel. Sepolto fungerar idag huvudsakligen som adjektiv."
+        },
+        {
+          "text": "seppelluto",
+          "correct": false,
+          "feedback": "Fel. *Seppelluto existerar inte."
+        }
+      ],
+      "solution": "seppellito",
+      "explanation": "Vid dubbla particip används den regelbundna svaga formen på -ato/-uto/-ito normalt i de aktiva verbala sammansatta tiderna."
+    },
+    {
+      "exerciseId": "IT-VRB-12-Q001",
+      "articleId": "IT-VRB-12",
+      "claimIds": [
+        "IT-VRB-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj betydelsen mellan arrossare och arrossire.",
+      "prompt": "Vilken semantisk och syntaktisk skillnad föreligger mellan de överflödande verben 'arrossare' och 'arrossire'?",
+      "options": [
+        {
+          "text": "'arrossare' är transitivt ('göra röd'), medan 'arrossire' är intransitivt ('bli röd, rodna').",
+          "correct": true,
+          "feedback": "Korrekt! Il sole arrossa la pelle (transitivt), men la ragazza arrossisce (intransitivt)."
+        },
+        {
+          "text": "De är exakta synonymer utan någon skillnad.",
+          "correct": false,
+          "feedback": "Fel. De skiljer sig fundamentalt i transitivitet och betydelse."
+        },
+        {
+          "text": "'arrossare' används bara om människor.",
+          "correct": false,
+          "feedback": "Fel. Det är arrossire som typiskt betecknar mänsklig rodnad."
+        }
+      ],
+      "solution": "'arrossare' är transitivt ('göra röd'), medan 'arrossire' är intransitivt ('bli röd, rodna').",
+      "explanation": "Vissa överflödande verb differentieras semantiskt så att första konjugationen är transitiv och tredje konjugationen intransitiv/inkoativ."
+    },
+    {
+      "exerciseId": "IT-VRB-12-Q002",
+      "articleId": "IT-VRB-12",
+      "claimIds": [
+        "IT-VRB-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera egenskaperna hos det defekta verbet solere.",
+      "prompt": "Vilka tempus saknas helt i böjningen av det defekta verbet 'solere' (att bruka)?",
+      "options": [
+        {
+          "text": "Futurum, konditionalis och passato remoto.",
+          "correct": true,
+          "feedback": "Korrekt! Solere förekommer i modernt språk i presens (suole), imperfekt (soleva) och sammansatt perfekt med solito (è solito)."
+        },
+        {
+          "text": "Bara imperativ.",
+          "correct": false,
+          "feedback": "Fel. Det saknar hela serier av finita tempus."
+        },
+        {
+          "text": "Presens indikativ.",
+          "correct": false,
+          "feedback": "Fel. Presens är det vanligaste tempuset för verbet."
+        }
+      ],
+      "solution": "Futurum, konditionalis och passato remoto.",
+      "explanation": "Verbet solere är klassiskt defekt och saknar futurum, konditionalis samt passato remoto i standardspråket."
+    },
+    {
+      "exerciseId": "IT-VRB-13-Q001",
+      "articleId": "IT-VRB-13",
+      "claimIds": [
+        "IT-VRB-13-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt hjälpverb för reflexiva verb.",
+      "prompt": "Vilket hjälpverb krävs obligatoriskt i sammansatta tempus för alla reflexiva och pronominala verb i italienskan?",
+      "options": [
+        {
+          "text": "essere",
+          "correct": true,
+          "feedback": "Korrekt! Alla reflexiva konstruktioner kräver alltid essere (t.ex. mi sono lavato, si sono alzati)."
+        },
+        {
+          "text": "avere",
+          "correct": false,
+          "feedback": "Fel. Avere kan aldrig användas med äkta reflexiva verb i italienska."
+        },
+        {
+          "text": "stare",
+          "correct": false,
+          "feedback": "Fel. Stare är inte ett tempusbildande hjälpverb."
+        }
+      ],
+      "solution": "essere",
+      "explanation": "Reflexiva och pronominala verb tar undantagslöst essere som hjälpverb i italiensk standardgrammatik."
+    },
+    {
+      "exerciseId": "IT-VRB-13-Q002",
+      "articleId": "IT-VRB-13",
+      "claimIds": [
+        "IT-VRB-13-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm participets ändelse i en reflexiv sats.",
+      "prompt": "Hur böjs participet i meningen: 'Le ragazze si sono (alzare) presto'?",
+      "options": [
+        {
+          "text": "alzate (feminint plural på -e)",
+          "correct": true,
+          "feedback": "Korrekt! Eftersom subjektet är feminint plural (le ragazze) och hjälpverbet är essere kongruerar participet till alzate."
+        },
+        {
+          "text": "alzati (maskulint plural på -i)",
+          "correct": false,
+          "feedback": "Fel. Subjektet är feminint."
+        },
+        {
+          "text": "alzato (neutralt/maskulint singular på -o)",
+          "correct": false,
+          "feedback": "Fel. Med essere är participet aldrig oböjt."
+        }
+      ],
+      "solution": "alzate (feminint plural på -e)",
+      "explanation": "Vid reflexiva verb med hjälpverbet essere kongruensböjs participet i genus och numerus efter subjektet."
+    },
+    {
+      "exerciseId": "IT-VRB-14-Q001",
+      "articleId": "IT-VRB-14",
+      "claimIds": [
+        "IT-VRB-14-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj hjälpverb för det intransitiva verbet camminare.",
+      "prompt": "Vilket hjälpverb används i passato prossimo för det intransitiva oergativa verbet 'camminare' (att gå/promenera)?",
+      "options": [
+        {
+          "text": "avere (abbiamo camminato)",
+          "correct": true,
+          "feedback": "Korrekt! Camminare är ett oergativt verb som betecknar ren aktivitet utan resultat- eller tillståndsförändring och tar därför avere."
+        },
+        {
+          "text": "essere (siamo camminati)",
+          "correct": false,
+          "feedback": "Fel. Rörelseverb som betecknar ren aktivitet utan riktning/mål (camminare, viaggiare, nuotare) tar avere."
+        },
+        {
+          "text": "Både essere och avere helt fritt.",
+          "correct": false,
+          "feedback": "Fel. Normen kräver strikt avere för camminare."
+        }
+      ],
+      "solution": "avere (abbiamo camminato)",
+      "explanation": "Intransitiva verb delas i oackusativa (riktad rörelse/förändring -> essere) och oergativa (aktivitet utan mål -> avere)."
+    },
+    {
+      "exerciseId": "IT-VRB-14-Q002",
+      "articleId": "IT-VRB-14",
+      "claimIds": [
+        "IT-VRB-14-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera när participet måste kongruera med hjälpverbet avere.",
+      "prompt": "I vilket av följande fall är participkongruens obligatorisk när hjälpverbet är 'avere'?",
+      "options": [
+        {
+          "text": "När ett föregående direkt objektpronomen i 3 person (lo, la, li, le) står före verbet.",
+          "correct": true,
+          "feedback": "Korrekt! T.ex. 'Hai visto Maria? Sì, l'ho vista' eller 'I libri? Li ho letti'."
+        },
+        {
+          "text": "När subjektet är ett feminint substantiv.",
+          "correct": false,
+          "feedback": "Fel. Subjektets genus påverkar inte participet vid avere."
+        },
+        {
+          "text": "När objektet står efter verbet.",
+          "correct": false,
+          "feedback": "Fel. Efterställt objekt utlöser inte obligatorisk kongruens i modern standard (ho mangiato una mela)."
+        }
+      ],
+      "solution": "När ett föregående direkt objektpronomen i 3 person (lo, la, li, le) står före verbet.",
+      "explanation": "Föregående klitiska direkta pronomen i 3 person (lo, la, li, le) och ne tvingar fram participkongruens även med avere."
+    },
+    {
+      "exerciseId": "IT-VRB-15-Q001",
+      "articleId": "IT-VRB-15",
+      "claimIds": [
+        "IT-VRB-15-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera bivalent verbspecifikation i lexikonet.",
+      "prompt": "Varför måste ett verb som 'salire' modelleras med bivalent lexikal specifikation i en verbdatabas?",
+      "options": [
+        {
+          "text": "Eftersom det kan ta både essere (intransitiv rörelse: è salito) och avere (transitiv: ha salito le scale).",
+          "correct": true,
+          "feedback": "Korrekt! Hjälpverbsval och syntax beror på om verbet används transitivt eller intransitivt."
+        },
+        {
+          "text": "Eftersom det har två olika infinitivändelser.",
+          "correct": false,
+          "feedback": "Fel. Infinitiven är alltid salire."
+        },
+        {
+          "text": "Eftersom det är ett defekt verb.",
+          "correct": false,
+          "feedback": "Fel. Salire har ett fullständigt paradigm."
+        }
+      ],
+      "solution": "Eftersom det kan ta både essere (intransitiv rörelse: è salito) och avere (transitiv: ha salito le scale).",
+      "explanation": "Bivalenta verb kräver dubbla subposter eller syntaktiska regler i lexikonet eftersom deras valens och hjälpverb är kontextberoende."
+    },
+    {
+      "exerciseId": "IT-VRB-15-Q002",
+      "articleId": "IT-VRB-15",
+      "claimIds": [
+        "IT-VRB-15-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera de morfologiska baserna för paradigmmodellering.",
+      "prompt": "Hur många fundamentala morfologiska baser fordras för att deterministiskt generera ett fullständigt oregelbundet italienskt verbparadigm?",
+      "options": [
+        {
+          "text": "Sex baser (rhizotonisk presens, arrhizotonisk presens, imperfekt, passato remoto, futurum och particip).",
+          "correct": true,
+          "feedback": "Korrekt! Dessa sex baser fångar alla historiska och synkrona stamförändringar i italienskan."
+        },
+        {
+          "text": "Bara en enda infinitivbas.",
+          "correct": false,
+          "feedback": "Fel. Ur enbart infinitiv kan man inte härleda oregelbundna former som seppi eller rimasto."
+        },
+        {
+          "text": "Tolv baser.",
+          "correct": false,
+          "feedback": "Fel. Sex baser är det optimala teoretiska och datavetenskapliga minimet."
+        }
+      ],
+      "solution": "Sex baser (rhizotonisk presens, arrhizotonisk presens, imperfekt, passato remoto, futurum och particip).",
+      "explanation": "De sex baserna täcker alla morfologiska alternanser i det italienska verbsystemet."
+    },
+    {
+      "exerciseId": "IT-VRB-16-Q001",
+      "articleId": "IT-VRB-16",
+      "claimIds": [
+        "IT-VRB-16-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förklara bildningen av konditionalis presens.",
+      "prompt": "Vilken stam delar konditionalis presens (condizionale presente) obligatoriskt med i det italienska verbsystemet?",
+      "options": [
+        {
+          "text": "Futurumstammen (t.ex. canter-, vedr-, partir-, vorr-).",
+          "correct": true,
+          "feedback": "Korrekt! Konditionalis och futurum bildas alltid ur exakt samma modifierade stam."
+        },
+        {
+          "text": "Presensstammen.",
+          "correct": false,
+          "feedback": "Fel. Presensstammen tar inte konditionalisändelserna."
+        },
+        {
+          "text": "Passato remoto-stammen.",
+          "correct": false,
+          "feedback": "Fel. Passato remoto har en helt annan historisk rot."
+        }
+      ],
+      "solution": "Futurumstammen (t.ex. canter-, vedr-, partir-, vorr-).",
+      "explanation": "Historiskt bildades både futurum och konditionalis av infinitiven plus habere, vilket gör att de delar identisk stam (t.ex. andrò / andrei)."
+    },
+    {
+      "exerciseId": "IT-VRB-16-Q002",
+      "articleId": "IT-VRB-16",
+      "claimIds": [
+        "IT-VRB-16-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Räkna de finita modusen i italienskan.",
+      "prompt": "Hur många finita modus (modi finiti) ingår i det italienska verbsystemet?",
+      "options": [
+        {
+          "text": "Fyra stycken (indicativo, congiuntivo, condizionale, imperativo).",
+          "correct": true,
+          "feedback": "Korrekt! De övriga tre (infinito, participio, gerundio) är infinita (icke-finita)."
+        },
+        {
+          "text": "Tre stycken.",
+          "correct": false,
+          "feedback": "Fel. Konditionalis räknas i modern italiensk grammatik som ett eget självständigt modus."
+        },
+        {
+          "text": "Sju stycken.",
+          "correct": false,
+          "feedback": "Fel. Sju är det totala antalet modus (finita plus infinita)."
+        }
+      ],
+      "solution": "Fyra stycken (indicativo, congiuntivo, condizionale, imperativo).",
+      "explanation": "Italienskan har fyra finita modus som böjs i person och numerus, samt tre infinita modus."
     }
   ]
 }
