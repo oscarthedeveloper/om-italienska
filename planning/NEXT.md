@@ -1,20 +1,19 @@
-# Nästa etapp: Batch 51 — Modul SUB Del 2 (IT-SUB-06..10: Kausala, finala, konsekutiva, koncessiva, modala och instrumentella satser)
+# Nästa etapp: Batch 52 — Modul SUB Del 3 (IT-SUB-11..14: Komparativa bisatser, proportionella konstruktioner, exklusiva satser och bisatshierarki — FINAL FÖR MODUL SUB!)
 
 ## Mål
-Fortsätta produktionen av **Modul SUB (Bisatser och periodbyggnad)** inom **Produktionsvåg 3** genom att författa och validera nästa 5 artiklar (`IT-SUB-06` t.o.m. `IT-SUB-10`). Därmed når modulen 10 av 14 artiklar, och projektet når **288 validerade artiklar (72,7 %)**.
+Fullborda **Modul SUB (Bisatser och periodbyggnad)** inom **Produktionsvåg 3** genom att författa och validera de sista 4 artiklarna (`IT-SUB-11` t.o.m. `IT-SUB-14`). Därmed blir Modul SUB projektets **22:a fullbordade modul (14 av 14 artiklar, 100 %)**, och projektet når **292 validerade artiklar (73,7 %)**.
 
-## Omfattning i Batch 51
-1. **IT-SUB-06: Kausala satser** (*Le proposizioni causali*: *perché, poiché, giacché, siccome, visto che, dato che*; orsakskonjunktioner, ordföljdsrestriktioner, modus och gerundial kausalitet).
-2. **IT-SUB-07: Finala satser** (*Le proposizioni finali*: avsikt och syfte med *affinché, perché* + konjunktiv; implicit form med *per, a, onde, al fine di* + infinitiv).
-3. **IT-SUB-08: Konsekutiva satser** (*Le proposizioni consecutive*: följd och konsekvens med *così... che, tanto... che, al punto che*; modusval och infinitiv med *da*).
-4. **IT-SUB-09: Koncessiva satser** (*Le proposizioni concessive*: medgivande med *benché, sebbene, quantunque, nonostante, malgrado che* + konjunktiv; faktiska medgivanden med *anche se* + indikativ; implicita former med *pur* + gerundium).
-5. **IT-SUB-10: Modala och instrumentella satser** (*Le proposizioni modali e strumentali*: sätt och medel med *come, nel modo in cui*, gerundium och infinitiv med *con, a furia di*).
+## Omfattning i Batch 52
+1. **IT-SUB-11: Komparativa bisatser** (*Le proposizioni comparative*: jämförelser med *più... di quanto / che non*, *meno... di quanto*, *tanto... quanto*, *così... come*; modusval mellan konjunktiv och indikativ, pleonastiskt *non*).
+2. **IT-SUB-12: Proportionella konstruktioner** (*Le proposizioni correlative e proporzionali*: parallell utveckling med *a mano a mano che, man mano che, via via che, quanto più... tanto più*; tempus och ordföljd).
+3. **IT-SUB-13: Exklusiva och förbehållssatser** (*Le proposizioni eccettuative, limitative ed esclusive*: undantag och begränsningar med *senza che, salvo che, a meno che non, tranne che, fuorché, per quanto*; negerat förbehåll och konjunktiv).
+4. **IT-SUB-14: Textens bisatshierarki och periodbyggnad** (*La struttura del periodo e la gerarchia ipotattica*: periodens arkitektur, huvudsatser, samordnade bisatser, underordningsgrader (1:a, 2:a, 3:e graden), parenteser och textrytm).
 
-## Arbetsmoment i Batch 51
-1. Berika `content/claims/SUB.json` med 15 atomära claims för `IT-SUB-06..10` med verifierbara källreferenser (Serianni, GGIC, Salvi & Vanelli, Treccani).
-2. Berika `content/examples/SUB.json` med 15 autentiska språkexempel med glosor och syntaktisk analys.
-3. Berika `content/exercises/SUB.json` med 10 pedagogiska flervalsuppgifter med fullständiga svarsförklaringar och distinkt feedback.
-4. Författa de 5 MDX-artiklarna i `content/articles/SUB/` enligt tiopunktskontraktet.
+## Arbetsmoment i Batch 52
+1. Berika `content/claims/SUB.json` med 12 atomära claims för `IT-SUB-11..14` med verifierbara källreferenser (Serianni, GGIC, Salvi & Vanelli, Treccani).
+2. Berika `content/examples/SUB.json` med 12 autentiska språkexempel med glosor och syntaktisk analys.
+3. Berika `content/exercises/SUB.json` med 8 pedagogiska flervalsuppgifter med fullständiga svarsförklaringar och distinkt feedback.
+4. Författa de 4 MDX-artiklarna i `content/articles/SUB/` enligt tiopunktskontraktet.
 5. Sätta status till `"drafted"` och uppdatera granskningsmetadata i `content/registry/articles.json`.
-6. Köra valideringsskriptet `scripts/validate-content.js` (Mål: 288 artiklar, 0 fel, 0 varningar).
+6. Köra valideringsskriptet `scripts/validate-content.js` (Mål: 292 artiklar, 0 fel, 0 varningar).
 7. Uppdatera `planning/STATUS.md` och committa till git.

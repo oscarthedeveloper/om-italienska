@@ -341,6 +341,347 @@
       ],
       "solution": "Vänta på mig här TILLS jag kommer tillbaka (handlingen upphör när talaren återvänder).",
       "explanation": "Efter 'finché' i betydelsen 'tills/fram till dess att' används ofta ett pleonastiskt 'non' som saknar nekande kraft och enbart markerar gränspunkten för väntan."
+    },
+    {
+      "exerciseId": "IT-SUB-06-Q001",
+      "articleId": "IT-SUB-06",
+      "claimIds": [
+        "IT-SUB-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm lämplig orsakskonjunktion utifrån satsens placering.",
+      "prompt": "Vilken konjunktion är mest naturlig i satsinitial ställning: '______ piove a dirotto, è meglio rimandare la gita'?",
+      "options": [
+        {
+          "text": "Siccome (eller Poiché / Dato che, som naturligt inleder tematiska försatser)",
+          "correct": true,
+          "feedback": "Korrekt! Siccome, poiché och dato che är de etablerade konjunktionerna för att inleda en kausalsats före huvudsatsen."
+        },
+        {
+          "text": "Perché (används normalt inte i satsinitial position i standardspråk)",
+          "correct": false,
+          "feedback": "Felaktigt. Perché introducerar rematisk orsak och placeras efter huvudsatsen i vårdad italienska."
+        },
+        {
+          "text": "Affinché (final konjunktion)",
+          "correct": false,
+          "feedback": "Felaktigt. Affinché anger avsikt/syfte, inte orsak."
+        },
+        {
+          "text": "Benché (koncessiv konjunktion)",
+          "correct": false,
+          "feedback": "Felaktigt. Benché uttrycker medgivande (även om) och styr dessutom konjunktiv."
+        }
+      ],
+      "solution": "Siccome (eller Poiché / Dato che, som naturligt inleder tematiska försatser)",
+      "explanation": "I italiensk meningsbyggnad inleds försatser som anger en känd eller förutsatt orsak vanligen med 'siccome', 'poiché' eller 'dato che', medan 'perché' typiskt står efter huvudsatsen."
+    },
+    {
+      "exerciseId": "IT-SUB-06-Q002",
+      "articleId": "IT-SUB-06",
+      "claimIds": [
+        "IT-SUB-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt modus vid en förnekad orsak.",
+      "prompt": "Vilken form ska väljas i: 'Non te lo dico perché io ______ offenderti, ma per aiutarti'?",
+      "options": [
+        {
+          "text": "voglia (presens konjunktiv: förnekad/fiktiv orsak kräver konjunktiv)",
+          "correct": true,
+          "feedback": "Korrekt! När en orsak förnekas med non perché styrs ovillkorligen konjunktiv (non perché io voglia)."
+        },
+        {
+          "text": "voglio (indikativ presens)",
+          "correct": false,
+          "feedback": "Felaktigt. Indikativ anger reell orsak och kan inte användas efter förnekande non perché."
+        },
+        {
+          "text": "vorrò (futurum indikativ)",
+          "correct": false,
+          "feedback": "Felaktigt. Futurum passar inte vid förnekad avsikt."
+        },
+        {
+          "text": "volessi (imperfekt konjunktiv i nutidssammanhang)",
+          "correct": false,
+          "feedback": "Felaktigt. Presens te lo dico fordrar presens konjunktiv voglia."
+        }
+      ],
+      "solution": "voglia (presens konjunktiv: förnekad/fiktiv orsak kräver konjunktiv)",
+      "explanation": "Konstruktionen 'non perché' (inte för att...) introducerar en avvisad eller icke-reell orsak och fordrar obligatoriskt konjunktiv: 'non perché io voglia offenderti'."
+    },
+    {
+      "exerciseId": "IT-SUB-07-Q001",
+      "articleId": "IT-SUB-07",
+      "claimIds": [
+        "IT-SUB-07-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj finalt perché från kausalt perché.",
+      "prompt": "I vilken av följande meningar fungerar 'perché' FINALT och styr konjunktiv?",
+      "options": [
+        {
+          "text": "Ho abbassato la voce perché nessuno ci sentisse.",
+          "correct": true,
+          "feedback": "Korrekt! Här uttrycker perché syfte/avsikt (= affinché nessuno ci sentisse) och styr konjunktiv imperfetto (sentisse)."
+        },
+        {
+          "text": "Non sono uscito perché pioveva a dirotto.",
+          "correct": false,
+          "feedback": "Felaktigt. Här anger perché orsak och styr indikativ (pioveva)."
+        },
+        {
+          "text": "Perché non vieni anche tu stasera?",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en direkt interrogativ fråga."
+        },
+        {
+          "text": "Mi chiedo perché tu abbia fatto una simile scelta.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en indirekt fråga."
+        }
+      ],
+      "solution": "Ho abbassato la voce perché nessuno ci sentisse.",
+      "explanation": "Ett finalt 'perché' är synonymt med 'affinché' och styr obligatoriskt konjunktiv ('perché nessuno ci sentisse')."
+    },
+    {
+      "exerciseId": "IT-SUB-07-Q002",
+      "articleId": "IT-SUB-07",
+      "claimIds": [
+        "IT-SUB-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt form vid subjektsidentitet i finalsats.",
+      "prompt": "Hur uttrycks meningen 'Hon tränar varje dag för att vinna guldmedaljen' naturligast i standarditalienska?",
+      "options": [
+        {
+          "text": "Si allena ogni giorno per vincere la medaglia d'oro. (Implicit finalsats)",
+          "correct": true,
+          "feedback": "Korrekt! När huvudsatsens och finalsatsens subjekt är identiska kräver italienskan obligatoriskt per + infinitiv."
+        },
+        {
+          "text": "Si allena ogni giorno affinché lei vinca la medaglia d'oro.",
+          "correct": false,
+          "feedback": "Felaktigt. Explicit form med affinché vid subjektsidentitet betraktas som klumpigt eller felaktigt i standardnormen."
+        },
+        {
+          "text": "Si allena ogni giorno perché vince la medaglia d'oro.",
+          "correct": false,
+          "feedback": "Felaktigt. Finalsats kräver konjunktiv i explicit form, och vid subjektsidentitet ska implicit form väljas."
+        },
+        {
+          "text": "Si allena ogni giorno di vincere la medaglia d'oro.",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositionen di kan inte användas som finalsatsinledare."
+        }
+      ],
+      "solution": "Si allena ogni giorno per vincere la medaglia d'oro. (Implicit finalsats)",
+      "explanation": "Vid identiskt subjekt realiseras avsikten obligatoriskt implicit med 'per' följt av infinitiv ('per vincere')."
+    },
+    {
+      "exerciseId": "IT-SUB-08-Q001",
+      "articleId": "IT-SUB-08",
+      "claimIds": [
+        "IT-SUB-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera en korrelativ konsekutiv konstruktion.",
+      "prompt": "Vilken mening uppvisar en korrekt korrelativ konsekutivsats?",
+      "options": [
+        {
+          "text": "Faceva così freddo che l'acqua del lago era ghiacciata.",
+          "correct": true,
+          "feedback": "Korrekt! Così i huvudsatsen korrelerar med che i bisatsen och uttrycker följd."
+        },
+        {
+          "text": "Faceva freddo perché era inverno.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en kausalsats."
+        },
+        {
+          "text": "Sebbene facesse freddo, siamo usciti.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en koncessivsats."
+        },
+        {
+          "text": "Mentre faceva freddo, nevicava copiosamente.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en temporalsats."
+        }
+      ],
+      "solution": "Faceva così freddo che l'acqua del lago era ghiacciata.",
+      "explanation": "Formeln 'così + adjektiv/adverb + che + bisats' är det klassiska mönstret för en korrelativ konsekutivsats som anger handlingens följd."
+    },
+    {
+      "exerciseId": "IT-SUB-08-Q002",
+      "articleId": "IT-SUB-08",
+      "claimIds": [
+        "IT-SUB-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt preposition för implicit konsekvens.",
+      "prompt": "Vilken preposition krävs i den implicita konsekutivsatsen: 'Era una scena così comica ______ far ridere tutti i presenti'?",
+      "options": [
+        {
+          "text": "da (così... da + infinitiv är standardmönstret för implicit konsekvens)",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen da styr implicit konsekvens efter korrelat: così comica da far ridere."
+        },
+        {
+          "text": "di (felaktig preposition)",
+          "correct": false,
+          "feedback": "Felaktigt. Di uttrycker inte konsekutiv följd här."
+        },
+        {
+          "text": "a (felaktig preposition)",
+          "correct": false,
+          "feedback": "Felaktigt. A används inte vid così... da-konstruktionen."
+        },
+        {
+          "text": "in (felaktig preposition)",
+          "correct": false,
+          "feedback": "Felaktigt. In är helt uteslutet."
+        }
+      ],
+      "solution": "da (così... da + infinitiv är standardmönstret för implicit konsekvens)",
+      "explanation": "I italienskan konstrueras implicit konsekvens obligatoriskt med prepositionen 'da' + infinitiv: 'così comica da far ridere'."
+    },
+    {
+      "exerciseId": "IT-SUB-09-Q001",
+      "articleId": "IT-SUB-09",
+      "claimIds": [
+        "IT-SUB-09-C001",
+        "IT-SUB-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt modus efter koncessiva konjunktioner.",
+      "prompt": "I vilken mening är verbet felaktigt böjt efter konjunktionen?",
+      "options": [
+        {
+          "text": "Sebbene piove, faremo comunque una passeggiata. (Felaktigt: sebbene kräver konjunktiv!)",
+          "correct": true,
+          "feedback": "Korrekt identifierat fel! Sebbene styr ovillkorligen konjunktiv (sebbene piova), inte indikativ (piove)."
+        },
+        {
+          "text": "Benché fosse malato, è venuto al lavoro.",
+          "correct": false,
+          "feedback": "Felaktigt val: meningen är helt korrekt med congiuntivo imperfetto."
+        },
+        {
+          "text": "Anche se piove, faremo comunque una passeggiata.",
+          "correct": false,
+          "feedback": "Felaktigt val: meningen är helt korrekt med indikativ efter anche se."
+        },
+        {
+          "text": "Nonostante le difficoltà siano molte, non ci arrendiamo.",
+          "correct": false,
+          "feedback": "Felaktigt val: meningen är helt korrekt med konjunktiv efter nonostante."
+        }
+      ],
+      "solution": "Sebbene piove, faremo comunque una passeggiata. (Felaktigt: sebbene kräver konjunktiv!)",
+      "explanation": "Konjunktionerna 'sebbene', 'benché' och 'nonostante' fordrar alltid konjunktiv ('sebbene piova'). Endast 'anche se' tar indikativ vid reellt medgivande."
+    },
+    {
+      "exerciseId": "IT-SUB-09-Q002",
+      "articleId": "IT-SUB-09",
+      "claimIds": [
+        "IT-SUB-09-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Formulera en implicit koncessivsats med gerundium.",
+      "prompt": "Hur uttrycks 'Fastän han visste sanningen sade han ingenting' med implicit koncessiv konstruktion?",
+      "options": [
+        {
+          "text": "Pur sapendo la verità, non disse nulla.",
+          "correct": true,
+          "feedback": "Korrekt! Pur + gerundium är det klassiska italienska sättet att bilda en implicit koncessivsats."
+        },
+        {
+          "text": "Sapendo la verità, non disse nulla. (Rent gerundium utan pur tolkas vanligen kausalt)",
+          "correct": false,
+          "feedback": "Felaktigt. Utan partikeln pur uppfattas gerundiet som orsak (eftersom han visste), vilket ger motsatt innebörd."
+        },
+        {
+          "text": "Per sapere la verità, non disse nulla.",
+          "correct": false,
+          "feedback": "Felaktigt. Per + infinitiv tolkas som syfte/avsikt."
+        },
+        {
+          "text": "Anche sapendo la verità, non disse nulla.",
+          "correct": false,
+          "feedback": "Felaktigt. Etablerad litterär och vårdad form kräver pur, inte anche."
+        }
+      ],
+      "solution": "Pur sapendo la verità, non disse nulla.",
+      "explanation": "Partikeln 'pur' framför gerundiet är obligatorisk för att entydigt etablera en koncessiv ändå-relation ('fastän han visste')."
+    },
+    {
+      "exerciseId": "IT-SUB-10-Q001",
+      "articleId": "IT-SUB-10",
+      "claimIds": [
+        "IT-SUB-10-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt modus efter 'come se'.",
+      "prompt": "Vilken verbform krävs obligatoriskt i: 'Parla come se ______ tutto lui'?",
+      "options": [
+        {
+          "text": "sapesse (imperfetto congiuntivo: hypotetisk/kontrafaktisk liknelse)",
+          "correct": true,
+          "feedback": "Korrekt! Come se styr ovillkorligen imperfetto congiuntivo (eller trapassato congiuntivo för förfluten tid)."
+        },
+        {
+          "text": "sa (presens indikativ)",
+          "correct": false,
+          "feedback": "Felaktigt. Indikativ kan aldrig stå efter come se."
+        },
+        {
+          "text": "sappia (presens konjunktiv)",
+          "correct": false,
+          "feedback": "Felaktigt. Presens konjunktiv används inte efter come se; endast imperfetto eller trapassato är tillåtna."
+        },
+        {
+          "text": "saprebbe (presens konditionalis)",
+          "correct": false,
+          "feedback": "Felaktigt. Konditionalis styrs inte av come se."
+        }
+      ],
+      "solution": "sapesse (imperfetto congiuntivo: hypotetisk/kontrafaktisk liknelse)",
+      "explanation": "Konjunktionen 'come se' uttrycker en hypotetisk eller kontrafaktisk modal jämförelse och kräver ovillkorligen imperfetto congiuntivo ('sapesse') eller trapassato congiuntivo ('avesse saputo')."
+    },
+    {
+      "exerciseId": "IT-SUB-10-Q002",
+      "articleId": "IT-SUB-10",
+      "claimIds": [
+        "IT-SUB-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera instrumentell bisats.",
+      "prompt": "I vilken av följande meningar uttrycker gerundiet MEDEL/INSTRUMENT?",
+      "options": [
+        {
+          "text": "È riuscito a convincerli mostrando i dati ufficiali della ricerca.",
+          "correct": true,
+          "feedback": "Korrekt! Gerundiet mostrando anger medlet (genom att visa) med vilket han lyckades övertyga dem."
+        },
+        {
+          "text": "Camminando per strada, ha incontrato un amico.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är ett temporalt gerundium (medan han gick)."
+        },
+        {
+          "text": "Essendo tardi, abbiamo preso un taxi.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är ett kausalt gerundium (eftersom det var sent)."
+        },
+        {
+          "text": "Pur correndo veloce, non ha raggiunto il treno.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är ett koncessivt gerundium (fastän han sprang)."
+        }
+      ],
+      "solution": "È riuscito a convincerli mostrando i dati ufficiali della ricerca.",
+      "explanation": "Ett instrumentellt gerundium svarar på frågan 'genom vilket medel?' och motsvarar svenskans 'genom att göra något' ('mostrando i dati')."
     }
   ]
 }

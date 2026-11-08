@@ -219,6 +219,218 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-06-EX001",
+      "articleId": "IT-SUB-06",
+      "claimIds": [
+        "IT-SUB-06-C001"
+      ],
+      "italian": "Siccome la strada principale era bloccata dai lavori, abbiamo dovuto percorrere un sentiero secondario.",
+      "swedish": "Eftersom huvudvägen var blockerad av vägarbeten var vi tvungna att ta en sidoväg.",
+      "analysis": "Tematisk kausalsats inledd med siccome i initial position (framställd protasis).",
+      "context": "Tematisk kausalsats med siccome.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-06-EX002",
+      "articleId": "IT-SUB-06",
+      "claimIds": [
+        "IT-SUB-06-C002"
+      ],
+      "italian": "Non ho accettato l'invito non perché non ne avessi voglia, ma per mancanza di tempo.",
+      "swedish": "Jag tackade inte nej till inbjudan för att jag inte hade lust, utan på grund av tidsbrist.",
+      "analysis": "Förnekad kausalsats inledd med non perché och congiuntivo imperfetto avessi voglia.",
+      "context": "Förnekad kausalsats med konjunktiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-06-EX003",
+      "articleId": "IT-SUB-06",
+      "claimIds": [
+        "IT-SUB-06-C003"
+      ],
+      "italian": "Avendo lavorato senza sosta per dieci ore, l'operaio era esausto.",
+      "swedish": "Eftersom han hade arbetat utan avbrott i tio timmar var arbetaren utmattad.",
+      "analysis": "Implicit kausalsats realiserad med sammansatt gerundium avendo lavorato.",
+      "context": "Implicit kausalitet med gerundio composto.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SUB-07-EX001",
+      "articleId": "IT-SUB-07",
+      "claimIds": [
+        "IT-SUB-07-C001"
+      ],
+      "italian": "I professori hanno preparato materiali supplementari affinché tutti gli studenti possano superare la prova.",
+      "swedish": "Lärarna förberedde extramaterial för att alla elever ska kunna klara provet.",
+      "analysis": "Explicit finalsats inledd med affinché och presens konjunktiv possano.",
+      "context": "Explicit finalsats med affinché och konjunktiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-07-EX002",
+      "articleId": "IT-SUB-07",
+      "claimIds": [
+        "IT-SUB-07-C002"
+      ],
+      "italian": "Marco si è alzato presto per ripassare gli appunti prima dell'esame.",
+      "swedish": "Marco gick upp tidigt för att repetera anteckningarna före tentamen.",
+      "analysis": "Implicit finalsats med prepositionen per och infinitiv ripassare under subjektsidentitet.",
+      "context": "Implicit finalsats med per + infinitiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-07-EX003",
+      "articleId": "IT-SUB-07",
+      "claimIds": [
+        "IT-SUB-07-C003"
+      ],
+      "italian": "Ha parlato a voce alta perché tutti lo sentissero chiaramente.",
+      "swedish": "Han talade med hög röst så att alla skulle höra honom tydligt.",
+      "analysis": "Finalt perché med imperfetto congiuntivo sentissero (motsvarar affinché lo sentissero).",
+      "context": "Finalt perché med konjunktiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SUB-08-EX001",
+      "articleId": "IT-SUB-08",
+      "claimIds": [
+        "IT-SUB-08-C001"
+      ],
+      "italian": "La tempesta fu così violenta che abbatté decine di alberi secolari nel parco.",
+      "swedish": "Stormen var så våldsam att den fällde tiotals sekelgamla träd i parken.",
+      "analysis": "Korrelativ konsekutivsats med così... che och passato remoto abbatté i indikativ.",
+      "context": "Korrelativ konsekutivsats med indikativ.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-08-EX002",
+      "articleId": "IT-SUB-08",
+      "claimIds": [
+        "IT-SUB-08-C003"
+      ],
+      "italian": "Il rumore era talmente forte da rendere impossibile qualsiasi conversazione.",
+      "swedish": "Ljudet var så starkt att det omöjliggjorde varje samtal.",
+      "analysis": "Implicit konsekutivsats med talmente... da och infinitiv rendere.",
+      "context": "Implicit konsekutivsats med da + infinitiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-08-EX003",
+      "articleId": "IT-SUB-08",
+      "claimIds": [
+        "IT-SUB-08-C002"
+      ],
+      "italian": "Non sono così sciocco che io creda a simili frottole.",
+      "swedish": "Jag är inte så dum att jag skulle tro på sådana skrönor.",
+      "analysis": "Konsekutivsats med presens konjunktiv creda efter negerad huvudsats.",
+      "context": "Konsekutivsats med konjunktiv vid hypotetisk följd.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SUB-09-EX001",
+      "articleId": "IT-SUB-09",
+      "claimIds": [
+        "IT-SUB-09-C001"
+      ],
+      "italian": "Benché le trattative fossero estremamente complesse, le parti hanno raggiunto un accordo.",
+      "swedish": "Även om förhandlingarna var ytterst komplexa nådde parterna en överenskommelse.",
+      "analysis": "Explicit koncessivsats inledd med benché och imperfetto congiuntivo fossero.",
+      "context": "Explicit koncessivsats med benché och konjunktiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-09-EX002",
+      "articleId": "IT-SUB-09",
+      "claimIds": [
+        "IT-SUB-09-C002"
+      ],
+      "italian": "Anche se fa molto freddo, i bambini vogliono giocare all'aperto nel giardino.",
+      "swedish": "Även om det är mycket kallt vill barnen leka utomhus i trädgården.",
+      "analysis": "Koncessivsats inledd med anche se och presens indikativ fa för faktiskt medgivande.",
+      "context": "Koncessivsats med anche se och indikativ.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-09-EX003",
+      "articleId": "IT-SUB-09",
+      "claimIds": [
+        "IT-SUB-09-C003"
+      ],
+      "italian": "Pur riconoscendo la validità delle tue ragioni, non posso accogliere la tua richiesta.",
+      "swedish": "Fastän jag erkänner giltigheten i dina skäl kan jag inte bifalla din begäran.",
+      "analysis": "Implicit koncessivsats realiserad med pur + gerundium riconoscendo under subjektsidentitet.",
+      "context": "Implicit koncessivsats med pur + gerundium.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SUB-10-EX001",
+      "articleId": "IT-SUB-10",
+      "claimIds": [
+        "IT-SUB-10-C001",
+        "IT-SUB-10-C002"
+      ],
+      "italian": "Abbiamo risolto la controversia seguendo scrupolosamente le linee guida ministeriali.",
+      "swedish": "Vi löste tvisten genom att samvetsgrant följa de ministeriella riktlinjerna.",
+      "analysis": "Instrumentell bisats uttryckt med enkelt gerundium seguendo.",
+      "context": "Instrumentell gerundialsats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-10-EX002",
+      "articleId": "IT-SUB-10",
+      "claimIds": [
+        "IT-SUB-10-C001",
+        "IT-SUB-10-C003"
+      ],
+      "italian": "Si comportava come se fosse il proprietario assoluto della villa.",
+      "swedish": "Han betedde sig som om han vore villans enväldige ägare.",
+      "analysis": "Hypotetisk modalsats inledd med come se och congiuntivo imperfetto fosse.",
+      "context": "Hypotetisk modalsats med come se och konjunktiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-10-EX003",
+      "articleId": "IT-SUB-10",
+      "claimIds": [
+        "IT-SUB-10-C002"
+      ],
+      "italian": "Ha lasciato la sala della conferenza senza proferire parola.",
+      "swedish": "Han lämnade konferenssalen utan att yttra ett ord.",
+      "analysis": "Implicit negativ modalsats med prepositionen senza och infinitiv proferire.",
+      "context": "Implicit modalsats med senza + infinitiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
     }
   ]
 }

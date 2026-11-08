@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 50 klar (Modul SUB Del 1: IT-SUB-01..05 klara — 283 artiklar validerade, 71,5 % nått!)
+Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 51 klar (Modul SUB Del 2: IT-SUB-06..10 klara — 288 artiklar validerade, 72,7 % nått!)
 
 ## 1. Övergripande lägesbild
 
@@ -8,8 +8,8 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 50 klar (Modul SUB
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 5 (Produktionsvåg 3: Satslära, modalitet och hypotax)** — 97 artiklar över 8 moduler.
-- **Producerade artiklar:** **283 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 73 i Våg 3).
-- **Milstolpe:** Projektet uppgår nu till **71,5 %** (283 av 396 artiklar i hela referensgrammatiken).
+- **Producerade artiklar:** **288 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 78 i Våg 3).
+- **Milstolpe:** Projektet uppgår nu till **72,7 %** (288 av 396 artiklar i hela referensgrammatiken).
 - **Fullbordade moduler (100 % klara — 21 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
@@ -33,10 +33,10 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 50 klar (Modul SUB
   - **Modul SYN (Satsstruktur och ordföljd):** 16 av 16 klara (**100 %**)
   - **Modul AGR (Kongruens och nominalfrasens gränsfall):** 10 av 10 klara (**100 %**)
 - **Pågående modul i Våg 3:**
-  - **Modul SUB (Bisatser och periodbyggnad):** 5 av 14 artiklar klara (`IT-SUB-01..05`).
+  - **Modul SUB (Bisatser och periodbyggnad):** 10 av 14 artiklar klara (`IT-SUB-01..10`).
 - **Kommande etapp i Våg 3:**
-  - **Modul SUB Del 2:** `IT-SUB-06..10` (5 artiklar: Kausala satser; Finala satser; Konsekutiva satser; Koncessiva satser; Modala och instrumentella satser — tar modulen till 10 av 14 och projektet till 288 artiklar, 72,7 %!).
-- **Valideringsresultat:** **0 fel, 0 varningar** (283 artiklar, 783 claims, 878 exempel, 552 övningar, 70 källor).
+  - **Modul SUB Del 3 (FINAL FÖR MODUL SUB):** `IT-SUB-11..14` (4 artiklar: Komparativa bisatser; Proportionella konstruktioner; Exklusiva satser; Periodbyggnad och textens bisatshierarki — fullbordar modulen till 14 av 14, 100 %, och tar projektet till 292 artiklar, 73,7 %!).
+- **Valideringsresultat:** **0 fel, 0 varningar** (288 artiklar, 798 claims, 893 exempel, 562 övningar, 70 källor).
 
 ## 2. Status per artikelgrupp och fas
 

@@ -527,6 +527,516 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-SUB-06-C001",
+      "articleId": "IT-SUB-06",
+      "moduleId": "SUB",
+      "statement": "Kausala bisatser anger orsaken till matrisens handling och styrs av ett polariserat konjunktionssystem: perché och ché står postverbalt och introducerar rematisk/ny orsak (Non esco perché piove), medan poiché, giacché, siccome, visto che, dato che typiskt står preverbalt och introducerar tematisk/förutsatt orsak (Siccome piove, non esco).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §146–160",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 311–330",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "subordinate causali e polarizzazione informativa"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-06-C002",
+      "articleId": "IT-SUB-06",
+      "moduleId": "SUB",
+      "statement": "Modus i kausala bisatser är normalt indikativ vid reell orsak (Non è venuto perché era malato), men kräver konjunktiv vid hypotetisk, avvisad eller förnekad orsak (Non lo dico perché io sia arrabbiato, ma per chiarire).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §161–170",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 371–385",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "modo nelle causali reali e fittizie"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-06-C003",
+      "articleId": "IT-SUB-06",
+      "moduleId": "SUB",
+      "statement": "Implicit kausalitet realiseras med gerundium (Avendo perso il treno, sono arrivato in ritardo), absolut particip (Finita la riunione, rientrammo) eller prepositionsfraser med infinitiv (per aver fatto, a furia di insistere).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §171–180",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 331–345",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "causali implicite"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-07-C001",
+      "articleId": "IT-SUB-07",
+      "moduleId": "SUB",
+      "statement": "Finala bisatser anger avsikten eller syftet med huvudsatsens handling och fordrar i explicit form obligatoriskt konjunktiv inledd av affinché eller perché (Ti scrivo affinché tu sappia la verità).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §181–192",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 346–365",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "proposizioni finali esplicite con congiuntivo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-07-C002",
+      "articleId": "IT-SUB-07",
+      "moduleId": "SUB",
+      "statement": "Vid subjektsidentitet kräver standardnormen obligatoriskt implicit form med prepositionen per + infinitiv (Studio per superare l'esame), eller litterärt al fine di, allo scopo di, onde + infinitiv.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §193–200",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 386–398",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "finali implicite con per e al fine di"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-07-C003",
+      "articleId": "IT-SUB-07",
+      "moduleId": "SUB",
+      "statement": "Konjunktionen perché är funktionellt homonym: i kausal funktion står den normalt med indikativ (perché piove), medan den i final funktion ovillkorligen styr konjunktiv (perché capisca = affinché capisca), där affinché är den entydiga standardformen i skrift.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §201–208",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CONGIUNTIVO",
+          "locator": "Sez. 3 (Il congiuntivo nelle proposizioni finali)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "perché causale vs perché finale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-08-C001",
+      "articleId": "IT-SUB-08",
+      "moduleId": "SUB",
+      "statement": "Konsekutiva satser uttrycker följden eller resultatet av en egenskap eller handling som graderats i matrixsatsen, och konstrueras typiskt korrelativt med ett korrelat i huvudsatsen (così, tanto, talmente, a tal punto, tale) och komplementeraren che i bisatsen (Era così stanco che si addormentò subito).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §209–220",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 366–385",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "consecutive correlative con così tanto che"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-08-C002",
+      "articleId": "IT-SUB-08",
+      "moduleId": "SUB",
+      "statement": "Modus i konsekutiva satser är som regel indikativ eftersom konsekvensen presenteras som ett faktiskt resultat (Parlava così forte che lo sentivano tutti), men antar konjunktiv när följden är hypotetisk, önskad eller orimlig (Non è tanto ingenuo che ci creda).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §221–230",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 399–410",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "modo nelle proposizioni consecutive"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-08-C003",
+      "articleId": "IT-SUB-08",
+      "moduleId": "SUB",
+      "statement": "Implicit konsekvens konstrueras med prepositionen da + infinitiv (Era così stanco da non reggersi in piedi; È troppo intelligente per cadere nella trappola), och utmärks av att da behåller sin konsekutiva betydelse även när subjekten inte är helt identiska.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §231–240",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 386–395",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "consecutive implicite con da e per"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-09-C001",
+      "articleId": "IT-SUB-09",
+      "moduleId": "SUB",
+      "statement": "Koncessiva satser uttrycker ett hinder eller en motverkande omständighet som trots sin existens inte förhindrar att huvudsatsens handling förverkligas (ändå-relation), och indelas i explicita satser med konjunktiv (benché, sebbene, quantunque, nonostante, malgrado) och explicita satser med indikativ (anche se).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §241–255",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 396–420",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "proposizioni concessive e selezione del modo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-09-C002",
+      "articleId": "IT-SUB-09",
+      "moduleId": "SUB",
+      "statement": "Konjunktionen anche se är unik bland italienska koncessiver: den styr obligatoriskt indikativ när hindret framställs som reellt eller faktiskt (Anche se piove, esco), och tar konjunktiv uteslutande i hypotetiska irreala sammanhang (Anche se piovesse, uscirei).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §256–265",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 411–425",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "anche se con indicativo e congiuntivo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-09-C003",
+      "articleId": "IT-SUB-09",
+      "moduleId": "SUB",
+      "statement": "Implicit koncessivitet realiseras med pur + gerundium (Pur essendo stanco, continuò a lavorare) eller prepositionsfraser med infinitiv (a costo di, a dispetto di).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §266–275",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 421–435",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "concessive implicite con pur gerundio"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-10-C001",
+      "articleId": "IT-SUB-10",
+      "moduleId": "SUB",
+      "statement": "Modala satser anger sättet (il modo) på vilket huvudsatsens handling utförs, medan instrumentella satser anger medlet (il mezzo); de realiseras explicit med come, nel modo in cui (med indikativ) eller hypotetiskt med come se (med konjunktiv).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §276–288",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 436–455",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "subordinate modali e strumentali"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-10-C002",
+      "articleId": "IT-SUB-10",
+      "moduleId": "SUB",
+      "statement": "Implicit modalitet och instrumentalitet realiseras med gerundium (Ha risposto sorridendo; Si impara sbagliando) eller med den negativa konjunktionen senza + infinitiv (È uscito senza salutare nessuno).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §289–300",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 426–440",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "modali e strumentali implicite con gerundio e senza"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-10-C003",
+      "articleId": "IT-SUB-10",
+      "moduleId": "SUB",
+      "statement": "Hypotetiska modala satser inledda med come se (som om) styr obligatoriskt imperfetto congiuntivo eller trapassato congiuntivo och uttrycker en kontrafaktisk liknelse (Parlava come se sapesse tutto).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §301–310",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CONGIUNTIVO",
+          "locator": "Sez. 4 (Il congiuntivo con come se)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "comparative ipotetiche con come se"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }
