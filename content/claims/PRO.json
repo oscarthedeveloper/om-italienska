@@ -786,6 +786,565 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-PRO-08-C001",
+      "articleId": "IT-PRO-08",
+      "statement": "Som självständiga demonstrativa pronomen används de fullständiga formerna questo/questa/questi/queste och quello/quella/quelli/quelle (utan de artikelanaloga allomorferna quel/quegli).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "demonstrativa pronomen"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.145",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.5",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-08-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-08-C002",
+      "articleId": "IT-PRO-08",
+      "statement": "Det invariabla demonstrativpronomenet ciò fungerar som neutral anaforisk eller deiktisk referent ('detta / detta faktum') och konstrueras frekvent med prepositioner (a ciò, di ciò, con ciò).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "neutralt ciò"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.155",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "6.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-08-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-08-C003",
+      "articleId": "IT-PRO-08",
+      "statement": "Persondeiktiska costui/costei/costoro har i modernt språk övervägande pejorativ eller juridiskt distanserad valör, medan korrelativa colui/colei/coloro che fungerar som formellt utpekande pronomen.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "persondeiktiska demonstrativer"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.150",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.5.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-08-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-09-C001",
+      "articleId": "IT-PRO-09",
+      "statement": "Interrogativa chi är strikt personbundet och invariabelt ('vem?'), medan interrogativt 'vad?' realiseras genom en trevägsvariation mellan traditionell standard (che cosa), norditalienskt allmänspråk (cosa) och syd/centralitalienskt talspråk (che).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "regional"
+        ],
+        "region": [
+          "standardnorm",
+          "norra Italien",
+          "södra Italien"
+        ],
+        "construction": "interrogativa pronomen chi/cosa"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.70-75",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-BERRUTO-1987",
+          "locator": "cap. 2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-09-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-09-C002",
+      "articleId": "IT-PRO-09",
+      "statement": "Quale (plur. quali) uttrycker selektivt urval eller identitet ('vilken av dem?'), medan quanto (quanta, quanti, quante) flekteras i fyra former för att fråga om räknebar eller massmängd.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "interrogativt quale och quanto"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.6",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "9.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-09-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-09-C003",
+      "articleId": "IT-PRO-09",
+      "statement": "Interrogativpronomenen fungerar oförändrade som exklamativa pronomen i utrop som förmedlar förvåning eller beundran (Chi si rivede!, Che meraviglia!, Quanto tempo!).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "exklamativa pronomen"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.78",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PRONOMI-PERSONALI",
+          "locator": "esclamativi",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-09-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-10-C001",
+      "articleId": "IT-PRO-10",
+      "statement": "Italienskans mest högfrekventa relativpronomen är invariabla che, som uteslutande fungerar som subjekt eller direkt ackusativobjekt till bisatsens verb.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "invariabelt che"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.80",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RELATIVI",
+          "locator": "che",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-10-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-10-C002",
+      "articleId": "IT-PRO-10",
+      "statement": "När relativpronomenet styrs av en preposition används invariabla cui (di cui, a cui, con cui, in cui, per cui, da cui); föregånget av bestämd artikel fungerar cui som determinativt genitivuttryck ('vars': le cui opere).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "prepositionellt cui"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.85-88",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.7",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-10-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-10-C003",
+      "articleId": "IT-PRO-10",
+      "statement": "Det variabla relativpronomenet il quale (la quale, i quali, le quali) kongruerar i genus och numerus med antecedenten och används för att undvika referentiell tvetydighet samt obligatoriskt efter flerstaviga prepositioner.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "variabelt il quale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.90-95",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "10.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-10-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-11-C001",
+      "articleId": "IT-PRO-11",
+      "statement": "Italienska reflexivpronomen (si, sé) kräver lokal c-kommandobindning av ett grammatiskt subjekt inom samma satsled (Principio A), medan pronomen som lui/lei måste vara fria inom sitt lokala domän (Principio B).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "anaforisk bindning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.4.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ANAFORA",
+          "locator": "legamento",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-11-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-11-C002",
+      "articleId": "IT-PRO-11",
+      "statement": "I infinitiv- och konjunktivbisatser tillåter italienska 'långväga reflexivisering' (anafora a lunga distanza), där sé kan bindas av ett överordnat matris-subjekt om bisatsen uttrycker matris-subjektets mentala perspektiv (logoforiskt bruk).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "litterär"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "långväga anafor"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.4.3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.48",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-11-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-11-C003",
+      "articleId": "IT-PRO-11",
+      "statement": "Possessivet suo är referentiellt obundet och kan syfta på subjektet eller på en extern antecedent, medan possessivet proprio fungerar som en strikt bunden anafor till det närmaste subjektet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "possessiv bindning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.4",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "5.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-11-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-12-C001",
+      "articleId": "IT-PRO-12",
+      "statement": "I sammanhängande italiensk diskurs tillämpas principen om subjektkontinuitet (sugetto continuato), vilket innebär att en och samma referent fortsätter att uttryckas med nollsubjekt över påföljande satser så länge referensen är stabil.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "subjektkontinuitet vid pro-drop"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1.2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ANAFORA",
+          "locator": "discorso",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-12-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-12-C002",
+      "articleId": "IT-PRO-12",
+      "statement": "Vid referensväxling (cambio di soggetto), där ett nytt subjekt introduceras eller ett föregående objekt upphöjs till subjekt, krävs obligatoriskt ett utskrivet lexiskt substantiv eller pronomen (lui, questi, quest'ultimo) för att förhindra tolkning som det tidigare subjektet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "referensväxling"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1.2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.14",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-12-C003",
+      "articleId": "IT-PRO-12",
+      "statement": "I kontexter med två potentiella referenter av samma genus i tredje person används demonstrativet quest'ultimo ('den senare') för att entydigt peka ut den senast nämnda referenten.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "disambiguering med quest'ultimo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.148",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "6.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-12-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

@@ -933,6 +933,28 @@
       "url": "https://www.treccani.it/enciclopedia/pronomi-allocutivi_(Enciclopedia-dell'Italiano)/",
       "accessStatus": "open-access",
       "notes": "Historisk och sociolingvistisk genomgång av italienskans tilltalssystem (tu, Lei, voi, Loro)."
+    },
+    {
+      "sourceId": "SRC-TRECCANI-RELATIVI",
+      "type": "reference-entry",
+      "title": "Relativi, pronomi",
+      "encyclopedia": "Enciclopedia dell'Italiano",
+      "author": "Luca Serianni",
+      "year": 2011,
+      "url": "https://www.treccani.it/enciclopedia/pronomi-relativi_(Enciclopedia-dell'Italiano)/",
+      "accessStatus": "open-access",
+      "notes": "Kanonisk genomgång av italienskans relativpronomen (che, cui, il quale, chi)."
+    },
+    {
+      "sourceId": "SRC-TRECCANI-ANAFORA",
+      "type": "reference-entry",
+      "title": "Anafora",
+      "encyclopedia": "Enciclopedia dell'Italiano",
+      "author": "Anna Cardinaletti",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/anafora_(Enciclopedia-dell'Italiano)/",
+      "accessStatus": "open-access",
+      "notes": "Lingvistisk analys av textuell anafor, koreferens och pronominal bindning."
     }
   ]
 }

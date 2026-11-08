@@ -476,6 +476,346 @@
       ],
       "solution": "Hela påståendet / faktumet att Marco inte kommer till mötet.",
       "explanation": "Neutralt lo används mycket ofta för att syfta tillbaka på en hel föregående sats eller ett faktum (propositionsreferens)."
+    },
+    {
+      "exerciseId": "IT-PRO-08-Q001",
+      "articleId": "IT-PRO-08",
+      "claimIds": [
+        "IT-PRO-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt pronominell form av quello.",
+      "prompt": "Vilken form är grammatiskt korrekt som självständigt pronomen i: 'Non mi piace questa maglia, preferisco ...'?",
+      "options": [
+        {
+          "text": "quella",
+          "correct": true,
+          "feedback": "Korrekt! Som självständigt pronomen används de fulla grundformerna (quella, quello etc.)."
+        },
+        {
+          "text": "quel",
+          "correct": false,
+          "feedback": "Fel. Quel är en apokoperad adjektivform framför maskulina substantiv."
+        },
+        {
+          "text": "quell'",
+          "correct": false,
+          "feedback": "Fel. Quell' är en eliderad form framför vokal."
+        },
+        {
+          "text": "quegli",
+          "correct": false,
+          "feedback": "Fel. Quegli är en maskulin pluralform framför vokal/s+konsonant."
+        }
+      ],
+      "solution": "quella",
+      "explanation": "Demonstrativa pronomen utan substantiv använder alltid de fulla formerna: questo/questa/questi/queste och quello/quella/quelli/quelle."
+    },
+    {
+      "exerciseId": "IT-PRO-08-Q002",
+      "articleId": "IT-PRO-08",
+      "claimIds": [
+        "IT-PRO-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Användning av neutralt ciò.",
+      "prompt": "Vad representerar ordet ciò i frasen 'Non dobbiamo dimenticare ciò'?",
+      "options": [
+        {
+          "text": "Ett abstrakt faktum, ett påstående eller en sak ('detta').",
+          "correct": true,
+          "feedback": "Korrekt! Ciò är ett invariabelt neutralt demonstrativpronomen."
+        },
+        {
+          "text": "En specifik person av manligt kön.",
+          "correct": false,
+          "feedback": "Fel. För personer används colui eller questo."
+        },
+        {
+          "text": "En kvinna i tredje person.",
+          "correct": false,
+          "feedback": "Fel. Ciò är strikt neutralt."
+        },
+        {
+          "text": "Ett räkneord.",
+          "correct": false,
+          "feedback": "Fel. Ciò är ett demonstrativt pronomen."
+        }
+      ],
+      "solution": "Ett abstrakt faktum, ett påstående eller en sak ('detta').",
+      "explanation": "Ciò är italienskans neutrala pronomen för abstrakta sak- och satsreferenser ('detta / det faktumet')."
+    },
+    {
+      "exerciseId": "IT-PRO-09-Q001",
+      "articleId": "IT-PRO-09",
+      "claimIds": [
+        "IT-PRO-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Variation vid interrogativet 'vad?'.",
+      "prompt": "Vilken form av interrogativet för 'vad gör du?' är den traditionella litterära standardformen i italienskan?",
+      "options": [
+        {
+          "text": "Che cosa fai?",
+          "correct": true,
+          "feedback": "Korrekt! Den traditionella grammatiska standardnormen föreskriver che cosa, även om cosa dominerar i norr och che i söder."
+        },
+        {
+          "text": "Cosa fai?",
+          "correct": false,
+          "feedback": "Fel. Detta är modernt allmänspråk med ursprung i norr, men inte den ursprungliga standardnormen."
+        },
+        {
+          "text": "Che fai?",
+          "correct": false,
+          "feedback": "Fel. Detta är talspråkigt med tyngdpunkt i centrala och södra Italien."
+        },
+        {
+          "text": "Chi fai?",
+          "correct": false,
+          "feedback": "Fel. Chi avser personer ('vem'), inte saker."
+        }
+      ],
+      "solution": "Che cosa fai?",
+      "explanation": "Den fulla analytiska formen che cosa är den historiska standardnormen, medan cosa och che speglar regionala och moderna trender."
+    },
+    {
+      "exerciseId": "IT-PRO-09-Q002",
+      "articleId": "IT-PRO-09",
+      "claimIds": [
+        "IT-PRO-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan quale och che.",
+      "prompt": "Vilket interrogativpronomen används för att fråga efter ett urval mellan två kända alternativ: '... preferisci?'?",
+      "options": [
+        {
+          "text": "Quale",
+          "correct": true,
+          "feedback": "Korrekt! Quale uttrycker selektivt val bland en känd mängd alternativ."
+        },
+        {
+          "text": "Cosa",
+          "correct": false,
+          "feedback": "Fel. Cosa frågar efter sakens natur i allmänhet, inte urval."
+        },
+        {
+          "text": "Chi",
+          "correct": false,
+          "feedback": "Fel. Chi frågar efter personer."
+        },
+        {
+          "text": "Come",
+          "correct": false,
+          "feedback": "Fel. Come är ett sättsadverb ('hur')."
+        }
+      ],
+      "solution": "Quale",
+      "explanation": "När talaren ber om ett selektivt val ur en identifierad mängd används quale ('vilken av dem')."
+    },
+    {
+      "exerciseId": "IT-PRO-10-Q001",
+      "articleId": "IT-PRO-10",
+      "claimIds": [
+        "IT-PRO-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionsstyrt relativpronomen.",
+      "prompt": "Vilket relativpronomen ska väljas efter prepositionen di: 'La persona di ... ti ho parlato'?",
+      "options": [
+        {
+          "text": "cui",
+          "correct": true,
+          "feedback": "Korrekt! Efter enkla prepositioner används obligatoriskt cui (di cui, a cui, con cui etc.)."
+        },
+        {
+          "text": "che",
+          "correct": false,
+          "feedback": "Fel. Invariabla che kan aldrig styras av prepositioner (*di che är agrammatiskt i standardnormen här)."
+        },
+        {
+          "text": "chi",
+          "correct": false,
+          "feedback": "Fel. Chi är ett dubbelt pronomen och passar inte efter en uttryckt antecedent la persona."
+        },
+        {
+          "text": "quale",
+          "correct": false,
+          "feedback": "Fel. Quale kräver bestämd artikel: della quale."
+        }
+      ],
+      "solution": "cui",
+      "explanation": "Efter prepositioner används det invariabla relativpronomenet cui: la persona di cui ti ho parlato."
+    },
+    {
+      "exerciseId": "IT-PRO-10-Q002",
+      "articleId": "IT-PRO-10",
+      "claimIds": [
+        "IT-PRO-10-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Disambiguering med il quale.",
+      "prompt": "Varför används 'la quale' i stället för 'che' i meningen: 'Ho incontrato il fratello di Laura, la quale lavora a Milano'?",
+      "options": [
+        {
+          "text": "För att entydigt klargöra att det är Laura (femininum), och inte brodern (maskulinum), som arbetar i Milano.",
+          "correct": true,
+          "feedback": "Korrekt! Kongruensen i la quale upplöser potentiell referentiell tvetydighet."
+        },
+        {
+          "text": "Eftersom che är förbjudet efter kommatecken.",
+          "correct": false,
+          "feedback": "Fel. Che kan stå i icke-restriktiva satser."
+        },
+        {
+          "text": "Endast av stilistisk variation utan grammatisk funktion.",
+          "correct": false,
+          "feedback": "Fel. Det fyller en avgörande semantisk funktion."
+        },
+        {
+          "text": "Eftersom Laura är ett egennamn.",
+          "correct": false,
+          "feedback": "Fel. Egennamn styr inte valet av relativform på det sättet."
+        }
+      ],
+      "solution": "För att entydigt klargöra att det är Laura (femininum), och inte brodern (maskulinum), som arbetar i Milano.",
+      "explanation": "Eftersom la quale kongruerar i femininum singularis pekar det direkt tillbaka på Laura och utesluter brodern."
+    },
+    {
+      "exerciseId": "IT-PRO-11-Q001",
+      "articleId": "IT-PRO-11",
+      "claimIds": [
+        "IT-PRO-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Lokal reflexivbindning.",
+      "prompt": "Vad innebär Principio A för det italienska reflexiva pronomenet sé i en sats?",
+      "options": [
+        {
+          "text": "Det måste bindas av ett grammatiskt subjekt inom samma lokala sats.",
+          "correct": true,
+          "feedback": "Korrekt! Reflexiver kräver en lokal antecedent (Mario pensa a sé)."
+        },
+        {
+          "text": "Det kan syfta på vem som helst i texten utan restriktioner.",
+          "correct": false,
+          "feedback": "Fel. Detta gäller obundna pronomen som lui/lei."
+        },
+        {
+          "text": "Det måste alltid syfta på talaren (io).",
+          "correct": false,
+          "feedback": "Fel. Sé är strikt 3:e person."
+        },
+        {
+          "text": "Det kan endast användas med plurala verb.",
+          "correct": false,
+          "feedback": "Fel. Sé används i både singular och plural."
+        }
+      ],
+      "solution": "Det måste bindas av ett grammatiskt subjekt inom samma lokala sats.",
+      "explanation": "Reflexivpronomen är lokalt bundna anaforer som måste sammanfalla med satsens subjekt."
+    },
+    {
+      "exerciseId": "IT-PRO-11-Q002",
+      "articleId": "IT-PRO-11",
+      "claimIds": [
+        "IT-PRO-11-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bindning av proprio kontra suo.",
+      "prompt": "Varför väljer en talare 'la propria auto' framför 'la sua auto' i en mening med flera personer?",
+      "options": [
+        {
+          "text": "För att garantera att bilen tillhör subjektet och utesluta att den tillhör någon annan omnämnd person.",
+          "correct": true,
+          "feedback": "Korrekt! Proprio är strikt bundet till subjektet och eliminerar all tvetydighet."
+        },
+        {
+          "text": "Eftersom suo inte får användas om bilar.",
+          "correct": false,
+          "feedback": "Fel. Suo kan modifiera alla substantiv."
+        },
+        {
+          "text": "Eftersom propria är mer vardagligt än sua.",
+          "correct": false,
+          "feedback": "Fel. Proprio tillhör en mer vårdad stilnivå."
+        },
+        {
+          "text": "Det finns ingen betydelseskillnad alls.",
+          "correct": false,
+          "feedback": "Fel. Suo kan syfta på icke-subjekt, vilket proprio inte kan."
+        }
+      ],
+      "solution": "För att garantera att bilen tillhör subjektet och utesluta att den tillhör någon annan omnämnd person.",
+      "explanation": "Proprio fungerar som en strikt bunden anafor till subjektet och undviker den referentiella tvetydighet som suo kan skapa."
+    },
+    {
+      "exerciseId": "IT-PRO-12-Q001",
+      "articleId": "IT-PRO-12",
+      "claimIds": [
+        "IT-PRO-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Subjektkontinuitet i italiensk text.",
+      "prompt": "Vad händer vid nollsubjekt i en serie samordnade satser (Mario arrivò a casa, aprì la porta...)?",
+      "options": [
+        {
+          "text": "Samma subjekt (Mario) förutsätts automatiskt fortsätta som aktör i alla följande satser.",
+          "correct": true,
+          "feedback": "Korrekt! Nollsubjekt signalerar att diskursämnet förblir oförändrat."
+        },
+        {
+          "text": "Meningen blir grammatiskt ofullständig efter första satsen.",
+          "correct": false,
+          "feedback": "Fel. Detta är kanonisk textbindning i pro-drop-språk."
+        },
+        {
+          "text": "En ny person introduceras automatiskt.",
+          "correct": false,
+          "feedback": "Fel. Ny person kräver utskrivet substantiv/pronomen."
+        },
+        {
+          "text": "Verbet måste sättas i passiv form.",
+          "correct": false,
+          "feedback": "Fel. Aktiv form används helt normalt."
+        }
+      ],
+      "solution": "Samma subjekt (Mario) förutsätts automatiskt fortsätta som aktör i alla följande satser.",
+      "explanation": "I italiensk diskurs innebär nollsubjekt att samma referent fortsätter vara aktiv (soggetto continuato)."
+    },
+    {
+      "exerciseId": "IT-PRO-12-Q002",
+      "articleId": "IT-PRO-12",
+      "claimIds": [
+        "IT-PRO-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Funktionen av utskrivet pronomen vid referensväxling.",
+      "prompt": "I meningen 'Luigi parlò con Marco, poi lui uscì', vem är det som gick ut enligt modern italiensk syntax?",
+      "options": [
+        {
+          "text": "Marco (det utskrivna lui signalerar att subjektet har växlat från Luigi till Marco).",
+          "correct": true,
+          "feedback": "Korrekt! Hade Luigi gått ut hade italienskan använt nollsubjekt (poi uscì)."
+        },
+        {
+          "text": "Luigi (lui förstärker alltid det första subjektet).",
+          "correct": false,
+          "feedback": "Fel. Om Luigi vore subjekt hade nollsubjekt använts."
+        },
+        {
+          "text": "Båda två tillsammans.",
+          "correct": false,
+          "feedback": "Fel. Lui är singularis."
+        },
+        {
+          "text": "En okänd tredje person som inte nämnts.",
+          "correct": false,
+          "feedback": "Fel. Lui syftar normalt på Marco här."
+        }
+      ],
+      "solution": "Marco (det utskrivna lui signalerar att subjektet har växlat från Luigi till Marco).",
+      "explanation": "Utsättning av pronomenet lui efter en tvådelad nominalfras fungerar pragmatiskt som markör för referensväxling."
     }
   ]
 }

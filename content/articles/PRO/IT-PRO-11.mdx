@@ -1,0 +1,189 @@
+---
+id: "IT-PRO-11"
+title: "Anaforisk bindning"
+slug: "anaforisk-bindning"
+module: "PRO"
+wave: 2
+prerequisites: ["IT-PRO-01", "IT-PRO-04", "IT-DET-03"]
+depth: "Fördjupning till avancerad"
+status: "drafted"
+claimIds: ["IT-PRO-11-C001", "IT-PRO-11-C002", "IT-PRO-11-C003"]
+sources: ["SRC-SALVI-VANELLI-2004", "SRC-SERIANNI-1989", "SRC-MAIDEN-2007", "SRC-TRECCANI-ANAFORA"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-08"
+---
+
+# Anaforisk bindning (Il legamento anaforico: riflessivi, pronomi e referenza)
+
+## 1. Situation: Hur avgör grammatiken vem ett pronomen syftar på?
+
+När vi hör eller läser en mening som:
+- *Paolo ha detto a Marco che il direttore voleva parlare con lui.*  
+Vem är *lui*? Är det Paolo, är det Marco, eller är det en helt tredje person som inte ens nämnts vid namn?
+
+Och vad händer om vi ändrar ordet:
+- *Paolo ha difeso sé stesso.* kontra *Paolo ha difeso lui.*  
+I den första meningen råder det ingen tvekan om att Paolo försvarade sin egen person. I den andra meningen är det grammatiskt omöjligt att *lui* syftar på Paolo – det måste röra sig om någon annan!
+
+Dessa regler styrs av det som inom modern lingvistik kallas **bindningsteorin** (*teoria del legamento*). I italienskan skiljer språket strikt mellan:
+1. **Anaforer (Reflexivpronomen som si, sé och proprio):** Måste vara bundna av en antecedent i samma satsområde.
+2. **Pronomina (Personliga pronomen som lui, lei, loro och possessivet suo):** Måste vara fria inom sitt lokala satsområde.
+3. **Långväga reflexivisering (*anafora a lunga distanza*):** Ett unikt drag i italiensk litterär och formell stil där *sé* kan korsa bisatsgränser om satsen uttrycker subjektets inre perspektiv.
+
+Denna fördjupningsartikel analyserar den syntaktiska arkitekturen bakom italienskans pronominala och anaforiska bindningsmekanismer.
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel:**  
+> 1. **Lokal bindning av reflexiver (Principio A):**  
+>    Reflexiva pronomen (*si*, *sé*, *sé stesso*) är strikt bundna anaforer. De **måste bindas av ett grammatiskt subjekt** inom sin minimala satssfär (klausul):  
+>    *Paolo$_i$ difende sé stesso$_i$* (Korrekt).  
+>    *\**Paolo$_i$ pensa che Marco difenda sé stesso$_i$* (Felaktigt: sé stesso kan endast bindas av det lokala subjektet Marco).  
+> 2. **Lokal frihet för personpronomen (Principio B):**  
+>    Personliga pronomen (*lui, lei, loro*) måste vara **fria inom sin lokala klausul**. De kan aldrig syfta på klausulens eget subjekt:  
+>    *Paolo$_i$ difende lui$_j$* (lui måste vara en annan person $j \neq i$).  
+>    *Paolo$_i$ spera che Marco$_j$ aiuti lui$_i$* (lui är fritt lokalt och kan därmed koreferera med Paolo).  
+> 3. **Långväga reflexivisering i konjunktiv och infinitiv:**  
+>    I italiensk vårdad stil kan toniska *sé* (utan *stesso*) bindas av ett **överordnat matris-subjekt** över en konjunktiv- eller infinitivbisats, förutsatt att bisatsen förmedlar det överordnade subjektets inre tankevärld (logoforisk funktion):  
+>    *Il presidente$_i$ temeva che i ministri tramassero contro di sé$_i$.*  
+> 4. **Possessivbindning (Proprio vs. Suo):**  
+>    *Proprio* fungerar som en anafor bunden till subjektet, medan *suo* är ett obundet pronomen med flexibel referens.
+
+---
+
+## 3. Analyserat grundexempel och strukturell analys
+
+Studera bindningsrelationerna och referensindexen i följande mening:
+
+```text
+Paolo_i  credeva  che  Marco_j  tramasse  contro di sé_i  per favorire  il proprio_j  collaboratore.
+[Subj-1] [Verb]   [K]  [Subj-2] [Verb-Knj] [Prep+Refl]     [Infinitiv]   [Poss-Refl]   [Objekt]
+(Paolo trodde att Marco konspirerade mot honom själv [Paolo] för att gynna sin egen [Marcos] medarbetare.)
+```
+
+### Syntaktisk analys
+1. **contro di sé (Långväga bindning):**  
+   - Den lokala klausulen är konjunktivbisatsen (*che Marco tramasse...*), vars lokala subjekt är *Marco*.  
+   - Det toniska reflexivpronomenet *sé* är emellertid inte bundet till Marco, utan till matrissatsens subjekt **Paolo**.  
+   - Detta är möjligt eftersom bisatsen är ett objekt till *credere* och representerar Paolos subjektiva mentala uppfattning (logoforisk långväga reflexivisering).
+2. **il proprio collaboratore (Lokal possessivbindning):**  
+   - Den infinita satsen (*per favorire...*) har Marco som underförstått subjekt ($\text{PRO}_j$).  
+   - Possessivet **proprio** fungerar som en strikt bunden anafor och syftar därmed obligatoriskt på Marco, inte på Paolo.
+
+---
+
+## 4. Bindningsteorins principer i italienska
+
+Inom modern syntaktisk teori (Chomsky, Cardinaletti, Salvi & Vanelli) formaliseras bindningsreglerna enligt tre universella principer:
+
+| Princip | Definition i italienskan | Element | Illustration |
+| :--- | :--- | :--- | :--- |
+| **Principio A** | En anafor måste vara **bunden** i sitt lokala domän. | *si, sé stesso, proprio* | *Gianni$_i$ si$_i$ lava.* / *Gianni$_i$ parla di sé stesso$_i$.* |
+| **Principio B** | Ett pronomen måste vara **fritt** i sitt lokala domän. | *lui, lei, loro, lo, gli* | *Gianni$_i$ parla di lui$_j$ ($j \neq i$).* |
+| **Principio C** | Ett referentiellt uttryck (namn/substantiv) måste vara **helt fritt överallt**. | Substantiv (*Mario, la donna*) | *Lui$_i$ crede che Gianni$_j$ abbia torto ($i \neq j$).* |
+
+### Den syntaktiska konsekvensen
+Om vi vill att objektet ska syfta på samma person som subjektet i en enkel sats, **har vi inget val**: vi måste använda en reflexiv form:
+- *Mario guarda sé stesso allo specchio.* (Korrekt koreferens).
+- *Mario guarda lui allo specchio.* (Omöjligt att *lui* är Mario; måste vara en annan man).
+
+---
+
+## 5. Långväga reflexivisering (*Anafora a lunga distanza*)
+
+Ett av italienskans mest fascinerande syntaxdrag, som skiljer det från exempelvis engelskan och franskan, är förekomsten av **långväga bindning** av det enkla reflexivpronomenet **sé** (utan *stesso*).
+
+### Villkor för långväga sé:
+1. **Konjunktiv- eller infinitivbisats:** Förekommer typiskt i bisatser som styrs av tanke-, känslo- eller yttrandeverb (*credere, temere, sperare, dire, ritenere*).
+2. **Logoforisk kontext (Subjektivt perspektiv):** Bisatsen måste återge det överordnade subjektets inre tankar, farhågor eller rapporterade yttrande.
+3. **Avsaknad av stesso:** Tillsatsen av *stesso* tvingar i regel fram en strikt lokal tolkning!
+
+```text
+1. Pietro_i pensava che Maria fosse innamorata di sé_i.
+   [Långväga: Pietro trodde att Maria var kär i honom (Pietro)]
+
+2. Pietro_i pensava che Maria_j fosse innamorata di sé stessa_j.
+   [Lokal: Pietro trodde att Maria var kär i sig själv (Maria)]
+```
+
+---
+
+## 6. Suo kontra Proprio i bindningsperspektiv
+
+I artikel `IT-DET-03` såg vi hur *proprio* och *suo* fungerar i praktiken. Ur ett teoretiskt bindningsperspektiv är deras arbetsfördelning kristallklar:
+
+```text
+- PROPRIO = Anafor (underkastad Principio A): Måste ha en lokal c-kommanderande antecedent.
+- SUO     = Pronominalt determinativ (Principio B): Är fritt och kan plocka upp externa referenter.
+```
+
+### Praktiskt exempel på tvetydighetsupplösning:
+- *Giorgio$_i$ ha pregato Franco$_j$ di occuparsi della **sua**$_{i/j/k}$ famiglia.*  
+  (Kan betyda Giorgios familj, Francos familj eller en helt utomstående mans familj).
+- *Giorgio$_i$ ha pregato Franco$_j$ di occuparsi della **propria**$_j$ famiglia.*  
+  (Måste entydigt betyda Francos egen familj, eftersom Franco är det lokala subjektet för infinitiven *occuparsi*).
+
+---
+
+## 7. Övningar med didaktisk återkoppling
+
+### Övning 1: Lokal reflexivbindning
+`IT-PRO-11-Q001`  
+Vad innebär Principio A för det italienska reflexiva pronomenet *sé* i en enkel sats?
+- A) **Det måste bindas av ett grammatiskt subjekt inom samma lokala sats**. *(Korrekt)*
+- B) Det kan syfta på vem som helst i texten utan restriktioner.
+- C) Det måste alltid syfta på talaren (*io*).
+- D) Det kan endast användas med plurala verb.
+
+*Förklaring:* Enligt Principio A är reflexivpronomen lokalt bundna anaforer som måste sammanfalla med och bindas av satsens grammatiska subjekt (*Paolo pensa a sé*).
+
+### Övning 2: Bindning av proprio kontra suo
+`IT-PRO-11-Q002`  
+Varför väljer en skribent *la propria auto* framför *la sua auto* i en mening med flera omnämnda personer?
+- A) **För att garantera att bilen tillhör subjektet och utesluta att den tillhör någon annan omnämnd person**. *(Korrekt)*
+- B) Eftersom *suo* inte får användas om bilar.
+- C) Eftersom *propria* är mer vardagligt än *sua*.
+- D) Det finns ingen betydelseskillnad alls.
+
+*Förklaring:* *Proprio* fungerar som en strikt bunden anafor till det närmaste grammatiska subjektet och eliminerar all den referentiella tvetydighet som det obundna pronomenet *suo* kan skapa.
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+För svensktalande är principerna för anaforisk bindning delvis bekanta tack vare distinktionen mellan "sin" och "hans/hennes", men italienskan har sina egna egenheter:
+
+1. **Förväxling av lui och sé:**  
+   På svenska säger vi "han tänker på sig" (inte "på honom"). På italienska måste du använda **pensa a sé** eller **pensa a sé stesso**. Säger du *pensa a lui* betyder det obligatoriskt att han tänker på en annan person!
+2. **Övertro på att suo alltid betyder "hans/hennes":**  
+   På svenska är "hans" strikt icke-reflexivt. På italienska kan *suo* mycket väl syfta på subjektet (*Mario ama la sua città*), men det skapar tvetydighet om flera personer omnämns. Använd **proprio** när precision krävs.
+3. **Långväga reflexivisering:**  
+   Bli inte förvånad när du läser litterär italienska och ser *contro di sé* syfta på huvudsatsens subjekt: detta är en fullständigt etablerad italiensk stilmekanism.
+
+---
+
+## 9. Kulturell och historisk kontext
+
+Anaforisk bindning och långväga reflexiver i italienskan har studerats ingående av några av världens främsta moderna lingvister, såsom Luigi Rizzi och Anna Cardinaletti. 
+
+Deras forskning har visat att italienskans flexibilitet med *sé* i bisatser är ett direkt arv från klassiskt latin, där *se* och *suus* regelbundet användes i indirekt tal (*oratio obliqua*) för att uttrycka talarens eller tänkarens subjektiva perspektiv. Det moderna italienska skriftspråket bär därmed vidare en över tvåtusenårig syntaktisk tradition av psykologisk perspektivering.
+
+---
+
+## 10. Sammanfattning och källor
+
+### Sammanfattning
+- **Principio A (Anaforer):** Reflexiva former (*si, sé, sé stesso*) måste bindas av det lokala grammatiska subjektet i samma klausul.
+- **Principio B (Pronomina):** Personliga pronomen (*lui, lei, loro*) måste vara fria inom sin lokala klausul och syftar därmed på andra personer.
+- **Långväga sé:** Kan korsa bisatsgränser i konjunktiv och infinitiv för att binda till ett överordnat matris-subjekt i logoforiska kontexter.
+- **Proprio:** Strikt bunden anafor till subjektet som eliminerar referentiell tvetydighet gentemot *suo*.
+
+### Källhänvisningar
+- **Salvi, Giampaolo & Vanelli, Laura (2004):** *Nuova grammatica italiana*, kapitel 4.4.1–4.4.3 (La teoria del legamento e le anafore a lunga distanza).
+- **Serianni, Luca (1989):** *Grammatica italiana*, kapitel VII, § 48.
+- **Maiden, Martin & Robustelli, Cecilia (2007):** *A Reference Grammar of Modern Italian*, kapitel 5.4 och 8.4.
+- **Treccani:** *Enciclopedia dell'Italiano*, uppslagsordet "Anafora e legamento".

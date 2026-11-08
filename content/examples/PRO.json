@@ -399,6 +399,291 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "exampleId": "IT-PRO-08-EX001",
+      "articleId": "IT-PRO-08",
+      "claimIds": [
+        "IT-PRO-08-C001"
+      ],
+      "italian": "Non prendere quella giacca, prendi questa: è molto più calda di quella.",
+      "swedish": "Ta inte den där jackan, ta den här: den är mycket varmare än den där.",
+      "analysis": "questa / quella (självständiga demonstrativa pronomen i fullformen feminin singular).",
+      "context": "Demonstrativa pronomen i jämförelse.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-08-EX002",
+      "articleId": "IT-PRO-08",
+      "claimIds": [
+        "IT-PRO-08-C002"
+      ],
+      "italian": "Con ciò voglio dire che dobbiamo agire subito e nessuno dubita di ciò.",
+      "swedish": "Med detta vill jag säga att vi måste agera genast och ingen tvivlar på detta.",
+      "analysis": "Con ciò / di ciò (neutralt och invariabelt ciò styrt av prepositioner con och di).",
+      "context": "Neutralt demonstrativpronomen ciò.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-08-EX003",
+      "articleId": "IT-PRO-08",
+      "claimIds": [
+        "IT-PRO-08-C003"
+      ],
+      "italian": "Coloro che hanno compilato il modulo saranno chiamati prima di costoro.",
+      "swedish": "De som har fyllt i blanketten kommer att kallas före dessa personer.",
+      "analysis": "Coloro che (formellt korrelat); costoro (pejorativ eller distanserad persondeixis).",
+      "context": "Coloro och costoro i formell och stilistisk kontext.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-09-EX001",
+      "articleId": "IT-PRO-09",
+      "claimIds": [
+        "IT-PRO-09-C001"
+      ],
+      "italian": "Chi viene alla festa? — Che cosa fai? (standard) / Cosa fai? (nord) / Che fai? (centro-sud).",
+      "swedish": "Vem kommer till festen? — Vad gör du?",
+      "analysis": "Chi (invariabel personfråga); che cosa / cosa / che (regional och stilistisk fördelning för vad).",
+      "context": "Interrogativa pronomen för person och sak.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERRUTO-1987",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-09-EX002",
+      "articleId": "IT-PRO-09",
+      "claimIds": [
+        "IT-PRO-09-C002"
+      ],
+      "italian": "Quale preferisci tra questi due quadri e quanti ne hai già comprati?",
+      "swedish": "Vilken föredrar du bland dessa två tavlor och hur många har du redan köpt?",
+      "analysis": "Quale (selektivt urval); quanti (flekterad kvantitetsfråga maskulin plural).",
+      "context": "Interrogativt urval och mängd.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-09-EX003",
+      "articleId": "IT-PRO-09",
+      "claimIds": [
+        "IT-PRO-09-C003"
+      ],
+      "italian": "Chi si rivede! Che bella sorpresa e quanto tempo è passato!",
+      "swedish": "Se vem man ser! Vilken fin överraskning och vad mycket tid som har gått!",
+      "analysis": "Chi / Che / Quanto som exklamativa utrop.",
+      "context": "Exklamativ användning av interrogativa pronomen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-10-EX001",
+      "articleId": "IT-PRO-10",
+      "claimIds": [
+        "IT-PRO-10-C001"
+      ],
+      "italian": "Lo studente che ha vinto la borsa legge il libro che gli ho regalato.",
+      "swedish": "Studenten som vann stipendiet läser boken som jag gav honom i present.",
+      "analysis": "che ha vinto (che som subjekt); che gli ho regalato (che som direkt ackusativobjekt).",
+      "context": "Invariabelt che som subjekt och ackusativ.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-RELATIVI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-10-EX002",
+      "articleId": "IT-PRO-10",
+      "claimIds": [
+        "IT-PRO-10-C002"
+      ],
+      "italian": "La città in cui vivo e lo scrittore le cui opere ho letto sono famosi.",
+      "swedish": "Staden där (i vilken) jag bor och författaren vars verk jag har läst är berömda.",
+      "analysis": "in cui (prepositionellt relativum); le cui opere (determinativt genitiviskt cui = vars).",
+      "context": "Prepositionsstyrt och genitiviskt cui.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-10-EX003",
+      "articleId": "IT-PRO-10",
+      "claimIds": [
+        "IT-PRO-10-C003"
+      ],
+      "italian": "Ho parlato con la madre di Marco, la quale era molto preoccupata.",
+      "swedish": "Jag talade med Marcos mor, som (hon) var mycket oroad.",
+      "analysis": "la quale (feminin singularis pekar otvetydigt ut la madre, inte Marco).",
+      "context": "Disambiguering med det variabla il quale.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-11-EX001",
+      "articleId": "IT-PRO-11",
+      "claimIds": [
+        "IT-PRO-11-C001"
+      ],
+      "italian": "Paolo difende sé stesso, mentre Marco difende lui.",
+      "swedish": "Paolo försvarar sig själv, medan Marco försvarar honom (Paolo).",
+      "analysis": "sé stesso (lokalt bunden reflexiv); lui (lokalt fritt personpronomen).",
+      "context": "Lokal anaforisk bindning (Principio A och B).",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-11-EX002",
+      "articleId": "IT-PRO-11",
+      "claimIds": [
+        "IT-PRO-11-C002"
+      ],
+      "italian": "Il presidente credeva che tutti tramassero contro di sé.",
+      "swedish": "Presidenten trodde att alla konspirerade mot honom själv.",
+      "analysis": "contro di sé (långväga bindning till matrissubjektet il presidente över konjunktivbisatsen).",
+      "context": "Långväga reflexivisering i bisats.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-11-EX003",
+      "articleId": "IT-PRO-11",
+      "claimIds": [
+        "IT-PRO-11-C003"
+      ],
+      "italian": "Giorgio ha incontrato Stefano nella propria casa (casa di Giorgio).",
+      "swedish": "Giorgio träffade Stefano i sitt eget hus (Giorgios hus).",
+      "analysis": "propria (strikt bundet till satsens grammatiska subjekt Giorgio).",
+      "context": "Anaforisk bindning hos possessivet proprio.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-12-EX001",
+      "articleId": "IT-PRO-12",
+      "claimIds": [
+        "IT-PRO-12-C001"
+      ],
+      "italian": "Mario entrò in cucina, [Ø] aprì il frigo e [Ø] si versò un bicchiere d'acqua.",
+      "swedish": "Mario gick in i köket, öppnade kylskåpet och hällde upp ett glas vatten.",
+      "analysis": "[Ø] aprì / [Ø] si versò (subjektkontinuitet med bibehållet nollsubjekt).",
+      "context": "Subjektkontinuitet vid nollsubjekt i diskurs.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-12-EX002",
+      "articleId": "IT-PRO-12",
+      "claimIds": [
+        "IT-PRO-12-C002"
+      ],
+      "italian": "Paolo ha salutato Marco, poi lui è salito sull'autobus.",
+      "swedish": "Paolo hälsade på Marco, sedan steg han (Marco) på bussen.",
+      "analysis": "lui è salito (uttryckt subjekt lui signalerar referensväxling till Marco; nollsubjekt hade syftat på Paolo).",
+      "context": "Referensväxling vid utskrivet subjektpronomen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-12-EX003",
+      "articleId": "IT-PRO-12",
+      "claimIds": [
+        "IT-PRO-12-C003"
+      ],
+      "italian": "Il professore parlò a lungo con lo studente, ma quest'ultimo non sembrava convinto.",
+      "swedish": "Professorn talade länge med studenten, men den senare verkade inte övertygad.",
+      "analysis": "quest'ultimo (demonstrativ formel för att entydigt peka ut den senast omnämnda referenten lo studente).",
+      "context": "Disambiguering med quest'ultimo.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }
