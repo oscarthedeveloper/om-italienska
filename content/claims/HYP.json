@@ -612,6 +612,621 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-HYP-07-C001",
+      "articleId": "IT-HYP-07",
+      "moduleId": "HYP",
+      "statement": "I talad och informell italienska (italiano dell'uso medio och italiano popolare) ersätts den kanoniska Typ 3-strukturen (trapassato congiuntivo + condizionale passato) mycket ofta av dubbelt imperfetto indikativ i både protasis och apodosis (imperfetto ipotetico / controfattuale: Se lo sapevo, venivo anche io).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §141",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 811–815",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "colloquial",
+          "substandard"
+        ],
+        "region": [
+          "pan-italiano"
+        ],
+        "construction": "imperfetto ipotetico controfattuale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-07-C002",
+      "articleId": "IT-HYP-07",
+      "moduleId": "HYP",
+      "statement": "Det kontrafaktiska imperfektet kan även uppträda asymmetriskt med imperfetto i enbart protasis eller enbart apodosis (Se me lo dicevi, sarei venuto eller Se me lo avessi detto, venivo), vilket fungerar som en mellanform mellan talspråklig förenkling och formell skriftstandard.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §141",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 12, s. 471–472",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "colloquial"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "imperfetto asimmetrico nel periodo ipotetico"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-07-C003",
+      "articleId": "IT-HYP-07",
+      "moduleId": "HYP",
+      "statement": "I skriven vårdad italienska, akademisk prosa och officiella sammanhang betraktas det hypotetiska imperfektet som stilistiskt undermåligt eller ett normbrott, och måste ersättas av kanonisk konjunktiv och konditionalis (Se l'avessi saputo, sarei venuto anche io).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §141",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-TEMPO",
+          "locator": "Artikeln Imperfetto av Massimo Palermo",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formal"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "divieto dell'imperfetto ipotetico nello standard scritto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-08-C001",
+      "articleId": "IT-HYP-08",
+      "moduleId": "HYP",
+      "statement": "I pragmatiska, indirekta och metalingvistiska villkorssatser betingar protasis inte huvudsatsens sakliga sanning eller existens, utan motiverar yttrandeakten, talarens artighet eller informationens relevans (Se hai fame, c'è della pizza nel frigo).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §146–148",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 843–855",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "condizionali pragmatiche e di rilevanza (biscuit conditionals)"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-08-C002",
+      "articleId": "IT-HYP-08",
+      "moduleId": "HYP",
+      "statement": "Metalingvistiska och epistämiska villkor inleds typiskt av formler som se non sbaglio, se ricordo bene, se così si può dire, se vogliamo essere precisi, vilka fungerar som reservationer (hedges) och tar indikativ eller konjunktiv beroende på fast formel.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §147",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 12, s. 481–485",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "condizionali metalinguistiche ed epistemiche"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-08-C003",
+      "articleId": "IT-HYP-08",
+      "moduleId": "HYP",
+      "statement": "Irrelevanta villkorssatser (condizionali di irrilevanza) inleds med anche se eller dubbelt koncessivt che... o che... och uttrycker att huvudsatsens faktum kvarstår oavsett om villkoret uppfylls eller ej (Che tu lo voglia o no, la riunione si farà).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §148",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 850–855",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "condizionali di irrilevanza e concessive condizionali"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-09-C001",
+      "articleId": "IT-HYP-09",
+      "moduleId": "HYP",
+      "statement": "Direkta ja/nej-frågor (interrogative totali o polari) i italienska skiljer sig syntaktiskt från påståendesatser uteslutande genom en karakteristisk stigande intonationskurva (profilo intonativo ascendente), utan krav på subjekt-verbinversion eller frågehjälpverb (Tu vieni domani ──► Tu vieni domani?).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §29–35",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. III, s. 87–115",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "interrogative totali polari e curva intonativa"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-09-C002",
+      "articleId": "IT-HYP-09",
+      "moduleId": "HYP",
+      "statement": "Polariteten kan förstärkas eller förtydligas genom frågepartiklar och disjunktiva svarsinbjudningar som o no?, o sbaglio?, vero?, non è vero?, eh? i satsens slut.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §31",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 55–62",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "colloquial"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "particelle interrogative e code di conferma (tag questions)"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-09-C003",
+      "articleId": "IT-HYP-09",
+      "moduleId": "HYP",
+      "statement": "Indirekta ja/nej-frågor inbäddas under matrisverb som uttrycker fråga, ovisshet eller vetande (chiedere, domandare, non sapere, ignorare) och introduceras obligatoriskt av subjunktionen se, med indikativ vid faktiska spörsmål eller konjunktiv vid formell/hypotetisk distansering (Mi chiedo se sia opportuno intervenire).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §32–34",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. III, s. 116–135",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "interrogative indirette totali introdotte da se"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-10-C001",
+      "articleId": "IT-HYP-10",
+      "moduleId": "HYP",
+      "statement": "Frågeordsfrågor (interrogative parziali / k-frågor) begär information om ett specifikt element i satsen och inleds av interrogativa pronomen, determinativ eller adverb (chi, che, che cosa, cosa, quale, quanto, dove, quando, come, perché).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §36–45",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. III, s. 136–170",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "interrogative parziali con operatori interrogativi"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-10-C002",
+      "articleId": "IT-HYP-10",
+      "moduleId": "HYP",
+      "statement": "Frågeelementet genomgår obligatorisk Ā-flyttning till satsens vänsterperiferi (CP-specifierare); vid prepositionsstyrda argument dras prepositionen obligatoriskt med framför frågeordet (pied-piping: Con chi parli? Di cosa discuti?, aldrig prepositionsspridning).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §38",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 63–70",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "movimento wh e pied-piping preposizionale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-10-C003",
+      "articleId": "IT-HYP-10",
+      "moduleId": "HYP",
+      "statement": "Subjektet i frågeordsfrågor placeras i regel efter verbet i postverbal position (Quando parte il treno? Dove abita tua sorella?), medan preverbalt subjekt signalerar ett fokaliserat eller kontrastivt tema (Luca dove abita?).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §39",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. III, s. 145–150",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "inversione soggetto-verbo nelle interrogative parziali"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-11-C001",
+      "articleId": "IT-HYP-11",
+      "moduleId": "HYP",
+      "statement": "Retoriska frågor (interrogative retoriche) fungerar inte som genuina informationssökande frågor utan som emfatisk assertion där talaren redan förutsätter svaret som självklart; en jakande retorisk fråga implicerar ett negativt svar, medan en nekad retorisk fråga implicerar ett positivt påstående (Chi non sa questa cosa? = Alla vet det).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §46–50",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. III, s. 171–185",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "interrogative retoriche e inversione di polarità"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-11-C002",
+      "articleId": "IT-HYP-11",
+      "moduleId": "HYP",
+      "statement": "Negativa frågor inledda med non uttrycker i regel en förväntan om bekräftelse eller en artig inbjudan (Non vieni anche tu con noi? = Kommer du inte också med oss?), och kan i vårdad stil förstärkas med partikeln forse (Non è forse vero che...?).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §47",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 71–75",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "interrogative negative e valore orientato"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-11-C003",
+      "articleId": "IT-HYP-11",
+      "moduleId": "HYP",
+      "statement": "Svarsmönster på negativa frågor i italienska styrs av polaritet: sì bekräftar det jakande faktumet (och tillbakavisar negationens förbehåll: 'Jo, det gör jag'), medan no bekräftar den negativa premissen ('Nej, det gör jag inte').",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §48",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. III, s. 180–184",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "sistema di risposta sì/no a domande negative"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-12-C001",
+      "articleId": "IT-HYP-12",
+      "moduleId": "HYP",
+      "statement": "Exklamativa satser (utrop, frasi esclamative) uttrycker talarens affektiva engagemang (förvåning, beundran, förfäran) och inleds av utropsmarkörer som che, quanto, come eller fristående interjektioner, med fallande eller starkt modulerad intonation (Che bella sorpresa!; Quanto tempo è passato!).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §51–58",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. III, s. 186–205",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "frasi esclamative con che, quanto, come"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-12-C002",
+      "articleId": "IT-HYP-12",
+      "moduleId": "HYP",
+      "statement": "Optativa satser (önskesatser, frasi ottative / desiderative) uttrycker en intensiv önskan och konstrueras självständigt med konjunktiv, ofta initierade av partikeln magari eller formler som volesse il cielo che, voglia il cielo che, se solo (Magari fosse vero!; Volesse il cielo che andasse tutto bene!).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §59–64",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 76–80",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "frasi ottative con congiuntivo e magari"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-12-C003",
+      "articleId": "IT-HYP-12",
+      "moduleId": "HYP",
+      "statement": "Direktiva satser (instruktioner, uppmaningar och förbud) realiseras med imperativ för befallningar (Ascolta!; Venite qui!), non + infinitiv för nekad imperativ i andra person singular (Non parlare!), samt konjunktiv (congiuntivo esortativo) för artiga tilltal i 3:e person (Entri pure; Si accomodi).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §65–75",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. III, s. 206–225",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "frasi direttive: imperativo, infinito negativo e congiuntivo esortativo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

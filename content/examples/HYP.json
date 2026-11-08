@@ -265,6 +265,261 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-HYP-07-EX001",
+      "articleId": "IT-HYP-07",
+      "claimIds": [
+        "IT-HYP-07-C001"
+      ],
+      "italian": "Se me lo dicevi prima, ti davo un passaggio in macchina fino alla stazione.",
+      "swedish": "Om du hade sagt det till mig tidigare skulle jag ha skjutsat dig till stationen i bilen.",
+      "analysis": "Talspråkligt kontrafaktiskt imperfekt: dubbelt imperfetto indikativ dicevi + davo.",
+      "context": "Dubbelt hypotetiskt imperfetto i talspråk.",
+      "category": "editorial",
+      "register": "colloquial",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-07-EX002",
+      "articleId": "IT-HYP-07",
+      "claimIds": [
+        "IT-HYP-07-C002"
+      ],
+      "italian": "Se l'avessi saputo in tempo, non compravo quel biglietto ferroviario così costoso.",
+      "swedish": "Om jag hade vetat det i tid skulle jag inte ha köpt den där dyra tågbiljetten.",
+      "analysis": "Asymmetriskt hypotetiskt imperfekt: trapassato congiuntivo avessi saputo + imperfetto compravo.",
+      "context": "Asymmetriskt hypotetiskt imperfekt i apodosis.",
+      "category": "editorial",
+      "register": "colloquial",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-07-EX003",
+      "articleId": "IT-HYP-07",
+      "claimIds": [
+        "IT-HYP-07-C003"
+      ],
+      "italian": "Se fossimo stati informati tempestivamente dell'accaduto, saremmo intervenuti senza indugio.",
+      "swedish": "Om vi hade informerats om händelsen i tid skulle vi ha ingripit utan dröjsmål.",
+      "analysis": "Kanonisk skriftstandard: trapassato congiuntivo fossimo stati informati + condizionale passato saremmo intervenuti.",
+      "context": "Kanonisk standardform i formell skrift.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-HYP-08-EX001",
+      "articleId": "IT-HYP-08",
+      "claimIds": [
+        "IT-HYP-08-C001"
+      ],
+      "italian": "Se sei stanco per il lungo viaggio, la camera degli ospiti al primo piano è già pronta.",
+      "swedish": "Om du är trött efter den långa resan är gästrummet på första våningen redan klart.",
+      "analysis": "Pragmatisk villkorssats (biscuit conditional): gästrummet är klart oavsett om gästen är trött.",
+      "context": "Pragmatisk relevanskonditionalis.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-08-EX002",
+      "articleId": "IT-HYP-08",
+      "claimIds": [
+        "IT-HYP-08-C002"
+      ],
+      "italian": "Se non erro, il comitato direttivo si è riunito lunedì scorso per deliberare sulle nomine.",
+      "swedish": "Om jag inte missminner mig sammanträdde styrelsen i måndags för att besluta om utnämningarna.",
+      "analysis": "Metalingvistiskt villkor med fast formel se non erro.",
+      "context": "Metalingvistisk reservation.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-08-EX003",
+      "articleId": "IT-HYP-08",
+      "claimIds": [
+        "IT-HYP-08-C003"
+      ],
+      "italian": "Che piova o che splenda il sole, la maratona cittadina si svolgerà regolarmente domenica.",
+      "swedish": "Vare sig det regnar eller solen skiner kommer stadsmaratonloppet att genomföras som planerat på söndag.",
+      "analysis": "Irrelevant villkor med dubbelt konjunktiv che piova o che splenda.",
+      "context": "Konditionell irrelevanssats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-HYP-09-EX001",
+      "articleId": "IT-HYP-09",
+      "claimIds": [
+        "IT-HYP-09-C001"
+      ],
+      "italian": "Hai già consegnato la relazione tecnica al responsabile del progetto?",
+      "swedish": "Har du redan lämnat in den tekniska rapporten till projektledaren?",
+      "analysis": "Direkt polar ja/nej-fråga: rak ordföljd med distinkt stigande slutintonation.",
+      "context": "Direkt ja/nej-fråga.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-09-EX002",
+      "articleId": "IT-HYP-09",
+      "claimIds": [
+        "IT-HYP-09-C002"
+      ],
+      "italian": "Ieri sera siete andati al cinema con gli amici, vero?",
+      "swedish": "Igår kväll gick ni på bio med vännerna, eller hur?",
+      "analysis": "Ja/nej-fråga med bekräftelsesökande partikel vero i absolut slutposition.",
+      "context": "Fråga med bekräftelsepartikel.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-09-EX003",
+      "articleId": "IT-HYP-09",
+      "claimIds": [
+        "IT-HYP-09-C003"
+      ],
+      "italian": "Il professore mi ha chiesto se avessi già sostenuto l'esame di linguistica generale.",
+      "swedish": "Professorn frågade mig om jag redan hade tenterat allmän språkvetenskap.",
+      "analysis": "Indirekt ja/nej-fråga inledd med subjunktionen se följd av congiuntivo trapassato avessi sostenuto.",
+      "context": "Indirekt frågesats med se och konjunktiv.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-HYP-10-EX001",
+      "articleId": "IT-HYP-10",
+      "claimIds": [
+        "IT-HYP-10-C001",
+        "IT-HYP-10-C002"
+      ],
+      "italian": "A quale candidato avete deciso di affidare la direzione commerciale della filiale?",
+      "swedish": "Åt vilken kandidat har ni beslutat att anförtro filialens försäljningsledning?",
+      "analysis": "Pied-piping av prepositionsfras a quale candidato flyttad till CP-specifieraren.",
+      "context": "Frågeordsfråga med prepositionsstyrt interrogativt determinativ.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-10-EX002",
+      "articleId": "IT-HYP-10",
+      "claimIds": [
+        "IT-HYP-10-C001",
+        "IT-HYP-10-C003"
+      ],
+      "italian": "Quando arriveranno i rappresentanti della delegazione estera?",
+      "swedish": "När anländer representanterna för den utländska delegationen?",
+      "analysis": "Frågeordsfråga med temporalt quando och postverbalt subjekt i rappresentanti.",
+      "context": "Frågeordsfråga med postverbalt subjekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-10-EX003",
+      "articleId": "IT-HYP-10",
+      "claimIds": [
+        "IT-HYP-10-C002"
+      ],
+      "italian": "Di che cosa hanno parlato durante l'incontro a porte chiuse?",
+      "swedish": "Vad talade de om under mötet bakom stängda dörrar?",
+      "analysis": "Interrogativ prepositionsfras di che cosa placerad främst i enlighet med obligatorisk pied-piping.",
+      "context": "Prepositionsfras di che cosa i frågeordsfråga.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-HYP-11-EX001",
+      "articleId": "IT-HYP-11",
+      "claimIds": [
+        "IT-HYP-11-C001"
+      ],
+      "italian": "Chi potrebbe mai dubitare della sua assoluta onestà e integrità professionale?",
+      "swedish": "Vem skulle någonsin kunna tvivla på hans absoluta hederlighet och yrkesmässiga integritet?",
+      "analysis": "Jakande retorisk fråga som entydigt förmedlar det negativa påståendet: ingen kan tvivla.",
+      "context": "Jakande retorisk fråga med negativ implikation.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-11-EX002",
+      "articleId": "IT-HYP-11",
+      "claimIds": [
+        "IT-HYP-11-C001",
+        "IT-HYP-11-C002"
+      ],
+      "italian": "Non è forse vero che la cultura costituisce il patrimonio più prezioso di una nazione?",
+      "swedish": "Är det inte sant att kulturen utgör en nations mest dyrbara arv?",
+      "analysis": "Negerad retorisk fråga förstärkt med forse som begär ovillkorligt medhåll för den positiva tesen.",
+      "context": "Negerad retorisk fråga med non forse.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-11-EX003",
+      "articleId": "IT-HYP-11",
+      "claimIds": [
+        "IT-HYP-11-C003"
+      ],
+      "italian": "Non hai ancora ricevuto la nostra conferma scritta? — Sì, è arrivata stamattina.",
+      "swedish": "Har du inte fått vår skriftliga bekräftelse än? — Jo, den kom i morse.",
+      "analysis": "Svarsmönster: sì upphäver frågans negativa form och bekräftar det faktiska mottagandet.",
+      "context": "Svarsmönster på negativ fråga.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-HYP-12-EX001",
+      "articleId": "IT-HYP-12",
+      "claimIds": [
+        "IT-HYP-12-C001"
+      ],
+      "italian": "Che straordinario successo ha ottenuto la mostra archeologica al museo civico!",
+      "swedish": "Vilken extraordinär framgång den arkeologiska utställningen på stadsmuseet rönte!",
+      "analysis": "Exklamativ sats inledd med interrogativ-exklamativ determinativ che.",
+      "context": "Exklamativ sats med che.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-12-EX002",
+      "articleId": "IT-HYP-12",
+      "claimIds": [
+        "IT-HYP-12-C002"
+      ],
+      "italian": "Magari potessimo trascorrere insieme le prossime festività natalizie in montagna!",
+      "swedish": "Tänk om vi ändå kunde tillbringa den kommande julhelgen tillsammans i bergen!",
+      "analysis": "Optativ sats inledd med magari följd av congiuntivo imperfetto potessimo.",
+      "context": "Optativ önskesats med magari.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-12-EX003",
+      "articleId": "IT-HYP-12",
+      "claimIds": [
+        "IT-HYP-12-C003"
+      ],
+      "italian": "Si accomodi pure nel mio studio e mi dica tutto con la massima calma.",
+      "swedish": "Slå er gärna ner på mitt kontor och berätta allt med största lugn.",
+      "analysis": "Direktiv sats med congiuntivo esortativo (si accomodi, dica) för formell artig uppmaning i 3:e person.",
+      "context": "Direktiv sats med artighetskonjunktiv.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-GGIC"
     }
   ]
 }

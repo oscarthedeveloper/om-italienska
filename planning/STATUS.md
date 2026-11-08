@@ -1,16 +1,16 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 55 klar (Modul HYP Del 1: IT-HYP-01..06 klara — 308 artiklar validerade, 77,8 % nått!)
+Uppdaterad: 8 november 2026 · Etapp: Batch 56 slutförd — **VÅG 3 100 % FULLBORDAD!** (314 artiklar validerade, 79,3 % totalt nått!).
 
 ## 1. Övergripande lägesbild
 
 - **Arbetsyta:** `/Users/oscarpagerup/Desktop/Git Repo/Om-Italienska`
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
-- **Aktuell fas:** **Fas 5 (Produktionsvåg 3: Satslära, modalitet och hypotax)** — 97 artiklar över 8 moduler.
-- **Producerade artiklar:** **308 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 98 i Våg 3).
-- **Milstolpe:** Projektet når **77,8 %** (308 av 396 artiklar i hela referensgrammatiken — 23 fullbordade moduler!).
-- **Fullbordade moduler (100 % klara — 23 av 31 moduler):**
+- **Aktuell milstolpe:** **Produktionsvåg 3 (Satslära, modalitet och hypotax) är 100 % slutförd** (97 av 97 artiklar över 8 moduler!).
+- **Producerade artiklar:** **314 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 inkl. piloterna).
+- **Procentuell progress:** Projektet når **79,3 %** (314 av 396 artiklar i hela referensgrammatiken — 24 fullbordade moduler!).
+- **Fullbordade moduler (100 % klara — 24 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
   - **Modul ORT (Ortografi och interpunktion):** 12 av 12 klara (**100 %**)
@@ -32,13 +32,11 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 55 klar (Modul HYP
   - **Modul INF (Infinita verbformer: infinitivo, gerundio, participio):** 12 av 12 klara (**100 %**)
   - **Modul SYN (Satsstruktur och ordföljd):** 16 av 16 klara (**100 %**)
   - **Modul AGR (Kongruens och nominalfrasens gränsfall):** 10 av 10 klara (**100 %**)
-- **Pågående modul i Våg 3:**
-  - **Modul SUB (Bisatser och periodbyggnad):** 10 av 14 artiklar klara (`IT-SUB-01..10`).
-- **Pågående modul i Våg 3 (SISTA MODULEN I PRODUKTIONSVÅG 3!):**
-  - **Modul HYP (Villkor, frågor och satshandlingar):** 6 av 12 artiklar klara (`IT-HYP-01..06`).
-- **Kommande etapp i Våg 3:**
-  - **Batch 56: Modul HYP Del 2 (FINAL FÖR MODUL HYP OCH HELA VÅG 3!):** `IT-HYP-07..12` (6 artiklar: Kontrafaktisk imperfekt; Indirekt, metalingvistiskt och irrelevant villkor; Ja/nej-frågor; Frågeordsfrågor; Retoriska och negativa frågor; Utrop, önskningar och instruktioner — fullbordar Modul HYP till 12 av 12, 100 %, och fullbordar HELA VÅG 3 till 100 %, tar projektet till 314 artiklar, 79,3 %!).
-- **Valideringsresultat:** **0 fel, 0 varningar** (308 artiklar, 858 claims, 953 exempel, 602 övningar, 70 källor).
+  - **Modul SUB (Bisatser och periodbyggnad):** 14 av 14 klara (**100 %**)
+  - **Modul REL (Relativsatser och relativpronomen):** 10 av 10 klara (**100 %**)
+  - **Modul HYP (Villkor, frågor och satshandlingar):** 12 av 12 klara (**100 % — NYLIGEN FULLBORDAD I BATCH 56!**)
+- **Kommande fas:** **Fas 6 — Produktionsvåg 4: Semantik, diskurs, ordbildning, variation och svensk-italiensk kontrastiv grammatik** (62 artiklar över 5 moduler: SEM, DIS, WOR, VAR, SVE).
+- **Valideringsresultat:** **0 fel, 0 varningar** (314 artiklar, 876 claims, 971 exempel, 614 övningar, 70 källor).
 
 ## 2. Status per artikelgrupp och fas
 
@@ -66,5 +64,13 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 55 klar (Modul HYP
 | **Våg 3: INF (Infinita verbformer)** | IT-INF-01 t.o.m. IT-INF-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 3: SYN (Satsstruktur & ordföljd)** | IT-SYN-01 t.o.m. IT-SYN-16 (**100 % KLAR**) | 16 | 16 | 16 | 16 | 16 |
 | **Våg 3: AGR (Kongruens och gränsfall)** | IT-AGR-01 t.o.m. IT-AGR-10 (**100 % KLAR**) | 10 | 10 | 10 | 10 | 10 |
-| **Våg 3: SUB (Bisatser & periodbyggnad)**| IT-SUB-01 t.o.m. IT-SUB-05 (5 av 14)    | 14 | 5 | 5 | 5 | 5 |
-| **Våg 3: Övriga moduler** | REL, HYP | 22 | 0 | 0 | 0 | 0 |
+| **Våg 3: SUB (Bisatser & periodbyggnad)**| IT-SUB-01 t.o.m. IT-SUB-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
+| **Våg 3: REL (Relativsatser & pronomen)**| IT-REL-01 t.o.m. IT-REL-10 (**100 % KLAR**) | 10 | 10 | 10 | 10 | 10 |
+| **Våg 3: HYP (Villkor, frågor, talhandling)**| IT-HYP-01 t.o.m. IT-HYP-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
+| **Våg 4: SEM (Semantik och negation)** | IT-SEM-01 t.o.m. IT-SEM-14 (Planerad) | 14 | 0 | 0 | 0 | 0 |
+| **Våg 4: DIS (Diskurs och textbindning)**| IT-DIS-01 t.o.m. IT-DIS-12 (Planerad) | 12 | 0 | 0 | 0 | 0 |
+| **Våg 4: WOR (Ordbildning)** | IT-WOR-01 t.o.m. IT-WOR-12 (Planerad) | 12 | 0 | 0 | 0 | 0 |
+| **Våg 4: VAR (Sociolingvistisk variation)**| IT-VAR-01 t.o.m. IT-VAR-12 (Planerad) | 12 | 0 | 0 | 0 | 0 |
+| **Våg 4: SVE (Svensk-italiensk kontrastiv)**| IT-SVE-01 t.o.m. IT-SVE-12 (Planerad) | 12 | 0 | 0 | 0 | 0 |
+| **Våg 5: HIS (Språkhistoria)** | IT-HIS-01 t.o.m. IT-HIS-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |
+| **Våg 5: REF (Referensregister och index)**| IT-REF-01 t.o.m. IT-REF-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |

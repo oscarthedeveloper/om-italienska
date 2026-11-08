@@ -413,6 +413,415 @@
       ],
       "solution": "Se tu agissi in questo modo (Typ 2: potentiellt villkor)",
       "explanation": "I kombination med konditionalis i huvudsatsen tolkas gerundiet som en implicit protasis ('om du agerade på detta sätt')."
+    },
+    {
+      "exerciseId": "IT-HYP-07-Q001",
+      "articleId": "IT-HYP-07",
+      "claimIds": [
+        "IT-HYP-07-C001",
+        "IT-HYP-07-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Konvertera den talspråkliga meningen till vårdad skriftstandard.",
+      "prompt": "Hur formuleras det vardagliga uttrycket «Se lo sapevo, non venivo» i italiensk vårdad skriftstandard?",
+      "options": [
+        {
+          "text": "Se l'avessi saputo, non sarei venuto",
+          "correct": true,
+          "feedback": "Korrekt! Skriftstandarden kräver trapassato congiuntivo (avessi saputo) i protasis och condizionale passato (sarei venuto) i apodosis."
+        },
+        {
+          "text": "Se lo sapessi, non verrei",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är Typ 2 i nutid/framtid ('Om jag visste det skulle jag inte komma'), inte dåtid."
+        },
+        {
+          "text": "Se l'avrei saputo, non sarei venuto",
+          "correct": false,
+          "feedback": "Felaktigt. Konditionalis kan aldrig stå efter se."
+        },
+        {
+          "text": "Se l'ho saputo, non sono venuto",
+          "correct": false,
+          "feedback": "Felaktigt. Indikativ passato prossimo uttrycker inte en kontrafaktisk hypotes."
+        }
+      ],
+      "solution": "Se l'avessi saputo, non sarei venuto",
+      "explanation": "I standardnormen ersätts det talspråkliga dubbla imperfektet av kanonisk Typ 3: trapassato congiuntivo i bisatsen och condizionale passato i huvudsatsen."
+    },
+    {
+      "exerciseId": "IT-HYP-07-Q002",
+      "articleId": "IT-HYP-07",
+      "claimIds": [
+        "IT-HYP-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera asymmetriskt hypotetiskt imperfekt.",
+      "prompt": "Vad kännetecknar meningen «Se me lo avessi detto, venivo volentieri»?",
+      "options": [
+        {
+          "text": "Den är asymmetrisk med normerad konjunktiv i protasis (avessi detto) och talspråkligt imperfetto i apodosis (venivo)",
+          "correct": true,
+          "feedback": "Korrekt! Den kombinerar formell konjunktiv i bisatsen med informellt imperfekt i huvudsatsen."
+        },
+        {
+          "text": "Den är en helt ren och formell Typ 3-period i skriftstandard",
+          "correct": false,
+          "feedback": "Felaktigt. Skriftstandard kräver sarei venuto i apodosis."
+        },
+        {
+          "text": "Den uttrycker ett framtida öppet villkor i Typ 1",
+          "correct": false,
+          "feedback": "Felaktigt. Avessi detto är dåtida konjunktiv."
+        },
+        {
+          "text": "Den är agrammatisk och kan aldrig yttras av infödda talare",
+          "correct": false,
+          "feedback": "Felaktigt. Detta asymmetriska mönster är mycket vanligt i modern talad italienska."
+        }
+      ],
+      "solution": "Den är asymmetrisk med normerad konjunktiv i protasis (avessi detto) och talspråkligt imperfetto i apodosis (venivo)",
+      "explanation": "Asymmetriskt imperfetto är en vanlig övergångsform i talad italienska där huvudsatsens konditionalis förenklas till imperfetto indikativ."
+    },
+    {
+      "exerciseId": "IT-HYP-08-Q001",
+      "articleId": "IT-HYP-08",
+      "claimIds": [
+        "IT-HYP-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj logiskt villkor från pragmatiskt relevansvillkor.",
+      "prompt": "Varför klassificeras bisatsen i «Se hai sete, ci sono bibite fresche in frigo» som en pragmatisk villkorssats (biscuit conditional)?",
+      "options": [
+        {
+          "text": "Därför att dryckernas existens i kylen är ett faktum som inte beror på om lyssnaren är törstig eller inte",
+          "correct": true,
+          "feedback": "Korrekt! Villkoret motiverar varför talaren ger informationen (relevans), inte dryckernas faktiska existens."
+        },
+        {
+          "text": "Därför att huvudsatsen är kontrafaktisk",
+          "correct": false,
+          "feedback": "Felaktigt. Huvudsatsen är ett rent verkligt faktum (ci sono bibite)."
+        },
+        {
+          "text": "Därför att verbet ci sono borde stå i konjunktiv",
+          "correct": false,
+          "feedback": "Felaktigt. Indikativ ci sono är helt korrekt."
+        },
+        {
+          "text": "Därför att konjunktionen se borde ersättas av purché",
+          "correct": false,
+          "feedback": "Felaktigt. Se är den naturliga konjunktionen."
+        }
+      ],
+      "solution": "Därför att dryckernas existens i kylen är ett faktum som inte beror på om lyssnaren är törstig eller inte",
+      "explanation": "I en pragmatisk villkorssats betingar protasis inte huvudsatsens sanning utan dess kommunikativa relevans för lyssnaren."
+    },
+    {
+      "exerciseId": "IT-HYP-08-Q002",
+      "articleId": "IT-HYP-08",
+      "claimIds": [
+        "IT-HYP-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera funktionen hos metalingvistiska villkor.",
+      "prompt": "Vilken funktion fyller uttrycket «se non erro» i meningen «Il treno parte dal binario 4, se non erro»?",
+      "options": [
+        {
+          "text": "Metalingvistisk reservation (epistemic hedge) som signalerar talarens osäkerhet",
+          "correct": true,
+          "feedback": "Korrekt! Se non erro ('om jag inte tar fel') modifierar talarens påstående och mildrar tvärsäkerheten."
+        },
+        {
+          "text": "Det gör hela tågets avgång villkorad av talarens misstag",
+          "correct": false,
+          "feedback": "Felaktigt. Tåget avgår oberoende av talarens kognitiva status."
+        },
+        {
+          "text": "Det kräver konjunktiv i huvudsatsen",
+          "correct": false,
+          "feedback": "Felaktigt. Huvudsatsen behåller vanlig indikativ."
+        },
+        {
+          "text": "Det är en kausalsats som betyder 'eftersom jag tar fel'",
+          "correct": false,
+          "feedback": "Felaktigt. Det är inte en orsakssats."
+        }
+      ],
+      "solution": "Metalingvistisk reservation (epistemic hedge) som signalerar talarens osäkerhet",
+      "explanation": "Metalingvistiska villkor som 'se non erro' och 'se non sbaglio' fungerar som metaspråkliga förbehåll för att gardera påståendets exakthet."
+    },
+    {
+      "exerciseId": "IT-HYP-09-Q001",
+      "articleId": "IT-HYP-09",
+      "claimIds": [
+        "IT-HYP-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Jämför italiensk frågesyntax med svensk ordföljd.",
+      "prompt": "Hur skiljer sig den direkta ja/nej-frågan «Domani parti per Roma?» syntaktiskt från påståendet «Domani parti per Roma» i italienska?",
+      "options": [
+        {
+          "text": "Ordföljden är identisk; skillnaden markeras uteslutande av den stigande intonationskurvan (och frågetecknet i skrift)",
+          "correct": true,
+          "feedback": "Korrekt! Till skillnad från svenska (som kräver inversion: 'Reser du imorgon?') behåller italienskan rak ordföljd."
+        },
+        {
+          "text": "Frågan kräver obligatorisk inversion mellan subjekt och verb",
+          "correct": false,
+          "feedback": "Felaktigt. Italienska ja/nej-frågor kräver ingen inversion."
+        },
+        {
+          "text": "Frågan måste inledas med hjälpverbet fare",
+          "correct": false,
+          "feedback": "Felaktigt. Italienska har inga frågehjälpverb (som engelskans do)."
+        },
+        {
+          "text": "Verbet måste stå i konjunktiv i direkta frågor",
+          "correct": false,
+          "feedback": "Felaktigt. Direkta frågor står i indikativ."
+        }
+      ],
+      "solution": "Ordföljden är identisk; skillnaden markeras uteslutande av den stigande intonationskurvan (och frågetecknet i skrift)",
+      "explanation": "Italienska polära frågor har samma grundordföljd som påståendesatser; den grammatiska distinktionen bärs upp helt av intonationen."
+    },
+    {
+      "exerciseId": "IT-HYP-09-Q002",
+      "articleId": "IT-HYP-09",
+      "claimIds": [
+        "IT-HYP-09-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Konstruera en indirekt ja/nej-fråga.",
+      "prompt": "Vilken mening är korrekt formulerad som en indirekt ja/nej-fråga i formell stil: «Vorrei sapere [...] alla riunione»?",
+      "options": [
+        {
+          "text": "se parteciperai (eller: se parteciperesti / se partecipi)",
+          "correct": true,
+          "feedback": "Korrekt! Indirekta ja/nej-frågor inleds obligatoriskt med subjunktionen se."
+        },
+        {
+          "text": "che parteciperai",
+          "correct": false,
+          "feedback": "Felaktigt. Che inleder en deklarativ påståendesats, inte en indirekt fråga."
+        },
+        {
+          "text": "se o no parteciperai",
+          "correct": false,
+          "feedback": "Felaktigt. Se o no i framskjuten ställning är oidiomatiskt i standardnormen."
+        },
+        {
+          "text": "a che parteciperai",
+          "correct": false,
+          "feedback": "Felaktigt. A che kan inte inleda en indirekt polär fråga."
+        }
+      ],
+      "solution": "se parteciperai (eller: se parteciperesti / se partecipi)",
+      "explanation": "Indirekta ja/nej-frågor inleds alltid av komplementeraren 'se' (motsvarande svenskans 'om')."
+    },
+    {
+      "exerciseId": "IT-HYP-10-Q001",
+      "articleId": "IT-HYP-10",
+      "claimIds": [
+        "IT-HYP-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa pied-piping vid prepositionsstyrda frågeord.",
+      "prompt": "Hur formuleras frågan «Vem talar du med?» korrekt på italienska?",
+      "options": [
+        {
+          "text": "Con chi parli?",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen con måste obligatoriskt föregå frågeordet chi (pied-piping)."
+        },
+        {
+          "text": "Chi parli con?",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositionsspridning (preposition stranding) är helt oacceptabelt i italienska."
+        },
+        {
+          "text": "A chi parli con?",
+          "correct": false,
+          "feedback": "Felaktigt. Dubbel preposition är felaktigt."
+        },
+        {
+          "text": "Chi con parli?",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositionen måste stå först."
+        }
+      ],
+      "solution": "Con chi parli?",
+      "explanation": "I italiensk syntax dras prepositionen alltid med till satsens början tillsammans med frågeordet (*Con chi*, *Di cosa*, *A quale*)."
+    },
+    {
+      "exerciseId": "IT-HYP-10-Q002",
+      "articleId": "IT-HYP-10",
+      "claimIds": [
+        "IT-HYP-10-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera kanonisk ordföljd vid frågeordsfrågor.",
+      "prompt": "Vilken ordföljd är den mest neutrala och idiomatiska vid frågeordsfrågor med explicit subjekt?",
+      "options": [
+        {
+          "text": "Frågeord + Verb + Subjekt (Dove abita Maria?)",
+          "correct": true,
+          "feedback": "Korrekt! Subjektet placeras postverbalt i neutrala frågeordsfrågor."
+        },
+        {
+          "text": "Frågeord + Subjekt + Verb (Dove Maria abita?)",
+          "correct": false,
+          "feedback": "Felaktigt. Denna ordföljd är oidiomatisk i standarditalienska om inte Maria är ett fokaliserat tema."
+        },
+        {
+          "text": "Verb + Frågeord + Subjekt (Abita dove Maria?)",
+          "correct": false,
+          "feedback": "Felaktigt. Frågeordet måste flyttas till satsens början (CP-specifierare)."
+        },
+        {
+          "text": "Subjekt + Verb + Frågeord (Maria abita dove?)",
+          "correct": false,
+          "feedback": "Felaktigt. Frågor med frågeord in situ är rent talspråkliga ekon."
+        }
+      ],
+      "solution": "Frågeord + Verb + Subjekt (Dove abita Maria?)",
+      "explanation": "I italienska frågeordsfrågor är postverbalt subjekt standardmönstret: frågeord + finit verb + subjekt (*Quando arriva il treno?*)."
+    },
+    {
+      "exerciseId": "IT-HYP-11-Q001",
+      "articleId": "IT-HYP-11",
+      "claimIds": [
+        "IT-HYP-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera den semantiska polariteten hos retoriska frågor.",
+      "prompt": "Vad innebär den jakande retoriska frågan «Chi potrebbe mai credere a una simile bugia?» i verklig kommunikation?",
+      "options": [
+        {
+          "text": "Nessuno può credere a una simile bugia (negativ assertion)",
+          "correct": true,
+          "feedback": "Korrekt! En jakande retorisk fråga implicerar ett nekande svar."
+        },
+        {
+          "text": "Tutti credono a una simile bugia",
+          "correct": false,
+          "feedback": "Felaktigt. En jakande retorisk fråga inverterar polariteten och betyder att ingen tror det."
+        },
+        {
+          "text": "Talaren vet inte om någon tror på det och ber om en lista på personer",
+          "correct": false,
+          "feedback": "Felaktigt. Frågan är retorisk, inte en informationsfråga."
+        },
+        {
+          "text": "Lögnen är så bra att den är trovärdig",
+          "correct": false,
+          "feedback": "Felaktigt. Innebörden är tvärtom att den är helt otrolig."
+        }
+      ],
+      "solution": "Nessuno può credere a una simile bugia (negativ assertion)",
+      "explanation": "Retoriska frågor inverterar polariteten: en positiv fråga implicerar en negativ slutsats (*Chi potrebbe credere?* = *Nessuno può credere*)."
+    },
+    {
+      "exerciseId": "IT-HYP-11-Q002",
+      "articleId": "IT-HYP-11",
+      "claimIds": [
+        "IT-HYP-11-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt svarsord på en negativ fråga.",
+      "prompt": "Hur svarar man jakande på frågan «Non vieni alla festa stasera?» om man faktiskt TÄNKER komma (motsvarande svenskans 'Jo!')?",
+      "options": [
+        {
+          "text": "Sì! (Sì upphäver frågans negation och bekräftar närvaro)",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan använder sì för att svara 'jo' och tillbakavisa den negativa formen i frågan."
+        },
+        {
+          "text": "No! (No skulle bekräfta att man INTE kommer)",
+          "correct": false,
+          "feedback": "Felaktigt. No betyder 'Nej, jag kommer inte'."
+        },
+        {
+          "text": "Gia! (används inte som svar här)",
+          "correct": false,
+          "feedback": "Felaktigt. Già bekräftar snarare ett påstående med ironisk ton."
+        },
+        {
+          "text": "Non sì!",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är helt agrammatiskt."
+        }
+      ],
+      "solution": "Sì! (Sì upphäver frågans negation och bekräftar närvaro)",
+      "explanation": "I italienska motsvaras svenskans 'jo' av 'sì' (ofta förstärkt: 'Sì, invece! / Sì, vengo!')."
+    },
+    {
+      "exerciseId": "IT-HYP-12-Q001",
+      "articleId": "IT-HYP-12",
+      "claimIds": [
+        "IT-HYP-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera strukturen i en optativ önskesats.",
+      "prompt": "Vilket verb passar i den optativa önskesatsen: «Magari [...] tempo di fare tutto!»?",
+      "options": [
+        {
+          "text": "avessi (congiuntivo imperfetto)",
+          "correct": true,
+          "feedback": "Korrekt! Partikeln magari styr självständigt congiuntivo imperfetto för en önskan i nutid/framtid."
+        },
+        {
+          "text": "ho (indicativo presente)",
+          "correct": false,
+          "feedback": "Felaktigt. Magari med indikativ är talspråkligt och betyder 'kanske', inte en optativ önskan."
+        },
+        {
+          "text": "avrei (condizionale presente)",
+          "correct": false,
+          "feedback": "Felaktigt. Magari tar inte konditionalis i självständiga önskesatser."
+        },
+        {
+          "text": "abbia (congiuntivo presente)",
+          "correct": false,
+          "feedback": "Felaktigt. Önskesatser med magari kräver imperfetto congiuntivo."
+        }
+      ],
+      "solution": "avessi (congiuntivo imperfetto)",
+      "explanation": "I optativa satser med 'magari' ('om ändå!') används obligatoriskt imperfetto congiuntivo för nutid/framtid och trapassato congiuntivo för dåtid."
+    },
+    {
+      "exerciseId": "IT-HYP-12-Q002",
+      "articleId": "IT-HYP-12",
+      "claimIds": [
+        "IT-HYP-12-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt form för artighetsuppmaning (direktiv sats).",
+      "prompt": "Hur uppmanar man artigt en person som man niar (Lei) att stiga in på kontoret?",
+      "options": [
+        {
+          "text": "Entri pure! (congiuntivo esortativo i 3:e person singular)",
+          "correct": true,
+          "feedback": "Korrekt! Vid artigt tilltal med Lei används congiuntivo presente som ersättningsimperativ."
+        },
+        {
+          "text": "Entra pure! (imperativo för tu-tilltal)",
+          "correct": false,
+          "feedback": "Felaktigt. Entra är informellt du-tilltal."
+        },
+        {
+          "text": "Entrare pure! (infinitiv)",
+          "correct": false,
+          "feedback": "Felaktigt. Ren infinitiv används inte för befallningar till en enskild person vid artigt tilltal."
+        },
+        {
+          "text": "Entrerà pure! (futurum)",
+          "correct": false,
+          "feedback": "Felaktigt. Futurum används inte för direkta artighetsinbjudningar."
+        }
+      ],
+      "solution": "Entri pure! (congiuntivo esortativo i 3:e person singular)",
+      "explanation": "Eftersom italienskan saknar en egen morfologisk imperativ i 3:e person används presens konjunktiv (*congiuntivo esortativo*) för artiga befallningar: 'Entri!', 'Si accomodi!'."
     }
   ]
 }
