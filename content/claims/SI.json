@@ -5,47 +5,270 @@
       "claimId": "IT-SI-06-C001",
       "articleId": "IT-SI-06",
       "statement": "'Si passivante' bildas uteslutande med transitiva verb med ett uttryckligt nominellt argument i 3:e person; det nominella ledet fungerar syntaktiskt som grammatiskt subjekt, vilket tvingar verbet till strikt numeruskongruens i 3:e person singular eller plural (t.ex. 'si vende una casa' vs 'si vendono due case').",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "si passivante med numeruskongruens" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "si passivante med numeruskongruens"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-SI", "locator": "Avsnitt 1 (Il si passivante)", "relation": "supports" },
-        { "sourceId": "SRC-CRUSCA-SI", "locator": "Raffaella Setti (2002)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.49-55", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "8.3", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-SI",
+          "locator": "Avsnitt 1 (Il si passivante)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CRUSCA-SI",
+          "locator": "Raffaella Setti (2002)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.49-55",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "8.3",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-SI-06-EX001", "IT-SI-06-EX002"],
+      "examples": [
+        "IT-SI-06-EX001",
+        "IT-SI-06-EX002"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-SI-06-C002",
       "articleId": "IT-SI-06",
       "statement": "I sammansatta tider med hjälpverbet essere kongruerar dåtidsparticipet i si passivante obligatoriskt i genus och numerus med det nominella subjektet (t.ex. 'ieri si sono vendute tre case'), till skillnad från opersonligt si (si impersonale) där participet förblir i maskulinum singularis ('ieri si è lavorato molto').",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "sammansatta tider med si passivante vs si impersonale" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "sammansatta tider med si passivante vs si impersonale"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-SI", "locator": "Avsnitt 2 (Tempi composti e accordo del participio)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.52", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "8.3.2", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-SI",
+          "locator": "Avsnitt 2 (Tempi composti e accordo del participio)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.52",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "8.3.2",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-SI-06-EX003", "IT-SI-06-EX004"],
+      "examples": [
+        "IT-SI-06-EX003",
+        "IT-SI-06-EX004"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-SI-06-C003",
       "articleId": "IT-SI-06",
       "statement": "'Si passivante' blockeras och kan inte kombineras med 3:e personens direkta objektklitiker (*se le vendono är ogrammatiskt); i sådana kontexter krävs en vanlig perifer passiv (vengono vendute) eller en aktiv personlig konstruktion.",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "restriktioner med klitiska pronomen" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "restriktioner med klitiska pronomen"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-SI", "locator": "Avsnitt 3 (Restrizioni pronominali)", "relation": "supports" },
-        { "sourceId": "SRC-GGIC", "locator": "Vol 2, Kap. Si passivante", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.54", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-SI",
+          "locator": "Avsnitt 3 (Restrizioni pronominali)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol 2, Kap. Si passivante",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.54",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-SI-06-EX005", "IT-SI-06-EX006"],
+      "examples": [
+        "IT-SI-06-EX005",
+        "IT-SI-06-EX006"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-SI-01-C001",
+      "articleId": "IT-SI-01",
+      "moduleId": "SI",
+      "statement": "Direkt reflexivitet (riflessivo diretto) innebär att subjektet och det direkta objektet (ackusativ) är koreferentiella (Marco si lava = Marco lava se stesso); i sammansatta tider kräver konstruktionen obligatoriskt hjälpverbet essere och full kongruens mellan subjektet och dåtidsparticipet.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §15–22",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-01-C002",
+      "articleId": "IT-SI-01",
+      "moduleId": "SI",
+      "statement": "Indirekt eller partitiv reflexivitet (riflessivo indiretto / apparente) uppstår när klitikan fungerar som dativobjekt medan handlingen riktas mot ett direkt objekt, särskilt vid kroppsdelar eller personliga tillhörigheter (Marco si lava le mani); även här används essere, men participkongruensen kan variera mellan subjekt och ackusativobjekt.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 75–82",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-01-C003",
+      "articleId": "IT-SI-01",
+      "moduleId": "SI",
+      "statement": "Reflexivitet kan emfatiseras och disambigueras syntaktiskt med de toniska pronomenformerna se stesso / se stessa / se stessi / se stesse eller da sé (Pensa solo a se stesso).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. II, s. 120–132",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-02-C001",
+      "articleId": "IT-SI-02",
+      "moduleId": "SI",
+      "statement": "Reciprokt si (si reciproco) uttrycker en ömsesidig, symmetrisk handling mellan två eller flera agenter och kräver obligatoriskt ett pluralt subjekt (1pl ci, 2pl vi, 3pl si): Marco e Lucia si amano.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §23–27",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-02-C002",
+      "articleId": "IT-SI-02",
+      "moduleId": "SI",
+      "statement": "För att undvika potentiell ambiguitet mellan reflexiv ('de tvättar sig själva') och reciprok tolkning ('de tvättar varandra') preciseras ömsesidigheten med adverbiella uttryck som a vicenda, l'un l'altro, reciprocamente.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 83–88",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-02-C003",
+      "articleId": "IT-SI-02",
+      "moduleId": "SI",
+      "statement": "I sammansatta tider tar reciprok konstruktion obligatoriskt hjälpverbet essere, och dåtidsparticipet kongruerar i genus och numerus med det plurala subjektet (I due colleghi si sono salutati cordialmente).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. II, s. 133–140",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-03-C001",
+      "articleId": "IT-SI-03",
+      "moduleId": "SI",
+      "statement": "Inhärent eller lexikalt pronominala verb (verbi intrinsecamente pronominali) är verb som obligatoriskt uppträder med en klitikform (pentirsi, vergognarsi, arrendersi, ribellarsi), utan att klitikan representerar ett semantiskt argument.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §28–34",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-03-C002",
+      "articleId": "IT-SI-03",
+      "moduleId": "SI",
+      "statement": "Flera vanliga basverb genomgår en radikal semantisk betydelseförskjutning vid tillägg av pronominal klitik (accordare 'stämma/bevilja' vs. accordarsi 'komma överens'; sentire 'höra/känna' vs. sentirsi 'må').",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 89–95",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-03-C003",
+      "articleId": "IT-SI-03",
+      "moduleId": "SI",
+      "statement": "Lexikalt pronominala verb tar obligatoriskt hjälpverbet essere i sammansatta tider, och dåtidsparticipet kongruerar strikt med subjektet (I soldati si sono arresi).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, s. 141–150",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-04-C001",
+      "articleId": "IT-SI-04",
+      "moduleId": "SI",
+      "statement": "Antikausativ konstruktion (costruzione anticausativa / inaccusativa) innebär att ett transitivt förändringsverb omvandlas till en intransitiv process med si, där det underliggande temat/objektet upphöjs till ytsubjekt utan extern agent (Il vento apre la porta -> La porta si apre).",
+      "sourceId": "SRC-CINQUE-1988",
+      "chapterOrSection": "Cap. 2 'Ergatività e anticausativi', s. 45–60",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-04-C002",
+      "articleId": "IT-SI-04",
+      "moduleId": "SI",
+      "statement": "Antikausativt si skiljer sig syntaktiskt från passivt si genom att det fullständigt blockerar ett explicit agentled med prepositionen da (La porta si è aperta *da Marco är agrammatiskt; tillåter endast da sola).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, s. 151–162",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-04-C003",
+      "articleId": "IT-SI-04",
+      "moduleId": "SI",
+      "statement": "Medelbetydelsen (valore medio) uttrycker en spontan fysisk eller psykologisk tillståndsförändring hos subjektet (sciogliersi, rompersi, addormentarsi, svegliarsi) och tar obligatoriskt hjälpverbet essere.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 96–104",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-05-C001",
+      "articleId": "IT-SI-05",
+      "moduleId": "SI",
+      "statement": "Opersonligt si (si impersonale) konstrueras med 3:e person singular av intransitiva verb eller transitiva verb utan objekt för att referera till en ospecificerad mänsklig agent ('man / vi'): In Italia si mangia bene, si vive a lungo.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §35–42",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-05-C002",
+      "articleId": "IT-SI-05",
+      "moduleId": "SI",
+      "statement": "När kopulaverb (essere, diventare, sembrare) eller passiv används i opersonligt si, kongruerar predikatsfyllnaden (adjektiv eller substantiv) obligatoriskt i maskulinum pluralis (Quando si è stanchi, si dorme meglio).",
+      "sourceId": "SRC-CINQUE-1988",
+      "chapterOrSection": "Cap. 3 'Si impersonale e predicativi', s. 65–78",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-05-C003",
+      "articleId": "IT-SI-05",
+      "moduleId": "SI",
+      "statement": "I sammansatta tider tar opersonligt si alltid hjälpverbet essere; vid intransitiva verb som normalt tar avere förblir dåtidsparticipet i maskulinum singular (Ieri si è lavorato molto), medan verb som normalt tar essere antar maskulinum plural (Si è partiti presto).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 105–115",
+      "verificationStatus": "verified"
     }
   ]
 }

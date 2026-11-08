@@ -4,13 +4,23 @@
     {
       "exerciseId": "IT-SI-06-Q001",
       "articleId": "IT-SI-06",
-      "claimIds": ["IT-SI-06-C001"],
+      "claimIds": [
+        "IT-SI-06-C001"
+      ],
       "type": "fill-in-blank",
       "instruction": "Böj verbet 'vendere' i rätt form i en konstruktion med si passivante.",
       "prompt": "In quella libreria si ______ (vendere) molti libri rari.",
       "options": [
-        { "text": "vendono", "correct": true, "feedback": "Korrekt! 'Molti libri rari' är pluralt grammatiskt subjekt, så verbet måste stå i 3:e person plural: 'si vendono'." },
-        { "text": "vende", "correct": false, "feedback": "Fel. 'Si vende' är singularis och kan inte kongruera med pluralen 'molti libri'." }
+        {
+          "text": "vendono",
+          "correct": true,
+          "feedback": "Korrekt! 'Molti libri rari' är pluralt grammatiskt subjekt, så verbet måste stå i 3:e person plural: 'si vendono'."
+        },
+        {
+          "text": "vende",
+          "correct": false,
+          "feedback": "Fel. 'Si vende' är singularis och kan inte kongruera med pluralen 'molti libri'."
+        }
       ],
       "solution": "vendono",
       "explanation": "Vid si passivante fungerar det nominella ledet som grammatiskt subjekt. När det står i plural måste verbet stå i plural: 'si vendono libri'."
@@ -18,14 +28,28 @@
     {
       "exerciseId": "IT-SI-06-Q002",
       "articleId": "IT-SI-06",
-      "claimIds": ["IT-SI-06-C002"],
+      "claimIds": [
+        "IT-SI-06-C002"
+      ],
       "type": "multiple-choice",
       "instruction": "Välj rätt form av dåtidsparticipet i sammansatt tid.",
       "prompt": "Ieri alla riunione si sono ______ (prendere) decisioni difficili.",
       "options": [
-        { "text": "prese", "correct": true, "feedback": "Korrekt! 'Decisioni' är feminin plural; i si passivante kongruerar participet: 'si sono prese'." },
-        { "text": "preso", "correct": false, "feedback": "Fel. 'Preso' är oförändrad maskulin form; si passivante kräver feminin pluralkongruens med 'decisioni'." },
-        { "text": "presi", "correct": false, "feedback": "Fel genus. 'Decisione' är feminint ('le decisioni')." }
+        {
+          "text": "prese",
+          "correct": true,
+          "feedback": "Korrekt! 'Decisioni' är feminin plural; i si passivante kongruerar participet: 'si sono prese'."
+        },
+        {
+          "text": "preso",
+          "correct": false,
+          "feedback": "Fel. 'Preso' är oförändrad maskulin form; si passivante kräver feminin pluralkongruens med 'decisioni'."
+        },
+        {
+          "text": "presi",
+          "correct": false,
+          "feedback": "Fel genus. 'Decisione' är feminint ('le decisioni')."
+        }
       ],
       "solution": "prese",
       "explanation": "I sammansatta tider kräver si passivante att dåtidsparticipet kongruerar med subjektet: 'si sono prese decisioni'."
@@ -33,14 +57,29 @@
     {
       "exerciseId": "IT-SI-06-Q003",
       "articleId": "IT-SI-06",
-      "claimIds": ["IT-SI-06-C001", "IT-SI-06-C002"],
+      "claimIds": [
+        "IT-SI-06-C001",
+        "IT-SI-06-C002"
+      ],
       "type": "error-analysis",
       "instruction": "Identifiera felet i meningen nedan.",
       "prompt": "Meningen lyder: 'In quel ristorante si mangia delle ottime pizze.' Vad är det grammatiska felet?",
       "options": [
-        { "text": "Verbet står i singular ('si mangia') trots att subjektet 'delle ottime pizze' är plural; det måste heta 'si mangiano delle ottime pizze'.", "correct": true, "feedback": "Korrekt! Kongruensen är obligatorisk i standardnormen." },
-        { "text": "'pizze' måste föregås av bestämd artikel.", "correct": false, "feedback": "Fel. Partitiv artikel ('delle') är fullt möjlig här." },
-        { "text": "Verbet mangia kräver hjälpvärdet essere.", "correct": false, "feedback": "Fel. I presens används verbet direkt med si." }
+        {
+          "text": "Verbet står i singular ('si mangia') trots att subjektet 'delle ottime pizze' är plural; det måste heta 'si mangiano delle ottime pizze'.",
+          "correct": true,
+          "feedback": "Korrekt! Kongruensen är obligatorisk i standardnormen."
+        },
+        {
+          "text": "'pizze' måste föregås av bestämd artikel.",
+          "correct": false,
+          "feedback": "Fel. Partitiv artikel ('delle') är fullt möjlig här."
+        },
+        {
+          "text": "Verbet mangia kräver hjälpvärdet essere.",
+          "correct": false,
+          "feedback": "Fel. I presens används verbet direkt med si."
+        }
       ],
       "solution": "Verbet måste stå i plural ('si mangiano') i överensstämmelse med 'pizze'.",
       "explanation": "Eftersom 'pizze' är plural måste si passivante ha verb i 3:e person plural: 'si mangiano pizze'."
@@ -48,16 +87,317 @@
     {
       "exerciseId": "IT-SI-06-Q004",
       "articleId": "IT-SI-06",
-      "claimIds": ["IT-SI-06-C003"],
+      "claimIds": [
+        "IT-SI-06-C003"
+      ],
       "type": "multiple-choice",
       "instruction": "Hur uttrycks meningen 'Äpplena? De säljs på torget' korrekt om man vill ersätta 'äpplena' med ett klitiskt pronomen?",
       "prompt": "Kan man säga '*Le mele? Se le vendono al mercato' med si passivante?",
       "options": [
-        { "text": "Nej, si passivante kan inte kombinera med klitiska ackusativpronomen (*se le vendono är ogrammatiskt); man måste använda vanlig passiv ('Vengono vendute') eller personlig aktiv form.", "correct": true, "feedback": "Korrekt! Denna restriktion är grundläggande i italiensk syntax." },
-        { "text": "Ja, 'se le vendono' är fullständigt normal och korrekt standarditalienska.", "correct": false, "feedback": "Fel. Sekvensen si + ackusativklitik är syntaktiskt blockerad i passiv betydelse." }
+        {
+          "text": "Nej, si passivante kan inte kombinera med klitiska ackusativpronomen (*se le vendono är ogrammatiskt); man måste använda vanlig passiv ('Vengono vendute') eller personlig aktiv form.",
+          "correct": true,
+          "feedback": "Korrekt! Denna restriktion är grundläggande i italiensk syntax."
+        },
+        {
+          "text": "Ja, 'se le vendono' är fullständigt normal och korrekt standarditalienska.",
+          "correct": false,
+          "feedback": "Fel. Sekvensen si + ackusativklitik är syntaktiskt blockerad i passiv betydelse."
+        }
       ],
       "solution": "Nej, si passivante kan inte kombinera med klitiska ackusativpronomen; använd 'Vengono vendute'.",
       "explanation": "Klitikkluster som *se lo, *se la kan bara ha reflexiv eller opersonlig tolkning, inte passiverande. Vid pronominalisering krävs passiv med venire/essere."
+    },
+    {
+      "exerciseId": "IT-SI-01-Q001",
+      "articleId": "IT-SI-01",
+      "claimIds": [
+        "IT-SI-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilket hjälpverb krävs obligatoriskt i sammansatta tider (t.ex. passato prossimo) för reflexiva verb som 'lavarsi'?",
+      "options": [
+        {
+          "text": "Alltid essere, och participiet kongruerar i genus och numerus med subjektet.",
+          "correct": true,
+          "feedback": "Korrekt! Alla reflexiva verb tar alltid essere i sammansatta tempus i italienskan."
+        },
+        {
+          "text": "Alltid avere, och participiet är oföränderligt.",
+          "correct": false,
+          "feedback": "Felaktigt, reflexiva verb tar aldrig avere som hjälpverb."
+        },
+        {
+          "text": "Valfritt mellan essere och avere beroende på register.",
+          "correct": false,
+          "feedback": "Hjälpverbsvalet är strikt grammatiskt bundet till essere."
+        }
+      ],
+      "solution": "Alltid essere, och participiet kongruerar i genus och numerus med subjektet.",
+      "explanation": "Reflexiva verb tar utan undantag hjälpverbet essere i italienskan."
+    },
+    {
+      "exerciseId": "IT-SI-01-Q002",
+      "articleId": "IT-SI-01",
+      "claimIds": [
+        "IT-SI-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad kallas konstruktionen i meningen 'Marco si lava le mani' där 'le mani' är det direkta objektet?",
+      "options": [
+        {
+          "text": "Indirekt eller partitiv reflexivitet (riflessivo apparente / indiretto).",
+          "correct": true,
+          "feedback": "Korrekt! Si fungerar här som dativ ('åt sig'), medan le mani är direkt objekt."
+        },
+        {
+          "text": "Si passivante.",
+          "correct": false,
+          "feedback": "Marco är den aktiva agenten, inte en passiv konstruktion."
+        },
+        {
+          "text": "Si impersonale.",
+          "correct": false,
+          "feedback": "Satsen har ett explicit personligt subjekt (Marco)."
+        }
+      ],
+      "solution": "Indirekt eller partitiv reflexivitet (riflessivo apparente / indiretto).",
+      "explanation": "Vid kroppsdelar och personliga ägodelar tar klitikan dativroll vid indirekt reflexivitet."
+    },
+    {
+      "exerciseId": "IT-SI-02-Q001",
+      "articleId": "IT-SI-02",
+      "claimIds": [
+        "IT-SI-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilken förutsättning krävs för att en verbkonstruktion ska kunna tolkas som reciprok (ömsesidig)?",
+      "options": [
+        {
+          "text": "Ett pluralt subjekt (minst två personer som utför handlingen mot varandra).",
+          "correct": true,
+          "feedback": "Korrekt! Ömsesidighet fordrar ett pluralt subjekt (noi, voi eller loro)."
+        },
+        {
+          "text": "Ett singularsubjekt i 3:e person.",
+          "correct": false,
+          "feedback": "Ett singularsubjekt kan inte utföra en ömsesidig reciprok handling."
+        },
+        {
+          "text": "Att verbet står i konjunktiv.",
+          "correct": false,
+          "feedback": "Modus har ingen koppling till reciprok diates."
+        }
+      ],
+      "solution": "Ett pluralt subjekt (minst två personer som utför handlingen mot varandra).",
+      "explanation": "Reciprocitet förutsätter symmetrisk interaktion mellan minst två deltagare (pluralt subjekt)."
+    },
+    {
+      "exerciseId": "IT-SI-02-Q002",
+      "articleId": "IT-SI-02",
+      "claimIds": [
+        "IT-SI-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Hur undviker man tvetydighet om man vill klargöra att 'I due ragazzi si guardano' betyder 'de tittar på varandra' och inte 'de tittar på sig själva'?",
+      "options": [
+        {
+          "text": "Genom att lägga till adverbiella fraser som 'a vicenda' eller 'l'un l'altro'.",
+          "correct": true,
+          "feedback": "Korrekt! 'A vicenda' och 'l'un l'altro' markerar otvetydigt att handlingen är ömsesidig."
+        },
+        {
+          "text": "Genom att ändra hjälpverbet till avere.",
+          "correct": false,
+          "feedback": "Hjälpverbet är alltid essere oavsett tolkning."
+        },
+        {
+          "text": "Genom att sätta verbet i singular.",
+          "correct": false,
+          "feedback": "Singular omöjliggör reciprok betydelse."
+        }
+      ],
+      "solution": "Genom att lägga till adverbiella fraser som 'a vicenda' eller 'l'un l'altro'.",
+      "explanation": "'A vicenda' och 'l'un l'altro' fungerar som lexikala markörer för ömsesidighet."
+    },
+    {
+      "exerciseId": "IT-SI-03-Q001",
+      "articleId": "IT-SI-03",
+      "claimIds": [
+        "IT-SI-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad kännetecknar ett 'lexikalt pronominalt verb' som 'pentirsi' eller 'vergognarsi'?",
+      "options": [
+        {
+          "text": "Klitikan är en integrerad del av verbets lexikala form och fyller ingen självständig objektroll.",
+          "correct": true,
+          "feedback": "Korrekt! Det finns inget logiskt objekt; verbet existerar uteslutande med klitika."
+        },
+        {
+          "text": "Att subjektet utför en konkret fysisk handling på sin egen kropp.",
+          "correct": false,
+          "feedback": "Detta gäller direkt reflexivitet, inte pronominala verb."
+        },
+        {
+          "text": "Att det alltid tar hjälpverbet avere i dåtid.",
+          "correct": false,
+          "feedback": "Pronominala verb tar alltid essere."
+        }
+      ],
+      "solution": "Klitikan är en integrerad del av verbets lexikala form och fyller ingen självständig objektroll.",
+      "explanation": "Lexikalt pronominala verb bär klitika som en morfologisk markör utan separat argumentstatus."
+    },
+    {
+      "exerciseId": "IT-SI-03-Q002",
+      "articleId": "IT-SI-03",
+      "claimIds": [
+        "IT-SI-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilken betydelseskillnad uppstår mellan grundverbet 'sentire' och dess pronominala motsvarighet 'sentirsi'?",
+      "options": [
+        {
+          "text": "'Sentire' betyder höra/känna (transitivt), medan 'sentirsi' betyder må/befinna sig (tillstånd).",
+          "correct": true,
+          "feedback": "Korrekt! T.ex. 'sento un rumore' vs. 'mi sento bene'."
+        },
+        {
+          "text": "'Sentire' är passivt medan 'sentirsi' är aktivt.",
+          "correct": false,
+          "feedback": "Båda har aktiva böjningsmönster."
+        },
+        {
+          "text": "Det finns ingen betydelseskillnad, de är synonymer.",
+          "correct": false,
+          "feedback": "Betydelseförskjutningen är fundamental i italienskan."
+        }
+      ],
+      "solution": "'Sentire' betyder höra/känna (transitivt), medan 'sentirsi' betyder må/befinna sig (tillstånd).",
+      "explanation": "Pronominaliseringen av sentire ändrar verbets semantik till att beteckna subjektets inre tillstånd."
+    },
+    {
+      "exerciseId": "IT-SI-04-Q001",
+      "articleId": "IT-SI-04",
+      "claimIds": [
+        "IT-SI-04-C001",
+        "IT-SI-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Varför är meningen '*La porta si è aperta da Marco' agrammatisk vid antikausativ tolkning?",
+      "options": [
+        {
+          "text": "Därför att antikausativa processer är spontana och utesluter ett explicit agentled med 'da'.",
+          "correct": true,
+          "feedback": "Korrekt! Om en mänsklig agent avses krävs passiv med essere/venire (è stata aperta da Marco)."
+        },
+        {
+          "text": "Därför att verbet aprire inte kan användas i dåtid.",
+          "correct": false,
+          "feedback": "Aprire kan användas i alla tempus."
+        },
+        {
+          "text": "Därför att prepositionen da måste ersättas med per.",
+          "correct": false,
+          "feedback": "Prepositionen för agent i passivum är da, men antikausativ blockerar agent helt."
+        }
+      ],
+      "solution": "Därför att antikausativa processer är spontana och utesluter ett explicit agentled med 'da'.",
+      "explanation": "Antikausativer framställer händelsen som intern och spontan utan yttre orsakande agent."
+    },
+    {
+      "exerciseId": "IT-SI-04-Q002",
+      "articleId": "IT-SI-04",
+      "claimIds": [
+        "IT-SI-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilken typ av process betecknar verbet 'sciogliersi' i meningen 'La neve si scioglie al sole'?",
+      "options": [
+        {
+          "text": "En medelkonstruktion / tillståndsförändring utan extern mänsklig agent.",
+          "correct": true,
+          "feedback": "Korrekt! Snön genomgår en spontan fysisk fasövergång."
+        },
+        {
+          "text": "Ett reciprokt förhållande mellan snön och solen.",
+          "correct": false,
+          "feedback": "Det rör sig inte om ömsesidig mänsklig handling."
+        },
+        {
+          "text": "En opersonlig befallning.",
+          "correct": false,
+          "feedback": "Det är ett påstående om naturen."
+        }
+      ],
+      "solution": "En medelkonstruktion / tillståndsförändring utan extern mänsklig agent.",
+      "explanation": "Medelbetydelsen beskriver en process som subjektet genomgår spontant."
+    },
+    {
+      "exerciseId": "IT-SI-05-Q001",
+      "articleId": "IT-SI-05",
+      "claimIds": [
+        "IT-SI-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilken form antar ett predikatsadjektiv vid opersonligt si med verbet essere (t.ex. 'Quando si è...')?",
+      "options": [
+        {
+          "text": "Obligatoriskt maskulinum pluralis (t.ex. 'Quando si è contenti / stanchi').",
+          "correct": true,
+          "feedback": "Korrekt! Adjektiv i opersonliga konstruktioner med essere antar maskulinum plural."
+        },
+        {
+          "text": "Maskulinum singularis (t.ex. 'Quando si è contento / stanco').",
+          "correct": false,
+          "feedback": "Singularform är agrammatisk i standarditalienska vid si è + adjektiv."
+        },
+        {
+          "text": "Femininum singularis.",
+          "correct": false,
+          "feedback": "Femininum används endast om referenten explicit är uteslutande kvinnor."
+        }
+      ],
+      "solution": "Obligatoriskt maskulinum pluralis (t.ex. 'Quando si è contenti / stanchi').",
+      "explanation": "Kopulaverb med opersonligt si kräver predikativ i maskulinum plural (-i)."
+    },
+    {
+      "exerciseId": "IT-SI-05-Q002",
+      "articleId": "IT-SI-05",
+      "claimIds": [
+        "IT-SI-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Hur böjs dåtidsparticipet i meningen 'Ieri sera si è ______ (lavorare) molto' med opersonligt si?",
+      "options": [
+        {
+          "text": "lavorato (maskulinum singular, eftersom verbet normalt tar avere).",
+          "correct": true,
+          "feedback": "Korrekt! Intransitiva verb som tar avere behåller participet på -o vid si impersonale."
+        },
+        {
+          "text": "lavorati (maskulinum plural).",
+          "correct": false,
+          "feedback": "Pluralform uppstår endast vid verb som i sig själva tar essere (t.ex. si è andati)."
+        },
+        {
+          "text": "lavorata (femininum singular).",
+          "correct": false,
+          "feedback": "Neutral opersonlig form är alltid maskulinum."
+        }
+      ],
+      "solution": "lavorato (maskulinum singular, eftersom verbet normalt tar avere).",
+      "explanation": "Verb som normalt har avere antar maskulinum singular (-o) i dåtidsparticipet vid si impersonale."
     }
   ]
 }

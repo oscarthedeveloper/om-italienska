@@ -4,7 +4,9 @@
     {
       "exampleId": "IT-SI-06-EX001",
       "articleId": "IT-SI-06",
-      "claimIds": ["IT-SI-06-C001"],
+      "claimIds": [
+        "IT-SI-06-C001"
+      ],
       "italian": "In questo negozio si vende frutta fresca.",
       "swedish": "I den här butiken säljs färsk frukt / säljer man färsk frukt.",
       "analysis": "si vende frutta: frutta är singularis; verbet står i 3:e person singular.",
@@ -12,12 +14,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-SI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-SI-06-EX002",
       "articleId": "IT-SI-06",
-      "claimIds": ["IT-SI-06-C001"],
+      "claimIds": [
+        "IT-SI-06-C001"
+      ],
       "italian": "In Italia si mangiano molti spaghetti a pranzo.",
       "swedish": "I Italien äts mycket spaghetti till lunch / äter man mycket spaghetti.",
       "analysis": "si mangiano spaghetti: spaghetti är grammatiskt pluralt; verbet mangiano står obligatoriskt i 3:e person plural (*si mangia spaghetti är subnormativt).",
@@ -25,12 +33,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-SI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-SI-06-EX003",
       "articleId": "IT-SI-06",
-      "claimIds": ["IT-SI-06-C002"],
+      "claimIds": [
+        "IT-SI-06-C002"
+      ],
       "italian": "Durante la conferenza si sono discusse questioni importanti.",
       "swedish": "Under konferensen diskuterades viktiga frågor.",
       "analysis": "si sono discusse: passato prossimo med essere; participet discusse kongruerar obligatoriskt i femininum plural (-e) med questioni.",
@@ -38,12 +52,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-SI-06-EX004",
       "articleId": "IT-SI-06",
-      "claimIds": ["IT-SI-06-C002"],
+      "claimIds": [
+        "IT-SI-06-C002"
+      ],
       "italian": "Ieri si è lavorato fino a tardi per completare il progetto.",
       "swedish": "Igår arbetade man (arbetades det) sent för att slutföra projektet.",
       "analysis": "si è lavorato: si impersonale med intransitivt verb; participet lavorato förblir i neutralt maskulinum singular (-o).",
@@ -51,12 +71,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-SI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-SI-06-EX005",
       "articleId": "IT-SI-06",
-      "claimIds": ["IT-SI-06-C003"],
+      "claimIds": [
+        "IT-SI-06-C003"
+      ],
       "italian": "Le mele? Vengono vendute al mercato ogni giovedì.",
       "swedish": "Äpplena? De säljs på marknaden varje torsdag.",
       "analysis": "Vengono vendute: vanlig perifer passiv med venire; si passivante kan inte kombineras med klitiska ackusativpronomen (*se le vendono är ogrammatiskt).",
@@ -64,12 +90,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-GGIC",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-SI-06-EX006",
       "articleId": "IT-SI-06",
-      "claimIds": ["IT-SI-06-C003"],
+      "claimIds": [
+        "IT-SI-06-C003"
+      ],
       "italian": "Non si possono fare queste cose in pubblico.",
       "swedish": "Man kan inte göra sådana saker offentligt / Sådana saker får inte göras offentligt.",
       "analysis": "si possono fare queste cose: modalt hjälpverb potere i plural i kongruens med pluralobjektet queste cose.",
@@ -77,7 +109,131 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-SI-01-EX001",
+      "articleId": "IT-SI-01",
+      "italian": "Marco si guarda attentamente allo specchio prima di uscire di casa.",
+      "swedish": "Marco tittar noga på sig själv i spegeln innan han går hemifrån.",
+      "context": "Direkt reflexivitet där klitikan si motsvarar det direkta ackusativobjektet.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-01-EX002",
+      "articleId": "IT-SI-01",
+      "italian": "La ragazza si è lavata accuratamente le mani con acqua e sapone profumato.",
+      "swedish": "Flickan tvättade noggrant händerna med vatten och parfymerad tvål.",
+      "context": "Indirekt/partitiv reflexivitet med kroppsdel (le mani) som direkt objekt.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-01-EX003",
+      "articleId": "IT-SI-01",
+      "italian": "Non incolpare gli altri per i tuoi errori: devi biasimare solo te stesso!",
+      "swedish": "Skyll inte på andra för dina misstag: du måste klandra bara dig själv!",
+      "context": "Toniskt förstärkt reflexivt pronomen (te stesso) i fokusposition.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SI-02-EX001",
+      "articleId": "IT-SI-02",
+      "italian": "Marco e Lucia si abbracciano con affetto ogni volta che si incontrano alla stazione.",
+      "swedish": "Marco och Lucia omfamnar varandra med tillgivenhet varje gång de träffas på stationen.",
+      "context": "Reciprokt si med pluralt subjekt (Marco e Lucia) och symmetrisk handling.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-02-EX002",
+      "articleId": "IT-SI-02",
+      "italian": "I due rivali politici si sono insultati a vicenda durante il dibattito televisivo.",
+      "swedish": "De två politiska rivalerna förolämpade varandra under tv-debatten.",
+      "context": "Disambiguering av reciprok handling med hjälp av adverbiella lokutionen a vicenda.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-02-EX003",
+      "articleId": "IT-SI-02",
+      "italian": "Le due amiche si sono scambiate molti regali per le feste natalizie.",
+      "swedish": "De två vännerna utbytte många presenter med varandra inför julhelgen.",
+      "context": "Reciprok konstruktion i sammansatt tid med feminin pluralkongruens (scambiate).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SI-03-EX001",
+      "articleId": "IT-SI-03",
+      "italian": "Il giovane si è pentito sinceramente delle parole offensive che aveva pronunciato.",
+      "swedish": "Den unge mannen ångrade uppriktigt de sårande ord han hade yttrat.",
+      "context": "Inhärent pronominalt verb (pentirsi) som saknar icke-pronominal motpart.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-03-EX002",
+      "articleId": "IT-SI-03",
+      "italian": "Come ti senti stamattina dopo aver preso la medicina prescritta dal medico?",
+      "swedish": "Hur mår du i morse efter att ha tagit medicinen som doktorn skrev ut?",
+      "context": "Semantisk förändring: sentire (höra/känna) vs. sentirsi (må).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-03-EX003",
+      "articleId": "IT-SI-03",
+      "italian": "I manifestanti si sono ribellati apertamente contro la nuova legge sul lavoro.",
+      "swedish": "Demonstranterna gjorde öppet uppror mot den nya arbetslagen.",
+      "context": "Pronominalt verb (ribellarsi) med obligatoriskt essere och pluralkongruens.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SI-04-EX001",
+      "articleId": "IT-SI-04",
+      "italian": "All'improvviso la porta della vecchia cantina si è aperta da sola.",
+      "swedish": "Plötsligt öppnades den gamla källardörren av sig själv.",
+      "context": "Antikausativ konstruktion som uttrycker en spontan process utan yttre agent (da sola).",
+      "sourceId": "SRC-CINQUE-1988"
+    },
+    {
+      "exampleId": "IT-SI-04-EX002",
+      "articleId": "IT-SI-04",
+      "italian": "Con l'arrivo della primavera e del sole caldo la neve si scioglie rapidamente.",
+      "swedish": "Med vårens och den varma solens ankomst smälter snön snabbt.",
+      "context": "Medelbetydelse vid naturlig fysisk tillståndsförändring (sciogliersi).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-04-EX003",
+      "articleId": "IT-SI-04",
+      "italian": "Il prezioso vaso di cristallo si è rotto cadendo sul pavimento di marmo.",
+      "swedish": "Den dyrbara kristallvasen gick sönder när den föll på marmorgolvet.",
+      "context": "Antikausativ med händelseförändring (rompersi) orsakad av händelse snarare än mänsklig agent.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SI-05-EX001",
+      "articleId": "IT-SI-05",
+      "italian": "In questo piccolo paese di montagna si vive molto serenamente.",
+      "swedish": "I den här lilla bergsbyn lever man mycket stillsamt.",
+      "context": "Si impersonale med intransitivt verb (vivere) i 3:e person singular.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-05-EX002",
+      "articleId": "IT-SI-05",
+      "italian": "Quando si è giovani e sani, si vedono le cose con più ottimismo.",
+      "swedish": "När man är ung och frisk ser man på sakerna med mer optimism.",
+      "context": "Si impersonale med kopulaverb essere: predikatsadjektiven står i maskulinum plural (giovani e sani).",
+      "sourceId": "SRC-CINQUE-1988"
+    },
+    {
+      "exampleId": "IT-SI-05-EX003",
+      "articleId": "IT-SI-05",
+      "italian": "Ieri sera si è lavorato fino a tardi per completare il rapporto prima di partire.",
+      "swedish": "Igår kväll arbetade man sent för att slutföra rapporten innan man åkte.",
+      "context": "Sammansatt tempus med si impersonale av verb med avere: participet förblir i maskulinum singular (-o).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
     }
   ]
 }
