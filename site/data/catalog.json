@@ -1,9 +1,12 @@
 {
   "version": "1.2",
-  "generatedAt": "2026-11-08T17:51:54.199Z",
+  "stage": "D4",
+  "generatedAt": "2026-11-08T18:04:53.606Z",
   "totalBooks": 14,
   "totalModules": 31,
   "totalArticles": 396,
+  "pilotSpreads": 42,
+  "pilotPages": 84,
   "books": [
     {
       "id": "G01",

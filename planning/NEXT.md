@@ -1,16 +1,14 @@
-# Nästa etapp: Designetapp D4 — Verklig pilot i bokform (De 12 pilotartiklarna, längre textprov L06 och breda böjningstabeller)
+# Nästa etapp: Designetapp D5 — Slutligt sidmanus (Komplett paginering av alla 14 volymer och 396 artiklar)
 
 ## Mål
-Genomföra **Etapp D4 · Verklig pilot** enligt `Designplan.md` avsnitt 9–10:
-> *"Sätt ett urval av de tolv tidigare pilotartiklarna i bokform och lägg till minst ett längre textprov och en bred tabell. Godkännande: Formgivningen klarar verkligt stoff utan faktabortfall."*
+Genomföra **Etapp D5 · Slutligt sidmanus** enligt `Designplan.md` avsnitt 8–10:
+> *"Tilldela varje färdig sida en princip, definiera uppslag och lås en första utgåva. Godkännande: Komplett manifest, inga omotiverade tomsidor eller överfulla sidor."*
 
-## Omfattning i Etapp D4
-1. **Strukturerat sidmanus (`content/pagination/pilot-pages.json`):**
-   - Bryt ned och provsätt de **12 pilotartiklarna** (`IT-FON-04`, `IT-ORT-06`, `IT-NOM-07`, `IT-ART-08`, `IT-CLI-02`, `IT-CLI-07`, `IT-AUX-08`, `IT-TAM-09`, `IT-MOD-07`, `IT-SI-06`, `IT-VAL-10`, `IT-SYN-07`) i äkta boksidor och bokuppslag med beständiga `pageId`, `spreadId`, `layoutId` (`L01–L07`), redaktionellt motiv för layoutvalet och koppling mellan huvudtext, begreppsmarginal (`gloss`), syntesspalt (`synthesis`), exempel och källnoter.
-   - Långa artiklar tilldelas flera sidor/uppslag så att **inget faktainnehåll, villkor eller undantag någonsin stryks eller klipps**.
-2. **Längre sammanhängande italienskt textprov i `L06` (*Den analyserade texten*):**
-   - Provsätt fullständigt analyserade italienska textpassager (med `Begrepp · Italiensk text · Analys`, exempel-ID, morfosyntaktiska ankare `①`–`④` och valbar svensk översättning).
-3. **Breda boktypografiska tabeller i uppslagsform:**
-   - Provsätt den fullständiga klitikmatrisen (`IT-CLI-02`), oregelbundna och dubbla pluralparadigm (`IT-NOM-07`) samt verb-/aspektöversikter (`IT-TAM-09`) som boktypografiska tabeller med lugna linjer, tydliga huvudrader och tillgänglig visning både på bred skärm och i smal mobilvy.
-4. **Uppdatera läsvyn (`scripts/build-site.js` & `site/index.html`) och valideraren (`scripts/validate-design.js`):**
-   - Gör samtliga provsatta pilotsidor direkt bläddringsbara och sökbara med riktiga sidnummer/folion i `site/index.html`, och validera att 0 faktapåståenden saknas och 0 sidor överflödar.
+## Omfattning i Etapp D5
+1. **Fullständigt utgåvemanifest (`content/pagination/edition-manifest.json` och volymfiler `content/pagination/books/<BOOK_ID>.json`):**
+   - Paginera samtliga **14 volymer** (`G01–G11`, `V01`, `H01`, `R01`) och samtliga **396 validerade artiklar** (3 960 sektioner, 1 122 claims, 1 217 exempel, 778 övningar) i numrerade bokuppslag och boksidor med beständiga identiteter (`bookId`, `editionId`, `chapterId`, `spreadId`, `pageId`, `folio`, `articleId`, `blockId`, `layoutId`).
+   - Tilldela varje bok en tydlig inledningsstruktur (titeluppslag, delportaler i `L04`, översiktskarta i `L01` eller metodvandring i `L02`) följt av artiklarnas flersidiga boksättning i `L07`, `L05`, `L06` och `L03`.
+2. **Fullständig integration i Den öppna boken (`scripts/build-site.js` & `site/index.html`):**
+   - Gör så att öppning av valfri bok (`G01–G11`, `V01`, `H01`, `R01`) eller valfri artikel ur de 396 i `site/index.html` öppnar dess fullständigt paginerade bokuppslag med äkta sidfolion, boktypografiska tabeller, `L06`-textanalys och interaktiva bokövningar.
+3. **Utökad validering i `scripts/validate-design.js`:**
+   - Verifiera att samtliga 14 böcker och 396 artiklar är tilldelade giltiga uppslag och folion i `edition-manifest.json`, utan omotiverade tomsidor, överfulla sidor eller faktabortfall.

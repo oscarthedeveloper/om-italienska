@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 /**
- * Om-Italienska — Byggskript för bokvärlden (Etapp D0–D3)
- * Genererar site/index.html och site/data/catalog.json utifrån:
+ * Om-Italienska — Byggskript för bokvärlden (Etapp D0–D4)
+ * Genererar site/index.html, site/data/catalog.json och site/data/pilot-manifest.json utifrån:
  * - content/registry/books.json (14 volymer + planerad kulturserie)
  * - content/registry/layouts.json (L01–L07 + SHA-256 referenser)
  * - content/registry/typography.json (Sättningsspecifikation v1.1)
  * - content/registry/articles.json (396 validerade artiklar över 31 moduler)
+ * - content/pagination/pilot-manifest.json (Etapp D4: 12 pilotartiklar + IT-REF-08 i 42 bokuppslag / 84 sidor)
  * - content/claims/*.json, content/examples/*.json, content/exercises/*.json
  * - src/design/reference-styles.css & src/design/svg-assets.json
  */
@@ -19,13 +20,17 @@ const DATA_DIR = path.join(SITE_DIR, "data");
 
 fs.mkdirSync(DATA_DIR, { recursive: true });
 
-// 1. Läs in kanoniska register
+// 1. Läs in kanoniska register och pilotmanifest (D4)
 const booksReg = JSON.parse(fs.readFileSync(path.join(ROOT, "content/registry/books.json"), "utf8"));
 const layoutsReg = JSON.parse(fs.readFileSync(path.join(ROOT, "content/registry/layouts.json"), "utf8"));
 const typographyReg = JSON.parse(fs.readFileSync(path.join(ROOT, "content/registry/typography.json"), "utf8"));
 const articlesReg = JSON.parse(fs.readFileSync(path.join(ROOT, "content/registry/articles.json"), "utf8"));
+const pilotManifest = JSON.parse(fs.readFileSync(path.join(ROOT, "content/pagination/pilot-manifest.json"), "utf8"));
 const svgAssets = JSON.parse(fs.readFileSync(path.join(ROOT, "src/design/svg-assets.json"), "utf8"));
 const baseCss = fs.readFileSync(path.join(ROOT, "src/design/reference-styles.css"), "utf8");
+
+// Kopiera pilotmanifestet till site/data/
+fs.writeFileSync(path.join(DATA_DIR, "pilot-manifest.json"), JSON.stringify(pilotManifest, null, 2) + "\n", "utf8");
 
 // 2. Läs in claims, examples och exercises per modul
 const claimsByArticle = new Map();
@@ -69,24 +74,20 @@ for (const b of booksReg.books) {
   }
 }
 
-const PILOT_IDS = new Set([
-  "IT-FON-04", "IT-ORT-06", "IT-NOM-07", "IT-ART-08",
-  "IT-CLI-02", "IT-CLI-07", "IT-AUX-08", "IT-TAM-09",
-  "IT-MOD-07", "IT-SI-06", "IT-VAL-10", "IT-SYN-07"
-]);
+const PILOT_IDS = new Set(pilotManifest.pilotArticleIds);
 
 const catalogArticles = articlesReg.articles.map((art) => {
   const bookId = moduleToBook.get(art.moduleId) || "G01";
   const claims = (claimsByArticle.get(art.id) || []).slice(0, 3).map((c) => ({
     id: c.claimId || c.id,
     text: c.statement || c.rule || c.text || "",
-    source: c.sourceId || (c.sources && c.sources[0] && c.sources[0].sourceId) || ""
+    source: c.sourceId || (c.sources && c.sources[0] && c.sources[0].sourceId) || (c.sources && c.sources[0]) || ""
   }));
   const examples = (examplesByArticle.get(art.id) || []).slice(0, 3).map((e) => ({
     id: e.exampleId || e.id,
     it: e.italian || e.sentence || "",
     sv: e.swedish || e.translation || "",
-    note: e.analysis || e.grammarNote || e.context || ""
+    note: e.analysis || e.grammarNote || e.note || e.context || ""
   }));
   return {
     id: art.id,
@@ -105,10 +106,13 @@ const catalogArticles = articlesReg.articles.map((art) => {
 
 const catalog = {
   version: "1.2",
+  stage: "D4",
   generatedAt: new Date().toISOString(),
   totalBooks: booksReg.books.length,
   totalModules: articlesReg.modules.length,
   totalArticles: catalogArticles.length,
+  pilotSpreads: pilotManifest.totalSpreads,
+  pilotPages: pilotManifest.totalPages,
   books: booksReg.books,
   futureSeries: booksReg.futureSeries,
   layouts: layoutsReg.layouts,
@@ -118,9 +122,9 @@ const catalog = {
 
 fs.writeFileSync(path.join(DATA_DIR, "catalog.json"), JSON.stringify(catalog, null, 2) + "\n", "utf8");
 
-// 4. Utökade CSS-regler för läslägen (Uppslag / En sida / Löpande läsning), full bokhylla och artikelläsning
+// 4. Utökade CSS-regler för läslägen, boktypografiska tabeller (Etapp D4), L06 svensk parallelltext & interaktiva bokövningar
 const extendedCss = `
-/* Utökningar för Etapp D1–D3: Läslägen, Fullständig bokhylla (14 volymer) och Kapitelsökning */
+/* Utökningar för Etapp D1–D4: Läslägen, Bokhylla, Boktypografiska tabeller, L06 Textanalys & Bokövningar */
 #oi-home-study .oi-reader-toolbar {
   display: flex;
   justify-content: space-between;
@@ -165,7 +169,7 @@ const extendedCss = `
 }
 #oi-home-study[data-read-mode="flow"] .oi-book {
   grid-template-columns: 1fr;
-  max-width: 720px;
+  max-width: 760px;
   margin: 0 auto;
   aspect-ratio: auto !important;
   border-left: 3px solid var(--oi-red);
@@ -183,7 +187,7 @@ const extendedCss = `
   gap: 18px;
 }
 #oi-home-study[data-read-mode="flow"] .oi-main {
-  font: 400 calc(16px * var(--micro-scale))/1.55 'Times New Roman', Times, serif;
+  font: 400 calc(15px * var(--micro-scale))/1.58 'Times New Roman', Times, serif;
   text-align: left;
 }
 #oi-home-study[data-read-mode="flow"] .oi-gloss,
@@ -220,7 +224,8 @@ const extendedCss = `
 }
 #oi-home-study .oi-toc-tabs {
   display: flex;
-  gap: 10px;
+  gap: 8px;
+  flex-wrap: wrap;
   border-bottom: 0.5px solid #77716644;
   padding-bottom: 8px;
   margin-bottom: 10px;
@@ -247,7 +252,7 @@ const extendedCss = `
   font: 12px/1.4 'Helvetica Neue', Arial, sans-serif;
 }
 #oi-home-study .oi-book-chapters {
-  max-height: 320px;
+  max-height: 340px;
   overflow-y: auto;
   padding-right: 4px;
 }
@@ -262,6 +267,166 @@ const extendedCss = `
   padding: 4px 0;
   border-bottom: 0.5px solid #77716644;
 }
+
+/* Etapp D4: Boktypografiska tabeller & fokuserad tabellvy */
+#oi-home-study .oi-table-wrap {
+  margin: 8px 0 10px;
+  overflow-x: auto;
+  border-top: 1px solid #222220;
+  border-bottom: 1px solid #222220;
+  padding: 4px 0;
+}
+#oi-home-study .oi-table-headbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+  font: 600 7.2px/1.2 'Helvetica Neue', Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--oi-red);
+}
+#oi-home-study .oi-table-expand-btn {
+  font: 500 7px/1.1 'Andale Mono', monospace;
+  padding: 2px 5px;
+  border: 0.5px solid var(--oi-red);
+  color: var(--oi-red);
+  background: transparent;
+  cursor: pointer;
+}
+#oi-home-study .oi-book-table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 400 calc(7.8px * var(--micro-scale))/1.28 'Times New Roman', Times, serif;
+  text-align: left;
+}
+#oi-home-study[data-read-mode="flow"] .oi-book-table {
+  font-size: calc(13px * var(--micro-scale));
+  line-height: 1.45;
+}
+#oi-home-study .oi-book-table th {
+  font: 600 calc(7.2px * var(--micro-scale))/1.2 'Helvetica Neue', Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 3px 4px;
+  border-bottom: 0.6px solid #222220;
+  color: #222220;
+  background: #f5f2e9;
+}
+#oi-home-study[data-read-mode="flow"] .oi-book-table th {
+  font-size: calc(11.5px * var(--micro-scale));
+  padding: 6px 8px;
+}
+#oi-home-study .oi-book-table td {
+  padding: 2.5px 4px;
+  border-bottom: 0.4px solid #77716633;
+  vertical-align: top;
+}
+#oi-home-study[data-read-mode="flow"] .oi-book-table td {
+  padding: 6px 8px;
+}
+#oi-home-study .oi-sec-heading {
+  font: 700 calc(8.4px * var(--micro-scale))/1.25 'Helvetica Neue', Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--oi-red);
+  margin: 7px 0 3px;
+  border-bottom: 0.4px solid #d1382c55;
+  padding-bottom: 1px;
+}
+#oi-home-study[data-read-mode="flow"] .oi-sec-heading {
+  font-size: calc(13px * var(--micro-scale));
+  margin: 14px 0 6px;
+}
+#oi-home-study .oi-sv-toggle-box {
+  margin: 6px 0;
+  padding: 5px 7px;
+  border-left: 1.5px solid var(--oi-red);
+  background: #f7f4ec;
+}
+#oi-home-study .oi-sv-toggle-btn {
+  font: 600 7.2px/1.2 'Helvetica Neue', Arial, sans-serif;
+  color: var(--oi-red);
+  border: 0.5px solid var(--oi-red);
+  padding: 2px 6px;
+  background: #fff;
+  cursor: pointer;
+}
+#oi-home-study .oi-book-exercise {
+  margin-top: 6px;
+  padding: 6px 7px;
+  border: 0.6px solid #22222066;
+  background: #f8f5ed;
+}
+#oi-home-study .oi-book-exercise-head {
+  font: 700 7.2px/1.2 'Andale Mono', monospace;
+  text-transform: uppercase;
+  color: var(--oi-red);
+  margin-bottom: 3px;
+}
+#oi-home-study .oi-book-exercise-opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+}
+#oi-home-study .oi-book-exercise-opts button {
+  font: 500 7.5px/1.2 'Helvetica Neue', Arial, sans-serif;
+  padding: 2px 6px;
+  border: 0.5px solid #22222088;
+  background: #fff;
+}
+#oi-home-study .oi-book-exercise-opts button[data-ans-state="correct"] {
+  background: #1f5c34;
+  color: #fff;
+  border-color: #1f5c34;
+}
+#oi-home-study .oi-book-exercise-opts button[data-ans-state="wrong"] {
+  background: #b52b20;
+  color: #fff;
+  border-color: #b52b20;
+}
+#oi-home-study .oi-table-modal {
+  max-width: 1040px;
+  margin: 10px auto;
+  padding: 16px 20px;
+  background: #fff;
+  border: 1px solid #222220;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.14);
+}
+#oi-home-study .oi-table-modal .oi-book-table {
+  font-size: 13px;
+  line-height: 1.45;
+}
+#oi-home-study .oi-table-modal .oi-book-table th {
+  font-size: 11.5px;
+  padding: 6px 8px;
+}
+#oi-home-study .oi-table-modal .oi-book-table td {
+  padding: 6px 8px;
+}
+#oi-home-study .oi-pilot-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  max-width: 1040px;
+  margin: 6px auto 0;
+  padding-top: 6px;
+  border-top: 0.5px dashed #77716655;
+}
+#oi-home-study .oi-pilot-bar button {
+  font: 500 9.5px/1.2 'Andale Mono', monospace;
+  padding: 4px 7px;
+  border: 0.5px solid #77716666;
+  background: #f4f0e6;
+}
+#oi-home-study .oi-pilot-bar button[aria-current="true"] {
+  background: var(--oi-red);
+  color: #fff;
+  border-color: var(--oi-red);
+}
 `;
 
 // 5. Sammanställ HTML-dokumentet
@@ -270,7 +435,7 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Om Italienska — Bokhylla, Innehållsöversikt och Öppen Bok (v1.2)</title>
+<title>Om Italienska — Bokhylla, Innehållsöversikt och Öppen Bok (v1.2 · Etapp D4)</title>
 <style>
 html, body { margin: 0; padding: 0; background: #f8f5ed; color: #222220; }
 ${baseCss}
@@ -424,6 +589,7 @@ ${extendedCss}
     </div>
   </div>
 
+  <div id="oi-table-focus-drawer" class="oi-table-modal" hidden aria-label="Fokuserad tabellvy"></div>
   <div id="oi-spread" class="oi-book"></div>
 
   <nav aria-label="Bläddring och innehåll under boken">
@@ -442,12 +608,24 @@ ${extendedCss}
       <button type="button" data-oi-index="5">L06 · Textanalys</button>
       <button type="button" data-oi-index="6">L07 · Tes</button>
     </div>
+    <div class="oi-pilot-bar" id="oi-pilot-shortcuts" aria-label="Snabbval i Verklig pilot (Etapp D4)">
+      <button type="button" data-pilot-article="IT-FON-04" data-pilot-sub="1">D4 Pilot · IT-FON-04 (Gemination)</button>
+      <button type="button" data-pilot-article="IT-NOM-07" data-pilot-sub="2">Bredtabell · IT-NOM-07 (Dubbel plural)</button>
+      <button type="button" data-pilot-article="IT-CLI-02" data-pilot-sub="2">Bredtabell · IT-CLI-02 (Klitikmatris)</button>
+      <button type="button" data-pilot-article="IT-MOD-07" data-pilot-sub="1">L07 Tes · IT-MOD-07 (Congiuntivo)</button>
+      <button type="button" data-pilot-article="IT-SYN-07" data-pilot-sub="2">Syntax · IT-SYN-07 (Vänsterdislokation)</button>
+      <button type="button" data-pilot-article="IT-REF-08" data-pilot-sub="1">L06 Textprov · IT-REF-08 (6 genrer)</button>
+    </div>
     <div id="oi-toc" class="oi-toc" hidden>
       <div class="oi-toc-tabs" role="tablist" aria-label="Innehållsvy">
-        <button type="button" role="tab" id="oi-tab-layouts" aria-selected="true" data-toc-tab="layouts">Layoutbibliotek (L01–L07)</button>
-        <button type="button" role="tab" id="oi-tab-chapters" aria-selected="false" data-toc-tab="chapters">Bokens kapitel & artiklar</button>
+        <button type="button" role="tab" id="oi-tab-pilot" aria-selected="true" data-toc-tab="pilot">Pilotutgåva D4 (42 uppslag · Folio 024–107)</button>
+        <button type="button" role="tab" id="oi-tab-layouts" aria-selected="false" data-toc-tab="layouts">Referensbibliotek (L01–L07)</button>
+        <button type="button" role="tab" id="oi-tab-chapters" aria-selected="false" data-toc-tab="chapters">Alla 14 böcker & 396 artiklar</button>
       </div>
-      <div id="oi-toc-panel-layouts">
+      <div id="oi-toc-panel-pilot">
+        <div class="oi-toc-grid" id="oi-toc-pilot-items"></div>
+      </div>
+      <div id="oi-toc-panel-layouts" hidden>
         <div class="oi-toc-grid" id="oi-toc-items"></div>
       </div>
       <div id="oi-toc-panel-chapters" hidden>
@@ -457,8 +635,8 @@ ${extendedCss}
         <div id="oi-book-chapter-list" class="oi-book-chapters"></div>
       </div>
       <div id="oi-jump" class="oi-jump" role="group" aria-label="Sidhopp">
-        <label for="oi-folio">Gå till sida</label>
-        <input id="oi-folio" inputmode="numeric" type="number" min="24" max="37" value="32">
+        <label for="oi-folio">Gå till sida (folio 024–107)</label>
+        <input id="oi-folio" inputmode="numeric" type="number" min="24" max="107" value="32">
         <button type="button" id="oi-go">Öppna →</button>
       </div>
       <div id="oi-notice" class="oi-notice" role="status" aria-live="polite"></div>
@@ -472,6 +650,7 @@ ${extendedCss}
 const root = document.getElementById('oi-home-study');
 const homeBooks = ${JSON.stringify(booksReg.books)};
 const catalogArticles = ${JSON.stringify(catalogArticles)};
+const pilotSpreads = ${JSON.stringify(pilotManifest.spreads)};
 const l01Svg = ${JSON.stringify(svgAssets.l01StarMapSvg)};
 const l02Svg = ${JSON.stringify(svgAssets.l02WalkPathSvg)};
 
@@ -479,7 +658,7 @@ const homeState = { shelfStart: 0, question: 0, answer: null, path: 0 };
 const homeQuestions = [
   { label: 'VERBDRILLEN / PRESENS', sentence: 'Io <span>___</span> italiano.', answers: ['studio', 'studi', 'studia'], correct: 0, feedback: ['Rätt. Io studio italiano — jag studerar italienska.', 'Studi hör till tu. Med io använder du studio.', 'Studia hör till tredje person singular. Med io använder du studio.'] },
   { label: 'KONSTRUKTIONER / ARTIKEL', sentence: '<span>___</span> libro è sul tavolo.', answers: ['La', 'Il', 'Le'], correct: 1, feedback: ['Libro är maskulint och står i singular: il libro.', 'Rätt. Il libro è sul tavolo — boken ligger på bordet.', 'Le är feminin plural. Här står libro i maskulin singular: il libro.'] },
-  { label: 'VERBDRILLEN / PLURAL', sentence: 'Noi <span>___</span> a Roma.', answers: ['abito', 'abitiamo', 'abitano'], correct: 1, feedback: ['Abito hör till io. Med noi använder du abitiamo.', 'Rätt. Noi abitiamo a Roma — vi bor i Rom.', 'Abitano hör till loro. Med noi använder du abitiamo.'] },
+  { label: 'VERBDRILLEN / PLURAL', sentence: 'Noi <span>___</span> a Roma.', answers: ['abito', 'abitiamo', 'abitano'], correct: 1, feedback: ['Abito hör till io. Med noi använder du abitiamo.', 'Rätt. Noi abitiamo a Roma — vi bor i Rom.', 'Abitano hör till loro. Med noi använder du abitano.'] },
   { label: 'KONSTRUKTIONER / HJÄLPVERB', sentence: 'Maria <span>___</span> arrivata ieri sera.', answers: ['ha', 'è', 'sono'], correct: 1, feedback: ['Arrivare är ett inackusativt rörelseverb och tar essere: è arrivata.', 'Rätt. Maria è arrivata ieri sera — med participkongruens (-a).', 'Sono hör till io eller loro. Tredje person singular är è.'] },
   { label: 'MENINGSBYGGET / KLITIKA', sentence: 'Hai visto Marco? Sì, <span>___</span> ho visto.', answers: ['lo', 'l’', 'gli'], correct: 1, feedback: ['Framför vokal (ho) elideras normalt lo till l’ i vårdat standardspråk.', 'Rätt. Sì, l’ho visto — direkt objektsklitika med elision framför ho.', 'Gli är indirekt objekt (dativ: till honom), medan vedere styr direkt objekt.'] }
 ];
@@ -493,7 +672,15 @@ const homePaths = [
 const homePalette = ['#f45b65', '#edc54b', '#c4d1bb', '#bbccd5', '#d7cfe4'];
 
 function escapeHome(v) {
-  return String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  return String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+function formatInlineMd(text) {
+  let s = escapeHome(text);
+  s = s.replace(/\\*\\*([^*]+)\\*\\*/g, '<strong>$1</strong>');
+  s = s.replace(/\\*([^*]+)\\*/g, '<em lang="it">$1</em>');
+  s = s.replace(/\`([^\`]+)\`/g, '<code>$1</code>');
+  return s;
 }
 
 function homeVisibleCount() {
@@ -566,15 +753,20 @@ function renderHomeInteractions() {
 
 const state = {
   view: 'home',
+  mode: 'reference', // 'reference' (L01-L07 formprov) | 'pilot' (42 uppslag D4) | 'article' (valfri av 396 artiklar)
   index: 4,
+  pilotIndex: 15, // Default pilot spread: IT-CLI-02 Uppslag 1
   book: 'G03',
   shadow: true,
   side: 0,
   microScale: 1,
   readMode: 'spread',
-  tocTab: 'layouts',
+  tocTab: 'pilot',
   selectedArticleId: null,
-  searchQuery: ''
+  searchQuery: '',
+  showSwTranslation: {},
+  exerciseAnswers: {},
+  focusedTable: null
 };
 
 const narrow = window.matchMedia('(max-width:760px)');
@@ -598,7 +790,7 @@ function page(body, n, cl = '', subtitle = 'Form, betydelse och sammanhang') {
   return '<article class="oi-page ' + cl + '" aria-label="Boksida ' + n + '"><div class="oi-pagebody">' + body + '</div>' + footer(n, subtitle) + '</article>';
 }
 function labels(a = 'Begrepp', b = 'Förklaring i sin helhet', c = 'Kort sagt') {
-  return '<div class="oi-labels"><span>' + a + '</span><span>' + b + '</span><span>' + c + '</span></div>';
+  return '<div class="oi-labels"><span>' + escapeHome(a) + '</span><span>' + escapeHome(b) + '</span><span>' + escapeHome(c) + '</span></div>';
 }
 
 const mainA = \`<p>När vi lär oss ett språk är det ofta de stora orden som först drar till sig uppmärksamheten. Vi samlar substantiv och verb, skriver upp deras betydelser och försöker göra dem till våra egna. Men mellan dessa ord finns andra, mycket mindre, som hjälper oss att förstå hur uttrycken hänger samman. De ger form åt det som ska sägas.</p>
@@ -647,12 +839,12 @@ function magazine(n, continued = false) {
 
 function portal(n) {
   const links = [
-    ['Form och funktion', 0, '024'],
-    ['Steg för steg', 1, '026'],
-    ['När form blir betydelse', 2, '028'],
-    ['Små hänvisningar', 4, '032'],
-    ['En text att undersöka', 5, '034'],
-    ['Det lilla och det stora', 6, '036']
+    ['Form och funktion (L01)', 0, '024'],
+    ['Steg för steg (L02)', 1, '026'],
+    ['När form blir betydelse (L03)', 2, '028'],
+    ['Små hänvisningar (L05)', 4, '032'],
+    ['En text att undersöka (L06)', 5, '034'],
+    ['Det lilla och det stora (L07)', 6, '036']
   ];
   return page(
     '<div class="oi-meta"><span>OM ITALIENSKA</span><span>DEL ETT</span><span>' + String(n).padStart(3, '0') + '</span></div><div class="oi-portal-head"><span>Del.1</span><span>Ord</span></div><div class="oi-sunrow"><span class="oi-sun" aria-hidden="true"></span></div><div class="oi-portal-list"><p>I den här delen</p>' +
@@ -661,6 +853,198 @@ function portal(n) {
     n,
     'oi-redpage'
   );
+}
+
+// Renderare för boktypografisk tabell (Etapp D4)
+function renderBookTableHtml(t, tableKey, titleLabel) {
+  const ths = t.headers.map(h => '<th>' + formatInlineMd(h) + '</th>').join('');
+  const trs = t.rows.map(row => '<tr>' + row.map(cell => '<td>' + formatInlineMd(cell) + '</td>').join('') + '</tr>').join('');
+  return '<div class="oi-table-wrap">' +
+    '<div class="oi-table-headbar"><span>' + escapeHome(titleLabel || 'Tabell') + (t.isWide ? ' · Bred matris' : '') + '</span>' +
+    '<button type="button" class="oi-table-expand-btn" data-expand-table="' + escapeHome(tableKey) + '">Fokuserad tabellvy ⤢</button></div>' +
+    '<table class="oi-book-table"><thead><tr>' + ths + '</tr></thead><tbody>' + trs + '</tbody></table></div>';
+}
+
+// Renderare för semantiska block i Pilotutgåva D4
+function renderBlockHtml(block) {
+  let htmlOut = '<div class="oi-sec-heading">§ ' + block.sectionNumber + ' · ' + escapeHome(block.sectionTitle) + '</div>';
+
+  if (block.paragraphs && block.paragraphs.length) {
+    htmlOut += block.paragraphs.slice(0, 6).map((p, idx) => {
+      const clean = p.replace(/^>+\\s*/gm, '').replace(/^#+\\s*/gm, '');
+      const isMarked = idx === 0 && (block.role === 'core-rule' || block.role === 'exceptions-and-restrictions');
+      return '<p' + (isMarked ? ' class="oi-mark"' : '') + '>' + formatInlineMd(clean) + (isMarked ? '<span class="oi-anchor">①</span>' : '') + '</p>';
+    }).join('');
+  }
+
+  if (block.tables && block.tables.length) {
+    htmlOut += block.tables.map((t, idx) =>
+      renderBookTableHtml(t, block.blockId + '-T' + idx, block.sectionTitle)
+    ).join('');
+  }
+
+  if (block.exercises && block.exercises.length) {
+    const ex = block.exercises[0];
+    if (ex && ex.items && ex.items[0]) {
+      const item = ex.items[0];
+      const exKey = ex.id;
+      const chosen = state.exerciseAnswers[exKey];
+      const opts = item.options || [item.answer, 'Alternativ B', 'Alternativ C'];
+      htmlOut += '<div class="oi-book-exercise">' +
+        '<div class="oi-book-exercise-head">Bokövning · ' + escapeHome(ex.id) + ' (' + escapeHome(ex.title || 'Diagnostik') + ')</div>' +
+        '<p>' + formatInlineMd(item.prompt) + '</p>' +
+        '<div class="oi-book-exercise-opts">' +
+        opts.map(opt => {
+          const isChosen = chosen === opt;
+          const isCorrect = opt === item.answer;
+          const ansState = isChosen ? (isCorrect ? 'correct' : 'wrong') : '';
+          return '<button type="button" data-book-ex="' + escapeHome(exKey) + '" data-book-opt="' + escapeHome(opt) + '" data-book-ans="' + escapeHome(item.answer) + '"' + (ansState ? ' data-ans-state="' + ansState + '"' : '') + '>' + escapeHome(opt) + '</button>';
+        }).join('') +
+        '</div>' +
+        (chosen ? '<p style="margin-top:4px;font-weight:600">' + (chosen === item.answer ? '✓ Rätt svar: ' : '✗ Rätt form är ' + escapeHome(item.answer) + ': ') + escapeHome(item.explanation || '') + '</p>' : '') +
+        '</div>';
+    }
+  }
+
+  return htmlOut;
+}
+
+// Renderare för ett helt pilotuppslag ur pilot-manifest.json (Etapp D4)
+function renderPilotSpread(spreadIndex) {
+  const sp = pilotSpreads[spreadIndex] || pilotSpreads[0];
+  const [fLeft, fRight] = sp.folios;
+
+  // Om det är ett av de tre inledande arkitekturuppslagen (L01, L02, L04)
+  if (sp.articleId === 'OVERVIEW-L01') return layout(0);
+  if (sp.articleId === 'OVERVIEW-L02') return layout(1);
+  if (sp.articleId === 'OVERVIEW-L04') return portal(fLeft) + magazine(fRight, true);
+
+  // Om det är IT-REF-08 (6 moderna textgenrer i L06)
+  if (sp.articleId === 'IT-REF-08' && (sp.articleSpreadIndex === 1 || sp.articleSpreadIndex === 2)) {
+    const extBlock = sp.blocks.find(b => b.extendedTexts);
+    const texts = (extBlock && extBlock.extendedTexts) || [];
+    const renderExtPage = (txtObj, folioNum) => {
+      if (!txtObj) return page(annotationA, folioNum, '', sp.title);
+      const showSv = !!state.showSwTranslation[txtObj.id];
+      const mainHtml = '<div class="oi-sec-heading">' + escapeHome(txtObj.id + ' · ' + txtObj.genre) + '</div>' +
+        txtObj.italian.split('\\n').filter(Boolean).map((para, idx) =>
+          '<p lang="it"' + (idx === 0 ? ' class="oi-mark"' : '') + '>' + escapeHome(para) + '</p>'
+        ).join('') +
+        '<div class="oi-sv-toggle-box"><button type="button" class="oi-sv-toggle-btn" data-toggle-sv="' + escapeHome(txtObj.id) + '">' +
+        (showSv ? 'Dölj svensk översättning ↑' : 'Visa svensk översättning ↓') + '</button>' +
+        (showSv ? '<p style="margin-top:5px"><strong>Svensk parallelltext:</strong> ' + escapeHome(txtObj.swedish) + '</p>' : '') +
+        '</div>';
+      const glossHtml = '<aside class="oi-gloss"><p class="oi-slant">L06 · Text &<br>genreanalys</p>' +
+        txtObj.glosses.map(g => '<p><strong lang="it">' + escapeHome(g.term) + '</strong><br>' + escapeHome(g.def) + '</p>').join('') +
+        '</aside>';
+      const synthHtml = '<aside class="oi-synthesis">' +
+        txtObj.annotations.map(a => '<p><span class="oi-syn-title">' + escapeHome(a.anchor + ' · ' + a.title) + '</span><span class="oi-syn-body">' + escapeHome(a.text) + '</span></p>').join('') +
+        '</aside>';
+      return page(labels('Begrepp & glosor', 'Italiensk primärtext (' + txtObj.id + ')', 'Morfosyntaktisk analys') + '<div class="oi-annotated"><div class="oi-main">' + mainHtml + '</div>' + glossHtml + synthHtml + '</div>', folioNum, '', txtObj.genre);
+    };
+    return renderExtPage(texts[0], fLeft) + renderExtPage(texts[1], fRight);
+  }
+
+  // Uppslag 1 för pilotartikel: L07 (Vänster: Bärande tes + Sektion 1; Höger: Sektion 2–3 i L05)
+  if (sp.articleSpreadIndex === 1) {
+    const b1 = sp.blocks[0];
+    const b2 = sp.blocks[1];
+    const b3 = sp.blocks[2];
+    const leftBody = labels(sp.bookId + ' · ' + sp.articleId, 'Tes och kommunikativ situation', 'Uppslag I / III') +
+      '<div class="oi-thesis"><blockquote>' + escapeHome(sp.thesis || sp.title) + '</blockquote></div>' +
+      '<div style="margin-top:10px;font:400 calc(9.2px * var(--micro-scale))/1.35 Times New Roman,serif">' +
+      (b1 ? renderBlockHtml(b1) : '') + '</div>';
+
+    const glossHtml = '<aside class="oi-gloss"><p class="oi-slant">' + escapeHome(sp.articleId) + '<br>Folio ' + String(fLeft).padStart(3, '0') + '–' + String(fRight).padStart(3, '0') + '</p>' +
+      (sp.marginalLinks || []).map(m => '<p><strong>' + escapeHome(m.anchor + ' ' + m.claimId) + '</strong><br>' + escapeHome((m.sources || []).join(', ')) + '</p>').join('') +
+      '</aside>';
+
+    const synthHtml = '<aside class="oi-synthesis">' +
+      (sp.marginalLinks || []).map(m => '<p><span class="oi-syn-title">' + escapeHome(m.anchor + ' · Verifierat påstående') + '</span><span class="oi-syn-body">' + escapeHome(m.statement) + '</span></p>').join('') +
+      '</aside>';
+
+    const rightBody = labels('Källspårning', sp.articleId + ' · Kärnregel & Grundexempel', 'Syntes') +
+      '<div class="oi-annotated"><div class="oi-main">' +
+      (b2 ? renderBlockHtml(b2) : '') +
+      (b3 ? renderBlockHtml(b3) : '') +
+      '</div>' + glossHtml + synthHtml + '</div>';
+
+    return page(leftBody, fLeft, '', sp.pages[0].subtitle) + page(rightBody, fRight, '', sp.pages[1].subtitle);
+  }
+
+  // Uppslag 2 för pilotartikel: L05 med boktypografiska tabeller (Sektion 4–5 vänster, Sektion 6–7 höger)
+  if (sp.articleSpreadIndex === 2) {
+    const b4 = sp.blocks[0];
+    const b5 = sp.blocks[1];
+    const b6 = sp.blocks[2];
+    const b7 = sp.blocks[3];
+
+    const leftBody = labels('Paradigm', sp.articleId + ' · Tabeller och mekanism', 'Uppslag II / III') +
+      '<div class="oi-annotated"><div class="oi-main">' +
+      (b4 ? renderBlockHtml(b4) : '') +
+      (b5 ? renderBlockHtml(b5) : '') +
+      '</div>' +
+      '<aside class="oi-gloss"><p><strong>Tabellsättning</strong><br>Alla rader och kolumner återges oavkortade.</p><p class="oi-side-quote">”Klicka på Fokuserad tabellvy ⤢ för fullbredd.”</p></aside>' +
+      '<aside class="oi-synthesis"><p><span class="oi-syn-title">Morfologisk kontroll</span><span class="oi-syn-body">Sektion 4 och 5 fastställer böjningsmönster och fonologiska/syntaktiska villkor.</span></p></aside></div>';
+
+    const rightBody = labels('Restriktioner', sp.articleId + ' · Särskilda regler & variation', 'Norm & bruk') +
+      '<div class="oi-annotated"><div class="oi-main">' +
+      (b6 ? renderBlockHtml(b6) : '') +
+      (b7 ? renderBlockHtml(b7) : '') +
+      '</div>' +
+      '<aside class="oi-gloss"><p><strong>Undantag</strong><br>Nödvändiga avgränsningar placeras i huvudspalten nära regeln.</p></aside>' +
+      '<aside class="oi-synthesis"><p><span class="oi-syn-title">Register och geografi</span><span class="oi-syn-body">Sektion 6 och 7 preciserar när konstruktionen är obligatorisk, valfri eller regionalt begränsad.</span></p></aside></div>';
+
+    return page(leftBody, fLeft, '', sp.pages[0].subtitle) + page(rightBody, fRight, '', sp.pages[1].subtitle);
+  }
+
+  // Uppslag 3 för pilotartikel: Vänster L06 (Analyserade italienska exempel med svensk översättningsknapp), Höger L05 (Sektion 8–10 + Övning)
+  const b8Ex = sp.blocks[0];
+  const b9Sv = sp.blocks[1];
+  const b10Exr = sp.blocks[2];
+  const b11Sum = sp.blocks[3];
+  const exList = (b8Ex && b8Ex.examples) || [];
+  const svKey = sp.articleId + '-L06';
+  const showSv = !!state.showSwTranslation[svKey];
+
+  const leftMain = '<div class="oi-sec-heading">L06 · Analyserade italienska belägg (' + escapeHome(sp.articleId) + ')</div>' +
+    exList.map((ex, idx) =>
+      '<p lang="it"' + (idx < 2 ? ' class="oi-mark"' : '') + '><strong>' + escapeHome(ex.id) + ':</strong> <em lang="it">' + escapeHome(ex.italian) + '</em>' +
+      (idx === 0 ? '<span class="oi-anchor">①</span>' : idx === 1 ? '<span class="oi-anchor">②</span>' : '') +
+      (showSv ? '<br><span lang="sv" style="color:#444">”' + escapeHome(ex.swedish) + '”</span>' : '') + '</p>'
+    ).join('') +
+    '<div class="oi-sv-toggle-box"><button type="button" class="oi-sv-toggle-btn" data-toggle-sv="' + escapeHome(svKey) + '">' +
+    (showSv ? 'Dölj svenska översättningar ↑' : 'Visa svenska översättningar ↓') + '</button></div>';
+
+  const leftGloss = '<aside class="oi-gloss"><p class="oi-slant">L06 · Italiensk<br>primärtext</p>' +
+    exList.slice(0, 3).map(ex => '<p><strong>' + escapeHome(ex.id) + '</strong><br>' + escapeHome(ex.register || 'Standard') + '</p>').join('') +
+    '</aside>';
+
+  const leftSynth = '<aside class="oi-synthesis">' +
+    exList.slice(0, 3).map((ex, idx) => '<p><span class="oi-syn-title">' + (['①', '②', '③'][idx] || '•') + ' · ' + escapeHome(ex.id) + '</span><span class="oi-syn-body">' + escapeHome(ex.note || ex.swedish) + '</span></p>').join('') +
+    '</aside>';
+
+  const leftPageHtml = page(
+    labels('Begrepp', 'Italiensk text (' + sp.articleId + ')', 'Analys') +
+    '<div class="oi-annotated"><div class="oi-main">' + leftMain + '</div>' + leftGloss + leftSynth + '</div>',
+    fLeft,
+    '',
+    sp.pages[0].subtitle
+  );
+
+  const rightPageHtml = page(
+    labels('Kontrast', sp.articleId + ' · Svensk kontrast, övning & källor', 'Uppslag III / III') +
+    '<div class="oi-annotated"><div class="oi-main">' +
+    (b9Sv ? renderBlockHtml(b9Sv) : '') +
+    (b10Exr ? renderBlockHtml(b10Exr) : '') +
+    (b11Sum ? renderBlockHtml(b11Sum) : '') +
+    '</div>' + glossB + synthB + '</div>',
+    fRight,
+    '',
+    sp.pages[1].subtitle
+  );
+
+  return leftPageHtml + rightPageHtml;
 }
 
 function renderSelectedArticleSpread(artId, n) {
@@ -684,7 +1068,10 @@ function renderSelectedArticleSpread(artId, n) {
 
 function layout(i) {
   const n = 24 + i * 2;
-  if (state.selectedArticleId) {
+  if (state.mode === 'pilot') {
+    return renderPilotSpread(state.pilotIndex);
+  }
+  if (state.mode === 'article' && state.selectedArticleId) {
     return renderSelectedArticleSpread(state.selectedArticleId, n);
   }
   if (i === 0) return '<article class="oi-spreadwhole" aria-label="Förbindelsekartan"><div class="oi-map"><h2 class="oi-map-title">Språkets samband<br>genom formerna</h2><span class="oi-map-credit">En översikt / Om Italienska</span>' + l01Svg + '<section class="oi-node n1"><strong>Substantiv</strong>Personer, föremål och det som vi talar om.</section><section class="oi-node n2"><strong>Artikel</strong>Referens och identifiering i nominalfrasen.</section><section class="oi-node n3"><strong>Adjektiv</strong>Egenskaper, beskrivningar och kongruens. Form och position bidrar till uttryckets betydelse.</section><section class="oi-node n4"><strong>Verb</strong>Händelser och tillstånd; tid, aspekt och modus. En ingång till meningens struktur och de relationer som hålls samman där.</section><section class="oi-node n5"><strong>Betydelse</strong>Det som framträder när vi ser formen i sitt sammanhang. Jämför uttryck och följ hur tolkningen förändras.</section><section class="oi-node n6"><strong>Sammanhang</strong>Texten och samtalet omkring uttrycket. Det som har sagts, det som är synligt och det som läsaren redan vet.</section><section class="oi-node n7"><strong>Pronomen</strong>Små ord som hjälper oss att följa personer och referenter genom texten.</section><section class="oi-node n8"><strong>Kongruens</strong>Relationer mellan former. En del av hur orden fungerar tillsammans.</section></div></article>';
@@ -724,20 +1111,51 @@ function renderBookChapters() {
   for (const [modHead, arts] of grouped.entries()) {
     out += '<div class="oi-chapter-group"><div class="oi-chapter-head">' + escapeHome(modHead) + ' (' + arts.length + ')</div>';
     out += arts.map(a =>
-      '<button type="button" data-select-article="' + a.id + '"><span>' + a.id + ' · ' + escapeHome(a.title) + '</span><span>' + a.bookId + ' ↗</span></button>'
+      '<button type="button" data-select-article="' + a.id + '"><span>' + a.id + ' · ' + escapeHome(a.title) + (a.isPilot ? ' ★ Pilot D4' : '') + '</span><span>' + a.bookId + ' ↗</span></button>'
     ).join('');
     out += '</div>';
   }
   listEl.innerHTML = out;
 }
 
+function renderFocusedTableDrawer() {
+  const drawer = root.querySelector('#oi-table-focus-drawer');
+  if (!drawer) return;
+  if (!state.focusedTable) {
+    drawer.hidden = true;
+    drawer.innerHTML = '';
+    return;
+  }
+  const { table, title } = state.focusedTable;
+  const ths = table.headers.map(h => '<th>' + formatInlineMd(h) + '</th>').join('');
+  const trs = table.rows.map(r => '<tr>' + r.map(c => '<td>' + formatInlineMd(c) + '</td>').join('') + '</tr>').join('');
+  drawer.hidden = false;
+  drawer.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">' +
+    '<strong>Fokuserad tabellvy · ' + escapeHome(title) + ' (' + table.columnCount + ' kolumner × ' + table.rowCount + ' rader)</strong>' +
+    '<button type="button" id="oi-close-table-modal" style="padding:4px 10px;border:1px solid #222">Stäng ✕</button></div>' +
+    '<table class="oi-book-table"><thead><tr>' + ths + '</tr></thead><tbody>' + trs + '</tbody></table>';
+}
+
 function render() {
   renderHomeInteractions();
   renderShelf();
-  root.dataset.layout = state.view === 'reader' ? specs[state.index][1] : 'L05';
+  renderFocusedTableDrawer();
+
+  let activeLayoutId = specs[state.index][1];
+  let leftFolio = 24 + state.index * 2;
+  let rightFolio = leftFolio + 1;
+
+  if (state.mode === 'pilot') {
+    const sp = pilotSpreads[state.pilotIndex] || pilotSpreads[0];
+    activeLayoutId = sp.layoutId || 'L05';
+    leftFolio = sp.folios[0];
+    rightFolio = sp.folios[1];
+    state.book = sp.bookId || state.book;
+  }
+
+  root.dataset.layout = state.view === 'reader' ? activeLayoutId : 'L05';
   root.dataset.readMode = state.readMode;
   root.style.setProperty('--micro-scale', state.microScale);
-  root.querySelector('#oi-notice').textContent = '';
   root.querySelector('#oi-home').hidden = state.view !== 'home';
   root.querySelector('#oi-shelf').hidden = state.view !== 'shelf';
   root.querySelector('#oi-reader').hidden = state.view !== 'reader';
@@ -747,32 +1165,45 @@ function render() {
   root.querySelector('#oi-spread').style.boxShadow = state.shadow ? 'var(--oi-shadow)' : 'none';
   root.querySelector('#oi-booktitle').textContent = titles[state.book] || titles.G03;
 
-  const singles = (narrow.matches || state.readMode === 'single') && state.index > 1;
+  const isWholeSpread = activeLayoutId === 'L01' || activeLayoutId === 'L02';
+  const singles = (narrow.matches || state.readMode === 'single') && !isWholeSpread;
   root.querySelectorAll('#oi-spread>.oi-page').forEach((el, i) => {
     el.hidden = singles && i !== state.side;
   });
 
   if (singles) {
-    root.querySelector('#oi-current').textContent = String(24 + state.index * 2 + state.side).padStart(3, '0');
+    root.querySelector('#oi-current').textContent = String(leftFolio + state.side).padStart(3, '0');
   } else {
-    root.querySelector('#oi-current').textContent = String(24 + state.index * 2).padStart(3, '0') + '–' + String(25 + state.index * 2).padStart(3, '0');
+    root.querySelector('#oi-current').textContent = String(leftFolio).padStart(3, '0') + '–' + String(rightFolio).padStart(3, '0');
   }
 
-  if (state.selectedArticleId) {
+  if (state.mode === 'pilot') {
+    const sp = pilotSpreads[state.pilotIndex] || pilotSpreads[0];
+    root.querySelector('#oi-caption').textContent = sp.spreadId + ' · ' + sp.title + ' · Layout ' + sp.layoutId;
+  } else if (state.mode === 'article' && state.selectedArticleId) {
     const art = catalogArticles.find(a => a.id === state.selectedArticleId);
     root.querySelector('#oi-caption').textContent = (art ? art.id + ' · ' + art.title + ' · ' : '') + 'L05 · Den kommenterade läsningen';
   } else {
     root.querySelector('#oi-caption').textContent = specs[state.index][1] + ' · ' + specs[state.index][0] + ' · Referens ' + (state.index + 1) + (state.index === 5 ? ' (samma grundlayout som referens 5)' : '');
   }
 
-  root.querySelector('#oi-prev').disabled = state.index === 0 && (!singles || state.side === 0);
-  root.querySelector('#oi-next').disabled = state.index === 6 && (!singles || state.side === 1);
-  root.querySelector('#oi-folio').value = 24 + state.index * 2 + (singles ? state.side : 0);
+  const maxIdx = state.mode === 'pilot' ? pilotSpreads.length - 1 : 6;
+  const curIdx = state.mode === 'pilot' ? state.pilotIndex : state.index;
+  root.querySelector('#oi-prev').disabled = curIdx === 0 && (!singles || state.side === 0);
+  root.querySelector('#oi-next').disabled = curIdx === maxIdx && (!singles || state.side === 1);
+  root.querySelector('#oi-folio').value = leftFolio + (singles ? state.side : 0);
   root.querySelector('#oi-prev').setAttribute('aria-label', singles ? 'Föregående sida' : 'Föregående uppslag');
   root.querySelector('#oi-next').setAttribute('aria-label', singles ? 'Nästa sida' : 'Nästa uppslag');
 
   root.querySelectorAll('[data-oi-index]').forEach(el => {
-    if (!state.selectedArticleId && +el.dataset.oiIndex === state.index) el.setAttribute('aria-current', 'page');
+    if (state.mode === 'reference' && +el.dataset.oiIndex === state.index) el.setAttribute('aria-current', 'page');
+    else el.removeAttribute('aria-current');
+  });
+
+  root.querySelectorAll('[data-pilot-article]').forEach(el => {
+    const sp = pilotSpreads[state.pilotIndex];
+    const match = state.mode === 'pilot' && sp && sp.articleId === el.dataset.pilotArticle && String(sp.articleSpreadIndex) === String(el.dataset.pilotSub);
+    if (match) el.setAttribute('aria-current', 'true');
     else el.removeAttribute('aria-current');
   });
 
@@ -780,15 +1211,22 @@ function render() {
     btn.setAttribute('aria-pressed', String(btn.dataset.readModeBtn === state.readMode));
   });
 
+  root.querySelector('#oi-tab-pilot').setAttribute('aria-selected', String(state.tocTab === 'pilot'));
   root.querySelector('#oi-tab-layouts').setAttribute('aria-selected', String(state.tocTab === 'layouts'));
   root.querySelector('#oi-tab-chapters').setAttribute('aria-selected', String(state.tocTab === 'chapters'));
+  root.querySelector('#oi-toc-panel-pilot').hidden = state.tocTab !== 'pilot';
   root.querySelector('#oi-toc-panel-layouts').hidden = state.tocTab !== 'layouts';
   root.querySelector('#oi-toc-panel-chapters').hidden = state.tocTab !== 'chapters';
   if (state.tocTab === 'chapters') renderBookChapters();
 }
 
+// Bygg innehållsförteckning för Referensbibliotek (L01–L07) och Pilotutgåva D4 (42 uppslag)
 root.querySelector('#oi-toc-items').innerHTML = specs.map((s, i) =>
   '<button type="button" data-oi-index="' + i + '"><span>' + String(i + 1).padStart(2, '0') + ' · ' + s[1] + ' ' + s[0] + ' (' + s[2] + ')</span><span>' + String(24 + i * 2).padStart(3, '0') + '</span></button>'
+).join('');
+
+root.querySelector('#oi-toc-pilot-items').innerHTML = pilotSpreads.map((sp, i) =>
+  '<button type="button" data-pilot-spread="' + i + '"><span>' + escapeHome(sp.title) + ' [' + sp.layoutId + ']</span><span>' + String(sp.folios[0]).padStart(3, '0') + '–' + String(sp.folios[1]).padStart(3, '0') + '</span></button>'
 ).join('');
 
 root.addEventListener('click', e => {
@@ -810,6 +1248,60 @@ root.addEventListener('click', e => {
   const button = e.target.closest('button');
   if (!button) return;
 
+  if (button.id === 'oi-close-table-modal') {
+    state.focusedTable = null;
+    renderFocusedTableDrawer();
+    return;
+  }
+  if (button.dataset.expandTable) {
+    const key = button.dataset.expandTable;
+    const sp = pilotSpreads[state.pilotIndex];
+    if (sp && sp.blocks) {
+      for (const b of sp.blocks) {
+        if (b.tables) {
+          b.tables.forEach((t, idx) => {
+            if (b.blockId + '-T' + idx === key) {
+              state.focusedTable = { table: t, title: sp.articleId + ' · ' + b.sectionTitle };
+            }
+          });
+        }
+      }
+    }
+    renderFocusedTableDrawer();
+    return;
+  }
+  if (button.dataset.toggleSv) {
+    const k = button.dataset.toggleSv;
+    state.showSwTranslation[k] = !state.showSwTranslation[k];
+    render();
+    return;
+  }
+  if (button.dataset.bookEx) {
+    state.exerciseAnswers[button.dataset.bookEx] = button.dataset.bookOpt;
+    render();
+    return;
+  }
+  if (button.dataset.pilotSpread !== undefined) {
+    state.mode = 'pilot';
+    state.pilotIndex = +button.dataset.pilotSpread;
+    state.side = 0;
+    state.focusedTable = null;
+    render();
+    return;
+  }
+  if (button.dataset.pilotArticle) {
+    const artId = button.dataset.pilotArticle;
+    const sub = +(button.dataset.pilotSub || 1);
+    const foundIdx = pilotSpreads.findIndex(s => s.articleId === artId && s.articleSpreadIndex === sub);
+    if (foundIdx >= 0) {
+      state.mode = 'pilot';
+      state.pilotIndex = foundIdx;
+      state.side = 0;
+      state.focusedTable = null;
+      render();
+    }
+    return;
+  }
   if (button.id === 'oi-home-covernext' || button.id === 'oi-home-coverprev') {
     const direction = button.id === 'oi-home-covernext' ? 1 : -1;
     homeState.shelfStart += homeVisibleCount() * direction;
@@ -830,8 +1322,7 @@ root.addEventListener('click', e => {
     return;
   }
   if (button.dataset.homeAnswer !== undefined) {
-    const selected = +button.dataset.homeAnswer;
-    homeState.answer = selected;
+    homeState.answer = +button.dataset.homeAnswer;
     renderHomeQuestion();
     return;
   }
@@ -873,9 +1364,19 @@ root.addEventListener('click', e => {
   }
   if (button.dataset.selectArticle) {
     const artId = button.dataset.selectArticle;
+    const pilotIdx = pilotSpreads.findIndex(s => s.articleId === artId);
+    if (pilotIdx >= 0) {
+      state.mode = 'pilot';
+      state.pilotIndex = pilotIdx;
+      state.side = 0;
+      render();
+      root.querySelector('#oi-notice').textContent = 'Öppnade pilotartikel ' + artId + ' på folio ' + String(pilotSpreads[pilotIdx].folios[0]).padStart(3, '0') + '.';
+      return;
+    }
     const art = catalogArticles.find(a => a.id === artId);
     if (art) {
       state.book = art.bookId;
+      state.mode = 'article';
       state.selectedArticleId = artId;
       state.index = 4;
       state.side = 0;
@@ -891,18 +1392,27 @@ root.addEventListener('click', e => {
   }
   if (button.dataset.oiOpen) {
     state.book = button.dataset.oiOpen;
+    const pilotIdx = pilotSpreads.findIndex(s => s.bookId === state.book && s.articleSpreadIndex === 1);
+    if (pilotIdx >= 0) {
+      state.mode = 'pilot';
+      state.pilotIndex = pilotIdx;
+    } else {
+      state.mode = 'reference';
+      state.index = state.book === 'V01' ? 0 : state.book === 'H01' ? 1 : state.book === 'R01' ? 3 : 4;
+    }
     state.selectedArticleId = null;
     state.side = 0;
-    state.index = state.book === 'V01' ? 0 : state.book === 'H01' ? 1 : state.book === 'R01' ? 3 : 4;
     state.view = 'reader';
     render();
     requestAnimationFrame(() => root.querySelector('#oi-reader').scrollIntoView({ block: 'start', behavior: 'instant' }));
     return;
   }
   if (button.dataset.oiIndex !== undefined) {
+    state.mode = 'reference';
     state.selectedArticleId = null;
     state.index = +button.dataset.oiIndex;
     state.side = 0;
+    state.focusedTable = null;
     root.querySelector('#oi-notice').textContent = '';
     render();
     return;
@@ -910,7 +1420,20 @@ root.addEventListener('click', e => {
 });
 
 root.querySelector('#oi-prev').addEventListener('click', () => {
-  state.selectedArticleId = null;
+  state.focusedTable = null;
+  if (state.mode === 'pilot') {
+    const sp = pilotSpreads[state.pilotIndex];
+    const singles = (narrow.matches || state.readMode === 'single') && sp.layoutId !== 'L01' && sp.layoutId !== 'L02';
+    if (singles && state.side === 1) {
+      state.side = 0;
+    } else {
+      state.pilotIndex = Math.max(0, state.pilotIndex - 1);
+      state.side = singles ? 1 : 0;
+    }
+    render();
+    return;
+  }
+  state.mode = 'reference';
   const singles = (narrow.matches || state.readMode === 'single') && state.index > 1;
   if (singles && state.side === 1) {
     state.side = 0;
@@ -922,7 +1445,20 @@ root.querySelector('#oi-prev').addEventListener('click', () => {
 });
 
 root.querySelector('#oi-next').addEventListener('click', () => {
-  state.selectedArticleId = null;
+  state.focusedTable = null;
+  if (state.mode === 'pilot') {
+    const sp = pilotSpreads[state.pilotIndex];
+    const singles = (narrow.matches || state.readMode === 'single') && sp.layoutId !== 'L01' && sp.layoutId !== 'L02';
+    if (singles && state.side === 0) {
+      state.side = 1;
+    } else {
+      state.pilotIndex = Math.min(pilotSpreads.length - 1, state.pilotIndex + 1);
+      state.side = 0;
+    }
+    render();
+    return;
+  }
+  state.mode = 'reference';
   const singles = (narrow.matches || state.readMode === 'single') && state.index > 1;
   if (singles && state.side === 0) {
     state.side = 1;
@@ -941,16 +1477,18 @@ root.querySelector('#oi-toggle').addEventListener('click', () => {
 });
 
 function goTo() {
-  state.selectedArticleId = null;
   const value = Number(root.querySelector('#oi-folio').value);
-  if (!Number.isInteger(value) || value < 24 || value > 37) {
-    root.querySelector('#oi-notice').textContent = 'Formprovet innehåller sidorna 24–37.';
+  if (!Number.isInteger(value) || value < 24 || value > 107) {
+    root.querySelector('#oi-notice').textContent = 'Pilotutgåvan innehåller sidorna (folio) 024–107.';
     return;
   }
-  state.index = Math.floor((value - 24) / 2);
+  const spreadIdx = Math.floor((value - 24) / 2);
+  state.mode = 'pilot';
+  state.pilotIndex = spreadIdx;
   state.side = value % 2;
+  state.focusedTable = null;
   render();
-  root.querySelector('#oi-notice').textContent = 'Sida ' + value + ' är öppen.';
+  root.querySelector('#oi-notice').textContent = 'Sida ' + String(value).padStart(3, '0') + ' är öppen (' + pilotSpreads[spreadIdx].title + ').';
 }
 
 root.querySelector('#oi-go').addEventListener('click', goTo);
@@ -986,4 +1524,4 @@ render();
 `;
 
 fs.writeFileSync(path.join(SITE_DIR, "index.html"), html, "utf8");
-console.log("✅ Byggde site/index.html (" + Buffer.byteLength(html, "utf8") + " bytes) och site/data/catalog.json!");
+console.log("✅ Byggde site/index.html (" + Buffer.byteLength(html, "utf8") + " bytes), site/data/catalog.json och site/data/pilot-manifest.json!");

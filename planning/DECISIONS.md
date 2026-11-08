@@ -104,3 +104,17 @@ Detta dokument registrerar bindande projektbeslut, bakgrund, konsekvenser och er
   1. Startsidan v1.2 har en korallröd titelzon (`#F45B65`), fyra huvudingångar (**Bokhyllan · Lärstigen · Verkstaden · Anteckningar**), interaktiv bokbläddring (4/2/1 omslag efter fönsterbredd utan automatisk timer) samt öppningsbar titelförteckning.
   2. **Verkstaden** (`#EDC54B`) har en interaktiv språkfråga med omedelbar saklig textåterkoppling och verktygsöversikt; **Lärstigen** (`#C4D1BB`) låter besökaren välja *Grunder*, *Former* eller *Meningar*; **Anteckningar** (`#D7CFE4`) ger diskreta temalänkar kopplade till de faktiska volymerna.
 - **Konsekvenser:** Startsidan v1.2 ersätter äldre startsidesförslag och förenar direkt interaktion med den sakliga tonen i referensverket.
+
+---
+
+## ADR-009: Fleruppslagsmodell, bredtabeller och L06-textanalys i Verklig pilot (Etapp D4)
+- **Datum:** 2026-11-08
+- **Status:** Fastställt
+- **Kontext:** Etapp D4 (*Verklig pilot*) kräver att de 12 pilotartiklarna samt minst ett längre italienskt textprov och breda tabeller sätts i bokform utan minsta faktabortfall.
+- **Beslut:**
+  1. Varje pilotartikel tilldelas **tre sammanhållna bokuppslag (sex numrerade boksidor)** i `content/pagination/pilot-manifest.json`:
+     - **Uppslag I (`L07` + `L05`):** Bärande grammatisk tes på vänstersidan jämte Sektion 1 (*Situation*), samt Sektion 2 (*Kärnregel*) och Sektion 3 (*Analyserat grundexempel*) med källankare `①–③` på högersidan.
+     - **Uppslag II (`L05` med boktypografiska tabeller):** Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan. Alla Markdown-tabeller omvandlas till boktypografiska tabeller (`.oi-book-table`) med möjlighet att öppna en **Fokuserad tabellvy (`⤢`)** i fullbredd (1040 px) för tvådimensionella matriser som `IT-CLI-02` (klitikmatris) och `IT-NOM-07` (dubbel plural).
+     - **Uppslag III (`L06` + `L05`):** Vänstersidan presenterar artikelns autentiska italienska belägg i `L06` (*Den analyserade texten*) med valbar svensk parallellöversättning, medan högersidan rymmer Sektion 8 (*Svensk kontrast*), Sektion 9 (*Diagnostisk bokövning* med direkt svarskontroll) och Sektion 10 (*Sammanfattning och källor*).
+  2. Utöver de 12 pilotartiklarna inkluderas `IT-REF-08` (*Fullständigt analyserade moderna texter*) över tre uppslag i `L06`/`L05` med samtliga sex moderna italienska textgenrer (KIParla talad dialog, skönlitterär prosa, *Corriere della Sera*-journalistik, kommunal förvaltningsakt, teknisk bruksanvisning och akademisk essä).
+- **Konsekvenser:** 130 av 130 sektioner över de 13 artiklarna (42 uppslag / 84 boksidor, folio `024–107`) bevaras till 100 % utan nedkortning, och modellen kan skalas direkt till Etapp D5 (*Slutligt sidmanus* för alla 396 artiklar).

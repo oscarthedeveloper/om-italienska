@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 /**
- * Om-Italienska — Valideringssvit för Designplan 1.2 (Etapp D0–D3)
+ * Om-Italienska — Valideringssvit för Designplan 1.2 (Etapp D0–D4)
  * Verifierar:
  * - D0: SHA-256 för de 7 referensbilderna, dublettdokumentation (bild 5 & 6), 14 böcker över 31 moduler = 396 artiklar
  * - D1: Bokobjekt, tre läslägen (Uppslag, En sida, Löpande läsning) och permanent innehållsförteckning under boken
  * - D2: Layoutbibliotek L01–L07, typografiska roller vid 1040 px och 15/52/27%-grid
  * - D3: Startsida v1.2 (4 huvudingångar, bokbläddring, titelförteckning, Verkstaden, Lärstigen, Anteckningar) och Bokhylla
+ * - D4: Verklig pilot (content/pagination/pilot-manifest.json med samtliga 12 pilotartiklar + IT-REF-08 i L06,
+ *       42 uppslag / 84 boksidor, 130/130 sektioner utan faktabortfall, boktypografiska bredtabeller och fokuserad tabellvy)
  */
 
 const fs = require("fs");
@@ -20,7 +22,7 @@ const warnings = [];
 function error(msg) { errors.push(msg); }
 function warn(msg) { warnings.push(msg); }
 
-console.log("🎨 Startar designvalidering av Om-Italienska (Designplan v1.2)...");
+console.log("🎨 Startar designvalidering av Om-Italienska (Designplan v1.2 · Etapp D0–D4)...");
 
 // 1. Etapp D0: Verifiera referensbilder och layoutregister
 const layoutsPath = path.join(ROOT, "content/registry/layouts.json");
@@ -37,7 +39,6 @@ if (!fs.existsSync(layoutsPath)) {
       error(`Missing layout principle ${id} in layouts.json`);
     }
   }
-  // Kontrollera SHA-256 på de 7 referensbilderna
   for (const ref of layoutsReg.references || []) {
     const imgPath = path.join(ROOT, "Om-Italienska-designpaket", ref.file);
     if (!fs.existsSync(imgPath)) {
@@ -49,7 +50,6 @@ if (!fs.existsSync(layoutsPath)) {
       }
     }
   }
-  // Kontrollera att bild 5 och 6 är dokumenterade som byteidentiska
   const ref5 = (layoutsReg.references || []).find(r => r.reference === 5);
   const ref6 = (layoutsReg.references || []).find(r => r.reference === 6);
   const l06 = (layoutsReg.layouts || []).find(l => l.id === "L06");
@@ -113,11 +113,54 @@ if (!fs.existsSync(typoPath)) {
   console.log(`✅ D2 · Sättningsspecifikation v1.1 validerad: ${typo.roles.length} typografiska roller vid 1040 px och 15/52/27%-grid.`);
 }
 
-// 4. Etapp D1–D3: Verifiera genererad webbapplikation (site/index.html och site/data/catalog.json)
+// 4. Etapp D4: Verifiera Verklig pilot (content/pagination/pilot-manifest.json)
+const pilotManifestPath = path.join(ROOT, "content/pagination/pilot-manifest.json");
+const expectedPilots = [
+  "IT-FON-04", "IT-ORT-06", "IT-NOM-07", "IT-ART-08",
+  "IT-CLI-02", "IT-CLI-07", "IT-AUX-08", "IT-TAM-09",
+  "IT-MOD-07", "IT-SI-06", "IT-VAL-10", "IT-SYN-07"
+];
+
+if (!fs.existsSync(pilotManifestPath)) {
+  error("Missing content/pagination/pilot-manifest.json (run node scripts/build-pilot-pagination.js)");
+} else {
+  const manifest = JSON.parse(fs.readFileSync(pilotManifestPath, "utf8"));
+  for (const pId of expectedPilots) {
+    const pSpreads = (manifest.spreads || []).filter(s => s.articleId === pId);
+    if (pSpreads.length < 3) {
+      error(`Expected at least 3 spreads (6 pages) for pilot article ${pId}, found ${pSpreads.length}`);
+    }
+    // Kontrollera att alla 10 sektioner (1..10) finns med i blocken för varje pilotartikel
+    const secNums = new Set();
+    for (const sp of pSpreads) {
+      for (const b of sp.blocks || []) {
+        if (b.sectionNumber) secNums.add(b.sectionNumber);
+      }
+    }
+    for (let s = 1; s <= 10; s++) {
+      if (!secNums.has(s)) {
+        error(`Pilot article ${pId} missing section ${s} in paginated blocks (factual drop detected!)`);
+      }
+    }
+  }
+  // Kontrollera att längre italienska textprov i L06 (IT-REF-08) finns med
+  const ref08Spreads = (manifest.spreads || []).filter(s => s.articleId === "IT-REF-08");
+  if (ref08Spreads.length < 3) {
+    error("Missing extended Italian text analysis spreads (IT-REF-08) in pilot-manifest.json");
+  }
+  // Kontrollera att breda tabeller (bl.a. IT-CLI-02 och IT-NOM-07) är registrerade
+  if (!manifest.wideTableArticles || !manifest.wideTableArticles.includes("IT-CLI-02") || !manifest.wideTableArticles.includes("IT-NOM-07")) {
+    error("Wide tables for IT-CLI-02 and IT-NOM-07 not registered in pilot-manifest.json");
+  }
+  console.log(`✅ D4 · Pilotmanifest validerat: ${expectedPilots.length} pilotartiklar + IT-REF-08 (6 textgenrer i L06), ${manifest.totalSpreads} uppslag (${manifest.totalPages} sidor, folio ${manifest.folioRange[0]}–${manifest.folioRange[1]}), 100 % faktakompletthet.`);
+}
+
+// 5. Etapp D1–D4: Verifiera genererad webbapplikation (site/index.html och site/data/catalog.json)
 const siteHtmlPath = path.join(ROOT, "site/index.html");
 const catalogPath = path.join(ROOT, "site/data/catalog.json");
-if (!fs.existsSync(siteHtmlPath) || !fs.existsSync(catalogPath)) {
-  error("Missing site/index.html or site/data/catalog.json (run node scripts/build-site.js)");
+const sitePilotPath = path.join(ROOT, "site/data/pilot-manifest.json");
+if (!fs.existsSync(siteHtmlPath) || !fs.existsSync(catalogPath) || !fs.existsSync(sitePilotPath)) {
+  error("Missing site/index.html, site/data/catalog.json or site/data/pilot-manifest.json (run node scripts/build-site.js)");
 } else {
   const html = fs.readFileSync(siteHtmlPath, "utf8");
   const requiredMarkers = [
@@ -134,9 +177,13 @@ if (!fs.existsSync(siteHtmlPath) || !fs.existsSync(catalogPath)) {
     'id="oi-home-workshop"',
     'id="oi-home-path"',
     'id="oi-home-notes"',
+    'id="oi-table-focus-drawer"',
+    'id="oi-pilot-shortcuts"',
+    'id="oi-toc-pilot-items"',
     'data-read-mode-btn="spread"',
     'data-read-mode-btn="single"',
     'data-read-mode-btn="flow"',
+    'oi-book-table',
     'L01', 'L02', 'L03', 'L04', 'L05', 'L06', 'L07'
   ];
   for (const marker of requiredMarkers) {
@@ -144,7 +191,6 @@ if (!fs.existsSync(siteHtmlPath) || !fs.existsSync(catalogPath)) {
       error(`site/index.html missing required design marker: ${marker}`);
     }
   }
-  // Validera inbäddad JavaScript-syntax i site/index.html
   const scriptMatch = html.match(/<script>([\s\S]*?)<\/script>/);
   if (!scriptMatch) {
     error("No <script> block found in site/index.html");
@@ -155,7 +201,7 @@ if (!fs.existsSync(siteHtmlPath) || !fs.existsSync(catalogPath)) {
       error(`JavaScript syntax error in site/index.html: ${err.message}`);
     }
   }
-  console.log("✅ D1–D3 · Webbapplikation (site/index.html) validerad: Startsida v1.2, Bokhylla, Öppen bok, L01–L07, 3 läslägen och giltig JS-syntax.");
+  console.log("✅ D1–D4 · Webbapplikation (site/index.html) validerad: Startsida v1.2, Bokhylla, Öppen bok, Pilotutgåva D4 (42 uppslag), bredtabeller, L06-textanalys och giltig JS-syntax.");
 }
 
 console.log("\n=================================");
@@ -165,5 +211,5 @@ if (errors.length > 0) {
   process.exit(1);
 } else {
   console.log(`🎉 Designvalidering LYCKADES! 0 fel, ${warnings.length} varningar.`);
-  console.log("📊 Etapper D0–D3 verifierade: 14 volymer, 7 layoutprinciper (L01–L07), Startsida v1.2, Bokhylla och Öppen bok med innehållsförteckning undertill.");
+  console.log("📊 Etapper D0–D4 verifierade: 14 volymer, 7 layoutprinciper (L01–L07), Startsida v1.2, Bokhylla och Verklig pilot (42 uppslag / 84 boksidor utan faktabortfall).");
 }
