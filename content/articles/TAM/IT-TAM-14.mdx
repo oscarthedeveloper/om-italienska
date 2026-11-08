@@ -1,0 +1,180 @@
+---
+id: "IT-TAM-14"
+title: "Consecutio temporum i indikativ"
+slug: "consecutio-temporum-i-indikativ"
+module: "TAM"
+wave: 2
+prerequisites: ["IT-TAM-01", "IT-TAM-02", "IT-TAM-03", "IT-TAM-05", "IT-TAM-07"]
+crossReferences: ["IT-TAM-15", "IT-SUB-01", "IT-MOD-04", "IT-SYN-08"]
+metadata:
+  standardReferences:
+    - { sourceId: "SRC-SERIANNI-1989", locator: "XIV.45-52" }
+    - { sourceId: "SRC-SALVI-VANELLI-2004", locator: "s. 280-295" }
+    - { sourceId: "SRC-BERTINETTO-1986", locator: "s. 445-450" }
+    - { sourceId: "SRC-MAIDEN-2007", locator: "s. 172-175" }
+  claims:
+    - IT-TAM-14-C001
+    - IT-TAM-14-C002
+    - IT-TAM-14-C003
+  examples:
+    - IT-TAM-14-EX001
+    - IT-TAM-14-EX002
+    - IT-TAM-14-EX003
+  exercises:
+    - IT-TAM-14-Q001
+    - IT-TAM-14-Q002
+  review:
+    linguistic: "internal-review"
+    reviewer: "AI-Assistant"
+    date: "2026-11-08"
+---
+
+# Consecutio temporum i indikativ (La concordanza dei tempi all'indicativo)
+
+*Consecutio temporum* (tempusföljd eller *la concordanza dei tempi*) avser det systematiska regelverk som styr relationen mellan det finita verbet i en överordnad sats (*la proposizione reggente*) och verbet i en underordnad bisats (*la proposizione subordinata*). I italienskans indikativsystem bygger tempusföljden på ett binärt ankarsystem: satser styrs antingen av ett **nutidsankare** (presens eller framtid) eller av ett **dåtidsankare** (passato prossimo, imperfetto, passato remoto). Denna artikel analyserar hur de tre grundläggande temporala relationerna – **samtidighet** (*contemporaneità*), **förtidighet** (*anteriorità*) och **eftertidighet** (*posteriorità*) – uttrycks i indikativ, med särskilt fokus på övergången från direkt till indirekt tal.
+
+## 1. Situation: Två temporala referensplan
+
+När en italiensk talare konstruerar en bisats beror valet av tempus inte bara på *när* handlingen inträffar i världen, utan på hur den förhåller sig till det överordnade verbets tidsplan:
+
+### Plan 1: Nutidsankare (*So che...*)
+- *So che Marco **lavora** a Milano.* (Samtidighet: han arbetar där nu).
+- *So che Marco **ha lavorato** a Milano.* (Förtidighet: han arbetade där tidigare).
+- *So che Marco **lavorerà** a Milano.* (Eftertidighet: han kommer att arbeta där framöver).
+
+### Plan 2: Dåtidsankare (*Sapevo che...*)
+- *Sapevo che Marco **lavorava** a Milano.* (Samtidighet i dåtid: han arbetade där då).
+- *Sapevo che Marco **aveva lavorato** a Milano.* (Förtidighet i dåtid: han hade arbetat där tidigare).
+- *Sapevo che Marco **avrebbe lavorato** a Milano.* (Eftertidighet i dåtid: han skulle arbeta där).
+
+Lägg märke till hur hela det temporala systemet skiftar när huvudsatsen flyttas från presens till dåtid: presens blir imperfetto, passato prossimo blir trapassato prossimo, och futurum blir condizionale composto.
+
+## 2. Kärnregel
+
+1. **De tre fundamentala temporala relationerna:**  
+   En bisatshandling ($T_E$) kan i förhållande till huvudsatsens referenshandling ($T_R$) vara:
+   - **Samtidig ($T_E = T_R$):** pågår under samma tidsfönster.
+   - **Förtidig ($T_E < T_R$):** fullbordades före huvudsatsens handling.
+   - **Eftertidig ($T_E > T_R$):** inträffar efter huvudsatsens handling.
+2. **Kanonisk matris vid nutidsankare (Huvudsats i presens eller futurum):**  
+   - **Samtidighet:** **Presente indicativo** (*Dico che viene*)
+   - **Förtidighet:** **Passato prossimo** / **Imperfetto** / **Passato remoto** (*Dico che è venuto / veniva*)
+   - **Eftertidighet:** **Futuro semplice** (*Dico che verrà*)
+3. **Kanonisk matris vid dåtidsankare (Huvudsats i dåtid):**  
+   - **Samtidighet:** **Imperfetto indicativo** (*Dicevo che veniva*)
+   - **Förtidighet:** **Trapassato prossimo** (*Dicevo che era venuto*)
+   - **Eftertidighet:** **Condizionale composto** (*Dicevo che sarebbe venuto*)
+
+## 3. Analyserat grundexempel
+
+Vi granskar en komplex dåtidsmening med relativ förtidighet:
+
+$$\mathbf{Ci\ ha\ assicurato\ che\ il\ treno\ era\ già\ partito\ quando\ lui\ è\ arrivato\ alla\ stazione.}$$
+
+```
+[Ci ha assicurato]        Huvudsats i passato prossimo -> Etablerar dåtidsankare T_R
+[che]                     Objektsinledande subjunktion
+[il treno era già partito] Trapassato prossimo -> Förtidig handling T_E1 i relation till T_R
+[quando ...]              Temporal bisats i passato prossimo -> Specifik referenspunkt T_E2
+```
+
+Eftersom huvudsatsen står i dåtid (*ha assicurato*), kan tågets avgång inte stå i passato prossimo (*\*che il treno è già partito*), eftersom det skulle relatera avgången till talögonblicket och inte till försäkran. Tempusföljden kräver trapassato prossimo (*era partito*).
+
+## 4. Morfologiska och syntaktiska varianter
+
+### Fullständig matris för consecutio temporum i indikativ
+
+| Huvudsatsens tidsplan | Samtidighet ($T_E = T_R$) | Förtidighet ($T_E < T_R$) | Eftertidighet ($T_E > T_R$) |
+| :--- | :--- | :--- | :--- |
+| **Presens** (*So / Dice*) | **Presente**<br>*So che parte.* | **Passato prossimo**<br>*So che è partito.* | **Futuro semplice**<br>*So che partirà.* |
+| **Futurum** (*Saprò / Dirà*) | **Presente** / **Futuro**<br>*Saprò chi vince.* | **Passato prossimo** / **Fut. ant.**<br>*Saprò chi ha vinto.* | **Futuro semplice**<br>*Saprò chi vincerà.* |
+| **Dåtid** (*Sapevo / Ha detto / Disse*) | **Imperfetto**<br>*Sapevo che partiva.* | **Trapassato prossimo**<br>*Sapevo che era partito.* | **Condizionale composto**<br>*Sapevo che sarebbe partito.* |
+
+### Undantag och "atidiga" satser (Presente gnomico i bisats)
+
+När bisatsen uttrycker en permanent, vetenskaplig eller atidlig sanning behålls **presens** i bisatsen även om huvudsatsen står i dåtid:
+- *Galileo dimostrò che la Terra **gira** intorno al Sole.* (Inte \*girava, eftersom jorden fortsätter att rotera än idag).
+- *Il professore spiegava che l'acqua **bolle** a 100 gradi.*
+
+## 5. Historisk utveckling och diakroni
+
+Italienskans consecutio temporum är ett direkt arv från klassisk latinsk syntax, där reglerna för *consecutio temporum* formaliserades minutiöst för konjunktiven (med regeln om primära och sekundära tempus). I övergången till vulgärlatin och romanska språk överfördes dessa principer till indikativsystemet.
+
+Den mest anmärkningsvärda innovationen i italienskan är utvecklingen av **condizionale composto** för att uttrycka framtid i dåtid (*posteriorità nel passato*). I klassiskt latin användes en aktiv perifrastisk konjugation (*dicturus esset*). I italienskan etablerades formen *avrebbe cantato / sarebbe andato* som den unika och obligatoriska lösningen i skriftlig standard, vilket skiljer italienskan från exempelvis franska och spanska (se `IT-TAM-15`).
+
+## 6. Register och stilistiska skillnader
+
+I dagens italienska finns en tydlig kontrast mellan formell skrift och talad neo-standard i hanteringen av consecutio:
+
+```
+[Formell standard / Skriftspråk]
+Dåtid + Eftertidighet: Sapevo che sarebbe venuto. (Condizionale composto)
+Dåtid + Samtidighet:   Sapevo che studiava.       (Imperfetto)
+
+[Neo-standard / Vardagligt samtal]
+Dåtid + Eftertidighet: Mi ha detto che veniva.    (Imperfetto)
+Dåtid + Framtidsplan:  Pensavo che arrivava oggi. (Imperfetto)
+```
+
+I talspråket fungerar imperfetto som ett universellt dåtidstempus som ofta "slukar" både konditionalis och konjunktiv, vilket skapar en enklare och mer symmetrisk samtalssyntax.
+
+## 7. Vanliga fallgropar och felanalyser
+
+- **Användning av presens i stället för imperfetto vid dåtidsankare:**  
+  *Inlärare behåller ofta presens under inflytande av modersmålet*:
+  - *Fel:* \*Ieri Marco mi ha detto che abita a Roma (om han bodde där då).
+  - *Rätt:* **Ieri Marco mi ha detto che abitava a Roma.**
+  - *(Anmärkning: Presens är acceptabelt endast om det uttryckligen betonas att han bor där fortfarande i talögonblicket: abita ancora a Roma).*
+- **Förväxling mellan förtidighet i dåtid och enkelt perfektum:**  
+  *Eftersom passato prossimo är så frekvent glömmer studenter att byta till trapassato*:
+  - *Fel:* \*Credevo che hai finito il lavoro.
+  - *Rätt:* **Credevo che avessi / avevi finito il lavoro.**
+- **Felaktigt val av enkelt konditionalis för framtid i dåtid:**  
+  - *Fel:* \*Mi disse che verrebbe domani.
+  - *Rätt:* **Mi disse che sarebbe venuto domani.**
+
+## 8. Svensk kontrast och pedagogisk analys
+
+Svenskans tempusföljd uppvisar stora likheter med italienskans, men har två viktiga avvikelser som vållar fel:
+
+| Relation | Italienska | Svenska | Kontrastiv analys |
+| :--- | :--- | :--- | :--- |
+| **Samtidighet i dåtid** | *Sapevo che **lavorava**.* | "Jag visste att han **arbetade**." | Båda språken använder dåtidsform (preteritum / imperfetto). |
+| **Förtidighet i dåtid** | *Sapevo che **aveva lavorato**.*| "Jag visste att han **hade arbetat**."| Båda språken använder pluskvamperfektum. |
+| **Eftertidighet i dåtid** | *Sapevo che **avrebbe lavorato**.*| "Jag visste att han **skulle arbeta**."| Svenskan använder *skulle + inf.*; italienskan använder *condizionale composto*. |
+
+Det vanligaste misstaget för en svensktalande är att försöka översätta svenskans "skulle komma" med enkelt konditionalis (*\*verrebbe*), vilket i italienskan är ett allvarligt grammatiskt fel i vårdad stil.
+
+## 9. Övningar och tillämpning
+
+### Övning 1: Samtidighet i dåtid i consecutio temporum
+Vilken form uttrycker regelrätt samtidig handling till en dåtidsstyrd huvudsats: "Sapevo che Marco ___ a Milano"?
+- **A)** lavorava (imperfetto indicativo)
+- **B)** lavora (presente indicativo)
+- **C)** lavorerà (futuro semplice)
+- **D)** ha lavorato (passato prossimo)
+
+*Lösning:* **A**. I consecutio temporum underordnat dåtid är imperfetto det obligatoriska tempuset för att uttrycka samtidighet i indikativ.
+
+### Övning 2: Förtidighet i dåtid i consecutio temporum
+Vilken form uttrycker regelrätt att händelsen inträffade FÖRE huvudsatsens dåtid: "Mi disse che ___ il biglietto"?
+- **A)** aveva comprato (trapassato prossimo)
+- **B)** comprò (passato remoto)
+- **C)** ha comprato (passato prossimo)
+- **D)** comprerà (futuro semplice)
+
+*Lösning:* **A**. Förtidighet i relation till en förfluten referenspunkt kräver trapassato prossimo.
+
+## 10. Sammanfattning och källor
+
+Consecutio temporum är navet i italienskans bisatssyntax:
+- Tempusvalet i bisatsen styrs av två faktorer: **huvudsatsens tidsplan** (nutid vs. dåtid) och den **temporala relationen** (samtidighet, förtidighet, eftertidighet).
+- Vid dåtidsankare skiftar systemet: samtidighet kräver *imperfetto*, förtidighet kräver *trapassato prossimo*, och eftertidighet kräver *condizionale composto*.
+- Allmängiltiga sanningar bryter regeln och behåller presens (*Galileo dimostrò che la Terra gira*).
+- I talad neo-standard ersätter imperfetto ofta condizionale composto för framtid i dåtid.
+
+### Standardreferenser
+- **Serianni (1989):** *Grammatica italiana*, XIV.45–52 (Fullständig redogörelse för consecutio temporum i indikativ och konjunktiv).
+- **Salvi & Vanelli (2004):** *Nuova grammatica italiana*, s. 280–295 (Syntax och temporala beroendestrukturer).
+- **Bertinetto (1986):** *Tempo e aspetto nel verbo italiano*, s. 445–450 (Relativ temporalitet och referenspunkter).
+- **Maiden & Robustelli (2007):** *A Reference Grammar of Modern Italian*, s. 172–175 (Tempusföljd och registervariation).

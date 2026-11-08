@@ -1037,6 +1037,24 @@
         "IT-TAM-14",
         "IT-TAM-15"
       ]
+    },
+    {
+      "sourceId": "SRC-BERRETTA-1993",
+      "type": "book-chapter",
+      "title": "Morfologia",
+      "shortTitle": "Berretta (1993)",
+      "authors": [
+        "Monica Berretta"
+      ],
+      "bookTitle": "Introduzione all'italiano contemporaneo: La struttura",
+      "editor": "Alberto A. Sobrero",
+      "publisher": "Laterza",
+      "place": "Roma-Bari",
+      "year": 1993,
+      "pages": "115-156",
+      "isbn": "978-8842042730",
+      "accessStatus": "consultation-available",
+      "notes": "Grundläggande referensstudie över morfologiska tendenser och förenklingar i talad neo-standard (italiano dell'uso medio)."
     }
   ]
 }

@@ -847,6 +847,417 @@
       ],
       "solution": "iniziare A parlare / finire DI mangiare",
       "explanation": "Ingressiva fasverb tar 'a' (iniziare a, cominciare a), medan terminativa fasverb tar 'di' (finire di, smettere di, cessare di)."
+    },
+    {
+      "exerciseId": "IT-TAM-13-Q001",
+      "articleId": "IT-TAM-13",
+      "claimIds": [
+        "IT-TAM-13-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Inkoativ koercion vid stativa predikat.",
+      "prompt": "Vad händer semantiskt när det stativa verbet 'avere paura' sätts i passato remoto ('ebbe paura')?",
+      "options": [
+        {
+          "text": "Verbet koerceras inkoativt och betecknar att rädslan plötsligt uppstod ('blev rädd').",
+          "correct": true,
+          "feedback": "Korrekt! Stativa predikat i perfektiv dåtid omtolkas till begynnelsepunkten för tillståndet."
+        },
+        {
+          "text": "Verbet förvandlas till ett modalt hjälpverb.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Verbet blir automatiskt ateliskt.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Satsen blir ogrammatisk.",
+          "correct": false,
+          "feedback": "Fel. Detta är ett kanoniskt drag i italienskan."
+        }
+      ],
+      "solution": "Verbet koerceras inkoativt och betecknar att rädslan plötsligt uppstod ('blev rädd').",
+      "explanation": "Aspektuell koercion tvingar stativa predikat i perfektiv aspekt att tolkas som tillståndets initiala inträde (inkoativt)."
+    },
+    {
+      "exerciseId": "IT-TAM-13-Q002",
+      "articleId": "IT-TAM-13",
+      "claimIds": [
+        "IT-TAM-13-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Iterativ koercion vid momentana predikat.",
+      "prompt": "I meningen 'Ha bussato alla porta per dieci minuti', varför är 'per dieci minuti' möjligt med det momentana verbet 'bussare'?",
+      "options": [
+        {
+          "text": "Det punktuella verbet omtolkas genom koercion till en iterativ serie av upprepade knackningar.",
+          "correct": true,
+          "feedback": "Korrekt! Handlingen upprepas cykliskt under tidsintervallet."
+        },
+        {
+          "text": "För att varje knackning i sig varar i tio minuter.",
+          "correct": false,
+          "feedback": "Fel. En knackning är momentan."
+        },
+        {
+          "text": "För att bussare är ett stativt tillståndsverb.",
+          "correct": false,
+          "feedback": "Fel. Bussare är punktuellt dynamiskt."
+        },
+        {
+          "text": "Meningen är ogrammatisk och måste ha 'in dieci minuti'.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Det punktuella verbet omtolkas genom koercion till en iterativ serie av upprepade knackningar.",
+      "explanation": "Ett punktuellt verb i kombination med ett varaktighetsadverbial med 'per' tvingas genom iterativ koercion att tolkas som en repeterad process."
+    },
+    {
+      "exerciseId": "IT-TAM-14-Q001",
+      "articleId": "IT-TAM-14",
+      "claimIds": [
+        "IT-TAM-14-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Samtidighet i dåtid i consecutio temporum.",
+      "prompt": "Vilken form uttrycker regelrätt samtidig handling till en dåtidsstyrd huvudsats: 'Sapevo che Marco ___ a Milano'?",
+      "options": [
+        {
+          "text": "lavorava (imperfetto indicativo)",
+          "correct": true,
+          "feedback": "Korrekt! Samtidighet till ett dåtidsankare kräver imperfetto i indikativ."
+        },
+        {
+          "text": "lavora (presente indicativo)",
+          "correct": false,
+          "feedback": "Fel. Presens uttrycker samtidighet med nuet, inte med dåtidsankaret."
+        },
+        {
+          "text": "lavorerà (futuro semplice)",
+          "correct": false,
+          "feedback": "Fel. Detta uttrycker eftertidighet i förhållande till nuet."
+        },
+        {
+          "text": "ha lavorato (passato prossimo)",
+          "correct": false,
+          "feedback": "Fel. Detta uttrycker förtidighet."
+        }
+      ],
+      "solution": "lavorava (imperfetto indicativo)",
+      "explanation": "I consecutio temporum underordnat dåtid är imperfetto det obligatoriska tempuset för att uttrycka samtidighet i indikativ."
+    },
+    {
+      "exerciseId": "IT-TAM-14-Q002",
+      "articleId": "IT-TAM-14",
+      "claimIds": [
+        "IT-TAM-14-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förtidighet i dåtid i consecutio temporum.",
+      "prompt": "Vilken form uttrycker regelrätt att händelsen inträffade FÖRE huvudsatsens dåtid: 'Mi disse che ___ il biglietto'?",
+      "options": [
+        {
+          "text": "aveva comprato (trapassato prossimo)",
+          "correct": true,
+          "feedback": "Korrekt! Trapassato prossimo är tempuset för anterioritet i förhållande till dåtid."
+        },
+        {
+          "text": "comprò (passato remoto)",
+          "correct": false,
+          "feedback": "Fel. Passato remoto etablerar ett oberoende dåtidsplan."
+        },
+        {
+          "text": "ha comprato (passato prossimo)",
+          "correct": false,
+          "feedback": "Fel. Passato prossimo anknyter till talögonblicket."
+        },
+        {
+          "text": "comprerà (futuro semplice)",
+          "correct": false,
+          "feedback": "Fel. Detta anger framtid."
+        }
+      ],
+      "solution": "aveva comprato (trapassato prossimo)",
+      "explanation": "Förtidighet i relation till en förfluten referenspunkt kräver trapassato prossimo."
+    },
+    {
+      "exerciseId": "IT-TAM-15-Q001",
+      "articleId": "IT-TAM-15",
+      "claimIds": [
+        "IT-TAM-15-C001",
+        "IT-TAM-15-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Framtid i dåtid i italiensk standardnorm.",
+      "prompt": "Hur uttrycks 'Han sa att han skulle komma' korrekt i italienskt vårdat skriftspråk?",
+      "options": [
+        {
+          "text": "Disse che sarebbe venuto. (condizionale composto)",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan kräver sammansatt konditionalis för framtid i dåtid."
+        },
+        {
+          "text": "Disse che verrebbe. (condizionale semplice)",
+          "correct": false,
+          "feedback": "Fel. Enkelt konditionalis uttrycker hypotetisk samtidighet, inte eftertidighet i dåtid."
+        },
+        {
+          "text": "Disse che verrà. (futuro semplice)",
+          "correct": false,
+          "feedback": "Fel. Futuro semplice relaterar till nutiden."
+        },
+        {
+          "text": "Disse che sia venuto. (congiuntivo passato)",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Disse che sarebbe venuto. (condizionale composto)",
+      "explanation": "Till skillnad från engelska ('would come') och franska ('viendrait') använder italienskan condizionale composto ('sarebbe venuto') för att uttrycka framtid i dåtid."
+    },
+    {
+      "exerciseId": "IT-TAM-15-Q002",
+      "articleId": "IT-TAM-15",
+      "claimIds": [
+        "IT-TAM-15-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Talspråklig motsvarighet till framtid i dåtid.",
+      "prompt": "Vilken form används mycket frekvent i informellt italienskt talspråk (neo-standard) för att ersätta 'sarebbe arrivato' i meningen: 'Mi ha detto che ___ tardi'?",
+      "options": [
+        {
+          "text": "arrivava (imperfetto indicativo)",
+          "correct": true,
+          "feedback": "Korrekt! Imperfetto fungerar i samtalsitalienska som en vanlig ersättare för condizionale composto."
+        },
+        {
+          "text": "arriva (presente indicativo)",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "fosse arrivato (congiuntivo trapassato)",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "sia arrivato (congiuntivo passato)",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "arrivava (imperfetto indicativo)",
+      "explanation": "I talad neo-standard har imperfetto ett brett användningsområde och ersätter regelmässigt condizionale composto vid eftertidighet i dåtid."
+    },
+    {
+      "exerciseId": "IT-TAM-16-Q001",
+      "articleId": "IT-TAM-16",
+      "claimIds": [
+        "IT-TAM-16-C001",
+        "IT-TAM-16-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förgrund kontra bakgrund i textberättelse.",
+      "prompt": "Vilket tempus bär fram handlingen och skapar förgrunden (primo piano) i ett klassiskt italienskt narrativ?",
+      "options": [
+        {
+          "text": "Passato remoto (eller passato prossimo i modern konversation).",
+          "correct": true,
+          "feedback": "Korrekt! De perfekta dåtidstempusen driver handlingskedjan sekventiellt framåt."
+        },
+        {
+          "text": "Imperfetto indicativo.",
+          "correct": false,
+          "feedback": "Fel. Imperfetto bygger upp bakgrund och stämning."
+        },
+        {
+          "text": "Trapassato remoto.",
+          "correct": false,
+          "feedback": "Fel. Detta används bara i bisatser för momentan förtidighet."
+        },
+        {
+          "text": "Futuro semplice.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Passato remoto (eller passato prossimo i modern konversation).",
+      "explanation": "Perfektiva dåtidsformer avslutar varje händelse och förflyttar narrativets referenspunkt framåt i förgrunden."
+    },
+    {
+      "exerciseId": "IT-TAM-16-Q002",
+      "articleId": "IT-TAM-16",
+      "claimIds": [
+        "IT-TAM-16-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bakgrundsmotivering i textbindning.",
+      "prompt": "I meningen 'La città era deserta: tutti erano fuggiti verso i rifugi', vilken diskursiv funktion har 'erano fuggiti'?",
+      "options": [
+        {
+          "text": "Det fungerar som en retrospektiv förklaring i bakgrunden till varför staden var öde.",
+          "correct": true,
+          "feedback": "Korrekt! Trapassato prossimo motiverar det rådande tillståndet i imperfetto."
+        },
+        {
+          "text": "Det är en momentan handling som inträffar efter att talaren sett staden.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Det uttrycker en framtida förhoppning.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Det är en ogrammatisk konstruktion.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Det fungerar som en retrospektiv förklaring i bakgrunden till varför staden var öde.",
+      "explanation": "Trapassato prossimo etablerar orsakssamband bakåt i tiden i relation till narrativets etablerade scen."
+    },
+    {
+      "exerciseId": "IT-TAM-17-Q001",
+      "articleId": "IT-TAM-17",
+      "claimIds": [
+        "IT-TAM-17-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Diatopisk variation: syditalienskt tempusval.",
+      "prompt": "Varför hör man ofta 'Stamattina andai al mercato' i Neapel eller Palermo men sällan i Milano?",
+      "options": [
+        {
+          "text": "Syditaliensk regional standard har bevarat passato remoto i levande talspråk även för nyliga händelser, medan norra Italien uteslutande använder passato prossimo.",
+          "correct": true,
+          "feedback": "Korrekt! Denna geografiska distinktion är en av de mest framträdande i det italienska språkområdet."
+        },
+        {
+          "text": "Eftersom passato remoto är förbjudet i norra Italien enligt lag.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "För att Neapel och Palermo inte följer italiensk grammatik.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "För att verbet andare är oregelbundet bara i norr.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Syditaliensk regional standard har bevarat passato remoto i levande talspråk även för nyliga händelser, medan norra Italien uteslutande använder passato prossimo.",
+      "explanation": "Diatopisk variation i TAM innebär att passato remoto är fullt levande i sydligt vardagstal men närmast begränsat till skrift i norr."
+    },
+    {
+      "exerciseId": "IT-TAM-17-Q002",
+      "articleId": "IT-TAM-17",
+      "claimIds": [
+        "IT-TAM-17-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Diatopisk variation: norditalienskt tempusval.",
+      "prompt": "I norra Italien (Milano, Turin) kan man höra 'Ieri sera sono andato al cinema e ho visto un bel film'. Hur förhåller sig detta till historiska händelser i samma region?",
+      "options": [
+        {
+          "text": "I norra Italien används passato prossimo i talspråk även om mycket avlägsna historiska händelser ('Garibaldi è sbarcato nel 1860').",
+          "correct": true,
+          "feedback": "Korrekt! Aorist-förskjutningen har lett till att passato prossimo dominerar all talspråklig dåtid i norr."
+        },
+        {
+          "text": "Historiska händelser får aldrig nämnas i presens perfektum i norr.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "I norr används bara futurum om dåtiden.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Norditalienska talare använder alltid konjunktiv för historiska fakta.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "I norra Italien används passato prossimo i talspråk även om mycket avlägsna historiska händelser ('Garibaldi è sbarcato nel 1860').",
+      "explanation": "I norditaliensk regional standard har passato prossimo tagit över praktiskt taget alla funktioner från passato remoto i tal."
+    },
+    {
+      "exerciseId": "IT-TAM-18-Q001",
+      "articleId": "IT-TAM-18",
+      "claimIds": [
+        "IT-TAM-18-C001",
+        "IT-TAM-18-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Beslutsalgoritm i TAM-matrisen.",
+      "prompt": "Vilken sekvens av lingvistiska parametrar styr talarens val av verbform i italienskans integrerade TAM-matris?",
+      "options": [
+        {
+          "text": "Temporal tidsaxel (då/nu/framtid) -> Aspektuell gränssättning (perfektiv/imperfektiv/progressiv) -> Aktionsartskompatibilitet -> Sociolingvistiskt register.",
+          "correct": true,
+          "feedback": "Korrekt! Detta är den hierarkiska beslutsstrukturen i modern italiensk verbalmorfosyntax."
+        },
+        {
+          "text": "Bara alfabetisk ordning på verbet.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Enbart subjektets person och numerus.",
+          "correct": false,
+          "feedback": "Fel. Detta bestämmer bara ändelsen, inte tempuset."
+        },
+        {
+          "text": "Valet sker helt slumpmässigt utan syntaktiska regler.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Temporal tidsaxel (då/nu/framtid) -> Aspektuell gränssättning (perfektiv/imperfektiv/progressiv) -> Aktionsartskompatibilitet -> Sociolingvistiskt register.",
+      "explanation": "Valet av verbform i italienskan är ett resultat av temporal lokalisering kombinerat med aspektuellt perspektiv, lexikala restriktioner och stilnivå."
+    },
+    {
+      "exerciseId": "IT-TAM-18-Q002",
+      "articleId": "IT-TAM-18",
+      "claimIds": [
+        "IT-TAM-18-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Reichenbachs temporala koordinater i italienskan.",
+      "prompt": "I Reichenbachs koordinatsystem, hur representeras relationen i trapassato prossimo ('avevo già finito quando arrivò')?",
+      "options": [
+        {
+          "text": "E < R < S (Händelsen E inträffade före referenspunkten R, som i sin tur inträffade före talögonblicket S).",
+          "correct": true,
+          "feedback": "Korrekt! Detta definierar anterioritet i dåtid (past perfect)."
+        },
+        {
+          "text": "S < E < R (Händelsen sker i framtiden).",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "E = R = S (Alla punkter sammanfaller i nuet).",
+          "correct": false,
+          "feedback": "Fel. Detta motsvarar presens."
+        },
+        {
+          "text": "R < E < S (Referenspunkten ligger före händelsen).",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "E < R < S (Händelsen E inträffade före referenspunkten R, som i sin tur inträffade före talögonblicket S).",
+      "explanation": "Trapassato prossimo etablerar att verbalhandlingen E är fullbordad innan den dåtida referenspunkten R uppnås, allt förlagt före yttrandeögonblicket S."
     }
   ]
 }

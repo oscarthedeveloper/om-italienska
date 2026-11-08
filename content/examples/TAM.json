@@ -821,6 +821,357 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "exampleId": "IT-TAM-13-EX001",
+      "articleId": "IT-TAM-13",
+      "claimIds": [
+        "IT-TAM-13-C001",
+        "IT-TAM-13-C002"
+      ],
+      "italian": "Quando vide il cane ringhiare, Marco ebbe improvvisamente paura.",
+      "swedish": "När han såg hunden morra blev Marco plötsligt rädd.",
+      "analysis": "Ebbe paura (stativa avere paura koerceras till inkoativ punktuell händelse: blev rädd).",
+      "context": "Inkoativ koercion vid stativt predikat.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-13-EX002",
+      "articleId": "IT-TAM-13",
+      "claimIds": [
+        "IT-TAM-13-C001",
+        "IT-TAM-13-C003"
+      ],
+      "italian": "Ha bussato con insistenza alla porta per cinque minuti prima di andarsene.",
+      "swedish": "Han knackade envist på dörren i fem minuter innan han gav sig av.",
+      "analysis": "Ha bussato per cinque minuti (det punktuella bussare koerceras till iterativ upprepning med per).",
+      "context": "Iterativ koercion av punktuellt predikat.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-13-EX003",
+      "articleId": "IT-TAM-13",
+      "claimIds": [
+        "IT-TAM-13-C001"
+      ],
+      "italian": "Ha vissuto a Parigi per due anni prima di rientrare in Italia.",
+      "swedish": "Hon bodde i Paris i två år innan hon återvände till Italien.",
+      "analysis": "Ha vissuto per due anni (stativa vivere avgränsas som en sluten helhet).",
+      "context": "Tidsavgränsning med per vid stativt verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-14-EX001",
+      "articleId": "IT-TAM-14",
+      "claimIds": [
+        "IT-TAM-14-C001",
+        "IT-TAM-14-C002"
+      ],
+      "italian": "So che Marco lavora a Milano / ha lavorato a Milano / lavorerà a Milano.",
+      "swedish": "Jag vet att Marco arbetar i Milano / har arbetat i Milano / kommer att arbeta i Milano.",
+      "analysis": "So che... presens huvudsats styr presens (samtidighet), passato prossimo (förtidighet), futurum (eftertidighet).",
+      "context": "Consecutio med presensankare.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-14-EX002",
+      "articleId": "IT-TAM-14",
+      "claimIds": [
+        "IT-TAM-14-C001",
+        "IT-TAM-14-C003"
+      ],
+      "italian": "Sapevo che Marco lavorava a Milano / aveva lavorato a Milano / avrebbe lavorato a Milano.",
+      "swedish": "Jag visste att Marco arbetade i Milano / hade arbetat i Milano / skulle arbeta i Milano.",
+      "analysis": "Sapevo che... dåtidshuvudsats styr imperfetto (samtidighet), trapassato (förtidighet), condizionale composto (eftertidighet).",
+      "context": "Consecutio med dåtidsankare.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-14-EX003",
+      "articleId": "IT-TAM-14",
+      "claimIds": [
+        "IT-TAM-14-C003"
+      ],
+      "italian": "Ci ha assicurato che il treno era già partito quando lui è arrivato alla stazione.",
+      "swedish": "Han försäkrade oss om att tåget redan hade gått när han kom till stationen.",
+      "analysis": "Era già partito (förtidighet i förhållande till dåtidshändelsen è arrivato).",
+      "context": "Komplex dåtidsconsecutio.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-15-EX001",
+      "articleId": "IT-TAM-15",
+      "claimIds": [
+        "IT-TAM-15-C001",
+        "IT-TAM-15-C002"
+      ],
+      "italian": "Ieri Marco mi ha promesso che sarebbe venuto alla festa stasera.",
+      "swedish": "Igår lovade Marco mig att han skulle komma till festen ikväll.",
+      "analysis": "Sarebbe venuto (condizionale composto uttrycker eftertidighet i förhållande till dåtidsverbet ha promesso).",
+      "context": "Kanonisk framtid i dåtid i standardspråk.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-15-EX002",
+      "articleId": "IT-TAM-15",
+      "claimIds": [
+        "IT-TAM-15-C001"
+      ],
+      "italian": "Tutti sapevano che prima o poi l'accordo sarebbe stato firmato.",
+      "swedish": "Alla visste att avtalet förr eller senare skulle skrivas under.",
+      "analysis": "Sarebbe stato firmato (passiv condizionale composto för framtid i dåtid).",
+      "context": "Passiv posterioritet i dåtid.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-15-EX003",
+      "articleId": "IT-TAM-15",
+      "claimIds": [
+        "IT-TAM-15-C003"
+      ],
+      "italian": "Mi aveva garantito che arrivava subito con il treno delle quattro.",
+      "swedish": "Han hade garanterat mig att han skulle komma genast med fyratåget.",
+      "analysis": "Arrivava (imperfetto indicativo som ersätter condizionale composto i talad neo-standard).",
+      "context": "Talspråklig framtid i dåtid med imperfetto.",
+      "category": "canonical",
+      "register": "spoken",
+      "source": "SRC-BERRETTA-1993",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-16-EX001",
+      "articleId": "IT-TAM-16",
+      "claimIds": [
+        "IT-TAM-16-C001",
+        "IT-TAM-16-C003"
+      ],
+      "italian": "La notte era buia e pioveva forte; all'improvviso una figura misteriosa attraversò la strada.",
+      "swedish": "Natten var mörk och det regnade kraftigt; plötsligt korsade en mystisk gestalt gatan.",
+      "analysis": "Era / pioveva (imperfetto = bakgrund); attraversò (passato remoto = förgrundshändelse).",
+      "context": "Bakgrund kontra förgrund i narrativ.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-16-EX002",
+      "articleId": "IT-TAM-16",
+      "claimIds": [
+        "IT-TAM-16-C002"
+      ],
+      "italian": "Renzo aprì la porta, accese la luce e trovò una lettera sulla scrivania.",
+      "swedish": "Renzo öppnade dörren, tände ljuset och hittade ett brev på skrivbordet.",
+      "analysis": "Aprì, accese, trovò (kedja av momentana händelser i förgrunden som flyttar handlingen framåt).",
+      "context": "Kronologisk narrativ sekvens.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-16-EX003",
+      "articleId": "IT-TAM-16",
+      "claimIds": [
+        "IT-TAM-16-C003"
+      ],
+      "italian": "Non poté partecipare alla gara perché il giorno prima si era fratturato una gamba.",
+      "swedish": "Han kunde inte delta i tävlingen eftersom han hade brutit benet dagen innan.",
+      "analysis": "Si era fratturato (trapassato prossimo som ger retrospektiv förklaring till dåtidstillståndet).",
+      "context": "Retrospektiv textbindning med trapassato.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-17-EX001",
+      "articleId": "IT-TAM-17",
+      "claimIds": [
+        "IT-TAM-17-C001",
+        "IT-TAM-17-C003"
+      ],
+      "italian": "Stamattina andai a comprare il pane e incontrai Luigi vicino alla piazza.",
+      "swedish": "I morse gick jag och köpte bröd och träffade Luigi nära torget.",
+      "analysis": "Andai / incontrai (passato remoto använt om nyligen avslutad morgonhändelse i syditaliensk talstandard).",
+      "context": "Syditaliensk regional talspråksnorm.",
+      "category": "regional",
+      "register": "spoken",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-17-EX002",
+      "articleId": "IT-TAM-17",
+      "claimIds": [
+        "IT-TAM-17-C001",
+        "IT-TAM-17-C002"
+      ],
+      "italian": "Garibaldi è sbarcato a Marsala nel 1860 con mille volontari.",
+      "swedish": "Garibaldi landsteg i Marsala 1860 med tusen frivilliga.",
+      "analysis": "È sbarcato (passato prossimo använt om avlägsen historisk händelse i norditalienskt talspråk).",
+      "context": "Norditaliensk expansion av passato prossimo.",
+      "category": "regional",
+      "register": "spoken",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-17-EX003",
+      "articleId": "IT-TAM-17",
+      "claimIds": [
+        "IT-TAM-17-C001"
+      ],
+      "italian": "Se venivi prima, ti vedevi il film con noi.",
+      "swedish": "Om du hade kommit tidigare hade du fått se filmen med oss.",
+      "analysis": "Venivi / vedevi (dubbelt imperfetto som ersätter konjunktiv trapassato och condizionale composto i talad neo-standard).",
+      "context": "Talspråklig hypotes med imperfetto.",
+      "category": "canonical",
+      "register": "spoken",
+      "source": "SRC-BERRETTA-1993",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-18-EX001",
+      "articleId": "IT-TAM-18",
+      "claimIds": [
+        "IT-TAM-18-C001",
+        "IT-TAM-18-C002"
+      ],
+      "italian": "Quando Paolo telefonò, noi avevamo già cenato e stavamo guardando la televisione.",
+      "swedish": "När Paolo ringde hade vi redan ätit kvällsmat och satt och tittade på tv.",
+      "analysis": "Telefonò (förgrund, passato remoto); avevamo già cenato (förtidighet, trapassato); stavamo guardando (progressiv bakgrund).",
+      "context": "Integrerad trevägs TAM-arkitektur.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-18-EX002",
+      "articleId": "IT-TAM-18",
+      "claimIds": [
+        "IT-TAM-18-C003"
+      ],
+      "italian": "Domani alle otto starò ancora dormendo profondamente.",
+      "swedish": "Imorgon klockan åtta kommer jag fortfarande att ligga och sova djupt.",
+      "analysis": "Starò ancora dormendo (framtida referenspunkt R med intern progressiv imperfektiv process E).",
+      "context": "Framtida Reichenbach-konfiguration.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-18-EX003",
+      "articleId": "IT-TAM-18",
+      "claimIds": [
+        "IT-TAM-18-C001"
+      ],
+      "italian": "Ha corso nel bosco per due ore vs. Ha percorso il sentiero in un'ora.",
+      "swedish": "Han sprang i skogen i två timmar [atelisk] vs. Han avverkade stigen på en timme [telisk].",
+      "analysis": "Kontrast mellan atelisk aktivitet (per) och teliskt fullbordande (in) inom TAM-matrisen.",
+      "context": "Diagnostiskt aktionsartsval.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

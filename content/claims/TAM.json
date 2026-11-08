@@ -1359,6 +1359,678 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-TAM-13-C001",
+      "articleId": "IT-TAM-13",
+      "statement": "Aspektuell koercion (coercizione aspettuale) uppstår när ett verbs lexikaliska aktionsart tvingas anpassas till de semantiska kraven från ett grammatiskt tempus eller ett tidsadverbial.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "coercizione aspettuale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 110-125",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 48-52",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-13-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-13-C002",
+      "articleId": "IT-TAM-13",
+      "statement": "Stativa predikat som tvingas in i perfektiv aspekt (passato prossimo eller passato remoto) omtolkas regelmässigt inkoativt som händelsens inträde eller begynnelsepunkt.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "coercizione incoativa di stativi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 115-120",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.20",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-13-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-13-C003",
+      "articleId": "IT-TAM-13",
+      "statement": "Punktuella predikat (achievements) som kombineras med durativa tidsadverbial omtolkas iterativt till en serie upprepade händelser.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "coercizione iterativa"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 121-125",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 148-149",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-13-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-14-C001",
+      "articleId": "IT-TAM-14",
+      "statement": "Consecutio temporum i indikativ reglerar den temporala relationen mellan överordnad huvudsats och underordnad bisats i termer av samtidighet, förtidighet och eftertidighet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "consecutio temporum indicativo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XIV.45-52",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 280-295",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-14-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-14-C002",
+      "articleId": "IT-TAM-14",
+      "statement": "När huvudsatsen står i presens indikativ uttrycks samtidighet med presens, förtidighet med passato prossimo eller imperfetto, och eftertidighet med futuro semplice.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "consecutio con reggente al presente"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XIV.46",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 445-450",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-14-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-14-C003",
+      "articleId": "IT-TAM-14",
+      "statement": "När huvudsatsen står i dåtid uttrycks samtidighet med imperfetto, förtidighet med trapassato prossimo, och eftertidighet med condizionale composto.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "consecutio con reggente al passato"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XIV.48-50",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 172-175",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-14-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-15-C001",
+      "articleId": "IT-TAM-15",
+      "statement": "Italienskan uttrycker framtid i dåtid (futuro nel passato / posteriorità rispetto a un evento passato) i standardnormen genom condizionale composto.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "futuro nel passato condizionale composto"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 495-502",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.88-90",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-15-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-15-C002",
+      "articleId": "IT-TAM-15",
+      "statement": "Till skillnad från franska och engelska kräver italienska sammansatt konditionalis för eftertidighet i dåtid; enkelt konditionalis uttrycker hypotetisk samtidighet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "condizionale composto vs semplice in dipendenza da passato"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.89",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 173-174",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-15-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-15-C003",
+      "articleId": "IT-TAM-15",
+      "statement": "I talad neo-standard ersätts condizionale composto för framtid i dåtid mycket frekvent av indikativ imperfetto.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "spoken"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "imperfetto per futuro nel passato"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERRETTA-1993",
+          "locator": "s. 140-145",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 158-159",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-15-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-16-C001",
+      "articleId": "IT-TAM-16",
+      "statement": "Tempus i narrativ text fungerar som diskursiva markörer som strukturerar berättelsen i förgrund (primo piano) och bakgrund (sfondo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "tempo e coesione testuale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 370-384",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 300-310",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-16-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-16-C002",
+      "articleId": "IT-TAM-16",
+      "statement": "Förgrunden förs framåt av sekventiella avslutade händelser i passato remoto eller passato prossimo, vilka flyttar händelsetiden framåt.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "primo piano narrativo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 375-380",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.64",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-16-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-16-C003",
+      "articleId": "IT-TAM-16",
+      "statement": "Bakgrunden upprätthålls av imperfetto för miljöbeskrivningar och simultana processer samt trapassato för retrospektiva förklaringar.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "sfondo narrativo e retrospezione"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 381-384",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-TEMPO",
+          "locator": "testualità",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-16-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-17-C001",
+      "articleId": "IT-TAM-17",
+      "statement": "Det italienska tempussystemet uppvisar djupgående geografisk variation mellan norra, mellersta och södra Italien, främst i fördelningen mellan dåtidstempus.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "regional"
+        ],
+        "region": [
+          "nord",
+          "centro",
+          "sud"
+        ],
+        "construction": "variazione diatopica TAM"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.48-51",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 152-156",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-17-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-17-C002",
+      "articleId": "IT-TAM-17",
+      "statement": "I norra Italien dominerar passato prossimo praktiskt taget helt i spontant tal oavsett tidsavstånd, medan passato remoto är reserverat för litterär och historisk skrift.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "spoken",
+          "regional"
+        ],
+        "region": [
+          "nord"
+        ],
+        "construction": "espansione passato prossimo nord"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.49",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 153",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-17-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-17-C003",
+      "articleId": "IT-TAM-17",
+      "statement": "I södra Italien används passato remoto med hög vitalitet i vardagligt samtal även för mycket nyliga händelser med temporal närhet till talögonblicket.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "spoken",
+          "regional"
+        ],
+        "region": [
+          "sud"
+        ],
+        "construction": "vitalità passato remoto sud"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.50",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 154",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-17-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-18-C001",
+      "articleId": "IT-TAM-18",
+      "statement": "Det italienska indikativsystemet vilar på en integrerad tredimensionell arkitektur av temporal dexis (dåtid, nutid, framtid), aspekt (perfektiv, imperfektiv, progressiv) och aktionsart.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "matrice sistemica TAM"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 526-550",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 40-55",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-18-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-18-C002",
+      "articleId": "IT-TAM-18",
+      "statement": "Valet av verbform styrs av en hierarkisk beslutsalgoritm: tidsaxel -> aspektuell gräns -> aktionsart -> sociolingvistiskt register.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "algoritmo decisionale TAM"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 530-538",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.1-15",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-18-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-18-C003",
+      "articleId": "IT-TAM-18",
+      "statement": "Samspelet mellan enkla tempus, sammansatta tempus och fasperifraser realiserar Reichenbachs samtliga relationer mellan talögonblick (S), händelse (E) och referenspunkt (R).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "coordinate di Reichenbach in italiano"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 539-548",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-TEMPO",
+          "locator": "sistema verbale",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-18-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

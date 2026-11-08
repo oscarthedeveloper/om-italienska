@@ -1,0 +1,212 @@
+---
+id: "IT-TAM-18"
+title: "Systemmatris för tempus, aspekt och aktionsart"
+slug: "systemmatris-for-tempus-aspekt-och-aktionsart"
+module: "TAM"
+wave: 2
+prerequisites: ["IT-TAM-01", "IT-TAM-09", "IT-TAM-10", "IT-TAM-14"]
+crossReferences: ["IT-VRB-16", "IT-AUX-12", "IT-MOD-01", "IT-SYN-08"]
+metadata:
+  standardReferences:
+    - { sourceId: "SRC-BERTINETTO-1986", locator: "s. 526-550" }
+    - { sourceId: "SRC-SALVI-VANELLI-2004", locator: "s. 40-55" }
+    - { sourceId: "SRC-SERIANNI-1989", locator: "XI.1-15" }
+    - { sourceId: "SRC-TRECCANI-TEMPO", locator: "sistema verbale" }
+  claims:
+    - IT-TAM-18-C001
+    - IT-TAM-18-C002
+    - IT-TAM-18-C003
+  examples:
+    - IT-TAM-18-EX001
+    - IT-TAM-18-EX002
+    - IT-TAM-18-EX003
+  exercises:
+    - IT-TAM-18-Q001
+    - IT-TAM-18-Q002
+  review:
+    linguistic: "internal-review"
+    reviewer: "AI-Assistant"
+    date: "2026-11-08"
+---
+
+# Systemmatris för tempus, aspekt och aktionsart (La matrice integrata del sistema TAM)
+
+Det italienska indikativ- och perifrassystemet utgör en helgjuten och tredimensionell arkitektur där tre distinkta lingvistiska dimensioner korsar varandra: **temporal dexis** (*tempo grammaticale: dåtid, nutid, framtid*), **grammatisk aspekt** (*aspetto: perfektiv, imperfektiv, progressiv*) och **lexikal aktionsart** (*azionalità: tillstånd, aktivitet, fullbordan, ögonblickshändelse*). Denna artikel sammanfattar hela Modul TAM i en integrerad referensmatris och presenterar en formaliserad **fyrstegs beslutsalgoritm** för val av tempus och perifras i modern italienska, tillsammans med en fullständig kartläggning av Hans Reichenbachs temporala koordinater.
+
+## 1. Situation: Den integrerade verbala kalkylen
+
+När en talare ska formulera en sats som:
+- *Quando Paolo telefonò, noi **avevamo già cenato** e **stavamo guardando** la televisione.* (När Paolo ringde hade vi redan ätit kvällsmat och satt och tittade på tv.)
+
+aktiveras tre helt olika delar av TAM-systemet samtidigt i en enda mening:
+1. *Telefonò* är en **perfektiv dåtidshändelse** i förgrunden som etablerar referenstidpunkten ($R$).
+2. *Avevamo cenato* är en **förtidig fullbordad handling** ($T_E < R$) som avslutas med *trapassato prossimo*.
+3. *Stavamo guardando* är en **fokaliserad progressiv process** som pågick under samma tidpunkt, realiserad med perifrasen *stare + gerundio* i imperfetto.
+
+Att behärska italienskans verbsystem innebär att kunna navigera i detta tredimensionella koordinatsystem utan att förväxla lexikala egenskaper med böjningsformer.
+
+## 2. Kärnregel
+
+1. **Den tredimensionella TAM-arkitekturen:**  
+   En verbal konstruktion bestäms av tre oberoende men samverkande parametrar:
+   $$\mathbf{TAM} = \langle \text{Temporal dexis},\ \text{Grammatisk aspekt},\ \text{Lexikal aktionsart} \rangle$$
+2. **Reichenbachs temporala koordinater ($S, E, R$):**  
+   - **$S$ (Talögonblick / Speech time):** Tidpunkten då orden yttras.
+   - **$E$ (Händelsetid / Event time):** Tidpunkten då handlingen äger rum.
+   - **$R$ (Referenspunkt / Reference time):** Tidpunkten ur vars perspektiv handlingen betraktas.
+3. **Den hierarkiska fyrstegsalgoritmen för verbval:**  
+   $$\text{Steg 1: Tidsaxel} \longrightarrow \text{Steg 2: Aspektuell gräns} \longrightarrow \text{Steg 3: Aktionsart} \longrightarrow \text{Steg 4: Register}$$
+4. **Perifrasernas kompletterande roll:**  
+   När de enkla och sammansatta tempusformerna inte räcker till för att specificera en exakt fas eller pågående förlopp, aktiveras aspektuella perifraser (*stare + gerundio*, *stare per*, *iniziare a*, *finire di*).
+
+## 3. Analyserat grundexempel
+
+Vi granskar en komplex mening där samtliga tre Reichenbachska punkter är åtskilda:
+
+$$\mathbf{Quando\ Paolo\ telefonò,\ noi\ avevamo\ già\ cenato\ e\ stavamo\ guardando\ la\ televisione.}$$
+
+```
+[Paolo telefonò]         Referenspunkt R i det förflutna (R < S) -> Passato remoto
+[avevamo già cenato]     Händelse E1 ligger före R (E1 < R < S) -> Trapassato prossimo (perfektiv förtidighet)
+[stavamo guardando ...]  Händelse E2 pågår vid R (E2 omsluter R) -> Progressiv imperfetto (öppen process)
+```
+
+Denna mening demonstrerar hur italienskan med absolut matematisk precision separerar det som hände *före* referenspunkten från det som *omgav* den, och förankrar allt i relation till samtalets nu.
+
+## 4. Den fullständiga TAM-systemmatrisen
+
+Följande tabell kartlägger samtliga italienska indikativtempus och basperifraser med deras Reichenbachska koordinater, aspektuella profil och typiska användning:
+
+| Tempus / Perifras | Reichenbachsk konfiguration | Aspektuell profil | Diskursiv / Semantisk roll | Standardexempel |
+| :--- | :--- | :--- | :--- | :--- |
+| **Presente** | $E = R = S$ | Omarkerad / Imperfektiv | Sammanfall med nuet, vanor, tidlösa fakta | *Ora lavoro.* |
+| **Passato prossimo** | $E < R = S$ eller $E = R < S$ | Perfektiv (nutidsanknuten) | Avslutad handling med verkan i talögonblicket | *Ho perso le chiavi.* |
+| **Passato remoto** | $E = R < S$ | Perfektiv (historisk aorist) | Sluten förflutenhet utan nutidskoppling | *Dante morì nel 1321.* |
+| **Imperfetto** | $E \supset R < S$ | Imperfektiv (durativ / habituell)| Öppen bakgrund, pågående tillstånd, vanor | *Mentre studiavo...* |
+| **Trapassato prossimo** | $E < R < S$ | Perfektiv förtidighet i dåtid | Handling avslutad före dåtida referenspunkt | *Il treno era già partito.*|
+| **Trapassato remoto** | $E < R < S$ (omedelbar) | Perfektiv punktuell förtidighet | Sekventiell bisatshandling under passato remoto | *Non appena ebbe parlato...*|
+| **Futuro semplice** | $S < R = E$ | Omarkerad / Prospektiv | Framtidshandling, epistemisk nutidsgissning | *Domani pioverà.* |
+| **Futuro anteriore** | $S < E < R$ | Perfektiv förtidighet i framtid | Handling fullbordad före framtida referenspunkt | *Quando avrò finito...* |
+| **Stare + gerundio** | $E \supset R$ (*in fieri*) | Strikt progressiv | Fokaliserat skeende mitt under dess utveckling | *Sto scrivendo.* |
+| **Stare per + inf.** | $R \lesssim E$ (imminent) | Inkoativ fas | Omedelbart förestående utbrott | *Sta per piovere.* |
+| **Iniziare a + inf.** | $E_{\text{start}} = R$ | Ingressiv fas | Igångsättning av process | *Ha iniziato a lavorare.*|
+| **Finire di + inf.** | $E_{\text{slut}} = R$ | Terminativ fas | Fullbordan eller upphörande | *Ho finito di leggere.* |
+| **Condizionale composto**| $R < E$ (med $R < S$) | Framtid i dåtid | Relativ posterioritet styrd av dåtidsankare | *Disse che sarebbe venuto.*|
+
+## 5. Fyrstegs beslutsalgoritm för val av verbal form
+
+När du producerar eller analyserar en italiensk verbalfras, följ denna algoritm steg för steg:
+
+```
+[START]
+   │
+   ▼
+[STEG 1: Identifiera tidsaxel (Temporalt ankare)]
+   ├─ Händelsen relateras till NUET (S):
+   │     └─ Samtidig -> Presens / Stare + gerundio
+   │     └─ Förfluten -> Passato prossimo / Imperfetto
+   │     └─ Framtida -> Futuro semplice / Presens pro futuro
+   │     └─ Framtida förtidig -> Futuro anteriore
+   └─ Händelsen relateras till ett DÅTIDSANKARE (R < S):
+         └─ Samtidig -> Imperfetto / Stavo + gerundio
+         └─ Förtidig -> Trapassato prossimo (eller Trapassato remoto i temporalsats)
+         └─ Eftertidig -> Condizionale composto (eller talspråkligt imperfetto)
+   │
+   ▼
+[STEG 2: Fastställ grammatisk aspekt (Perspektiv)]
+   ├─ Betraktas handlingen inifrån, utan gränser? -> IMPERFEKTIV (Imperfetto)
+   ├─ Är handlingen en avslutad, global helhet? -> PERFEKTIV (Passato prossimo / remoto)
+   └─ Fokaliseras det fysiska pågåendet mitt i skeendet? -> PROGRESSIV (Stare + gerundio)
+   │
+   ▼
+[STEG 3: Kontrollera lexikal aktionsart & koercion]
+   ├─ Är verbet STATIVT?
+   │     └─ Om perfektiv form väljs -> Omtolkas inkoativt (ho saputo = fick veta)
+   │     └─ Blockeras av stare + gerundio (*sto sapendo är fel!)
+   ├─ Är verbet TELISKT (inbyggt mål)? -> Kompatibelt med 'in X tempo'
+   └─ Är verbet ATELISKT (öppen aktivitet)? -> Kompatibelt med 'per X tempo'
+   │
+   ▼
+[STEG 4: Anpassa till sociolingvistiskt register och geografi]
+   ├─ Formellt skriftspråk / Litteratur -> Passato remoto, Futuro, Condizionale composto
+   ├─ Norditalienskt talspråk -> Passato prossimo expanderar, Presens pro futuro
+   └─ Syditalienskt talspråk -> Passato remoto vitalt även för nyliga händelser
+   │
+   ▼
+[RESULTAT: Korrekt och idiomatisk verbform genererad!]
+```
+
+## 6. Historisk syntes och diakronisk översikt
+
+Italienskans TAM-system representerar en genial syntes mellan **latinsk syntetisk arkitektur** och **romansk analytisk innovation**:
+- Latinets syntetiska former bevarades i *presente*, *imperfetto* och *passato remoto*.
+- Latinets kollapsade former ersattes av transparenta analytiska innovationer: *passato prossimo* (*habeo scriptum*), *trapassato prossimo* (*habebam scriptum*), samt de nya framtidsformerna (*canterò < cantare habeo* och *canterei < cantare habui*).
+- Systemet berikades ytterligare under vulgärlatinet och renässansen med fasperifraser för att uttrycka finfördelade aspektuella nyanser som latinets syntetiska böjningar saknade.
+
+## 7. Vanliga fallgropar och felanalyser
+
+- **Blindhet för skillnaden mellan Aspekt och Aktionsart:**  
+  *Att tro att ett verb som dormire automatiskt är imperfektivt*:
+  - *Sanning:* *Dormire* är en lexikal atelisk aktivitet, men det kan böjas i **båda** aspekterna:
+    - *Dormiva quando sono entrato.* (Imperfektivt förlopp).
+    - *Ha dormito per otto ore.* (Perfektivt avgränsad helhet!).
+- **Överanvändning av progressiv perifras:**  
+  *Att använda sto facendo för vanor eller framtid*:
+  - *Fel:* \*Cosa stai facendo nella vita? (om yrke).
+  - *Rätt:* **Che cosa fai nella vita?**
+- **Förväxling mellan R och E vid förtidighet:**  
+  *Att sätta dåtidsreferensen i huvudsatsen och förtidigheten i fel tempus*:
+  - *Fel:* \*Ieri mi ha detto che è arrivato due ore prima.
+  - *Rätt:* **Ieri mi ha detto che era arrivato due ore prima.**
+
+## 8. Svensk kontrast och pedagogisk analys
+
+Svenskan har ett verbsystem med färre böjningsformer, vilket gör att en svensk form ofta motsvarar 3–4 olika italienska former:
+
+```
+Svenska: "skrev" ────┬───> Scriveva (Imperfetto: pågående, habituellt)
+                     ├───> Ha scritto (Passato prossimo: nutidsrelevans)
+                     └───> Scrisse (Passato remoto: historisk aorist)
+
+Svenska: "skulle skriva" ─┬─> Avrebbe scritto (Framtid i dåtid)
+                          └─> Scriverebbe (Hypotetisk nutid)
+```
+
+Denna asymmetri innebär att svenska inlärare måste lära sig att ställa tre kontrollfrågor före varje italiensk verbproduktion:
+1. *Är handlingen avslutad som en klump, eller tittar jag in i den?*
+2. *Har den koppling till nuet eller är bandet brutet?*
+3. *Är den underordnad en dåtidssats?*
+
+## 9. Övningar och tillämpning
+
+### Övning 1: Beslutsalgoritm i TAM-matrisen
+Vilken sekvens av lingvistiska parametrar styr talarens val av verbform i italienskans integrerade TAM-matris?
+- **A)** Temporal tidsaxel (då/nu/framtid) $\rightarrow$ Aspektuell gränssättning (perfektiv/imperfektiv/progressiv) $\rightarrow$ Aktionsartskompatibilitet $\rightarrow$ Sociolingvistiskt register.
+- **B)** Bara alfabetisk ordning på verbet.
+- **C)** Enbart subjektets person och numerus.
+- **D)** Valet sker helt slumpmässigt utan syntaktiska regler.
+
+*Lösning:* **A**. Detta är den hierarkiska beslutsstrukturen i modern italiensk verbalmorfosyntax.
+
+### Övning 2: Reichenbachs temporala koordinater i italienskan
+I Reichenbachs koordinatsystem, hur representeras relationen i trapassato prossimo ("avevo già finito quando arrivò")?
+- **A)** $E < R < S$ (Händelsen $E$ inträffade före referenspunkten $R$, som i sin tur inträffade före talögonblicket $S$).
+- **B)** $S < E < R$ (Händelsen sker i framtiden).
+- **C)** $E = R = S$ (Alla punkter sammanfaller i nuet).
+- **D)** $R < E < S$ (Referenspunkten ligger före händelsen).
+
+*Lösning:* **A**. Trapassato prossimo etablerar att verbalhandlingen $E$ är fullbordad innan den dåtida referenspunkten $R$ uppnås, allt förlagt före yttrandeögonblicket $S$.
+
+## 10. Sammanfattning och källor
+
+Italienskans TAM-system är ett fullständigt och matematiskt elegant nätverk:
+- Den integrerar temporal lokalisering ($S, E, R$), grammatisk aspekt (gränssättning) och lexikal aktionsart.
+- Enkla och sammansatta tempus realiserar alla Reichenbachska konfigurationer i indikativ.
+- Fasperifraser zoomar in på handlingens specifika mikrostadier (*stare per*, *iniziare a*, *continuare a*, *finire di*).
+- Kunskap om systemmatrisen gör det möjligt att välja exakt rätt verbform för varje diskursiv kontext.
+
+### Standardreferenser
+- **Bertinetto (1986):** *Tempo e aspetto nel verbo italiano*, s. 526–550 (Den integrerade teorin och systemmatrisen för italienskans TAM).
+- **Salvi & Vanelli (2004):** *Nuova grammatica italiana*, s. 40–55 (Predikatens semantiska och temporala arkitektur).
+- **Serianni (1989):** *Grammatica italiana*, XI.1–15 (Övergripande struktur för italienskans verbsystem).
+- **Treccani (Enciclopedia dell'Italiano):** Uppslagsord *Sistema verbale e coordinate temporali* (av P. M. Bertinetto).
