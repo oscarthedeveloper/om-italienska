@@ -5,8 +5,9 @@
   "private": true,
   "scripts": {
     "build:pilot": "node scripts/build-pilot-pagination.js",
+    "build:edition": "node scripts/build-edition-pagination.js",
     "build:site": "node scripts/build-site.js",
-    "build": "node scripts/build-pilot-pagination.js && node scripts/build-site.js",
+    "build": "node scripts/build-pilot-pagination.js && node scripts/build-edition-pagination.js && node scripts/build-site.js",
     "validate:content": "node scripts/validate-content.js",
     "validate:design": "node scripts/validate-design.js",
     "validate": "node scripts/validate-content.js && node scripts/validate-design.js",

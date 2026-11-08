@@ -118,3 +118,15 @@ Detta dokument registrerar bindande projektbeslut, bakgrund, konsekvenser och er
      - **Uppslag III (`L06` + `L05`):** Vänstersidan presenterar artikelns autentiska italienska belägg i `L06` (*Den analyserade texten*) med valbar svensk parallellöversättning, medan högersidan rymmer Sektion 8 (*Svensk kontrast*), Sektion 9 (*Diagnostisk bokövning* med direkt svarskontroll) och Sektion 10 (*Sammanfattning och källor*).
   2. Utöver de 12 pilotartiklarna inkluderas `IT-REF-08` (*Fullständigt analyserade moderna texter*) över tre uppslag i `L06`/`L05` med samtliga sex moderna italienska textgenrer (KIParla talad dialog, skönlitterär prosa, *Corriere della Sera*-journalistik, kommunal förvaltningsakt, teknisk bruksanvisning och akademisk essä).
 - **Konsekvenser:** 130 av 130 sektioner över de 13 artiklarna (42 uppslag / 84 boksidor, folio `024–107`) bevaras till 100 % utan nedkortning, och modellen kan skalas direkt till Etapp D5 (*Slutligt sidmanus* för alla 396 artiklar).
+
+---
+
+## ADR-010: Slutligt sidmanus för Utgåva 1.0 — 1 247 bokuppslag och 2 494 boksidor (Etapp D5)
+- **Datum:** 2026-11-08
+- **Status:** Fastställt
+- **Kontext:** Etapp D5 (*Slutligt sidmanus*) kräver att varje färdig sida i alla 14 volymer tilldelas en layoutprincip (`L01–L07`), att alla uppslag och folion definieras och att en första utgåva låses utan omotiverade tomsidor eller överfulla sidor.
+- **Beslut:**
+  1. Varje volym (`G01–G11`, `V01`, `H01`, `R01`) får ett eget låst bokmanifest i `content/pagination/books/<BOOK_ID>.json` och sammanställs i `content/pagination/edition-manifest.json`.
+  2. Varje bok inleds med **Förbindelsekartan (`L01`, folio `001–002`)** och **Den numrerade vandringen (`L02`, folio `003–004`)**. Varje modul i boken öppnas med **Den färgade portalen (`L04`)** parad med en modulintroduktion i **Den strukturerade essän (`L03`)**, följt av tre sammanhållna uppslag (sex boksidor: `I: L07+L05`, `II: L05+Tabell`, `III: L06+L05`) för varje artikel i modulen.
+  3. Totalt omfattar Utgåva 1.0 **1 247 bokuppslag (2 494 numrerade boksidor)** över de 14 volymerna, med **3 961 bevarade sektioner (100 %)**, **477 boktypografiska tabeller** (varav 396 bredtabeller), **0 omotiverade tomsidor** och **0 överfulla sidor**.
+- **Konsekvenser:** Hela referensgrammatiken på 396 artiklar har nu en komplett, reproducerbar bokpaginering som driver både webbens öppna bokläsare och framtida tryck-/utskriftsutgåvor.
