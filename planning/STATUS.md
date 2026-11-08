@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 36 klar (Modul MOD Del 2: IT-MOD-08..12 klara — 224 artiklar validerade, 56,6 % nått!)
+Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 37 klar (Modul MOD 100 % klar: IT-MOD-01..16 — 228 artiklar validerade, 57,6 % nått, 17 MODULER HELT FÄRDIGA!)
 
 ## 1. Övergripande lägesbild
 
@@ -8,9 +8,9 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 36 klar (Modul MOD
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 5 (Produktionsvåg 3: Satslära, modalitet och hypotax)** — 97 artiklar över 8 moduler.
-- **Producerade artiklar:** **224 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 14 i Våg 3).
-- **Milstolpe:** Projektet uppgår nu till **56,6 %** (224 av 396 artiklar i hela referensgrammatiken).
-- **Fullbordade moduler (100 % klara — 16 av 31 moduler):**
+- **Producerade artiklar:** **228 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 18 i Våg 3).
+- **Milstolpe:** Projektet uppgår nu till **57,6 %** (228 av 396 artiklar i hela referensgrammatiken).
+- **Fullbordade moduler (100 % klara — 17 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
   - **Modul ORT (Ortografi och interpunktion):** 12 av 12 klara (**100 %**)
@@ -27,11 +27,12 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 36 klar (Modul MOD
   - **Modul VAL (Valens, transitivitet och argumentstruktur):** 18 av 18 klara (**100 %**)
   - **Modul PRE (Prepositioner och prepositionsfraser):** 14 av 14 klara (**100 %**)
   - **Modul ADV (Adverb och adverbial):** 12 av 12 klara (**100 %**)
+  - **Modul MOD (Modus, modalitet och imperativ):** 16 av 16 klara (**100 %**)
 - **Pågående modul i Våg 3:**
-  - **Modul MOD (Modus, modalitet och imperativ):** 12 av 16 artiklar klara (`IT-MOD-01..12`).
-- **Kommande etapp i Våg 3 (MODUL MOD:S FINAL!):**
-  - **Modul MOD Del 3:** `IT-MOD-13..16` (4 artiklar: Negativ imperativ, modalverb och modal skopus, modalitet utan modalverb, gränsfall och normförändring) — gör Modul MOD 100 % fullbordad (16 av 16 artiklar)!
-- **Valideringsresultat:** **0 fel, 0 varningar** (224 artiklar, 606 claims, 701 exempel, 434 övningar, 70 källor).
+  - **Modul SI (Klitikan si, diates och opersonliga konstruktioner):** 1 av 14 artiklar klar (`IT-SI-06` sedan tidigare pilot).
+- **Kommande etapp i Våg 3:**
+  - **Modul SI Del 1:** `IT-SI-01..05` (5 artiklar: Reflexivt si, reciprokt si, lexikalt pronominala verb, antikausativ/medelbetydelse, si impersonale).
+- **Valideringsresultat:** **0 fel, 0 varningar** (228 artiklar, 618 claims, 713 exempel, 442 övningar, 70 källor).
 
 ## 2. Status per artikelgrupp och fas
 
@@ -54,8 +55,9 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 36 klar (Modul MOD
 | **Våg 2: VAL (Valens och argumentstruktur)**| IT-VAL-01 t.o.m. IT-VAL-18 (**100 % KLAR**) | 18 | 18 | 18 | 18 | 18 |
 | **Våg 2: PRE (Prepositioner)** | IT-PRE-01 t.o.m. IT-PRE-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
 | **Våg 2: ADV (Adverb och adverbial)** | IT-ADV-01 t.o.m. IT-ADV-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 3: MOD (Modus & modalitet)** | IT-MOD-01 t.o.m. IT-MOD-12 (12 av 16) | 16 | 12 | 12 | 12 | 12 |
-| **Våg 3: Övriga moduler** | SI, INF, SYN, AGR, SUB, REL, HYP | 81 | 2 | 2 | 2 | 2 |
+| **Våg 3: MOD (Modus & modalitet)** | IT-MOD-01 t.o.m. IT-MOD-16 (**100 % KLAR**) | 16 | 16 | 16 | 16 | 16 |
+| **Våg 3: SI (Klitikan si & diates)** | IT-SI-01 t.o.m. IT-SI-14 (1 av 14) | 14 | 1 | 1 | 1 | 1 |
+| **Våg 3: Övriga moduler** | INF, SYN, AGR, SUB, REL, HYP | 67 | 1 | 1 | 1 | 1 |
 | **Våg 4 (Semantik, pragmatik & kontrast)**| SEM, DIS, WOR, VAR, SVE | 62 | 0 | 0 | 0 | 0 |
 | **Våg 5 (Diakroni & metakällor)** | HIS, REF | 20 | 0 | 0 | 0 | 0 |
-| **TOTALT** | 31 moduler | **396** | **224** | **224** | **224** | **224** |
+| **TOTALT** | 31 moduler | **396** | **228** | **228** | **228** | **228** |

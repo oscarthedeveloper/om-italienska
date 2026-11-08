@@ -737,6 +737,238 @@
       ],
       "solution": "Konsonantfördubbling uppstår och formerna smälter samman till 'dimmi'.",
       "explanation": "Enstaviga imperativer på vokal triggar konsonantfördubbling vid fusion med enklitiska pronomen."
+    },
+    {
+      "exerciseId": "IT-MOD-13-Q001",
+      "articleId": "IT-MOD-13",
+      "claimIds": [
+        "IT-MOD-13-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Hur bildas negativ imperativ för andra person singular (tu) av verbet 'parlare'?",
+      "options": [
+        {
+          "text": "Non parlare! (med non + infinitiv).",
+          "correct": true,
+          "feedback": "Korrekt! 2sg negativ imperativ bildas uteslutande med non + infinitivo presente."
+        },
+        {
+          "text": "Non parla! (med non + böjd imperativform).",
+          "correct": false,
+          "feedback": "Felaktigt, böjd imperativform kan inte negeras direkt i 2sg."
+        },
+        {
+          "text": "Non parli!.",
+          "correct": false,
+          "feedback": "Non parli är negativ imperativ för artigt tilltal (Lei)."
+        }
+      ],
+      "solution": "Non parlare! (med non + infinitiv).",
+      "explanation": "Italienskan använder infinitiv efter non för 2:a person singular: non parlare."
+    },
+    {
+      "exerciseId": "IT-MOD-13-Q002",
+      "articleId": "IT-MOD-13",
+      "claimIds": [
+        "IT-MOD-13-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilka två placeringar av det klitiska pronomenet är grammatiskt korrekta i meningen 'Gör det inte!' (tu)?",
+      "options": [
+        {
+          "text": "Både 'Non farlo!' (enklitisk) och 'Non lo fare!' (proklitisk).",
+          "correct": true,
+          "feedback": "Korrekt! Vid non + infinitiv tillåter italienskan full frihet mellan enklis och proklis."
+        },
+        {
+          "text": "Endast 'Non farlo!', den andra är agrammatisk.",
+          "correct": false,
+          "feedback": "Båda varianterna är fullt korrekta i standarditalienska."
+        },
+        {
+          "text": "Endast 'Lo non fare!'.",
+          "correct": false,
+          "feedback": "Pronomenet kan inte stå före negationsordet non."
+        }
+      ],
+      "solution": "Både 'Non farlo!' (enklitisk) och 'Non lo fare!' (proklitisk).",
+      "explanation": "Negativ imperativ för 'tu' medger valfri placering av klitika: non farlo eller non lo fare."
+    },
+    {
+      "exerciseId": "IT-MOD-14-Q001",
+      "articleId": "IT-MOD-14",
+      "claimIds": [
+        "IT-MOD-14-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilken typ av modalitet uttrycker verbet 'dovere' i meningen 'Marco deve essere in ufficio: la sua auto è parcheggiata fuori'?",
+      "options": [
+        {
+          "text": "Epistemisk modalitet (en stark logisk förmodan baserad på observationer).",
+          "correct": true,
+          "feedback": "Korrekt! Talaren sluter sig till sanningen utifrån bevis, det är inte en plikt."
+        },
+        {
+          "text": "Deontisk modalitet (en moralisk plikt eller befallning).",
+          "correct": false,
+          "feedback": "Det rör sannolikhetsbedömning, inte en regel eller plikt."
+        },
+        {
+          "text": "Dynamisk modalitet (en fysisk förmåga).",
+          "correct": false,
+          "feedback": "Dynamisk modalitet rör kapacitet/förmåga (som i potere/sapere)."
+        }
+      ],
+      "solution": "Epistemisk modalitet (en stark logisk förmodan baserad på observationer).",
+      "explanation": "Dovere uttrycker här epistemisk slutledning: 'han måste vara på kontoret'."
+    },
+    {
+      "exerciseId": "IT-MOD-14-Q002",
+      "articleId": "IT-MOD-14",
+      "claimIds": [
+        "IT-MOD-14-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad kallas fenomenet när ett klitiskt pronomen flyttas från en infinitiv upp framför ett överordnat modalverb (t.ex. 'lo voglio fare')?",
+      "options": [
+        {
+          "text": "Klitisk klättring (risalita del clitico).",
+          "correct": true,
+          "feedback": "Korrekt! Detta är det vedertagna syntaktiska begreppet för fenomenet."
+        },
+        {
+          "text": "Syntaktisk apokop.",
+          "correct": false,
+          "feedback": "Apokop är bortfall av slutvokal."
+        },
+        {
+          "text": "Tematisk geminering.",
+          "correct": false,
+          "feedback": "Geminering rör konsonantfördubbling."
+        }
+      ],
+      "solution": "Klitisk klättring (risalita del clitico).",
+      "explanation": "Risalita del clitico innebär att klitikan dras upp till det finita matrisverbet."
+    },
+    {
+      "exerciseId": "IT-MOD-15-Q001",
+      "articleId": "IT-MOD-15",
+      "claimIds": [
+        "IT-MOD-15-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad innebär 'futuro epistemico' i italienskan?",
+      "options": [
+        {
+          "text": "Att futurumtempuset används för att uttrycka en förmodan eller uppskattning om nutida förhållanden (t.ex. 'Saranno le cinque').",
+          "correct": true,
+          "feedback": "Korrekt! Futurum används modalt för att gissa om nuet: 'Klockan lär/torde vara fem'."
+        },
+        {
+          "text": "Att futurum används för att lova någonting med säkerhet.",
+          "correct": false,
+          "feedback": "Detta är futurumets vanliga temporala funktion."
+        },
+        {
+          "text": "Att futurum ersätter preteritum i historiska texter.",
+          "correct": false,
+          "feedback": "Detta kallas historiskt presens/futurum."
+        }
+      ],
+      "solution": "Att futurumtempuset används för att uttrycka en förmodan eller uppskattning om nutida förhållanden (t.ex. 'Saranno le cinque').",
+      "explanation": "Futuro epistemico är en ren modalanvändning av futurumformen rörande nutida tillstånd."
+    },
+    {
+      "exerciseId": "IT-MOD-15-Q002",
+      "articleId": "IT-MOD-15",
+      "claimIds": [
+        "IT-MOD-15-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Varför säger en kund i en butik 'Volevo un etto di prosciutto' i imperfetto istället för 'Voglio' i presens?",
+      "options": [
+        {
+          "text": "Det är ett artighetsimperfekt (imperfetto di cortesia) som dämpar begäran och gör den mer hövlig.",
+          "correct": true,
+          "feedback": "Korrekt! Imperfetto dämpar nutidens bryskhet i köp- och servicesituationer."
+        },
+        {
+          "text": "Därför att kunden ville ha skinka förut men har ångrat sig nu.",
+          "correct": false,
+          "feedback": "Nej, begäran gäller i allra högsta grad i nuet."
+        },
+        {
+          "text": "Därför att presensformen är grammatiskt förbjuden i butiker.",
+          "correct": false,
+          "feedback": "Presens är grammatiskt korrekt men upplevs ofta som för barskt."
+        }
+      ],
+      "solution": "Det är ett artighetsimperfekt (imperfetto di cortesia) som dämpar begäran och gör den mer hövlig.",
+      "explanation": "Imperfetto di cortesia är en väletablerad pragmatisk dämpningsstrategi."
+    },
+    {
+      "exerciseId": "IT-MOD-16-Q001",
+      "articleId": "IT-MOD-16",
+      "claimIds": [
+        "IT-MOD-16-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilken tendens beskriver sociolingvisten Gaetano Berruto rörande konjunktiven i modern italiensk 'neostandard'?",
+      "options": [
+        {
+          "text": "Indikativ vinner mark efter kognitiva åsiktsverb i informellt tal, medan congiuntivo bibehålls strikt i vårdad skrift och efter vilje-/affektverb.",
+          "correct": true,
+          "feedback": "Korrekt! Berruto visar att konjunktivens tillbakagång är registerbunden och främst rör kognitiva verb."
+        },
+        {
+          "text": "Congiuntivo har totalt upphört att existera i hela det italienska språket.",
+          "correct": false,
+          "feedback": "Fullständigt felaktigt; congiuntivo är högst levande och obligatorisk i standarden."
+        },
+        {
+          "text": "Accademia della Crusca har förbjudit all användning av congiuntivo.",
+          "correct": false,
+          "feedback": "Tvärtom försvarar Crusca konjunktivens norm i vårdad italienska."
+        }
+      ],
+      "solution": "Indikativ vinner mark efter kognitiva åsiktsverb i informellt tal, medan congiuntivo bibehålls strikt i vårdad skrift och efter vilje-/affektverb.",
+      "explanation": "Normförändringen rör framför allt informellt talspråk vid kognitiva matrisverb."
+    },
+    {
+      "exerciseId": "IT-MOD-16-Q002",
+      "articleId": "IT-MOD-16",
+      "claimIds": [
+        "IT-MOD-16-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Hur realiseras ofta kontrafaktiska villkorssatser i informellt talspråk istället för standardens congiuntivo trapassato + condizionale passato?",
+      "options": [
+        {
+          "text": "Med dubbel indikativ imperfetto (t.ex. 'Se me lo dicevi, ci pensavo io').",
+          "correct": true,
+          "feedback": "Korrekt! Den så kallade 'imperfetto ipotetico' är mycket frekvent i vardagligt tal."
+        },
+        {
+          "text": "Med dubbel condizionale passato.",
+          "correct": false,
+          "feedback": "Condizionale efter se är kraftigt stigmatiserat som språkfel."
+        },
+        {
+          "text": "Med futurum anteriore i båda leden.",
+          "correct": false,
+          "feedback": "Futurum anteriore kan inte användas i hypotetiska perioder."
+        }
+      ],
+      "solution": "Med dubbel indikativ imperfetto (t.ex. 'Se me lo dicevi, ci pensavo io').",
+      "explanation": "Dubbel imperfetto är den typiska talspråkliga ersättaren i hypotetiska konstruktioner."
     }
   ]
 }

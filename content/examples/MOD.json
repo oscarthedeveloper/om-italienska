@@ -397,6 +397,102 @@
       "swedish": "Säg mig genast hela sanningen och låt mig se de konfidentiella dokumenten!",
       "context": "Enstavig apokoperad imperativ (di' + mi = dimmi, fa' + mi = fammi) med syntaktisk geminering.",
       "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-MOD-13-EX001",
+      "articleId": "IT-MOD-13",
+      "italian": "Non avere paura del futuro e affronta ogni difficoltà con coraggio!",
+      "swedish": "Var inte rädd för framtiden och möt varje svårighet med mod!",
+      "context": "Negativ imperativ för 2:a person singular (tu) bildas med non + infinitivo (non avere).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-13-EX002",
+      "articleId": "IT-MOD-13",
+      "italian": "Non vi preoccupate per noi: stiamo benissimo e vi chiameremo domani sera.",
+      "swedish": "Oroa er inte för oss: vi mår alldeles utmärkt och ringer er imorgon kväll.",
+      "context": "Negativ imperativ för 2:a person plural (voi) med non + imperativform (non vi preoccupate).",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997"
+    },
+    {
+      "exampleId": "IT-MOD-13-EX003",
+      "articleId": "IT-MOD-13",
+      "italian": "È un segreto prezioso: non lo dire a nessuno oppure non dirlo a nessuno!",
+      "swedish": "Det är en dyrbar hemlighet: säg det inte till någon / säg inte det till någon!",
+      "context": "Dubbel klitisk placering (non lo dire vs. non dirlo) i negativ imperativ för tu.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-MOD-14-EX001",
+      "articleId": "IT-MOD-14",
+      "italian": "Marco deve essere già arrivato a casa, viste le luci accese nel suo salotto.",
+      "swedish": "Marco måste redan ha kommit hem, med tanke på de tända lamporna i hans vardagsrum.",
+      "context": "Epistemisk modalitet med dovere (logisk slutsats baserad på bevis).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-MOD-14-EX002",
+      "articleId": "IT-MOD-14",
+      "italian": "In questo locale pubblico è severamente vietato fumare: non puoi accendere la sigaretta.",
+      "swedish": "I denna offentliga lokal är det strängt förbjudet att röka: du får inte tända cigaretten.",
+      "context": "Deontiskt förbud med negationen framför potere (non puoi).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-14-EX003",
+      "articleId": "IT-MOD-14",
+      "italian": "Ho dovuto chiamarlo subito per avvertirlo oppure L'ho dovuto chiamare subito.",
+      "swedish": "Jag var tvungen att ringa honom genast för att varna honom.",
+      "context": "Klitisk klättring (risalita del clitico) vid sammansatta tempus med modalverb.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-MOD-15-EX001",
+      "articleId": "IT-MOD-15",
+      "italian": "Chi bussa alla porta a quest'ora della notte? — Sarà il vicino di casa.",
+      "swedish": "Vem knackar på dörren vid den här tiden på natten? — Det lär vara grannen.",
+      "context": "Futuro epistemico som uttrycker förmodan/gissning om nutida tillstånd.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-15-EX002",
+      "articleId": "IT-MOD-15",
+      "italian": "Buongiorno, signora, volevo sapere se avevate ancora quei biglietti per il concerto.",
+      "swedish": "God dag, frun, jag ville/skulle vilja veta om ni fortfarande hade de där konsertbiljetterna.",
+      "context": "Imperfetto di cortesia som artighetsdämpare istället för presens.",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997"
+    },
+    {
+      "exampleId": "IT-MOD-15-EX003",
+      "articleId": "IT-MOD-15",
+      "italian": "È molto probabile che l'aereo atterri con qualche minuto di ritardo sulla pista.",
+      "swedish": "Det är mycket troligt att planet landar med några minuters försening på banan.",
+      "context": "Modalitet uttryckt genom opersonligt adjektivkonstruktion (è probabile che).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-MOD-16-EX001",
+      "articleId": "IT-MOD-16",
+      "italian": "Credo che lui abbia ragione nella discussione di oggi.",
+      "swedish": "Jag tror att han har rätt i dagens diskussion.",
+      "context": "Skriftnormens congiuntivo (abbia) efter åsiktsverbet credere.",
+      "sourceId": "SRC-BERRUTO-1987"
+    },
+    {
+      "exampleId": "IT-MOD-16-EX002",
+      "articleId": "IT-MOD-16",
+      "italian": "Se me lo dicevi prima, ci pensavo io a risolvere la faccenda.",
+      "swedish": "Om du hade sagt det till mig tidigare, hade jag tagit hand om att lösa saken.",
+      "context": "Talspråklig neostandard med dubbel imperfetto i kontrafaktisk villkorssats.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-16-EX003",
+      "articleId": "IT-MOD-16",
+      "italian": "Benché sia molto tardi, preferisco continuare il lavoro per finirlo.",
+      "swedish": "Även om det är mycket sent föredrar jag att fortsätta arbetet för att avsluta det.",
+      "context": "Koncessiv bisats med benché: konjunktiven bibehålls strikt över alla register.",
+      "sourceId": "SRC-GGIC"
     }
   ]
 }

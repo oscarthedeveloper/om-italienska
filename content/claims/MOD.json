@@ -428,6 +428,114 @@
       "sourceId": "SRC-SALVI-VANELLI-2004",
       "chapterOrSection": "Cap. 4, s. 149–156",
       "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-13-C001",
+      "articleId": "IT-MOD-13",
+      "moduleId": "MOD",
+      "statement": "Negativ imperativ i 2:a person singular (tu) bildas med den unika infinitivkonstruktionen non + infinitivo presente (non parlare!, non correre!, non aprire!), till skillnad från positiv imperativ som har böjd form.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §61–65",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-13-C002",
+      "articleId": "IT-MOD-13",
+      "moduleId": "MOD",
+      "statement": "För övriga personer bildas negativ imperativ reguljärt genom att placera negationpartikeln non framför motsvarande positiva form: för 2pl non + imperativo (non parlate!), för artigt Lei/Loro non + congiuntivo presente (non parli!, non parlino!), för 1pl non + congiuntivo (non parliamo!).",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997",
+      "chapterOrSection": "Cap. 6, s. 308–312",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-13-C003",
+      "articleId": "IT-MOD-13",
+      "moduleId": "MOD",
+      "statement": "Vid negativ imperativ i 2:a person singular tillåter italienskan två alternativa placeringar för klitiska pronomen: enklitisk placering fäst vid infinitiven (non farlo!) eller proklitisk placering mellan non och infinitiven (non lo fare!).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4, s. 157–162",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-14-C001",
+      "articleId": "IT-MOD-14",
+      "moduleId": "MOD",
+      "statement": "De fyra italienska modalverben (verbi servili: dovere, potere, volere, sapere) uppvisar polysemi mellan deontisk modalitet (plikt, tillåtelse, förbud), epistemisk modalitet (sannolikhetsbedömning) och dynamisk modalitet (förmåga, benägenhet).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. XI, s. 680–695",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-14-C002",
+      "articleId": "IT-MOD-14",
+      "moduleId": "MOD",
+      "statement": "Modal skopus och interaktion med negation ger upphov till distinkta semantiska tolkningar: negation över modalitet (non dovere = saknad av nödvändighet, men non potere = förbud) skiljer sig från modalitet över negation (dovere non fare = plikt att avstå).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4, s. 163–170",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-14-C003",
+      "articleId": "IT-MOD-14",
+      "moduleId": "MOD",
+      "statement": "Modalverb medger valfri klitisk klättring (clitic climbing / risalita del clitico), vilket innebär att klitiska pronomen antingen fästs vid infinitiven eller dras upp framför det finita modalverbet (lo devo fare vs. devo farlo), med motsvarande påverkan på hjälpverbsvalet i sammansatta tempus.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §66–72",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-15-C001",
+      "articleId": "IT-MOD-15",
+      "moduleId": "MOD",
+      "statement": "Epistemiskt futurum (futuro epistemico) uttrycker talarens förmodan, gissning eller uppskattning i nutid utan modalverb (Saranno le tre; Avrà quarant'anni).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §73–78",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-15-C002",
+      "articleId": "IT-MOD-15",
+      "moduleId": "MOD",
+      "statement": "Det dämpande imperfektet (imperfetto di cortesia / attenuativo) ersätter presens för att göra en begäran artig och icke-påträngande (Volevo un chilo di pane; Venivo per chiederti un favore), och barnens låtsasimperfekt (imperfetto ludico) etablerar hypotetiska fiktionsvärldar.",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997",
+      "chapterOrSection": "Cap. 6, s. 313–318",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-15-C003",
+      "articleId": "IT-MOD-15",
+      "moduleId": "MOD",
+      "statement": "Modalitet realiseras i stor utsträckning genom lexikala och diskursiva resurser: satsadverbial (forse, probabilmente, sicuramente, mica), modala adjektiv (possibile, probabile, certo) och intonationskurvor.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4, s. 171–178",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-16-C001",
+      "articleId": "IT-MOD-16",
+      "moduleId": "MOD",
+      "statement": "I modern informell italienska (italiano neostandard) är congiuntivo utsatt för konkurrens från indikativ i komplementsatser efter kognitiva verb (credo che viene / credo che venga), medan konjunktiven förblir strikt obligatorisk i skriftspråk, formellt register och efter vilje- och affektverb.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapterOrSection": "Cap. 3 'Tratti dell'italiano neo-standard', s. 65–78",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-16-C002",
+      "articleId": "IT-MOD-16",
+      "moduleId": "MOD",
+      "statement": "I hypotetiska villkorssatser av typ III ersätter talspråket ofta den klassiska kombinationen congiuntivo trapassato + condizionale passato med dubbel indikativ imperfetto (Se venivi prima, vedevi il film istället för Se fossi venuto, avresti visto).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XIV, §85–92",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-16-C003",
+      "articleId": "IT-MOD-16",
+      "moduleId": "MOD",
+      "statement": "Regional variation påverkar konjunktivens vitalitet: syditalienska varieteter uppvisar större motståndskraft för congiuntivo (och ibland congiuntivo i båda leden i villkorssatser), medan norditalienskt vardagsspråk driver förenklingen mot indikativ.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. XII, s. 813–822",
+      "verificationStatus": "verified"
     }
   ]
 }
