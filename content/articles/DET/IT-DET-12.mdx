@@ -1,0 +1,190 @@
+---
+id: "IT-DET-12"
+title: "Kvantifikatorernas syntax, ordningsföljd och skopus"
+slug: "kvantifikatorernas-syntax-ordningsfold-och-skopus"
+module: "DET"
+wave: 2
+prerequisites: ["IT-ART-01", "IT-DET-01", "IT-DET-04", "IT-DET-06", "IT-DET-09"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-DET-12-C001", "IT-DET-12-C002", "IT-DET-12-C003"]
+sources: ["SRC-SERIANNI-1989", "SRC-SALVI-VANELLI-2004", "SRC-MAIDEN-2007", "SRC-TRECCANI-QUANTIFICATORI"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-08"
+---
+
+# Kvantifikatorernas syntax, ordningsföljd och skopus (La sintassi dei determinanti e la portata logica)
+
+## 1. Situation: Hur staplas determinativ i den italienska nominalfrasen?
+
+När en talare vill förmedla flera bestämningar samtidigt – till exempel helhet, ägande, antal och urval ("alla mina tre vänner", "dessa mina gamla böcker", "de många svårigheterna") – måste orden ordnas i en strikt och hierarkisk sekvens.
+
+I italienskan kan man inte stapla bestämningar godtyckligt. Nominalfrasen (*sintagma nominale*) har en sofistikerad arkitektur:
+- Varför kan man säga **tutti i miei amici** men inte \**i tutti miei amici*?
+- Vad händer när ett possessiv kombineras med ett demonstrativ (*questo mio libro*) eller en obestämd artikel (*un mio collega*)?
+- Vad händer med det logiska **skopuset** (räckvidden) när en universell kvantifikator kombineras med en negationspartikel, som i *Tutti i medici non sono d'accordo*?
+
+I denna avslutande artikel för modulen DET sammanfogas hela systemet av artiklar, possessiver, demonstrativer och kvantifikatorer till en enhetlig syntaktisk modell.
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel:**  
+> 1. **Den treledade determinatorhierarkin:**  
+>    Italienska nominalfrasen rymmer tre distinkta strukturella positioner före substantivet:  
+>    - **Position 1: Pre-determinativ:** Universella helhetskvantifikatorer (*tutti*, *entrambi*, *ambedue*). Står alltid först och föregår artikeln: *tutti i...*  
+>    - **Position 2: Central determinativ:** Bestämd artikel (*il, la*), obestämd artikel (*un, una*), eller demonstrativ (*questo, quello*). Dessa är ömsesidigt uteslutande (man kan inte ha både artikel och demonstrativ bredvid varandra).  
+>    - **Position 3: Post-determinativ:** Possessiver (*mio, tuo*), kardinaltal (*due, tre*), alteritetsord (*altro*), och skalära kvantifikatorer (*molti, pochi* efter artikel: *i molti libri*).  
+> 2. **Den kanoniska linjära ordningsföljden:**  
+>    $$\text{Pre-det} \longrightarrow \text{Central Det} \longrightarrow \text{Possessiv} \longrightarrow \text{Räkneord} \longrightarrow \text{Kvantor/Altro} \longrightarrow \text{Adjektiv} \longrightarrow \text{Substantiv}$$  
+>    *Exempel:* **Tutti** (pre) **i** (central) **miei** (poss) **tre** (kardinal) **cari** (adj) **amici** (subst).  
+> 3. **Post-determinerande possessiv:**  
+>    När den centrala positionen fylls av en obestämd artikel (*un*) eller ett demonstrativ (*questo*), placeras possessivet omedelbart efter:  
+>    *un mio amico* (en av mina vänner – partitiv nyans), *questo mio studio* (detta mitt arbete).  
+> 4. **Logiskt skopus och negation:**  
+>    Placeringen av kvantifikatorn i relation till satsnegationen *non* avgör om negationen har **brett skopus** (partiell negation: "inte alla") eller **snävt skopus** (total negation: "ingen").
+
+---
+
+## 3. Analyserat grundexempel och strukturell analys
+
+Studera följande kompletta nominalfras som aktiverar samtliga syntaktiska positioner:
+
+```text
+Tutti  i  miei  molti  amici  hanno festeggiato  questo  mio  successo.
+[Pre] [C] [Poss] [Post] [N]    [Verb]            [C(dem)] [Poss] [N]
+(Alla mina många vänner firade denna min framgång.)
+```
+
+### Syntaktisk trädanalys
+1. **Nominalfras 1 (Subjekt):**  
+   - **Pre-determinativ:** *Tutti* (omfattar hela mängden).  
+   - **Central determinativ:** *i* (bestämd artikel maskulin pluralis).  
+   - **Possessiv:** *miei* (första person singularis ägare, kongruent i mask. plur.).  
+   - **Post-determinativ kvantor:** *molti* (anger stor mängd).  
+   - **Huvudord:** *amici* (substantiv).  
+   Skulle man kasta om orden, till exempel \**I tutti molti miei amici*, kollapsar strukturen fullständigt.
+2. **Nominalfras 2 (Objekt):**  
+   - **Central determinativ:** *questo* (demonstrativ pekar ut entiteten; ersätter artikeln).  
+   - **Post-determinerande possessiv:** *mio* (anger relation till talaren).  
+   - **Huvudord:** *successo* (substantiv).
+
+---
+
+## 4. Den kompletta positionstabellen i italienska nominalfrasen
+
+Följande tabell visar den exakta linjära strukturen för element som kan modifiera ett substantiv från vänster:
+
+| Zon | Kategori | Exempel på element | Rätt konstruktion | Felaktig sekvens |
+| :--- | :--- | :--- | :--- | :--- |
+| **Zon 1** | **Pre-determinativ** | *tutti, entrambe, ambedue* | **tutti i libri** | *\*i tutti libri* |
+| **Zon 2** | **Central determinativ** | Artiklarna (*il, lo, la, un*); Demonstrativ (*questo, quello*) | **i libri, questi libri** | *\*i questi libri* |
+| **Zon 3** | **Possessiv** | *mio, tuo, suo, nostro, vostro, loro* | **i miei libri** | *\*miei i libri* |
+| **Zon 4** | **Kardinaltal / Räkneord** | *due, tre, cento* | **i miei tre libri** | *\*tre i miei libri* |
+| **Zon 5** | **Post-determinerande kvantor / Altro** | *molti, pochi, altri* | **i miei altri due libri** | *\*altri i miei libri* |
+| **Zon 6** | **Deskriptivt adjektiv** | *nuovo, bello, grande* | **i miei nuovi libri** | — |
+| **Zon 7** | **Huvudsubstantiv** | *libri, amici, progetti* | — | — |
+
+---
+
+## 5. Post-determinerande possessiv och partitivitet
+
+När ett possessiv kombineras med en **obestämd artikel** uppstår en viktig semantisk skillnad gentemot konstruktionen med bestämd artikel:
+
+```text
+1. il mio amico      (Min vän - specifik och unik referens)
+2. un mio amico      (En vän till mig / en av mina vänner - partitivt urval)
+3. due miei amici    (Två av mina vänner)
+4. questo mio amico  (Denne min vän - deiktisk närhet och affektiv ton)
+```
+
+I svenskan och engelskan kan man inte sätta obestämd artikel och possessiv bredvid varandra (\**en min vän* / \**a my friend*); man måste använda omskrivningar som "en vän till mig" (*a friend of mine*). På italienska är konstruktionen **un mio amico** helt naturlig, direkt och högfrekvent.
+
+---
+
+## 6. Logiskt skopus och negation (Ambivalens och entydighet)
+
+När en sats innehåller både en universell kvantifikator (*tutti*) och en negation (*non*) uppstår frågor om **skopus** – vilket ord har överordnad räckvidd?
+
+### A. Preverbal universell kvantifikator: Tvetydighet i talspråk
+Studera meningen:
+- *Tutti i deputati non hanno votato la legge.*
+
+Denna sats kan tolkas på två sätt i talat språk:
+1. **Negationen har skopus över kvantifikatorn ($\neg \forall$):**  
+   "Inte alla ledamöter röstade för lagen" (några röstade emot eller lade ner sina röster).
+2. **Kvantifikatorn har skopus över negationen ($\forall \neg$):**  
+   "Samtliga ledamöter underlät att rösta för lagen" (ingen röstade för).
+
+### B. Syntaktisk entydighet i standardprosa
+För att undvika missförstånd i skriven italienska rekommenderar grammatiker att man placerar negationen före kvantifikatorn för partiell negation, eller använder *nessuno* för total negation:
+- **Partiell negation ("inte alla"):**  
+  *Non tutti i deputati hanno votato la legge.* (Helt entydigt: $\neg \forall$).
+- **Total negation ("ingen"):**  
+  *Nessun deputato ha votato la legge.* (Helt entydigt: $\forall \neg$).
+
+---
+
+## 7. Övningar med didaktisk återkoppling
+
+### Övning 1: Sekvensordning för determinativ
+`IT-DET-12-Q001`  
+Vilken ordföljd är grammatiskt korrekt för att uttrycka "alla mina tre vänner"?
+- A) **tutti i miei tre amici** *(Korrekt)*
+- B) i tutti miei tre amici
+- C) miei tutti tre i amici
+- D) tre i miei tutti amici
+
+*Förklaring:* Den strikta sekvensen i italienskan är pre-determinativ (*tutti*) $\rightarrow$ central determinativ artikel (*i*) $\rightarrow$ possessiv (*miei*) $\rightarrow$ kardinaltal (*tre*) $\rightarrow$ substantiv (*amici*).
+
+### Övning 2: Konstruktionen un mio amico
+`IT-DET-12-Q002`  
+Vad innebär konstruktionen *questo mio libro* syntaktiskt jämfört med *il mio libro*?
+- A) **Possessivet flyttas till post-determinerande ställning och demonstrativet questo ersätter den bestämda artikeln**. *(Korrekt)*
+- B) Det är en felaktig konstruktion; man måste säga *questo il mio libro*.
+- C) Possessivet blir ett självständigt pronomen.
+- D) Ingenting förändras syntaktiskt.
+
+*Förklaring:* Demonstrativet *questo* fyller den centrala determinatorplatsen, vilket gör den bestämda artikeln överflödig. Possessivet behålls omedelbart efter demonstrativet i post-determinerande position (*questo mio libro*).
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+För svensktalande är dessa strukturer ofta fascinerande men utmanande:
+
+1. **Översättning av "en av mina vänner":**  
+   På svenska säger vi "en av mina vänner" eller "en vän till mig". Många svenskar försöker översätta detta ordagrant till \**uno dei miei amici* (vilket är grammatiskt korrekt men onödigt tungt i många sammanhang). Den mest idiomatiska och eleganta formen är helt enkelt **un mio amico**.
+2. **Kollision mellan demonstrativ och artikel:**  
+   På svenska säger vi "den här min bok". På italienska får man aldrig sätta artikel tillsammans med *questo*: aldrig \**il questo mio libro*, utan strikt **questo mio libro**.
+3. **Pre-determinativens ställning:**  
+   *Tutti* måste alltid stå **före** artikeln: **tutti i giorni**, aldrig \**i tutti giorni*.
+
+---
+
+## 9. Kulturell och historisk kontext
+
+Den italienska nominalfrasens strikta hierarki analyserades i detalj under 1980- och 1990-talen av framstående italienska generativa lingvister som Guglielmo Cinque och Lorenzo Renzi (huvudredaktör för *Grande grammatica italiana di consultazione*).
+
+Deras forskning visade att italienskans ordningsföljd (*tutti i miei molti libri*) inte är en slumpmässig stilfråga, utan speglar universella kognitiva hierarkier i hur den mänskliga hjärnan bearbetar kvantitet, referens, relation och egenskap. Denna vetenskapliga precision gör modulen DET till ett av de vackraste exemplen på italiensk grammatisk symmetri.
+
+---
+
+## 10. Sammanfattning och källor
+
+### Sammanfattning
+- **Determinatorhierarkin:**  
+  1. *Pre-determinativ:* *tutti, entrambi* (före artikeln).  
+  2. *Central determinativ:* bestämd/obestämd artikel, demonstrativ (*questo, quello*).  
+  3. *Post-determinativ:* possessiver (*mio*), räkneord (*due*), *altro*, skalära kvantifikatorer (*molti*).
+- **Post-determinerande possessiv:** *un mio amico* (partitiv/icke-unik referens), *questo mio studio*.
+- **Skopus vid negation:** *Tutti non...* kan vara tvetydigt i tal; i skrift används **Non tutti...** för partiell negation och **Nessuno...** för total negation.
+
+### Källhänvisningar
+- **Serianni, Luca (1989):** *Grammatica italiana*, kapitel IV, §§ 135–137 och 186.
+- **Salvi, Giampaolo & Vanelli, Laura (2004):** *Nuova grammatica italiana*, kapitel 3.1, 3.2 och 3.5.6 (L'ordine dei determinanti e la portata logica).
+- **Maiden, Martin & Robustelli, Cecilia (2007):** *A Reference Grammar of Modern Italian*, kapitel 5.3 och 7.6.
+- **Treccani:** *Enciclopedia dell'Italiano*, uppslagsordet "Determinanti e ordine delle parole".

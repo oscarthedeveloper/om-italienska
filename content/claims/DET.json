@@ -666,6 +666,672 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-DET-07-C001",
+      "articleId": "IT-DET-07",
+      "statement": "Qualche är ett oböjligt indefinit determinativ som uteslutande konstrueras med ett räknebart substantiv i singularis, men med semantisk pluralbetydelse ('några / ett par'). Det tar aldrig artikel och kan inte användas som självständigt pronomen.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "indefinit kvantifiering"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.215",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.5",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-07-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-07-C002",
+      "articleId": "IT-DET-07",
+      "statement": "Alcuni/alcune böjs i maskulin och feminin pluralis (i singularis enbart i högtidligt pronominellt bruk som 'alcuno') och fungerar både som determinativ och som självständigt pronomen motsvarande 'några'.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "indefinit plural"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.216",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "7.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-07-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-07-C003",
+      "articleId": "IT-DET-07",
+      "statement": "Certo fungerar i pluralis (certi/certe) som indefinit determinativ med specifik eller nedsättande innebörd ('vissa'), och kan föregås av obestämd artikel i singularis (un certo Mario = en viss Mario).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "specifik indetermination"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.220",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-QUANTIFICATORI",
+          "locator": "indefiniti",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-07-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-08-C001",
+      "articleId": "IT-DET-08",
+      "statement": "Qualunque och qualsiasi är invariabla determinativ för fritt val ('vilken som helst') som föregår substantiv i singularis utan artikel, eller efterställs substantiv föregånget av obestämd artikel (un giorno qualsiasi = vilken dag som helst).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "fritt val determinativ"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.222",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.5.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-08-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-08-C002",
+      "articleId": "IT-DET-08",
+      "statement": "Chiunque är ett oböjligt självständigt pronomen som uteslutande syftar på personer ('vem som helst', 'var och en som') och som i relativiska och koncessiva bisatser kräver konjunktiv.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "självständigt fritt val-pronomen"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.223",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "7.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-08-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-08-C003",
+      "articleId": "IT-DET-08",
+      "statement": "När qualunque och qualsiasi inleder en medgivande bisats (koncessiv funktion) kräver de obligatoriskt konjunktiv i verbet (qualunque cosa accada = vad som än händer).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "koncessiv bisats"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.5.3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-QUANTIFICATORI",
+          "locator": "concessive",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-08-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-09-C001",
+      "articleId": "IT-DET-09",
+      "statement": "Gradkvantifikatorerna molto, poco, tanto, troppo och parecchio flekteras som klass 1-adjektiv (-o, -a, -i, -e) när de bestämmer ett substantiv eller fungerar som pronomen, men förblir invariabla på -o när de fungerar som adverb.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kvantor vs adverb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.210",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.5.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-09-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-09-C002",
+      "articleId": "IT-DET-09",
+      "statement": "Poco har oregelbunden pluralbildning med bibehållet velart ljud: maskulin plural pochi och feminin plural poche.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "velarplural"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.211",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "7.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-09-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-09-C003",
+      "articleId": "IT-DET-09",
+      "statement": "Konstruktionen 'un poco' / 'un po'' uttrycker moderat kvantitet ('lite / en aning') och genomgår reguljär trunkering till un po' med apostrof framför adjektiv och partitiv preposition.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "partitiv kvantitet"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.212",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-QUANTIFICATORI",
+          "locator": "poco",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-09-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-10-C001",
+      "articleId": "IT-DET-10",
+      "statement": "Nessuno fungerar som indefinit negativt determinativ och pronomen i singularis, och följer framför maskulina substantiv exakt den obestämda artikelns allomorfer (nessun, nessuno, nessuna, nessun').",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "negativ allomorfi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.225",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.5.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-10-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-10-C002",
+      "articleId": "IT-DET-10",
+      "statement": "Italienska tillämpar obligatorisk dubbel negation när det negativa elementet (nessuno, niente, nulla, mai) placeras efter verbet (non ho visto nessuno), medan negation med non faller bort om det negativa elementet står före verbet (nessuno ha parlato).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "negationspolaritet"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.50",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "15.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-10-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-10-C003",
+      "articleId": "IT-DET-10",
+      "statement": "Niente och nulla är invariabla neutrala negativa pronomen med betydelsen 'ingenting', som kan substantiveras med bestämd artikel ('il nulla') eller fungera som förstärkande adverb ('non è niente male').",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "neutrala negationspronomen"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.228",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-QUANTIFICATORI",
+          "locator": "negativi",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-10-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-11-C001",
+      "articleId": "IT-DET-11",
+      "statement": "Altro flekteras som klass 1-adjektiv (altro, altra, altri, altre) och uttrycker alteritet ('annan', 'ytterligare', 'förfluten'), och kan fritt kombineras med artiklar, demonstrativer och kvantifikatorer (un altro, quest'altro, molti altri).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "alteritet"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.218",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.5.5",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-11-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-11-C002",
+      "articleId": "IT-DET-11",
+      "statement": "Konstruktionen 'l'un l'altro' (med varianter l'una l'altra, gli uni gli altri) uttrycker reciprok handling ('varandra') och kombineras med prepositioner som placeras mellan de två leden (l'uno con l'altro, gli uni per gli altri).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reciprok konstruktion"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.219",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "7.5",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-11-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-11-C003",
+      "articleId": "IT-DET-11",
+      "statement": "Altro fungerar pronominellt som neutralt indefinitum med betydelsen 'något annat / mer' (vuole altro?), och ingår i idiomet 'tutt'altro' (långt därifrån / tvärtom).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "pronominell alteritet"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.5.5",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-QUANTIFICATORI",
+          "locator": "altro",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-11-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-12-C001",
+      "articleId": "IT-DET-12",
+      "statement": "Italienska nominalfrasen uppvisar en strikt hierarkisk determinatorordning bestående av tre positioner: pre-determinativ (tutti, entrambi), central determinativ (artikel, demonstrativ, possessiv) och post-determinativ (räkneord, altro, molti).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "determinatorhierarki"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.1-3.2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.135",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-12-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-12-C002",
+      "articleId": "IT-DET-12",
+      "statement": "Logiskt skopus och tolkning av kvantifierade nominalfraser påverkas direkt av ordföljd och negation: 'tutti i medici non sono d'accordo' kan betyda antingen partiell negation (inte alla håller med) eller total negation beroende på intonation och fokus.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "skopusinteraktion"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.5.6",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-QUANTIFICATORI",
+          "locator": "portata",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-12-C003",
+      "articleId": "IT-DET-12",
+      "statement": "Kombinationen av possessiv och obestämd artikel eller demonstrativ (un mio amico, questo mio libro) placerar possessivet i post-determinerande ställning och ger partitiv eller specifik tolkning.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "post-determinerande possessiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.186",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "5.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-12-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

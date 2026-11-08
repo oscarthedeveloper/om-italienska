@@ -343,6 +343,348 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "exampleId": "IT-DET-07-EX001",
+      "articleId": "IT-DET-07",
+      "claimIds": [
+        "IT-DET-07-C001"
+      ],
+      "italian": "Ho comprato qualche libro interessante da leggere durante il viaggio.",
+      "swedish": "Jag köpte några intressanta böcker att läsa under resan.",
+      "analysis": "qualche libro (singularis morfologiskt med plural innebörd, utan artikel).",
+      "context": "Indefinit kvantifiering med qualche.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-07-EX002",
+      "articleId": "IT-DET-07",
+      "claimIds": [
+        "IT-DET-07-C002"
+      ],
+      "italian": "Alcuni studenti hanno passato l'esame, mentre altri sono stati bocciati.",
+      "swedish": "Några studenter klarade tentan, medan andra blev underkända.",
+      "analysis": "Alcuni studenti (maskulin plural som determinativ); altri som självständigt pronomen.",
+      "context": "Indefinit plural med alcuni.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-07-EX003",
+      "articleId": "IT-DET-07",
+      "claimIds": [
+        "IT-DET-07-C003"
+      ],
+      "italian": "Non tollero certi comportamenti inaccettabili in un ambiente professionale.",
+      "swedish": "Jag tolererar inte vissa oacceptabla beteenden i en professionell miljö.",
+      "analysis": "certi comportamenti (maskulin plural av certo som uttrycker specifik/nedsättande indetermination).",
+      "context": "Determinativet certo i plural.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-QUANTIFICATORI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-08-EX001",
+      "articleId": "IT-DET-08",
+      "claimIds": [
+        "IT-DET-08-C001"
+      ],
+      "italian": "Puoi venire in qualsiasi momento, per me è un giorno qualsiasi.",
+      "swedish": "Du kan komma när som helst (i vilket ögonblick som helst), för mig är det vilken dag som helst.",
+      "analysis": "in qualsiasi momento (framförställt utan artikel); un giorno qualsiasi (efterställt med obestämd artikel).",
+      "context": "Fritt val med qualsiasi före och efter substantiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-08-EX002",
+      "articleId": "IT-DET-08",
+      "claimIds": [
+        "IT-DET-08-C002"
+      ],
+      "italian": "Chiunque voglia partecipare alla conferenza deve registrarsi online.",
+      "swedish": "Vem som helst som vill delta i konferensen måste registrera sig på nätet.",
+      "analysis": "Chiunque voglia (självständigt pronomen följt av konjunktiv presens voglia).",
+      "context": "Personpronomenet chiunque med konjunktiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-08-EX003",
+      "articleId": "IT-DET-08",
+      "claimIds": [
+        "IT-DET-08-C003"
+      ],
+      "italian": "Qualunque decisione tu prenda, noi ti sosterremo sempre.",
+      "swedish": "Vilket beslut du än fattar, kommer vi alltid att stödja dig.",
+      "analysis": "Qualunque decisione tu prenda (koncessiv bisats med obligatorisk konjunktiv prenda).",
+      "context": "Koncessiv bisats med qualunque.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-09-EX001",
+      "articleId": "IT-DET-09",
+      "claimIds": [
+        "IT-DET-09-C001"
+      ],
+      "italian": "Molti colleghi lavorano molto ma guadagnano poco.",
+      "swedish": "Många kollegor arbetar mycket men tjänar lite.",
+      "analysis": "Molti colleghi (flekterat determinativ mask. plur.); lavorano molto / poco (invariabla adverb på -o).",
+      "context": "Kontrast mellan flekterat determinativ och oböjligt adverb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-09-EX002",
+      "articleId": "IT-DET-09",
+      "claimIds": [
+        "IT-DET-09-C002"
+      ],
+      "italian": "Ci sono poche speranze e pochi minuti a disposizione per concludere l'accordo.",
+      "swedish": "Det finns få förhoppningar och få minuter till förfogande för att slutföra avtalet.",
+      "analysis": "poche speranze (fem. plur. med -che); pochi minuti (mask. plur. med -chi).",
+      "context": "Velarbevarande pluralformer av poco.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-09-EX003",
+      "articleId": "IT-DET-09",
+      "claimIds": [
+        "IT-DET-09-C003"
+      ],
+      "italian": "Vorrei un po' di pane e sono un po' stanco dopo il lungo viaggio.",
+      "swedish": "Jag skulle vilja ha lite bröd och jag är lite trött efter den långa resan.",
+      "analysis": "un po' di pane (kvantitativt partitivt); un po' stanco (gradadverb med apostrof).",
+      "context": "Trunkerad form un po' med apostrof.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-QUANTIFICATORI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-10-EX001",
+      "articleId": "IT-DET-10",
+      "claimIds": [
+        "IT-DET-10-C001"
+      ],
+      "italian": "Nessun dubbio è stato espresso e nessuno studente ha fatto domande.",
+      "swedish": "Inget tvivel uttrycktes och ingen student ställde frågor.",
+      "analysis": "Nessun dubbio (apokope som un framför konsonant); nessuno studente (fullform som uno framför s+konsonant).",
+      "context": "Allomorfi för nessun/nessuno analogt med obestämd artikel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-10-EX002",
+      "articleId": "IT-DET-10",
+      "claimIds": [
+        "IT-DET-10-C002"
+      ],
+      "italian": "Nessuno mi ha avvisato, quindi non ho detto niente a nessuno.",
+      "swedish": "Ingen varskodde mig, så jag sa ingenting till någon.",
+      "analysis": "Nessuno mi ha avvisato (före verbet: enkel negation utan non); non ho detto niente a nessuno (efter verbet: dubbel/trippel negation med non).",
+      "context": "Dubbel negation och negationspolaritet.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-10-EX003",
+      "articleId": "IT-DET-10",
+      "claimIds": [
+        "IT-DET-10-C003"
+      ],
+      "italian": "Dal nulla non nasce nulla, ma questo piatto non è niente male.",
+      "swedish": "Ur tomma intet föds ingenting, men den här rätten är inte alls dum.",
+      "analysis": "Dal nulla (substantiverat 'tomma intet'); non è niente male (niente som förstärkande adverb).",
+      "context": "Niente och nulla som pronomen, substantiv och adverb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-11-EX001",
+      "articleId": "IT-DET-11",
+      "claimIds": [
+        "IT-DET-11-C001"
+      ],
+      "italian": "L'altro giorno ho incontrato un altro collega con altri tre amici.",
+      "swedish": "Häromdagen träffade jag en annan kollega tillsammans med tre andra vänner.",
+      "analysis": "L'altro giorno (tidsmässig alteritet); un altro collega (ytterligare); altri tre amici (kombinerat med räkneord).",
+      "context": "Altro i olika kontexter och kombinationer.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-11-EX002",
+      "articleId": "IT-DET-11",
+      "claimIds": [
+        "IT-DET-11-C002"
+      ],
+      "italian": "I due pugili si guardavano l'un l'altro con profondo rispetto.",
+      "swedish": "De två boxarna tittade på varandra med djup respekt.",
+      "analysis": "l'un l'altro (reciprok konstruktion, maskulinum singularis samordnad).",
+      "context": "Reciprok konstruktion l'un l'altro.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-11-EX003",
+      "articleId": "IT-DET-11",
+      "claimIds": [
+        "IT-DET-11-C003"
+      ],
+      "italian": "Desidera altro signore? — No grazie, la situazione è tutt'altro che facile.",
+      "swedish": "Önskar Ni något mer, min herre? — Nej tack, situationen är långt ifrån (tvärtemot) lätt.",
+      "analysis": "Desidera altro (neutralt pronomen 'mer/annat'); tutt'altro che (idiomatiskt adverb 'långt ifrån').",
+      "context": "Pronominellt altro och idiomet tutt'altro.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-QUANTIFICATORI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-12-EX001",
+      "articleId": "IT-DET-12",
+      "claimIds": [
+        "IT-DET-12-C001"
+      ],
+      "italian": "Tutti i miei molti amici sono venuti alla festa di laurea.",
+      "swedish": "Alla mina många vänner kom till examensfesten.",
+      "analysis": "Tutti (pre-determinativ) + i (artikel) + miei (possessiv) + molti (post-determinativ) + amici (substantiv).",
+      "context": "Hierarkisk determinatorordning i nominalfrasen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-12-EX002",
+      "articleId": "IT-DET-12",
+      "claimIds": [
+        "IT-DET-12-C002"
+      ],
+      "italian": "Tutti i deputati non hanno votato la legge di bilancio.",
+      "swedish": "Alla ledamöter röstade inte för budgetlagen (tvetydigt mellan inte alla och ingen).",
+      "analysis": "Skopusinteraktion mellan kvantifikatorn tutti och negationspartikeln non.",
+      "context": "Logiskt skopus och negation.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-12-EX003",
+      "articleId": "IT-DET-12",
+      "claimIds": [
+        "IT-DET-12-C003"
+      ],
+      "italian": "Questo mio vecchio progetto ha finalmente trovato un finanziatore.",
+      "swedish": "Detta mitt gamla projekt fann slutligen en finansiär.",
+      "analysis": "Questo (demonstrativ) + mio (post-determinerande possessiv) + vecchio (adjektiv) + progetto (huvudord).",
+      "context": "Post-determinerande possessiv efter demonstrativ.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

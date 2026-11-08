@@ -348,6 +348,414 @@
       ],
       "solution": "Nej, 'ogni' styr strikt singularis och saknar helt pluralformer (ogni studente).",
       "explanation": "Kvantifikatorn ogni är strikt singular och invariabel och kan aldrig stå med plurala substantiv eller med artikel."
+    },
+    {
+      "exerciseId": "IT-DET-07-Q001",
+      "articleId": "IT-DET-07",
+      "claimIds": [
+        "IT-DET-07-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera den korrekta användningen av qualche.",
+      "prompt": "Vilken fras är grammatiskt korrekt för att uttrycka 'några dagar' med determinativet qualche?",
+      "options": [
+        {
+          "text": "qualche giorno",
+          "correct": true,
+          "feedback": "Korrekt! Qualche konstrueras obligatoriskt med substantiv i singularis, trots dess plurala betydelse."
+        },
+        {
+          "text": "qualche giorni",
+          "correct": false,
+          "feedback": "Fel. Qualche kan aldrig stå med substantiv i plural."
+        },
+        {
+          "text": "i qualche giorni",
+          "correct": false,
+          "feedback": "Fel. Qualche tar aldrig artikel och kombineras inte med plural."
+        },
+        {
+          "text": "qualchi giorni",
+          "correct": false,
+          "feedback": "Fel. Ordet qualchi existerar inte på modern italienska."
+        }
+      ],
+      "solution": "qualche giorno",
+      "explanation": "Determinativet qualche är invariabelt och kräver strikt ett substantiv i singularis (qualche giorno, qualche volta)."
+    },
+    {
+      "exerciseId": "IT-DET-07-Q002",
+      "articleId": "IT-DET-07",
+      "claimIds": [
+        "IT-DET-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt böjning av alcuni.",
+      "prompt": "Vilket alternativ ska sättas in i: 'Abbiamo visitato ... città stupende'?",
+      "options": [
+        {
+          "text": "alcune",
+          "correct": true,
+          "feedback": "Korrekt! Città är här feminint pluralis, vilket kräver den feminina pluralformen alcune."
+        },
+        {
+          "text": "alcuni",
+          "correct": false,
+          "feedback": "Fel. Alcuni är maskulin pluralis, men città är femininum här."
+        },
+        {
+          "text": "qualche",
+          "correct": false,
+          "feedback": "Fel. Qualche kunde ha använts i singularis (qualche città), men frågan gäller böjningen av alcuni."
+        },
+        {
+          "text": "alcun",
+          "correct": false,
+          "feedback": "Fel. Alcun är singularis maskulinum."
+        }
+      ],
+      "solution": "alcune",
+      "explanation": "Alcuni böjs regelbundet i pluralis som maskulint alcuni och feminint alcune (alcune città stupende)."
+    },
+    {
+      "exerciseId": "IT-DET-08-Q001",
+      "articleId": "IT-DET-08",
+      "claimIds": [
+        "IT-DET-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm placering och artikel vid qualsiasi.",
+      "prompt": "Vilken konstruktion motsvarar 'vilken bok som helst' med efterställt qualsiasi?",
+      "options": [
+        {
+          "text": "un libro qualsiasi",
+          "correct": true,
+          "feedback": "Korrekt! När qualsiasi efterställs krävs en föregående obestämd artikel."
+        },
+        {
+          "text": "il libro qualsiasi",
+          "correct": false,
+          "feedback": "Fel. Bestämd artikel används inte i denna fritt-val-konstruktion."
+        },
+        {
+          "text": "libro qualsiasi",
+          "correct": false,
+          "feedback": "Fel. Nollartikel är felaktigt här; det krävs un libro qualsiasi."
+        },
+        {
+          "text": "qualsiasi un libro",
+          "correct": false,
+          "feedback": "Fel. Qualsiasi och artikeln un kan inte staplas i den ordningen."
+        }
+      ],
+      "solution": "un libro qualsiasi",
+      "explanation": "När qualsiasi placeras efter substantivet konstrueras det med obestämd artikel: un libro qualsiasi / una persona qualsiasi."
+    },
+    {
+      "exerciseId": "IT-DET-08-Q002",
+      "articleId": "IT-DET-08",
+      "claimIds": [
+        "IT-DET-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt verbmodus efter chiunque.",
+      "prompt": "Vilken verbform är korrekt i meningen: 'Chiunque ... la risposta, alzi la mano'?",
+      "options": [
+        {
+          "text": "sappia (konjunktiv)",
+          "correct": true,
+          "feedback": "Korrekt! Chiunque kräver konjunktiv (sappia) i relativa/hypotetiska satser."
+        },
+        {
+          "text": "sa (indikativ)",
+          "correct": false,
+          "feedback": "Fel. Indikativ är stilistiskt icke-standard efter chiunque i sådana satser."
+        },
+        {
+          "text": "sapesse (konjunktiv imperfekt)",
+          "correct": false,
+          "feedback": "Fel. Huvudsatsen har presens imperativ (alzi), så konjunktiv presens (sappia) krävs."
+        },
+        {
+          "text": "sapere (infinitiv)",
+          "correct": false,
+          "feedback": "Fel. Infinitiv passar inte i denna finita bisats."
+        }
+      ],
+      "solution": "sappia (konjunktiv)",
+      "explanation": "Det självständiga indefinitpronomenet chiunque styr obligatoriskt konjunktiv i bisatsen: Chiunque sappia..."
+    },
+    {
+      "exerciseId": "IT-DET-09-Q001",
+      "articleId": "IT-DET-09",
+      "claimIds": [
+        "IT-DET-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan determinativ och adverb.",
+      "prompt": "I meningen 'Queste ragazze leggono molto', varför böjs inte molto till molte?",
+      "options": [
+        {
+          "text": "Eftersom molto här fungerar som ett adverb som modifierar verbet leggono, och adverb är invariabla.",
+          "correct": true,
+          "feedback": "Korrekt! Som adverb modifierar molto ett verb eller adjektiv och slutar alltid på -o."
+        },
+        {
+          "text": "Eftersom molto bara kan böjas i maskulinum.",
+          "correct": false,
+          "feedback": "Fel. Som determinativ flekteras det i alla fyra former (molta, molte etc.)."
+        },
+        {
+          "text": "Det är ett grammatiskt fel av talaren; det borde heta molte.",
+          "correct": false,
+          "feedback": "Fel. Formen molto är helt korrekt."
+        },
+        {
+          "text": "Eftersom ragazze är ett oregelbundet ord.",
+          "correct": false,
+          "feedback": "Fel. Ragazze är helt regelbundet feminint pluralis."
+        }
+      ],
+      "solution": "Eftersom molto här fungerar som ett adverb som modifierar verbet leggono, och adverb är invariabla.",
+      "explanation": "När molto bestämmer ett verb (leggono molto) fungerar det som ett satsadverb och är strikt oböjligt."
+    },
+    {
+      "exerciseId": "IT-DET-09-Q002",
+      "articleId": "IT-DET-09",
+      "claimIds": [
+        "IT-DET-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Ange pluralformen av poco.",
+      "prompt": "Hur stavas maskulin respektive feminin plural av poco?",
+      "options": [
+        {
+          "text": "pochi (maskulin) och poche (feminin)",
+          "correct": true,
+          "feedback": "Korrekt! Båda formerna bevarar det velara k-ljudet genom inskott av h (-chi, -che)."
+        },
+        {
+          "text": "poci och poce",
+          "correct": false,
+          "feedback": "Fel. Detta skulle uttalas med tje-ljud och existerar inte."
+        },
+        {
+          "text": "pochi och poca",
+          "correct": false,
+          "feedback": "Fel. Poca är feminin singularis, inte pluralis."
+        },
+        {
+          "text": "poche och pochi (omvänt genus)",
+          "correct": false,
+          "feedback": "Fel. Pochi är maskulint och poche feminint."
+        }
+      ],
+      "solution": "pochi (maskulin) och poche (feminin)",
+      "explanation": "Poco bevarar sitt velara ljud /k/ i båda pluralformerna via bokstaven h: pochi och poche."
+    },
+    {
+      "exerciseId": "IT-DET-10-Q001",
+      "articleId": "IT-DET-10",
+      "claimIds": [
+        "IT-DET-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt form av nessun/nessuno.",
+      "prompt": "Vilken form av determinativet ska väljas före substantivet sbaglio: '... sbaglio è ammesso'?",
+      "options": [
+        {
+          "text": "Nessuno",
+          "correct": true,
+          "feedback": "Korrekt! Sbaglio börjar på s+konsonant (s impura /sb/), vilket kräver fullformen nessuno (analogt med uno sbaglio)."
+        },
+        {
+          "text": "Nessun",
+          "correct": false,
+          "feedback": "Fel. Nessun används framför enkla konsonanter och vokaler, inte framför s+konsonant."
+        },
+        {
+          "text": "Nessun'",
+          "correct": false,
+          "feedback": "Fel. Apostroferad form används bara i femininum framför vokal."
+        },
+        {
+          "text": "Niente",
+          "correct": false,
+          "feedback": "Fel. Niente är ett pronomen och kan inte fungera som determinativ till sbaglio."
+        }
+      ],
+      "solution": "Nessuno",
+      "explanation": "Nessuno följer den obestämda artikelns allomorfer: framför s+konsonant heter det uno sbaglio -> nessuno sbaglio."
+    },
+    {
+      "exerciseId": "IT-DET-10-Q002",
+      "articleId": "IT-DET-10",
+      "claimIds": [
+        "IT-DET-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Regler för dubbel negation.",
+      "prompt": "Hur översätts meningen 'Ingen har sett olyckan' korrekt till italienska?",
+      "options": [
+        {
+          "text": "Nessuno ha visto l'incidente.",
+          "correct": true,
+          "feedback": "Korrekt! När det negativa ordet står före verbet används inte partikeln non."
+        },
+        {
+          "text": "Non nessuno ha visto l'incidente.",
+          "correct": false,
+          "feedback": "Fel. Man kan inte sätta non före ett förställt nessuno."
+        },
+        {
+          "text": "Nessuno non ha visto l'incidente.",
+          "correct": false,
+          "feedback": "Fel. Detta skulle betyda 'Ingen såg inte olyckan' (dvs. alla såg den)."
+        },
+        {
+          "text": "Non ha visto nessuno incidente.",
+          "correct": false,
+          "feedback": "Fel. Detta har en annan betydelse och syntax."
+        }
+      ],
+      "solution": "Nessuno ha visto l'incidente.",
+      "explanation": "När det negativa elementet placeras i preverbal position (före verbet) faller non bort: Nessuno ha visto l'incidente."
+    },
+    {
+      "exerciseId": "IT-DET-11-Q001",
+      "articleId": "IT-DET-11",
+      "claimIds": [
+        "IT-DET-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Elision vid un altro.",
+      "prompt": "Hur stavas kombinationen av obestämd artikel och altro i maskulinum respektive femininum?",
+      "options": [
+        {
+          "text": "un altro (maskulinum utan apostrof) och un'altra (femininum med apostrof)",
+          "correct": true,
+          "feedback": "Korrekt! Maskulinum un apokoperas utan apostrof, medan femininum una elideras med apostrof."
+        },
+        {
+          "text": "un'altro och un'altra (båda med apostrof)",
+          "correct": false,
+          "feedback": "Fel. Maskulint un'altro är ett av de vanligaste ortografiska felen i italienskan!"
+        },
+        {
+          "text": "un altro och una altra",
+          "correct": false,
+          "feedback": "Fel. Femininum elideras obligatoriskt till un'altra."
+        },
+        {
+          "text": "uno altro och una altra",
+          "correct": false,
+          "feedback": "Fel. Båda formerna saknar obligatorisk apokope/elision."
+        }
+      ],
+      "solution": "un altro (maskulinum utan apostrof) och un'altra (femininum med apostrof)",
+      "explanation": "I maskulinum sker apokope (un altro, ingen apostrof); i femininum sker elision (un'altra, med apostrof)."
+    },
+    {
+      "exerciseId": "IT-DET-11-Q002",
+      "articleId": "IT-DET-11",
+      "claimIds": [
+        "IT-DET-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionens placering i reciproka uttryck.",
+      "prompt": "Var placeras prepositionen i den reciproka frasen för 'med varandra' (maskulinum)?",
+      "options": [
+        {
+          "text": "l'uno con l'altro",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen skjuts in mellan de två leden: l'uno con l'altro."
+        },
+        {
+          "text": "con l'un l'altro",
+          "correct": false,
+          "feedback": "Fel. Prepositionen står inte före båda leden."
+        },
+        {
+          "text": "l'uno l'altro con",
+          "correct": false,
+          "feedback": "Fel. Prepositionen kan inte efterställas."
+        },
+        {
+          "text": "insieme l'altro",
+          "correct": false,
+          "feedback": "Fel. Detta är inte den etablerade konstruktionen."
+        }
+      ],
+      "solution": "l'uno con l'altro",
+      "explanation": "I konstruktionen l'un l'altro skjuts prepositioner in mellan pronominalleden: l'uno con l'altro, gli uni per gli altri."
+    },
+    {
+      "exerciseId": "IT-DET-12-Q001",
+      "articleId": "IT-DET-12",
+      "claimIds": [
+        "IT-DET-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Ordningsföljd för determinativ i nominalfrasen.",
+      "prompt": "Vilken ordföljd är grammatiskt korrekt för att uttrycka 'alla mina tre vänner'?",
+      "options": [
+        {
+          "text": "tutti i miei tre amici",
+          "correct": true,
+          "feedback": "Korrekt! Pre-determinativ (tutti) + artikel (i) + possessiv (miei) + räkneord (tre) + substantiv (amici)."
+        },
+        {
+          "text": "i tutti miei tre amici",
+          "correct": false,
+          "feedback": "Fel. Tutti kan inte stå efter artikeln i denna konstruktion."
+        },
+        {
+          "text": "miei tutti tre i amici",
+          "correct": false,
+          "feedback": "Fel. Strider helt mot italienskans determinatorhierarki."
+        },
+        {
+          "text": "tre i miei tutti amici",
+          "correct": false,
+          "feedback": "Fel. Räkneordet tre kan inte inleda nominalfrasen här."
+        }
+      ],
+      "solution": "tutti i miei tre amici",
+      "explanation": "Den universella ordningen i italienskan är pre-determinativ (tutti) före central determinativ (i miei) och post-determinativ (tre)."
+    },
+    {
+      "exerciseId": "IT-DET-12-Q002",
+      "articleId": "IT-DET-12",
+      "claimIds": [
+        "IT-DET-12-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Possessivets ställning efter demonstrativ.",
+      "prompt": "Vad händer med possessivet i frasen 'questo mio libro' jämfört med 'il mio libro'?",
+      "options": [
+        {
+          "text": "Possessivet flyttas till post-determinerande ställning och demonstrativet questo ersätter den bestämda artikeln.",
+          "correct": true,
+          "feedback": "Korrekt! Demonstrativet questo fyller den centrala determinatorplatsen, och artikeln faller bort."
+        },
+        {
+          "text": "Det är en felaktig konstruktion; man måste säga questo il mio libro.",
+          "correct": false,
+          "feedback": "Fel. Man kan aldrig kombinera questo och bestämd artikel direkt intill varandra."
+        },
+        {
+          "text": "Possessivet blir ett självständigt pronomen.",
+          "correct": false,
+          "feedback": "Fel. Possessivet förblir ett modifierande adjektiv."
+        },
+        {
+          "text": "Ingenting förändras syntaktiskt.",
+          "correct": false,
+          "feedback": "Fel. Syntaktiskt förlorar possessivet artikelstödet."
+        }
+      ],
+      "solution": "Possessivet flyttas till post-determinerande ställning och demonstrativet questo ersätter den bestämda artikeln.",
+      "explanation": "Demonstrativer (questo/quello) tar över artikelns funktion som huvuddeterminativ, varvid possessivet placeras post-determinerande (questo mio libro)."
     }
   ]
 }
