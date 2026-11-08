@@ -167,6 +167,173 @@
       "swedish": "Diafasisk variation (situation/register: formellt vs informellt) och diamesisk variation (medium: tal vs skrift).",
       "context": "Sociolingvistiska variationsdimensioner hos Gaetano Berruto.",
       "analysis": "Dimensionerna definierar den lingvistiska rymden för italienska språkbruk och stilregister."
+    },
+    {
+      "exampleId": "EX-REF-016",
+      "articleId": "IT-REF-06",
+      "claimIds": [
+        "CLM-REF-016"
+      ],
+      "italian": "Qual è il tuo numero di telefono? (Senza apostrofo; 'qual' esiste autonomamente come forma troncata).",
+      "swedish": "Vad är ditt telefonnummer? (Utan apostrof: 'qual' existerar självständigt som apokoperad form).",
+      "context": "Stavningsnorm för 'qual è' enligt Accademia della Crusca.",
+      "analysis": "Att skriva *qual'è med apostrof räknas i dag som ett elementärt stavfel i officiell standard."
+    },
+    {
+      "exampleId": "EX-REF-017",
+      "articleId": "IT-REF-06",
+      "claimIds": [
+        "CLM-REF-017"
+      ],
+      "italian": "Le province italiane (da 'provincia': consonante prima di -cia -> -ce) vs Le valigie pesanti (da 'valigia': vocale prima di -gia -> -gie).",
+      "swedish": "De italienska provinserna (province) vs De tunga resväskorna (valigie).",
+      "context": "Pluralregel för substantiv på -cia och -gia.",
+      "analysis": "Regeln från 1900-talets normering avgörs av om bokstaven före -cia/-gia är en konsonant (-ce) eller vokal (-cie)."
+    },
+    {
+      "exampleId": "EX-REF-018",
+      "articleId": "IT-REF-06",
+      "claimIds": [
+        "CLM-REF-018"
+      ],
+      "italian": "Preferisco il tè piuttosto che il caffè (corretto: comparativo di preferenza) vs Uso improprio: *Comprerò mele piuttosto che pere piuttosto che banane.",
+      "swedish": "Jag föredrar te framför kaffe (korrekt) vs Felaktigt disjunktivt bruk: *Jag ska köpa äpplen eller päron eller bananer.",
+      "context": "Korrekt kontra felaktigt bruk av 'piuttosto che'.",
+      "analysis": "Piuttosto che betyder uteslutande 'hellre än' och får inte användas som synonym till 'o / oppure'."
+    },
+    {
+      "exampleId": "EX-REF-019",
+      "articleId": "IT-REF-07",
+      "claimIds": [
+        "CLM-REF-019"
+      ],
+      "italian": "Decisione articolo: 'studente' -> inizia con s+cons. -> maschile singolare -> LO studente / UNO studente.",
+      "swedish": "Artikelbeslut: 'studente' börjar på s+konsonant -> maskulinum singularis -> LO studente / UNO studente.",
+      "context": "Deterministiskt beslutsträd för val av artikel.",
+      "analysis": "Den fonetiska inledningen avgör mekaniskt valet mellan il/un och lo/uno."
+    },
+    {
+      "exampleId": "EX-REF-020",
+      "articleId": "IT-REF-07",
+      "claimIds": [
+        "CLM-REF-020"
+      ],
+      "italian": "Le lettere che ho ricevuto (avere + oggetto postposto -> invariato: ricevuto) vs Le ho ricevute ieri (avere + clitico 'le' -> accordo: ricevute).",
+      "swedish": "Breven som jag tog emot (oböjt: ricevuto) vs Jag tog emot dem i går (kongruens med klitikan 'le': ricevute).",
+      "context": "Beslutsträd för participkongruens i sammansatta tider.",
+      "analysis": "Preverbal ackusativklitika framtvingar obligatorisk kongruens; postverbalt objekt lämnar participet oböjt."
+    },
+    {
+      "exampleId": "EX-REF-021",
+      "articleId": "IT-REF-07",
+      "claimIds": [
+        "CLM-REF-021"
+      ],
+      "italian": "Mentre studiavo (imperfetto: sfondo durativo), è squillato il telefono (passato prossimo: evento puntuale compiuto).",
+      "swedish": "Medan jag studerade (imperfekt: pågående bakgrund), ringde telefonen (passato prossimo: avslutad punktuell händelse).",
+      "context": "Beslutsträd för dåtidsaspekt (imperfetto vs passato prossimo).",
+      "analysis": "Beslutet styrs av handlingens perfektivitet i förhållande till referenstidpunkten."
+    },
+    {
+      "exampleId": "EX-REF-022",
+      "articleId": "IT-REF-08",
+      "claimIds": [
+        "CLM-REF-022",
+        "CLM-REF-023"
+      ],
+      "italian": "Senti, ma allora per stasera che si fa? Cioè, io c'ho un sacco da fare ma ci vengo lo stesso (dialogo autentico da KIParla).",
+      "swedish": "Hördu, men vad gör vi ikväll då? Alltså, jag har massor att göra men jag kommer ändå.",
+      "context": "Autentisk talad interaktion ur KIParla-korpuset.",
+      "analysis": "Uppvisar diskurspartikeln 'cioè', klitiskt si impersonale ('che si fa') och talspråkligt 'c'ho' för avere."
+    },
+    {
+      "exampleId": "EX-REF-023",
+      "articleId": "IT-REF-08",
+      "claimIds": [
+        "CLM-REF-024"
+      ],
+      "italian": "Si rende noto alla cittadinanza che, a decorrere dal primo maggio, le istanze dovranno essere presentate esclusivamente online (testo formale-amministrativo).",
+      "swedish": "Det meddelas medborgarna att ansökningar från och med den första maj uteslutande skall lämnas in på nätet.",
+      "context": "Formell administrativ text och lagstil.",
+      "analysis": "Karakteriseras av opersonligt 'si rende noto', passiv infinitiv ('dovranno essere presentate') och formellt ordförråd."
+    },
+    {
+      "exampleId": "EX-REF-024",
+      "articleId": "IT-REF-08",
+      "claimIds": [
+        "CLM-REF-022",
+        "CLM-REF-024"
+      ],
+      "italian": "L'inflazione frena a sorpresa: l'indice dei prezzi al consumo registra un calo dello 0,2% su base mensile (cronaca economica da Corriere della Sera).",
+      "swedish": "Inflationen bromsar överraskande: konsumentprisindex registrerar en nedgång på 0,2 % på månadsbasis.",
+      "context": "Journalistisk pressnotis.",
+      "analysis": "Kondenserad nominal syntax, presensindikativ för färska nyheter och frånvaro av onödiga konnektorer."
+    },
+    {
+      "exampleId": "EX-REF-025",
+      "articleId": "IT-REF-09",
+      "claimIds": [
+        "CLM-REF-025"
+      ],
+      "italian": "Ho visto i tuoi genitori e gli ho dato la notizia (neo-standard: 'gli' usato per 'a loro', ormai accettato anche nello scritto medio).",
+      "swedish": "Jag träffade dina föräldrar och gav dem nyheten (neo-standard: 'gli' i stället för 'a loro').",
+      "context": "Stabiliseringen av neo-standard enligt Sabatini och Berruto.",
+      "analysis": "Generaliseringen av klitiskt 'gli' för 3:e person plural ersätter det klumpiga postverbala 'a loro'."
+    },
+    {
+      "exampleId": "EX-REF-026",
+      "articleId": "IT-REF-09",
+      "claimIds": [
+        "CLM-REF-026"
+      ],
+      "italian": "La sindaca, l'avvocata, la ministra (forme raccomandate da Crusca) vs Soluzioni grafiche non standard: *car* tutt*, *benvenutə.",
+      "swedish": "Borgmästaren (la sindaca), advokaten (l'avvocata) vs icke-standardiserade grafiska former med asterisk eller schwa.",
+      "context": "Könsinkluderande språkfrågor i italiensk nutidsdebatt.",
+      "analysis": "Crusca förordar fullt morfologiskt utnyttjande av feminina ändelser på -a och avvisar icke-fonetiska tecken som strider mot italiensk ortografi."
+    },
+    {
+      "exampleId": "EX-REF-027",
+      "articleId": "IT-REF-09",
+      "claimIds": [
+        "CLM-REF-027"
+      ],
+      "italian": "Scendi il cane che lo piscio (varietà regionale meridionale fortemente stigmatizzata nello standard nazionale).",
+      "swedish": "Gå ner med hunden så jag kan rasta den (regional syditaliensk transitivisering).",
+      "context": "Transitivisering av inackusativa rörelseverb.",
+      "analysis": "I södra Italien används inackusativa verb som scendere och salire transitivt med ackusativobjekt, vilket är strängt substandard i riksspråket."
+    },
+    {
+      "exampleId": "EX-REF-028",
+      "articleId": "IT-REF-10",
+      "claimIds": [
+        "CLM-REF-028"
+      ],
+      "italian": "Dato empirico attestato nel corpus CORIS (130 milioni di parole) con frequenza statistica documentata.",
+      "swedish": "Empiriskt belägg attesterat i CORIS-korpuset (130 miljoner ord) med dokumenterad statistisk frekvens.",
+      "context": "Korpusbaserad lingvistisk dokumentation i Om-Italienska.",
+      "analysis": "Kombinationen av korpusdata och etablerade referensgrammatiker säkerställer maximal reliabilitet."
+    },
+    {
+      "exampleId": "EX-REF-029",
+      "articleId": "IT-REF-10",
+      "claimIds": [
+        "CLM-REF-029"
+      ],
+      "italian": "Norma grammaticale formalizzata con citazione esplicita del volume, capitolo e paragrafo (es. GGIC, Vol. 1, p. 125).",
+      "swedish": "Grammatisk regel formaliserad med explicit citering av volym, kapitel och paragraf.",
+      "context": "Källverifierbarhet i referensgrammatiken.",
+      "analysis": "Varje claim i Om-Italienska är kopplat till ett primärt vetenskapligt standardverk."
+    },
+    {
+      "exampleId": "EX-REF-030",
+      "articleId": "IT-REF-10",
+      "claimIds": [
+        "CLM-REF-030"
+      ],
+      "italian": "Om-Italienska: 396 articoli validati su 31 moduli, 1122 claims atomici, 1217 esempi verificati, 778 esercizi didattici.",
+      "swedish": "Om-Italienska: 396 validerade artiklar över 31 moduler, 1122 atomära claims, 1217 verifierade exempel, 778 didaktiska övningar.",
+      "context": "Fullbordan av den digitala referensgrammatiken Om-Italienska.",
+      "analysis": "Det slutgiltiga kvantitativa och kvalitativa omfånget för hela referensverket."
     }
   ]
 }

@@ -1,0 +1,303 @@
+---
+id: "IT-REF-07"
+title: "Sammanfattande beslutsträd"
+slug: "sammanfattande-beslutstrad"
+moduleId: "REF"
+wave: 5
+level: "C1"
+prerequisites: ["HIS", "SVE"]
+summary: "Deterministiska algoritmiska beslutsträd för centrala grammatiska vägval: artikelval, hjälpverb (essere vs avere), participkongruens, dåtidsaspekt, konjunktiv och klitikplacering."
+reviewStatus: "drafted"
+---
+
+# Sammanfattande beslutsträd
+
+Ett av de mest kraftfulla sätten att bemästra ett komplext grammatiskt system är att omvandla dess regler till **deterministiska beslutsträd** (*alberi decisionali*). När en inlärare eller översättare ställs inför ett val – vilken artikel som ska väljas, vilket hjälpverb som krävs, om participet ska kongruera eller om bisatsen kräver konjunktiv – kan processen styras av en serie binära eller flervalsfrågor baserade på fonetiska, morfologiska och semantiska villkor. Detta kapitel formaliserar de sex viktigaste grammatiska beslutsprocesserna i italienskan som systematiska flödesscheman.
+
+---
+
+## 1. Situation och funktion
+
+Dessa beslutsträd fyller funktionen att:
+* **Automatisera grammatiska beslut:** Ersätta osäker magkänsla med logiska, källbaserade villkorstest.
+* **Garantera 100 % träffsäkerhet:** Följa algoritmen steg för steg för att eliminera återkommande fel vid artikelval, participkongruens och hjälpverbsval.
+* **Fungera som snabbguide och repetition:** Ge studenten en överblickbar visuell syntes av reglerna från moduler som [ART](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/ART/IT-ART-01.mdx), [AUX](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/AUX/IT-AUX-01.mdx), [AGR](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/AGR/IT-AGR-01.mdx), [TAM](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/TAM/IT-TAM-01.mdx) och [MOD](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/MOD/IT-MOD-07.mdx).
+
+---
+
+## 2. Kärnregel: De sex centrala beslutsträden
+
+### Beslutsträd 1: Val av bestämd och obestämd artikel
+
+```
+                          SUBSTANTIVETS GENUS
+                                   │
+         ┌─────────────────────────┴─────────────────────────┐
+         ▼                                                   ▼
+     MASKULINUM                                          FEMININUM
+         │                                                   │
+  Börjar ordet på:                                    Börjar ordet på:
+  • s + konsonant (sc, st...)                         • Vokal?
+  • z, gn, ps, pn, x                                    Ja ──> Bestämd: L' (l'amica)
+  • halvvokal i + vokal (ieri)?                               Obestämd: UN' (un'amica)
+    │                                                   Nej ─> Bestämd: LA (la casa)
+    ├─► JA:                                                   Obestämd: UNA (una casa)
+    │   • Singular: LO (obestämd: UNO)
+    │   • Plural: GLI
+    │
+    └─► NEJ:
+        Börjar ordet på vokal?
+        ├─► JA: Singular: L' (obestämd: UN)
+        │       Plural: GLI (gli amici)
+        │
+        └─► NEJ (vanlig enkel konsonant):
+                Singular: IL (obestämd: UN)
+                Plural: I (i libri)
+```
+
+---
+
+### Beslutsträd 2: Val av hjälpverb (*Essere* vs *Avere*)
+
+```
+                            VERBETS NATUR
+                                  │
+    ┌─────────────────────────────┼─────────────────────────────┐
+    ▼                             ▼                             ▼
+TRANSITIVT VERB           REFLEXIVT / PRONOMINELLT       INTRANSITIVT VERB
+(har eller kan ta         (verbet slutar på -si)                │
+direkt objekt)                    │                             │
+    │                             ▼                     Är verbet inackusativt?
+    ▼                          ESSERE                   (rörelse mot mål, tillstånd,
+  AVERE                   (si è lavato,                  förändring: arrivare, nascere,
+(ha letto un libro)        si è pentito)                 morire, cadere, succedere)
+                                                                │
+                                                ┌───────────────┴───────────────┐
+                                                ▼                               ▼
+                                               JA                              NEJ
+                                                │                         (Inergativt:
+                                                ▼                          viljestyrd aktivitet:
+                                             ESSERE                        camminare, lavorare,
+                                       (è arrivato, è nato)                parlare, ridere)
+                                                                                │
+                                                                                ▼
+                                                                              AVERE
+                                                                       (ha camminato, ha riso)
+```
+
+---
+
+### Beslutsträd 3: Participkongruens i sammansatta dåtider
+
+```
+                         VILKET HJÄLPVERB ANVÄNDS?
+                                     │
+         ┌───────────────────────────┴───────────────────────────┐
+         ▼                                                       ▼
+      ESSERE                                                   AVERE
+         │                                                       │
+         ▼                                              Föregås verbet av en direkt
+Participet kongruerar                                   ackusativklitika (lo, la, li, le)?
+OBLIGATORISKT med SUBJEKTET:                                    │
+• Marco è arrivat-O                                     ┌───────┴───────┐
+• Maria è arrivat-A                                     ▼               ▼
+• I ragazzi sono arrivat-I                             JA              NEJ
+• Le ragazze sono arrivat-E                             │               │
+                                                        ▼               ▼
+                                              Participet kongruerar   Participet förblir
+                                              OBLIGATORISKT med       OBÖJT på -O:
+                                              KLITIKAN:               • Ho mangiato la mela
+                                              • L'ho vist-A (la)      • Abbiamo letto i libri
+                                              • Li ho comprat-I (li)
+                                              • Le ho scritt-E (le)
+```
+
+---
+
+### Beslutsträd 4: Val av dåtidstempus (*Passato prossimo, Passato remoto, Imperfetto*)
+
+```
+                         HANDLINGENS ASPEKT
+                                  │
+         ┌────────────────────────┴────────────────────────┐
+         ▼                                                 ▼
+    IMPERFEKTIV                                        PERFEKTIV
+(handlingens inre förlopp;                          (globalt avslutad handling;
+beskrivning, vana, pågående bakgrund)               händelse som för berättelsen framåt)
+         │                                                 │
+         ▼                                  Finns ett psykologiskt / faktiskt
+     IMPERFETTO                             samband med talögonblicket eller
+(Mentre studiavo, faceva caldo,             utspelar sig handlingen i samtiden?
+da bambino andavo al mare)                                 │
+                                            ┌──────────────┴──────────────┐
+                                            ▼                             ▼
+                                           JA                            NEJ
+                                            │                     (helt historiskt avslutad,
+                                            ▼                      utan länk till nutiden;
+                                     PASSATO PROSSIMO              i skrift/litteratur)
+                                    (Stamattina ho visto,                  │
+                                     ieri abbiamo mangiato,                ▼
+                                     ho vissuto 5 anni a Roma)       PASSATO REMOTO
+                                                                   (Dante nacque nel 1265,
+                                                                    Cesare fu assassinato)
+```
+
+---
+
+### Beslutsträd 5: Val av modus i bisatser (*Indicativo* vs *Congiuntivo*)
+
+```
+                     ÖVERORDNAT VERB / SUBJUNKTION
+                                   │
+         ┌─────────────────────────┴─────────────────────────┐
+         ▼                                                   ▼
+FAKTA, SÄKERHET, RAPPORT                            TVIVEL, ÅSIKT, KÄNSLA, VILJA
+(sapere, essere sicuro,                             (credere, pensare, dubitare, sperare,
+constatare, dire, è ovvio che...)                   volere, temere, è necessario che...)
+         │                                          eller målbisats (affinché, benché, prima che)
+         ▼                                                   │
+    INDICATIVO                                               ▼
+(So che Mario ARRIVA)                                   CONGIUNTIVO
+                                                    (Credo che Mario ARRIVI;
+                                                     Benché Mario ARRIVI tardi...)
+```
+
+---
+
+### Beslutsträd 6: Klitikplacering (*Proklis* vs *Enklis*)
+
+```
+                          VERBETS FORM
+                                │
+         ┌──────────────────────┴──────────────────────┐
+         ▼                                             ▼
+     FINIT FORM                                   INFINIT FORM / IMPERATIV
+(indikativ, konjunktiv,                           (infinitiv, gerundium,
+konditionalis)                                    particip, jakande imperativ)
+         │                                             │
+         ▼                                             ▼
+      PROKLIS                                       ENKLIS
+(Före verbet)                                 (Fogat till verbets slut)
+• Ti vedo                                     • Vederti (infinitiv tappar -e)
+• Lo vorrei fare                              • Guardandolo (gerundium)
+• Gliene parlerò                              • Ascoltami! (jakande imperativ)
+```
+
+---
+
+## 3. Analyserat grundexempel
+
+Vi kör en autentisk mening genom tre sammanlänkade beslutsträd:
+
+> *"Maria, efter att ha köpt äpplena, åt upp dem i går."*
+
+1. **Steg 1 (Artikelträd):** *mela* är femininum singularis $\rightarrow$ pluralis *mele* $\rightarrow$ börjar på enkel konsonant $\rightarrow$ Bestämd artikel: **le mele**.
+2. **Steg 2 (Hjälpverbsträd för äta):** *mangiare* är transitivt (tar objektet *le mele*) $\rightarrow$ Hjälpverb: **avere**.
+3. **Steg 3 (Participkongruensträd vid klitika):** *le* (äpplena) placeras framför verbet $\rightarrow$ ackusativklitika i femininum pluralis $\rightarrow$ Participet måste kongruera: ***le ha mangiat-E***.
+4. **Steg 4 (Aspektträd för huvudsatsen):** Handlingen ägde rum i går och är en avslutad punktuell handling i talarens närtid $\rightarrow$ **passato prossimo**.
+
+*Slutresultat:* **"Maria, dopo aver comprato le mele, le ha mangiate ieri."**
+
+---
+
+## 4. Formellt mönster
+
+Sammanfattning av villkor och utfall för snabb kontroll:
+
+| Beslutsprocess | Primärt villkor | Sekundärt villkor | Utfall / Val |
+| :--- | :--- | :--- | :--- |
+| **Maskulin artikel** | Initialbokstav | $s+$kons., $z, gn, ps$ | Singular: *lo / uno*; Plural: *gli* |
+| **Maskulin artikel** | Initialbokstav | Vokal eller enkel konsonant | *l' / un* (vokal); *il / un* (kons.) |
+| **Hjälpverb** | Valens | Transitivt eller inergativt | ***avere*** |
+| **Hjälpverb** | Valens | Inackusativt eller reflexivt | ***essere*** |
+| **Particip (avere)**| Klitika före | Ingen klitika | Oböjt: *-o* (*ho letto*) |
+| **Particip (avere)**| Klitika före | *lo, la, li, le, ne* | Obligatorisk kongruens (*l'ho letta*) |
+| **Dåtid** | Aspekt | Pågående / beskrivande | ***imperfetto*** |
+| **Dåtid** | Aspekt | Avslutad / närtid | ***passato prossimo*** |
+| **Dåtid** | Aspekt | Avslutad / historisk distans | ***passato remoto*** |
+| **Bisatsmodus** | Semantisk klass | Tvivla, tro, önska, vilja | ***congiuntivo*** |
+| **Klitikplacering** | Verbstatus | Finit verb | ***proklis*** (*ti vedo*) |
+| **Klitikplacering** | Verbstatus | Infinitiv, gerundium, imperativ | ***enklis*** (*vederti, guardami*) |
+
+---
+
+## 5. Fördjupning
+
+### Gränsfall i beslutsträden: Modala verb med sammansatta tider
+Ett av de mest intrikata gränsfallen uppstår när ett modalt hjälpverb (*potere, dovere, volere*) kombineras med en infinitiv i sammansatt dåtid:
+* **Algoritm:**
+  * 1. Undersök vilket hjälpverb **huvudverbet i infinitiv** tar i vanliga fall:
+     * *andare* tar *essere* i vanliga fall $\rightarrow$ *Sono dovuto andare*.
+     * *mangiare* tar *avere* i vanliga fall $\rightarrow$ *Ho dovuto mangiare*.
+  * 2. Undersök klitikans placering vid modala verb:
+     * Om klitikan **klättrar framför hjälpverbet**, måste hjälpverbet anpassas efter infinitiven och participet kongruera: *Non ci **sono** potuto andare*.
+     * Om klitikan **stannar på infinitiven**, tillåter språket *avere* som neutralt hjälpverb: *Non **ho** potuto andarci*.
+
+---
+
+## 6. Kontrastiva exempel
+
+* **Exempel 1 (CLM-REF-019):**
+  * *Decisione articolo: 'studente' -> inizia con s+cons. -> maschile singolare -> LO studente / UNO studente.*
+  * Svenska: *Artikelbeslut: 'studente' börjar på s+konsonant -> maskulinum singularis -> LO studente / UNO studente.*
+  * *Analys:* Beslutsträdet leder deterministiskt till *lo/uno*.
+
+* **Exempel 2 (CLM-REF-020):**
+  * *Le lettere che ho ricevuto (invariato: ricevuto) vs Le ho ricevute ieri (accordo: ricevute).*
+  * Svenska: *Breven som jag tog emot (oböjt) vs Jag tog emot dem i går (kongruens med klitikan 'le').*
+  * *Analys:* Preverbal ackusativklitika ändrar utfallet i beslutsträdet från oböjt till böjt particip.
+
+* **Exempel 3 (CLM-REF-021):**
+  * *Mentre studiavo (imperfetto), è squillato il telefono (passato prossimo).*
+  * Svenska: *Medan jag studerade (imperfekt), ringde telefonen (passato prossimo).*
+  * *Analys:* Aspektbeslutsträdet separerar bakgrund och förgrundshändelse.
+
+---
+
+## 7. Vanliga fallgropar
+
+1. **Att hoppa över villkorskontrollen för inackusativa verb:**
+   * Att tro att alla verb som inte har objekt tar *avere*. Rörelse mot mål (*andare, venire*) och förändring (*nascere, morire*) kräver ovillkorligen *essere*.
+2. **Att glömma att kongruera participet vid 'ne':**
+   * *Quante mele hai comprato? $\rightarrow$ **Ne** ho comprat**e** tre* (participet måste kongruera med det partitiva objektet *mele*!).
+3. **Att använda konjunktiv efter objektiva faktaverb:**
+   * \*So che lui venga (FEL). Verbet *sapere* uttrycker visshet och styr indikativ: *So che lui viene*.
+
+---
+
+## 8. Svensk kontrast
+
+Medan svenskan saknar fonologiskt styrda artiklar (svenskan har bara *en* eller *ett* oavsett begynnelsebokstav), saknar distinktionen *essere/avere* (svenskan använder alltid *ha* som hjälpverb) och har avskaffat konjunktiv och participkongruens, fordrar italienskan en ständig medvetenhet om dessa beslutsträd. Genom att internalisera träden som automatiska tankekedjor kan en svensk inlärare producera felfri italienska på modersmålsnivå.
+
+---
+
+## 9. Sammanfattande översikt
+
+```
+                     SEX GRAMMATISKA BESLUTSTRÄD
+                                  │
+         ┌────────────────────────┼────────────────────────┐
+         ▼                        ▼                        ▼
+ 1. ARTIKELTRÄD           2. HJÄLPVERBSTRÄD        3. KONGRUENSTRÄD
+ Begynnelsebokstav:       Transitiv / Inergativ:   Essere -> Subjekt
+ s+kons, z -> LO/GLI        AVERE                  Ackusativklitika -> Objekt
+ Vokal -> L'/GLI          Inackusativ / Reflexiv:  Avere utan klitika -> -O
+ Konsonant -> IL/I          ESSERE
+         │                        │                        │
+         ▼                        ▼                        ▼
+ 4. DÅTIDSTRÄD            5. BISATSTRÄD            6. KLITIKTRÄD
+ Imperfektiv -> Imperf.   Fakta / Visshet -> Ind.  Finit verb -> Proklis
+ Perfektiv -> Passato     Åsikt / Tvivel -> Konj.  Infinitiv -> Enklis
+```
+
+---
+
+## 10. Sammanfattning och källor
+
+De sex sammanfattande beslutsträden syntetiserar italienskans centrala morfosyntaktiska regler i logiska flödesscheman. De ger inläraren en deterministisk metod för att fatta korrekta val vid artiklar, hjälpverb, particip, tempus, modus och klitika.
+
+### Källor
+* **Salvi & Vanelli 2004:** *Nuova grammatica italiana*, Cap. 1–5 (La struttura modulare delle decisioni sintattiche).
+* **Crusca:** *Consulenza linguistica* (Regler för participkongruens och artikelval).
+* **Bertinetto 1986:** *Tempo e aspetto nel verbo italiano* (Beslutsmodell för dåtidsaspekt).
+* **GGIC:** *Grande grammatica italiana di consultazione*, Vol. 1–3.

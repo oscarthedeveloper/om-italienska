@@ -290,6 +290,296 @@
       ],
       "solution": "'Tema' är den kända utgångspunkten som yttrandet handlar om, medan 'rema' är den nya informativa kärnan som sägs om temat",
       "explanation": "Tema och rema utgör kärnan i funktionell meningsanalys i italiensk lingvistik."
+    },
+    {
+      "exerciseId": "EXC-REF-011",
+      "articleId": "IT-REF-06",
+      "claimIds": [
+        "CLM-REF-016"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt stavning för 'qual è'.",
+      "prompt": "Vilken är den enda korrekta stavningen av uttrycket 'qual è' i standarditalienska?",
+      "options": [
+        {
+          "text": "Qual è (utan apostrof)",
+          "correct": true,
+          "feedback": "Korrekt! Qual är en apokope (troncamento), inte en elision, och ska därför aldrig ha apostrof."
+        },
+        {
+          "text": "Qual'è (med apostrof)",
+          "correct": false,
+          "feedback": "Felaktigt. Skrivsättet med apostrof avvisas enhälligt av Accademia della Crusca och moderna grammatiker."
+        },
+        {
+          "text": "Båda formerna är helt likvärdiga",
+          "correct": false,
+          "feedback": "Felaktigt. Formen med apostrof räknas som ett stavfel."
+        }
+      ],
+      "solution": "Qual è (utan apostrof)",
+      "explanation": "Ordet 'qual' existerar som självständig form före konsonant (t.ex. qual buon vento) och fordrar därför ingen apostrof framför è."
+    },
+    {
+      "exerciseId": "EXC-REF-012",
+      "articleId": "IT-REF-06",
+      "claimIds": [
+        "CLM-REF-018"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Känna igen felaktigt bruk av 'piuttosto che'.",
+      "prompt": "Varför är meningen 'Potremmo andare al cinema piuttosto che a teatro piuttosto che in pizzeria' felaktig i standarditalienska?",
+      "options": [
+        {
+          "text": "Därför att 'piuttosto che' betyder 'hellre än' (preferens) och inte får användas i betydelsen 'eller' (disjunktion)",
+          "correct": true,
+          "feedback": "Korrekt! Det disjunktiva bruket av 'piuttosto che' är ett modeprägat substandardsfel."
+        },
+        {
+          "text": "Därför att ordet bara får användas i negationer",
+          "correct": false,
+          "feedback": "Felaktigt. Det kan användas jakande, men enbart för att uttrycka preferens framför ett alternativ."
+        },
+        {
+          "text": "Därför att det fordrar konjunktiv",
+          "correct": false,
+          "feedback": "Felaktigt. Det kan styra substantiv och infinitiver direkt."
+        }
+      ],
+      "solution": "Därför att 'piuttosto che' betyder 'hellre än' (preferens) och inte får användas i betydelsen 'eller' (disjunktion)",
+      "explanation": "I italiensk normvård avvisas 'piuttosto che' som ersättare för 'o / oppure'."
+    },
+    {
+      "exerciseId": "EXC-REF-013",
+      "articleId": "IT-REF-07",
+      "claimIds": [
+        "CLM-REF-020"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa beslutsträdet för participkongruens.",
+      "prompt": "Vilken form av participet är korrekt i meningen 'Le chiavi? Non ... ho ancora trovat...'?",
+      "options": [
+        {
+          "text": "'Non le ho ancora trovate' (feminin pluralis på grund av ackusativklitikan 'le')",
+          "correct": true,
+          "feedback": "Korrekt! Framförställd 3:e persons ackusativklitika tvingar fram obligatorisk participkongruens."
+        },
+        {
+          "text": "'Non le ho ancora trovato' (oböjt på -o)",
+          "correct": false,
+          "feedback": "Felaktigt. Med klitikorna lo, la, li, le är kongruens obligatorisk."
+        },
+        {
+          "text": "'Non le ho ancora trovati' (maskulin pluralis)",
+          "correct": false,
+          "feedback": "Felaktigt. Le chiavi är feminint pluralt."
+        }
+      ],
+      "solution": "'Non le ho ancora trovate' (feminin pluralis på grund av ackusativklitikan 'le')",
+      "explanation": "Beslutsträdet stipulerar: ackusativklitika le -> obligatorisk kongruens i femininum pluralis (-e)."
+    },
+    {
+      "exerciseId": "EXC-REF-014",
+      "articleId": "IT-REF-07",
+      "claimIds": [
+        "CLM-REF-021"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa beslutsträdet för dåtidsaspekt.",
+      "prompt": "Vilket tempus väljs för att beskriva en handling som pågick som bakgrund när en annan händelse plötsligt inträffade?",
+      "options": [
+        {
+          "text": "Imperfetto för bakgrunden och passato prossimo för den inträffande händelsen",
+          "correct": true,
+          "feedback": "Korrekt! Imperfetto uttrycker imperfektiv bakgrund, medan passato prossimo uttrycker perfektiv förgrundshändelse."
+        },
+        {
+          "text": "Passato prossimo för båda verben",
+          "correct": false,
+          "feedback": "Felaktigt. Två passato prossimo skapar en sekventiell följd av avslutade händelser, inte bakgrund."
+        },
+        {
+          "text": "Passato remoto för bakgrunden",
+          "correct": false,
+          "feedback": "Felaktigt. Passato remoto är perfektivt och kan inte uttrycka öppen durativ bakgrund."
+        }
+      ],
+      "solution": "Imperfetto för bakgrunden och passato prossimo för den inträffande händelsen",
+      "explanation": "Aspektbeslutsträdet skiljer mellan öppen bakgrund (imperfetto) och avslutad förgrund (passato prossimo)."
+    },
+    {
+      "exerciseId": "EXC-REF-015",
+      "articleId": "IT-REF-08",
+      "claimIds": [
+        "CLM-REF-023"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera talspråkliga drag i korpustext.",
+      "prompt": "Vilket av följande drag är karakteristiskt för spontant talad italienska enligt KIParla-korpuset?",
+      "options": [
+        {
+          "text": "Frekvent användning av vänsterdislokation med klitisk återupptagning ('Il caffè lo prendo amaro')",
+          "correct": true,
+          "feedback": "Korrekt! Dislokationer utgör ett bärande informationsstrukturellt drag i talad italienska."
+        },
+        {
+          "text": "Exklusiv användning av passato remoto i stället för passato prossimo",
+          "correct": false,
+          "feedback": "Felaktigt. Passato prossimo dominerar talat språk i nästan hela centrala och norra Italien."
+        },
+        {
+          "text": "Totalt bortfall av alla prepositioner",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositioner är fullt aktiva i alla register."
+        }
+      ],
+      "solution": "Frekvent användning av vänsterdislokation med klitisk återupptagning ('Il caffè lo prendo amaro')",
+      "explanation": "Talad italienska omstrukturerar satser efter tema och rema via dislokationer och klyvsatser."
+    },
+    {
+      "exerciseId": "EXC-REF-016",
+      "articleId": "IT-REF-08",
+      "claimIds": [
+        "CLM-REF-024"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera administrativ och juridisk italiensk stil.",
+      "prompt": "Vilken typ av syntax präglar officiell italiensk myndighetstext (italiano burocratico)?",
+      "options": [
+        {
+          "text": "Hög nominaliseringstäthet, passivkonstruktioner och explicita modala perifraser ('si rende noto che le istanze dovranno essere presentate')",
+          "correct": true,
+          "feedback": "Korrekt! Byråkratisk stil präglas av opersonlighet, nominalisering och passiv diates."
+        },
+        {
+          "text": "Korta huvudsatser utan bisatser och vardaglig slang",
+          "correct": false,
+          "feedback": "Felaktigt. Myndighetsspråk undviker slang och föredrar formella perioder."
+        },
+        {
+          "text": "Rim och metriska elvastavingar",
+          "correct": false,
+          "feedback": "Felaktigt. Det hör till klassisk poesi, inte förvaltning."
+        }
+      ],
+      "solution": "Hög nominaliseringstäthet, passivkonstruktioner och explicita modala perifraser ('si rende noto che le istanze dovranno essere presentate')",
+      "explanation": "Administrativ italienska minimerar personliga referenser genom opersonliga och passiverande konstruktioner."
+    },
+    {
+      "exerciseId": "EXC-REF-017",
+      "articleId": "IT-REF-09",
+      "claimIds": [
+        "CLM-REF-025"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå begreppet 'italiano dell'uso medio'.",
+      "prompt": "Vad avsåg Francesco Sabatini med begreppet 'italiano dell'uso medio' (neo-standard)?",
+      "options": [
+        {
+          "text": "Ett allmänt accepterat standardspråk i tal och skrift som integrerat tidigare 'substandardsdrag' som lui/lei som subjekt och klitiskt gli för flertal",
+          "correct": true,
+          "feedback": "Korrekt! Sabatini myntade begreppet 1985 för att beskriva den nya pan-italienska normen."
+        },
+        {
+          "text": "En ren dialekt som talas i Rom och Florens",
+          "correct": false,
+          "feedback": "Felaktigt. Det är ett nationellt överregionalt språk, inte en lokal dialekt."
+        },
+        {
+          "text": "Ett förenklat språk för utländska turister",
+          "correct": false,
+          "feedback": "Felaktigt. Begreppet avser infödda italienares gemensamma norm."
+        }
+      ],
+      "solution": "Ett allmänt accepterat standardspråk i tal och skrift som integrerat tidigare 'substandardsdrag' som lui/lei som subjekt och klitiskt gli för flertal",
+      "explanation": "Neo-standard beskriver den moderna italienska norm som överbryggar klyftan mellan skrift och tal."
+    },
+    {
+      "exerciseId": "EXC-REF-018",
+      "articleId": "IT-REF-09",
+      "claimIds": [
+        "CLM-REF-026"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Känna till Accademia della Cruscas inställning till könsneutrala tecken.",
+      "prompt": "Vad är Accademia della Cruscas officiella hållning (2023) beträffande användningen av schwa (ə) och asterisk (*) i officiell italienska?",
+      "options": [
+        {
+          "text": "De avvisas i officiell och juridisk text eftersom de bryter mot italienskans fonologiska och morfologiska struktur; i stället förordas fulla feminina ordformer (la sindaca, le ministre)",
+          "correct": true,
+          "feedback": "Korrekt! Crusca rekommenderar det italienska språkets naturliga feminina former framför konstgjorda tecken."
+        },
+        {
+          "text": "Crusca har gjort schwa obligatoriskt i alla skoldokument",
+          "correct": false,
+          "feedback": "Felaktigt. Schwa saknar officiell status i italiensk ortografi."
+        },
+        {
+          "text": "Crusca anser att endast maskulinum singularis får användas om kvinnor",
+          "correct": false,
+          "feedback": "Felaktigt. Crusca har tvärtom starkt främjat bruket av korrekta feminina yrkestitlar (t.ex. avvocata, ministra)."
+        }
+      ],
+      "solution": "De avvisas i officiell och juridisk text eftersom de bryter mot italienskans fonologiska och morfologiska struktur; i stället förordas fulla feminina ordformer (la sindaca, le ministre)",
+      "explanation": "Crusca förespråkar organisk morfologisk anpassning (-a) och avvisar icke-fonetiska grafiska symboler."
+    },
+    {
+      "exerciseId": "EXC-REF-019",
+      "articleId": "IT-REF-10",
+      "claimIds": [
+        "CLM-REF-028"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå korpuslingvistikens roll i Om-Italienska.",
+      "prompt": "Vilken funktion fyller korpusar som CORIS och KIParla i modern italiensk referensgrammatik?",
+      "options": [
+        {
+          "text": "De tillhandahåller ett objektivt, storskaligt empiriskt underlag för att verifiera vilka konstruktioner som faktiskt används i modernt skrivet och talat språk",
+          "correct": true,
+          "feedback": "Korrekt! Korpuslingvistik kompletterar teoretiska modeller med autentiska frekvensdata."
+        },
+        {
+          "text": "De ersätter alla ordböcker och grammatikböcker helt och hållet",
+          "correct": false,
+          "feedback": "Felaktigt. Korpusar är analysmaterial, inte färdiga analysbeskrivningar."
+        },
+        {
+          "text": "De används enbart för att registrera ålderdomligt 1300-talsspråk",
+          "correct": false,
+          "feedback": "Felaktigt. CORIS och KIParla är samtida korpusar för 1900- och 2000-talsspråk."
+        }
+      ],
+      "solution": "De tillhandahåller ett objektivt, storskaligt empiriskt underlag för att verifiera vilka konstruktioner som faktiskt används i modernt skrivet och talat språk",
+      "explanation": "Korpusdata garanterar att referensgrammatiken reflekterar verkligt språkbruk."
+    },
+    {
+      "exerciseId": "EXC-REF-020",
+      "articleId": "IT-REF-10",
+      "claimIds": [
+        "CLM-REF-030"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Sammanfatta Om-Italienskas struktur och omfattning.",
+      "prompt": "Hur många validerade artiklar, moduler och atomära claims omfattar referensgrammatiken Om-Italienska vid fullbordandet?",
+      "options": [
+        {
+          "text": "396 artiklar fördelade på 31 moduler i 5 produktionsvågor, med över 1100 atomära claims och verifierade exempel",
+          "correct": true,
+          "feedback": "Korrekt! Detta fullbordar det monumentala verket Om-Italienska till 100 %."
+        },
+        {
+          "text": "100 artiklar över 5 moduler",
+          "correct": false,
+          "feedback": "Felaktigt. Om-Italienska är ett heltäckande referensverk på 396 artiklar."
+        },
+        {
+          "text": "50 artiklar utan extern validering",
+          "correct": false,
+          "feedback": "Felaktigt. Projektet har automatiserad validering av samtliga 396 artiklar och tiopunktskontrakt."
+        }
+      ],
+      "solution": "396 artiklar fördelade på 31 moduler i 5 produktionsvågor, med över 1100 atomära claims och verifierade exempel",
+      "explanation": "Om-Italienska representerar en fullständig digital referensgrammatika över det italienska språket på svenska."
     }
   ]
 }
