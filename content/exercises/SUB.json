@@ -682,6 +682,281 @@
       ],
       "solution": "È riuscito a convincerli mostrando i dati ufficiali della ricerca.",
       "explanation": "Ett instrumentellt gerundium svarar på frågan 'genom vilket medel?' och motsvarar svenskans 'genom att göra något' ('mostrando i dati')."
+    },
+    {
+      "exerciseId": "IT-SUB-11-Q001",
+      "articleId": "IT-SUB-11",
+      "claimIds": [
+        "IT-SUB-11-C001",
+        "IT-SUB-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt verbform för att fullborda den komparativa bisatsen.",
+      "prompt": "Vilken form fullbordar meningen korrekt i vårdad italiensk standardnorm: «L'esame è stato molto più difficile di quanto noi non [...]»?",
+      "options": [
+        {
+          "text": "avessimo previsto",
+          "correct": true,
+          "feedback": "Korrekt! Efter komparativuttrycket di quanto non kräver normen konjunktiv (här trapassato congiuntivo för att markera förtid i dåtid)."
+        },
+        {
+          "text": "abbiamo previsto",
+          "correct": false,
+          "feedback": "Felaktigt. Abbiamo previsto är indikativ passato prossimo, vilket bryter mot normkravet på konjunktiv efter di quanto vid hypotetisk jämförelse."
+        },
+        {
+          "text": "avevamo previsto",
+          "correct": false,
+          "feedback": "Felaktigt. Avevamo previsto är indikativ trapassato prossimo; standardnormen fordrar konjunktiv."
+        },
+        {
+          "text": "prevedevamo",
+          "correct": false,
+          "feedback": "Felaktigt. Prevedevamo är indikativ imperfetto, vilket inte uppfyller konjunktivkravet."
+        }
+      ],
+      "solution": "avessimo previsto",
+      "explanation": "I komparativa olikhetssatser inledda med di quanto (non) styrs moduset till konjunktiv i vårdad skrift. Eftersom huvudsatsen står i dåtid (è stato) och förutseendet skedde före provet krävs trapassato congiuntivo (avessimo previsto)."
+    },
+    {
+      "exerciseId": "IT-SUB-11-Q002",
+      "articleId": "IT-SUB-11",
+      "claimIds": [
+        "IT-SUB-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera negationspartikelns funktion i komparativa satser.",
+      "prompt": "Vilken funktion fyller partikeln non i meningen «È più intelligente di quanto non sembri»?",
+      "options": [
+        {
+          "text": "Den är pleonastisk/expletiv och gör inte bisatsen semantiskt nekande",
+          "correct": true,
+          "feedback": "Korrekt! Non är här ett stilistiskt pleonastiskt element från äldre italienska och latinet; meningen betyder att han är intelligentare än han verkar."
+        },
+        {
+          "text": "Den är en semantisk negation som vänder på påståendet så att personen inte verkar intelligent",
+          "correct": false,
+          "feedback": "Felaktigt. Partikeln ändrar inte bisatsens sanningsvärde utan är rent expletiv."
+        },
+        {
+          "text": "Den är obligatorisk för att satsen inte ska vara grammatiskt felaktig",
+          "correct": false,
+          "feedback": "Felaktigt. Pleonastiskt non är fakultativt (man kan lika gärna säga di quanto sembri)."
+        },
+        {
+          "text": "Den markerar att huvudsatsens adjektiv är negerat",
+          "correct": false,
+          "feedback": "Felaktigt. Negationen tillhör bisatsen formellt och påverkar inte huvudsatsen."
+        }
+      ],
+      "solution": "Den är pleonastisk/expletiv och gör inte bisatsen semantiskt nekande",
+      "explanation": "I komparativa bisatser av olikhet är 'non' en expletiv (pleonastisk) partikel som förstärker skillnaden utan att göra satsen negativ."
+    },
+    {
+      "exerciseId": "IT-SUB-12-Q001",
+      "articleId": "IT-SUB-12",
+      "claimIds": [
+        "IT-SUB-12-C001",
+        "IT-SUB-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj lämplig proportionell inledare.",
+      "prompt": "Vilken konjunktionsfras uttrycker bäst gradvis, proportionell parallellitet i meningen: «[...] che salivamo verso la vetta, il vento aumentava d'intensità»?",
+      "options": [
+        {
+          "text": "A mano a mano",
+          "correct": true,
+          "feedback": "Korrekt! A mano a mano che uttrycker proportionell parallellitet ('allt eftersom / i takt med att')."
+        },
+        {
+          "text": "Dato",
+          "correct": false,
+          "feedback": "Felaktigt. Dato che är en kausal subjunktion som anger orsak (eftersom), inte en fortlöpande process."
+        },
+        {
+          "text": "Affinché",
+          "correct": false,
+          "feedback": "Felaktigt. Affinché är en final subjunktion (för att) som kräver konjunktiv."
+        },
+        {
+          "text": "Benché",
+          "correct": false,
+          "feedback": "Felaktigt. Benché är en koncessiv subjunktion (även om) som kräver konjunktiv."
+        }
+      ],
+      "solution": "A mano a mano",
+      "explanation": "Fraserna 'a mano a mano che' och 'man mano che' uttrycker en gradvis förändring som löper parallellt med huvudsatsens skeende."
+    },
+    {
+      "exerciseId": "IT-SUB-12-Q002",
+      "articleId": "IT-SUB-12",
+      "claimIds": [
+        "IT-SUB-12-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera den korrekta skalära korrelativa proportionalkonstruktionen.",
+      "prompt": "Vilken struktur bildar det korrekta standardspråkliga mönstret för «Ju mer du anstränger dig, desto bättre blir resultaten»?",
+      "options": [
+        {
+          "text": "Quanto più ti sforzi, tanto migliori saranno i risultati",
+          "correct": true,
+          "feedback": "Korrekt! Korrelatet quanto più... tanto più (eller tanto + komparativ) är det kanoniska mönstret i standarditalienska."
+        },
+        {
+          "text": "Come ti sforzi, così migliori saranno i risultati",
+          "correct": false,
+          "feedback": "Felaktigt. Come... così anger liknelse eller modus, inte en kontinuerlig skalär progression."
+        },
+        {
+          "text": "Più che ti sforzi, più migliori saranno i risultati",
+          "correct": false,
+          "feedback": "Felaktigt. Più che ti sforzi är agrammatiskt i italienska."
+        },
+        {
+          "text": "Se tanto ti sforzi, allora migliori saranno i risultati",
+          "correct": false,
+          "feedback": "Felaktigt. Se... allora skapar ett hypotetiskt villkor, inte en kontinuerlig proportionell skala."
+        }
+      ],
+      "solution": "Quanto più ti sforzi, tanto migliori saranno i risultati",
+      "explanation": "Mönstret 'quanto più... tanto più' motsvarar svenskans 'ju... desto' och binder samman två graderade skalor i en korrelativ period."
+    },
+    {
+      "exerciseId": "IT-SUB-13-Q001",
+      "articleId": "IT-SUB-13",
+      "claimIds": [
+        "IT-SUB-13-C001",
+        "IT-SUB-13-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm modus och form efter a meno che non.",
+      "prompt": "Vilket verb passar i luckan enligt italiensk standardnorm: «Verremo alla tua festa, a meno che non ci [...] un contrattempo»?",
+      "options": [
+        {
+          "text": "sia",
+          "correct": true,
+          "feedback": "Korrekt! A meno che (non) styr obligatoriskt konjunktiv. I nutids- och framtidssammanhang används presens konjunktiv sia."
+        },
+        {
+          "text": "è",
+          "correct": false,
+          "feedback": "Felaktigt. È är indikativ presens; a meno che kan inte kombineras med indikativ i standardnormen."
+        },
+        {
+          "text": "sarà",
+          "correct": false,
+          "feedback": "Felaktigt. Sarà är indikativ futurum, vilket bryter mot konjunktivkravet."
+        },
+        {
+          "text": "fosse stato",
+          "correct": false,
+          "feedback": "Felaktigt. Fosse stato är trapassato congiuntivo och refererar till dåtida hypotetisk fullbordan."
+        }
+      ],
+      "solution": "sia",
+      "explanation": "Förbehållskonjunktionen 'a meno che non' styr ovillkorligen konjunktiv (här congiuntivo presente sia)."
+    },
+    {
+      "exerciseId": "IT-SUB-13-Q002",
+      "articleId": "IT-SUB-13",
+      "claimIds": [
+        "IT-SUB-13-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Klassificera bisatsens syntaktiska och semantiska kategori.",
+      "prompt": "Vilken funktion fyller bisatsen i meningen «Per quanto mi riguarda, potete iniziare subito»?",
+      "options": [
+        {
+          "text": "Limitativ funktion (den avgränsar påståendets giltighet till talarens perspektiv)",
+          "correct": true,
+          "feedback": "Korrekt! Per quanto mi riguarda definierar referensramen för påståendet ('för min del / vad mig anbelangar')."
+        },
+        {
+          "text": "Kausal funktion (den anger orsaken till varför de får starta)",
+          "correct": false,
+          "feedback": "Felaktigt. Satsen förklarar inte orsaken till att de kan börja."
+        },
+        {
+          "text": "Koncessiv funktion (den uttrycker ett motstånd som övervinns)",
+          "correct": false,
+          "feedback": "Felaktigt. Satsen uttrycker inget hinder mot huvudsatsens aktion."
+        },
+        {
+          "text": "Final funktion (den formulerar syftet med handlingen)",
+          "correct": false,
+          "feedback": "Felaktigt. Satsen uttrycker inte avsikt eller syfte."
+        }
+      ],
+      "solution": "Limitativ funktion (den avgränsar påståendets giltighet till talarens perspektiv)",
+      "explanation": "Satser inledda med 'per quanto riguarda' eller 'per quanto ne so' kallas limitativa (eller restriktiva) eftersom de sätter gränsen för påståendets tillämpningsområde."
+    },
+    {
+      "exerciseId": "IT-SUB-14-Q001",
+      "articleId": "IT-SUB-14",
+      "claimIds": [
+        "IT-SUB-14-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm bisatsens underordningsgrad i perioden.",
+      "prompt": "I meningen «So [che hai telefonato a Luca] [perché volevi invitarlo alla cena]», vilken underordningsgrad har bisatsen «perché volevi invitarlo alla cena»?",
+      "options": [
+        {
+          "text": "Andra graden (subordinata di 2° grado), eftersom den beror av objektsatsen che hai telefonato",
+          "correct": true,
+          "feedback": "Korrekt! Kausalsatsen anger orsaken till varför personen ringde Luca (1:a graden), inte till varför talaren vet det (matrixen)."
+        },
+        {
+          "text": "Första graden (subordinata di 1° grado), eftersom den beror direkt av huvudsatsen So",
+          "correct": false,
+          "feedback": "Felaktigt. Den motiverar telefoneringen i objektsatsen, inte vetandet i huvudsatsen."
+        },
+        {
+          "text": "Tredje graden (subordinata di 3° grado), eftersom den står sist i meningen",
+          "correct": false,
+          "feedback": "Felaktigt. Positionen i meningen avgör inte graden, utan den syntaktiska beroendestrukturen."
+        },
+        {
+          "text": "Den är en samordnad huvudsats",
+          "correct": false,
+          "feedback": "Felaktigt. Perché är en subordinerande subjunktion."
+        }
+      ],
+      "solution": "Andra graden (subordinata di 2° grado), eftersom den beror av objektsatsen che hai telefonato",
+      "explanation": "Underordningsgraden beror på vilken sats som är regerande (matris). Eftersom kausalsatsen modifierar handlingen att ringa (som står i 1:a gradens bisats), är kausalsatsen av 2:a graden."
+    },
+    {
+      "exerciseId": "IT-SUB-14-Q002",
+      "articleId": "IT-SUB-14",
+      "claimIds": [
+        "IT-SUB-14-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera relationen mellan bisatser i en period.",
+      "prompt": "Vad kännetecknar relationen mellan bisatserna i «Credo [che sia tardi] e [che sia meglio rientrare]»?",
+      "options": [
+        {
+          "text": "De är två bisatser av 1:a graden som är samordnade (coordinazione tra subordinate)",
+          "correct": true,
+          "feedback": "Korrekt! Båda satserna beror direkt av huvudverbet credo och är samordnade med konjunktionen e."
+        },
+        {
+          "text": "Den första bisatsen är underordnad den andra",
+          "correct": false,
+          "feedback": "Felaktigt. Satserna står på exakt samma hierarkiska nivå."
+        },
+        {
+          "text": "Den andra bisatsen är av 2:a graden och styrs av den första",
+          "correct": false,
+          "feedback": "Felaktigt. Che sia meglio styrs direkt av credo, inte av che sia tardi."
+        },
+        {
+          "text": "De bildar en komparativ sats med elliptisk huvudsats",
+          "correct": false,
+          "feedback": "Felaktigt. Det föreligger ingen jämförelse mellan satserna."
+        }
+      ],
+      "solution": "De är två bisatser av 1:a graden som är samordnade (coordinazione tra subordinate)",
+      "explanation": "När två bisatser styrs av samma matris och binds samman med 'e' eller 'o' är de samordnade bisatser av samma grad."
     }
   ]
 }

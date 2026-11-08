@@ -431,6 +431,181 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SUB-11-EX001",
+      "articleId": "IT-SUB-11",
+      "claimIds": [
+        "IT-SUB-11-C001",
+        "IT-SUB-11-C002"
+      ],
+      "italian": "Il progetto si è rivelato molto più complesso di quanto avessimo inizialmente previsto.",
+      "swedish": "Projektet visade sig vara mycket mer komplicerat än vad vi ursprungligen hade förutsett.",
+      "analysis": "Komparativ bisats av olikhet inledd med di quanto följt av trapassato congiuntivo avessimo previsto.",
+      "context": "Komparativ olikhetssats med di quanto och konjunktiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-11-EX002",
+      "articleId": "IT-SUB-11",
+      "claimIds": [
+        "IT-SUB-11-C002"
+      ],
+      "italian": "La situazione economica è migliore di quanto non dicano i giornali.",
+      "swedish": "Det ekonomiska läget är bättre än vad tidningarna påstår.",
+      "analysis": "Komparativ olikhet med di quanto, pleonastiskt non och presens konjunktiv dicano.",
+      "context": "Expletivt non i komparativ bisats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-11-EX003",
+      "articleId": "IT-SUB-11",
+      "claimIds": [
+        "IT-SUB-11-C001",
+        "IT-SUB-11-C003"
+      ],
+      "italian": "Ha reagito prontamente così come gli era stato insegnato durante il corso di sicurezza.",
+      "swedish": "Han reagerade snabbt precis så som han hade fått lära sig under säkerhetskursen.",
+      "analysis": "Komparativ likhetssats inledd med così come och indikativ trapassato prossimo.",
+      "context": "Komparativ likhetssats med così come och indikativ.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-12-EX001",
+      "articleId": "IT-SUB-12",
+      "claimIds": [
+        "IT-SUB-12-C001",
+        "IT-SUB-12-C002"
+      ],
+      "italian": "A mano a mano che la nave si allontanava dalla costa, le luci della città svanivano nella nebbia.",
+      "swedish": "Allt eftersom fartyget avlägsnade sig från kusten försvann stadens ljus i dimman.",
+      "analysis": "Proportionell bisats med a mano a mano che och imperfetto allontanava.",
+      "context": "Proportionell parallellitet med a mano a mano che.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-12-EX002",
+      "articleId": "IT-SUB-12",
+      "claimIds": [
+        "IT-SUB-12-C001",
+        "IT-SUB-12-C002"
+      ],
+      "italian": "Via via che procedevano le indagini, emergevano nuovi dettagli sulla vicenda.",
+      "swedish": "Alltmedan undersökningen framskred uppdagades nya detaljer om händelsen.",
+      "analysis": "Proportionell bisats inledd med via via che och indikativ procedevano.",
+      "context": "Proportionell progression med via via che.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-12-EX003",
+      "articleId": "IT-SUB-12",
+      "claimIds": [
+        "IT-SUB-12-C003"
+      ],
+      "italian": "Quanto più aumentavano le difficoltà, tanto più cresceva la loro determinazione.",
+      "swedish": "Ju mer svårigheterna ökade, desto mer växte deras beslutsamhet.",
+      "analysis": "Skalär korrelativ proportionalkonstruktion med quanto più... tanto più.",
+      "context": "Korrelativ skalär proportionalsats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SUB-13-EX001",
+      "articleId": "IT-SUB-13",
+      "claimIds": [
+        "IT-SUB-13-C001",
+        "IT-SUB-13-C002"
+      ],
+      "italian": "Andrò sicuramente al concerto, a meno che non sorgano imprevisti urgenti di lavoro.",
+      "swedish": "Jag går helt säkert på konserten, såvida det inte uppstår akuta oförutsedda arbetshinder.",
+      "analysis": "Förbehållssats med a meno che non och presens konjunktiv sorgano.",
+      "context": "Exklusiv förbehållssats med a meno che non.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-13-EX002",
+      "articleId": "IT-SUB-13",
+      "claimIds": [
+        "IT-SUB-13-C001",
+        "IT-SUB-13-C002"
+      ],
+      "italian": "Il trattato entrerà in vigore salvo che uno dei firmatari non sollevi obiezioni formali.",
+      "swedish": "Fördraget träder i kraft såvida inte en av undertecknarna reser formella invändningar.",
+      "analysis": "Exklusiv sats inledd med salvo che non och konjunktiv sollevi.",
+      "context": "Exklusivt förbehåll i juridisk kontext.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-13-EX003",
+      "articleId": "IT-SUB-13",
+      "claimIds": [
+        "IT-SUB-13-C003"
+      ],
+      "italian": "Per quanto riguarda la gestione dei fondi, tutto si è svolto secondo la massima trasparenza.",
+      "swedish": "Vad gäller förvaltningen av fonderna har allt förlöpt med största öppenhet.",
+      "analysis": "Limitativ bisats inledd med per quanto riguarda.",
+      "context": "Limitativ sats för referensavgränsning.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-14-EX001",
+      "articleId": "IT-SUB-14",
+      "claimIds": [
+        "IT-SUB-14-C001"
+      ],
+      "italian": "Il direttore ha annunciato che la riunione è rinviata perché il relatore ha perso la coincidenza.",
+      "swedish": "Direktören meddelade att mötet skjuts upp därför att föredragshållaren missade sin anslutning.",
+      "analysis": "Komplex period med 1:a gradens objektsats (che la riunione...) och 2:a gradens kausalsats (perché il relatore...).",
+      "context": "Periodbyggnad med underordningsgrader (1:a och 2:a graden).",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-14-EX002",
+      "articleId": "IT-SUB-14",
+      "claimIds": [
+        "IT-SUB-14-C002"
+      ],
+      "italian": "Spero che tu stia bene e che tu abbia passato un felice fine settimana in famiglia.",
+      "swedish": "Jag hoppas att du mår bra och att du har haft en fin helg med familjen.",
+      "analysis": "Två samordnade objektsatser av 1:a graden under samma matrixverb spero.",
+      "context": "Samordnade bisatser av samma grad.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-14-EX003",
+      "articleId": "IT-SUB-14",
+      "claimIds": [
+        "IT-SUB-14-C001",
+        "IT-SUB-14-C003"
+      ],
+      "italian": "Sebbene la pioggia cadesse incessante, i volontari hanno continuato a scavare, poiché sapevano che ogni minuto era prezioso.",
+      "swedish": "Trots att regnet föll oavbrutet fortsatte de frivilliga att gräva, eftersom de visste att varje minut var dyrbar.",
+      "analysis": "Flergradig hypotaktisk period: koncessiv bisats (1:a graden) + huvudsats + kausalsats (1:a graden) + objektsats (2:a graden).",
+      "context": "Komplex hypotaktisk period med flera underordningsnivåer.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
     }
   ]
 }

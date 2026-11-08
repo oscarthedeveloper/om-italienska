@@ -1037,6 +1037,416 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-SUB-11-C001",
+      "articleId": "IT-SUB-11",
+      "moduleId": "SUB",
+      "statement": "Komparativa bisatser etablerar en jämförelse av olikhet (maggioranza/minoranza: più/meno... di quanto / che) eller likhet (uguaglianza: tanto... quanto, così... come) med avseende på en egenskap eller handling i huvudsatsen.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §237–251",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 439–465",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "proposizioni comparative di maggioranza, minoranza e uguaglianza"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-11-C002",
+      "articleId": "IT-SUB-11",
+      "moduleId": "SUB",
+      "statement": "Vid komparativa satser av olikhet styr komplementeraren di quanto eller di quello che obligatoriskt konjunktiv i standardnormen (eller indikativ vid rent konstaterande av fakta), och kan i skrift åtföljas av ett expletivt/pleonastiskt non (più intelligente di quanto non credessi).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §242–248",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 416–424",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formal"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "comparative di disuguaglianza con congiuntivo e non pleonastico"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-11-C003",
+      "articleId": "IT-SUB-11",
+      "moduleId": "SUB",
+      "statement": "Komparativa satser av likhet (tanto... quanto, così... come) konstrueras normalt med indikativ, eftersom de jämställer två faktiska storheter utan modal distansering (Lavora tanto quanto guadagna).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §249–251",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 420–423",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "comparative di uguaglianza con indicativo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-12-C001",
+      "articleId": "IT-SUB-12",
+      "moduleId": "SUB",
+      "statement": "Proportionella bisatser uttrycker en gradvis, parallell progression mellan huvudsatsens och bisatsens handlingar, och introduceras typiskt av tidsadverbiella lokutioner som a mano a mano che, man mano che, via via che.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §252–257",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 466–478",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "proposizioni proporzionali con man mano che, via via che"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-12-C002",
+      "articleId": "IT-SUB-12",
+      "moduleId": "SUB",
+      "statement": "Modus i proportionella satser är i regel indikativ eftersom relationen beskriver en observerbar process eller progression i realtid eller historisk tid (A mano a mano che salivamo, l'aria diventava più rarefatta).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §254",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 425–428",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "modo indicativo nelle proposizioni proporzionali"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-12-C003",
+      "articleId": "IT-SUB-12",
+      "moduleId": "SUB",
+      "statement": "Korrelativa proportionella konstruktioner kan även bildas med strukturen quanto più / meno... tanto più / meno, vilket kombinerar komparativ skala med parallell ackumulation (Quanto più leggi, tanto più impari).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §256",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 472–476",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "proporzionali correlative scalari: quanto più... tanto più"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-13-C001",
+      "articleId": "IT-SUB-13",
+      "moduleId": "SUB",
+      "statement": "Exklusiva och förbehållande bisatser (eccettuative/esclusive) introducerar en inskränkning, ett undantag eller ett villkorligt förbehåll till huvudsatsens giltighet genom fraser som a meno che non, salvo che, eccetto che, tranne che, fuorché.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §258–268",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 479–495",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "proposizioni eccettuative ed esclusive"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-13-C002",
+      "articleId": "IT-SUB-13",
+      "moduleId": "SUB",
+      "statement": "Konjunktionen a meno che (non) fordrar obligatoriskt konjunktiv och bär ett fakultativt men normerat expletivt non utan att satsen blir semantiskt negativ (Partiremo domani, a meno che non piova = Vi reser imorgon om det inte regnar).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §261–263",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 430–433",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "a meno che non con congiuntivo e non espletivo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-13-C003",
+      "articleId": "IT-SUB-13",
+      "moduleId": "SUB",
+      "statement": "Limitative bisatser (begränsningssatser) inledda med per quanto, per quel che, a quanto specificerar det referensområde inom vilket påståendet gäller och konstrueras med indikativ vid kunskap/fakta (per quanto ne so) eller konjunktiv vid osäkerhet.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §265–268",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 429–434",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "proposizioni limitative con per quanto, per quel che"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-14-C001",
+      "articleId": "IT-SUB-14",
+      "moduleId": "SUB",
+      "statement": "En italiensk komplex mening (periodo) organiseras hierarkiskt kring en huvudsats (proposizione principale/reggente) och underordnade satser av varierande grad (1:a graden direkt under matrix, 2:a graden under 1:a gradens bisats osv.).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §1–15, §269–285",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 11–35, s. 496–515",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "gerarchia dei gradi di subordinazione nel periodo complesso"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-14-C002",
+      "articleId": "IT-SUB-14",
+      "moduleId": "SUB",
+      "statement": "Bisatser av samma grad kan samordnas parataktiskt (coordinazione tra subordinate) genom kopulativa eller disjunktiva konjunktioner (e, ma, o) och delar då ofta komplementerare eller styrs av samma matrixverb.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §16–28",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 435–445",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "coordinazione di proposizioni subordinate dello stesso grado"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-14-C003",
+      "articleId": "IT-SUB-14",
+      "moduleId": "SUB",
+      "statement": "I skriven italiensk stilistik varieras periodens arkitektur mellan hypotaktisk arkitektur (komplex förgrening med inskjutna satser) och parataktisk rytm, där interpunktion och tempuskoherens (consecutio temporum) garanterar textuell sammanhållning.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §280–288",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 445–450",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formal"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "architettura ipotattica e coerenza testuale del periodo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

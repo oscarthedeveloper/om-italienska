@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 51 klar (Modul SUB Del 2: IT-SUB-06..10 klara — 288 artiklar validerade, 72,7 % nått!)
+Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 52 klar (Modul SUB Del 3: IT-SUB-11..14 klara — MODUL SUB FULLBORDAD TILL 100 %! 292 artiklar validerade, 73,7 % nått!)
 
 ## 1. Övergripande lägesbild
 
@@ -8,9 +8,9 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 51 klar (Modul SUB
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 5 (Produktionsvåg 3: Satslära, modalitet och hypotax)** — 97 artiklar över 8 moduler.
-- **Producerade artiklar:** **288 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 78 i Våg 3).
-- **Milstolpe:** Projektet uppgår nu till **72,7 %** (288 av 396 artiklar i hela referensgrammatiken).
-- **Fullbordade moduler (100 % klara — 21 av 31 moduler):**
+- **Producerade artiklar:** **292 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 82 i Våg 3).
+- **Milstolpe:** Projektet uppgår nu till **73,7 %** (292 av 396 artiklar i hela referensgrammatiken — 22 fullbordade moduler!).
+- **Fullbordade moduler (100 % klara — 22 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
   - **Modul ORT (Ortografi och interpunktion):** 12 av 12 klara (**100 %**)
@@ -35,8 +35,8 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 51 klar (Modul SUB
 - **Pågående modul i Våg 3:**
   - **Modul SUB (Bisatser och periodbyggnad):** 10 av 14 artiklar klara (`IT-SUB-01..10`).
 - **Kommande etapp i Våg 3:**
-  - **Modul SUB Del 3 (FINAL FÖR MODUL SUB):** `IT-SUB-11..14` (4 artiklar: Komparativa bisatser; Proportionella konstruktioner; Exklusiva satser; Periodbyggnad och textens bisatshierarki — fullbordar modulen till 14 av 14, 100 %, och tar projektet till 292 artiklar, 73,7 %!).
-- **Valideringsresultat:** **0 fel, 0 varningar** (288 artiklar, 798 claims, 893 exempel, 562 övningar, 70 källor).
+  - **Modul REL Del 1:** `IT-REL-01..05` (5 artiklar: Restriktiva och appositiva relativsatser; Che som relativ; Cui med och utan preposition; Il quale-paradigmet; Possessiv relativ med cui — tar projektet till 297 artiklar, 75,0 %!).
+- **Valideringsresultat:** **0 fel, 0 varningar** (292 artiklar, 810 claims, 905 exempel, 570 övningar, 70 källor).
 
 ## 2. Status per artikelgrupp och fas
 

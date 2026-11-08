@@ -1,19 +1,20 @@
-# Nästa etapp: Batch 52 — Modul SUB Del 3 (IT-SUB-11..14: Komparativa bisatser, proportionella konstruktioner, exklusiva satser och bisatshierarki — FINAL FÖR MODUL SUB!)
+# Nästa etapp: Batch 53 — Modul REL Del 1 (IT-REL-01..05: Restriktiva/appositiva satser, che, cui, il quale och possessiv relativ)
 
 ## Mål
-Fullborda **Modul SUB (Bisatser och periodbyggnad)** inom **Produktionsvåg 3** genom att författa och validera de sista 4 artiklarna (`IT-SUB-11` t.o.m. `IT-SUB-14`). Därmed blir Modul SUB projektets **22:a fullbordade modul (14 av 14 artiklar, 100 %)**, och projektet når **292 validerade artiklar (73,7 %)**.
+Inleda **Modul REL (Relativsatser och relativpronomen)** inom **Produktionsvåg 3** genom att författa och validera de första 5 artiklarna (`IT-REL-01` t.o.m. `IT-REL-05`). Därmed når modulen 5 av 10 artiklar, och projektet når **297 validerade artiklar (75,0 % — exakt tre fjärdedelar av hela referensgrammatiken!)**.
 
-## Omfattning i Batch 52
-1. **IT-SUB-11: Komparativa bisatser** (*Le proposizioni comparative*: jämförelser med *più... di quanto / che non*, *meno... di quanto*, *tanto... quanto*, *così... come*; modusval mellan konjunktiv och indikativ, pleonastiskt *non*).
-2. **IT-SUB-12: Proportionella konstruktioner** (*Le proposizioni correlative e proporzionali*: parallell utveckling med *a mano a mano che, man mano che, via via che, quanto più... tanto più*; tempus och ordföljd).
-3. **IT-SUB-13: Exklusiva och förbehållssatser** (*Le proposizioni eccettuative, limitative ed esclusive*: undantag och begränsningar med *senza che, salvo che, a meno che non, tranne che, fuorché, per quanto*; negerat förbehåll och konjunktiv).
-4. **IT-SUB-14: Textens bisatshierarki och periodbyggnad** (*La struttura del periodo e la gerarchia ipotattica*: periodens arkitektur, huvudsatser, samordnade bisatser, underordningsgrader (1:a, 2:a, 3:e graden), parenteser och textrytm).
+## Omfattning i Batch 53
+1. **IT-REL-01: Restriktiva och appositiva relativsatser** (*Frasi relative restrittive ed esplicative/appositive*: distinktion, intonation, interpunktion och syntaktisk funktion).
+2. **IT-REL-02: Che som relativ** (*Il relativo che*: subjekts- och direktobjektsfunktion, invariable egenskaper, talspråkligt relativt *che*).
+3. **IT-REL-03: Cui med och utan preposition** (*Il relativo cui*: indirekt komplement med prepositioner, dativfunktion utan preposition *a cui / cui*).
+4. **IT-REL-04: Il quale-paradigmet** (*Il relativo il quale/la quale/i quali/le quali*: morfologisk kongruens, disambiguering vid dubbla korrelat och register).
+5. **IT-REL-05: Possessiv relativ med cui** (*Il relativo possessivo con articolo + cui*: *il cui, la cui, i cui, le cui*; ordföljd och kongruens med det ägda substantivet).
 
-## Arbetsmoment i Batch 52
-1. Berika `content/claims/SUB.json` med 12 atomära claims för `IT-SUB-11..14` med verifierbara källreferenser (Serianni, GGIC, Salvi & Vanelli, Treccani).
-2. Berika `content/examples/SUB.json` med 12 autentiska språkexempel med glosor och syntaktisk analys.
-3. Berika `content/exercises/SUB.json` med 8 pedagogiska flervalsuppgifter med fullständiga svarsförklaringar och distinkt feedback.
-4. Författa de 4 MDX-artiklarna i `content/articles/SUB/` enligt tiopunktskontraktet.
+## Arbetsmoment i Batch 53
+1. Berika `content/claims/REL.json` med 15 atomära claims för `IT-REL-01..05` med verifierbara källreferenser (Serianni, GGIC, Salvi & Vanelli, Cinque).
+2. Berika `content/examples/REL.json` med 15 autentiska språkexempel med glosor och syntaktisk analys.
+3. Berika `content/exercises/REL.json` med 10 pedagogiska flervalsuppgifter med fullständiga svarsförklaringar och distinkt feedback.
+4. Författa de 5 MDX-artiklarna i `content/articles/REL/` enligt tiopunktskontraktet.
 5. Sätta status till `"drafted"` och uppdatera granskningsmetadata i `content/registry/articles.json`.
-6. Köra valideringsskriptet `scripts/validate-content.js` (Mål: 292 artiklar, 0 fel, 0 varningar).
+6. Köra valideringsskriptet `scripts/validate-content.js` (Mål: 297 artiklar, 0 fel, 0 varningar).
 7. Uppdatera `planning/STATUS.md` och committa till git.
