@@ -637,6 +637,132 @@
       "category": "editorial",
       "register": "literary",
       "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-14-EX001",
+      "articleId": "IT-SYN-14",
+      "claimIds": [
+        "IT-SYN-14-C001"
+      ],
+      "italian": "Maria ha comprato tre libri e Lucia ne ha comprati due.",
+      "swedish": "Maria köpte tre böcker och Lucia köpte två [av dem].",
+      "analysis": "Nominal ellips (N-drop) av substantivet libri, syntaktiskt licensierad av partitiven ne och räkneordet due.",
+      "context": "Nominal ellips med partitivklitika.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-14-EX002",
+      "articleId": "IT-SYN-14",
+      "claimIds": [
+        "IT-SYN-14-C002"
+      ],
+      "italian": "Marco studia fisica a Bologna e sua sorella medicina a Padova.",
+      "swedish": "Marco studerar fysik i Bologna och hans syster medicin i Padova.",
+      "analysis": "Klassisk verbal gapping i samordnad sats: verbet studia utelämnas i det andra ledet under parallellism.",
+      "context": "Verbal gapping i samordning.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-14-EX003",
+      "articleId": "IT-SYN-14",
+      "claimIds": [
+        "IT-SYN-14-C003"
+      ],
+      "italian": "Ieri è arrivato un pacco anonimo, ma nessuno sa da chi.",
+      "swedish": "Igår kom ett anonymt paket, men ingen vet från vem [det skickades].",
+      "analysis": "Sluicing i indirekt interrogativ bisats: hela IP:t stryks och lämnar enbart PP-frågeledet da chi kvar i CP.",
+      "context": "Interrogativ sluicing.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-15-EX001",
+      "articleId": "IT-SYN-15",
+      "claimIds": [
+        "IT-SYN-15-C001"
+      ],
+      "italian": "Questo progetto, a mio modesto parere, merita un finanziamento prioritario.",
+      "swedish": "Detta projekt förtjänar, enligt min blygsamma mening, prioriterad finansiering.",
+      "analysis": "Prepositionell parentes (inciso) avgränsad med kommatecken, fungerande som modal talarkommentar.",
+      "context": "Parentetiskt inskott avgränsat med kommatecken.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-15-EX002",
+      "articleId": "IT-SYN-15",
+      "claimIds": [
+        "IT-SYN-15-C002"
+      ],
+      "italian": "La riforma, credo, sarà approvata entro la fine dell'anno dal parlamento.",
+      "swedish": "Reformen kommer, tror jag, att godkännas av parlamentet före årets slut.",
+      "analysis": "Epistemisk verbal parentes credo utan komplementerare che; påverkar inte matrixsatsens indikativfuturum.",
+      "context": "Epistemisk parentessats utan che.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-15-EX003",
+      "articleId": "IT-SYN-15",
+      "claimIds": [
+        "IT-SYN-15-C003"
+      ],
+      "italian": "«Non abbiamo più tempo», ribatté il capitano con voce ferma.",
+      "swedish": "”Vi har inte mer tid”, invände kaptenen med fast röst.",
+      "analysis": "Inquit-sats i anföring med obligatorisk subjekt-verbinversion (ribatté [V] il capitano [S]).",
+      "context": "Anföringssats med obligatorisk VS-ordföljd.",
+      "category": "editorial",
+      "register": "literary",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-16-EX001",
+      "articleId": "IT-SYN-16",
+      "claimIds": [
+        "IT-SYN-16-C001"
+      ],
+      "italian": "Il direttore ha annunciato che intende nominare una commissione che esamini le proposte prima che scada il bando.",
+      "swedish": "Direktören meddelade att han avser att utse en kommission som ska granska förslagen innan ansökningstiden löper ut.",
+      "analysis": "Hierarkisk hypotaktisk kedja i fyra led: matrix -> deklarativ che-sats -> relativ che-sats -> temporal prima che-sats.",
+      "context": "Flerledad syntaktisk inbäddning.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-16-EX002",
+      "articleId": "IT-SYN-16",
+      "claimIds": [
+        "IT-SYN-16-C002"
+      ],
+      "italian": "È emersa chiaramente durante il dibattito l'esigenza di riformare l'intero apparato burocratico dello Stato.",
+      "swedish": "Under debatten framkom tydligt behovet av att reformera hela statens byråkratiska apparat.",
+      "analysis": "Extraposition av tungt subjekt (l'esigenza...) till satsens absoluta högerperiferi (end weight).",
+      "context": "Extraposition av tung nominalfras.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-16-EX003",
+      "articleId": "IT-SYN-16",
+      "claimIds": [
+        "IT-SYN-16-C003"
+      ],
+      "italian": "Sebbene le condizioni economiche fossero avverse, la dirigenza decise di proseguire le trattative.",
+      "swedish": "Även om de ekonomiska villkoren var ogynnsamma beslutade ledningen att fullfölja förhandlingarna.",
+      "analysis": "Klassisk hypotaktisk period med protasis (koncessiv bisats med konjunktiv) och apodosis (huvudsats med infinitivalt komplement).",
+      "context": "Periodisk satsbyggnad med protasis och apodosis.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SERIANNI-1989"
     }
   ]
 }

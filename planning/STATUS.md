@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 46 klar (Modul SYN Del 3: IT-SYN-10..13 klara — 265 artiklar validerade, 66,9 % nått!)
+Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 47 klar (Modul SYN FULLBORDAD 100 %: IT-SYN-14..16 klara — 268 artiklar validerade, 67,7 % nått!)
 
 ## 1. Övergripande lägesbild
 
@@ -8,9 +8,9 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 46 klar (Modul SYN
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 5 (Produktionsvåg 3: Satslära, modalitet och hypotax)** — 97 artiklar över 8 moduler.
-- **Producerade artiklar:** **265 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 55 i Våg 3).
-- **Milstolpe:** Projektet uppgår nu till **66,9 %** (265 av 396 artiklar i hela referensgrammatiken).
-- **Fullbordade moduler (100 % klara — 19 av 31 moduler):**
+- **Producerade artiklar:** **268 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 58 i Våg 3).
+- **Milstolpe:** Projektet uppgår nu till **67,7 %** (268 av 396 artiklar i hela referensgrammatiken).
+- **Fullbordade moduler (100 % klara — 20 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
   - **Modul ORT (Ortografi och interpunktion):** 12 av 12 klara (**100 %**)
@@ -30,11 +30,10 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 46 klar (Modul SYN
   - **Modul MOD (Modus, modalitet och imperativ):** 16 av 16 klara (**100 %**)
   - **Modul SI (Klitikan si, diates och opersonliga konstruktioner):** 14 av 14 klara (**100 %**)
   - **Modul INF (Infinita verbformer: infinitivo, gerundio, participio):** 12 av 12 klara (**100 %**)
-- **Pågående modul i Våg 3:**
-  - **Modul SYN (Satsstruktur och ordföljd):** 13 av 16 artiklar klara (`IT-SYN-01..13`).
-- **Kommande etapp i Våg 3:**
-  - **Modul SYN Del 4 (FINAL FÖR MODUL SYN):** `IT-SYN-14..16` (3 artiklar: Ellips; Insatser och parentetiska satser; Inbäddning och komplexitet — vilket fullbordar modulen till 100 % och tar projektet till 268 artiklar, 67,7 %!).
-- **Valideringsresultat:** **0 fel, 0 varningar** (265 artiklar, 729 claims, 824 exempel, 516 övningar, 70 källor).
+  - **Modul SYN (Satsstruktur och ordföljd):** 16 av 16 klara (**100 %**)
+- **Kommande modul i Våg 3:**
+  - **Modul AGR (Kongruens och nominalfrasens gränsfall):** 0 av 10 artiklar klara (`IT-AGR-01..10`).
+- **Valideringsresultat:** **0 fel, 0 varningar** (268 artiklar, 738 claims, 833 exempel, 522 övningar, 70 källor).
 
 ## 2. Status per artikelgrupp och fas
 
@@ -60,5 +59,6 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 46 klar (Modul SYN
 | **Våg 3: MOD (Modus & modalitet)** | IT-MOD-01 t.o.m. IT-MOD-16 (**100 % KLAR**) | 16 | 16 | 16 | 16 | 16 |
 | **Våg 3: SI (Klitikan si & diates)** | IT-SI-01 t.o.m. IT-SI-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
 | **Våg 3: INF (Infinita verbformer)** | IT-INF-01 t.o.m. IT-INF-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 3: SYN (Satsstruktur & ordföljd)** | IT-SYN-01 t.o.m. IT-SYN-13 (13 av 16)  | 16 | 13 | 13 | 13 | 13 |
-| **Våg 3: Övriga moduler** | AGR, SUB, REL, HYP | 46 | 0 | 0 | 0 | 0 |
+| **Våg 3: SYN (Satsstruktur & ordföljd)** | IT-SYN-01 t.o.m. IT-SYN-16 (**100 % KLAR**) | 16 | 16 | 16 | 16 | 16 |
+| **Våg 3: AGR (Kongruens och gränsfall)** | IT-AGR-01 t.o.m. IT-AGR-10 (0 av 10)   | 10 | 0 | 0 | 0 | 0 |
+| **Våg 3: Övriga moduler** | SUB, REL, HYP | 36 | 0 | 0 | 0 | 0 |

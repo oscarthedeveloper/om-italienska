@@ -1,0 +1,248 @@
+---
+id: "IT-SYN-14"
+title: "Ellips"
+slug: "ellips"
+moduleId: "SYN"
+wave: 3
+level: "B2"
+prerequisites: ["VAL", "CLI", "ADV"]
+summary: "Syntaktisk och diskursiv analys av ellips (ellissi) i italienska: nominal ellips (N-drop och licensiering via partitiven ne), verbal ellips (gapping och stripping), sluicing samt fragmentssvar under villkor om återställbarhet."
+reviewStatus: "drafted"
+---
+
+## 1. Situation och funktion
+
+Ellips (*ellissi*) innebär att syntaktiskt och semantiskt nödvändiga element utelämnas ur yttrandet utan att yttrandets förståelse eller grammatikalitet raseras. 
+
+I naturligt språk fungerar ellips som en avgörande princip för **språklig ekonomi** (*economia linguistica*): talaren slipper upprepa redan aktiverad information, vilket ökar kommunikationens tempo och dynamik.
+
+Jämför följande strukturer:
+1. *Maria ha comprato tre libri e Lucia ne ha comprati due [libri].* (Nominal ellips med partitivklitika).
+2. *Gianni beve un espresso e Paolo [beve] una spremuta.* (Verbal gapping i samordnad sats).
+3. *Qualcuno ha bussato alla porta, ma non so chi [abbia bussato alla porta].* (Sluicing i indirekt fråga).
+
+Det grundläggande kravet för att ellips ska vara tillåten i italienskan är **strikt återställbarhet (*recuperabilità*)**: det utelämnade elementet måste kunna rekonstrueras entydigt antingen ur den omedelbara språkliga kontexten (anaforsellips) eller ur den situationella kontexten (deiktisk ellips).
+
+## 2. Kärnregel och systematik
+
+Italiensk ellips indelas i tre syntaktiska huvuddomäner (Serianni 1989; GGIC Vol. II; Salvi & Vanelli 2004):
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│                   HUVUDTYPER AV ELLIPS I ITALIENSKAN                  │
+├──────────────────┬──────────────────────────┬──────────────────────────┤
+│ Typ av ellips    │ Syntaktisk mekanism      │ Konkret exempel          │
+├──────────────────┼──────────────────────────┼──────────────────────────┤
+│ 1. Nominal       │ Nollsubstantiv (N-drop)  │ Ne ho presi due [NP e].  │
+│    ellips        │ licensierat av "ne" / det│ Ho preferito quella rossa│
+├──────────────────┼──────────────────────────┼──────────────────────────┤
+│ 2. Verbal        │ Gapping (verb stryks     │ Marco legge Dante e      │
+│    ellips        │ i samordnad konjunkt)    │ Lucia Petrarca.          │
+├──────────────────┼──────────────────────────┼──────────────────────────┤
+│ 3. Stripping     │ Hela predikatet stryks   │ Gianni parte domani,     │
+│    (bare arg.)   │ utom ett led + partikel  │ e anche Paolo.           │
+├──────────────────┼──────────────────────────┼──────────────────────────┤
+│ 4. Sluicing      │ Interrogativ IP stryks,  │ Ha telefonato, ma        │
+│    (fråge-ellips)│ enbart frågeord bevaras  │ non so perché.           │
+├──────────────────┼──────────────────────────┼──────────────────────────┤
+│ 5. Fragmentssvar │ Isolerat argument i      │ «Chi viene?» — «Mario.»  │
+│    i dialoger    │ svar på direkt fråga     │                          │
+└──────────────────┴──────────────────────────┴──────────────────────────┘
+```
+
+---
+
+### 1. Nominal ellips och klitikan *ne*
+Till skillnad från svenskan kan italienskan inte lämna ett substantiv tomt efter ett räkneord eller en kvantifikator utan särskilt syntaktiskt stöd. Om substantivet utelämnas ur ett direkt objekt **måste partitivklitikan *ne* obligatoriskt infogas framför verbet**:
+- *Quanti caffè hai bevuto?* $\rightarrow$ ***Ne** ho bevuti due [caffè].*
+- *\*Ho bevuto due.* (Ogrammatiskt på standarditalienska utan *ne*!).
+
+Vid demonstrativa pronomen eller adjektiv med bestämd artikel fungerar determinativet i sig som licensierande stöd:
+- *Preferisci la macchina blu o [quella rossa $e$]?*
+
+---
+
+### 2. Verbal ellips vid samordning: Gapping och Stripping
+- **Gapping (ellissi a catena):** Verbet i den andra konjunkten stryks under förutsättning att argumentstrukturen är parallell:
+  - *[Pietro studia legge a Bologna] e [suo cugino medicina a Padova].*
+  - Gapping tolererar inte asymmetriska tempus- eller modalitetsbrott.
+- **Stripping:** Hela påståendet utom ett fokuserat argument stryks, ofta ackompanjerat av fokuserande partiklar såsom *anche, neppure, nemmeno, invece*:
+  - *Luca ha superato l'esame, e anche Francesca [ha superato l'esame].*
+
+---
+
+### 3. Sluicing och fragment
+Vid sluicing flyttas ett frågeord till komplementerarpositionen (*Spec-CP*), varpå hela den underordnade satskärnan (*IP/TP*) stryks under syntaktisk identitet med förregående sats:
+- *Qualcuno ha rubato i documenti, ma la polizia ignora $[\text{CP} \ \text{chi}_i \ [\text{IP} \ \cancel{\text{abbia rubato i documenti}} \ t_i \ ]]$.*
+
+## 3. Analyserat grundexempel
+
+Nedan analyseras de tre centrala ellipsmekanismerna i autentiska strukturer:
+
+### Exempel 1: Nominal ellips licensierad av partitiven *ne*
+`IT-SYN-14-EX001`
+> *Maria ha comprato tre libri e Lucia ne ha comprati due.*
+> ("Maria köpte tre böcker och Lucia köpte två [av dem].")
+
+```
+[S Maria] [VP ha comprato [NP tre libri]] e [S Lucia] [VP ne_i ha comprati [NP due [N e_i]]].
+```
+- **Morfosyntaktisk analys:**
+  - *tre libri:* Full nominalfras med räkneord och substantiv i första satsen.
+  - *ne:* Klitisk partitiv som återtar det semantiska innehållet *libri*.
+  - *comprati:* Participet tvingas till maskulinum pluralis (*-i*) på grund av klitikan *ne*.
+  - *due [e]:* Kvantifieraren styr ett tomt nominalt hål (*empty category $e$*).
+- **Syntaktisk slutsats:** Utan *ne* kollapsar strukturen. *Ne* fungerar som en syntaktisk positionsmarkör för det utelämnade substantivhuvudet.
+
+---
+
+### Exempel 2: Verbal gapping i samordnad koordinationssats
+`IT-SYN-14-EX002`
+> *Marco studia fisica a Bologna e sua sorella medicina a Padova.*
+> ("Marco studerar fysik i Bologna och hans syster medicin i Padova.")
+
+```
+[CoordP [IP Marco [VP studia [NP fisica] [PP a Bologna]]] e [IP sua sorella [VP [V e] [NP medicina] [PP a Padova]]]].
+```
+- **Morfosyntaktisk analys:**
+  - Matrixsatsen etablerar mönstret: Subjekt ($NP_1$) + Finit verb ($V$) + Direkt objekt ($NP_2$) + Platsadverbial ($PP$).
+  - Den samordnade satsen behåller exakt samma konstituentföljd ($NP_1$ + $NP_2$ + $PP$), men verbet *studia* realiseras som en fonetiskt nollställd nod ($[V \ e]$).
+- **Syntaktisk slutsats:** Gapping fordrar absolut strukturell parallellism. Om den andra satsen hade infört ett transitivt verb med annan diates eller valens, hade ellipsen varit blockerad.
+
+---
+
+### Exempel 3: Sluicing i interrogativ bisats
+`IT-SYN-14-EX003`
+> *Ieri è arrivato un pacco anonimo, ma nessuno sa da chi.*
+> ("Igår kom ett anonymt paket, men ingen vet från vem [det skickades].")
+
+```
+[IP Ieri è arrivato un pacco anonimo], ma [IP nessuno sa [CP [PP da chi]_k [IP e_k]]].
+```
+- **Morfosyntaktisk analys:**
+  - *da chi:* Prepositionsfras med frågeord som har flyttats till Spec-CP.
+  - *[IP e]:* Satskärnan (*sia stato spedito il pacco*) är fullständigt struken genom sluicing.
+- **Syntaktisk slutsats:** Sluicing bevarar prepositionsstyrningen intakt: eftersom källverbet kräver *da* (*spedito da qualcuno*), måste frågeordet i ellipsen behålla prepositionen (*da chi*, aldrig *\*chi* ensamt).
+
+## 4. Formellt mönster och struktur
+
+### 1. Strukturmodell för gapping
+
+```
+                   CoordP
+                  /      \
+                IP1      Coord'
+               /   \     /    \
+             NP1   VP1  Coord  IP2
+              |   /   \   |   /   \
+            Marco V   NP2 e NP1'  VP2
+                  |    |     |   /   \
+               studia...   sorella [V e] NP2'
+                                          |
+                                      medicina...
+```
+
+### 2. Rekonstruktionsvillkor vid sluicing
+$$\text{Första sats:} \ [\text{IP} \ \dots \ [\text{PP} \ \text{da qualcuno}] \ \dots]$$
+$$\text{Sluiced CP:} \ [\text{CP} \ [\text{PP} \ \text{da chi}]_i \ [\text{IP} \ \cancel{\text{sia stato spedito } t_i} \ ]]$$
+
+Om prepositionen raderas blir meningen agrammatisk:
+$$*[\text{CP} \ \text{Chi} \ [\text{IP} \ \cancel{\dots} \ ]]$$
+
+## 5. Fördjupning och specialfall
+
+### 1. Ellips av hjälpverbet (*Ellissi dell'ausiliare*)
+I italiensk skriftspråklig och litterär stil kan hjälpverbet *avere* eller *essere* utelämnas i det andra ledet när två sammansatta verbformer samordnas med samma subjekt:
+- *Gianni ha salutato i colleghi e [ha] lasciato l'ufficio.* (Fullt standard).
+- Om subjekten skiftar numerus eller verbformerna kräver olika hjälpverb är ellipsen däremot **strängt förbjuden**:
+  - *\*Marco è partito e i suoi fratelli arrivati.* (Fel! Måste heta: *e i suoi fratelli sono arrivati*).
+  - *\*Luca ha finito il lavoro ed andato a casa.* (Fel! *Avere* kan inte styra *andare*).
+
+### 2. Stripping och polaritetsmarkörer (*Sì / No*)
+Vid stripping kan enbart bekräftande eller nekande partiklar stå kvar:
+- *Pietro andrà al mare, ma Maria no [non andrà al mare].*
+- *Hai superato la prova? — Credo di sì.* (Här fungerar *di sì / di no* som ersättare för en hel deklarativ *che*-sats: *Credo che io l'abbia superata*).
+
+### 3. Pseudogapping och verbal komplementellips
+Italienskan saknar den engelska "VP-ellipsen" med hjälpverbet *do* (*John likes apples and Mary does too*). Italienskan kan aldrig använda *fare* på detta sätt:
+- Engelska: *\*Mary does too.*
+- Italienska (Stripping): *Gianni ama le mele e **anche Maria**.*
+- Italienska (Pro-form *lo*): *Gianni ha promesso di venire e **lo** farà.*
+
+## 6. Kontrastiva exempel
+
+Följande jämförelser belyser gränserna för vad som kan strykas:
+
+### A. Nominal ellips: Kravet på *ne*
+- **Korrekt (med partitivklitika):** *Ho visto molti film questo mese, ma Paolo **ne** ha visti solo due.*
+- **Agrammatiskt (saknar ne):** \**Ho visto molti film questo mese, ma Paolo ha visto solo due.*
+
+### B. Hjälpverbsellips vid skilda hjälpverb
+- **Korrekt (båda hjälpverben utsatta):** *Marco **è** caduto dalla bici e Francesca lo **ha** aiutato.*
+- **Agrammatiskt (försök till delat hjälpverb):** \**Marco è caduto dalla bici e Francesca aiutato.*
+
+### C. Prepositionsbevarande vid sluicing
+- **Korrekt (preposition bevarad):** *Stanno parlando di qualcosa, ma non so **di cosa**.*
+- **Agrammatiskt (preposition raderad):** \**Stanno parlando di qualcosa, ma non so cosa.*
+
+## 7. Vanliga fallgropar och felanalys
+
+### 1. Utelämnande av *ne* vid numeriska objekt
+Den enskilt vanligaste fallgropen för inlärare med germanska modersmål är att utelämna *ne* vid nominal ellips:
+- **Fel:** \**Vuoi delle mele? — Grazie, ho già comprato tre.*
+- **Korrekt:** *Vuoi delle mele? — Grazie, **ne** ho già comprate tre.*
+
+### 2. Asymmetrisk gapping med formkonflikt
+Om två satser har olika tempus eller ordföljd kan gapping inte tillämpas mekaniskt:
+- **Tveksamt/fel:** \**Ieri Marco studiava e domani Luca lavorerà.* (Kan inte reduceras till *\*Ieri Marco studiava e domani Luca*).
+
+### 3. Förväxling mellan *anche* och *anche io*
+I dialoger leder fragmentssvar ofta till fel personböjning:
+- *«Sono stanco.» — Fel: \*«Anche me.» — Korrekt: «Anche io.» / «Anch'io.»*
+
+## 8. Svensk kontrast och interferens
+
+Svenska och italienska skiljer sig fundamentalt åt i fråga om **nominal ellips och VP-ellips**:
+
+1. **Nominal ellips:**
+   - På svenska kan man utan problem säga: "Jag ville ha äpplen, så jag köpte tre." Substantivet "äpplen" utelämnas utan att något pronomen sätts in före verbet.
+   - På italienska är konstruktionen ovillkorligen knuten till klitikasystemet: det krävs ett *ne* framför verbet (*ne ho comprati tre*).
+
+2. **Verbal ellips och pro-verb:**
+   - På svenska är det vanligt att använda hjälperbet "göra" för att ersätta en verbalfras: "Per springer varje dag, och det gör Lisa också."
+   - På italienska är gapping eller stripping direkt med *anche* den naturliga lösningen (*...e anche Lisa*), eller användning av ackusativklitikan *lo* (*...e lo fa anche Lisa*).
+
+## 9. Översikt och tumregler
+
+```
+                 ELLIPSENS HUVUDREGLER
+ 
+  1. SUBSTANTIV SOM UPPLEVS UTELÄMNAT:
+     • Vid räkneord och mängdord: SÄTT ALLTID UT "NE"!
+       ✓ Ne voglio tre.
+       ✗ Voglio tre. (Grovt fel!)
+ 
+  2. SAMORDNAD GAPPING:
+     • Verbet kan strykas i sats 2 OM strukturen är helt parallell:
+       ✓ Mario legge un libro e Sara un giornale.
+ 
+  3. SLUICING (FRÅGE-ELLIPS):
+     • Prepositionen måste alltid följa med frågeordet:
+       ✓ Parla con qualcuno, ma non so CON CHI.
+       ✗ ...ma non so chi.
+ 
+  4. SVARSFRAGMENT:
+     • Subjektet behåller subjektsform:
+       ✓ «Chi lo sa?» — «Io!» (aldrig: *«Me!»)
+```
+
+## 10. Sammanfattning och källor
+
+Ellips (*ellissi*) i italienskan möjliggör utelämnande av syntaktiska konstituenter under förutsättning att elementen är fullständigt återställbara ur kontexten. Nominal ellips licensieras vid kvantifierade direkta objekt obligatoriskt av partitivklitikan *ne*, vilken i sin tur utlöser participkongruens. Verbal ellips vid samordning realiseras som gapping (bortfall av finit verb) eller stripping (bortfall av predikat med bevarande av fokuspartikel). Vid sluicing raderas hela komplementsatsen med undantag för ett frågeord i Spec-CP, varvid nödvändiga prepositioner obligatoriskt bevaras.
+
+### Källhänvisningar
+- **Serianni, Luca (1989):** *Grammatica italiana*, UTET, Torino. Cap. IV, §131–138 ("L'ellissi nominale e verbale").
+- **Grande grammatica italiana di consultazione (GGIC) (1991):** Red. Lorenzo Renzi, Giampaolo Salvi, Anna Cardinaletti, Il Mulino, Bologna. Vol. II, s. 345–385 ("Le strutture ellittiche: gapping, stripping e sluicing").
+- **Salvi, Giampaolo & Vanelli, Laura (2004):** *Nuova grammatica italiana*, Il Mulino, Bologna. Cap. 2, s. 240–258 ("La coordinazione, l'ellissi e le risposte a frammento").
+- **Merchant, Jason (2001):** *The Syntax of Silence: Sluicing, Islands, and the Theory of Ellipsis*, Oxford University Press.
+- **Cinque, Guglielmo (1990):** *Types of A'-Dependencies*, MIT Press, Cambridge (MA). Särskilt kapitel 3 om tomma kategorier och återställbarhet.

@@ -922,6 +922,210 @@
       ],
       "solution": "Verbet kongruerar enbart med det första, närmast stående subjektet (Mario i singular) vid postverbal placering.",
       "explanation": "När samordnade subjekt står efter verbet (särskilt vid inackusativa och presentationella verb) tillåter italienskan 'accordo di vicinanza' (närhetskongruens), där verbet anpassas till det första subjektet: 'È arrivato Mario e i suoi cugini'."
+    },
+    {
+      "exerciseId": "IT-SYN-14-Q001",
+      "articleId": "IT-SYN-14",
+      "claimIds": [
+        "IT-SYN-14-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera den syntaktiska mekanismen i meningen.",
+      "prompt": "Vilken typ av ellips representerar satsen: 'Gianni beve un espresso e Paolo una spremuta'?",
+      "options": [
+        {
+          "text": "Gapping (verbal ellips i samordnad sats där verbet stryks under parallellism)",
+          "correct": true,
+          "feedback": "Korrekt! Gapping innebär att ett identiskt verb utelämnas i det andra samordnade ledet."
+        },
+        {
+          "text": "Sluicing (strykning av en hel interrogativ bisats)",
+          "correct": false,
+          "feedback": "Felaktigt. Sluicing rör indirekta frågor, inte samordnade nominalobjekt."
+        },
+        {
+          "text": "Vänsterdislokation med klitiskt återupptagande",
+          "correct": false,
+          "feedback": "Felaktigt. Inget led har flyttats till vänster och ingen klitika förekommer."
+        },
+        {
+          "text": "Stripping med fokuspartikel",
+          "correct": false,
+          "feedback": "Felaktigt. Stripping kräver fokuserande partiklar såsom anche eller neppure."
+        }
+      ],
+      "solution": "Gapping (verbal ellips i samordnad sats där verbet stryks under parallellism)",
+      "explanation": "I meningen stryks verbet 'beve' i den andra konjunkten: 'Gianni beve un espresso e Paolo [beve] una spremuta'. Detta kallas gapping på fackspråk."
+    },
+    {
+      "exerciseId": "IT-SYN-14-Q002",
+      "articleId": "IT-SYN-14",
+      "claimIds": [
+        "IT-SYN-14-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt italiensk formulering för nominal ellips.",
+      "prompt": "Hur uttrycks nominal ellips av 'mele' (äpplen) korrekt: 'Ho comprato sei mele e Pietro ______'?",
+      "options": [
+        {
+          "text": "ne ha comprate quattro (med partitiven ne och participkongruens)",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan kräver partitivklitikan ne för att licensiera nominal ellips vid räkneord, och participet kongruerar (comprate)."
+        },
+        {
+          "text": "ha comprato quattro (utan ne)",
+          "correct": false,
+          "feedback": "Felaktigt. Utan ne är meningen agrammatisk eller oidiomatisk i standarditalienska."
+        },
+        {
+          "text": "le ha comprato quattro (med ackusativklitika)",
+          "correct": false,
+          "feedback": "Felaktigt. Ackusativklitikan le kan inte kombineras med ett numeriskt kvantifierat restled."
+        },
+        {
+          "text": "ha comprate quattro (utan klitika med kongruens)",
+          "correct": false,
+          "feedback": "Felaktigt. Participet kan inte kongruera utan föregående klitika."
+        }
+      ],
+      "solution": "ne ha comprate quattro (med partitiven ne och participkongruens)",
+      "explanation": "I italienskan licensieras nominal ellips vid kvantifierade objekt obligatoriskt av partitiven ne, som också framkallar participkongruens (comprate)."
+    },
+    {
+      "exerciseId": "IT-SYN-15-Q001",
+      "articleId": "IT-SYN-15",
+      "claimIds": [
+        "IT-SYN-15-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm ordföljden i en inskjuten anföringssats (clausola inquit).",
+      "prompt": "Vilken ordföljd är obligatorisk i anföringssatsen: '«Domani partiremo all'alba», ______'?",
+      "options": [
+        {
+          "text": "disse il capitano (Verb + Subjekt: obligatorisk inversion)",
+          "correct": true,
+          "feedback": "Korrekt! Inskjutna eller efterställda anföringssatser (inquit) fordrar obligatorisk inversion: V + S."
+        },
+        {
+          "text": "il capitano disse (Subjekt + Verb: rak ordföljd)",
+          "correct": false,
+          "feedback": "Felaktigt. Rak ordföljd i efterställd inquit uppfattas som oidiomatiskt eller stilistiskt felaktigt."
+        },
+        {
+          "text": "che il capitano disse (med underordnande che)",
+          "correct": false,
+          "feedback": "Felaktigt. Direkt anföring tar inte komplementeraren che."
+        },
+        {
+          "text": "avendo detto il capitano (gerundiumkonstruktion)",
+          "correct": false,
+          "feedback": "Felaktigt. Anföringssatsen ska innehålla ett finit verb."
+        }
+      ],
+      "solution": "disse il capitano (Verb + Subjekt: obligatorisk inversion)",
+      "explanation": "I italiensk narrativ syntax kräver parentetiska anföringssatser (inquit-satser) obligatorisk inversion: predikatet föregår subjektet ('disse il capitano')."
+    },
+    {
+      "exerciseId": "IT-SYN-15-Q002",
+      "articleId": "IT-SYN-15",
+      "claimIds": [
+        "IT-SYN-15-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan epistemisk parentes och styrande matrisverb.",
+      "prompt": "Vad kännetecknar 'credo' i meningen: 'Il treno, credo, arriverà in ritardo' jämfört med 'Credo che il treno arrivi in ritardo'?",
+      "options": [
+        {
+          "text": "I parentetisk ställning styr inte 'credo' någon konjunktiv och kräver inte 'che'; huvudsatsen behåller sitt indikativverb (arriverà).",
+          "correct": true,
+          "feedback": "Korrekt! Epistemiska parenteser är syntaktiskt ointegrerade och styr varken subjunktiv eller komplementerare."
+        },
+        {
+          "text": "Det är ett grammatiskt misstag för 'credo che'.",
+          "correct": false,
+          "feedback": "Felaktigt. Parentetiskt credo är en fullt etablerad pragmatisk konstruktion."
+        },
+        {
+          "text": "Ordet 'credo' har blivit ett adverb och böjs inte längre i person.",
+          "correct": false,
+          "feedback": "Felaktigt. Ordet förblir ett finit verb (jfr crediamo, crede)."
+        },
+        {
+          "text": "Parentesen tvingar fram subjunktiv i slutet av meningen.",
+          "correct": false,
+          "feedback": "Felaktigt. Inget modusbyte sker i värdsatsen."
+        }
+      ],
+      "solution": "I parentetisk ställning styr inte credo någon konjunktiv och kräver inte che; huvudsatsen behåller sitt indikativverb (arriverà).",
+      "explanation": "Som parentes fungerar modala verb som pragmatiska diskursmarkörer utan att ingå i satsens rektionsträd, vilket gör att värdsatsens verbform lämnas opåverkad."
+    },
+    {
+      "exerciseId": "IT-SYN-16-Q001",
+      "articleId": "IT-SYN-16",
+      "claimIds": [
+        "IT-SYN-16-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera den hierarkiska inbäddningen i en komplex mening.",
+      "prompt": "Hur många nivåer av syntaktisk inbäddning (subordination) finns i: 'So [1 che pensi [2 che sia opportuno [3 partire]]]'?",
+      "options": [
+        {
+          "text": "Tre nivåer av bisatsinbäddning under matrixverbet 'so'",
+          "correct": true,
+          "feedback": "Korrekt! Nivå 1: che pensi; Nivå 2: che sia opportuno; Nivå 3: partire (infinitivkomplement)."
+        },
+        {
+          "text": "En enda nivå eftersom alla ingår i samma mening",
+          "correct": false,
+          "feedback": "Felaktigt. Bisatserna är rekursivt underordnade varandra."
+        },
+        {
+          "text": "Två nivåer eftersom den sista är en infinitiv",
+          "correct": false,
+          "feedback": "Felaktigt. Infinita bisatser utgör en fullvärdig inbäddningsnivå i CP/IP-analysen."
+        },
+        {
+          "text": "Fyra nivåer inklusive matrixverbet",
+          "correct": false,
+          "feedback": "Felaktigt. Matrixsatsen är grundnivån (nivå 0), inte en underordnad inbäddningsnivå."
+        }
+      ],
+      "solution": "Tre nivåer av bisatsinbäddning under matrixverbet 'so'",
+      "explanation": "Meningen uppvisar en klassisk rekursiv hypotaktisk kedja med tre hierarkiska underordningsnivåer under huvudverbet 'so'."
+    },
+    {
+      "exerciseId": "IT-SYN-16-Q002",
+      "articleId": "IT-SYN-16",
+      "claimIds": [
+        "IT-SYN-16-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå mekanismen bakom extraposition till höger periferi.",
+      "prompt": "Varför flyttas ofta långa nominalfraser eller bisatser till satsens slut i italienska ('È chiaro a tutti [che la situazione è complessa]')?",
+      "options": [
+        {
+          "text": "På grund av principen om syntaktisk och informationsstrukturell tyngd (end weight), vilket avlastar satskärnan och underlättar processning.",
+          "correct": true,
+          "feedback": "Korrekt! Tunga konstituenter extraponeras till höger för att undvika komplex center-inbäddning."
+        },
+        {
+          "text": "Därför att italienska verb aldrig får föregås av ett subjekt.",
+          "correct": false,
+          "feedback": "Felaktigt. Italienskan tillåter preverbala subjekt."
+        },
+        {
+          "text": "Därför att ordet 'chiaro' är ett adjektiv som blockerar bisatser före verbet.",
+          "correct": false,
+          "feedback": "Felaktigt. Det är informationsstrukturell tyngd och kognitiv bearbetning som styr."
+        },
+        {
+          "text": "Eftersom det är ett krav från den latinska ablativus absolutus.",
+          "correct": false,
+          "feedback": "Felaktigt. Ablativus absolutus har ingenting med modern extraposition att göra."
+        }
+      ],
+      "solution": "På grund av principen om syntaktisk och informationsstrukturell tyngd (end weight), vilket avlastar satskärnan och underlättar processning.",
+      "explanation": "Principen om strukturell tyngd (fine-weight / carico sintattico) driver långa och informationsrika fraser mot satsens högra flank för att hålla relationen mellan matrixverb och argument transparent."
     }
   ]
 }

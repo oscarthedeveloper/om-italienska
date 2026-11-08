@@ -1367,6 +1367,314 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-SYN-14-C001",
+      "articleId": "IT-SYN-14",
+      "moduleId": "SYN",
+      "statement": "Ellips (ellissi) utgör strykning av syntaktiskt realiserade konstituenter under villkor om fullständig återställbarhet (recuperabilità) ur den språkliga eller pragmatiska kontexten, och indelas i nominal ellips (N-drop med stöd av determinativ eller partitiven ne) och verbal ellips.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §131–138",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 345–365",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ellissi nominale e verbale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-14-C002",
+      "articleId": "IT-SYN-14",
+      "moduleId": "SYN",
+      "statement": "Vid samordning tillåter italienskan gapping (ellissi verbale coordinata: Gianni legge un romanzo e Maria un saggio), där det finita verbet utelämnas i det andra ledet under strikt syntaktisk parallellism, samt stripping (ellissi con particelle aggiuntive: anche, neppure).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 355–370",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 240–248",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "gapping e stripping coordinato"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-14-C003",
+      "articleId": "IT-SYN-14",
+      "moduleId": "SYN",
+      "statement": "Sluicing (ellissi della frase subordinata interrogativa med bevarande av enbart frågeordet: Qualcuno ha chiamato, ma non so chi) och isolerade fragmentssvar (Chi ha parlato? — Mario) är syntaktiskt härledda genom rörelse till CP följt av strykning av IP/TP.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 370–385",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 250–258",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "sluicing e risposte a frammento"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-15-C001",
+      "articleId": "IT-SYN-15",
+      "moduleId": "SYN",
+      "statement": "Insatser och parentetiska satser (incisi, clausole parentetiche) är syntaktiskt ointegrerade enheter som placeras i satssnitt, kännetecknas prosodiskt av komprimerat tonfall mellan pauser och markeras i skrift av kommatecken, tankstreck eller parenteser.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §139–144",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 560–575",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "incisi e clausole parentetiche"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-15-C002",
+      "articleId": "IT-SYN-15",
+      "moduleId": "SYN",
+      "statement": "Epistemiska och modala parenteser (credo, pare, a quanto pare, per così dire) fungerar som pragmatiska talarkommentarer som modifierar satsens påståendestyrka utan att styra konjunktiv eller ingå i matrixsatsens argumentstruktur.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 565–580",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 260–270",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "incisi epistemici"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-15-C003",
+      "articleId": "IT-SYN-15",
+      "moduleId": "SYN",
+      "statement": "Rapportsatser i anföring (clausole di citazione / inquit: disse Mario, rispose la ragazza) fordrar obligatorisk subjekt-verbinversion när de skjuts in i eller placeras efter direkt tal.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §145–150",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 576–590",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "clausole inquit con inversione"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-16-C001",
+      "articleId": "IT-SYN-16",
+      "moduleId": "SYN",
+      "statement": "Italiensk satsinbäddning uppvisar obegränsad syntaktisk rekursion i det komplementerande fältet (CP), där bisatser kan inbäddas under andra bisatser i hierarkiska hypotaktiska kedjor med strikta villkor för moduskongruens och komplementerarval.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 271–295",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 120–150",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "incassamento ricorsivo frasale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-16-C002",
+      "articleId": "IT-SYN-16",
+      "moduleId": "SYN",
+      "statement": "Extraposition till höger periferi (extraposizione a destra) styrs av principen om informationsstrukturell tyngd (legge del carico informativo / end weight), varigenom långa, komplexa komplementsatser och relativa bisatser flyttas ut ur matrixkärnan.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §1–15",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 321–340",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "extraposizione e carico sintattico"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-16-C003",
+      "articleId": "IT-SYN-16",
+      "moduleId": "SYN",
+      "statement": "Periodisk satsbyggnad (periodo ipotattico complesso) balanserar protasis (tematiska försatser) och apodosis (rematiska huvudsatskärnor) genom harmonisk växling mellan finita bisatser och explicita komplementerare kontra kondenserade infinita strukturer.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §16–35",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 296–315",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formellt",
+          "litterärt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "architettura del periodo complesso"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }
