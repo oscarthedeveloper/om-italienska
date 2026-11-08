@@ -272,6 +272,278 @@
       ],
       "solution": "leggano (finit konjunktiv i presens)",
       "explanation": "När subjekten skiljer sig åt (referensskifte) kan infinitiven inte användas. Matrisverbet 'desiderare' kräver då en fullständig bisats med 'che' följt av konjunktiv ('leggano')."
+    },
+    {
+      "exerciseId": "IT-INF-05-Q001",
+      "articleId": "IT-INF-05",
+      "claimIds": [
+        "IT-INF-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken form används i standarditalienska för att ge ett nekande påbud i 2:a person singular ('tu')?",
+      "prompt": "Non ______ troppo vicino al bordo della banchina ferroviaria!",
+      "options": [
+        {
+          "text": "avvicinarti (eller avvicinarsi i opersonlig form)",
+          "correct": true,
+          "feedback": "Korrekt! Nekande imperativ i 2:a person singular bildas obligatoriskt med negationen 'non' + infinitiv: non avvicinarti!"
+        },
+        {
+          "text": "avvicini (indikativ presens)",
+          "correct": false,
+          "feedback": "Felaktigt. Ren indikativ kan inte fungera som direkt förbud i singular."
+        },
+        {
+          "text": "avvicina (positiv imperativform)",
+          "correct": false,
+          "feedback": "Felaktigt. *Non avvicina är agrammatiskt på italienska; negationen kräver infinitiv."
+        },
+        {
+          "text": "avvicinante (participio presente)",
+          "correct": false,
+          "feedback": "Felaktigt. Presensparticip har ingen befallande funktion i italienskan."
+        }
+      ],
+      "solution": "avvicinarti (eller avvicinarsi i opersonlig form)",
+      "explanation": "Förbud till 2:a person singular ('tu') bildas i italienskan med 'non' + infinitiv ('non avvicinarti', 'non fumare', 'non parlare'). Detta är en av de mest frekventa användningarna av självständig infinitiv."
+    },
+    {
+      "exerciseId": "IT-INF-05-Q002",
+      "articleId": "IT-INF-05",
+      "claimIds": [
+        "IT-INF-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken pragmatisk funktion har infinitiven i frågan: 'Che fare in una situazione così complessa?'",
+      "prompt": "Vad uttrycker infinitiven i frågan 'Che fare?'",
+      "options": [
+        {
+          "text": "Rådlöshet och ovisshet (infinito dubitativo).",
+          "correct": true,
+          "feedback": "Korrekt! Självständig infinitiv med frågeord uttrycker en dubitativ fråga där talaren inte vet hur man ska agera."
+        },
+        {
+          "text": "Ett strikt juridiskt påbud till lyssnaren.",
+          "correct": false,
+          "feedback": "Felaktigt. Frågan söker råd eller uttrycker hjälplöshet, den befaller inte."
+        },
+        {
+          "text": "En förfluten händelse som avslutades i förtid.",
+          "correct": false,
+          "feedback": "Felaktigt. Konstruktionen handlar om det aktuella läget i presens/framtid."
+        },
+        {
+          "text": "En passiv nominalisering av verbet.",
+          "correct": false,
+          "feedback": "Felaktigt. Fare står i aktiv infinitiv och fungerar som satskärna."
+        }
+      ],
+      "solution": "Rådlöshet och ovisshet (infinito dubitativo).",
+      "explanation": "Den dubitativa infinitiven ('infinito dubitativo') används i retoriska eller rådsökande frågor som 'Che fare?', 'Dove andare?', 'Come spiegarglielo?' för att uttrycka tveksamhet eller villrådighet."
+    },
+    {
+      "exerciseId": "IT-INF-06-Q001",
+      "articleId": "IT-INF-06",
+      "claimIds": [
+        "IT-INF-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur böjs ett participio presente i plural i standarditalienska?",
+      "prompt": "Vilken är den korrekta pluralformen av 'insegnante' och 'interessante'?",
+      "options": [
+        {
+          "text": "insegnanti, interessanti (ändelse på -i för både maskulinum och femininum)",
+          "correct": true,
+          "feedback": "Korrekt! Participio presente böjs som ett klassiskt tvåändelseadjektiv: -e i singular och -i i plural oavsett genus."
+        },
+        {
+          "text": "insegnante, interessante (oföränderliga former)",
+          "correct": false,
+          "feedback": "Felaktigt. Participio presente böjs i numerus och tar -i i plural."
+        },
+        {
+          "text": "insegnanta/insegnanti för damer och herrar",
+          "correct": false,
+          "feedback": "Felaktigt. Participio presente skiljer inte på maskulinum och femininum i formen (-e/-i)."
+        },
+        {
+          "text": "insegnando, interessando (gerundieform)",
+          "correct": false,
+          "feedback": "Felaktigt. Gerundium är ett helt annat verbmodus som dessutom är oböjligt."
+        }
+      ],
+      "solution": "insegnanti, interessanti (ändelse på -i för både maskulinum och femininum)",
+      "explanation": "Presensparticipet följer den andra adjektivdeklinationen: det har formen '-ante/-ente' i singular för både maskulinum och femininum, och '-anti/-enti' i plural."
+    },
+    {
+      "exerciseId": "IT-INF-06-Q002",
+      "articleId": "IT-INF-06",
+      "claimIds": [
+        "IT-INF-06-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur översätts den progressiva svenska satsen 'Vad gör du? Jag läser en bok just nu' korrekt till italienska?",
+      "prompt": "Vilket är det korrekta sättet att uttrycka den pågående handlingen?",
+      "options": [
+        {
+          "text": "Sto leggendo un libro in questo momento.",
+          "correct": true,
+          "feedback": "Korrekt! Progressiv aspekt uttrycks obligatoriskt med hjälpredskapet 'stare + gerundio' (sto leggendo)."
+        },
+        {
+          "text": "Sono leggente un libro in questo momento.",
+          "correct": false,
+          "feedback": "Felaktigt. *Sono leggente är en grov anglicism/felform; participio presente kan inte bilda progressiv aspekt."
+        },
+        {
+          "text": "Ho letto un libro in questo momento.",
+          "correct": false,
+          "feedback": "Felaktigt. Passato prossimo uttrycker en avslutad händelse, inte en pågående process i nutid."
+        },
+        {
+          "text": "Sto per leggere un libro in questo momento.",
+          "correct": false,
+          "feedback": "Felaktigt. Stare per + infinitiv betyder 'stå i begrepp att / ska just läsa', inte att man håller på och läser."
+        }
+      ],
+      "solution": "Sto leggendo un libro in questo momento.",
+      "explanation": "Italienskan använder uteslutande 'stare + gerundio' för att uttrycka pågående processer. Att använda participio presente med kopula (*sono leggente) är agrammatiskt."
+    },
+    {
+      "exerciseId": "IT-INF-07-Q001",
+      "articleId": "IT-INF-07",
+      "claimIds": [
+        "IT-INF-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Varför kan inte det unergativa verbet 'dormire' bilda ett adjektiviskt attributivt particip (*un bambino dormito)?",
+      "prompt": "Varför är uttrycket '*un bambino dormito' omöjligt i italienskan?",
+      "options": [
+        {
+          "text": "Eftersom dormire är ett unergativt verb utan underliggande tema/patient; participio passato kan endast bilda adjektiv med transitiva och inackusativa verb.",
+          "correct": true,
+          "feedback": "Korrekt! Participio passato bär antingen passiv innebörd (transitiva verb: il libro letto) eller markerar tillståndsförändring hos tema (inackusativa verb: il bambino cresciuto). Unergativa verb saknar denna egenskap."
+        },
+        {
+          "text": "Eftersom dormire är ett oregelbundet verb.",
+          "correct": false,
+          "feedback": "Felaktigt. Dormire är helt regelbundet (dormito)."
+        },
+        {
+          "text": "Eftersom barn inte kan sova i grammatisk bemärkelse.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta saknar all lingvistisk relevans."
+        },
+        {
+          "text": "Eftersom verbet dormire böjs med essere i sammansatta tider.",
+          "correct": false,
+          "feedback": "Felaktigt. Dormire böjs med avere (ha dormito)."
+        }
+      ],
+      "solution": "Eftersom dormire är ett unergativt verb utan underliggande tema/patient; participio passato kan endast bilda adjektiv med transitiva och inackusativa verb.",
+      "explanation": "Adjektiviska particip kan endast härledas ur verb där det modifierade substantivet fungerar som semantiskt tema eller patient. Transitiva verb (letto, scritto) och inackusativa verb (nato, arrivato, caduto) kan bilda adjektiv, medan unergativa intransitiva verb (dormito, camminato, lavorato) är blockerade."
+    },
+    {
+      "exerciseId": "IT-INF-07-Q002",
+      "articleId": "IT-INF-07",
+      "claimIds": [
+        "IT-INF-07-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt form av participio passato för att fullborda meningen med direkt objektklitika: 'Quante mele hai comprato? — ______ ho comprat______ cinque.'",
+      "prompt": "Vilket pronomen och vilken participändelse är korrekta?",
+      "options": [
+        {
+          "text": "Ne ho comprate cinque.",
+          "correct": true,
+          "feedback": "Korrekt! Partitivklitikan 'ne' som syftar på det feminina plurala substantivet 'mele' tvingar participet till feminin pluralkongruens (-e: comprate)."
+        },
+        {
+          "text": "Ne ho comprato cinque.",
+          "correct": false,
+          "feedback": "Felaktigt. Vid partitivt ne krävs obligatorisk kongruens i genus och numerus i standardnormen."
+        },
+        {
+          "text": "Le ho comprato cinque.",
+          "correct": false,
+          "feedback": "Felaktigt. När mängden specificeras med ett räkneord (cinque) används partitivt ne, inte ackusativklitikan le."
+        },
+        {
+          "text": "Li ho comprati cinque.",
+          "correct": false,
+          "feedback": "Felaktigt. Mele är feminint, så maskulinum li/comprati är fel på två sätt."
+        }
+      ],
+      "solution": "Ne ho comprate cinque.",
+      "explanation": "När det partitiva pronomenet 'ne' föregår verbet i en sammansatt tid med 'avere', måste participio passato kongruera i genus och numerus med den underförstådda kvantifierade referenten ('mele' -> 'comprate')."
+    },
+    {
+      "exerciseId": "IT-INF-08-Q001",
+      "articleId": "IT-INF-08",
+      "claimIds": [
+        "IT-INF-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken av följande meningar innehåller en grammatiskt KORREKT absolut participkonstruktion i italienskan?",
+      "prompt": "Vilken konstruktion är korrekt bildad enligt den inackusativa/transitiva restriktionen?",
+      "options": [
+        {
+          "text": "Arrivati i bagagli in albergo, i turisti sono scesi a fare una passeggiata.",
+          "correct": true,
+          "feedback": "Korrekt! Arrivare är ett inackusativt verb, vilket tillåter en absolut participkonstruktion med det postverbala subjektet 'i bagagli'."
+        },
+        {
+          "text": "Camminato Marco per tre ore, siamo arrivati alla baita.",
+          "correct": false,
+          "feedback": "Felaktigt. Camminare är ett unergativt verb och kan under inga omständigheter bilda absolut particip (*Camminato Marco är agrammatiskt)."
+        },
+        {
+          "text": "Telefonato il direttore, abbiamo cominciato a scrivere.",
+          "correct": false,
+          "feedback": "Felaktigt. Telefonare är ett unergativt intransitivt verb och blockeras från absolut particip."
+        },
+        {
+          "text": "Dormito il bambino, la madre ha guardato la tv.",
+          "correct": false,
+          "feedback": "Felaktigt. Dormire är unergativt och kan inte bilda absolut particip."
+        }
+      ],
+      "solution": "Arrivati i bagagli in albergo, i turisti sono scesi a fare una passeggiata.",
+      "explanation": "Absoluta participkonstruktioner kräver att verbet antingen är transitivt (med uttryckt patient: 'letta la lettera') eller inackusativt intransitivt (med uttryckt tema: 'arrivati i bagagli', 'partito il treno'). Unergativa verb som 'camminare, telefonare, dormire' kan aldrig bilda absolut particip."
+    },
+    {
+      "exerciseId": "IT-INF-08-Q002",
+      "articleId": "IT-INF-08",
+      "claimIds": [
+        "IT-INF-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken temporal relation uttrycker en absolut participkonstruktion till handlingen i huvudsatsen?",
+      "prompt": "I meningen 'Terminati i lavori, la strada fu riaperta al traffico', när slutfördes arbetet?",
+      "options": [
+        {
+          "text": "Före huvudsatsens handling (anterioritet / fullbordad förtidighet).",
+          "correct": true,
+          "feedback": "Korrekt! Absolut participio passato uttrycker alltid fullbordad förtidighet i förhållande till huvudsatsens predikat."
+        },
+        {
+          "text": "Samtidigt som vägen öppnades (samtidighet).",
+          "correct": false,
+          "feedback": "Felaktigt. Samtidighet uttrycks med gerundio semplice eller participio presente, inte participio passato."
+        },
+        {
+          "text": "Efter det att vägen öppnades (eftertidighet).",
+          "correct": false,
+          "feedback": "Felaktigt. Participio passato kan inte uttrycka eftertidighet."
+        },
+        {
+          "text": "Relationen är helt tidlös utan temporal anknytning.",
+          "correct": false,
+          "feedback": "Felaktigt. Konstruktionen har ett mycket specifikt temporalt-aspektuellt förtidighetsvärde."
+        }
+      ],
+      "solution": "Före huvudsatsens handling (anterioritet / fullbordad förtidighet).",
+      "explanation": "Eftersom participio passato till sin aspektuella natur är perfektivt och resultativt, markerar den absoluta konstruktionen alltid en händelse som har avslutats innan huvudsatsens handling vidtar."
     }
   ]
 }

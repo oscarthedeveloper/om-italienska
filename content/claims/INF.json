@@ -408,6 +408,425 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-INF-05-C001",
+      "articleId": "IT-INF-05",
+      "moduleId": "INF",
+      "statement": "Självständig infinitiv med befallande eller iussiv funktion (infinito iussivo / direttivo) används systematiskt i opersonliga instruktioner som matlagningsrecept, bruksanvisningar, lagbud och förbudsskyltar (Non calpestare le aiuole; Aggiungere un pizzico di sale), samt som negation av imperativ i 2:a person singular (Non parlare!).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §63–67",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 247–252",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formellt",
+          "instruktionstext"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "infinito iussivo e prescrittivo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-05-C002",
+      "articleId": "IT-INF-05",
+      "moduleId": "INF",
+      "statement": "I självständiga huvudsatsmiljöer uppträder infinitiven i dubitativa frågor för att uttrycka rådlöshet eller ovisshet (Che fare adesso?), samt i emotionella utrop med indignerad eller nostalgisk affekt (Pensare che eravamo così felici!; Io cedere a un simile ricatto?!).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 596–605",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §68–72",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "vardagligt",
+          "talspråk"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "infinito dubitativo ed esclamativo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-05-C003",
+      "articleId": "IT-INF-05",
+      "moduleId": "INF",
+      "statement": "I litterär eller dramatisk stil kan en självständig infinitiv föregås av prepositionen a för att markera en plötslig och intensiv inledning av en kollektiv process, s.k. narrativ eller historisk infinitiv (E tutti a gridare e a fuggire disordinatamente).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §73–75",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "11.5",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "litterärt",
+          "narrativt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "infinito narrativo con preposizione a"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-06-C001",
+      "articleId": "IT-INF-06",
+      "moduleId": "INF",
+      "statement": "Presensparticipet (participio presente) bildas med suffixen -ante (konjugation I) och -ente (konjugation II och III) och böjs som tvåändelseadjektiv (-e i singular, -i i plural), men har i modern italienska låg verbal produktivitet och uppträder primärt som lexikaliserade substantiv eller adjektiv.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §76–81",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 253–258",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "morfologia e lessicalizzazione del participio presente"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-06-C002",
+      "articleId": "IT-INF-06",
+      "moduleId": "INF",
+      "statement": "Verbal användning av participio presente (med direkt ackusativobjekt eller komplement) är i modern italienska strikt begränsad till juridiskt, administrativt och vetenskapligt fackspråk (un decreto concernente la sanità; i cittadini aventi diritto), medan standardspråket föredrar finita relativsatser med che.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 606–618",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "11.6",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "fackspråk",
+          "byråkratiskt",
+          "juridiskt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "participio presente con valore verbale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-06-C003",
+      "articleId": "IT-INF-06",
+      "moduleId": "INF",
+      "statement": "Participio presente kan inte användas som predikatsverb i progressiva perifraser för att motsvara svenskans eller engelskans pågående presens (*sono cantante); progressivitet uttrycks obligatoriskt med stare + gerundio (sto cantando).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 259–262",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §82–84",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "blocco dell aspetto progressivo con participio presente"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-07-C001",
+      "articleId": "IT-INF-07",
+      "moduleId": "INF",
+      "statement": "Perfektparticipet (participio passato) har en dubbel grammatisk status: verbal i sammansatta tider med avere/essere och i passivperifraser, samt adjektivisk/resultativ när det fungerar som nominalt attribut eller fristående predikativ (una decisione inaspettata; i candidati sono stanchi).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §85–92",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 263–270",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "doppio statuto del participio passato verbale e aggettivale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-07-C002",
+      "articleId": "IT-INF-07",
+      "moduleId": "INF",
+      "statement": "Semantiskt bär participio passato perfektisk och perfektiv aspekt; med transitiva verb har det passiv betydelse (il libro letto = boken som blivit läst), medan det med inackusativa intransitiva verb har aktiv betydelse (il treno arrivato = tåget som anlänt); unergativa verb kan däremot inte bilda adjektiviska particip (*un ragazzo dormito).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 619–632",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 271–278",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "valore aspettuale e diatesi del participio passato"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-07-C003",
+      "articleId": "IT-INF-07",
+      "moduleId": "INF",
+      "statement": "Kongruensreglerna för participio passato stipulerar obligatorisk kongruens i genus och numerus vid hjälpverbet essere och i passiv/reflexiv form, obligatorisk kongruens med föregående direkta objektpronomen (lo, la, li, le, ne) vid avere, samt neutral oföränderlig form på -o vid avere utan föregående direkt objekt.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §93–102",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 279–285",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "regole di accordo del participio passato"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-08-C001",
+      "articleId": "IT-INF-08",
+      "moduleId": "INF",
+      "statement": "Den absoluta participkonstruktionen (costruzione participiale assoluta) är en bisatsförkortande implicit sats bestående av ett participio passato och dess eget uttryckliga subjekt/tema utan underordnande konjunktion (Conclusa la trattativa, le delegazioni hanno lasciato la sala).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, Cap. II, s. 633–645",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 286–292",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "formellt",
+          "skriftspråk",
+          "litterärt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "costruzione participiale assoluta"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-08-C002",
+      "articleId": "IT-INF-08",
+      "moduleId": "INF",
+      "statement": "Absoluta participkonstruktioner är syntaktiskt begränsade till transitiva verb (där det nominella argumentet fungerar som underliggande patient) och inackusativa intransitiva verb (där argumentet är ett tema: Arrivati gli ospiti, è iniziata la cena); unergativa verb är strängt blockerade (*Telefonato Marco, siamo usciti är agrammatiskt).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 293–298",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §103–108",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "skriftspråk"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "restrizione inaccusativa nel participio assoluto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-08-C003",
+      "articleId": "IT-INF-08",
+      "moduleId": "INF",
+      "statement": "Den absoluta participkonstruktionen uttrycker alltid fullbordad förtidighet (anteriorità) i förhållande till matrisverbets handling och motsvarar semantiskt en temporal, kausal eller konditional bisats i vårdat skriftspråk.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §109–114",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "11.7",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "skriftspråk",
+          "formellt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "valori temporali e causali del participio assoluto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

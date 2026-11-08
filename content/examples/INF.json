@@ -169,6 +169,174 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-INF-05-EX001",
+      "articleId": "IT-INF-05",
+      "claimIds": [
+        "IT-INF-05-C001"
+      ],
+      "italian": "Aggiungere gradualmente la farina setacciata e mescolare con cura per evitare grumi.",
+      "swedish": "Tillsätt det siktade mjölet gradvis och rör om noggrant för att undvika klumpar.",
+      "analysis": "Aggiungere ... mescolare: självständig iussiv infinitiv som används i matlagningsrecept som opersonlig anvisning.",
+      "context": "Preskriptiv infinitiv i recept och instruktionstext.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-05-EX002",
+      "articleId": "IT-INF-05",
+      "claimIds": [
+        "IT-INF-05-C002"
+      ],
+      "italian": "Pensare che fino all'anno scorso vivevamo spensierati senza alcuna preoccupazione economica!",
+      "swedish": "Tänk att vi fram till förra året levde bekymmerslöst utan några ekonomiska bekymmer!",
+      "analysis": "Pensare che...: utropande självständig infinitiv (infinito esclamativo) som uttrycker emotionell affekt och nostalgi.",
+      "context": "Emotionellt utrop med självständig infinitiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-INF-05-EX003",
+      "articleId": "IT-INF-05",
+      "claimIds": [
+        "IT-INF-05-C003"
+      ],
+      "italian": "All'improvviso scoppiò il temporale e tutti a correre per cercare un riparo.",
+      "swedish": "Plötsligt bröt ovädret ut och alla började springa för att söka skydd.",
+      "analysis": "e tutti a correre: narrativ infinitiv med prepositionen a som skildrar ett plötsligt kollektivt skeende med hög fart.",
+      "context": "Narrativ/historisk infinitiv i målande prosa.",
+      "category": "editorial",
+      "register": "literary",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-06-EX001",
+      "articleId": "IT-INF-06",
+      "claimIds": [
+        "IT-INF-06-C001"
+      ],
+      "italian": "La conferenza ha ospitato molti relatori brillanti provenienti da diverse università europee.",
+      "swedish": "Konferensen gästades av många briljanta talare som kom från olika europeiska universitet.",
+      "analysis": "provenienti: participio presente av provenire, fungerar här som adjektiviskt attribut i plural (-i).",
+      "context": "Participio presente som adnominalt attribut.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-INF-06-EX002",
+      "articleId": "IT-INF-06",
+      "claimIds": [
+        "IT-INF-06-C002"
+      ],
+      "italian": "L'assemblea dei soci ha approvato una delibera avente per oggetto la fusione aziendale.",
+      "swedish": "Bolagsstämman godkände ett beslut rörande företagsfusionen.",
+      "analysis": "avente per oggetto: verbal användning av participio presente som styr ett komplement i juridiskt/byråkratiskt fackspråk.",
+      "context": "Verbalt participio presente i juridiskt fackspråk.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-INF-06-EX003",
+      "articleId": "IT-INF-06",
+      "claimIds": [
+        "IT-INF-06-C003"
+      ],
+      "italian": "In questo momento i bambini stanno giocando felicemente in giardino sotto gli alberi.",
+      "swedish": "Just nu leker barnen lyckligt i trädgården under träden.",
+      "analysis": "stanno giocando: progressiv aspekt uttryckt med perifrasen stare + gerundio (inte participio presente *giocanti).",
+      "context": "Progressiv aspekt med stare + gerundio vs blockerat participio presente.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-07-EX001",
+      "articleId": "IT-INF-07",
+      "claimIds": [
+        "IT-INF-07-C001"
+      ],
+      "italian": "Le decisioni prese dal comitato direttivo sono state accolte con grande entusiasmo.",
+      "swedish": "De beslut som fattades av ledningskommittén mottogs med stor entusiasm.",
+      "analysis": "decisioni prese: adjektiviskt attributivt particip med passiv betydelse, kongruerar i femininum plural (-e).",
+      "context": "Participio passato i reducerad passiv relativsats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-INF-07-EX002",
+      "articleId": "IT-INF-07",
+      "claimIds": [
+        "IT-INF-07-C002"
+      ],
+      "italian": "I turisti appena arrivati alla stazione centrale hanno chiesto informazioni all'ufficio turistico.",
+      "swedish": "Turisterna som nyss anlänt till centralstationen frågade om upplysningar på turistbyrån.",
+      "analysis": "turisti appena arrivati: participio passato av det inackusativa verbet arrivare, bär aktiv perfektisk innebörd.",
+      "context": "Adjektiviskt particip bildat på inackusativt intransitivt verb.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-INF-07-EX003",
+      "articleId": "IT-INF-07",
+      "claimIds": [
+        "IT-INF-07-C003"
+      ],
+      "italian": "Tutte le lettere importanti le ho già spedite questa mattina all'ufficio postale.",
+      "swedish": "Alla viktiga brev har jag redan skickat i morse på postkontoret.",
+      "analysis": "le ho già spedite: participet spedite kongruerar i femininum plural (-e) med det framförställda klitiska ackusativpronomenet le.",
+      "context": "Obligatorisk participkongruens med direkt objektklitika vid avere.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-08-EX001",
+      "articleId": "IT-INF-08",
+      "claimIds": [
+        "IT-INF-08-C001"
+      ],
+      "italian": "Conclusa la conferenza stampa, i giornalisti hanno lasciato rapidamente la sala conferenze.",
+      "swedish": "När presskonferensen hade avslutats lämnade journalisterna snabbt konferenssalen.",
+      "analysis": "Conclusa la conferenza stampa: absolut participkonstruktion med det transitiva verbet concludere och dess tema la conferenza.",
+      "context": "Absolut participkonstruktion med transitivt verb.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-INF-08-EX002",
+      "articleId": "IT-INF-08",
+      "claimIds": [
+        "IT-INF-08-C002"
+      ],
+      "italian": "Partito l'ultimo treno della sera, la stazione ferroviaria è rimasta deserta e silenziosa.",
+      "swedish": "När kvällens sista tåg hade avgått förblev järnvägsstationen öde och tyst.",
+      "analysis": "Partito l'ultimo treno: absolut participkonstruktion med det inackusativa verbet partire och dess postverbala tema l'ultimo treno.",
+      "context": "Absolut particip med inackusativt verb.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-INF-08-EX003",
+      "articleId": "IT-INF-08",
+      "claimIds": [
+        "IT-INF-08-C003"
+      ],
+      "italian": "Esaminata con estrema cura la proposta di legge, il presidente ha firmato il decreto attuativo.",
+      "swedish": "Efter att ha granskat lagförslaget med yttersta noggrannhet undertecknade presidenten tillämpningsförordningen.",
+      "analysis": "Esaminata la proposta: uttrycker anterioritet och kausal förutsättning i högtidligt administrativt register.",
+      "context": "Absolut particip som uttrycker förtidighet i skriftspråk.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SERIANNI-1989"
     }
   ]
 }
