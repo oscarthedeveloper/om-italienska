@@ -1,0 +1,481 @@
+{
+  "moduleId": "PRO",
+  "exercises": [
+    {
+      "exerciseId": "IT-PRO-01-Q001",
+      "articleId": "IT-PRO-01",
+      "claimIds": [
+        "IT-PRO-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå principen om pro-drop.",
+      "prompt": "Varför utelämnas subjektpronomen som io och tu i normala italienska påståendesatser?",
+      "options": [
+        {
+          "text": "Eftersom verbets personändelse redan entydigt identifierar vem subjektet är.",
+          "correct": true,
+          "feedback": "Korrekt! Italienska är ett pro-drop-språk där morfologin bär personinformationen."
+        },
+        {
+          "text": "Eftersom italienskan saknar subjektpronomen.",
+          "correct": false,
+          "feedback": "Fel. Språket har fullständiga pronomen (io, tu, lui etc.), men de sätts ut selektivt."
+        },
+        {
+          "text": "Eftersom subjektet alltid måste stå efter verbet.",
+          "correct": false,
+          "feedback": "Fel. Detta gäller inte alls."
+        },
+        {
+          "text": "Det är bara i talspråk man utelämnar dem, aldrig i skrift.",
+          "correct": false,
+          "feedback": "Fel. Nollsubjekt är standardnormen i både tal och formell skrift."
+        }
+      ],
+      "solution": "Eftersom verbets personändelse redan entydigt identifierar vem subjektet är.",
+      "explanation": "I italienskan indikerar verbändelsen entydigt grammatisk person (parlo = jag talar, parli = du talar), vilket gör pronomenet överflödigt i neutrala kontexter."
+    },
+    {
+      "exerciseId": "IT-PRO-01-Q002",
+      "articleId": "IT-PRO-01",
+      "claimIds": [
+        "IT-PRO-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera när subjektpronomen är motiverat.",
+      "prompt": "I vilket av följande fall är det motiverat att sätta ut subjektpronomenet?",
+      "options": [
+        {
+          "text": "Vid kontrast mellan två aktörer: 'Io lavoro e tu dormi'.",
+          "correct": true,
+          "feedback": "Korrekt! Kontrast och fokusering är de primära skälen att sätta ut subjektpronomen."
+        },
+        {
+          "text": "I alla meningar utan undantag.",
+          "correct": false,
+          "feedback": "Fel. Konstant utsättning låter klumpigt och icke-italienskt."
+        },
+        {
+          "text": "Bara när verbet är oregelbundet.",
+          "correct": false,
+          "feedback": "Fel. Regelbundenhet styr inte pronomenanvändningen."
+        },
+        {
+          "text": "Endast i nekande satser.",
+          "correct": false,
+          "feedback": "Fel. Negation i sig kräver inte subjektpronomen."
+        }
+      ],
+      "solution": "Vid kontrast mellan två aktörer: 'Io lavoro e tu dormi'.",
+      "explanation": "När två parter ställs i direkt kontrast eller när emfas krävs sätts personliga subjektpronomen ut."
+    },
+    {
+      "exerciseId": "IT-PRO-02-Q001",
+      "articleId": "IT-PRO-02",
+      "claimIds": [
+        "IT-PRO-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt pronomenform efter preposition.",
+      "prompt": "Vilket pronomen ska väljas efter prepositionen per: 'Questo regalo è per ...'?",
+      "options": [
+        {
+          "text": "te (tonisk form)",
+          "correct": true,
+          "feedback": "Korrekt! Efter prepositioner används alltid de starka toniska formerna (per te, con me, a lui)."
+        },
+        {
+          "text": "ti (klitisk form)",
+          "correct": false,
+          "feedback": "Fel. Klitiska pronomen som ti kan aldrig styras av prepositioner (*per ti är omöjligt)."
+        },
+        {
+          "text": "tu (subjektsform)",
+          "correct": false,
+          "feedback": "Fel. Subjektsformen tu kan inte stå som prepositionsstyrt objekt."
+        },
+        {
+          "text": "si (reflexiv form)",
+          "correct": false,
+          "feedback": "Fel. Si passar inte för 2:a person."
+        }
+      ],
+      "solution": "te (tonisk form)",
+      "explanation": "Efter prepositioner krävs obligatoriskt starka toniska objektpronomen: me, te, lui, lei, noi, voi, loro."
+    },
+    {
+      "exerciseId": "IT-PRO-02-Q002",
+      "articleId": "IT-PRO-02",
+      "claimIds": [
+        "IT-PRO-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Pronomen i samordnade led.",
+      "prompt": "Hur uttrycks 'De sökte efter mig och honom' grammatiskt korrekt?",
+      "options": [
+        {
+          "text": "Cercavano me e lui.",
+          "correct": true,
+          "feedback": "Korrekt! Vid samordning med e måste toniska former användas."
+        },
+        {
+          "text": "Mi e lo cercavano.",
+          "correct": false,
+          "feedback": "Fel. Klitiska objektpronomen kan inte samordnas med e."
+        },
+        {
+          "text": "Cercavano mi e lui.",
+          "correct": false,
+          "feedback": "Fel. Klitiska mi kan inte stå i samordning."
+        },
+        {
+          "text": "Mi cercavano e lui.",
+          "correct": false,
+          "feedback": "Fel. Asymmetrisk och stilistiskt felaktig konstruktion."
+        }
+      ],
+      "solution": "Cercavano me e lui.",
+      "explanation": "Klitiska pronomen kan aldrig samordnas med konjunktionen e. Vid samordning krävs toniska former: Cercavano me e lui."
+    },
+    {
+      "exerciseId": "IT-PRO-03-Q001",
+      "articleId": "IT-PRO-03",
+      "claimIds": [
+        "IT-PRO-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Avgör placering av klitiskt pronomen vid imperativ.",
+      "prompt": "Var placeras pronomenet mi i en jakande uppmaning med imperativ: 'Lyssna på mig!'?",
+      "options": [
+        {
+          "text": "Efter verbet, sammanskrivet som enklis: Ascoltami!",
+          "correct": true,
+          "feedback": "Korrekt! Vid jakande imperativ fästs klitiska pronomen enklitiskt vid verbets slut."
+        },
+        {
+          "text": "Före verbet som proklis: Mi ascolta!",
+          "correct": false,
+          "feedback": "Fel. Mi ascolta är ett påstående i 3:e person (han/hon lyssnar på mig), inte en imperativ till du."
+        },
+        {
+          "text": "Efter verbet med mellanrum: Ascolta mi!",
+          "correct": false,
+          "feedback": "Fel. Enklitiska pronomen skrivs alltid ihop i ett enda ord."
+        },
+        {
+          "text": "Både före och efter samtidigt: Mi ascoltami!",
+          "correct": false,
+          "feedback": "Fel. Detta är en felaktig dubblering."
+        }
+      ],
+      "solution": "Efter verbet, sammanskrivet som enklis: Ascoltami!",
+      "explanation": "Vid jakande imperativ fogas klitiska pronomen direkt till verbets slut: Ascoltami! Guardalo! Rispondimi!"
+    },
+    {
+      "exerciseId": "IT-PRO-03-Q002",
+      "articleId": "IT-PRO-03",
+      "claimIds": [
+        "IT-PRO-03-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Elision vid plurala klitika.",
+      "prompt": "Kan pluralformerna li och le elideras med apostrof framför hanno, som i *l'hanno visti?",
+      "options": [
+        {
+          "text": "Nej, i modernt skriftspråk elideras li och le inte; det ska heta li hanno visti och le hanno viste.",
+          "correct": true,
+          "feedback": "Korrekt! Elision med apostrof är i modern standard begränsad till singularformerna lo och la."
+        },
+        {
+          "text": "Ja, det är obligatoriskt att elidera alla klitika framför vokal.",
+          "correct": false,
+          "feedback": "Fel. Plurala klitika elideras inte för att undvika genusförväxling."
+        },
+        {
+          "text": "Ja, men bara i femininum.",
+          "correct": false,
+          "feedback": "Fel. Varken li eller le elideras i modern standard."
+        },
+        {
+          "text": "Endast i poesi.",
+          "correct": false,
+          "feedback": "Fel. Historisk poesi kunde tillåta det, men inte modern standard."
+        }
+      ],
+      "solution": "Nej, i modernt skriftspråk elideras li och le inte; det ska heta li hanno visti och le hanno viste.",
+      "explanation": "För att bevara distinktionen mellan maskulin och feminin plural elideras li och le inte i modern skriven italienska: li hanno visti, le hanno viste."
+    },
+    {
+      "exerciseId": "IT-PRO-04-Q001",
+      "articleId": "IT-PRO-04",
+      "claimIds": [
+        "IT-PRO-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Accentregeln för reflexivt sé.",
+      "prompt": "Hur stavas det toniska reflexivpronomenet i frasen 'tänka på sig själv'?",
+      "options": [
+        {
+          "text": "pensare a sé (med accent)",
+          "correct": true,
+          "feedback": "Korrekt! Sé skrivs med accent för att skiljas från konjunktionen se ('om')."
+        },
+        {
+          "text": "pensare a se (utan accent)",
+          "correct": false,
+          "feedback": "Fel. Utan accent är se konjunktionen 'om'."
+        },
+        {
+          "text": "pensare a si",
+          "correct": false,
+          "feedback": "Fel. Si är den klitiska formen, inte den toniska formen efter preposition."
+        },
+        {
+          "text": "pensare a su",
+          "correct": false,
+          "feedback": "Fel. Su är en preposition ('på/över')."
+        }
+      ],
+      "solution": "pensare a sé (med accent)",
+      "explanation": "Det toniska reflexivpronomenet för tredje person skrivs med accent: sé (pensare a sé, avere fiducia in sé)."
+    },
+    {
+      "exerciseId": "IT-PRO-04-Q002",
+      "articleId": "IT-PRO-04",
+      "claimIds": [
+        "IT-PRO-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Reciprok innebörd av si.",
+      "prompt": "Vad betyder meningen 'Marco e Paolo si salutano'?",
+      "options": [
+        {
+          "text": "Marco och Paolo hälsar på varandra (ömsesidig/reciprok handling).",
+          "correct": true,
+          "feedback": "Korrekt! Plurala reflexivformer bär ofta reciprok betydelse i italienskan."
+        },
+        {
+          "text": "Marco och Paolo hälsar på sig själva i spegeln.",
+          "correct": false,
+          "feedback": "Fel. Rent semantiskt är den naturliga tolkningen reciprok."
+        },
+        {
+          "text": "Någon hälsar på Marco och Paolo.",
+          "correct": false,
+          "feedback": "Fel. Subjektet är Marco e Paolo."
+        },
+        {
+          "text": "Det är en opersonlig mening utan subjekt.",
+          "correct": false,
+          "feedback": "Fel. Det är en personlig reciprok sats."
+        }
+      ],
+      "solution": "Marco och Paolo hälsar på varandra (ömsesidig/reciprok handling).",
+      "explanation": "När plurala verb förses med si uttrycker de vanligen ömsesidig reciprok handling: si salutano = de hälsar på varandra."
+    },
+    {
+      "exerciseId": "IT-PRO-05-Q001",
+      "articleId": "IT-PRO-05",
+      "claimIds": [
+        "IT-PRO-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Böjning av verb vid tilltal med Lei.",
+      "prompt": "I vilken person ska verbet böjas när man tilltalar en man hövligt med Lei: 'Signor Rossi, ... un caffè?'?",
+      "options": [
+        {
+          "text": "3:e person singular: desidera",
+          "correct": true,
+          "feedback": "Korrekt! Tilltalet Lei kräver alltid verb i 3:e person singular, oavsett personens kön."
+        },
+        {
+          "text": "2:a person singular: desideri",
+          "correct": false,
+          "feedback": "Fel. Detta vore informellt tu-tilltal."
+        },
+        {
+          "text": "2:a person plural: desiderate",
+          "correct": false,
+          "feedback": "Fel. Detta vore voi-tilltal."
+        },
+        {
+          "text": "3:e person plural: desiderano",
+          "correct": false,
+          "feedback": "Fel. Detta används bara till flera personer (Loro)."
+        }
+      ],
+      "solution": "3:e person singular: desidera",
+      "explanation": "Formellt tilltal med Lei styrs grammatiskt av 3:e person singularis: Signor Rossi, desidera un caffè?"
+    },
+    {
+      "exerciseId": "IT-PRO-05-Q002",
+      "articleId": "IT-PRO-05",
+      "claimIds": [
+        "IT-PRO-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kongruens vid klitiskt objekt i hövlighetstilltal.",
+      "prompt": "Vilken form av participet är korrekt i hövligt tilltal till en man med klitiska La: 'Avvocato, La ho ... ieri'?",
+      "options": [
+        {
+          "text": "vista (feminint, styrt av klitiska pronomenet La)",
+          "correct": true,
+          "feedback": "Korrekt! Klitiskt ackusativobjekt La styr strikt feminint particip (-a), även när mottagaren är en man."
+        },
+        {
+          "text": "visto (maskulint)",
+          "correct": false,
+          "feedback": "Fel. Det klitiska ackusativet La tvingar fram feminin participkongruens i standardspråk."
+        },
+        {
+          "text": "veduto",
+          "correct": false,
+          "feedback": "Fel. Ålderdomlig och felaktig form här."
+        },
+        {
+          "text": "viste",
+          "correct": false,
+          "feedback": "Fel. Viste är feminin plural."
+        }
+      ],
+      "solution": "vista (feminint, styrt av klitiska pronomenet La)",
+      "explanation": "När det formella klitiska ackusativobjektet La används måste perfekt particip kongruera i femininum singularis: Avvocato, L'ho vista ieri!"
+    },
+    {
+      "exerciseId": "IT-PRO-06-Q001",
+      "articleId": "IT-PRO-06",
+      "claimIds": [
+        "IT-PRO-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Dativ i femininum singularis.",
+      "prompt": "Hur säger man 'Jag gav henne en bok' i skriven standarditalienska?",
+      "options": [
+        {
+          "text": "Le ho dato un libro.",
+          "correct": true,
+          "feedback": "Korrekt! Dativ femininum singularis är le (a lei)."
+        },
+        {
+          "text": "Gli ho dato un libro.",
+          "correct": false,
+          "feedback": "Fel. Gli betyder 'till honom' i standardnormen."
+        },
+        {
+          "text": "La ho dato un libro.",
+          "correct": false,
+          "feedback": "Fel. La är ackusativ (direkt objekt), inte dativ."
+        },
+        {
+          "text": "Loro ho dato un libro.",
+          "correct": false,
+          "feedback": "Fel. Loro är pluralis och kan inte stå proklitiskt."
+        }
+      ],
+      "solution": "Le ho dato un libro.",
+      "explanation": "I standarditalienska är dativ femininum singularis le: Le ho dato un libro (= Ho dato un libro a lei)."
+    },
+    {
+      "exerciseId": "IT-PRO-06-Q002",
+      "articleId": "IT-PRO-06",
+      "claimIds": [
+        "IT-PRO-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Placering av dativ loro.",
+      "prompt": "Var placeras pronomenet loro i den traditionella standardsatsen: 'Jag har talat med dem'?",
+      "options": [
+        {
+          "text": "Efter verbet: Ho parlato loro.",
+          "correct": true,
+          "feedback": "Korrekt! Dativ loro placeras obligatoriskt efter verbet."
+        },
+        {
+          "text": "Före verbet: Loro ho parlato.",
+          "correct": false,
+          "feedback": "Fel. Loro kan inte stå proklitiskt som svagt dativobjekt."
+        },
+        {
+          "text": "Före hjälpverbet: Loro ho detto la verità.",
+          "correct": false,
+          "feedback": "Fel. Loro kan inte inleda verbfrasen som klitika."
+        },
+        {
+          "text": "Det är helt valfritt.",
+          "correct": false,
+          "feedback": "Fel. Placeringen efter verbet är strikt i standardnormen."
+        }
+      ],
+      "solution": "Efter verbet: Ho parlato loro.",
+      "explanation": "Dativformen loro placeras alltid efter den finita verbformen: Ho parlato loro / Ho dato loro una risposta."
+    },
+    {
+      "exerciseId": "IT-PRO-07-Q001",
+      "articleId": "IT-PRO-07",
+      "claimIds": [
+        "IT-PRO-07-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Neutralt lo som återtar predikatsadjektiv.",
+      "prompt": "Hur svarar man på frågan 'Siete stanche ragazze?' med neutralt lo?",
+      "options": [
+        {
+          "text": "Sì, lo siamo.",
+          "correct": true,
+          "feedback": "Korrekt! Lo är ett neutralt pronomen och ändras inte trots att antecedenten stanche är feminin plural."
+        },
+        {
+          "text": "Sì, le siamo.",
+          "correct": false,
+          "feedback": "Fel. Pronomenet böjs inte efter predikatsadjektiv; det heter alltid lo siamo."
+        },
+        {
+          "text": "Sì, la siamo.",
+          "correct": false,
+          "feedback": "Fel. Lo är invariabelt i predikativ funktion."
+        },
+        {
+          "text": "Sì, li siamo.",
+          "correct": false,
+          "feedback": "Fel. Li är maskulin plural ackusativ."
+        }
+      ],
+      "solution": "Sì, lo siamo.",
+      "explanation": "När lo återupptar ett predikativt adjektiv förblir det strikt neutralt och invariabelt: Sei stanco? / Siete stanche? -> Sì, lo sono / lo siamo."
+    },
+    {
+      "exerciseId": "IT-PRO-07-Q002",
+      "articleId": "IT-PRO-07",
+      "claimIds": [
+        "IT-PRO-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Propositionsreferens med lo.",
+      "prompt": "Vad syftar lo på i meningen 'Marco non verrà alla riunione, ma tutti lo sapevano già'?",
+      "options": [
+        {
+          "text": "Hela påståendet / faktumet att Marco inte kommer till mötet.",
+          "correct": true,
+          "feedback": "Korrekt! Lo fungerar som ett propositionellt pronomen som representerar hela bisatsen/faktumet."
+        },
+        {
+          "text": "Marco personligen.",
+          "correct": false,
+          "feedback": "Fel. Då hade verbet behövt vara ett personobjekt (lo conoscevano)."
+        },
+        {
+          "text": "Mötet (la riunione).",
+          "correct": false,
+          "feedback": "Fel. La riunione är feminint och passar inte med sapere."
+        },
+        {
+          "text": "Tidpunkten.",
+          "correct": false,
+          "feedback": "Fel. Lo återtar det faktiska påståendet."
+        }
+      ],
+      "solution": "Hela påståendet / faktumet att Marco inte kommer till mötet.",
+      "explanation": "Neutralt lo används mycket ofta för att syfta tillbaka på en hel föregående sats eller ett faktum (propositionsreferens)."
+    }
+  ]
+}

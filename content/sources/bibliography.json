@@ -911,6 +911,28 @@
         "IT-DET-08",
         "IT-DET-09"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-PRONOMI-PERSONALI",
+      "type": "reference-entry",
+      "title": "Pronomi personali",
+      "encyclopedia": "Enciclopedia dell'Italiano",
+      "author": "Lorenzo Renzi",
+      "year": 2011,
+      "url": "https://www.treccani.it/enciclopedia/pronomi-personali_(Enciclopedia-dell'Italiano)/",
+      "accessStatus": "open-access",
+      "notes": "Grundläggande referensartikel om personliga pronomen, toniska/atona former och pro-drop."
+    },
+    {
+      "sourceId": "SRC-TRECCANI-ALLOCUTIVI",
+      "type": "reference-entry",
+      "title": "Allocutivi, pronomi",
+      "encyclopedia": "Enciclopedia dell'Italiano",
+      "author": "Pier Vincenzo Mengaldo",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/pronomi-allocutivi_(Enciclopedia-dell'Italiano)/",
+      "accessStatus": "open-access",
+      "notes": "Historisk och sociolingvistisk genomgång av italienskans tilltalssystem (tu, Lei, voi, Loro)."
     }
   ]
 }

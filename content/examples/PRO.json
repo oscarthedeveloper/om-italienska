@@ -1,0 +1,404 @@
+{
+  "moduleId": "PRO",
+  "examples": [
+    {
+      "exampleId": "IT-PRO-01-EX001",
+      "articleId": "IT-PRO-01",
+      "claimIds": [
+        "IT-PRO-01-C001"
+      ],
+      "italian": "Abitiamo a Firenze da tre anni e parliamo italiano ogni giorno.",
+      "swedish": "Vi bor i Florens sedan tre år och talar italienska varje dag.",
+      "analysis": "Abitiamo (nollsubjekt, ändelsen -iamo anger 1 plur); parliamo (nollsubjekt).",
+      "context": "Kanonisk italiensk pro-drop.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-01-EX002",
+      "articleId": "IT-PRO-01",
+      "claimIds": [
+        "IT-PRO-01-C002"
+      ],
+      "italian": "Io lavoro tutto il giorno mentre tu riposi sul divano!",
+      "swedish": "Jag arbetar hela dagen medan du vilar på soffan!",
+      "analysis": "Io ... tu (uttryckt subjekt för stark kontrast mellan de två personerna).",
+      "context": "Kontrastivt och emfatiskt subjektpronomen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-01-EX003",
+      "articleId": "IT-PRO-01",
+      "claimIds": [
+        "IT-PRO-01-C003"
+      ],
+      "italian": "Lui è arrivato in ritardo, ma lei era già sul posto da un'ora.",
+      "swedish": "Han kom för sent, men hon var redan på plats sedan en timme.",
+      "analysis": "Lui / lei som subjekt i modernt standardspråk (i stället för äldre egli/ella).",
+      "context": "Tredje person subjektformer i modern standard.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERRUTO-1987",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-02-EX001",
+      "articleId": "IT-PRO-02",
+      "claimIds": [
+        "IT-PRO-02-C001"
+      ],
+      "italian": "Vieni al cinema con me o preferisci andare con lui?",
+      "swedish": "Följer du med mig på bio eller föredrar du att gå med honom?",
+      "analysis": "con me / con lui (toniska pronomen obligatoriska efter prepositionen con).",
+      "context": "Prepositionsstyrda toniska pronomen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-02-EX002",
+      "articleId": "IT-PRO-02",
+      "claimIds": [
+        "IT-PRO-02-C002"
+      ],
+      "italian": "Hanno promosso me e non hanno considerato te.",
+      "swedish": "De befordrade mig och tog inte hänsyn till dig.",
+      "analysis": "promosso me / considerato te (toniskt objekt efterställt verbet för fokusering och kontrast).",
+      "context": "Kontrastivt direkt toniskt objekt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-02-EX003",
+      "articleId": "IT-PRO-02",
+      "claimIds": [
+        "IT-PRO-02-C003"
+      ],
+      "italian": "Chi ha rotto il vaso? — Me! / Lui!",
+      "swedish": "Vem slog sönder vasen? — Jag! / Han!",
+      "analysis": "Me / Lui (isolerat toniskt pronomen i elliptiskt svar; klitiska former mi/lo är omöjliga här).",
+      "context": "Isolerat toniskt pronomen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-PRONOMI-PERSONALI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-03-EX001",
+      "articleId": "IT-PRO-03",
+      "claimIds": [
+        "IT-PRO-03-C001"
+      ],
+      "italian": "Ti vedo dalla finestra e le parlo subito della tua proposta.",
+      "swedish": "Jag ser dig från fönstret och talar genast med henne om ditt förslag.",
+      "analysis": "Ti vedo (ackusativ klitika ti); le parlo (dativ klitika le = a lei).",
+      "context": "Klitiska direkt- och indirektobjekt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-03-EX002",
+      "articleId": "IT-PRO-03",
+      "claimIds": [
+        "IT-PRO-03-C002"
+      ],
+      "italian": "Vorrei parlarti per spiegarti la situazione: ascoltami!",
+      "swedish": "Jag skulle vilja tala med dig för att förklara situationen för dig: lyssna på mig!",
+      "analysis": "parlarti (enklis till infinitiv); spiegarti (enklis till infinitiv); ascoltami (enklis till imperativ).",
+      "context": "Enklis till infinitiv och imperativ.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-03-EX003",
+      "articleId": "IT-PRO-03",
+      "claimIds": [
+        "IT-PRO-03-C003"
+      ],
+      "italian": "L'ho conosciuta a Roma l'anno scorso, ma i suoi fratelli li vedo raramente.",
+      "swedish": "Jag lärde känna henne i Rom förra året, men hennes bröder träffar jag sällan.",
+      "analysis": "L'ho conosciuta (elision av la till l' med feminin participkongruens); li vedo (ingen elision av li).",
+      "context": "Elision och kongruens vid klitiska ackusativobjekt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-04-EX001",
+      "articleId": "IT-PRO-04",
+      "claimIds": [
+        "IT-PRO-04-C001"
+      ],
+      "italian": "Mario si lava e i bambini si vestono da soli.",
+      "swedish": "Mario tvättar sig och barnen klär på sig själva.",
+      "analysis": "si lava (3 sing reflexivt si); si vestono (3 plur reflexivt si).",
+      "context": "Klitiskt reflexivt pronomen si i singular och plural.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-04-EX002",
+      "articleId": "IT-PRO-04",
+      "claimIds": [
+        "IT-PRO-04-C002"
+      ],
+      "italian": "Pensa solo a sé e non ha fiducia in sé stesso.",
+      "swedish": "Han tänker bara på sig själv och litar inte på sig själv.",
+      "analysis": "a sé (toniskt reflexivt med accent); in sé stesso (förstärkt reflexivt).",
+      "context": "Toniskt reflexivt sé med accent.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CRUSCA-ACCENTO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-04-EX003",
+      "articleId": "IT-PRO-04",
+      "claimIds": [
+        "IT-PRO-04-C003"
+      ],
+      "italian": "Quei due colleghi si rispettano e si aiutano a vicenda.",
+      "swedish": "De där två kollegorna respekterar varandra och hjälper varandra ömsesidigt.",
+      "analysis": "si rispettano (reciprokt si med pluralt subjekt); a vicenda (förstärkande formel).",
+      "context": "Reciprok användning av reflexivpronomen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-05-EX001",
+      "articleId": "IT-PRO-05",
+      "claimIds": [
+        "IT-PRO-05-C001"
+      ],
+      "italian": "Professore, Lei parla molto chiaramente e spiega bene i concetti.",
+      "swedish": "Professorn, Ni talar mycket tydligt och förklarar begreppen väl.",
+      "analysis": "Lei parla / spiega (verb i 3:e person singular vid artigt tilltal).",
+      "context": "Hövlighetstilltal med Lei.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-05-EX002",
+      "articleId": "IT-PRO-05",
+      "claimIds": [
+        "IT-PRO-05-C002"
+      ],
+      "italian": "Dottor Rossi, Lei è molto gentile: L'ho vista proprio ieri in televisione!",
+      "swedish": "Doktor Rossi, Ni är mycket vänlig: jag såg Er just igår på tv!",
+      "analysis": "Lei è molto gentile (maskulint predikatsadjektiv); L'ho vista (feminint particip vista styrt av klitiska ackusativobjektet La).",
+      "context": "Kongruensmönster vid hövlighetstilltal med Lei.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-05-EX003",
+      "articleId": "IT-PRO-05",
+      "claimIds": [
+        "IT-PRO-05-C003"
+      ],
+      "italian": "Signori, potete accomodarvi in sala; attendo la vostra decisione.",
+      "swedish": "Mina herrar/damer, ni kan slå er ner i salen; jag avvaktar ert beslut.",
+      "analysis": "potete accomodarvi / vostra (tilltal till flera personer med voi/vostro i modernt språkbruk i stället för formellt Loro).",
+      "context": "Pluralt tilltal i modern standard.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERRUTO-1987",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-06-EX001",
+      "articleId": "IT-PRO-06",
+      "claimIds": [
+        "IT-PRO-06-C001"
+      ],
+      "italian": "A Marco gli ho prestato il libro, ma a Lucia le ho regalato un disco.",
+      "swedish": "Till Marco lånade jag boken, men till Lucia gav jag en skiva i present.",
+      "analysis": "gli ho prestato (dativ maskulin gli); le ho regalato (dativ feminin le).",
+      "context": "Dativsingularis gli kontra le.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-06-EX002",
+      "articleId": "IT-PRO-06",
+      "claimIds": [
+        "IT-PRO-06-C002"
+      ],
+      "italian": "Ho parlato con gli studenti e ho dato loro i compiti (standard) / gli ho dato i compiti (neo-standard).",
+      "swedish": "Jag talade med studenterna och gav dem läxorna.",
+      "analysis": "ho dato loro (postverbalt dativ loro i strikt norm); gli ho dato (proklitiskt gli i modernt allmänspråk).",
+      "context": "Dativpluralis loro kontra gli.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERRUTO-1987",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-06-EX003",
+      "articleId": "IT-PRO-06",
+      "claimIds": [
+        "IT-PRO-06-C003"
+      ],
+      "italian": "Non posso dire loro la verità in questo momento delicato.",
+      "swedish": "Jag kan inte säga dem sanningen i detta känsliga ögonblick.",
+      "analysis": "dire loro (loro placeras efter infinitiven dire, utan sammanskrivning).",
+      "context": "Syntaktisk placering av loro efter verbet.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-07-EX001",
+      "articleId": "IT-PRO-07",
+      "claimIds": [
+        "IT-PRO-07-C001"
+      ],
+      "italian": "Sei stanco? — Sì, lo sono. / Sono felici? — Sì, lo sono.",
+      "swedish": "Är du trött? — Ja, det är jag. / Är de lyckliga? — Ja, det är de.",
+      "analysis": "lo sono (neutralt lo återtar predikativa adjektiv oavsett genus och numerus).",
+      "context": "Neutralt lo som återtar egenskap/predikativ.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-07-EX002",
+      "articleId": "IT-PRO-07",
+      "claimIds": [
+        "IT-PRO-07-C002"
+      ],
+      "italian": "Sai se il treno è già partito? — No, non lo so.",
+      "swedish": "Vet du om tåget redan har gått? — Nej, det vet jag inte.",
+      "analysis": "non lo so (lo återtar hela den indirekta frågebisatsen se il treno è già partito).",
+      "context": "Propositionellt lo som återtar hel sats.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-PRO-07-EX003",
+      "articleId": "IT-PRO-07",
+      "claimIds": [
+        "IT-PRO-07-C003"
+      ],
+      "italian": "Paola era molto preoccupata e lo è sempre stata durante il processo.",
+      "swedish": "Paola var mycket oroad och har alltid varit det under rättegången.",
+      "analysis": "lo è sempre stata (participet stata kongruerar med subjektet Paola, medan lo förblir neutralt oböjligt).",
+      "context": "Kongruens och neutralt lo i sammansatt tempus.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CLITICI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}

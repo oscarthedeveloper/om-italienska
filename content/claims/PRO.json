@@ -1,0 +1,791 @@
+{
+  "moduleId": "PRO",
+  "claims": [
+    {
+      "claimId": "IT-PRO-01-C001",
+      "articleId": "IT-PRO-01",
+      "statement": "Italienskan är ett pro-drop-språk (språk med nollsubjekt) där personliga subjektpronomen (io, tu, lui/lei, noi, voi, loro) normalt utelämnas eftersom verbets personändelse entydigt identifierar subjektet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "subjektfällning / pro-drop"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.1-10",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-01-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-01-C002",
+      "articleId": "IT-PRO-01",
+      "statement": "Utskrivet subjektpronomen är motiverat eller obligatoriskt vid emfas, kontrast mellan aktörer, samordning samt vid morfologisk tvetydighet i verbparadigmet (särskilt i konjunktiv presens och imperfekt).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "emfatisk och disambiguerande subjektsutsättning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.12",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "8.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-01-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-01-C003",
+      "articleId": "IT-PRO-01",
+      "statement": "I modernt standarditalienskt språkbruk fungerar lui, lei och loro som de universella subjektformerna i tredje person, medan det litterära systemets egli, ella, esso, essa, essi, esse är stilistiskt begränsat till formell sakprosa och historisk litteratur.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "neo-standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "subjektpronomen 3:e person"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.15-20",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-BERRUTO-1987",
+          "locator": "cap. 2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-01-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-02-C001",
+      "articleId": "IT-PRO-02",
+      "statement": "Starka (toniska/betonade) objektpronomen (me, te, lui, lei, noi, voi, loro) bär eget ordaccent och används obligatoriskt efter prepositioner (a me, per te, con lui).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "toniska prepositionsstyrda pronomen"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.25",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-02-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-02-C002",
+      "articleId": "IT-PRO-02",
+      "statement": "Som direkta eller indirekta objekt till verbet används toniska pronomen när satsen kräver fokusering, kontrast eller efterställning (hanno chiamato me, non te).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kontrastivt toniskt objekt"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.26",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "8.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-02-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-02-C003",
+      "articleId": "IT-PRO-02",
+      "statement": "När två objekt samordnas med konjunktion eller när ett pronomen står som isolerat elliptiskt svar kan endast toniska former användas (hanno visto me e lui; Chi viene? — Me/Lui!).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "samordnade och isolerade pronomen"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.2.1",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PRONOMI-PERSONALI",
+          "locator": "tonici",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-02-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-03-C001",
+      "articleId": "IT-PRO-03",
+      "statement": "Svaga (atona/klitiska) objektpronomen saknar egen betoning och delas i ackusativformer (mi, ti, lo, la, ci, vi, li, le) och dativformer (mi, ti, gli, le, ci, vi, loro).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "klitiskt paradigm"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.30-38",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-03-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-03-C002",
+      "articleId": "IT-PRO-03",
+      "statement": "Klitiska pronomen placeras som proklitika omedelbart före finita verbformer (ti vedo, gli parlo), men som enklitika fogade till icke-finita former som infinitiv, gerundium och imperativ (vederti, parlandogli, guardami!).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "proklis och enklis"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.40",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "8.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-03-C003",
+      "articleId": "IT-PRO-03",
+      "statement": "Tredje person ackusativ singular (lo, la) elideras obligatoriskt framför hjälpverbet avere med vokal (l'ho visto, l'ho vista), medan pluralformerna li och le aldrig elideras i modernt skriftspråk.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "klitisk elision"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.35",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CLITICI",
+          "locator": "elisione",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-03-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-04-C001",
+      "articleId": "IT-PRO-04",
+      "statement": "Reflexiva verb använder atona reflexivpronomen (mi, ti, si, ci, vi, si) i alla sex personer, där si representerar både singularis och pluralis i tredje person (Mario si lava; I ragazzi si lavano).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reflexivt paradigm"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.45",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-04-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-04-C002",
+      "articleId": "IT-PRO-04",
+      "statement": "Det starka toniska reflexivpronomenet för 3:e person är sé, som i modern norm förses med accent för att särskiljas från konjunktionen se ('om'), och som ofta förstärks till sé stesso / sé medesimo.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "toniskt reflexivt sé"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.48",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CRUSCA-ACCENTO",
+          "locator": "se-stesso",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-04-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-04-C003",
+      "articleId": "IT-PRO-04",
+      "statement": "Pluralformerna ci, vi, si används även i reciprok funktion med betydelsen 'varandra', vilket vid behov av disambiguering kan förstärkas med formeln l'un l'altro / a vicenda.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reciprok användning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.4.2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "8.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-04-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-05-C001",
+      "articleId": "IT-PRO-05",
+      "statement": "Italienskans formella artighetstilltal (dare del Lei) använder grammatisk 3:e person singularis femininum (Lei), där verb böjs i 3:e person singular oavsett samtalspartnerns biologiska kön.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "formellt tilltal Lei"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.60-65",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ALLOCUTIVI",
+          "locator": "cortesia",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-05-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-05-C002",
+      "articleId": "IT-PRO-05",
+      "statement": "Vid tilltal med Lei kongruerar predikativa adjektiv och particip efter essere med personens faktiska kön (Lei è molto gentile, signor Rossi / signora Rossi), medan klitiskt ackusativobjekt La obligatoriskt styr feminint particip i sammansatta tempus (Signor Rossi, L'ho vista ieri!).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "tilltalskongruens"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.63",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.1.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-05-C003",
+      "articleId": "IT-PRO-05",
+      "statement": "Tilltal med voi är historiskt etablerat och lever kvar regionalt (särskilt i södra Italien) samt i affärskorrespondens som kollektivt tilltal; formellt pluralt tilltal med Loro är kraftigt på tillbakagång i modernt talspråk till förmån för voi.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "regional"
+        ],
+        "region": [
+          "syditalienska",
+          "standardnorm"
+        ],
+        "construction": "tilltalssystemets variation"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.66",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-BERRUTO-1987",
+          "locator": "cap. 3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-05-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-06-C001",
+      "articleId": "IT-PRO-06",
+      "statement": "I singularis skiljer italienska strikt på dativ maskulinum gli ('till honom') och dativ femininum le ('till henne'); att ersätta le med gli i standardskrift betraktas som icke-standard.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dativsingularis"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.32",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "8.3.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-06-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-06-C002",
+      "articleId": "IT-PRO-06",
+      "statement": "För 3:e person plural dativ ('till dem') föreskriver traditionell grammatisk standard postverbalt oböjligt loro (ho dato loro il libro), medan modernt neo-standardspråk och talspråk i mycket hög utsträckning använder proklitiskt gli (gli ho dato il libro).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "neo-standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dativpluralis variation"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.33",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-BERRUTO-1987",
+          "locator": "cap. 2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-06-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-06-C003",
+      "articleId": "IT-PRO-06",
+      "statement": "Loro skiljer sig från alla andra klitiska pronomen genom att alltid placeras efter verbet och genom att inte kunna kombineras i klustrade proklitiska sekvenser.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "syntaktisk särställning för loro"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.3.2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PRONOMI-PERSONALI",
+          "locator": "loro-dativo",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-06-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-07-C001",
+      "articleId": "IT-PRO-07",
+      "statement": "Det klitiska pronomenet lo fungerar som neutralt anaforiskt pronomen för att återuppta ett adjektiviskt predikat eller en egenskap oavsett predikatets genus och numerus (Sei stanca? — Sì, lo sono; Sono contenti? — Sì, lo sono).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "predikativt neutralt lo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.36",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.3.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-07-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-07-C002",
+      "articleId": "IT-PRO-07",
+      "statement": "Neutralt lo kan referera till en hel bisats, en infinitivfras eller ett komplext faktapåstående som antecedent (Ha telefonato Maria? — Non lo so; Vorresti venire? — Lo vorrei tanto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "propositionellt lo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.37",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "8.3.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-07-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-PRO-07-C003",
+      "articleId": "IT-PRO-07",
+      "statement": "I sammansatta tempus med essere eller modalverb förblir neutralt lo invariabelt och participet böjs inte till femininum eller pluralis när antecedenten är en egenskap eller sats (Chiara era triste e lo è sempre stata).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kongruens vid neutralt lo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "4.3.4",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CLITICI",
+          "locator": "lo-neutro",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-PRO-07-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}
