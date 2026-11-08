@@ -1,0 +1,172 @@
+---
+id: "IT-NUM-08"
+title: "Talens nominala syntax"
+slug: "talens-nominala-syntax"
+module: "NUM"
+wave: 2
+prerequisites: ["IT-NUM-01", "IT-DET-01", "IT-CLI-07"]
+crossReferences: ["IT-ART-02", "IT-PRO-07", "IT-AGR-02", "IT-CLI-08"]
+metadata:
+  standardReferences:
+    - { sourceId: "SRC-SERIANNI-1989", locator: "VI.7-10, VII.62" }
+    - { sourceId: "SRC-GGIC", locator: "Vol I, s. 420-424" }
+    - { sourceId: "SRC-TRECCANI-PARTITIVO", locator: "accordo con numerali" }
+  claims:
+    - IT-NUM-08-C001
+    - IT-NUM-08-C002
+    - IT-NUM-08-C003
+  examples:
+    - IT-NUM-08-EX001
+    - IT-NUM-08-EX002
+    - IT-NUM-08-EX003
+  exercises:
+    - IT-NUM-08-Q001
+    - IT-NUM-08-Q002
+  review:
+    linguistic: "internal-review"
+    reviewer: "AI-Assistant"
+    date: "2026-11-08"
+---
+
+# Talens nominala syntax (Sintassi nominale dei numerali)
+
+Räkneord intar en unik syntaktisk position i den italienska nominalfrasen. De fungerar varken som rena determinativer eller som vanliga deskriptiva adjektiv, utan intar en mellanställning som kardinala kvantifikatorer. Denna artikel behandlar talens fasta position i nominalfrasen (före substantivet, men efter artiklar och possessiv), processen för substantivering av siffror och nummer (*il sette, il dieci*), samt det intrikata samspelet med det partitiva klitiska pronomenet *ne* och dess obligatoriska participkongruens i sammansatta tempus.
+
+## 1. Situation: Hur tal interagerar med resten av nominalfrasen
+
+När räkneord uppträder tillsammans med andra bestämningar i en nominalfras uppstår strikta hierarkiska ordföljdsregler:
+- *tre gatti* (Obestämd mängd: enbart räkneord + substantiv).
+- *i tre gatti* (Bestämd sluten mängd: bestämd artikel + räkneord + substantiv).
+- *i miei tre gatti* (Full nominalfras: artikel + possessiv + räkneord + substantiv).
+
+Att byta plats på dessa element (*\*tre i miei gatti* eller *\*i tre miei gatti*) leder till ogrammatiska eller stilistiskt markanta konstruktioner.
+
+Vidare kan tal själva upphöjas till substantiv för att beteckna siffertecken, telefonnummer, busslinjer eller skolbetyg:
+- *Ho preso un otto nel compito d'italiano.* ("Jag fick en åtta i italienskaprovet.")
+- *Prendi il ventitré alla fermata.* ("Ta buss 23 vid hållplatsen.")
+
+När substantivet stryks i en dialog återtas det obligatoriskt av partitivt *ne*:
+- *— Quanti libri hai comprato? — Ne ho comprati tre.*
+
+## 2. Kärnregel
+
+1. **Placering i nominalfrasen:** Grundtalet intar kanoniskt platsen omedelbart **före substantivet**, men **efter artiklar, demonstrativer och possessiver**:
+   $$\mathbf{Det} + (\mathbf{Poss}) + \mathbf{Num} + \mathbf{Substantiv}$$
+   - *questi quattro libri*
+   - *i miei due fratelli*
+   - *le solite tre scuse*
+2. **Postposition vid specifik numrering:** Grundtalet placeras **efter substantivet** enbart när det fungerar som ett identifierande nummer eller etikett (kvasisuffix):
+   $$\mathbf{camera\ ventidue},\quad \mathbf{binario\ tre},\quad \mathbf{gruppo\ quattro}$$
+3. **Substantivering av tal:** När grundtal substantiveras antar de automatiskt **maskulint grammatiskt genus** och föregås av bestämd maskulin artikel (**il**, **l'** framför vokal, **lo** framför *sp-, z-*):
+   $$\mathbf{il\ sette},\quad \mathbf{l'otto},\quad \mathbf{l'undici},\quad \mathbf{lo\ zero}$$
+4. **Partitivreduktion med *ne* och participkongruens:** När ett substantiv som modifieras av ett grundtal är känt i diskursen och utelämnas som objekt, måste det återtas av klitikan **ne**:
+   - I sammansatta tempus med *avere* måste participet **obligatoriskt kongruera i genus och pluralis** med det utelämnade substantivet:
+     $$\text{Quante mele hai mangiato?}\longrightarrow \mathbf{Ne\ ho\ mangiate\ tre.}\quad (\text{inte } *\mathbf{mangiato})$$
+     $$\text{Quanti libri hai letto?}\longrightarrow \mathbf{Ne\ ho\ letti\ tre.}\quad (\text{inte } *\mathbf{letto})$$
+
+## 3. Analyserat grundexempel
+
+Vi granskar en nominalfras med fullständig determinativstruktur:
+
+$$\mathbf{I\ miei\ tre\ fratelli\ vivono\ tutti\ all'estero.}$$
+
+```
+[I]              Bestämd maskulin pluralartikel
+[miei]           Possessivt adjektiv (1:a person maskulin plural)
+[tre]            Kardinaltal / numerisk kvantifikator
+[fratelli]       Nominalt huvudord (maskulin plural)
+[vivono]         Finit predikat (vivere presens)
+[tutti]          Flytande kvantifikator
+[all'estero]     Prepositionsadverbial
+```
+
+Strukturen *I miei tre fratelli* följer den orubbliga italienska principen: artikeln öppnar frasen, det possessiva adjektivet definierar ägarrelationen, räkneordet *tre* avgränsar mängden exakt, och substantivet *fratelli* avslutar nominalkomplexet.
+
+## 4. Morfologiska och syntaktiska varianter
+
+### Nominalfrasens hierarkiska strukturer med tal
+
+| Konstruktionstyp | Exempel | Analys och funktion |
+| :--- | :--- | :--- |
+| **Obestämd kvantifiering** | *Ho visto tre amici.* | *tre* kvantifierar ett obestämt substantiv. |
+| **Bestämd totalitet** | *Ho visto i tre amici.* | Alla tre vännerna i fråga är kända och utgör en sluten grupp. |
+| **Med demonstrativum** | *Questi tre capitoli sono noiosi.* | *questi* föregår *tre*. |
+| **Med possessiv** | *Le sue quattro sorelle studiano.* | Artikel + possessiv + räkneord + substantiv. |
+| **Identifierande postposition** | *Vado al binario uno.* | *uno* specificerar vilket spår det rör sig om. |
+| **Substantiverat betyg** | *Ho preso un bel nove.* | Betyg från 1 till 10 substantiveras i maskulinum. |
+| **Substantiverad linje / buss** | *Aspetto il sessantaquattro.* | Busslinjer har maskulin artikel (*il [bus] 64*). |
+
+### *Tutti e...* vid totalitet
+
+När talaren vill uttrycka att samtliga medlemmar av en numerisk grupp omfattas ("alla tre", "alla fyra"), använder italienskan konstruktionen **tutti e + grundtal**:
+- *tutti e due* eller *entrambi* ("båda två")
+- *tutti e tre* ("alla tre")
+- *tutte e quattro le ragazze* ("alla fyra flickorna")
+Notera bindeordet *e* som är obligatoriskt i denna fasta struktur.
+
+## 5. Grammatiska kontraster och minimala par
+
+Följande jämförelser belyser syntaktiska nyanser:
+
+- **Med och utan bestämd artikel:**  
+  *Ho letto **due** libri di Calvino.* (Obestämt: jag har läst två böcker, det kan finnas fler).  
+  *Ho letto **i due** libri di Calvino.* (Bestämt: Calvino skrev bara två böcker i detta sammanhang, och jag läste båda).
+- **Prenominal kvantifiering vs postnominal numrering:**  
+  *Ho visitato **due stanze**.* (Jag besökte två rum; kvantitet).  
+  *Ho dormito nella **stanza due**.* (Jag sov i rum nummer 2; identifiering).
+- **Participkongruens vid partitivt *ne*:**  
+  *Ho comprato **tre bottiglie**.* (Fullt substantiv postverbalt: participet *comprato* kan förbli på *-o*).  
+  *Quante bottiglie hai comprato? — **Ne ho comprate tre**.* (Substantivet ersatt av *ne*: participet måste kongruera till *comprate*).
+
+## 6. Konstruktionsmönster och formellt register
+
+I formell administrativ och juridisk sakprosa föregås räkneord ibland av ordet *numero* vid referens till paragrafer, dekret eller artiklar:
+- *ai sensi dell'articolo numero cinque* (eller *dell'articolo 5*).
+
+Vid angivande av årskullar, årtionden eller generationer substantiveras tal flitigt:
+- *i ragazzi del Novantanove* (de som var födda 1899 och inkallades till första världskriget).
+- *la generazione degli anni Ottanta* (åttiotalisterna).
+
+## 7. Vanliga fel och pedagogiska fallgropar
+
+1. **Utebliven participkongruens med *ne*:**  
+   - *Fel:* \**Quante mele hai prese? — Ne ho preso tre.*  
+   - *Korrekt:* **Ne ho comprate / prese tre.** (*Ne* representerar feminina pluralen *mele* och styr kongruens).
+2. **Fel ordföljd vid possessiv och räkneord:**  
+   - *Fel:* \**i tre miei fratelli* (i normalt neutralt tal), \**miei tre fratelli* (utan artikel).  
+   - *Korrekt:* **i miei tre fratelli**.
+3. **Uteblivet *e* i *tutti e tre*:**  
+   - *Fel:* \**tutti tre*, \**tutti quattro*.  
+   - *Korrekt:* **tutti e tre**, **tutti e quattro**.
+4. **Felaktigt genus vid substantiverade siffror:**  
+   - *Fel:* \**la sette* (om talet sju).  
+   - *Korrekt:* **il sette** (alla tal är grammatiskt maskulina när de substantiveras, om de inte syftar på ett explicit feminint ord som *la [carta] sette*).
+
+## 8. Svensk kontrast
+
+På svenska placeras räkneordet ofta på samma plats som i italienskan ("mina tre bröder" = *i miei tre fratelli*), men den stora kontrasten uppstår vid **utelämning av substantivet**:
+- Svenska: "Hur många böcker köpte du? — Jag köpte tre." (Inget partitivt pronomen, verbet är oförändrat).
+- Italienska: *— Quanti libri hai comprato? — **Ne** ho comprati tre.*
+
+Att utelämna *ne* (*\*Ho comprato tre*) är ett av de mest typiska modersmålsfelen för svenskar på mellannivå. På italienska är det partitiva *ne* syntaktiskt obligatoriskt, och det tvingar dessutom participet till full genus- och numeruskongruens (*comprati* för maskulina böcker, *comprate* för feminina äpplen).
+
+Vidare skiljer sig uttrycket för "båda": svenskan säger "båda" eller "båda två", medan italienskan har *entrambi/entrambe* eller *tutti e due / tutte e due*.
+
+## 9. Praktiska övningar
+
+Kontrollera dina insikter i talens nominala syntax:
+- Genomför uppgift `IT-NUM-08-Q001` för att öva ordföljden i bestämda nominalfraser.
+- Genomför uppgift `IT-NUM-08-Q002` för att testa participkongruens vid kardinaltal med partitivt *ne*.
+
+## 10. Sammanfattning och källor
+
+- Kardinaltal placeras före substantivet men efter bestämd artikel, possessiv och demonstrativum (*i miei tre amici*).
+- Postposition används vid identifierande numrering (*binario due, camera cinque*).
+- Substantiverade tal är alltid maskulina och tar maskulin artikel (*il sette, un bell'otto*).
+- Vid partitiv reduktion är *ne* obligatoriskt, och participet i sammansatta tempus kongruerar med det underförstådda substantivet (*Ne ho comprate tre*).
+- Totalitet uttrycks med *tutti e + tal* (*tutti e tre*).
+
+Källor:
+- **Serianni (1989)**: *Grammatica italiana*, kap. VI (*I numerali*), §§ 7–10, samt kap. VII (§ 62).
+- **GGIC (Renzi, Salvi & Cardinaletti)**: *Grande grammatica italiana di consultazione*, Vol. I, s. 420–424.
+- **Treccani (Enciclopedia dell'Italiano)**: *Partitivo*, avsnitt om *accordo con numerali*.

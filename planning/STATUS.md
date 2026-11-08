@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Fas 4 (Produktionsvåg 2: Modul CLI 100 % fullbordad — 134 artiklar validerade!)
+Uppdaterad: 8 november 2026 · Etapp: Fas 4 (Produktionsvåg 2: Modul NUM 100 % fullbordad — 142 artiklar validerade!)
 
 ## 1. Övergripande lägesbild
 
@@ -8,9 +8,9 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 4 (Produktionsvåg 2: Modul CLI 100 % 
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 4 (Produktionsvåg 2: Syntaktiska kategorier och predikatsstruktur)**.
-- **Producerade artiklar:** **134 artiklar** färdigställda och validerade (76 artiklar i Våg 1 + 12 i ADJ + 12 i DET + 12 i PRO + 16 i CLI + 6 tidigare pilotartiklar i Våg 2 och 3).
-- **Milstolpe:** Projektet har officiellt passerat **en tredjedel** (**33,8 %** av hela referensgrammatiken: 134 av 396 artiklar).
-- **Fullbordade moduler (100 % klara):**
+- **Producerade artiklar:** **142 artiklar** färdigställda och validerade (76 i Våg 1 + 12 i ADJ + 12 i DET + 12 i PRO + 16 i CLI + 8 i NUM + 6 tidigare pilotartiklar i Våg 2 och 3).
+- **Milstolpe:** Projektet har nått **35,9 %** (142 av 396 artiklar i hela referensgrammatiken).
+- **Fullbordade moduler (100 % klara — 11 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
   - **Modul ORT (Ortografi och interpunktion):** 12 av 12 klara (**100 %**)
@@ -21,14 +21,14 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 4 (Produktionsvåg 2: Modul CLI 100 % 
   - **Modul DET (Determinativ och kvantifikatorer):** 12 av 12 klara (**100 %**)
   - **Modul PRO (Pronomen och anafor):** 12 av 12 klara (**100 %**)
   - **Modul CLI (Klitiska pronomen och kluster):** 16 av 16 klara (**100 %**)
+  - **Modul NUM (Räkneord och numeriska konstruktioner):** 8 av 8 klara (**100 %**)
 - **Kommande moduler i Våg 2:**
-  - **Modul NUM (Räkneord och numeriska konstruktioner):** 8 artiklar.
-  - **Modul AUX (Hjälpverb och perifraser):** 12 artiklar (varav 1 pilot klar).
-  - **Modul TAM (Tempus, aspekt och aktionsart):** 16 artiklar (varav 1 pilot klar).
-  - **Modul VAL (Valens, transitivitet och argumentstruktur):** 12 artiklar (varav 1 pilot klar).
+  - **Modul AUX (Hjälpverb och perifraser):** 12 artiklar (varav 1 pilot klar: `IT-AUX-08`).
+  - **Modul TAM (Tempus, aspekt och aktionsart):** 16 artiklar (varav 1 pilot klar: `IT-TAM-01`).
+  - **Modul VAL (Valens, transitivitet och argumentstruktur):** 12 artiklar (varav 1 pilot klar: `IT-VAL-01`).
   - **Modul PRE (Prepositioner och prepositionsfraser):** 15 artiklar.
   - **Modul ADV (Adverb och adverbial):** 10 artiklar.
-- **Valideringsresultat:** **0 fel, 0 varningar** (134 artiklar, 336 claims, 431 exempel, 254 övningar, 59 källor).
+- **Valideringsresultat:** **0 fel, 0 varningar** (142 artiklar, 360 claims, 455 exempel, 270 övningar, 60 källor).
 
 ## 2. Status per artikelgrupp och fas
 
@@ -45,15 +45,16 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 4 (Produktionsvåg 2: Modul CLI 100 % 
 | **Våg 2: DET (Determinativ)** | IT-DET-01 t.o.m. IT-DET-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 2: PRO (Pronomen)** | IT-PRO-01 t.o.m. IT-PRO-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 2: CLI (Klitika pronomen & kluster)** | IT-CLI-01 t.o.m. IT-CLI-16 (**100 % KLAR**) | 16 | 16 | 16 | 16 | 16 |
-| **Våg 2 (rest)** | NUM, AUX, TAM, VAL, PRE, ADV | 73 | 3 | 3 | 3 | 3 |
+| **Våg 2: NUM (Räkneord)** | IT-NUM-01 t.o.m. IT-NUM-08 (**100 % KLAR**) | 8 | 8 | 8 | 8 | 8 |
+| **Våg 2 (rest)** | AUX, TAM, VAL, PRE, ADV | 65 | 3 | 3 | 3 | 3 |
 | **Våg 3 (Satslära & komplex struktur)** | MOD, SI, INF, SYN, AGR, SUB, REL, HYP | 97 | 4 | 4 | 4 | 4 |
 | **Våg 4 (Semantik, pragmatik & kontrast)**| SEM, DIS, WOR, VAR, SVE | 62 | 0 | 0 | 0 | 0 |
 | **Våg 5 (Diakroni & metakällor)** | HIS, REF | 20 | 0 | 0 | 0 | 0 |
-| **TOTALT** | 31 moduler | **396** | **134** | **134** | **134** | **134** |
+| **TOTALT** | 31 moduler | **396** | **142** | **142** | **142** | **142** |
 
 ## 3. Grindstatus (Quality Gates)
 
 - **Gate 1 (Arkitektur & Kataloger):** Godkänd (2026-11-07).
 - **Gate 2 (Pilotproduktion 12 artiklar):** Godkänd (2026-11-07).
 - **Gate 3 (Produktionsvåg 1: Grundsystemet, 76 artiklar):** Fullständigt godkänd med 0 fel och 0 varningar (2026-11-08).
-- **Gate 4 (Produktionsvåg 2: Syntaktiska kategorier):** Pågående. Modul ADJ (12/12), DET (12/12), PRO (12/12) och CLI (16/16) fullbordade.
+- **Gate 4 (Produktionsvåg 2: Syntaktiska kategorier):** Pågående. Modul ADJ (12/12), DET (12/12), PRO (12/12), CLI (16/16) och NUM (8/8) fullbordade.

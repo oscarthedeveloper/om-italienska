@@ -1,0 +1,549 @@
+{
+  "moduleId": "NUM",
+  "exercises": [
+    {
+      "exerciseId": "IT-NUM-01-Q001",
+      "articleId": "IT-NUM-01",
+      "claimIds": [
+        "IT-NUM-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Apokope vid sammansatta grundtal.",
+      "prompt": "Vilken stavning är korrekt för talet 28 på italienska?",
+      "options": [
+        {
+          "text": "ventotto",
+          "correct": true,
+          "feedback": "Korrekt! Slutvokalen -i i venti apokoperas framför begynnelsevokalen i otto."
+        },
+        {
+          "text": "ventiotto",
+          "correct": false,
+          "feedback": "Fel. Två vokaler får inte mötas här; slutvokalen -i faller bort."
+        },
+        {
+          "text": "vinti-otto",
+          "correct": false,
+          "feedback": "Fel. Varken bindestreck eller vinti används."
+        },
+        {
+          "text": "venti e otto",
+          "correct": false,
+          "feedback": "Fel. Grundtal sammanfogas till ett enda ord utan 'e'."
+        }
+      ],
+      "solution": "ventotto",
+      "explanation": "Framför uno och otto apokoperas tiotalets slutvokal obligatoriskt (ventuno, ventotto, trentuno, trentotto)."
+    },
+    {
+      "exerciseId": "IT-NUM-01-Q002",
+      "articleId": "IT-NUM-01",
+      "claimIds": [
+        "IT-NUM-01-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Accentregler för sammansatta tal.",
+      "prompt": "Vilken stavning är ortografiskt korrekt för talet 33?",
+      "options": [
+        {
+          "text": "trentatré",
+          "correct": true,
+          "feedback": "Korrekt! Sammansatta tal som slutar på tre kräver akut accent på slutvokalen."
+        },
+        {
+          "text": "trentatre",
+          "correct": false,
+          "feedback": "Fel. Utan accent är sammansättningen ortografiskt felaktig."
+        },
+        {
+          "text": "trentatrè",
+          "correct": false,
+          "feedback": "Fel. Accenttypen på tre är akut (é), inte grav (è)."
+        },
+        {
+          "text": "trenta tre",
+          "correct": false,
+          "feedback": "Fel. Talet ska skrivas som ett ord."
+        }
+      ],
+      "solution": "trentatré",
+      "explanation": "Sammansatta grundtal som slutar på tre (ventitré, trentatré, quarantatré) skrivs obligatoriskt med akut accent på -tré."
+    },
+    {
+      "exerciseId": "IT-NUM-02-Q001",
+      "articleId": "IT-NUM-02",
+      "claimIds": [
+        "IT-NUM-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Böjning av ordningstal.",
+      "prompt": "Hur böjs ordningstalet primo i uttrycket 'de första sidorna'?",
+      "options": [
+        {
+          "text": "le prime pagine",
+          "correct": true,
+          "feedback": "Korrekt! Ordningstal böjs som klass I-adjektiv i feminin plural (-e)."
+        },
+        {
+          "text": "le primi pagine",
+          "correct": false,
+          "feedback": "Fel. Primi är maskulin plural."
+        },
+        {
+          "text": "le primo pagine",
+          "correct": false,
+          "feedback": "Fel. Ordningstal är inte oböjliga."
+        },
+        {
+          "text": "le prima pagine",
+          "correct": false,
+          "feedback": "Fel. Prima är feminin singular."
+        }
+      ],
+      "solution": "le prime pagine",
+      "explanation": "Ordningstalen 1–10 böjs som vanliga adjektiv på -o/-a/-i/-e i kongruens med sitt huvudord."
+    },
+    {
+      "exerciseId": "IT-NUM-02-Q002",
+      "articleId": "IT-NUM-02",
+      "claimIds": [
+        "IT-NUM-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bildning med suffixet -esimo.",
+      "prompt": "Hur bildas ordningstalet för 20 på italienska?",
+      "options": [
+        {
+          "text": "ventesimo",
+          "correct": true,
+          "feedback": "Korrekt! Venti tappar sitt slut-i och fogas till -esimo."
+        },
+        {
+          "text": "ventiesimo",
+          "correct": false,
+          "feedback": "Fel. Slutvokalen -i i venti apokoperas."
+        },
+        {
+          "text": "ventunesimo",
+          "correct": false,
+          "feedback": "Fel. Det vore 21:a."
+        },
+        {
+          "text": "due decimo",
+          "correct": false,
+          "feedback": "Fel. Man använder suffixet -esimo på kardinaltalet."
+        }
+      ],
+      "solution": "ventesimo",
+      "explanation": "Från och med 11 bildas ordningstal genom att ta bort grundtalets slutvokal och lägga till -esimo (venti -> ventesimo)."
+    },
+    {
+      "exerciseId": "IT-NUM-03-Q001",
+      "articleId": "IT-NUM-03",
+      "claimIds": [
+        "IT-NUM-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bråktalens struktur.",
+      "prompt": "Hur uttrycks bråket 3/4 på italienska?",
+      "options": [
+        {
+          "text": "tre quarti",
+          "correct": true,
+          "feedback": "Korrekt! Täljaren är ett kardinaltal (tre) och nämnaren ett ordinaltal i plural (quarti)."
+        },
+        {
+          "text": "tre quattro",
+          "correct": false,
+          "feedback": "Fel. Nämnaren måste vara ett ordningstal."
+        },
+        {
+          "text": "terzo quattro",
+          "correct": false,
+          "feedback": "Fel. Täljaren är ett grundtal."
+        },
+        {
+          "text": "tre su quattro",
+          "correct": false,
+          "feedback": "Det betyder snarare 'tre av fyra' än själva bråktalet."
+        }
+      ],
+      "solution": "tre quarti",
+      "explanation": "Bråktal bildas med kardinaltal i täljaren och ordinaltal i nämnaren: tre quarti."
+    },
+    {
+      "exerciseId": "IT-NUM-03-Q002",
+      "articleId": "IT-NUM-03",
+      "claimIds": [
+        "IT-NUM-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Uttal av decimaltal.",
+      "prompt": "Hur uttalas talet 7,2 på italienska?",
+      "options": [
+        {
+          "text": "sette virgola due",
+          "correct": true,
+          "feedback": "Korrekt! Kommatecknet heter och uttalas virgola."
+        },
+        {
+          "text": "sette punto due",
+          "correct": false,
+          "feedback": "Fel. På italienska används virgola för decimaler, inte punto."
+        },
+        {
+          "text": "sette e due",
+          "correct": false,
+          "feedback": "Fel. 'e' används för klockslag och blandade tal, inte standarddecimaler."
+        },
+        {
+          "text": "sette con due",
+          "correct": false,
+          "feedback": "Fel. Decimaler uttalas med virgola."
+        }
+      ],
+      "solution": "sette virgola due",
+      "explanation": "Italienskan använder kommatecken (virgola) för att avskilja decimaler: sette virgola due."
+    },
+    {
+      "exerciseId": "IT-NUM-04-Q001",
+      "articleId": "IT-NUM-04",
+      "claimIds": [
+        "IT-NUM-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Artikel vid klockslag.",
+      "prompt": "Vilken form är korrekt för att säga att klockan är 1?",
+      "options": [
+        {
+          "text": "È l'una.",
+          "correct": true,
+          "feedback": "Korrekt! Timmen ett är feminin singular och tar artikeln l' med verbet è."
+        },
+        {
+          "text": "Sono le una.",
+          "correct": false,
+          "feedback": "Fel. Una kräver singularis (è l'una)."
+        },
+        {
+          "text": "Sono le uno.",
+          "correct": false,
+          "feedback": "Fel. Timmen är feminin och singular."
+        },
+        {
+          "text": "È uno.",
+          "correct": false,
+          "feedback": "Fel. Tidsangivelsen kräver feminin bestämd artikel."
+        }
+      ],
+      "solution": "È l'una.",
+      "explanation": "Alla klockslag utom ett tar plural (sono le due, le tre), medan timmen 1 ensamt tar singularis: è l'una."
+    },
+    {
+      "exerciseId": "IT-NUM-04-Q002",
+      "articleId": "IT-NUM-04",
+      "claimIds": [
+        "IT-NUM-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Halvtimmar på italienska kontra svenska.",
+      "prompt": "Vad betyder det italienska klockslaget 'le quattro e mezza' på svenska?",
+      "options": [
+        {
+          "text": "Halv fem (4:30).",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan räknar framåt från den slagna timmen: fyra och en halv = halv fem!"
+        },
+        {
+          "text": "Halv fyra (3:30).",
+          "correct": false,
+          "feedback": "Fel. Klassisk fälla! Halv fyra heter 'le tre e mezza'."
+        },
+        {
+          "text": "Fyra minuter över halv.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Kvart över fyra.",
+          "correct": false,
+          "feedback": "Fel. Det vore 'le quattro e un quarto'."
+        }
+      ],
+      "solution": "Halv fem (4:30).",
+      "explanation": "Italienskan lägger till en halvtimme till den passerade timmen (quattro e mezza = 4:30, dvs halv fem på svenska)."
+    },
+    {
+      "exerciseId": "IT-NUM-05-Q001",
+      "articleId": "IT-NUM-05",
+      "claimIds": [
+        "IT-NUM-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Undantaget vid datumangivelser.",
+      "prompt": "Hur säger man 'den första januari' på italienska?",
+      "options": [
+        {
+          "text": "il primo gennaio",
+          "correct": true,
+          "feedback": "Korrekt! Den första dagen i varje månad uttrycks obligatoriskt med ordningstalet primo."
+        },
+        {
+          "text": "l'uno gennaio",
+          "correct": false,
+          "feedback": "Fel. L'uno är felaktigt vid datum för månadens första dag."
+        },
+        {
+          "text": "il uno gennaio",
+          "correct": false,
+          "feedback": "Fel. Både artikeln och grundtalet är felaktiga här."
+        },
+        {
+          "text": "un gennaio",
+          "correct": false,
+          "feedback": "Fel. Datum kräver bestämd artikel och primo."
+        }
+      ],
+      "solution": "il primo gennaio",
+      "explanation": "För månadens första dag används uteslutande ordningstalet il primo (il primo maggio, il primo gennaio). Från och med den andra dagen används grundtal (il due, il tre)."
+    },
+    {
+      "exerciseId": "IT-NUM-05-Q002",
+      "articleId": "IT-NUM-05",
+      "claimIds": [
+        "IT-NUM-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Sekel med substantiverade hundratal.",
+      "prompt": "Vilket århundrade avses med beteckningen 'il Quattrocento'?",
+      "options": [
+        {
+          "text": "1400-talet (det femtonde århundradet).",
+          "correct": true,
+          "feedback": "Korrekt! Il Quattrocento betecknar åren 1400–1499 (motsvarar il quindicesimo secolo)."
+        },
+        {
+          "text": "400-talet e.Kr.",
+          "correct": false,
+          "feedback": "Fel. Il Quattrocento används för 1400-talet (renässansen)."
+        },
+        {
+          "text": "1300-talet.",
+          "correct": false,
+          "feedback": "Fel. 1300-talet heter il Trecento."
+        },
+        {
+          "text": "1500-talet.",
+          "correct": false,
+          "feedback": "Fel. 1500-talet heter il Cinquecento."
+        }
+      ],
+      "solution": "1400-talet (det femtonde århundradet).",
+      "explanation": "De substantiverade sekelnamnen utgår från millenniet 1000: il Duecento (1200-talet), il Trecento (1300-talet), il Quattrocento (1400-talet)."
+    },
+    {
+      "exerciseId": "IT-NUM-06-Q001",
+      "articleId": "IT-NUM-06",
+      "claimIds": [
+        "IT-NUM-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Pluralform för valutan euro.",
+      "prompt": "Hur uttrycks 'tjugo euro' korrekt i standarditalienska?",
+      "options": [
+        {
+          "text": "venti euro",
+          "correct": true,
+          "feedback": "Korrekt! Euro är ett invariabelt lånord och behåller samma form i plural."
+        },
+        {
+          "text": "venti euri",
+          "correct": false,
+          "feedback": "Fel. Formen *euri är felaktig i italiensk standard."
+        },
+        {
+          "text": "venti euros",
+          "correct": false,
+          "feedback": "Fel. Euros med spansk/fransk pluraländelse används inte i italienskan."
+        },
+        {
+          "text": "venti d'euro",
+          "correct": false,
+          "feedback": "Fel. Ingen preposition används."
+        }
+      ],
+      "solution": "venti euro",
+      "explanation": "Valutan euro är invariabel i standarditalienska: un euro, due euro, cento euro."
+    },
+    {
+      "exerciseId": "IT-NUM-06-Q002",
+      "articleId": "IT-NUM-06",
+      "claimIds": [
+        "IT-NUM-06-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Måttangivelser vid längd och höjd.",
+      "prompt": "Hur uttrycks 'en tre meter lång planka' på italienska?",
+      "options": [
+        {
+          "text": "una tavola lunga tre metri",
+          "correct": true,
+          "feedback": "Korrekt! Måttet sätts direkt efter det dimensionella adjektivet."
+        },
+        {
+          "text": "una tavola lunga per tre metri",
+          "correct": false,
+          "feedback": "Fel. Prepositionen per används inte här."
+        },
+        {
+          "text": "una tavola di lunghezza di tre metri di legno",
+          "correct": false,
+          "feedback": "Fel. Klumpig och onaturlig konstruktion."
+        },
+        {
+          "text": "una tavola con tre metri",
+          "correct": false,
+          "feedback": "Fel. Con används inte för dimensionella mått."
+        }
+      ],
+      "solution": "una tavola lunga tre metri",
+      "explanation": "Dimensionella adjektiv som lungo, alto, largo konstrueras med direkt måttfras: lunga tre metri."
+    },
+    {
+      "exerciseId": "IT-NUM-07-Q001",
+      "articleId": "IT-NUM-07",
+      "claimIds": [
+        "IT-NUM-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Oregelbunden plural hos kollektiva tal.",
+      "prompt": "Vilken är den korrekta pluralformen av substantivet 'un paio' (ett par)?",
+      "options": [
+        {
+          "text": "due paia",
+          "correct": true,
+          "feedback": "Korrekt! Paio har oregelbunden feminin plural på -a (due paia di scarpe)."
+        },
+        {
+          "text": "due pai",
+          "correct": false,
+          "feedback": "Fel. Maskulin plural *pai existerar inte i standardspråket."
+        },
+        {
+          "text": "due paie",
+          "correct": false,
+          "feedback": "Fel. Formen på -e förekommer inte."
+        },
+        {
+          "text": "due paio",
+          "correct": false,
+          "feedback": "Fel. Paio är inte invariabelt."
+        }
+      ],
+      "solution": "due paia",
+      "explanation": "Substantivet paio (liksom centinaio och migliaio) härstammar från latinska neutrer och bildar feminin plural på -a: due paia, due centinaia, due migliaia."
+    },
+    {
+      "exerciseId": "IT-NUM-07-Q002",
+      "articleId": "IT-NUM-07",
+      "claimIds": [
+        "IT-NUM-07-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionsbruk vid kollektiva mängdord.",
+      "prompt": "Vilken preposition krävs efter 'una dozzina' för att ange vad det är tolv av?",
+      "options": [
+        {
+          "text": "di (una dozzina di uova)",
+          "correct": true,
+          "feedback": "Korrekt! Kollektiva räkneord kräver alltid prepositionen di."
+        },
+        {
+          "text": "da (una dozzina da uova)",
+          "correct": false,
+          "feedback": "Fel. Da används inte för partitiv mängd."
+        },
+        {
+          "text": "a (una dozzina a uova)",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Ingen preposition (una dozzina uova)",
+          "correct": false,
+          "feedback": "Fel. Till skillnad från rena kardinaltal kräver kollektiva substantiv prepositionen di."
+        }
+      ],
+      "solution": "di (una dozzina di uova)",
+      "explanation": "Kollektiva räkneord är substantiv och kräver obligatoriskt genitiv-/partitivprepositionen di framför det specificerade substantivet."
+    },
+    {
+      "exerciseId": "IT-NUM-08-Q001",
+      "articleId": "IT-NUM-08",
+      "claimIds": [
+        "IT-NUM-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Placering av grundtal i nominalfrasen.",
+      "prompt": "Var placeras grundtalet i en nominalfras med bestämd artikel och possessivt adjektiv?",
+      "options": [
+        {
+          "text": "Mellan possessivet och substantivet: 'i miei due figli'.",
+          "correct": true,
+          "feedback": "Korrekt! Kanonisk ordning är Artikel + Possessiv + Grundtal + Substantiv."
+        },
+        {
+          "text": "Före artikeln: 'due i miei figli'.",
+          "correct": false,
+          "feedback": "Fel. Grundtalet kan inte föregå bestämd artikel här."
+        },
+        {
+          "text": "Efter substantivet: 'i miei figli due'.",
+          "correct": false,
+          "feedback": "Fel. Postposition används endast för specifika numreringar (som 'gruppo due')."
+        },
+        {
+          "text": "Mellan artikeln och possessivet: 'i due miei figli'.",
+          "correct": false,
+          "feedback": "Detta är stilistiskt markant och mindre naturligt än 'i miei due figli'."
+        }
+      ],
+      "solution": "Mellan possessivet och substantivet: 'i miei due figli'.",
+      "explanation": "Kanonisk ordföljd i italienska bestämda nominalfraser är Artikel + Possessiv + Grundtal + Substantiv (i miei due figli)."
+    },
+    {
+      "exerciseId": "IT-NUM-08-Q002",
+      "articleId": "IT-NUM-08",
+      "claimIds": [
+        "IT-NUM-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Participkongruens vid grundtal med partitivt ne.",
+      "prompt": "Vilken form av participet är korrekt i dialogen: 'Quanti libri hai letto? — Ne ho _____ quattro'?",
+      "options": [
+        {
+          "text": "letti",
+          "correct": true,
+          "feedback": "Korrekt! Eftersom ne representerar det maskulina plurala substantivet libri kongruerar participet obligatoriskt till letti."
+        },
+        {
+          "text": "letto",
+          "correct": false,
+          "feedback": "Fel. Partitivt ackusativ-ne kräver obligatorisk participkongruens."
+        },
+        {
+          "text": "lette",
+          "correct": false,
+          "feedback": "Fel. Libri är maskulint, inte feminint."
+        },
+        {
+          "text": "letta",
+          "correct": false,
+          "feedback": "Fel. Libri är pluralis."
+        }
+      ],
+      "solution": "letti",
+      "explanation": "När grundtalet kvantifierar ett utelämnat objekt som återtas av ne, måste participet i sammansatt tempus kongruera med det underförstådda substantivets genus och numerus (libri mask. plur. -> letti)."
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "moduleId": "NUM",
+  "examples": [
+    {
+      "exampleId": "IT-NUM-01-EX001",
+      "articleId": "IT-NUM-01",
+      "claimIds": [
+        "IT-NUM-01-C001"
+      ],
+      "italian": "In classe ci sono venti studenti: diciannove ragazzi e una sola ragazza.",
+      "swedish": "I klassen finns det tjugo elever: nitton pojkar och en enda flicka.",
+      "analysis": "venti och diciannove är invariabla; una ragazza uppvisar obligatorisk femininform av uno.",
+      "context": "Grundtalens invariabilitet kontra unos genusböjning.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-01-EX002",
+      "articleId": "IT-NUM-01",
+      "claimIds": [
+        "IT-NUM-01-C002"
+      ],
+      "italian": "Quel professore ha ventuno anni di servizio e ventotto pubblicazioni all'attivo.",
+      "swedish": "Den professorn har tjugoett tjänsteår och tjugoåtta publikationer på sin meritlista.",
+      "analysis": "ventuno (venti + uno -> apokope av -i); ventotto (venti + otto -> apokope av -i).",
+      "context": "Apokope framför uno och otto i sammansatta grundtal.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-NUMERALI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-01-EX003",
+      "articleId": "IT-NUM-01",
+      "claimIds": [
+        "IT-NUM-01-C003"
+      ],
+      "italian": "Il treno parte dal binario trentatré alle ore quattordici.",
+      "swedish": "Tåget avgår från spår trettiotre klockan fjorton.",
+      "analysis": "trentatré (sammansatt tal på tre med obligatorisk akut accent på -tré).",
+      "context": "Obligatorisk accent på -tré i sammansatta tal.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-ORTOGRAFIA",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-02-EX001",
+      "articleId": "IT-NUM-02",
+      "claimIds": [
+        "IT-NUM-02-C001"
+      ],
+      "italian": "Questa è la prima volta che visito Roma, ed è la seconda tappa del mio viaggio.",
+      "swedish": "Detta är första gången jag besöker Rom, och det är andra etappen på min resa.",
+      "analysis": "prima volta (feminin singular), seconda tappa (feminin singular; ordningstal böjs som klass I-adjektiv).",
+      "context": "Ordningstalen 1–10 med full adjektivböjning.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-02-EX002",
+      "articleId": "IT-NUM-02",
+      "claimIds": [
+        "IT-NUM-02-C002"
+      ],
+      "italian": "Abitiamo al dodicesimo piano di un grattacielo moderno.",
+      "swedish": "Vi bor på tolfte våningen i en modern skyskrapa.",
+      "analysis": "dodicesimo (dodici + -esimo med bortfall av slutvokalen -i).",
+      "context": "Suffixet -esimo för ordningstal från 11 och uppåt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-02-EX003",
+      "articleId": "IT-NUM-02",
+      "claimIds": [
+        "IT-NUM-02-C003"
+      ],
+      "italian": "Nel capitolo V si parla dell'incoronazione di Carlo V.",
+      "swedish": "I kapitel V talas det om kröningen av Karl V.",
+      "analysis": "capitolo quinto; Carlo quinto (romerska siffror uttalas som ordningstal utan artikel).",
+      "context": "Romerska siffror vid monarker och kapitel.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-03-EX001",
+      "articleId": "IT-NUM-03",
+      "claimIds": [
+        "IT-NUM-03-C001"
+      ],
+      "italian": "I due terzi dell'assemblea hanno approvato la mozione a maggioranza.",
+      "swedish": "Två tredjedelar av församlingen godkände motionen med majoritet.",
+      "analysis": "I due terzi (kardinaltal due + ordinaltal i plural terzi).",
+      "context": "Bråktal i politisk och formell text.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-03-EX002",
+      "articleId": "IT-NUM-03",
+      "claimIds": [
+        "IT-NUM-03-C002"
+      ],
+      "italian": "La temperatura media è scesa a tre virgola cinque gradi.",
+      "swedish": "Medeltemperaturen har sjunkit till tre komma fem grader.",
+      "analysis": "tre virgola cinque (decimaluttryck med virgola).",
+      "context": "Decimaltal i sakprosa.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-NUMERALI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-03-EX003",
+      "articleId": "IT-NUM-03",
+      "claimIds": [
+        "IT-NUM-03-C003"
+      ],
+      "italian": "Il venti per cento degli intervistati hanno risposto positivamente.",
+      "swedish": "Tjugo procent av de intervjuade svarade positivt.",
+      "analysis": "Il venti per cento (maskulin bestämd artikel; plural kongruens hanno risposto genom semantisk anslutning).",
+      "context": "Procentuttryck och verbkongruens.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-ACCORDO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-04-EX001",
+      "articleId": "IT-NUM-04",
+      "claimIds": [
+        "IT-NUM-04-C001"
+      ],
+      "italian": "Che ore sono? — Sono le tre in punto, ma sembra già sera.",
+      "swedish": "Vad är klockan? — Klockan är precis tre, men det verkar redan kväll.",
+      "analysis": "Sono le tre (feminin pluralartikel le och pluralt verb sono).",
+      "context": "Klockslagsfråga och standardsvar.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-04-EX002",
+      "articleId": "IT-NUM-04",
+      "claimIds": [
+        "IT-NUM-04-C002"
+      ],
+      "italian": "Ci vediamo alle cinque e mezza o al massimo alle sei meno un quarto.",
+      "swedish": "Vi ses halv sex eller som senast kvart i sex.",
+      "analysis": "alle cinque e mezza (halv sex på svenska!); alle sei meno un quarto (kvart i sex).",
+      "context": "Halvor och kvartar vid tidsangivelser.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-04-EX003",
+      "articleId": "IT-NUM-04",
+      "claimIds": [
+        "IT-NUM-04-C003"
+      ],
+      "italian": "Il convegno inizierà esattamente alle nove di mattina.",
+      "swedish": "Konferensen börjar exakt klockan nio på morgonen.",
+      "analysis": "alle nove (artikelförsedd preposition alle vid klockslagsadverbial).",
+      "context": "Adverbial tidsangivelse med alle.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-05-EX001",
+      "articleId": "IT-NUM-05",
+      "claimIds": [
+        "IT-NUM-05-C001"
+      ],
+      "italian": "La festa dei lavoratori si celebra il primo maggio, non il due.",
+      "swedish": "Arbetarnas dag firas den första maj, inte den andra.",
+      "analysis": "il primo maggio (obligatoriskt ordinaltal för dag 1); il due (kardinaltal för dag 2).",
+      "context": "Datumangivelse med primo kontra grundtal.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-05-EX002",
+      "articleId": "IT-NUM-05",
+      "claimIds": [
+        "IT-NUM-05-C002"
+      ],
+      "italian": "Nel millenovecentonovantanove è stata introdotta la moneta unica.",
+      "swedish": "År 1999 infördes den gemensamma valutan.",
+      "analysis": "Nel millenovecentonovantanove (årtal inleds med nel och skrivs i ett enda sammanhängande ord).",
+      "context": "Årtal med nel i historisk prosa.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-NUMERALI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-05-EX003",
+      "articleId": "IT-NUM-05",
+      "claimIds": [
+        "IT-NUM-05-C003"
+      ],
+      "italian": "La grande fioritura poetica del Trecento ha trasformato la lingua italiana.",
+      "swedish": "1300-talets stora poetiska blomstring omvandlade det italienska språket.",
+      "analysis": "del Trecento (substantiverat sekel 1300-talet med versal; motsvarar il quattordicesimo secolo).",
+      "context": "Sekelangivelser med substantiverade hundratal.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-06-EX001",
+      "articleId": "IT-NUM-06",
+      "claimIds": [
+        "IT-NUM-06-C001"
+      ],
+      "italian": "Ho comprato tre chili di mele e due litri di latte fresco.",
+      "swedish": "Jag köpte tre kilo äpplen och två liter färsk mjölk.",
+      "analysis": "tre chili, due litri (grundtal direkt före måttsubstantivet).",
+      "context": "Mått och vikt i vardagliga inköp.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-06-EX002",
+      "articleId": "IT-NUM-06",
+      "claimIds": [
+        "IT-NUM-06-C002"
+      ],
+      "italian": "Il biglietto costa quindici euro e cinquanta centesimi.",
+      "swedish": "Biljetten kostar femton euro och femtio cent.",
+      "analysis": "quindici euro (euro är invariabelt); cinquanta centesimi (centesimo böjs i plural).",
+      "context": "Valutauttryck med euro och centesimi.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-NUMERALI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-06-EX003",
+      "articleId": "IT-NUM-06",
+      "claimIds": [
+        "IT-NUM-06-C003"
+      ],
+      "italian": "Quell'atleta è alto un metro e novanta centimetri.",
+      "swedish": "Den idrottaren är en meter och nittio centimeter lång.",
+      "analysis": "alto un metro e novanta (dimensionellt mått kopplat direkt till adjektivet alto).",
+      "context": "Dimensionella egenskaper och längdmått.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-07-EX001",
+      "articleId": "IT-NUM-07",
+      "claimIds": [
+        "IT-NUM-07-C001"
+      ],
+      "italian": "Hanno richiesto il doppio della somma inizialmente pattuita.",
+      "swedish": "De krävde det dubbla av den summa som ursprungligen avtalats.",
+      "analysis": "il doppio della somma (doppio som maskulint substantiv).",
+      "context": "Multiplikativa räkneord i juridisk och ekonomisk kontext.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-NUMERALI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-07-EX002",
+      "articleId": "IT-NUM-07",
+      "claimIds": [
+        "IT-NUM-07-C002"
+      ],
+      "italian": "Ho comprato due paia di scarpe e un centinaio di cartoline.",
+      "swedish": "Jag köpte två par skor och ett hundratal vykort.",
+      "analysis": "due paia (oreglerbunden feminin plural på -a); un centinaio (kollektivt mått).",
+      "context": "Kollektiva räkneord och pluralformer på -a.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-07-EX003",
+      "articleId": "IT-NUM-07",
+      "claimIds": [
+        "IT-NUM-07-C003"
+      ],
+      "italian": "Migliaia di cittadini sono scesi in piazza per protestare.",
+      "swedish": "Tusentals medborgare gick ut på torgen för att protestera.",
+      "analysis": "Migliaia di cittadini (migliaia kräver obligatoriskt prepositionen di före substantivet).",
+      "context": "Prepositionen di efter kollektiva mängdord.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-08-EX001",
+      "articleId": "IT-NUM-08",
+      "claimIds": [
+        "IT-NUM-08-C001"
+      ],
+      "italian": "I miei tre fratelli vivono tutti all'estero.",
+      "swedish": "Mina tre bröder bor alla utomlands.",
+      "analysis": "I miei tre fratelli (ordföljd: artikel + possessiv + grundtal + substantiv).",
+      "context": "Grundtalets position i nominalfrasen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-08-EX002",
+      "articleId": "IT-NUM-08",
+      "claimIds": [
+        "IT-NUM-08-C002"
+      ],
+      "italian": "Prendi l'otto alla fermata di fronte e scendi al capolinea.",
+      "swedish": "Ta åttan [buss 8] vid hållplatsen mittemot och gå av vid ändhållplatsen.",
+      "analysis": "l'otto (substantiverat kardinaltal i maskulinum med bestämd artikel).",
+      "context": "Substantivering av nummer och busslinjer.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-NUM-08-EX003",
+      "articleId": "IT-NUM-08",
+      "claimIds": [
+        "IT-NUM-08-C003"
+      ],
+      "italian": "— Quante arance hai comprato al mercato? — Ne ho comprate cinque.",
+      "swedish": "— Hur många apelsiner köpte du på marknaden? — Jag köpte fem [av dem].",
+      "analysis": "Ne ho comprate cinque (participet comprate kongruerar i feminin pluralis med arance via ne).",
+      "context": "Partitivt ne och participkongruens med kardinaltal.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-PARTITIVO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}

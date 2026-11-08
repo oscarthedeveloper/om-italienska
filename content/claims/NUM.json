@@ -1,0 +1,857 @@
+{
+  "moduleId": "NUM",
+  "claims": [
+    {
+      "claimId": "IT-NUM-01-C001",
+      "articleId": "IT-NUM-01",
+      "statement": "Italienska grundtal (cardinali) är morfologiskt invariabla, med undantag för uno/una (som böjs efter genus och följer den obestämda artikelns elisionsregler) samt milione/milioni och miliardo/miliardi (som är substantiv med regular pluralböjning).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "invariabilitet hos grundtal"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.1-4",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-NUMERALI",
+          "locator": "cardinali",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-01-EX001"
+      ],
+      "exceptions": [
+        "uno böjs till una i femininum; milione och miliardo har pluralformerna milioni och miliardi."
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-01-C002",
+      "articleId": "IT-NUM-01",
+      "statement": "Vid sammansatta tiotal sker regelbunden apokope av tiotalets slutvokal framför uno och otto (ventuno, ventotto, trentuno, trentotto), medan övriga siffror fogas utan vokalbortfall (ventidue, ventitré).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "apokope vid sammansatta grundtal"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.5",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-NUMERALI",
+          "locator": "composizione",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-01-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-01-C003",
+      "articleId": "IT-NUM-01",
+      "statement": "Sammansatta grundtal som slutar på tre (ventitré, trentatré, quarantatré) kräver obligatorisk akut accent på slutvokalen i skrift för att markera ordaccenten.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accent på -tré i sammansatta tal"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.6",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ORTOGRAFIA",
+          "locator": "accento nei composti di tre",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-01-EX003"
+      ],
+      "exceptions": [
+        "Enkelt tre skrivs utan accent."
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-02-C001",
+      "articleId": "IT-NUM-02",
+      "statement": "Ordningstalen från 1 till 10 är supletiva former av latinskt ursprung (primo, secondo, terzo... decimo) och böjs i genus och numerus som klass I-adjektiv (-o, -a, -i, -e).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ordinari 1-10"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.18",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 132",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-02-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-02-C002",
+      "articleId": "IT-NUM-02",
+      "statement": "Från och med 11 bildas ordningstal regelbundet med suffixet -esimo efter att grundtalets slutvokal apokoperats (undicesimo, ventesimo, centesimo), med undantag för tal på tre och sei där slutvokalen bevaras (ventitreesimo, ventiseiesimo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "suffixet -esimo för ordningstal"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.19-20",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-02-EX002"
+      ],
+      "exceptions": [
+        "Tal som slutar på tre eller sei behåller grundtalets vokal: ventitreesimo, ventiseiesimo."
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-02-C003",
+      "articleId": "IT-NUM-02",
+      "statement": "Efter namn på monarker, påvar, århundraden och kapitel skrivs ordningstal med romerska siffror och uttalas som ordningstal utan föregående artikel (Luigi XIV = Luigi quattordicesimo; Pio XII = Pio dodicesimo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ordningstal med romerska siffror"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.22",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-02-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-03-C001",
+      "articleId": "IT-NUM-03",
+      "statement": "Bråktal uttrycks med ett kardinaltal i täljaren och ett ordinaltal i nämnaren (un terzo, due quarti, tre quinti), medan hälften uttrycks med substantivet metà eller adjektivet mezzo.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "bråktal och metà/mezzo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.25",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-NUMERALI",
+          "locator": "frazioni",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-03-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-03-C002",
+      "articleId": "IT-NUM-03",
+      "statement": "Decimaler skiljs med kommatecken (virgola) och uttalas med ordet virgola (3,14 = tre virgola quattordici).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "decimaltal med virgola"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.26",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-03-C003",
+      "articleId": "IT-NUM-03",
+      "statement": "Procentangivelser inleds med bestämd maskulin artikel (il dieci per cento) och styr verbkongruens i pluralis när ett pluralt partitivt komplement specificeras (il dieci per cento degli studenti hanno superato l'esame), eller i singularis vid kollektiv referens.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "procent och verbkongruens"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.27",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ACCORDO",
+          "locator": "percentuale",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-03-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-04-C001",
+      "articleId": "IT-NUM-04",
+      "statement": "Klockslag uttrycks med feminin bestämd artikel i pluralis (le due, le tre, le otto), med undantag för l'una (feminin singularis) samt mezzogiorno och mezzanotte (som saknar artikel med essere).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "klockslag med artikel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.15",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 136",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-04-EX001"
+      ],
+      "exceptions": [
+        "l'una tar singular artikel; mezzogiorno och mezzanotte tar ingen artikel med è."
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-04-C002",
+      "articleId": "IT-NUM-04",
+      "statement": "Klockslagsintervall och delar uttrycks additivt med e (e un quarto, e mezza) och subtraktivt med meno (meno un quarto, meno venti).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "delar av timmar vid klockslag"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.15",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-04-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-04-C003",
+      "articleId": "IT-NUM-04",
+      "statement": "Klockslag i adverbial funktion styrs av den artikelförsedda prepositionen alle (alle tre, alle otto e mezza), utom all'una, a mezzogiorno och a mezzanotte.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "prepositionen alle vid klockslag"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.16",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-04-EX003"
+      ],
+      "exceptions": [
+        "all'una (singularis); a mezzogiorno och a mezzanotte (enkel preposition a)."
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-05-C001",
+      "articleId": "IT-NUM-05",
+      "statement": "Datum anges med maskulint kardinaltal föregånget av bestämd artikel (il due maggio, il quindici agosto), med det obligatoriska undantaget för månadens första dag som alltid kräver ordinaltalet il primo (il primo maggio, aldrig *l'uno maggio).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "datumangivelser och il primo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.12",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-NUMERALI",
+          "locator": "date",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-05-EX001"
+      ],
+      "exceptions": [
+        "Första dagen i månaden heter obligatoriskt il primo."
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-05-C002",
+      "articleId": "IT-NUM-05",
+      "statement": "Årtal i löpande text föregås av sammansatt preposition med artikel nel (nel 1492, nel 2026) eller nell'anno (nell'anno 1000).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "årtal med nel"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.13",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-05-C003",
+      "articleId": "IT-NUM-05",
+      "statement": "Sekler kan uttryckas med substantiverat hundratal med versal begynnelsebokstav från 1100-talet och framåt (il Duecento = 1200-talet, il Novecento = 1900-talet), eller med ordningstal (il ventesimo secolo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "sekelbeteckningar"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.14",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-05-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-06-C001",
+      "articleId": "IT-NUM-06",
+      "statement": "Nominalfraser med mått, vikt och rymd sammanfogas direkt med grundtal utan preposition mellan tal och måttsubstantiv (tre metri, cinque chili, due litri).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "måttangivelser med grundtal"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.30",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 138",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-06-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-06-C002",
+      "articleId": "IT-NUM-06",
+      "statement": "Valutaenheten euro är invariabel i pluralis i standarditalienska (un euro, venti euro, inte *euri), medan centesimo böjs regelbundet i pluralis (cinquanta centesimi).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "valutan euro invariabilitet"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "III.100",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-NUMERALI",
+          "locator": "euro",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-06-EX002"
+      ],
+      "exceptions": [
+        "centesimo böjs i plural (centesimi)."
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-06-C003",
+      "articleId": "IT-NUM-06",
+      "statement": "Dimensionella egenskaper vid adjektiv som alto, lungo, largo och profondo uttrycks med direkt måttfras eller med prepositionen di (alto un metro e ottanta; una stanza lunga di cinque metri).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dimensionella adjektiv med mått"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.31",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-06-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-07-C001",
+      "articleId": "IT-NUM-07",
+      "statement": "Multiplikativa räkneord (doppio, triplo, quadruplo) fungerar syntaktiskt som klass I-adjektiv eller som maskulina substantiv (una dose doppia; il doppio del prezzo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "multiplikativa räkneord"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.28",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-NUMERALI",
+          "locator": "moltiplicativi",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-07-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-07-C002",
+      "articleId": "IT-NUM-07",
+      "statement": "Kollektiva räkneord bildas med feminina substantiv på -ina (decina, dozzina, ventina, cinquantina) samt oregelbundna substantiv med feminin plural på -a (un paio -> due paia; un centinaio -> due centinaia; un migliaio -> due migliaia).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kollektiva räkneord och plural på -a"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.29",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 112",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-07-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-07-C003",
+      "articleId": "IT-NUM-07",
+      "statement": "Kollektiva räkneord och mängdsubstantiv kräver obligatoriskt prepositionen di framför det specificerade substantivet (una dozzina di uova, centinaia di persone).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "di efter kollektiva räkneord"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.29",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-07-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-08-C001",
+      "articleId": "IT-NUM-08",
+      "statement": "Kardinaltal placeras kanoniskt omedelbart före substantivet (tre libri) men efter artiklar och demonstrativa pronomen i bestämda nominalfraser (i tre libri, questi quattro studenti).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "grundtalens plats i nominalfrasen"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.7-8",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, s. 420",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-08-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-08-C002",
+      "articleId": "IT-NUM-08",
+      "statement": "Kardinaltal kan substantiveras med maskulin bestämd artikel för att beteckna siffertecknet, numret, busslinjen eller betyget (il sette, il dieci, prendere un otto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "substantivering av grundtal"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VI.10",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-08-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-NUM-08-C003",
+      "articleId": "IT-NUM-08",
+      "statement": "När ett nominalt huvudord quantifierat av ett kardinaltal stryks, återtas det obligatoriskt av partitivt ne, och participet i sammansatta tempus med avere kongruerar i genus och pluralis med det underförstådda substantivet (Ne ho comprati tre).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kardinaltal med partitivt ne och participkongruens"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.62",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PARTITIVO",
+          "locator": "accordo con numerali",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-NUM-08-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}

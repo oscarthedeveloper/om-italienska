@@ -4,58 +4,47 @@ Detta dokument anger den exakta återupptagningspunkten för nästa session/etap
 
 ---
 
-## 1. Aktuell etapp: Fas 4, Batch 21 avslutad (Hela Modul CLI 100 % klar: IT-CLI-01 t.o.m. IT-CLI-16!)
+## 1. Aktuell etapp: Fas 4, Batch 22 avslutad (Hela Modul NUM 100 % klar: IT-NUM-01 t.o.m. IT-NUM-08!)
 
-Samtliga 16 artiklar i **Modul CLI (Klitiska pronomen och kluster)** är nu fullständigt författade och validerade:
-- `IT-CLI-01` (Proklis och enklis: placering vid finita verb vs infinitiv, gerundium och imperativ; enklis med troncamento och dubblering)
-- `IT-CLI-02` (Klitikernas kombinationsmatris: ordningsföljd dativ/reflexiv + ackusativ; glie-fusion; ne i slutposition)
-- `IT-CLI-03` (Mi blir me: kombinationsformer: fonologisk dissimilation -i $\rightarrow$ -e; me lo, te la, ce li, ve ne)
-- `IT-CLI-04` (Klitisk klättring / risalita del clitico: modala, aspektuella och rörelseverb; semantisk ekvivalens och stilistiska skillnader)
-- `IT-CLI-05` (Ci som lokativ och anafor: rumsadverbial, komplement med a/in/su; vi som skriftspråklig variant)
-- `IT-CLI-06` (Ci i lexikaliserade konstruktioner: volerci, metterci, entrarci, averci / c'è / ci sono; ci attualizzante)
-- `IT-CLI-07` (Ne som partitiv: kvantitetsuttryck, nollkvantitet och obligatorisk participkongruens med ackusativ-ne)
-- `IT-CLI-08` (Ne med di och da: tematiskt di questo/quello och ablativt därifrån; frånvaro av participkongruens)
-- `IT-CLI-09` (Ci och ne i kluster: ce ne sono, ce n'è, volercene; vokalväxling och obligatorisk elision)
-- `IT-CLI-10` (Klitiker och imperativets stavning: enstaviga imperativ da', fa', va', sta', di'; konsonantdubblering dammi, vacci, dimmi; undantaget gli)
-- `IT-CLI-11` (Pronominala verb och fasta kluster: andarsene, cavarsela, prendersela; essere och participkongruens)
-- `IT-CLI-12` (Etisk och affektiv dativ: mi bevo una birra, non mi fare tardi; icke-valenta klitiker och emotionellt engagemang)
-- `IT-CLI-13` (Klitisk återupptagning och dubblering: dislocazione a sinistra e a destra; obligatorisk ackusativåterupptagning i standarden)
-- `IT-CLI-14` (Klitiker i negativa och komplexa kedjor: non me lo dire; valfrihet vid nekande imperativ non lo fare / non farlo)
-- `IT-CLI-15` (Klitikernas analys och gränsfall: koordinationsförbud *lo e la vedo; adherensregel och fästning vid verb)
-- `IT-CLI-16` (Svensk–italienska ersättningsproblem: prepositionsadverbial till ci/ne; obligatoriskt lo vid nollobjekt Non lo so; reciprok precision)
+Samtliga 8 artiklar i **Modul NUM (Räkneord och numeriska konstruktioner)** är nu fullständigt författade och validerade:
+- `IT-NUM-01` (Grundtal och sammansättningar: invariabilitet utom uno/una och milione/milioni; apokope ventuno, ventotto; obligatorisk akut accent på -tré)
+- `IT-NUM-02` (Ordningstal: supletiva former 1–10 primo..decimo; suffixet -esimo från 11; adjektivböjning och romerska siffror)
+- `IT-NUM-03` (Bråk, procent och decimaler: bråkstruktur un terzo/due quarti; metà vs mezzo; virgola; procentangivelser och verbkongruens)
+- `IT-NUM-04` (Klockslag och tidsangivelser: Che ora è / Che ore sono; è l'una vs sono le due; halvor e mezza = halv nästa timme; adverbial med alle)
+- `IT-NUM-05` (Datum och årtal: maskulint grundtal il due maggio, men obligatoriskt il primo maggio för dag 1; årtal med nel; sekel som il Trecento)
+- `IT-NUM-06` (Mått, vikt och valuta: direkt tal + mått chili di pane; valutan euro invariabel i standard; centesimi böjs; etto)
+- `IT-NUM-07` (Multiplikativa och kollektiva räkneord: doppio, triplo; plural på -a paio/paia, centinaio/centinaia, migliaio/migliaia; di-konstruktion)
+- `IT-NUM-08` (Talens nominala syntax: kanonisk plats efter artikel/possessiv; substantivering il sette; partitivreduktion med ne och obligatorisk participkongruens)
 
-Tio hela moduler är därmed **100 % klara**: **MET (10/10)**, **FON (14/14)**, **ORT (12/12)**, **NOM (12/12)**, **ART (12/12)**, **VRB (16/16)**, **ADJ (12/12)**, **DET (12/12)**, **PRO (12/12)** och **CLI (16/16)**.  
-Totalt är **134 artiklar** (**33,8 %** av hela referensgrammatiken) producerade och validerade med **0 fel och 0 varningar**.  
-Databasen innehåller **336 claims**, **431 språkexempel**, **254 övningar** och **59 källor**.
+Elva hela moduler är därmed **100 % klara**: **MET (10/10)**, **FON (14/14)**, **ORT (12/12)**, **NOM (12/12)**, **ART (12/12)**, **VRB (16/16)**, **ADJ (12/12)**, **DET (12/12)**, **PRO (12/12)**, **CLI (16/16)** och **NUM (8/8)**.  
+Totalt är **142 artiklar** (**35,9 %** av hela referensgrammatiken) producerade och validerade med **0 fel och 0 varningar**.  
+Databasen innehåller **360 claims**, **455 språkexempel**, **270 övningar** och **60 källor**.
 
 ---
 
-## 2. Exakt nästa uppgift: Fas 4, Batch 22 (Modul NUM: Räkneord och numeriska konstruktioner — IT-NUM-01 t.o.m. IT-NUM-08)
+## 2. Exakt nästa uppgift: Fas 4, Batch 23 (Modul AUX Del 1: IT-AUX-01 t.o.m. IT-AUX-06)
 
-Batch 22 producerar hela **Modul NUM (Räkneord och numeriska konstruktioner)** (8 av 8 artiklar):
+Modul AUX (Hjälpverb och perifraser) omfattar 12 artiklar. En artikel är redan klar sedan tidigare (`IT-AUX-08`: *Particip med objektklitiker*).  
+I Batch 23 produceras de 6 första artiklarna:
 
-1. **`IT-NUM-01` (Grundtal och sammansättningar):**
-   - *Täckning:* Inventarium 0–100 och uppåt; apokope framför vokal (*ventuno, ventotto*); accentregler (*ventitré*); morfologisk invariabilitet (undantag *uno/una* och *milione/milioni*).
-2. **`IT-NUM-02` (Ordningstal):**
-   - *Täckning:* Formerna *primo, secondo... decimo*; suffixet *-esimo* från 11 och uppåt (*undicesimo, ventesimo*); böjning i genus och numerus som klass I-adjektiv; romerska siffror vid påvar, kungar och århundraden.
-3. **`IT-NUM-03` (Bråk, procent och decimaler):**
-   - *Täckning:* Bråktal (*un terzo, due quarti, tre quinti*); hälften (*metà / mezzo*); decimaler med komma (*virgola*); procentangivelser (*il dieci per cento*); verbkongruens vid procent och bråkdelar.
-4. **`IT-NUM-04` (Klockslag och tidsangivelser):**
-   - *Täckning:* Frågan *Che ora è? / Che ore sono?*; artikeln *l'una* vs *le due, le tre*; kvartar och halvor (*e un quarto, e mezza, meno un quarto*); 12-timmars vs 24-timmarsformat.
-5. **`IT-NUM-05` (Datum och årtal):**
-   - *Täckning:* Datumuttryck med grundtal (*il due maggio*, men ordningstal för den första: *il primo maggio*); årtal med bestämd artikel (*nel 1492, nel millenovecentonovantanove*); f.Kr. och e.Kr. (*a.C., d.C.*).
-6. **`IT-NUM-06` (Mått, vikt och valuta):**
-   - *Täckning:* Måttenheter (*metro, chilometro, litro, grammo, chilo*); valuta (*euro, centesimi*); invariabilitet vid förkortningar och symboler; prepositionsbruk vid måttangivelser (*alto un metro e ottanta*).
-7. **`IT-NUM-07` (Multiplikativa och kollektiva räkneord):**
-   - *Täckning:* Multiplikativa (*doppio, triplo, quadruplo*); kollektiva räkneord (*paio/paia, decina, dozzina, ventina, centinaio/centinaia, migliaio/migliaia*); det partitiva prepositionsbruket med *di*.
-8. **`IT-NUM-08` (Talens nominala syntax):**
-   - *Täckning:* Räkneordens position i nominalfrasen (före substantivet; efter artikel/demonstrativum); substantivering av tal (*il sette, un otto*); kongruens med partitivt *ne* (*ne ho comprati dieci*).
+1. **`IT-AUX-01` (Essere eller avere: principerna):**
+   - *Täckning:* Grundregeln för val av hjälpverb i sammansatta tempus; transitiva verb (avere); intransitiva verb (delning); reflexiva verb (essere).
+2. **`IT-AUX-02` (Inackusativa och inergativa verb):**
+   - *Täckning:* Den inackusativa hypotesen (Burzio/Perlmutter); inackusativa verb tar *essere* (subjektet har objektsegenskaper; ne-extraktion); inergativa verb tar *avere* (aktiv handling).
+3. **`IT-AUX-03` (Växlande hjälpverb):**
+   - *Täckning:* Verb med dubbla hjälpverb beroende på transitivitet och aspekt (*salire, scendere, correre, passare, cambiare*); betydelseskillnader.
+4. **`IT-AUX-04` (Modalverbens hjälpverb):**
+   - *Täckning:* Hjälpverbsval vid *potere, dovere, volere* + infinitiv (*ha potuto mangiare* vs *è potuto andare*); klitisk klättring och hjälpverbsattraktion.
+5. **`IT-AUX-05` (Reflexiva och pronominala hjälpverb):**
+   - *Täckning:* Direkta, indirekta, reciproka och intrinsiska reflexiva verb; obligatoriskt *essere*; participkongruens med subjekt eller inkorporerat objekt.
+6. **`IT-AUX-06` (Particip med essere):**
+   - *Täckning:* Den obligatoriska kongruensregeln för perfektparticip i sammansatta tempus med *essere* (genus och numerus med subjektet).
 
 ---
 
-## 3. Handlingsplan för Batch 22
-1. Bygg claims, examples och exercises för IT-NUM-01 t.o.m. IT-NUM-08 i `content/claims/NUM.json`, `content/examples/NUM.json` och `content/exercises/NUM.json`.
-2. Författa MDX-filerna för `IT-NUM-01.mdx` t.o.m. `IT-NUM-08.mdx` enligt tiopunktskontraktet.
+## 3. Handlingsplan för Batch 23
+1. Bygg claims, examples och exercises för IT-AUX-01 t.o.m. IT-AUX-06 i `content/claims/AUX.json`, `content/examples/AUX.json` och `content/exercises/AUX.json`.
+2. Författa MDX-filerna för `IT-AUX-01.mdx` t.o.m. `IT-AUX-06.mdx` enligt tiopunktskontraktet.
 3. Uppdatera status till `drafted` och intern review i `content/registry/articles.json`.
-4. Kör validering (`node scripts/validate-content.js`) — målsättning: 142 artiklar, 0 fel, 0 varningar.
-5. Uppdatera `STATUS.md` och `NEXT.md`, samt committa till git. Hela Modul NUM blir då 100 % klar!
+4. Kör validering (`node scripts/validate-content.js`) — målsättning: 148 artiklar, 0 fel, 0 varningar.
+5. Uppdatera `STATUS.md` och `NEXT.md`, samt committa till git.
