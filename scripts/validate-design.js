@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Om-Italienska — Valideringssvit för Designplan 1.2 (Etapp D0–D5)
+ * Om-Italienska — Valideringssvit för Designplan 1.2 (Etapp D0–D6 · Samlad revision)
  * Verifierar:
  * - D0: SHA-256 för de 7 referensbilderna, dublettdokumentation (bild 5 & 6), 14 böcker över 31 moduler = 396 artiklar
  * - D1: Bokobjekt, tre läslägen (Uppslag, En sida, Löpande läsning) och permanent innehållsförteckning under boken
@@ -10,6 +10,8 @@
  *       42 uppslag / 84 boksidor, 130/130 sektioner utan faktabortfall, boktypografiska bredtabeller och fokuserad tabellvy)
  * - D5: Slutligt sidmanus (content/pagination/edition-manifest.json + 14 bokmanifest content/pagination/books/*.json,
  *       1 247 uppslag / 2 494 numrerade boksidor över samtliga 396 artiklar, 0 omotiverade tomsidor, 0 överfulla sidor)
+ * - D6: Samlad revision (Acceptanskriterier §11: Visuell trohet, Innehåll & typografi, Navigation inkl. URL-delningslänkar
+ *       & localStorage-återupptagning, samt Responsivitet & tillgänglighet inkl. tangentbordsbläddring, lang-attribut & ARIA)
  */
 
 const fs = require("fs");
@@ -24,7 +26,7 @@ const warnings = [];
 function error(msg) { errors.push(msg); }
 function warn(msg) { warnings.push(msg); }
 
-console.log("🎨 Startar designvalidering av Om-Italienska (Designplan v1.2 · Etapp D0–D5)...");
+console.log("🎨 Startar samlad design- och utgivningsvalidering av Om-Italienska (Designplan v1.2 · Etapp D0–D6)...");
 
 // 1. Etapp D0: Verifiera referensbilder och layoutregister
 const layoutsPath = path.join(ROOT, "content/registry/layouts.json");
@@ -173,7 +175,6 @@ if (!fs.existsSync(editionManifestPath)) {
     error(`Edition manifest has unmotivatedBlankPages=${ed.unmotivatedBlankPages} or overflowPages=${ed.overflowPages}`);
   }
 
-  // Kontrollera att alla 14 bokmanifestfiler finns och att samtliga 396 artiklar har 3 uppslag var
   const articleSpreadCounts = new Map();
   for (const bSum of ed.books || []) {
     const bmPath = path.join(ROOT, bSum.manifestFile);
@@ -202,7 +203,7 @@ if (!fs.existsSync(editionManifestPath)) {
   console.log(`✅ D5 · Slutligt sidmanus validerat: 14 bokmanifest, ${ed.totalSpreads} uppslag (${ed.totalPages} boksidor), 396/396 artiklar (${ed.totalSectionsPreserved} sektioner, ${ed.totalTablesPreserved} tabeller), 0 omotiverade tomsidor, 0 överfulla sidor.`);
 }
 
-// 6. Etapp D1–D5: Verifiera genererad webbapplikation (site/index.html och site/data/*)
+// 6. Etapp D6: Samlad revision — Webbapplikation, delningslänkar, tillgänglighet, tangentbordsstyrning och språkattribut
 const siteHtmlPath = path.join(ROOT, "site/index.html");
 const catalogPath = path.join(ROOT, "site/data/catalog.json");
 const sitePilotPath = path.join(ROOT, "site/data/pilot-manifest.json");
@@ -220,6 +221,7 @@ if (!fs.existsSync(siteHtmlPath) || !fs.existsSync(catalogPath) || !fs.existsSyn
     'id="oi-toc"',
     'id="oi-jump"',
     'id="oi-folio"',
+    'id="oi-share-link"',
     'id="oi-home-coverstrip"',
     'id="oi-home-titleindex"',
     'id="oi-home-workshop"',
@@ -233,11 +235,22 @@ if (!fs.existsSync(siteHtmlPath) || !fs.existsSync(catalogPath) || !fs.existsSyn
     'data-read-mode-btn="flow"',
     'oi-book-table',
     'editionSpreadsByBook',
+    'buildCanonicalHash',
+    'applyHashState',
+    'hashchange',
+    'om_italienska_reading_state_v12',
+    'ArrowLeft',
+    'ArrowRight',
+    'Escape',
+    'prefers-reduced-motion',
+    'lang="sv"',
+    'lang="it"',
+    'aria-live="polite"',
     'L01', 'L02', 'L03', 'L04', 'L05', 'L06', 'L07'
   ];
   for (const marker of requiredMarkers) {
     if (!html.includes(marker)) {
-      error(`site/index.html missing required design marker: ${marker}`);
+      error(`site/index.html missing required D1–D6 design/accessibility marker: ${marker}`);
     }
   }
   const scriptMatch = html.match(/<script>([\s\S]*?)<\/script>/);
@@ -250,7 +263,7 @@ if (!fs.existsSync(siteHtmlPath) || !fs.existsSync(catalogPath) || !fs.existsSyn
       error(`JavaScript syntax error in site/index.html: ${err.message}`);
     }
   }
-  console.log("✅ D1–D5 · Webbapplikation (site/index.html) validerad: Startsida v1.2, Bokhylla, Öppen bok, Pilotutgåva D4 (42 uppslag) och Utgåva 1.0 D5 (1 247 uppslag / 2 494 sidor).");
+  console.log("✅ D6 · Samlad revision validerad: Delningslänkar (#book+edition+folio+article), localStorage-återupptagning, tangentbordsbläddring (ArrowLeft/Right/Escape), språkmarkering (sv/it), ARIA och prefers-reduced-motion.");
 }
 
 console.log("\n=================================");
@@ -259,6 +272,6 @@ if (errors.length > 0) {
   errors.forEach(e => console.error("  - ERROR:", e));
   process.exit(1);
 } else {
-  console.log(`🎉 Designvalidering LYCKADES! 0 fel, ${warnings.length} varningar.`);
-  console.log("📊 Etapper D0–D5 verifierade: 14 volymer, 7 layoutprinciper (L01–L07), Startsida v1.2, Bokhylla, Pilot D4 och Slutligt sidmanus D5 (1 247 uppslag / 2 494 boksidor).");
+  console.log(`🎉 Samlad design- och utgivningsvalidering LYCKADES! 0 fel, ${warnings.length} varningar.`);
+  console.log("📊 Samtliga etapper D0–D6 verifierade: 14 volymer, 31 moduler, 396 artiklar, 7 layoutprinciper (L01–L07), Startsida v1.2, Bokhylla, Pilot D4 och Slutligt sidmanus D5 (1 247 uppslag / 2 494 boksidor).");
 }

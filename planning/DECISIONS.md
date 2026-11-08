@@ -130,3 +130,14 @@ Detta dokument registrerar bindande projektbeslut, bakgrund, konsekvenser och er
   2. Varje bok inleds med **Förbindelsekartan (`L01`, folio `001–002`)** och **Den numrerade vandringen (`L02`, folio `003–004`)**. Varje modul i boken öppnas med **Den färgade portalen (`L04`)** parad med en modulintroduktion i **Den strukturerade essän (`L03`)**, följt av tre sammanhållna uppslag (sex boksidor: `I: L07+L05`, `II: L05+Tabell`, `III: L06+L05`) för varje artikel i modulen.
   3. Totalt omfattar Utgåva 1.0 **1 247 bokuppslag (2 494 numrerade boksidor)** över de 14 volymerna, med **3 961 bevarade sektioner (100 %)**, **477 boktypografiska tabeller** (varav 396 bredtabeller), **0 omotiverade tomsidor** och **0 överfulla sidor**.
 - **Konsekvenser:** Hela referensgrammatiken på 396 artiklar har nu en komplett, reproducerbar bokpaginering som driver både webbens öppna bokläsare och framtida tryck-/utskriftsutgåvor.
+
+---
+
+## ADR-011: Samlad revision, kanoniska delningslänkar och låsning av Utgåva 1.0 (Etapp D6)
+- **Datum:** 2026-11-08
+- **Status:** Fastställt
+- **Kontext:** Slutetappen D6 (*Samlad revision*) kräver att designens krav (visuell trohet, typografi, navigation inkl. delningslänkar och återupptagning, samt responsivitet och tillgänglighet) och genomförandeplanens faktakrav passerar samtidigt.
+- **Beslut:**
+  1. Läsvyn i `site/index.html` förses med kanoniska URL-hash-delningslänkar (`#oi-share-link`, som uttrycker bok + utgåva + folio + artikelankare + läsläge), `hashchange`-stöd för webbläsarens Bakåt/Framåt-knappar, automatisk lagring av läsposition i `localStorage` (`om_italienska_reading_state_v12`) samt tangentbordsgenvägar (`ArrowLeft`, `ArrowRight`, `Escape`).
+  2. Utgivningsrapporten `planning/RELEASE-1.0.md` sammanställer och låser **Om-Italienska Utgåva 1.0 (`OM-ITALIENSKA-EDITION-1.0`)**.
+- **Konsekvenser:** Både `validate-content.js` och `validate-design.js` passerar med 0 fel och 0 varningar över samtliga 396 artiklar, 14 volymer och 2 494 boksidor.

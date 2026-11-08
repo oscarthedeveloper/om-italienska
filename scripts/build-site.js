@@ -673,6 +673,7 @@ ${extendedCss}
       <button type="button" data-read-mode-btn="flow" aria-pressed="false">Löpande läsning</button>
       <button type="button" id="oi-scale-down" aria-label="Minska textstorlek">A−</button>
       <button type="button" id="oi-scale-up" aria-label="Öka textstorlek">A+</button>
+      <button type="button" id="oi-share-link" aria-label="Kopiera delningslänk till aktuell boksida">Dela länk 🔗</button>
     </div>
   </div>
 
@@ -1443,6 +1444,7 @@ function render() {
   root.querySelector('#oi-toc-panel-layouts').hidden = state.tocTab !== 'layouts';
   root.querySelector('#oi-toc-panel-chapters').hidden = state.tocTab !== 'chapters';
   if (state.tocTab === 'chapters') renderBookChapters();
+  saveReadingPosition();
 }
 
 root.querySelector('#oi-toc-items').innerHTML = specs.map((s, i) =>
@@ -1587,6 +1589,22 @@ root.addEventListener('click', e => {
   if (button.id === 'oi-scale-up') {
     state.microScale = Math.min(1.28, +(state.microScale + 0.06).toFixed(2));
     render();
+    return;
+  }
+  if (button.id === 'oi-share-link') {
+    const hash = buildCanonicalHash();
+    if (history.replaceState) history.replaceState(null, '', hash);
+    const fullUrl = window.location.href.split('#')[0] + hash;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(fullUrl).catch(() => {});
+    }
+    const tocPanel = root.querySelector('#oi-toc');
+    if (tocPanel && tocPanel.hidden) {
+      tocPanel.hidden = false;
+      root.querySelector('#oi-toggle').setAttribute('aria-expanded', 'true');
+      root.querySelector('#oi-toggle').textContent = 'Innehåll ↑';
+    }
+    root.querySelector('#oi-notice').textContent = 'Delningslänk kopierad: ' + hash;
     return;
   }
   if (button.dataset.tocTab) {
@@ -1768,6 +1786,116 @@ root.querySelector('#oi-article-search').addEventListener('input', e => {
   renderBookChapters();
 });
 
+// Etapp D6: Kanoniska delningslänkar (bok + utgåva + folio + artikelankare), återupptagning (localStorage) & tangentbordsbläddring
+function buildCanonicalHash() {
+  if (state.view !== 'reader') return '#view=' + state.view;
+  if (state.mode === 'pilot') {
+    const sp = pilotSpreads[state.pilotIndex] || pilotSpreads[0];
+    const folio = sp.folios[0] + state.side;
+    return '#view=reader&mode=pilot&book=' + sp.bookId + '&edition=' + sp.editionId + '&folio=' + String(folio).padStart(3, '0') + '&article=' + sp.articleId + '&readMode=' + state.readMode;
+  }
+  if (state.mode === 'edition') {
+    const bSpreads = editionSpreadsByBook[state.book] || editionSpreadsByBook.G03;
+    const sp = bSpreads[state.editionSpreadIndex] || bSpreads[0];
+    const folio = sp.folios[0] + state.side;
+    return '#view=reader&mode=edition&book=' + state.book + '&edition=' + state.book + '-1.0&folio=' + String(folio).padStart(3, '0') + '&article=' + sp.articleId + '&readMode=' + state.readMode;
+  }
+  const refFolio = 24 + state.index * 2 + state.side;
+  return '#view=reader&mode=reference&book=' + state.book + '&layout=' + specs[state.index][1] + '&folio=' + String(refFolio).padStart(3, '0') + '&readMode=' + state.readMode;
+}
+
+function saveReadingPosition() {
+  try {
+    if (window.localStorage) {
+      localStorage.setItem('om_italienska_reading_state_v12', JSON.stringify({
+        view: state.view,
+        mode: state.mode,
+        book: state.book,
+        index: state.index,
+        pilotIndex: state.pilotIndex,
+        editionSpreadIndex: state.editionSpreadIndex,
+        side: state.side,
+        readMode: state.readMode,
+        microScale: state.microScale
+      }));
+    }
+  } catch (_) {}
+}
+
+function applyHashState() {
+  const rawHash = window.location.hash.replace(/^#/, '');
+  if (!rawHash) return false;
+  const params = new URLSearchParams(rawHash);
+  if (params.get('view')) state.view = params.get('view');
+  if (params.get('readMode')) state.readMode = params.get('readMode');
+  if (params.get('book') && editionSpreadsByBook[params.get('book')]) {
+    state.book = params.get('book');
+  }
+  if (params.get('article')) {
+    const artId = params.get('article');
+    const art = articleById.get(artId);
+    if (art) {
+      state.book = art.bookId;
+      const bSpreads = editionSpreadsByBook[state.book] || [];
+      const edIdx = bSpreads.findIndex(s => s.articleId === artId);
+      if (edIdx >= 0) {
+        state.view = 'reader';
+        state.mode = 'edition';
+        state.editionSpreadIndex = edIdx;
+      }
+    }
+  }
+  if (params.get('mode') === 'pilot' && params.get('folio')) {
+    const f = Number(params.get('folio'));
+    if (f >= 24 && f <= 107) {
+      state.view = 'reader';
+      state.mode = 'pilot';
+      state.pilotIndex = Math.floor((f - 24) / 2);
+      state.side = f % 2;
+    }
+  } else if (params.get('mode') === 'edition' && params.get('folio')) {
+    const f = Number(params.get('folio'));
+    const bSpreads = editionSpreadsByBook[state.book] || editionSpreadsByBook.G03;
+    if (f >= 1 && f <= bSpreads.length * 2) {
+      state.view = 'reader';
+      state.mode = 'edition';
+      state.editionSpreadIndex = Math.floor((f - 1) / 2);
+      state.side = (f - 1) % 2;
+    }
+  }
+  render();
+  return true;
+}
+
+window.addEventListener('hashchange', () => applyHashState());
+
+document.addEventListener('keydown', e => {
+  if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+  if (e.key === 'Escape') {
+    if (state.focusedTable) {
+      state.focusedTable = null;
+      renderFocusedTableDrawer();
+      return;
+    }
+    const tocPanel = root.querySelector('#oi-toc');
+    if (tocPanel && !tocPanel.hidden) {
+      tocPanel.hidden = true;
+      root.querySelector('#oi-toggle').setAttribute('aria-expanded', 'false');
+      root.querySelector('#oi-toggle').textContent = 'Innehåll ↓';
+    }
+    return;
+  }
+  if (state.view === 'reader') {
+    if (e.key === 'ArrowLeft') {
+      const prevBtn = root.querySelector('#oi-prev');
+      if (prevBtn && !prevBtn.disabled) prevBtn.click();
+    } else if (e.key === 'ArrowRight') {
+      const nextBtn = root.querySelector('#oi-next');
+      if (nextBtn && !nextBtn.disabled) nextBtn.click();
+    }
+  }
+});
+
 let lastHomeWidth = 0;
 if (globalThis.ResizeObserver) {
   new ResizeObserver(entries => {
@@ -1779,7 +1907,10 @@ if (globalThis.ResizeObserver) {
   }).observe(root);
 }
 narrow.addEventListener('change', () => render());
-render();
+if (!applyHashState()) {
+  render();
+}
+saveReadingPosition();
 })();
 </script>
 </div>

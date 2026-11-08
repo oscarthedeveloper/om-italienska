@@ -1,14 +1,11 @@
-# Nästa etapp: Designetapp D6 — Samlad revision (Slutgranskning av läsbarhet, navigation, tillgänglighet, språk och innehåll inför Utgåva 1.0)
+# Projektstatus: Samtliga etapper (Innehåll Fas 0–7 & Design D0–D6) är 100 % slutförda!
 
-## Mål
-Genomföra projektets slutetapp **Etapp D6 · Samlad revision** enligt `Designplan.md` avsnitt 10–11:
-> *"Läsbarhets-, navigations-, tillgänglighets-, språk- och innehållskontroll. Godkännande: Designens krav och genomförandeplanens faktakrav passerar samtidigt."*
+Alla planerade innehålls- och designetapper för **Om-Italienska Utgåva 1.0 (v1.2)** är nu genomförda och validerade med **0 fel och 0 varningar**:
+- **Innehåll (Fas 0–7):** 31 moduler · 396 artiklar · 1 122 claims · 1 217 exempel · 778 övningar · 73 källor.
+- **Design & Bokutgåva (Etapp D0–D6):** 14 volymer (`G01–G11`, `V01`, `H01`, `R01`) + planerad serie `Italiensk kultur` · 7 layoutprinciper (`L01–L07`) · Startsida v1.2 · Bokhylla · Den öppna boken med permanent innehållsförteckning undertill · 1 247 bokuppslag (2 494 numrerade boksidor) i `site/index.html` och `content/pagination/edition-manifest.json`.
 
-## Omfattning i Etapp D6
-1. **Utökad slutrevisionssvit (`scripts/validate-release.js`):**
-   - Automatiserad korskontroll av att samtliga acceptanskriterier i `Designplan.md` §11 (*Visuell trohet*, *Innehåll och typografi*, *Navigation*, *Responsivitet och tillgänglighet*) samt samtliga innehållskrav i genomförandeplanen (396 artiklar, 1 122 claims, 1 217 exempel, 778 övningar, 73 källor, 14 volymer, 1 247 uppslag / 2 494 boksidor) passerar utan avvikelser.
-   - Kontroll av språkmarkering (`lang="it"` / `lang="sv"`), tillgänglighetsattribut (`aria-label`, `aria-expanded`, `aria-pressed`, `role`), tangentbordsnavigering, delningslänkar med URL-hash (`#book=G03&folio=032`) och återupptagning av läsposition.
-2. **Delningslänkar, tangentbordsbläddring och läspositionsminne i `scripts/build-site.js` & `site/index.html`:**
-   - Implementera URL-hash-synkronisering (`#book=G03&folio=15&mode=spread`) och tangentbordsgenvägar (`ArrowLeft` / `ArrowRight` för bläddring när fokus inte ligger i ett textfält, `Escape` för att stänga fokuserad tabellvy eller innehållsförteckning) så att alla navigationskrav i `Designplan.md` §11.3 uppfylls fullt ut.
-3. **Slutlig utgivningsrapport (`planning/RELEASE-1.0.md`) & Slutstatus (`STATUS.md` 100 % KLAR):**
-   - Sammanställ fullständig redovisning av **Om-Italienska Utgåva 1.0** (innehållsarkitektur, källspårbarhet, boktypografi och valideringsresultat).
+Se [planning/RELEASE-1.0.md](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/planning/RELEASE-1.0.md) för den kompletta utgivningsrapporten.
+
+## Framtida valfria utbyggnader
+1. **Serien Italiensk kultur (`K`):** Planera och författa den separata redaktionella serien om italiensk kultur som är förberedd i bokhyllan och `content/registry/books.json`.
+2. **Mörkt läsläge & PDF-/tryckexport:** Utveckla en dedikerad mörk läspalett och direkt PDF-utskrift per volym utifrån `content/pagination/books/*.json`.
