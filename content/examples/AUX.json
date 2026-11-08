@@ -494,6 +494,291 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "exampleId": "IT-AUX-07-EX001",
+      "articleId": "IT-AUX-07",
+      "claimIds": [
+        "IT-AUX-07-C001"
+      ],
+      "italian": "Ho comprato tutte le riviste di moda disponibili in edicola.",
+      "swedish": "Jag köpte alla modetidningar som fanns i tidningskiosken.",
+      "analysis": "Ho comprato (participet på -o är oförändrat trots feminint pluralt objekt le riviste).",
+      "context": "Kanoniskt invariabelt particip vid postverbalt objekt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-07-EX002",
+      "articleId": "IT-AUX-07",
+      "claimIds": [
+        "IT-AUX-07-C002"
+      ],
+      "italian": "Aveva lette tutte le lettere prima di distruggerle.",
+      "swedish": "Hon/han hade läst alla breven innan hon/han förstörde dem.",
+      "analysis": "Aveva lette le lettere (litterär fakultativ kongruens med postverbalt objekt).",
+      "context": "Arkaiserande litterär kongruens.",
+      "category": "canonical",
+      "register": "litterärt",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-07-EX003",
+      "articleId": "IT-AUX-07",
+      "claimIds": [
+        "IT-AUX-07-C003"
+      ],
+      "italian": "I romanzi che ho letti durante l'estate mi sono piaciuti molto.",
+      "swedish": "Romanerna som jag läste under sommaren tyckte jag mycket om.",
+      "analysis": "che ho letti (eller che ho letto; båda varianterna är vanliga vid relativpronomenet che).",
+      "context": "Participkongruens vid föregående relativpronomen che.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-09-EX001",
+      "articleId": "IT-AUX-09",
+      "claimIds": [
+        "IT-AUX-09-C001"
+      ],
+      "italian": "La finestra è aperta dal vento / La finestra è aperta da due ore.",
+      "swedish": "Fönstret öppnas av vinden / Fönstret är öppet sedan två timmar.",
+      "analysis": "è aperta (dynamisk händelse med dal vento; statiskt tillstånd med da due ore).",
+      "context": "Passiv med essere: process kontra tillstånd.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-09-EX002",
+      "articleId": "IT-AUX-09",
+      "claimIds": [
+        "IT-AUX-09-C002"
+      ],
+      "italian": "Il cancello viene chiuso ogni sera alle ventidue in punto.",
+      "swedish": "Grinden stängs varje kväll klockan precis tjugotvå.",
+      "analysis": "viene chiuso (passiv med venire: strikt dynamisk upprepad handling i presens).",
+      "context": "Dynamisk passiv med venire.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-09-EX003",
+      "articleId": "IT-AUX-09",
+      "claimIds": [
+        "IT-AUX-09-C003"
+      ],
+      "italian": "Questo modulo va compilato in tutte le sue parti entro venerdì.",
+      "swedish": "Detta formulär måste fyllas i till alla delar senast på fredag.",
+      "analysis": "va compilato (passiv med andare som uttrycker modal nödvändighet).",
+      "context": "Modalpassiv med andare.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-10-EX001",
+      "articleId": "IT-AUX-10",
+      "claimIds": [
+        "IT-AUX-10-C001"
+      ],
+      "italian": "Ieri si è arrivati tardi alla riunione a causa dello sciopero dei treni.",
+      "swedish": "Igår anlände man sent till mötet på grund av tågstrejken.",
+      "analysis": "si è arrivati (inackusativt verb med si impersonale kräver maskulin plural -i på participet).",
+      "context": "Si impersonale vid inackusativa verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-10-EX002",
+      "articleId": "IT-AUX-10",
+      "claimIds": [
+        "IT-AUX-10-C002"
+      ],
+      "italian": "Quando si è giovani, si è sempre fiduciosi nel futuro.",
+      "swedish": "När man är ung är man alltid hoppfull inför framtiden.",
+      "analysis": "giovani, fiduciosi (predikativa adjektiv i maskulin plural vid si impersonale).",
+      "context": "Adjektivkongruens vid opersonligt si.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-SI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-10-EX003",
+      "articleId": "IT-AUX-10",
+      "claimIds": [
+        "IT-AUX-10-C003"
+      ],
+      "italian": "La domenica ci si sveglia più tardi del solito.",
+      "swedish": "På söndagar vaknar man senare än vanligt.",
+      "analysis": "ci si sveglia (ci ersätter opersonligt si framför reflexivt si svegliarsi).",
+      "context": "Opersonlig reflexiv med ci si.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-11-EX001",
+      "articleId": "IT-AUX-11",
+      "claimIds": [
+        "IT-AUX-11-C001"
+      ],
+      "italian": "Li ho fatti entrare subito in salotto per non farli aspettare.",
+      "swedish": "Jag lät dem komma in i vardagsrummet genast för att inte låta dem vänta.",
+      "analysis": "Li ho fatti entrare (eller Li ho fatto entrare; båda är korrekta, men fatti är vanligt i skrift).",
+      "context": "Kausativt fare + infinitiv i sammansatt tempus.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-11-EX002",
+      "articleId": "IT-AUX-11",
+      "claimIds": [
+        "IT-AUX-11-C002"
+      ],
+      "italian": "L'ho vista uscire dal portone con una valigia pesante.",
+      "swedish": "Jag såg henne gå ut genom porten med en tung resväska.",
+      "analysis": "L'ho vista uscire (feminin kongruens vista med det föregående ackusativpronomenet l').",
+      "context": "Perceptionsverb med infinitiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-11-EX003",
+      "articleId": "IT-AUX-11",
+      "claimIds": [
+        "IT-AUX-11-C003"
+      ],
+      "italian": "Ho fatto riparare la macchina al meccanico di fiducia.",
+      "swedish": "Jag lät den pålitlige mekanikern reparera bilen.",
+      "analysis": "al meccanico (dativmarkering med a på agenten eftersom la macchina är direkt ackusativobjekt).",
+      "context": "Dativmarkering av agent i kausativa satser.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CAUSATIVE",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-12-EX001",
+      "articleId": "IT-AUX-12",
+      "claimIds": [
+        "IT-AUX-12-C001"
+      ],
+      "italian": "Marta si è alzata, ha fatto colazione ed è uscita di casa.",
+      "swedish": "Marta steg upp, åt frukost och gick hemifrån.",
+      "analysis": "si è alzata (reflexivt -> essere); ha fatto (transitivt -> avere); è uscita (inackusativt -> essere).",
+      "context": "Integrerad sekvens av hjälpverbsbeslut i samma mening.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-12-EX002",
+      "articleId": "IT-AUX-12",
+      "claimIds": [
+        "IT-AUX-12-C002"
+      ],
+      "italian": "Le lettere sono state spedite, e Mario le ha già ricevute.",
+      "swedish": "Breven har skickats, och Mario har redan tagit emot dem.",
+      "analysis": "sono state spedite (essere -> subjektkongruens fem. plur.); le ha ricevute (avere + klitika le -> kongruens fem. plur.).",
+      "context": "Övergripande kongruensmatris vid essere och avere.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-ACCORDO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-12-EX003",
+      "articleId": "IT-AUX-12",
+      "claimIds": [
+        "IT-AUX-12-C003"
+      ],
+      "italian": "Non ci sono potuta andare vs Non ho potuto andarci.",
+      "swedish": "Jag kunde inte gå dit (med klättring) kontra (utan klättring).",
+      "analysis": "ci sono potuta andare (klättring låser essere); ho potuto andarci (enklis tillåter avere).",
+      "context": "Diagnostisk nyckel vid modala val.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

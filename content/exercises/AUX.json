@@ -519,6 +519,346 @@
       ],
       "solution": "usciti (maskulin pluralis har företräde vid blandat genus)",
       "explanation": "När subjektet består av personer av olika grammatiska genus kongruerar participet med essere i maskulin pluralis: sono usciti."
+    },
+    {
+      "exerciseId": "IT-AUX-07-Q001",
+      "articleId": "IT-AUX-07",
+      "claimIds": [
+        "IT-AUX-07-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Participform vid postverbalt objekt.",
+      "prompt": "Vilken form av participet är kanonisk i modern neutral standard för 'Jag har köpt tidningarna'?",
+      "options": [
+        {
+          "text": "Ho comprato i giornali.",
+          "correct": true,
+          "feedback": "Korrekt! I modern neutral standard förblir participet på -o vid postverbalt objekt."
+        },
+        {
+          "text": "Ho comprati i giornali.",
+          "correct": false,
+          "feedback": "Detta är en arkaiserande/litterär variant som avråds i modern sakprosa."
+        },
+        {
+          "text": "Sono comprato i giornali.",
+          "correct": false,
+          "feedback": "Fel. Comprare är ett transitivt aktivt verb som tar avere."
+        },
+        {
+          "text": "Ho comprate i giornali.",
+          "correct": false,
+          "feedback": "Fel. Giornali är maskulint."
+        }
+      ],
+      "solution": "Ho comprato i giornali.",
+      "explanation": "I modern standarditalienska förblir perfektparticipet med avere invariabelt på -o när det direkta objektet står efter verbet."
+    },
+    {
+      "exerciseId": "IT-AUX-07-Q002",
+      "articleId": "IT-AUX-07",
+      "claimIds": [
+        "IT-AUX-07-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kongruens vid relativpronomenet che.",
+      "prompt": "Är meningen 'Le poesie che ho lette sono magnifiche' grammatiskt godkänd i italienskt skriftspråk?",
+      "options": [
+        {
+          "text": "Ja, när det direkta objektet föregår verbet som relativpronomenet che är participkongruens fakultativ men fullt godkänd.",
+          "correct": true,
+          "feedback": "Korrekt! Både che ho lette och che ho letto är fullt korrekta i skrift."
+        },
+        {
+          "text": "Nej, det är ett allvarligt grammatiskt fel.",
+          "correct": false,
+          "feedback": "Fel. Konstruktionen har starkt stöd i italiensk litterär tradition och accepteras av Crusca."
+        },
+        {
+          "text": "Nej, verbet måste stå i passiv.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Endast om hjälpverbet är essere.",
+          "correct": false,
+          "feedback": "Fel. Detta gäller specifikt med avere."
+        }
+      ],
+      "solution": "Ja, när det direkta objektet föregår verbet som relativpronomenet che är participkongruens fakultativ men fullt godkänd.",
+      "explanation": "Vid ett framställt objekt i form av relativpronomenet che tillåter modern italienska både invariabelt particip (che ho letto) och kongruerande particip (che ho lette)."
+    },
+    {
+      "exerciseId": "IT-AUX-09-Q001",
+      "articleId": "IT-AUX-09",
+      "claimIds": [
+        "IT-AUX-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Passiv med venire.",
+      "prompt": "Varför kan meningen '*La porta è venuta aperta ieri' inte användas i italienskan?",
+      "options": [
+        {
+          "text": "Eftersom venire enbart kan användas som passivt hjälpverb i enkla tempus (presens, imperfetto, futuro), aldrig i sammansatta tempus.",
+          "correct": true,
+          "feedback": "Korrekt! I sammansatta tempus används enbart essere (è stata aperta)."
+        },
+        {
+          "text": "Eftersom porta är feminint.",
+          "correct": false,
+          "feedback": "Fel. Porta fungerar i passiv."
+        },
+        {
+          "text": "Eftersom venire kräver prepositionen da.",
+          "correct": false,
+          "feedback": "Fel. Det handlar om tempusbegränsningen."
+        },
+        {
+          "text": "Eftersom aprire inte kan stå i passiv.",
+          "correct": false,
+          "feedback": "Fel. Aprire kan bilda passiv."
+        }
+      ],
+      "solution": "Eftersom venire enbart kan användas som passivt hjälpverb i enkla tempus (presens, imperfetto, futuro), aldrig i sammansatta tempus.",
+      "explanation": "Hjälpverbet venire är strikt begränsat till enkla tempus i passiv syntax: viene aperta, veniva aperta, men aldrig *è venuta aperta (där krävs è stata aperta)."
+    },
+    {
+      "exerciseId": "IT-AUX-09-Q002",
+      "articleId": "IT-AUX-09",
+      "claimIds": [
+        "IT-AUX-09-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Passiv med andare.",
+      "prompt": "Vad innebär uttrycket 'Questa regola va capita bene'?",
+      "options": [
+        {
+          "text": "Denna regel måste förstås ordentligt (modal nödvändighet).",
+          "correct": true,
+          "feedback": "Korrekt! Andare + particip uttrycker förpliktelse/nödvändighet (= deve essere capita)."
+        },
+        {
+          "text": "Denna regel har gått förlorad.",
+          "correct": false,
+          "feedback": "Fel. Förlust uttrycks i sammansatt tempus (è andata perduta)."
+        },
+        {
+          "text": "Denna regel är lätt att förstå.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Denna regel håller på att förstås.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Denna regel måste förstås ordentligt (modal nödvändighet).",
+      "explanation": "I enkla tempus uttrycker andare + perfektparticip en modal nödvändighet (motsvarande dovere i passiv: va capita = deve essere capita)."
+    },
+    {
+      "exerciseId": "IT-AUX-10-Q001",
+      "articleId": "IT-AUX-10",
+      "claimIds": [
+        "IT-AUX-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Particip i opersonliga konstruktioner.",
+      "prompt": "Hur lyder passatoperfekt av arrivare med si impersonale: 'Ieri si è _____ tardi'?",
+      "options": [
+        {
+          "text": "arrivati (maskulin plural)",
+          "correct": true,
+          "feedback": "Korrekt! Inackusativa verb med si impersonale kräver maskulin pluraländelse -i på participet."
+        },
+        {
+          "text": "arrivato (maskulin singular)",
+          "correct": false,
+          "feedback": "Fel. Singular -o används enbart vid inergativa verb och transitiva utan objekt (si è lavorato)."
+        },
+        {
+          "text": "arrivate (feminin plural)",
+          "correct": false,
+          "feedback": "Fel. Grundnormen är maskulin plural."
+        },
+        {
+          "text": "arrivare (infinitiv)",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "arrivati (maskulin plural)",
+      "explanation": "Vid inackusativa verb tar si impersonale i sammansatta tempus obligatoriskt maskulin pluralis på participet: si è arrivati tardi."
+    },
+    {
+      "exerciseId": "IT-AUX-10-Q002",
+      "articleId": "IT-AUX-10",
+      "claimIds": [
+        "IT-AUX-10-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Opersonliga reflexiva verb.",
+      "prompt": "Hur formuleras 'man tvättar sig' opersonligt på italienska?",
+      "options": [
+        {
+          "text": "ci si lava",
+          "correct": true,
+          "feedback": "Korrekt! Den fonologiska följden *si si undviks genom dissimilation till ci si."
+        },
+        {
+          "text": "si si lava",
+          "correct": false,
+          "feedback": "Fel. Sekvensen *si si är strikt otillåten."
+        },
+        {
+          "text": "si lava si",
+          "correct": false,
+          "feedback": "Fel ordföljd."
+        },
+        {
+          "text": "ci lava",
+          "correct": false,
+          "feedback": "Fel. Både reflexiven och opersonligheten måste markeras."
+        }
+      ],
+      "solution": "ci si lava",
+      "explanation": "För att undvika den dubbla sekvensen *si si dissimileras den första klitikan till ci: ci si lava, ci si sveglia."
+    },
+    {
+      "exerciseId": "IT-AUX-11-Q001",
+      "articleId": "IT-AUX-11",
+      "claimIds": [
+        "IT-AUX-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kausativt fare i sammansatt tempus.",
+      "prompt": "Vilken form har participet i 'Li ho _____ entrare' (fare)?",
+      "options": [
+        {
+          "text": "Både 'fatti' och 'fatto' är grammatiskt accepterade i modern standard.",
+          "correct": true,
+          "feedback": "Korrekt! Traditionell skrift föredrar kongruens (fatti), medan modernt språkbruk ofta behåller invariabelt fatto."
+        },
+        {
+          "text": "Endast fatti är godkänt.",
+          "correct": false,
+          "feedback": "Fel. Invariabelt fatto är mycket utbrett och accepterat i standarden."
+        },
+        {
+          "text": "Endast fatta är godkänt.",
+          "correct": false,
+          "feedback": "Fel. Li är maskulin plural."
+        },
+        {
+          "text": "Kausativt fare kan inte stå i sammansatt tempus.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Både 'fatti' och 'fatto' är grammatiskt accepterade i modern standard.",
+      "explanation": "Vid kausativt fare + infinitiv med föregående ackusativklitika tillåter modern italienska både kongruens (li ho fatti entrare) och invariabelt particip (li ho fatto entrare)."
+    },
+    {
+      "exerciseId": "IT-AUX-11-Q002",
+      "articleId": "IT-AUX-11",
+      "claimIds": [
+        "IT-AUX-11-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kasusmarkering vid kausativa satser.",
+      "prompt": "Vilken form antar agenten när infinitiven är transitiv i 'Ho fatto riparare la bicicletta _____ Mario'?",
+      "options": [
+        {
+          "text": "a (a Mario / gli)",
+          "correct": true,
+          "feedback": "Korrekt! Om infinitiven har ett direkt ackusativobjekt (la bicicletta) markeras den som utför handlingen med dativ (a Mario)."
+        },
+        {
+          "text": "da (da Mario)",
+          "correct": false,
+          "feedback": "Da används vid passiva agentadverbial, men den kanoniska kausativa strukturen kräver a."
+        },
+        {
+          "text": "in Mario",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Utan preposition (Mario)",
+          "correct": false,
+          "feedback": "Fel. Två omarkerade ackusativobjekt tillåts inte."
+        }
+      ],
+      "solution": "a (a Mario / gli)",
+      "explanation": "I en kausativ sats med transitiv infinitiv tilldelas agenten dativkasus: ho fatto riparare la bicicletta a Mario / gli ho fatto riparare la bicicletta."
+    },
+    {
+      "exerciseId": "IT-AUX-12-Q001",
+      "articleId": "IT-AUX-12",
+      "claimIds": [
+        "IT-AUX-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hjälpverbsvalets hierarki.",
+      "prompt": "Vilket är det första steget i den italienska hjälpverbsalgoritmen?",
+      "options": [
+        {
+          "text": "Kontrollera om verbet är reflexivt eller pronominalt (i så fall alltid essere).",
+          "correct": true,
+          "feedback": "Korrekt! Reflexiva och pronominala former övertrumfar alla andra kriterier och kräver alltid essere."
+        },
+        {
+          "text": "Kontrollera om subjektet är maskulint eller feminint.",
+          "correct": false,
+          "feedback": "Fel. Genus påverkar participets ändelse, inte valet av hjälpverb."
+        },
+        {
+          "text": "Kontrollera om verbet slutar på -are.",
+          "correct": false,
+          "feedback": "Fel. Konjugationen styr inte hjälpverbsvalet."
+        },
+        {
+          "text": "Alltid välja avere som standard.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Kontrollera om verbet är reflexivt eller pronominalt (i så fall alltid essere).",
+      "explanation": "Det första och mest överordnade steget är reflexivitet: alla reflexiva och pronominala verb väljer obligatoriskt essere."
+    },
+    {
+      "exerciseId": "IT-AUX-12-Q002",
+      "articleId": "IT-AUX-12",
+      "claimIds": [
+        "IT-AUX-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kongruensreglernas huvudprincip.",
+      "prompt": "När kongruerar perfektparticipet obligatoriskt i sammansatta tempus med verbet avere?",
+      "options": [
+        {
+          "text": "När det föregås av de direkta objektklitikerna lo, la, li, le eller partitivt ne.",
+          "correct": true,
+          "feedback": "Korrekt! Detta är det enda fallet där avere styr obligatorisk participkongruens."
+        },
+        {
+          "text": "Alltid när subjektet är feminint.",
+          "correct": false,
+          "feedback": "Fel. Med avere kongruerar participet aldrig med subjektet."
+        },
+        {
+          "text": "Aldrig någonsin.",
+          "correct": false,
+          "feedback": "Fel. Klitikerna lo/la/li/le och ne tvingar fram obligatorisk kongruens."
+        },
+        {
+          "text": "När verbet är inergativt.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "När det föregås av de direkta objektklitikerna lo, la, li, le eller partitivt ne.",
+      "explanation": "Med avere förblir participet på -o, utom när det föregås av 3:e persons direkta ackusativklitiker (lo, la, li, le) eller partitivt ne, då kongruens är obligatorisk."
     }
   ]
 }

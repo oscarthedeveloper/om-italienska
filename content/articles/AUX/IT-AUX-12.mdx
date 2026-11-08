@@ -1,0 +1,188 @@
+---
+id: "IT-AUX-12"
+title: "Beslutsmatris för hjälpverb och kongruens"
+slug: "beslutsmatris-for-hjalpverb-och-kongruens"
+module: "AUX"
+wave: 2
+prerequisites: ["IT-AUX-01", "IT-AUX-06", "IT-AUX-08"]
+crossReferences: ["IT-AUX-02", "IT-AUX-04", "IT-AUX-05", "IT-AUX-10"]
+metadata:
+  standardReferences:
+    - { sourceId: "SRC-SERIANNI-1989", locator: "XI.18-34" }
+    - { sourceId: "SRC-TRECCANI-AUSILIARI", locator: "sintesi generale" }
+    - { sourceId: "SRC-TRECCANI-ACCORDO", locator: "quadro generale" }
+    - { sourceId: "SRC-SALVI-VANELLI-2004", locator: "s. 55-72" }
+  claims:
+    - IT-AUX-12-C001
+    - IT-AUX-12-C002
+    - IT-AUX-12-C003
+  examples:
+    - IT-AUX-12-EX001
+    - IT-AUX-12-EX002
+    - IT-AUX-12-EX003
+  exercises:
+    - IT-AUX-12-Q001
+    - IT-AUX-12-Q002
+  review:
+    linguistic: "internal-review"
+    reviewer: "AI-Assistant"
+    date: "2026-11-08"
+---
+
+# Beslutsmatris för hjälpverb och kongruens (Matrice decisionale per ausiliari e accordo)
+
+För att snabbt och felfritt navigera i det italienska systemet för sammansatta tempus krävs en integrerad syntaktisk överblick. Många inlärare hanterar hjälpverbsval (*essere* vs *avere*) och participkongruens som två separata problem, men i italiensk grammatik utgör de två sidor av samma strukturella mynt. Denna artikel sammanfattar hela Modul AUX i form av en **hierarkisk beslutsalgoritm**, en **övergripande kongruensmatris**, samt ett register över diagnostiska kontrollfrågor som löser även de mest sammansatta gränsfallen.
+
+## 1. Situation: Från osäkerhet till systematisk algoritm
+
+När en italiensk mening i sammansatt dåtid ska formuleras ställs skribenten inför två simultana frågor:
+1. *Skall jag välja essere eller avere?*
+2. *Vilken ändelse skall participet ha (-o, -a, -i, -e)?*
+
+I stället för att gissa eller förlita sig på magkänsla kan dessa frågor besvaras med 100 % säkerhet genom att följa en strikt **prioriteringsordning i fem steg**. Om regeln tillämpas steg för steg uppstår aldrig någon tvekan, oavsett om verbet är transitivt, inackusativt, reflexivt, modalt eller opersonligt.
+
+## 2. Kärnregel
+
+### Den hierarkiska beslutsalgoritmen för hjälpverbsval
+
+Följ dessa steg i strikt nummerordning:
+
+```
+Steg 1: Är verbet reflexivt, reciprokt eller intrinsiskt pronominalt?
+   ├── JA  ──> Välj ESSERE (mi sono lavato, si sono parlati, si è pentito).
+   └── NEJ ──> Gå till Steg 2.
+
+Steg 2: Är verbet transitivt i aktiv form (tar direkt ackusativobjekt)?
+   ├── JA  ──> Välj AVERE (ho mangiato una mela, abbiamo letto i libri).
+   └── NEJ ──> Gå till Steg 3.
+
+Steg 3: Är verbet intransitivt inackusativt (målstyrd rörelse, förändring, existens)?
+   ├── JA  ──> Välj ESSERE (sono arrivato, è morta, siamo rimasti).
+   └── NEJ ──> Gå till Steg 4.
+
+Steg 4: Är verbet intransitivt inergativt (agentiv process, fysiologi utan mål)?
+   ├── JA  ──> Välj AVERE (ho camminato, ha dormito, abbiamo lavorato).
+   └── NEJ ──> Gå till Steg 5.
+
+Steg 5: Är verbet ett modalt verb (potere, dovere, volere) följt av infinitiv?
+   ├── Om infinitiven tar AVERE ──> Välj AVERE (ho dovuto mangiare).
+   ├── Om infinitiven tar ESSERE:
+   │      ├── Med klättrad klitika ──> Välj ESSERE (ci sono dovuto andare).
+   │      └── Utan klättring       ──> Välj ESSERE (kanoniskt) eller AVERE.
+```
+
+### Den universella regeln för participkongruens
+
+1. **Om hjälpverbet är ESSERE:**  
+   Participet kongruerar **obligatoriskt med subjektet** i genus och numerus:
+   $$\mathbf{-o}\text{ (mask. sing.)},\quad \mathbf{-a}\text{ (fem. sing.)},\quad \mathbf{-i}\text{ (mask. plur.)},\quad \mathbf{-e}\text{ (fem. plur.)}$$
+2. **Om hjälpverbet är AVERE:**  
+   Participet är som grundregel **invariabelt på -o**:
+   - Med postverbalt objekt: *Ho comprato le scarpe* (alltid *-o*).
+   - **UNDANTAG:** Om satsen innehåller ett föregående direkt ackusativpronomen (**lo, la, li, le**) eller partitivt **ne**, kongruerar participet **obligatoriskt med objektet**:
+     $$\mathbf{L'ho\ vista},\quad \mathbf{Le\ ho\ comprate},\quad \mathbf{Ne\ ho\ presi\ tre}$$
+
+## 3. Analyserat grundexempel
+
+Vi analyserar en sammansatt berättande mening som tillämpar tre olika grenar i beslutsalgoritmen:
+
+$$\mathbf{Marta\ si\ \grave{e}\ alzata,\ ha\ fatto\ colazione\ ed\ \grave{e}\ uscita\ di\ casa.}$$
+
+```
+[Marta]              Gemensamt subjekt i femininum singular
+[si è alzata]        Verb 1: Steg 1 (reflexivt) -> ESSERE; participkongruens feminin -a
+[ha fatto colazione] Verb 2: Steg 2 (transitivt fare colazione) -> AVERE; particip på -o
+[ed]                 Samordnande bindeord
+[è uscita di casa]   Verb 3: Steg 3 (inackusativt rörelseverb) -> ESSERE; participkongruens feminin -a
+```
+
+Denna mening exemplifierar systemets precision: tre handlingar utförda av samma person (*Marta*) genererar tre olika morfosyntaktiska utfall, helt dikterade av verbens syntaktiska klassificering.
+
+## 4. Morfologiska och syntaktiska varianter
+
+### Den kompletta sammanfattande referensmatrisen
+
+| Konstruktion | Hjälpverb | Participets ändelse | Kongruenspartner | Mappningsartikel |
+| :--- | :--- | :--- | :--- | :--- |
+| **Transitivt aktivt** | **avere** | **-o** | Ingen (invariabelt) | `IT-AUX-01`, `IT-AUX-07` |
+| **Transitivt + ackusativklitika (*lo/la/li/le*)**| **avere** | **-o, -a, -i, -e** | Direkt ackusativobjekt | `IT-AUX-08` |
+| **Transitivt + partitivt *ne*** | **avere** | **-o, -a, -i, -e** | Partitivt underförstått objekt | `IT-AUX-08`, `IT-CLI-07` |
+| **Transitivt + 1:a/2:a pers. klitika (*mi/ti/ci/vi*)**| **avere** | **-o** (eller kongruens)| Objekt (fakultativt) | `IT-AUX-08` |
+| **Transitivt + relativt *che*** | **avere** | **-o** (eller kongruens)| Föregående korrelat | `IT-AUX-07` |
+| **Inergativt intransitivt** | **avere** | **-o** | Ingen (invariabelt) | `IT-AUX-01`, `IT-AUX-02` |
+| **Inackusativt intransitivt** | **essere** | **-o, -a, -i, -e** | Subjektet | `IT-AUX-01`, `IT-AUX-02`, `IT-AUX-06` |
+| **Reflexivt / Reciprokt** | **essere** | **-o, -a, -i, -e** | Subjektet | `IT-AUX-05` |
+| **Pronominalt intransitivt** | **essere** | **-o, -a, -i, -e** | Subjektet | `IT-AUX-05`, `IT-CLI-11` |
+| **Passiv med *essere*** | **essere** | **-o, -a, -i, -e** | Passiva subjektet | `IT-AUX-06`, `IT-AUX-09` |
+| **Passiv med *venire*** | **venire** | **-o, -a, -i, -e** | Passiva subjektet (enkla tempus)| `IT-AUX-09` |
+| **Passiv med *andare*** | **andare** | **-o, -a, -i, -e** | Passiva subjektet (modal) | `IT-AUX-09` |
+| **Opersonligt inackusativt (*si*)**| **essere** | **-i** | Maskulin plural | `IT-AUX-10` |
+| **Opersonligt inergativt (*si*)** | **essere** | **-o** | Neutral maskulin singular | `IT-AUX-10` |
+| **Modalt verb + infinitiv** | Styrs av infinitiv | Följer hjälpverbet | Subjekt (vid *essere*) / Objekt (vid klitika)| `IT-AUX-04` |
+| **Kausativt *fare* + klitika** | **avere** | **-o** (eller kongruens)| Klitiskt objekt | `IT-AUX-11` |
+
+## 5. Grammatiska kontraster och minimala par
+
+Tre diagnostiska tester löser 99 % av alla tveksamma gränsfall:
+
+- **Test 1: Har verbet ett direkt objekt i satsen?**  
+  *Ho salito le scale.* (Ja, *le scale* $\rightarrow$ *avere*).  
+  *Sono salito in soffitta.* (Nej, prepositionsfras $\rightarrow$ inackusativt $\rightarrow$ *essere*).
+- **Test 2: Kan subjektet extraheras med partitivt *ne*?**  
+  *Ne sono arrivati molti.* (Ja $\rightarrow$ inackusativt $\rightarrow$ *essere*).  
+  *\*Ne hanno lavorato molti.* (Nej $\rightarrow$ inergativt $\rightarrow$ *avere*).
+- **Test 3: Har klitikan klättrat framför modalverbet?**  
+  *Non **ci sono** potuto andare.* (Klättrad klitika $\rightarrow$ *essere* är tvingande).  
+  *Non **ho** potuto andarci.* (Klitikan stannar på infinitiven $\rightarrow$ *avere* är tillåtet).
+
+## 6. Konstruktionsmönster och formellt register
+
+I formell skrift och professionell översättning är konsekvent tillämpning av beslutsmatrisen ett absolut minimikrav. Att växla godtyckligt mellan *essere* och *avere*, eller att missa kongruens efter *la* eller *ne*, ger omedelbart ett intryck av bristande grammatisk mognad.
+
+För avancerade skribenter rekommenderas följande stilistiska tumregler:
+1. Välj alltid den kanoniska formen med *essere* vid modala verb i skrift (*è voluto venire*, hellre än *ha voluto venire*).
+2. Undvik postverbal objektkongruens med *avere* (*ho comprato le riviste*, inte *\*comprate*).
+3. Håll participet vid *fare + infinitiv* oböjligt i sakprosa (*le verifiche che abbiamo fatto eseguire*).
+
+## 7. Vanliga fel och pedagogiska fallgropar
+
+1. **Övergeneralisering av *avere* vid inackusativa verb:**  
+   - *Fel:* \**Ho andato*, \**Ho venuto*, \**Ho uscito*.  
+   - *Korrekt:* **Sono andato**, **Sono venuto**, **Sono uscito**.
+2. **Utebliven kongruens vid ackusativklitika med *avere*:**  
+   - *Fel:* \**I libri? Li ho comprato.*  
+   - *Korrekt:* **I libri? Li ho comprati.**
+3. **Subjektkongruens med *avere*:**  
+   - *Fel:* \**Maria ha mangiata una mela.*  
+   - *Korrekt:* **Maria ha mangiato una mela.**
+4. **Fel participform vid inackusativt *si impersonale*:**  
+   - *Fel:* \**Si è partito presto.*  
+   - *Korrekt:* **Si è partiti presto** (inackusativa verb kräver *-i* i opersonlig dåtid).
+
+## 8. Svensk kontrast
+
+På svenska har hjälpverbsvalet förenklats till 100 % "ha", och supinumformen är alltid oböjlig:
+- "Jag har gått / vi har gått" (alltid *ha* och *gått*).
+- "Jag har sett henne / jag har sett dem" (alltid *ha* och *sett*).
+- "Man har kommit fram" (alltid *ha* och *kommit*).
+
+Italienskan är ett av de mest strukturerade och distinktionsrika språken i Europa på denna punkt. Den italienska beslutsmatrisen kräver att inläraren aktivt analyserar **transitivitet, reflexivitet och inackusativitet** i varje enskild sats. När denna matris väl har internaliserats flyter produktionen naturligt och med fullständig grammatisk korrekthet.
+
+## 9. Praktiska övningar
+
+Kontrollera din förmåga att tillämpa den integrerade beslutsmatrisen:
+- Genomför uppgift `IT-AUX-12-Q001` för att testa den överordnade prioriteringsordningen i hjälpverbsvalet.
+- Genomför uppgift `IT-AUX-12-Q002` för att pröva den universella kongruensregeln vid *avere*.
+
+## 10. Sammanfattning och källor
+
+- Hjälpverbsvalet följer en strikt prioriteringsordning: 1. Reflexiv (*essere*); 2. Transitiv aktiv (*avere*); 3. Inackusativ (*essere*); 4. Inergativ (*avere*); 5. Modala kedjor (infinitiven styr).
+- Med *essere* kongruerar participet obligatoriskt med subjektet i genus och numerus (*-o, -a, -i, -e*).
+- Med *avere* är participet invariabelt på *-o*, utom vid föregående *lo, la, li, le* och partitivt *ne*, där kongruens är obligatorisk.
+- Denna matris utgör den fullständiga syntesen av Modul AUX.
+
+Källor:
+- **Serianni (1989)**: *Grammatica italiana*, kap. XI (*Il verbo*), §§ 18–34.
+- **Treccani (Enciclopedia dell'Italiano)**: *Ausiliari, verbi*, avsnitt om *sintesi generale*.
+- **Treccani (Enciclopedia dell'Italiano)**: *Accordo*, avsnitt om *quadro generale*.
+- **Salvi & Vanelli (2004)**: *Nuova grammatica italiana*, kap. 2 (s. 55–72).

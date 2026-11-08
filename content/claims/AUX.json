@@ -791,6 +791,560 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-AUX-07-C001",
+      "articleId": "IT-AUX-07",
+      "statement": "I modern standarditalienska förblir perfektparticipet med avere kanoniskt invariabelt på -o när det direkta objektet står efter verbet (Ho comprato le mele, Abbiamo visto le ragazze).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "invariabelt particip vid postverbalt objekt"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.33",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ACCORDO",
+          "locator": "ausiliare avere",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-07-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-07-C002",
+      "articleId": "IT-AUX-07",
+      "statement": "Fakultativ kongruens mellan particip och postverbalt objekt förekommer i arkaiserande stil och klassisk litteratur (Ho comprate le mele), men avråds i neutral nutida sakprosa.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "litterärt",
+          "arkaiserande"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "litterär kongruens vid postverbalt objekt"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.33",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 67",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-07-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-07-C003",
+      "articleId": "IT-AUX-07",
+      "statement": "När det direkta objektet föregår verbet som relativpronomenet che är participkongruens fakultativ men frekvent i skrift (I libri che ho letto / che ho letti).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "skriftspråk"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "participkongruens vid föregående che"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.33",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+          "locator": "oggetto anteposto con che",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-07-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-09-C001",
+      "articleId": "IT-AUX-09",
+      "statement": "Passiv med essere kan uttrycka både en dynamisk handling och ett resultativt tillstånd (La porta è aperta dal custode / La porta è aperta).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "passiv med essere: handling vs tillstånd"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.39-40",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CONIUGAZIONE",
+          "locator": "passivo",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-09-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-09-C002",
+      "articleId": "IT-AUX-09",
+      "statement": "Passiv med venire används enbart i enkla tempus och uttrycker uteslutande dynamisk handling, aldrig statiskt tillstånd (Il museo viene aperto alle nove).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "passiv med venire"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.41",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 70",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-09-EX002"
+      ],
+      "exceptions": [
+        "Venire kan inte användas som passivt hjälpverb i sammansatta tempus (*è venuto aperto)."
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-09-C003",
+      "articleId": "IT-AUX-09",
+      "statement": "Passiv med andare uttrycker modal nödvändighet i enkla tempus (Questo errore va evitato = deve essere evitato), eller definitiv förlust/förstörelse i sammansatta tempus med essere (Il documento è andato distrutto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "passiv med andare"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.42",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 146",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-09-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-10-C001",
+      "articleId": "IT-AUX-10",
+      "statement": "I sammansatta tempus med si impersonale tar inackusativa verb obligatoriskt maskulin pluraländelse -i på participet (Si è arrivati tardi), medan inergativa verb och transitiva verb utan objekt tar singularändelsen -o (Si è lavorato molto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "participkongruens i si impersonale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.35-37",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-SI",
+          "locator": "accordo con tempi composti",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-10-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-10-C002",
+      "articleId": "IT-AUX-10",
+      "statement": "Predikativa adjektiv i opersonliga konstruktioner med si står obligatoriskt i maskulinum pluralis på -i (Quando si è giovani, Si è sempre contenti).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "adjektivkongruens vid si impersonale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.38",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 140",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-10-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-10-C003",
+      "articleId": "IT-AUX-10",
+      "statement": "När ett reflexivt verb görs opersonligt undviks sekvensen *si si genom att den opersonliga partikeln dissimileras till ci (ci si lava, ci si è svegliati presto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ci si vid opersonliga reflexiver"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.37",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-SI",
+          "locator": "ci si",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-10-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-11-C001",
+      "articleId": "IT-AUX-11",
+      "statement": "I kausativa konstruktioner med fare + infinitiv i sammansatta tempus är participet fatto i modern standard kanoniskt oböjligt på -o även när ett klitiskt objekt föregår (Li ho fatto entrare), men kongruens förekommer också (Li ho fatti entrare).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "participkongruens vid fare + infinitiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.44",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CAUSATIVE",
+          "locator": "accordo participio",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-11-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-11-C002",
+      "articleId": "IT-AUX-11",
+      "statement": "Vid perceptionsverb (vedere, sentire + infinitiv) med föregående klitiskt objekt som utför handlingen kongruerar participet normalt med klitikan (L'ho vista piangere, Li ho sentiti cantare).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "participkongruens vid perceptionsverb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.45",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, s. 512",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-11-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-11-C003",
+      "articleId": "IT-AUX-11",
+      "statement": "I kausativa satser där infinitiven är transitiv med eget ackusativobjekt markeras det underliggande subjektet (agenten) med dativ a / gli / le (Gli ho fatto scrivere la lettera).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kasusfördelning i kausativa strukturer"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.43",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CAUSATIVE",
+          "locator": "assegnazione del caso",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-11-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-12-C001",
+      "articleId": "IT-AUX-12",
+      "statement": "Hjälpverbsvalet i italienskan styrs av en hierarkisk beslutsordning: 1. Reflexiv/pronominal -> essere; 2. Transitiv aktiv -> avere; 3. Inackusativ -> essere; 4. Inergativ -> avere; 5. Modala kedjor -> styrs av infinitiv och klitisk klättring.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "beslutsordning för hjälpverbsval"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.18-28",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-AUSILIARI",
+          "locator": "sintesi",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-12-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-12-C002",
+      "articleId": "IT-AUX-12",
+      "statement": "Participkongruensen styrs av en tvådelad huvudregel: med essere kongruerar participet obligatoriskt med subjektet; med avere kongruerar det enbart vid föregående ackusativklitika (lo, la, li, le) eller partitivt ne.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "övergripande kongruensmatris"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.30-34",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ACCORDO",
+          "locator": "quadro generale",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-12-C003",
+      "articleId": "IT-AUX-12",
+      "statement": "Valet mellan konkurrerande former (t.ex. vid modala verb eller väderverb) bestäms av syntaxens periferi: klitisk position och explicit rums- eller tidsbegränsning.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "diagnostik vid konkurrerande hjälpverb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 55-70",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-12-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }
