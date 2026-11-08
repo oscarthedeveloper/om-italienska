@@ -4,7 +4,9 @@
     {
       "exampleId": "IT-MOD-07-EX001",
       "articleId": "IT-MOD-07",
-      "claimIds": ["IT-MOD-07-C001"],
+      "claimIds": [
+        "IT-MOD-07-C001"
+      ],
       "italian": "Sono davvero felice che tu sia qui con noi stasera.",
       "swedish": "Jag är verkligen glad att du är här med oss ikväll.",
       "analysis": "sia: congiuntivo i faktiv emotionell bisats; händelsen är 100% verklig och känd, men styrs av subjektiv värdering.",
@@ -12,12 +14,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CONGIUNTIVO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-MOD-07-EX002",
       "articleId": "IT-MOD-07",
-      "claimIds": ["IT-MOD-07-C001"],
+      "claimIds": [
+        "IT-MOD-07-C001"
+      ],
       "italian": "Forse domani piove, non ne sono affatto sicuro.",
       "swedish": "Kanske regnar det imorgon, jag är inte alls säker på det.",
       "analysis": "piove: indikativ trots extrem osäkerhet; modalt adverb forse styr indikativ.",
@@ -25,12 +33,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-MOD-07-EX003",
       "articleId": "IT-MOD-07",
-      "claimIds": ["IT-MOD-07-C002"],
+      "claimIds": [
+        "IT-MOD-07-C002"
+      ],
       "italian": "Ammetto che ho fatto un errore grave.",
       "swedish": "Jag tillstår/erkänner att jag har gjort ett allvarligt misstag.",
       "analysis": "ho fatto: indikativ; ammettere betyder här 'tillstå ett faktum'.",
@@ -38,12 +52,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CONGIUNTIVO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-MOD-07-EX004",
       "articleId": "IT-MOD-07",
-      "claimIds": ["IT-MOD-07-C002"],
+      "claimIds": [
+        "IT-MOD-07-C002"
+      ],
       "italian": "Ammettiamo pure che sia vero, cosa cambierebbe?",
       "swedish": "Låt oss anta att det vore sant, vad skulle det ändra?",
       "analysis": "sia: congiuntivo; ammettere betyder här 'anta hypotetiskt för resonemangets skull'.",
@@ -51,12 +71,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CONGIUNTIVO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-MOD-07-EX005",
       "articleId": "IT-MOD-07",
-      "claimIds": ["IT-MOD-07-C002"],
+      "claimIds": [
+        "IT-MOD-07-C002"
+      ],
       "italian": "Capisco che sei stanco dopo il viaggio, ma capisco anche che tu voglia finire il lavoro.",
       "swedish": "Jag förstår (inser faktumet) att du är trött efter resan, men jag har också förståelse för att du vill avsluta arbetet.",
       "analysis": "sei (faktum, indikativ) vs voglia (subjektiv förståelse för intention, congiuntivo) i samma mening med capire.",
@@ -64,12 +90,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-MOD-07-EX006",
       "articleId": "IT-MOD-07",
-      "claimIds": ["IT-MOD-07-C003"],
+      "claimIds": [
+        "IT-MOD-07-C003"
+      ],
       "italian": "Cerco una segretaria che sa lo svedese: si chiama Anna.",
       "swedish": "Jag söker en (den) sekreterare som kan svenska: hon heter Anna.",
       "analysis": "sa: indikativ i relativsats; referenten är specifik, existerande och känd.",
@@ -77,12 +109,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-MOD-07-EX007",
       "articleId": "IT-MOD-07",
-      "claimIds": ["IT-MOD-07-C003"],
+      "claimIds": [
+        "IT-MOD-07-C003"
+      ],
       "italian": "Cerco una segretaria che sappia lo svedese, ma finora non ho trovato nessuno.",
       "swedish": "Jag söker en sekreterare som kan svenska (vem som helst med den kompetensen), men hittills har jag inte hittat någon.",
       "analysis": "sappia: congiuntivo i relativsats; referenten är ospecifik/hypotetisk (öppen sökmängd).",
@@ -90,7 +128,155 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-MOD-01-EX001",
+      "articleId": "IT-MOD-01",
+      "italian": "Pietro parte domani per Roma con il primo treno della mattina.",
+      "swedish": "Pietro åker imorgon till Rom med morgonens första tåg.",
+      "context": "Indikativ uttrycker ett faktiskt förhållande som presenteras som verklighet.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-01-EX002",
+      "articleId": "IT-MOD-01",
+      "italian": "Credo fermamente che Pietro parta domani per Roma con il treno.",
+      "swedish": "Jag tror fast att Pietro åker imorgon till Rom med tåget.",
+      "context": "Congiuntivo markerar propositionen som ett subjektivt antagande i komplementsatsen.",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997"
+    },
+    {
+      "exampleId": "IT-MOD-01-EX003",
+      "articleId": "IT-MOD-01",
+      "italian": "Pietro dovrebbe partire domani, ma non ha ancora confermato la prenotazione.",
+      "swedish": "Pietro borde åka imorgon, men han har ännu inte bekräftat bokningen.",
+      "context": "Konditionalis i kombination med dovere uttrycker epistemisk/deontisk modalitet.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-MOD-02-EX001",
+      "articleId": "IT-MOD-02",
+      "italian": "Spero vivamente che Marco parli con il direttore prima della riunione.",
+      "swedish": "Jag hoppas innerligt att Marco pratar med direktören före mötet.",
+      "context": "Congiuntivo presente av verb på -are med vokalväxling till -i (parli).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-02-EX002",
+      "articleId": "IT-MOD-02",
+      "italian": "È assolutamente indispensabile che voi abbiate tutti i documenti pronti.",
+      "swedish": "Det är absolut nödvändigt att ni har alla dokument redo.",
+      "context": "Congiuntivo presente av oregelbundna avere med stammen abbi- (abbiate).",
+      "sourceId": "SRC-MAIDEN-ROBUSTELLI-2007"
+    },
+    {
+      "exampleId": "IT-MOD-02-EX003",
+      "articleId": "IT-MOD-02",
+      "italian": "Non credo affatto che loro sappiano la verità sull'incidente stradale.",
+      "swedish": "Jag tror inte alls att de vet sanningen om trafikolyckan.",
+      "context": "Congiuntivo presente av oregelbundna sapere (sappiano) efter tvivelsverb.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-MOD-03-EX001",
+      "articleId": "IT-MOD-03",
+      "italian": "Temo che gli ospiti abbiano perso l'ultimo treno utile per Milano.",
+      "swedish": "Jag är rädd att gästerna har missat det sista lämpliga tåget till Milano.",
+      "context": "Congiuntivo passato med avere uttrycker fullbordad handling i nutidskontext.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-03-EX002",
+      "articleId": "IT-MOD-03",
+      "italian": "Sono molto contento che la professoressa sia arrivata in orario all'aula.",
+      "swedish": "Jag är mycket glad att professorskan har kommit i tid till salen.",
+      "context": "Congiuntivo passato med essere och feminin kongruens (sia arrivata).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-MOD-03-EX003",
+      "articleId": "IT-MOD-03",
+      "italian": "Dubito fortemente che tu ti sia reso conto della gravità della situazione.",
+      "swedish": "Jag tvivlar starkt på att du har insett allvaret i situationen.",
+      "context": "Congiuntivo passato av reflexivt verb (ti sia reso conto).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-MOD-04-EX001",
+      "articleId": "IT-MOD-04",
+      "italian": "Credevo che Paolo abitasse ancora a Firenze con la sua famiglia.",
+      "swedish": "Jag trodde att Paolo fortfarande bodde i Florens med sin familj.",
+      "context": "Congiuntivo imperfetto uttrycker samtidighet i förhållande till dåtidsmatris (credevo).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-04-EX002",
+      "articleId": "IT-MOD-04",
+      "italian": "I genitori volevano che il ragazzo dicesse tutta la verità sull'accaduto.",
+      "swedish": "Föräldrarna ville att pojken skulle säga hela sanningen om det inträffade.",
+      "context": "Congiuntivo imperfetto av oregelbundna dire (dicesse) efter dåtidsvilja.",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997"
+    },
+    {
+      "exampleId": "IT-MOD-04-EX003",
+      "articleId": "IT-MOD-04",
+      "italian": "Se io avessi abbastanza denaro, comprerei volentieri quella bella villa.",
+      "swedish": "Om jag hade tillräckligt med pengar skulle jag gärna köpa den där vackra villan.",
+      "context": "Congiuntivo imperfetto i bisatsen av en hypotetisk period typ II (potentialis).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-MOD-05-EX001",
+      "articleId": "IT-MOD-05",
+      "italian": "Pensavo che tutti gli invitati fossero già andati via prima di mezzanotte.",
+      "swedish": "Jag trodde att alla gäster redan hade gett sig av före midnatt.",
+      "context": "Congiuntivo trapassato med essere uttrycker anterioritet i förfluten tid.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-05-EX002",
+      "articleId": "IT-MOD-05",
+      "italian": "Non immaginavo che voi aveste già completato l'intero progetto editoriale.",
+      "swedish": "Jag föreställde mig inte att ni redan hade slutfört hela förlagsprojektet.",
+      "context": "Congiuntivo trapassato med avere i 2:a person plural (aveste completato).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-MOD-05-EX003",
+      "articleId": "IT-MOD-05",
+      "italian": "Se tu mi avessi ascoltato, non ti saresti cacciato in questo guaio tremendo.",
+      "swedish": "Om du hade lyssnat på mig hade du inte hamnat i den här förskräckliga knipan.",
+      "context": "Congiuntivo trapassato i hypotetisk period typ III (kontrafaktisk dåtid).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-MOD-06-EX001",
+      "articleId": "IT-MOD-06",
+      "italian": "Il direttore esige che tutti i dipendenti arrivino puntuali in ufficio.",
+      "swedish": "Direktören kräver att alla anställda kommer punktligt till kontoret.",
+      "context": "Congiuntivo efter vilje- och befallningsverb (esigere che).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-06-EX002",
+      "articleId": "IT-MOD-06",
+      "italian": "Mi dispiace immensamente che vostro padre sia malato da diverse settimane.",
+      "swedish": "Jag beklagar innerligt att er far är sjuk sedan flera veckor.",
+      "context": "Congiuntivo efter emotionellt affektverb (dispiacere che).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-MOD-06-EX003",
+      "articleId": "IT-MOD-06",
+      "italian": "È assolutamente necessario che noi prendiamo una decisione entro stasera.",
+      "swedish": "Det är absolut nödvändigt att vi fattar ett beslut före ikväll.",
+      "context": "Congiuntivo efter opersonligt uttryck (è necessario che).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
     }
   ]
 }

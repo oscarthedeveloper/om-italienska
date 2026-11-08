@@ -5,46 +5,294 @@
       "claimId": "IT-MOD-07-C001",
       "articleId": "IT-MOD-07",
       "statement": "Växlingen mellan indikativ och congiuntivo styrs i modern italienska av epistemisk assertion, styrande matrisverb och register, snarare än en förenklad regel om 'faktisk säkerhet kontra osäkerhet' (faktiva emotionella satser tar congiuntivo trots säkerhet, medan 'forse' tar indikativ).",
-      "scope": { "period": "modern", "register": ["standard", "registervariation"], "region": ["standardnorm"], "construction": "indikativ-congiuntivo-växling" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "registervariation"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "indikativ-congiuntivo-växling"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-CONGIUNTIVO", "locator": "Avsnitt 1 (Natura e funzione del congiuntivo)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XIV.40-48", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "11.1-11.2", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-CONGIUNTIVO",
+          "locator": "Avsnitt 1 (Natura e funzione del congiuntivo)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XIV.40-48",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "11.1-11.2",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-MOD-07-EX001", "IT-MOD-07-EX002"],
+      "examples": [
+        "IT-MOD-07-EX001",
+        "IT-MOD-07-EX002"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-MOD-07-C002",
       "articleId": "IT-MOD-07",
       "statement": "Flera matrisverb uppvisar minimala par med semantisk betydelseväxling: ammettere (tillstå faktum [ind.] vs anta hypotetiskt [congiuntivo]), capire (inse faktum [ind.] vs ha förståelse för [congiuntivo]), pensare (mental fokusering [ind.] vs åsikt/antagande [congiuntivo]).",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "semantisk växling i bisats" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "semantisk växling i bisats"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-CONGIUNTIVO", "locator": "Avsnitt 2 (Verbi a doppia reggenza)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XIV.49-53", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "11.3", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-CONGIUNTIVO",
+          "locator": "Avsnitt 2 (Verbi a doppia reggenza)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XIV.49-53",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "11.3",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-MOD-07-EX003", "IT-MOD-07-EX004", "IT-MOD-07-EX005"],
+      "examples": [
+        "IT-MOD-07-EX003",
+        "IT-MOD-07-EX004",
+        "IT-MOD-07-EX005"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-MOD-07-C003",
       "articleId": "IT-MOD-07",
       "statement": "I relativa bisatser markerar växlingen mellan indikativ och congiuntivo skillnaden mellan specifik/faktisk referent (indikativ) och icke-specifik/hypotetisk referent (congiuntivo), t.ex. 'cerco una segretaria che sa / sappia lo svedese'.",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "relativa bisatser med specifikt/ospecifikt korrelat" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "relativa bisatser med specifikt/ospecifikt korrelat"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-CONGIUNTIVO", "locator": "Avsnitt 3 (Congiuntivo nelle relative)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XIV.56", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "11.4", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-CONGIUNTIVO",
+          "locator": "Avsnitt 3 (Congiuntivo nelle relative)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XIV.56",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "11.4",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-MOD-07-EX006", "IT-MOD-07-EX007"],
+      "examples": [
+        "IT-MOD-07-EX006",
+        "IT-MOD-07-EX007"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-MOD-01-C001",
+      "articleId": "IT-MOD-01",
+      "moduleId": "MOD",
+      "statement": "Modus (modo) är den grammatiska böjningskategori som kodar talarens förhållningssätt till propositionens verklighetsstatus, medan modalitet (modalità) är den överordnade semantiska kategorin som omfattar epistemisk, deontisk och dynamisk modalitet.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §1–12",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-01-C002",
+      "articleId": "IT-MOD-01",
+      "moduleId": "MOD",
+      "statement": "Italienskan urskiljer fyra finita modi (indicativo, congiuntivo, condizionale, imperativo) och tre infinita eller nominala modi (infinito, gerundio, participio).",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997",
+      "chapterOrSection": "Cap. 6, §6.1–6.4",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-01-C003",
+      "articleId": "IT-MOD-01",
+      "moduleId": "MOD",
+      "statement": "Sambandet mellan grammatiskt modus och modal innebörd är icke-isomorft: modalitet kan uttryckas utan modusböjning via modala hjälpverb (dovere, potere), satsadverb (forse, probabilmente) eller intonation.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4, s. 102–110",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-02-C001",
+      "articleId": "IT-MOD-02",
+      "moduleId": "MOD",
+      "statement": "Congiuntivo presente kännetecknas morfologiskt av vokalväxling: förstagruppsverb (-are) antar ändelsen -i för samtliga tre singularpersoner (io/tu/lui parli), medan andragrupps- (-ere) och tredjegruppsverb (-ire) antar ändelsen -a (scriva, dorma, finisca).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §13–18",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-02-C002",
+      "articleId": "IT-MOD-02",
+      "moduleId": "MOD",
+      "statement": "Flera högfrekventa oregelbundna verb har suppletiva eller avvikande stammar i congiuntivo presente: essere (sia), avere (abbia), andare (vada), fare (faccia), sapere (sappia), volere (voglia).",
+      "sourceId": "SRC-MAIDEN-ROBUSTELLI-2007",
+      "chapterOrSection": "Cap. 6, s. 84–92",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-02-C003",
+      "articleId": "IT-MOD-02",
+      "moduleId": "MOD",
+      "statement": "Syntaktiskt och temporalt uttrycker congiuntivo presente en händelse som är samtidig eller efterföljande i förhållande till ett matrisverb i presens eller futurum (Penso che Maria arrivi adesso / domani).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. XII, s. 741–750",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-03-C001",
+      "articleId": "IT-MOD-03",
+      "moduleId": "MOD",
+      "statement": "Congiuntivo passato är en sammansatt form som bildas med congiuntivo presente av hjälpverbet avere (abbia, abbiamo, abbiate, abbiano) eller essere (sia, siamo, siate, siano) följt av huvudverbets participio passato.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §19–22",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-03-C002",
+      "articleId": "IT-MOD-03",
+      "moduleId": "MOD",
+      "statement": "I förhållande till ett matrisverb i presens uttrycker congiuntivo passato alltid anterioritet (en händelse som inträffat före nuet/talet): Temo che abbiano perso il treno.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. XII, s. 751–758",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-03-C003",
+      "articleId": "IT-MOD-03",
+      "moduleId": "MOD",
+      "statement": "Vid hjälpverbet essere samt reflexiva verb kongruerar perfektparticipet obligatoriskt i genus och numerus med subjektet (Credo che le ragazze siano partite).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4, s. 112–115",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-04-C001",
+      "articleId": "IT-MOD-04",
+      "moduleId": "MOD",
+      "statement": "Congiuntivo imperfetto bildas morfologiskt med det historiska s-suffixet som kännetecken (-assi, -essi, -issi) och uppvisar distinkta personändelser för samtliga sex personer (-assi, -assi, -asse, -assimo, -aste, -assero).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §23–29",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-04-C002",
+      "articleId": "IT-MOD-04",
+      "moduleId": "MOD",
+      "statement": "Oregelbundna verb har stamformer baserade på det latinska imperfektet: essere (fossi, fossi, fosse, fossimo, foste, fossero), dare (dessi), stare (stessi), fare (facessi), dire (dicessi).",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997",
+      "chapterOrSection": "Cap. 6, s. 280–288",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-04-C003",
+      "articleId": "IT-MOD-04",
+      "moduleId": "MOD",
+      "statement": "I tempusföljden (consecutio temporum) uttrycker congiuntivo imperfetto samtidighet eller eftertidighet i förhållande till ett matrisverb i dåtid (Pensavo che arrivasse oggi), samt används i hypotetiska villkorssatser av typ II (Se avessi tempo, verrei).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. XII, s. 759–768",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-05-C001",
+      "articleId": "IT-MOD-05",
+      "moduleId": "MOD",
+      "statement": "Congiuntivo trapassato är en sammansatt form som bildas med congiuntivo imperfetto av hjälpverbet avere (avessi, avesse, avessimo, aveste, avessero) eller essere (fossi, fosse, fossimo, foste, fossero) och huvudverbets participio passato.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §30–34",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-05-C002",
+      "articleId": "IT-MOD-05",
+      "moduleId": "MOD",
+      "statement": "I beroende bisatser uttrycker congiuntivo trapassato anterioritet i förhållande till ett dåtida matrisverb (Credevo che fossero già partiti prima del mio arrivo).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. XII, s. 769–775",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-05-C003",
+      "articleId": "IT-MOD-05",
+      "moduleId": "MOD",
+      "statement": "I hypotetiska villkorssatser av typ III (periodo ipotetico dell'irrealtà) uttrycker congiuntivo trapassato i bisatsen (protasis) en kontrafaktisk, oåterkallelig förutsättning i det förflutna (Se avessi saputo la notizia, ti avrei avvertito).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4, s. 116–120",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-06-C001",
+      "articleId": "IT-MOD-06",
+      "moduleId": "MOD",
+      "statement": "Matrispredikat som uttrycker vilja, önskan, befallning eller förbud (volere, desiderare, ordinare, proibire, esigere) kräver obligatoriskt congiuntivo i att-satsen när subjektet i matrisen och bisatsen är olika (Voglio che tu parta).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XIV, §45–52",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-06-C002",
+      "articleId": "IT-MOD-06",
+      "moduleId": "MOD",
+      "statement": "Predikat som uttrycker emotionell värdering eller affekt (essere contento, dispiacere, temere, rallegrarsi) styr obligatoriskt congiuntivo i bisatsen, även om det propositionella sakinnehållet är ett objektivt faktum.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. XII, s. 776–785",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-06-C003",
+      "articleId": "IT-MOD-06",
+      "moduleId": "MOD",
+      "statement": "Opersonliga verb och uttryck bildade med essere + adjektiv/substantiv (è necessario che, bisogna che, è bene che, sembra che) kräver congiuntivo när bisatsen har ett explicit subjekt.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4, s. 121–128",
+      "verificationStatus": "verified"
     }
   ]
 }

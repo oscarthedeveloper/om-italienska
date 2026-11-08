@@ -4,13 +4,23 @@
     {
       "exerciseId": "IT-MOD-07-Q001",
       "articleId": "IT-MOD-07",
-      "claimIds": ["IT-MOD-07-C001"],
+      "claimIds": [
+        "IT-MOD-07-C001"
+      ],
       "type": "multiple-choice",
       "instruction": "Vilket modus är obligatoriskt i standarditalienska efter ett emotionellt uttryck som 'Sono contento che...'?",
       "prompt": "Sono contento che tu ______ superato l'esame con successo.",
       "options": [
-        { "text": "abbia", "correct": true, "feedback": "Korrekt! Känslouttryck ('sono contento che') kräver congiuntivo ('abbia superato') i standardspråket, även om händelsen är ett fullbordat faktum." },
-        { "text": "hai", "correct": false, "feedback": "Fel. Indikativ 'hai' efter känslouttryck bryter mot standardnormen." }
+        {
+          "text": "abbia",
+          "correct": true,
+          "feedback": "Korrekt! Känslouttryck ('sono contento che') kräver congiuntivo ('abbia superato') i standardspråket, även om händelsen är ett fullbordat faktum."
+        },
+        {
+          "text": "hai",
+          "correct": false,
+          "feedback": "Fel. Indikativ 'hai' efter känslouttryck bryter mot standardnormen."
+        }
       ],
       "solution": "abbia",
       "explanation": "Detta visar varför 'konjunktiv = osäkerhet' är felaktigt: att tentan är godkänd är ett faktum, men den känslomässiga värderingen styr congiuntivo."
@@ -18,13 +28,23 @@
     {
       "exerciseId": "IT-MOD-07-Q002",
       "articleId": "IT-MOD-07",
-      "claimIds": ["IT-MOD-07-C002"],
+      "claimIds": [
+        "IT-MOD-07-C002"
+      ],
       "type": "multiple-choice",
       "instruction": "Vilken nyansskillnad uppstår med verbet 'ammettere' mellan indikativ och congiuntivo?",
       "prompt": "Vad innebär det om talaren säger: 'Ammettiamo che sia vero' jämfört med 'Ammetto che è vero'?",
       "options": [
-        { "text": "'Ammettiamo che sia vero' är ett hypotetiskt antagande för resonemangets skull ('låt oss anta'), medan 'Ammetto che è vero' är ett faktiskt erkännande ('jag tillstår').", "correct": true, "feedback": "Korrekt! Congiuntivo skapar en hypotetisk premiss medan indikativ bekräftar ett faktum." },
-        { "text": "Båda betyder exakt samma sak; valet är rent stilistiskt.", "correct": false, "feedback": "Fel. Modusvalet ändrar verbets semantiska betydelse." }
+        {
+          "text": "'Ammettiamo che sia vero' är ett hypotetiskt antagande för resonemangets skull ('låt oss anta'), medan 'Ammetto che è vero' är ett faktiskt erkännande ('jag tillstår').",
+          "correct": true,
+          "feedback": "Korrekt! Congiuntivo skapar en hypotetisk premiss medan indikativ bekräftar ett faktum."
+        },
+        {
+          "text": "Båda betyder exakt samma sak; valet är rent stilistiskt.",
+          "correct": false,
+          "feedback": "Fel. Modusvalet ändrar verbets semantiska betydelse."
+        }
       ],
       "solution": "Hypotetiskt antagande kontra faktiskt erkännande.",
       "explanation": "Verbet 'ammettere' uppvisar semantisk växling: med congiuntivo betyder det 'anta hypotetiskt', med indikativ 'tillstå ett faktum'."
@@ -32,13 +52,23 @@
     {
       "exerciseId": "IT-MOD-07-Q003",
       "articleId": "IT-MOD-07",
-      "claimIds": ["IT-MOD-07-C003"],
+      "claimIds": [
+        "IT-MOD-07-C003"
+      ],
       "type": "fill-in-blank",
       "instruction": "Välj mellan 'ha' (indikativ) och 'abbia' (congiuntivo) för en icke-specifik sökt person.",
       "prompt": "Cerchiamo un collaboratore che ______ esperienza nel settore commerciale (chiunque soddisfi il requisito).",
       "options": [
-        { "text": "abbia", "correct": true, "feedback": "Korrekt! När referenten i en relativsats är ospecifik eller hypotetisk ('vem som helst som...') krävs congiuntivo." },
-        { "text": "ha", "correct": false, "feedback": "Fel. Indikativ 'ha' skulle signalera att man söker en specifik, redan identifierad person." }
+        {
+          "text": "abbia",
+          "correct": true,
+          "feedback": "Korrekt! När referenten i en relativsats är ospecifik eller hypotetisk ('vem som helst som...') krävs congiuntivo."
+        },
+        {
+          "text": "ha",
+          "correct": false,
+          "feedback": "Fel. Indikativ 'ha' skulle signalera att man söker en specifik, redan identifierad person."
+        }
       ],
       "solution": "abbia",
       "explanation": "I relativa satser uttrycker congiuntivo icke-specificitet och hypotetisk karaktär: 'che abbia esperienza'."
@@ -46,16 +76,377 @@
     {
       "exerciseId": "IT-MOD-07-Q004",
       "articleId": "IT-MOD-07",
-      "claimIds": ["IT-MOD-07-C001"],
+      "claimIds": [
+        "IT-MOD-07-C001"
+      ],
       "type": "error-analysis",
       "instruction": "Analysera felet i följande påstående om italiensk grammatik.",
       "prompt": "En lärobok skriver: 'Congiuntivo används alltid när man är osäker, och indikativ används alltid när man är säker.' Hur motbevisas detta?",
       "options": [
-        { "text": "Genom att 'forse' (kanske) tar indikativ trots total osäkerhet, medan 'sono felice che' (jag är glad att) tar congiuntivo trots 100% säkerhet.", "correct": true, "feedback": "Korrekt! Detta är de klassiska lingvistiska motbevisen mot den naiva osäkerhetsregeln." },
-        { "text": "Genom att congiuntivo aldrig används i dåtid.", "correct": false, "feedback": "Fel. Congiuntivo har både passato och trapassato." }
+        {
+          "text": "Genom att 'forse' (kanske) tar indikativ trots total osäkerhet, medan 'sono felice che' (jag är glad att) tar congiuntivo trots 100% säkerhet.",
+          "correct": true,
+          "feedback": "Korrekt! Detta är de klassiska lingvistiska motbevisen mot den naiva osäkerhetsregeln."
+        },
+        {
+          "text": "Genom att congiuntivo aldrig används i dåtid.",
+          "correct": false,
+          "feedback": "Fel. Congiuntivo har både passato och trapassato."
+        }
       ],
       "solution": "'Forse' tar indikativ trots osäkerhet, medan faktiva känslosatser tar congiuntivo trots säkerhet.",
       "explanation": "Italienskans congiuntivo styrs av matrisverbets semantiska klass (faktiv, volitiv, epistemisk) och satsstruktur, inte av talarens psykologiska säkerhetsgrad."
+    },
+    {
+      "exerciseId": "IT-MOD-01-Q001",
+      "articleId": "IT-MOD-01",
+      "claimIds": [
+        "IT-MOD-01-C001",
+        "IT-MOD-01-C002"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Vilken är den grundläggande skillnaden mellan grammatiskt modus (modo) och modalitet (modalità)?",
+      "options": [
+        {
+          "text": "Modus är den morfologiska böjningskategorin hos verbet, medan modalitet är den överordnade semantiska betydelsen.",
+          "correct": true,
+          "feedback": "Korrekt! Modus är formell böjning (indikativ, konjunktiv etc.), medan modalitet är betydelsen av nödvändighet, möjlighet och talarattityd."
+        },
+        {
+          "text": "Modus används bara i skrift medan modalitet bara används i talspråk.",
+          "correct": false,
+          "feedback": "Felaktigt, båda nivåerna existerar i både tal och skrift."
+        },
+        {
+          "text": "Modus gäller bara dåtid medan modalitet gäller framtid.",
+          "correct": false,
+          "feedback": "Felaktigt, modus och tempus är distinkta kategorier."
+        }
+      ],
+      "solution": "Modus är den morfologiska böjningskategorin hos verbet, medan modalitet är den överordnade semantiska betydelsen.",
+      "explanation": "Modus är en verbal formkategori, medan modalitet kan uttryckas genom flera olika syntaktiska och lexikala resurser.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-01-Q002",
+      "articleId": "IT-MOD-01",
+      "claimIds": [
+        "IT-MOD-01-C002"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Vilka fyra finita modi har det italienska verbsystemet?",
+      "options": [
+        {
+          "text": "Indicativo, congiuntivo, condizionale och imperativo.",
+          "correct": true,
+          "feedback": "Korrekt! De övriga tre (infinito, gerundio, participio) är infinita/indefinita modi."
+        },
+        {
+          "text": "Indicativo, congiuntivo, gerundio och participio.",
+          "correct": false,
+          "feedback": "Gerundio och participio är infinita modi."
+        },
+        {
+          "text": "Presente, passato, futuro och imperfetto.",
+          "correct": false,
+          "feedback": "Dessa är tempus, inte modi."
+        }
+      ],
+      "solution": "Indicativo, congiuntivo, condizionale och imperativo.",
+      "explanation": "Finita modi böjs i person och numerus, till skillnad från infinita former.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-02-Q001",
+      "articleId": "IT-MOD-02",
+      "claimIds": [
+        "IT-MOD-02-C001"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Vilken vokal kännetecknar de tre singularpersonerna i congiuntivo presente för regelbundna -are-verb som 'parlare'?",
+      "options": [
+        {
+          "text": "Vokalen -i (io parli, tu parli, lui/lei parli).",
+          "correct": true,
+          "feedback": "Korrekt! Verb på -are antar -i i congiuntivo presente singular, tvärtom mot indikativ."
+        },
+        {
+          "text": "Vokalen -a (io parla, tu parla, lui parla).",
+          "correct": false,
+          "feedback": "-a är indikativform för 3:e person, congiuntivo har -i."
+        },
+        {
+          "text": "Vokalen -e (io parle, tu parle, lui parle).",
+          "correct": false,
+          "feedback": "-e förekommer inte som congiuntivo presente singular."
+        }
+      ],
+      "solution": "Vokalen -i (io parli, tu parli, lui/lei parli).",
+      "explanation": "Det sker en tematisk vokalväxling: -are får -i, medan -ere/-ire får -a.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-02-Q002",
+      "articleId": "IT-MOD-02",
+      "claimIds": [
+        "IT-MOD-02-C002"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Vilken är den korrekta formen av verbet 'andare' i congiuntivo presente för 3:e person singular?",
+      "options": [
+        {
+          "text": "vada",
+          "correct": true,
+          "feedback": "Korrekt! Andare har oregelbunden stam vad- (io/tu/lui vada)."
+        },
+        {
+          "text": "anda",
+          "correct": false,
+          "feedback": "'anda' existerar inte."
+        },
+        {
+          "text": "andi",
+          "correct": false,
+          "feedback": "Fel, stammen är suppletiv och antar -a (vada)."
+        }
+      ],
+      "solution": "vada",
+      "explanation": "Verbet 'andare' bildar congiuntivo presente på stammen vad- med ändelsen -a: vada.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-03-Q001",
+      "articleId": "IT-MOD-03",
+      "claimIds": [
+        "IT-MOD-03-C001",
+        "IT-MOD-03-C002"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Hur uttrycks en föregående handling i congiuntivo efter ett matrisverb i presens (t.ex. 'Credo che...')?",
+      "options": [
+        {
+          "text": "Med congiuntivo passato (congiuntivo presente av avere/essere + participio passato).",
+          "correct": true,
+          "feedback": "Korrekt! Congiuntivo passato markerar anterioritet gentemot presensmatrisen."
+        },
+        {
+          "text": "Med congiuntivo imperfetto.",
+          "correct": false,
+          "feedback": "Congiuntivo imperfetto markerar samtidighet gentemot dåtidsmatris eller villkor."
+        },
+        {
+          "text": "Med indicativo passato prossimo.",
+          "correct": false,
+          "feedback": "Efter credo che krävs congiuntivo i standardspråket."
+        }
+      ],
+      "solution": "Med congiuntivo passato (congiuntivo presente av avere/essere + participio passato).",
+      "explanation": "Anterioritet till presens kodas i konjunktivsystemet med congiuntivo passato.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-03-Q002",
+      "articleId": "IT-MOD-03",
+      "claimIds": [
+        "IT-MOD-03-C003"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Vilken form är korrekt för femininum plural i congiuntivo passato med verbet 'partire'?",
+      "options": [
+        {
+          "text": "Credo che le ragazze siano partite.",
+          "correct": true,
+          "feedback": "Korrekt! Med essere kongruerar participiet till femininum plural (-ite)."
+        },
+        {
+          "text": "Credo che le ragazze siano partito.",
+          "correct": false,
+          "feedback": "Fel, participiet måste kongruera med subjektet vid essere."
+        },
+        {
+          "text": "Credo che le ragazze abbiano partito.",
+          "correct": false,
+          "feedback": "Partire tar hjälpverbet essere, inte avere."
+        }
+      ],
+      "solution": "Credo che le ragazze siano partite.",
+      "explanation": "Rörelseverb med essere kräver full kongruensböjning av perfektparticipet.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-04-Q001",
+      "articleId": "IT-MOD-04",
+      "claimIds": [
+        "IT-MOD-04-C001"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Vilket morfologiskt kännetecken har congiuntivo imperfetto i samtliga konjugationer?",
+      "options": [
+        {
+          "text": "Ett karakteristiskt dubbelt -ss- framför personändelserna (-assi, -essi, -issi).",
+          "correct": true,
+          "feedback": "Korrekt! Dubbel-s härstammar historiskt från latinets pluskvamperfekt konjunktiv."
+        },
+        {
+          "text": "Ett karakteristiskt -v- som i indikativ imperfetto.",
+          "correct": false,
+          "feedback": "-v- tillhör indikativ imperfetto (parlavo), inte congiuntivo."
+        },
+        {
+          "text": "Suffixet -ebbe som i konditionalis.",
+          "correct": false,
+          "feedback": "-ebbe är condizionale presente."
+        }
+      ],
+      "solution": "Ett karakteristiskt dubbelt -ss- framför personändelserna (-assi, -essi, -issi).",
+      "explanation": "Formerna på -ss- är det universella igenkänningstecknet för congiuntivo imperfetto.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-04-Q002",
+      "articleId": "IT-MOD-04",
+      "claimIds": [
+        "IT-MOD-04-C002"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Vilken är den korrekta formen av 'essere' i congiuntivo imperfetto för 3:e person singular?",
+      "options": [
+        {
+          "text": "fosse",
+          "correct": true,
+          "feedback": "Korrekt! Io/tu fossi, lui/lei fosse."
+        },
+        {
+          "text": "fossi",
+          "correct": false,
+          "feedback": "Fossi är för 1:a och 2:a person singular."
+        },
+        {
+          "text": "sia",
+          "correct": false,
+          "feedback": "Sia är congiuntivo presente."
+        }
+      ],
+      "solution": "fosse",
+      "explanation": "3:e person singular av congiuntivo imperfetto slutar på -e: fosse.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-05-Q001",
+      "articleId": "IT-MOD-05",
+      "claimIds": [
+        "IT-MOD-05-C001",
+        "IT-MOD-05-C002"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Hur bildas congiuntivo trapassato i italienskan?",
+      "options": [
+        {
+          "text": "Congiuntivo imperfetto av avere eller essere + participio passato.",
+          "correct": true,
+          "feedback": "Korrekt! T.ex. avessi parlato, fossi andato."
+        },
+        {
+          "text": "Congiuntivo presente av avere eller essere + participio passato.",
+          "correct": false,
+          "feedback": "Detta är congiuntivo passato."
+        },
+        {
+          "text": "Condizionale passato av huvudverbet.",
+          "correct": false,
+          "feedback": "Condizionale är ett helt annat modus."
+        }
+      ],
+      "solution": "Congiuntivo imperfetto av avere eller essere + participio passato.",
+      "explanation": "Congiuntivo trapassato kräver hjälpvärbet i imperfetto congiuntivo.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-05-Q002",
+      "articleId": "IT-MOD-05",
+      "claimIds": [
+        "IT-MOD-05-C003"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Vilket modus och tempus krävs i villkorsbisatsen (protasis) i en kontrafaktisk villkorssats om det förflutna (Se...)?",
+      "options": [
+        {
+          "text": "Congiuntivo trapassato (t.ex. 'Se avessi saputo...').",
+          "correct": true,
+          "feedback": "Korrekt! Huvudsatsen har condizionale passato och bisatsen congiuntivo trapassato."
+        },
+        {
+          "text": "Condizionale passato (t.ex. 'Se avrei saputo...').",
+          "correct": false,
+          "feedback": "Konditionalis efter 'se' i bisatsen är ett allvarligt grammatiskt fel."
+        },
+        {
+          "text": "Congiuntivo presente (t.ex. 'Se abbia saputo...').",
+          "correct": false,
+          "feedback": "Congiuntivo presente kan inte användas i dåtida kontrafaktiska villkorssatser."
+        }
+      ],
+      "solution": "Congiuntivo trapassato (t.ex. 'Se avessi saputo...').",
+      "explanation": "I klassisk hypotetisk period typ III paras protasis i congiuntivo trapassato med apodosi i condizionale passato.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-06-Q001",
+      "articleId": "IT-MOD-06",
+      "claimIds": [
+        "IT-MOD-06-C001"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Vad krävs i en att-sats efter verbet 'volere' när matrisens och bisatsens subjekt inte är desamma?",
+      "options": [
+        {
+          "text": "Obligatoriskt congiuntivo (t.ex. 'Voglio che tu venga').",
+          "correct": true,
+          "feedback": "Korrekt! Olika subjekt efter viljeverb kräver che + congiuntivo."
+        },
+        {
+          "text": "Infinitivkonstruktion (t.ex. 'Voglio tu venire').",
+          "correct": false,
+          "feedback": "Infinitiv används bara vid subjektsidentitet (Voglio venire)."
+        },
+        {
+          "text": "Indicativo futuro (t.ex. 'Voglio che tu verrai').",
+          "correct": false,
+          "feedback": "Indikativ är agrammatiskt efter vilje- och befallningsverb."
+        }
+      ],
+      "solution": "Obligatoriskt congiuntivo (t.ex. 'Voglio che tu venga').",
+      "explanation": "När två satser med viljeverb har olika subjekt krävs che + congiuntivo.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-06-Q002",
+      "articleId": "IT-MOD-06",
+      "claimIds": [
+        "IT-MOD-06-C002"
+      ],
+      "type": "multiple-choice",
+      "prompt": "Varför tar uttrycket 'Sono contento che...' congiuntivo trots att händelsen i bisatsen är ett bekräftat faktum?",
+      "options": [
+        {
+          "text": "Därför att congiuntivo styrs av emotionella värderingspredikat oberoende av objektiv fakticitet.",
+          "correct": true,
+          "feedback": "Korrekt! Känslouttryck kräver congiuntivo i italienskan även när faktumet är 100% säkert."
+        },
+        {
+          "text": "Därför att talaren innerst inne tvivlar på vad han säger.",
+          "correct": false,
+          "feedback": "Nej, det handlar om grammatisk styrning, inte psykologiskt tvivel."
+        },
+        {
+          "text": "Det stämmer inte, 'sono contento che' tar alltid indikativ.",
+          "correct": false,
+          "feedback": "Fel, det styr obligatoriskt congiuntivo i standarditalienska."
+        }
+      ],
+      "solution": "Därför att congiuntivo styrs av emotionella värderingspredikat oberoende av objektiv fakticitet.",
+      "explanation": "Faktiva affektpredikat aktiverar congiuntivo på grund av subjektiv värdering.",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
     }
   ]
 }
