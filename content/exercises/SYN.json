@@ -650,6 +650,278 @@
       ],
       "solution": "'A Giorgio' är en vänsterdislokation (bevarar prepositionen), medan 'Giorgio' är ett hängande tema (saknar preposition).",
       "explanation": "Vänsterdislokation är syntaktiskt integrerad och bevarar prepositionen ('A Giorgio, gli ho dato...'), medan det hängande temat är syntaktiskt frikopplat i absolut nominativ ('Giorgio, gli ho dato...')."
+    },
+    {
+      "exerciseId": "IT-SYN-10-Q001",
+      "articleId": "IT-SYN-10",
+      "claimIds": [
+        "IT-SYN-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken regel gäller för klitiska pronomen vid kontrastiv fokusfrontning (anteposizione focale)?",
+      "prompt": "I meningen 'IL CAFFÈ ______ ho ordinato, non il cappuccino!', vad ska stå på strecket?",
+      "options": [
+        {
+          "text": "(Ingenting — klitika är strängt förbjuden vid fokusfrontning)",
+          "correct": true,
+          "feedback": "Korrekt! Vid kontrastiv fokusfrontning är klitisk återupptagning absolut förbjuden (*IL CAFFÈ l'ho ordinato är fel här)."
+        },
+        {
+          "text": "l'",
+          "correct": false,
+          "feedback": "Felaktigt. Att sätta in klitikan l' förstör fokalstrukturen och gör om satsen till en vänsterdislokation."
+        },
+        {
+          "text": "lo",
+          "correct": false,
+          "feedback": "Felaktigt. Klitika får inte förekomma vid kontrastivt fokus."
+        },
+        {
+          "text": "ne",
+          "correct": false,
+          "feedback": "Felaktigt. Partitivt ne passar varken semantiskt eller syntaktiskt."
+        }
+      ],
+      "solution": "(Ingenting — klitika är strängt förbjuden vid fokusfrontning)",
+      "explanation": "Fokusfrontning ('anteposizione focale') skiljer sig fundamentalt från vänsterdislokation genom att den INTE tolererar något klitiskt pronomen. Ledet bär hela satsens emfas och binds direkt till verbets valens utan mellanled."
+    },
+    {
+      "exerciseId": "IT-SYN-10-Q002",
+      "articleId": "IT-SYN-10",
+      "claimIds": [
+        "IT-SYN-10-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket led har flyttats med fokusfrontning i meningen: 'DI QUESTO dovremmo discutere seriamente!'?",
+      "prompt": "Vilken syntaktisk kategori och funktion har 'DI QUESTO'?",
+      "options": [
+        {
+          "text": "Ett prepositionsobjekt (prepositionskomplement styrt av discutere) i kontrastivt fokus.",
+          "correct": true,
+          "feedback": "Korrekt! Verbet discutere styr prepositionen di (discutere di qualcosa); prepositionsfrasen har frontats för att markera starkt fokaliserat ämne."
+        },
+        {
+          "text": "Ett direkt ackusativobjekt.",
+          "correct": false,
+          "feedback": "Felaktigt. Det inleds med prepositionen di och är därmed ett prepositionsled."
+        },
+        {
+          "text": "Satsens grammatiska subjekt.",
+          "correct": false,
+          "feedback": "Felaktigt. Subjektet till dovremmo är underförstått noi (1pl)."
+        },
+        {
+          "text": "En hängande anakolut.",
+          "correct": false,
+          "feedback": "Felaktigt. Ledet har full preposition och ingår direkt i verbets valens."
+        }
+      ],
+      "solution": "Ett prepositionsobjekt (prepositionskomplement styrt av discutere) i kontrastivt fokus.",
+      "explanation": "Fokusfrontning kan tillämpas på alla konstituenttyper, inklusive prepositionsobjekt med 'di, a, da, con'."
+    },
+    {
+      "exerciseId": "IT-SYN-11-Q001",
+      "articleId": "IT-SYN-11",
+      "claimIds": [
+        "IT-SYN-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur konstrueras en kluven sats (frase scissa) för att fokusera det indirekta objektet 'a Marco' i huvudsatsen 'Ho telefonato a Marco'?",
+      "prompt": "Vilken form är grammatiskt korrekt och idiomatisk?",
+      "options": [
+        {
+          "text": "È a Marco che ho telefonato.",
+          "correct": true,
+          "feedback": "Korrekt! Kopulan è introducerar det fokaliserade prepositionsledet a Marco följt av bisatsinledaren che."
+        },
+        {
+          "text": "È Marco che ho telefonato a lui.",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositionen a måste sitta på det brutna ledet (È a Marco), inte hänga kvar efteråt."
+        },
+        {
+          "text": "A Marco è che ho telefonato.",
+          "correct": false,
+          "feedback": "Felaktigt. Kopulan måste stå före det brutna ledet (È a Marco)."
+        },
+        {
+          "text": "C'è Marco che ho telefonato.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en presentationell sats med felaktig prepositionell koppling."
+        }
+      ],
+      "solution": "È a Marco che ho telefonato.",
+      "explanation": "I en italiensk frase scissa placeras hela prepositionsfrasen intakt mellan kopulan 'essere' och underordnaren 'che': 'È a Marco che ho telefonato'."
+    },
+    {
+      "exerciseId": "IT-SYN-11-Q002",
+      "articleId": "IT-SYN-11",
+      "claimIds": [
+        "IT-SYN-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera strukturen i meningen: 'Quello che non capisco è la sua totale indifferenza.'",
+      "prompt": "Vilken syntaktisk konstruktion representerar meningen?",
+      "options": [
+        {
+          "text": "En pseudokluven sats (frase pseudoscissa).",
+          "correct": true,
+          "feedback": "Korrekt! Inleds med fri relativsats (quello che...) följt av kopulan è och fokusledet."
+        },
+        {
+          "text": "En kanonisk kluven sats (frase scissa).",
+          "correct": false,
+          "feedback": "Felaktigt. Kanonisk klyvning inleds med kopulan (È la sua indifferenza che...)."
+        },
+        {
+          "text": "En högerdislokation.",
+          "correct": false,
+          "feedback": "Felaktigt. Det finns ingen klitisk kataforisk återupptagning här."
+        },
+        {
+          "text": "En anakolut med hängande tema.",
+          "correct": false,
+          "feedback": "Felaktigt. Satsen är fullständigt integrerad med kopula och relativsats."
+        }
+      ],
+      "solution": "En pseudokluven sats (frase pseudoscissa).",
+      "explanation": "Pseudoklyvningar ('frasi pseudoscisse') använder formeln '[Quello che / Ciò che / Chi ...] + essere + FOKUS' för att fördela presupposition och informationskärna."
+    },
+    {
+      "exerciseId": "IT-SYN-12-Q001",
+      "articleId": "IT-SYN-12",
+      "claimIds": [
+        "IT-SYN-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Varför är meningen '*Chi ti domandi se abbia incontrato Maria?' agrammatisk i italienskan?",
+      "prompt": "Vilken syntaktisk ö-restriktion (isola sintattica) överträds i meningen?",
+      "options": [
+        {
+          "text": "Den interrogativa ön (isola wh): extraktion av ett frågeord ur en indirekt fråga inledd med 'se' är universellt blockerad.",
+          "correct": true,
+          "feedback": "Korrekt! Indirekta frågor med se bildar en syntaktisk ö (wh-island) som förhindrar förflyttning ut ur bisatsen."
+        },
+        {
+          "text": "Eftersom domandarsi inte kan ta konjunktiv.",
+          "correct": false,
+          "feedback": "Felaktigt. Domandarsi tar alldeles utmärkt konjunktiv i indirekta frågor."
+        },
+        {
+          "text": "Eftersom chi endast kan användas om saker.",
+          "correct": false,
+          "feedback": "Felaktigt. Chi syftar alltid på personer."
+        },
+        {
+          "text": "Eftersom Maria måste stå före verbet.",
+          "correct": false,
+          "feedback": "Felaktigt. Det handlar om förflyttningsrestriktioner, inte om Marias placering."
+        }
+      ],
+      "solution": "Den interrogativa ön (isola wh): extraktion av ett frågeord ur en indirekt fråga inledd med 'se' är universellt blockerad.",
+      "explanation": "Interrogativa bisatser bildar s.k. 'wh-öar' (*isole interrogative*). Att dra ut ett frågeord ('chi') över en satsgräns med 'se' resulterar i en agrammatisk konstruktion."
+    },
+    {
+      "exerciseId": "IT-SYN-12-Q002",
+      "articleId": "IT-SYN-12",
+      "claimIds": [
+        "IT-SYN-12-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad innebär det att italienskan saknar den germanska 'that-trace'-effekten?",
+      "prompt": "Vilken sats är fullt grammatisk på italienska trots att motsvarande engelska struktur (*Who do you think that came?) är förbjuden?",
+      "options": [
+        {
+          "text": "Chi credi che sia venuto? (Subjektet kan extraheras direkt ur en che-bisats)",
+          "correct": true,
+          "feedback": "Korrekt! I italienskan extraheras subjektet från dess postverbala position, vilket gör att närvaron av bindeordet che inte blockerar förflyttningen."
+        },
+        {
+          "text": "Chi credi che sia venuto lui?",
+          "correct": false,
+          "feedback": "Felaktigt. Dubbelt subjekt lui är redundant och felaktigt här."
+        },
+        {
+          "text": "Chi credi sia venuto che?",
+          "correct": false,
+          "feedback": "Felaktigt. Felaktig ordföljd för che."
+        },
+        {
+          "text": "Credi che chi sia venuto?",
+          "correct": false,
+          "feedback": "Felaktigt. Frågeordet måste flyttas till matrisens början i direkta frågor."
+        }
+      ],
+      "solution": "Chi credi che sia venuto? (Subjektet kan extraheras direkt ur en che-bisats)",
+      "explanation": "I pro-drop-språk som italienskan uppstår ingen 'that-trace'-effekt (*effetto che-traccia*). Subjektet extraheras från den postverbala positionen inne i VP, vilket gör 'Chi credi che sia venuto?' fullständigt naturligt och grammatiskt."
+    },
+    {
+      "exerciseId": "IT-SYN-13-Q001",
+      "articleId": "IT-SYN-13",
+      "claimIds": [
+        "IT-SYN-13-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur böjs predikatet när två samordnade subjekt i singular med olika genus står FÖRE verbet?",
+      "prompt": "Välj rätt form av predikatet i meningen: 'Il professore e la studentessa ______ insieme alla conferenza.'",
+      "options": [
+        {
+          "text": "sono andati (maskulinum plural)",
+          "correct": true,
+          "feedback": "Korrekt! Preverbala samordnade subjekt kräver obligatorisk plural, och vid blandat genus gäller maskulinum som neutral plural (sono andati)."
+        },
+        {
+          "text": "è andato (maskulinum singular)",
+          "correct": false,
+          "feedback": "Felaktigt. Singular är uteslutet när två subjekt står före verbet."
+        },
+        {
+          "text": "sono andate (femininum plural)",
+          "correct": false,
+          "feedback": "Felaktigt. Femininum plural kan endast användas om alla samordnade subjekt är feminina."
+        },
+        {
+          "text": "è andata (femininum singular)",
+          "correct": false,
+          "feedback": "Felaktigt. Singular kan inte användas preverbalt med två subjekt."
+        }
+      ],
+      "solution": "sono andati (maskulinum plural)",
+      "explanation": "När samordnade subjekt föregår verbet är pluralform obligatorisk. Vid olika genus prioriteras maskulinum i particip- och adjektivkongruensen ('sono andati')."
+    },
+    {
+      "exerciseId": "IT-SYN-13-Q002",
+      "articleId": "IT-SYN-13",
+      "claimIds": [
+        "IT-SYN-13-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad innebär 'närhetskongruens' (accordo di vicinanza) vid postverbala samordnade subjekt?",
+      "prompt": "I meningen 'Ieri è arrivato Mario e i suoi cugini', varför står 'è arrivato' i singular?",
+      "options": [
+        {
+          "text": "Verbet kongruerar enbart med det första, närmast stående subjektet (Mario i singular) vid postverbal placering.",
+          "correct": true,
+          "feedback": "Korrekt! Vid postverbala samordnade subjekt tillåter italienskan asymmetrisk närhetskongruens med det första ledet."
+        },
+        {
+          "text": "Eftersom Mario tvingar cugini att bli singular.",
+          "correct": false,
+          "feedback": "Felaktigt. Cugini är fortfarande plural."
+        },
+        {
+          "text": "Eftersom meningen är ett grovt fel som aldrig förekommer.",
+          "correct": false,
+          "feedback": "Felaktigt. Närhetskongruens är välbelagt i både talspråk och klassisk litteratur."
+        },
+        {
+          "text": "Eftersom arrivare är ett transitivt verb.",
+          "correct": false,
+          "feedback": "Felaktigt. Arrivare är ett inackusativt intransitivt verb."
+        }
+      ],
+      "solution": "Verbet kongruerar enbart med det första, närmast stående subjektet (Mario i singular) vid postverbal placering.",
+      "explanation": "När samordnade subjekt står efter verbet (särskilt vid inackusativa och presentationella verb) tillåter italienskan 'accordo di vicinanza' (närhetskongruens), där verbet anpassas till det första subjektet: 'È arrivato Mario e i suoi cugini'."
     }
   ]
 }

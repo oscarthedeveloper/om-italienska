@@ -469,6 +469,174 @@
       "category": "editorial",
       "register": "literary",
       "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-10-EX001",
+      "articleId": "IT-SYN-10",
+      "claimIds": [
+        "IT-SYN-10-C001"
+      ],
+      "italian": "DUECENTO EURO ho pagato per quel biglietto aereo, non cinquanta!",
+      "swedish": "TVÅHUNDRA EURO betalade jag för den där flygbiljetten, inte femtio!",
+      "analysis": "DUECENTO EURO: kontrastiv fokusfrontning med stark prosodisk fokalaccent; klitika är absolut utesluten (*li ho pagato är fel).",
+      "context": "Kontrastiv fokusfrontning av kvantifierat direkt objekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-10-EX002",
+      "articleId": "IT-SYN-10",
+      "claimIds": [
+        "IT-SYN-10-C002"
+      ],
+      "italian": "A MARCO dovresti chiedere scusa per il tuo comportamento, non a suo fratello!",
+      "swedish": "TILL MARCO borde du be om ursäkt för ditt beteende, inte till hans bror!",
+      "analysis": "A MARCO: fokaliserat prepositionsled i kontrast mot a suo fratello.",
+      "context": "Fokusfrontning av indirekt objekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-10-EX003",
+      "articleId": "IT-SYN-10",
+      "claimIds": [
+        "IT-SYN-10-C003"
+      ],
+      "italian": "FELICE dovresti essere di questa notizia straordinaria, altro che preoccupato!",
+      "swedish": "GLAD borde du vara över denna fantastiska nyhet, snarare än orolig!",
+      "analysis": "FELICE: fokusfrontning av predikativt adjektiv med stark kontrastiv ton.",
+      "context": "Fokusfrontning av adjektiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-11-EX001",
+      "articleId": "IT-SYN-11",
+      "claimIds": [
+        "IT-SYN-11-C001"
+      ],
+      "italian": "È stato proprio il direttore generale che ha firmato l'autorizzazione finale.",
+      "swedish": "Det var just generaldirektören som undertecknade det slutgiltiga tillståndet.",
+      "analysis": "Frase scissa: kopulan è stato isolerar subjektet il direttore generale före bisatsen che ha firmato.",
+      "context": "Klassisk kluven sats (frase scissa) med subjektsfokus.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-11-EX002",
+      "articleId": "IT-SYN-11",
+      "claimIds": [
+        "IT-SYN-11-C002"
+      ],
+      "italian": "Quello che non riesco proprio a capire è il motivo del suo improvviso rifiuto.",
+      "swedish": "Det som jag verkligen inte kan förstå är anledningen till hans plötsliga vägran.",
+      "analysis": "Frase pseudoscissa: inleds med quello che + relativsats, följt av kopulan è och fokusledet il motivo.",
+      "context": "Pseudoklyvning (frase pseudoscissa).",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-11-EX003",
+      "articleId": "IT-SYN-11",
+      "claimIds": [
+        "IT-SYN-11-C003"
+      ],
+      "italian": "È da tre ore che stiamo aspettando l'arrivo della coincidenza ferroviaria.",
+      "swedish": "Det är i tre timmar som vi har väntat på anslutningstågets ankomst.",
+      "analysis": "Temporal klyvning: è da tre ore che fokaliserar durationen av väntandet.",
+      "context": "Temporal klyvning med è da... che.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-12-EX001",
+      "articleId": "IT-SYN-12",
+      "claimIds": [
+        "IT-SYN-12-C001"
+      ],
+      "italian": "Chi credi che la commissione esaminatrice sceglierà per il posto di direttore?",
+      "swedish": "Vem tror du att examenskommissionen kommer att välja till direktörsposten?",
+      "analysis": "Långväga beroende: frågeordet chi flyttas från objektsposition i bisatsen upp till matrisens början.",
+      "context": "Wh-extraktion över satsgräns.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-12-EX002",
+      "articleId": "IT-SYN-12",
+      "claimIds": [
+        "IT-SYN-12-C002"
+      ],
+      "italian": "Questo è il libro che ho deciso di comprare dopo aver letto la recensione entusiasta.",
+      "swedish": "Detta är boken som jag bestämde mig för att köpa efter att ha läst den entusiastiska recensionen.",
+      "analysis": "Grammatisk relativ extraktion ur infinitivkomplement; respekterar syntaktiska ö-gränser.",
+      "context": "Grammatisk extraktion ur kontrollerad infinitiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-12-EX003",
+      "articleId": "IT-SYN-12",
+      "claimIds": [
+        "IT-SYN-12-C003"
+      ],
+      "italian": "Chi pensi che abbia vinto il concorso nazionale di composizione musicale?",
+      "swedish": "Vem tror du har vunnit den nationella musiktävlingen?",
+      "analysis": "Subjektextraktion ur inbäddad che-bisats utan that-trace-blockering (che abbia vinto är fullt grammatiskt).",
+      "context": "Subjektextraktion och avsaknad av that-trace-effekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-13-EX001",
+      "articleId": "IT-SYN-13",
+      "claimIds": [
+        "IT-SYN-13-C001"
+      ],
+      "italian": "La delegazione ha visitato sia i laboratori scientifici sia gli uffici amministrativi.",
+      "swedish": "Delegationen besökte både de vetenskapliga laboratorierna och de administrativa kontoren.",
+      "analysis": "Samordning av två nominalfraser (laboratori och uffici) med korrelativ samordning sia... sia.",
+      "context": "Korrelativ samordning av NP.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-13-EX002",
+      "articleId": "IT-SYN-13",
+      "claimIds": [
+        "IT-SYN-13-C002"
+      ],
+      "italian": "Il professore e la ricercatrice hanno condotto insieme questo studio pionieristico.",
+      "swedish": "Professorn och forskaren ledde denna banbrytande studie tillsammans.",
+      "analysis": "Samordnade preverbala subjekt (m.sg + f.sg) fordrar obligatorisk plural på predikatet (hanno condotto).",
+      "context": "Preverbal subjektsamordning med plural.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-13-EX003",
+      "articleId": "IT-SYN-13",
+      "claimIds": [
+        "IT-SYN-13-C003"
+      ],
+      "italian": "Ieri sera è arrivato il padre e i suoi figli alla stazione centrale.",
+      "swedish": "Igår kväll anlände fadern och hans barn till centralstationen.",
+      "analysis": "Asymmetrisk närhetskongruens (accordo di vicinanza): verbet è arrivato står i singular efter det första subjektet il padre.",
+      "context": "Postverbal närhetskongruens vid samordnat subjekt.",
+      "category": "editorial",
+      "register": "literary",
+      "source": "SRC-GGIC"
     }
   ]
 }

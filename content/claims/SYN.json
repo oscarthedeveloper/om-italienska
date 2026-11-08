@@ -956,6 +956,417 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-SYN-10-C001",
+      "articleId": "IT-SYN-10",
+      "moduleId": "SYN",
+      "statement": "Fokusfrontning (anteposizione focale / focalizzazione a sinistra) flyttar ett argument eller predikatsfyllnad till satsens vänsterperiferi för att uttrycka smalt kontrastivt fokus; konstruktionen kräver en kraftig intonationstopp (fokalaccent) och förbjuder strängt klitisk återupptagning på verbet (UNA MELA ho mangiato, non un'arancia; *UNA MELA l'ho mangiata är agrammatiskt).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, Cap. I, s. 237–250",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 171–180",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "anteposizione focale contrastiva"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-10-C002",
+      "articleId": "IT-SYN-10",
+      "moduleId": "SYN",
+      "statement": "Till skillnad från vänsterdislokation (där det flyttade ledet är ett känt tema/topik med låg intonationsavgränsning och obligatorisk klitika) utgör det frontade fokuset ny korrigerande information som direkt motsäger eller negerar en presupposition i samtalet.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §87–93",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.8",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "focalizzazione vs dislocazione"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-10-C003",
+      "articleId": "IT-SYN-10",
+      "moduleId": "SYN",
+      "statement": "Fokusfrontning kan tillämpas på direkta objekt, indirekta objekt, prepositionsadverbial och predikativa adjektiv (A MARCO dovresti chiedere scusa!; FELICE dovresti essere, non triste!), vilket visar att processen opererar på alla typer av satsinterna konstituenter.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 181–188",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 251–260",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "costituenti focalizzabili a sinistra"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-11-C001",
+      "articleId": "IT-SYN-11",
+      "moduleId": "SYN",
+      "statement": "Kluvna satser (frasi scisse) isolerar ett fokaliserat led mellan kopulaverbet essere och en bisats inledd med che (È Mario che ha telefonato; È di questo che volevo parlarti), och fördelar propositionen i ett identifierat fokus och en presuppositionell bakgrund.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §94–102",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 189–198",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "frasi scisse canoniche"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-11-C002",
+      "articleId": "IT-SYN-11",
+      "moduleId": "SYN",
+      "statement": "Pseudoklyvning (frasi pseudoscisse) konstrueras med en fri relativsats inledd med quello che, ciò che eller chi, följd av kopulaverbet essere och det fokaliserade elementet (Quello che mi preoccupa è la tua salute; Chi ha pagato è stato Luigi).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 261–274",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.9",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "frasi pseudoscisse"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-11-C003",
+      "articleId": "IT-SYN-11",
+      "moduleId": "SYN",
+      "statement": "Temporala klyvningar (frasi scisse temporali) med è da... che eller è quando... che fokaliserar en tidsram eller duration och är mycket produktiva i modern italienska (È da due ore che ti aspetto; È ieri che si è deciso tutto).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §103–108",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 199–205",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "talspråk"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "frasi scisse temporali"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-12-C001",
+      "articleId": "IT-SYN-12",
+      "moduleId": "SYN",
+      "statement": "Långväga syntaktiska beroenden (dipendenze a distanza / dipendenze A-bar) uppstår vid frågeordsflyttning och relativisering där ett konstituent rör sig över flera satsgränser genom cyklisk förflyttning via Spec-CP (Chi credi che abbia detto che vinceremo?).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, Cap. I, s. 275–290",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 206–216",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dipendenze a distanza e movimento ciclico"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-12-C002",
+      "articleId": "IT-SYN-12",
+      "moduleId": "SYN",
+      "statement": "Förflyttningen begränsas av strikta syntaktiska ö-restriktioner (isole sintattiche): extraktion är blockerad ur indirekta frågor (isole wh: *Chi ti domandi se verrà?), komplexa nominalfraser med bisats (isole del sintagma nominale complesso), och adverbiala bisatser (isole avverbiali).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 291–305",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 217–225",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "restrizioni delle isole sintattiche"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-12-C003",
+      "articleId": "IT-SYN-12",
+      "moduleId": "SYN",
+      "statement": "Italienskan saknar den germanska 'that-trace'-effekten (effetto che-traccia): extraktion av subjekt ur inbäddade satser med che är fullt tillåten tack vare att subjektet kan extraheras från postverbal position (Chi credi che sia partito? är fullt grammatiskt till skillnad från engelskans *Who do you think that left?).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 226–232",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.10",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "assenza dell effetto che-traccia"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-13-C001",
+      "articleId": "IT-SYN-13",
+      "moduleId": "SYN",
+      "statement": "Samordning (coordinazione) förbinder syntaktiska konstituenter av samma grammatiska kategori med kopulativa (e, né), disjunktiva (o, oppure) eller adversativa (ma, però) konjunktioner, och lyder under koordinationsstruktursbegränsningen (Coordinate Structure Constraint).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §109–116",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 233–242",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "sintassi della coordinazione"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-13-C002",
+      "articleId": "IT-SYN-13",
+      "moduleId": "SYN",
+      "statement": "Vid samordnade subjekt i preverbal position är predikatet obligatoriskt i plural; om subjekten har olika genus gäller den maskulina genusprioritetsregeln (Il padre e la madre sono partiti per le vacanze).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §117–124",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 243–250",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo con soggetti coordinati preverbali"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-13-C003",
+      "articleId": "IT-SYN-13",
+      "moduleId": "SYN",
+      "statement": "När samordnade subjekt placeras postverbalt tillåter italienskan asymmetrisk närhetskongruens (accordo parziale / di vicinanza), där verbet kongruerar uteslutande med det närmast stående första subjektet (È arrivato il padre e la madre; È venuto Marco e i suoi amici), ett fenomen med djup tradition i talspråk och litteratur.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 306–320",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §125–130",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "talspråk",
+          "litterärt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo di vicinanza postverbale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

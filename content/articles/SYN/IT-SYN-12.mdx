@@ -1,0 +1,191 @@
+---
+id: "IT-SYN-12"
+title: "Långväga beroenden"
+slug: "langvaga-beroenden"
+moduleId: "SYN"
+wave: 3
+level: "B2"
+prerequisites: ["VAL", "CLI", "ADV"]
+summary: "Syntaktisk analys av långväga beroenden (dipendenze a distanza / A-bar) i italienskan: cyklisk förflyttning genom Spec-CP, syntaktiska ö-restriktioner (isole sintattiche) samt avsaknaden av that-trace-effekt."
+reviewStatus: "drafted"
+---
+
+## 1. Situation och funktion
+
+I komplexa italienska meningar kan ett frågeord, ett relativpronomen eller ett fokaliserat led befinna sig **långt ifrån det verb som styr dess grammatiska roll**:
+1. *Chi credi che Marco abbia visto?* ("Vem tror du att Marco såg?")
+2. *Questo è il libro che Gianni ha promesso a tutti di non rivelare chi avesse scritto.* (Är detta tillåtet? $\rightarrow$ Nej, det bryter mot en syntaktisk ö!).
+
+Denna typ av konstruktion kallas **långväga beroende (*dipendenza a distanza* eller *$A'$-beroende*)**.
+
+Ett konstituent rör sig från en djup position i en underordnad bisats upp till huvudsatsens absoluta början. Denna förflyttning är dock inte gränslös: modern lingvistik (Ross 1967; Chomsky 1977; Cinque 1990; GGIC Vol. I) har visat att förflyttningen styrs av rigorösa universella och italienskspecifika principer:
+- Den sker **stegvis och cykliskt** genom mellanliggande komplementerarfält (*Spec-CP*).
+- Den blockeras ovillkorligen av **syntaktiska öar (*isole sintattiche*)**.
+- Den uppvisar en fundamental frihet: italienskan **saknar den germanska "that-trace"-effekten**, vilket gör det möjligt att extrahera subjekt direkt ur underordnade satser.
+
+## 2. Kärnregel och systematik
+
+### 1. Cyklisk förflyttning (*Movimento ciclico*)
+När ett frågeord eller ett relativpronomen flyttas över en satsgräns, "hoppar" det inte över hela strukturen i ett enda gigantiskt språng. Det rör sig cykliskt från sats till sats genom att landa i varje underordnad sats komplementerarposition (*Spec-CP*):
+$$[\text{CP} \ \text{\textbf{Chi}}_i \ \text{credi} \ [\text{CP} \ t_i \ \text{che Mario abbia incontrato} \ t_i \ ?]]$$
+
+Om komplementerarpositionen i bisatsen redan är upptagen av ett annat element (såsom ett annat frågeord eller konjunktionen *se*), är vägen spärrad.
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│             SYNTAKTISKA ÖAR: VAD BLOCKERAR EXTRAKTION?                 │
+├──────────────────┬──────────────────────────┬──────────────────────────┤
+│ Ö-typ (Isola)    │ Förklarande regel        │ Exempel (Agrammatiskt!)  │
+├──────────────────┼──────────────────────────┼──────────────────────────┤
+│ 1. Interrogativ  │ Extraktion ur indirekt   │ *\Chi ti domandi se      │
+│    ö (Isola wh)  │ fråga med "se" är block. │   abbia visto Gianni?    │
+├──────────────────┼──────────────────────────┼──────────────────────────┤
+│ 2. Komplex NP-ö  │ Extraktion ur bisats som │ *\La proposta che conosco│
+│    (Isola del SN)│ är attribut till ett N   │   l'uomo che ha fatto... │
+├──────────────────┼──────────────────────────┼──────────────────────────┤
+│ 3. Adverbial ö   │ Extraktion ur tids-,     │ *\Chi sei partito prima  │
+│    (Isola avverb)│ kausal- & koncessivsats  │   che incontrassi?       │
+├──────────────────┼──────────────────────────┼──────────────────────────┤
+│ 4. Koordinations-│ Extraktion ur ett enskilt│ *\Chi hai visto Marco e? │
+│    ö (CSC)       │ samordnat led är block.  │                          │
+└──────────────────┴──────────────────────────┴──────────────────────────┘
+```
+
+### 2. Avsaknad av "That-Trace"-effekten i italienskan
+I engelska och delvis svenska uppstår ett allvarligt syntaxfel om man extraherar ett subjekt ur en bisats som inleds med ett uttryckligt "that/att":
+- Engelska: *\*Who do you think that left?* (Agrammatiskt på grund av *that-trace*!).
+- Engelska lösning: *Who do you think left?* (Man måste ta bort *that*).
+
+I italienskan är konjunktionen *che* **alltid obligatorisk och kan aldrig strykas**. Ändå är subjektextraktion **fullständigt grammatisk**:
+- Italienska: ***Chi** credi **che** sia arrivato?* (Fullt korrekt!).
+
+**Varför fungerar detta i italienskan?**
+Eftersom italienskan är ett pro-drop-språk med postverbala subjekt, extraheras inte frågeordet från den preverbala subjektsställningen (där det skulle kollidera med *che*), utan från dess **postverbala position inne i verbfrasen** (*Credi che sia arrivato chi?* $\rightarrow$ *Chi credi che sia arrivato?*). Detta är en av de mest berömda upptäckterna inom komparativ romansk syntax (Rizzi 1982; Salvi & Vanelli 2004).
+
+## 3. Analyserat grundexempel
+
+Vi granskar en legitim långväga extraktion av ett direkt objekt ur en inbäddad konjunktivsats:
+
+> **Chi credi che la commissione esaminatrice sceglierà per il posto di direttore?**
+> *(Vem tror du att examenskommissionen kommer att välja till direktörsposten?)*
+
+### Syntaktisk förflyttningsanalys:
+```
+┌──────────────┬────────────────────────┬──────────┬────────────────────────┬──────────────────────┐
+│ Led          │ Ord                    │ Position │ Syntaktisk status      │ Ursprunglig roll     │
+├──────────────┼────────────────────────┼──────────┼────────────────────────┼──────────────────────┤
+│ Frågeord     │ Chi                    │ Spec-CP  │ Huvudsatsens vänster-  │ Direkt objekt        │
+│              │                        │ (matris) │ periferi (A-bar-fokus) │ till sceglierà       │
+│ Matrispred.  │ credi                  │ VP/IP    │ Kognitivt styrverb     │ Huvudfråga           │
+│ Komplementer.│ che                    │ C        │ Bindeled i bisats      │ Öppnar bisatsen      │
+│ Bisatssubj.  │ la commissione...      │ Spec-IP  │ Subjekt i bisats       │ Agent                │
+│ Bisatspred.  │ sceglierà              │ VP       │ Transitivt verb        │ Saknar fonetiskt obj!│
+│ Rums/preposit│ per il posto...        │ PP       │ Prepositionsadverbial  │ Funktion             │
+└──────────────┴────────────────────────┴──────────┴────────────────────────┴──────────────────────┘
+```
+
+**Analys:** Verbet *sceglierà* fordrar ett direkt objekt (*scegliere qualcuno*). Detta objekt realiseras inte efter verbet, utan har rört sig hela vägen upp till satsens absoluta spets som frågeordet *Chi*. Eftersom bisatsen är ett rent deklarativt komplement (*credere che...*) och inte en syntaktisk ö, sker förflyttningen obehindrat.
+
+## 4. Formellt mönster och paradigmschema
+
+### Ö-restriktionernas anatomi
+
+```
+                     EXTRAKTION ÖVER SATSGRÄNSER
+                                  │
+      ┌───────────────────────────┴───────────────────────────┐
+      ▼                                                       ▼
+[TILLÅTEN MILJÖ (Ingen ö)]                              [SYNTAKTISK Ö (Isola)]
+• Direkta komplementsatser till verb:                   • Indirekta frågor (se / chi):
+  "Chi pensi che abbiano invitato?"                       *Chi ti chiedi se verrà?
+• Infinitivkomplement (styrda av di/a):                 • Substantiv med bisatsattribut:
+  "Cosa hai deciso di fare?"                              *La proposta che conosco chi fa
+• Frase scissa (klyvningar):                            • Adverbiala bisatser (quando/perché):
+  "È Mario che pensavo avesse telefonato"                 *Chi sei fuggito quando hai visto?
+                                                        • Samordnade led (CSC):
+                                                          *Cosa mangi pasta e?
+```
+
+### Subjektextraktion kontra Objektextraktion
+Italienskan behandlar subjekt och objekt symmetriskt vid långväga beroenden:
+- **Objektextraktion:** *Il ragazzo [che ho detto [che Pietro incontrerà]]*
+- **Subjektextraktion:** *Il ragazzo [che ho detto [che incontrerà Pietro]]*
+Båda strukturerna är fullständigt naturliga i standardspråket.
+
+## 5. Fördjupning: syntaktiska och semantiska särdrag
+
+### Parasitiska luckor (*Parasitic Gaps*)
+Ett avancerat drag vid långväga beroenden är möjligheten att ha s.k. **parasitiska luckor** (*lacune parassite*). Detta inträffar när en och samma förflyttning mättar två separata objektspositioner, varav den ena befinner sig inne i en annars förbjuden adverbial ö:
+- *Questo è l'articolo che ho archiviato [senza leggere]*
+Här har relativpronomenet *che* extraherats ur huvudsatsen (*ho archiviato [e]*), men "licensierar" samtidigt en tom lucka efter infinitiven i den adverbiala bisatsen (*senza leggere [e]*). Denna konstruktion är helt naturlig i italienskt skriftspråk (Cinque 1990; GGIC Vol. I).
+
+### Resumptiva pronomen i talspråk som ö-brytare
+I ledigt talspråk (*italiano parlato*), när en talare av misstag försöker extrahera ett element ur en syntaktisk ö, "räddar" språksystemet ofta meningen genom att sätta in ett **resumptivt klitiskt pronomen (*ripresa clitica*)**:
+- Normativt agrammatiskt (ö-brott): *\*Questo è il ragazzo che me ne vado se viene.*
+- Talspråklig räddning: *Questo è il ragazzo che, se viene **lui**, io me ne vado.*
+
+I formell skrift är detta dock strikt klandrat och måste skrivas om helt.
+
+## 6. Kontrastiva exempel och nyanser
+
+### Exempel 1: Extraktion ur kontrollerad infinitiv
+- **Italienska:** *Questo è il libro che ho deciso di comprare dopo aver letto la recensione entusiasta.*
+- **Svenska:** *Detta är boken som jag bestämde mig för att köpa efter att ha läst den entusiastiska recensionen.*
+- **Analys:** *Che* flyttas ur infinitiven *comprare* upp till matrisen; infinitiver med *di* blockerar inte extraktion.
+
+### Exempel 2: Subjektextraktion ur konjunktivbisats
+- **Italienska:** *Chi pensi che abbia vinto il concorso nazionale di composizione musicale?*
+- **Svenska:** *Vem tror du har vunnit den nationella musiktävlingen?*
+- **Analys:** Inget that-trace-problem; *che abbia vinto* är fullt grammatiskt.
+
+### Exempel 3: Blockering vid tidsö
+- **Felaktigt (Ö-brott):** \**Chi sei uscito prima che arrivasse?*
+- **Korrekt omformulering:** *Chi doveva arrivare prima che tu uscissi?*
+
+## 7. Vanliga fallgropar och felanalys
+
+### Försök att ta bort *che* efter engelskt mönster
+Engelskspråkiga inlärare försöker ofta radera *che* vid subjektextraktion:
+- **Grovt fel:** \**Chi credi sia venuto?* (visserligen tillåtet i mycket högtidlig stil utan che, men vid deklarativa verb fordrar standarden *che*).
+- **Standard italienska:** *Chi credi **che** sia venuto?*
+
+### Otillåten extraktion ur indirekta frågor
+- **Grovt fel:** \**Chi non sai se verrà?*
+- **Korrekt omformulering:** *Non sai se verrà qualcuno?* / *Chi credi che non verrà?*
+
+## 8. Svensk kontrast och interferens
+
+Svenskan och italienskan hanterar ö-restriktioner påfallande likartat (båda språken respekterar wh-öar och komplexa NP-öar).
+
+Huvudskillnaden gäller subjektextraktion:
+- På svenska kan man säga: "Vem tror du vann?" (utan "att"). Men sätter man ut "att" upplever många svensktalande meningen som tveksam: "?Vem tror du att vann?".
+- På italienska är det tvärtom: *che* är **alltid närvarande**, och meningen är 100 % oantastlig (*Chi credi che abbia vinto?*).
+
+## 9. Översikt och tumregler
+
+```
+             LÅNGVÄGA BEROENDEN I KORTHET
+ 
+  Regel 1: Cyklisk förflyttning är TILLÅTEN ur vanliga komplementsatser:
+           ✓ Chi credi [che abbiano promosso]?
+           ✓ Cosa hai deciso [di fare]?
+ 
+  Regel 2: EXTRAKTION ÄR FÖRBJUDEN ur syntaktiska öar:
+           ✗ Indirekta frågor med "se": *Chi ti chiedi se viene?
+           ✗ Relativsatser:             *Il libro che conosco l'autore che...
+           ✗ Adverbialsatser:           *Chi sei fuggito perché ha urlato?
+ 
+  Regel 3: INGEN THAT-TRACE-EFFEKT:
+           ✓ Chi pensi che sia arrivato? (Perfekt italienska!)
+```
+
+## 10. Sammanfattning och källor
+
+Långväga syntaktiska beroenden (*dipendenze a distanza*) uppstår när ett element flyttas över satsgränser genom cyklisk förflyttning via Spec-CP. Denna rörlighet begränsas av universella syntaktiska öar (*isole interrogative, isole del sintagma nominale complesso, isole avverbiali*). Italienskan saknar den germanska *that-trace*-effekten, vilket innebär att subjektextraktion ur bisatser inledda med *che* är fullt grammatiskt tack vare postverbal subjektsgenerering.
+
+### Källhänvisningar
+- **Grande grammatica italiana di consultazione (GGIC) (1991):** Vol. I, Cap. I, s. 275–305 ("Le dipendenze a distanza e la teoria delle isole").
+- **Salvi, Giampaolo & Vanelli, Laura (2004):** *Nuova grammatica italiana*, Cap. 2, s. 206–232 ("Movimento A-bar, isole sintattiche ed effetto che-traccia").
+- **Cinque, Guglielmo (1990):** *Types of A'-Dependencies*, MIT Press, Kap. 1–3 ("Islands and Parasitic Gaps in Italian").
+- **Rizzi, Luigi (1982):** *Issues in Italian Syntax*, Foris Publications, Kap. 4 ("Violations of the Wh-Island Constraint and the Subjacency Condition").
+- **Maiden, Martin & Robustelli, Cecilia (2007):** *A Reference Grammar of Modern Italian*, Kap. 14.10 ("Long-Distance Dependencies").
