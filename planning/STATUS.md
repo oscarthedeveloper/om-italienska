@@ -1,15 +1,15 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Batch 66 slutförd — **Modul SVE och hela Våg 4 fullbordade!** (IT-SVE-07..12 validerade — **376 artiklar validerade, 94,9 % totalt, 29 av 31 moduler klara!**).
+Uppdaterad: 8 november 2026 · Etapp: Batch 67 slutförd — **Modul HIS Del 1 klar — Våg 5 inledd!** (IT-HIS-01..05 validerade — **381 artiklar validerade, 96,2 % totalt!**).
 
 ## 1. Övergripande lägesbild
 
 - **Arbetsyta:** `/Users/oscarpagerup/Desktop/Git Repo/Om-Italienska`
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
-- **Aktuell fas:** **Fas 7 (Produktionsvåg 5: Historisk/litterär italienska och referensverktyg)** — 20 artiklar över 2 moduler (HIS & REF).
-- **Producerade artiklar:** **376 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 + 62 i Våg 4).
-- **Procentuell progress:** Projektet når **94,9 %** (376 av 396 artiklar i hela referensgrammatiken — **29 fullbordade moduler!**).
+- **Aktuell fas:** **Fas 7 (Produktionsvåg 5: Historisk och litterär italienska samt referensregister)** — 20 artiklar över 2 moduler (HIS & REF).
+- **Producerade artiklar:** **381 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 + 62 i Våg 4 + 5 i Våg 5).
+- **Procentuell progress:** Projektet når **96,2 %** (381 av 396 artiklar i hela referensgrammatiken — **29 fullbordade moduler!**).
 - **Fullbordade moduler (100 % klara — 29 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
@@ -40,12 +40,12 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 66 slutförd — **Modul SVE och hel
   - **Modul WOR (Ordbildning och lexikal grammatik):** 12 av 12 klara (**100 %**)
   - **Modul VAR (Variation, norm och register):** 12 av 12 klara (**100 %**)
   - **Modul SVE (Svensk–italiensk kontrast och felanalys):** 12 av 12 klara (**100 %**)
-- **Återstående moduler (Våg 5 — ENDAST 2 MODULER OCH 20 ARTIKLAR KVAR I PROJEKTET!):**
-  - **Modul HIS (Historisk och litterär italienska):** 10 artiklar (`IT-HIS-01..10`).
+- **Pågående moduler (Våg 5 — SISTA VÅGEN, ENDAST 15 ARTIKLAR KVAR):**
+  - **Modul HIS (Historisk och litterär italienska):** 5 av 10 artiklar klara (`IT-HIS-01..05`).
   - **Modul REF (Referensregister och syntes):** 10 artiklar (`IT-REF-01..10`).
 - **Kommande etapp:**
-  - **Batch 67: Modul HIS Del 1:** `IT-HIS-01..05` (5 artiklar: Från latin till italienska, Italienskans historiska stadier, Historisk nominalmorfologi, Historisk verbmorfologi, Historisk klitiksyntax — tar projektet till **381 artiklar, 96,2 %**).
-- **Valideringsresultat:** **0 fel, 0 varningar** (376 artiklar, 1062 claims, 1157 exempel, 738 övningar, 70 källor).
+  - **Batch 68: Modul HIS Del 2 (FINAL FÖR MODUL HIS):** `IT-HIS-06..10` (5 artiklar: Historisk satsstruktur, Litterär morfosyntax, Historisk negation och relativbildning, Metrik och prosodiska licenser, Kommenterade historiska texter — fullbordar Modul HIS, projektets **30:e modul**, och tar totalen till **386 artiklar, 97,5 %**).
+- **Valideringsresultat:** **0 fel, 0 varningar** (381 artiklar, 1077 claims, 1172 exempel, 748 övningar, 73 källor).
 
 ## 2. Status per artikelgrupp och fas
 
@@ -81,6 +81,8 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 66 slutförd — **Modul SVE och hel
 | **Våg 4: WOR (Ordbildning)** | IT-WOR-01 t.o.m. IT-WOR-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 4: VAR (Sociolingvistisk variation)**| IT-VAR-01 t.o.m. IT-VAR-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 4: SVE (Svensk-italiensk kontrastiv)**| IT-SVE-01 t.o.m. IT-SVE-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
+| **Våg 5: HIS (Språkhistoria)** | IT-HIS-01 t.o.m. IT-HIS-05 (5 av 10)     | 10 | 5 | 5 | 5 | 5 |
+| **Våg 5: REF (Referensregister och index)**| IT-REF-01 t.o.m. IT-REF-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |
 | **Våg 5: HIS (Språkhistoria)** | IT-HIS-01 t.o.m. IT-HIS-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |
 | **Våg 5: REF (Referensregister och index)**| IT-REF-01 t.o.m. IT-REF-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |
 | **Våg 5: HIS (Språkhistoria)** | IT-HIS-01 t.o.m. IT-HIS-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |

@@ -1,0 +1,294 @@
+{
+  "exercises": [
+    {
+      "exerciseId": "EXC-HIS-001",
+      "articleId": "IT-HIS-01",
+      "claimIds": [
+        "CLM-HIS-002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera det fonetiska villkoret för toskansk spontan diftongering.",
+      "prompt": "Under vilket villkor utvecklades kort latin /ɛ/ och /ɔ/ till diftongerna 'ie' och 'uo' i toskanska (t.ex. i piede och buono)?",
+      "options": [
+        {
+          "text": "I betonad öppen stavelse (sillaba aperta accentata)",
+          "correct": true,
+          "feedback": "Korrekt! Toskansk diftongering kräver att stavelsen är både betonad och öppen (slutar på vokal)."
+        },
+        {
+          "text": "I obetonad sluten stavelse",
+          "correct": false,
+          "feedback": "Felaktigt. I obetonad ställning diftongeras varken /ɛ/ eller /ɔ/."
+        },
+        {
+          "text": "I sluten stavelse oberoende av betoning",
+          "correct": false,
+          "feedback": "Felaktigt. I sluten stavelse förblev vokalerna monoftonger (t.ex. ferrum > ferro, corpus > corpo)."
+        }
+      ],
+      "solution": "I betonad öppen stavelse (sillaba aperta accentata)",
+      "explanation": "Toskansk diftongering är strikt bunden till betonade öppna stavelser (pedem > piede, men ferrum > ferro)."
+    },
+    {
+      "exerciseId": "EXC-HIS-002",
+      "articleId": "IT-HIS-01",
+      "claimIds": [
+        "CLM-HIS-003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå florentinsk anafones.",
+      "prompt": "Varför heter det på modern standarditalienska 'famiglia' och 'lingua' och inte 'fameglia' och 'lengua' som i många andra romanska varianter?",
+      "options": [
+        {
+          "text": "På grund av florentinsk anafones som höjde slutet /e/ till /i/ före palatalt /ʎ/ och velar nasal /ŋg/",
+          "correct": true,
+          "feedback": "Korrekt! Anafonesen är ett rent florentinskt drag som genom litteraturspråket blev italiensk riksspråksnorm."
+        },
+        {
+          "text": "Därför att latinets korta /i/ aldrig ändrades i romanska språk",
+          "correct": false,
+          "feedback": "Felaktigt. Latinets korta /i/ blev normalt slutet /e/ i vulgärlatin (t.ex. mittit > mette, siccum > secco)."
+        },
+        {
+          "text": "Det var en humanistisk korrigering på 1500-talet av Pietro Bembo",
+          "correct": false,
+          "feedback": "Felaktigt. Anafonesen var en organisk medeltida ljudförändring i Florens dialekt."
+        }
+      ],
+      "solution": "På grund av florentinsk anafones som höjde slutet /e/ till /i/ före palatalt /ʎ/ och velar nasal /ŋg/",
+      "explanation": "Anafonesis innebär att vulgärlatinskt slutet /e/ och /o/ höjdes till /i/ och /u/ före specifika konsonantkluster i Florens."
+    },
+    {
+      "exerciseId": "EXC-HIS-003",
+      "articleId": "IT-HIS-02",
+      "claimIds": [
+        "CLM-HIS-005"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera 1500-talets språkliga normbildning.",
+      "prompt": "Vilka två 1300-talsförfattare kanoniserades av kardinal Pietro Bembo i 'Prose della volgar lingua' (1525) som förebilder för italienskt skriftspråk?",
+      "options": [
+        {
+          "text": "Petrarca för poesi och Boccaccio för prosa",
+          "correct": true,
+          "feedback": "Korrekt! Bembo valde Petrarca för bunden stil och Boccaccio (Decamerons ramberättelse) för prosa."
+        },
+        {
+          "text": "Dante för allmän stil och Machiavelli för statsspråk",
+          "correct": false,
+          "feedback": "Felaktigt. Dante ansågs av Bembo ha ett alltför blandat och stundtals rått ordförråd."
+        },
+        {
+          "text": "Ariosto för epos och Castiglione för hovspråk",
+          "correct": false,
+          "feedback": "Felaktigt. Bembo förordade 1300-talets Trecento-klassiker framför samtida 1500-talsförfattare."
+        }
+      ],
+      "solution": "Petrarca för poesi och Boccaccio för prosa",
+      "explanation": "Bembos norm baserades strikt på Petrarca och Boccaccio och cementerade en arkaiserande litteraturnorm under tre sekler."
+    },
+    {
+      "exerciseId": "EXC-HIS-004",
+      "articleId": "IT-HIS-02",
+      "claimIds": [
+        "CLM-HIS-004"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera historiska italienska textvittnesbörd.",
+      "prompt": "Vilken status har Placito Capuano (960 e.Kr.) i den italienska språkhistorien?",
+      "options": [
+        {
+          "text": "Det räknas som det första bevarade officiella dokumentet med medveten skriftlig användning av italienskt folkspråk (volgare)",
+          "correct": true,
+          "feedback": "Korrekt! Vittneseden i Capua skiljer medvetet mellan latinets formella protokoll och vittnenas romanska talspråk."
+        },
+        {
+          "text": "Det är Italiens första tryckta grammatika",
+          "correct": false,
+          "feedback": "Felaktigt. Boktryckarkonsten uppfanns långt senare på 1400-talet."
+        },
+        {
+          "text": "Det är den första dikten skriven på toskanska",
+          "correct": false,
+          "feedback": "Felaktigt. Placito Capuano är ett juridiskt dokument från Kampanien (södra Italien), inte toskansk poesi."
+        }
+      ],
+      "solution": "Det räknas som det första bevarade officiella dokumentet med medveten skriftlig användning av italienskt folkspråk (volgare)",
+      "explanation": "Placito Capuano från år 960 markerar startpunkten för medveten skriftlig dokumentation av romansk volgare på italiensk botten."
+    },
+    {
+      "exerciseId": "EXC-HIS-005",
+      "articleId": "IT-HIS-03",
+      "claimIds": [
+        "CLM-HIS-008"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå pluralformer som 'le braccia' och 'le ossa'.",
+      "prompt": "Hur förklaras historiskt att ord som 'il braccio' och 'l'osso' är maskulina i singular men har feminina pluraler på -a ('le braccia', 'le ossa')?",
+      "options": [
+        {
+          "text": "De är överlevare från latinets neutrala pluralform på -a (t.ex. brachia, ossa) som tolkades som kollektiv plural",
+          "correct": true,
+          "feedback": "Korrekt! Latinets neutrumplural -a assimilerades till italienskans feminina böjningsmönster med kollektiv betydelse."
+        },
+        {
+          "text": "De uppstod genom spanskt inflytande under renässansen",
+          "correct": false,
+          "feedback": "Felaktigt. Fenomenet är ett direkt arv från det klassiska latinets neutrum."
+        },
+        {
+          "text": "Det rör sig om grekiska lånord med specifik deklination",
+          "correct": false,
+          "feedback": "Felaktigt. Orden är genuint latinska arveord."
+        }
+      ],
+      "solution": "De är överlevare från latinets neutrala pluralform på -a (t.ex. brachia, ossa) som tolkades som kollektiv plural",
+      "explanation": "Latinets neutrum försvann som självständig nominalklass, men dess plural på -a levde kvar med feminin artikel."
+    },
+    {
+      "exerciseId": "EXC-HIS-006",
+      "articleId": "IT-HIS-03",
+      "claimIds": [
+        "CLM-HIS-007"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera det latinska etymonet för romanska substantiv.",
+      "prompt": "Vilket latinskt kasus tjänar som regelbunden basform för nästan alla italienska substantiv?",
+      "options": [
+        {
+          "text": "Ackusativ (accusativo)",
+          "correct": true,
+          "feedback": "Korrekt! Substantiven utvecklades ur ackusativformen (t.ex. lupum > lupo, noctem > notte, florem > fiore)."
+        },
+        {
+          "text": "Nominativ (nominativo)",
+          "correct": false,
+          "feedback": "Felaktigt. Nominativ bevarades endast i enstaka undantag som t.ex. 'uomo' (< homo), 'moglie' (< mulier)."
+        },
+        {
+          "text": "Genitiv (genitivo)",
+          "correct": false,
+          "feedback": "Felaktigt. Genitivändelserna försvann tidigt och ersattes av prepositionsfras med de."
+        }
+      ],
+      "solution": "Ackusativ (accusativo)",
+      "explanation": "De romanska språken förenklade latinsystemet med ackusativen som universell grundform för nominalfraserna."
+    },
+    {
+      "exerciseId": "EXC-HIS-007",
+      "articleId": "IT-HIS-04",
+      "claimIds": [
+        "CLM-HIS-011"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera bildningen av det romanska futurumet.",
+      "prompt": "Hur uppstod italienskans futurumform 'canterò' historiskt?",
+      "options": [
+        {
+          "text": "Ur en sammansmältning av infinitiven 'cantare' och den reducerade presensformen '*ao' (< habeo) av 'avere'",
+          "correct": true,
+          "feedback": "Korrekt! Konstruktionen uttryckte ursprungligen nödvändighet ('jag har att sjunga') och grammatikaliserades till framtid."
+        },
+        {
+          "text": "Direkt ur det klassiska latinska futurumet 'cantabo'",
+          "correct": false,
+          "feedback": "Felaktigt. Latinets syntetiska futurum 'cantabo' övergavs i vulgärlatin på grund av sammanfall med imperfekt (cantabat/cantavit)."
+        },
+        {
+          "text": "Genom lån från germanska hjälpverb under folkvandringstiden",
+          "correct": false,
+          "feedback": "Felaktigt. Mekanismen är en intern romansk syntetisering av latinska rötter."
+        }
+      ],
+      "solution": "Ur en sammansmältning av infinitiven 'cantare' och den reducerade presensformen '*ao' (< habeo) av 'avere'",
+      "explanation": "Det klassiska futurumet ersattes i romanska av infinitiv + presens av habere: cantare habeo > cantare ao > canterò."
+    },
+    {
+      "exerciseId": "EXC-HIS-008",
+      "articleId": "IT-HIS-04",
+      "claimIds": [
+        "CLM-HIS-012"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Känna igen litterära paradigmvarianter.",
+      "prompt": "Vad motsvarar de äldre litterära verbformerna 'avea' och 'veggio' i dagens italienska normalspråk?",
+      "options": [
+        {
+          "text": "'aveva' (imperfekt) respektive 'vedo' (presens)",
+          "correct": true,
+          "feedback": "Korrekt! 'Avea' är en synkoperad imperfekt och 'veggio' en etymologisk presensform från video."
+        },
+        {
+          "text": "'avrebbe' (konditionalis) respektive 'vidi' (passato remoto)",
+          "correct": false,
+          "feedback": "Felaktigt. 'Avea' är imperfekt och 'veggio' är presens indikativ."
+        },
+        {
+          "text": "'abbia' (konjunktiv) respektive 'vedrò' (futurum)",
+          "correct": false,
+          "feedback": "Felaktigt. Formerna är indikativformer av avere och vedere."
+        }
+      ],
+      "solution": "'aveva' (imperfekt) respektive 'vedo' (presens)",
+      "explanation": "Former utan intervokaliskt -v- i imperfekt samt palataliserade presensformer är frekventa i italiensk klassisk litteratur från Dante till Leopardi."
+    },
+    {
+      "exerciseId": "EXC-HIS-009",
+      "articleId": "IT-HIS-05",
+      "claimIds": [
+        "CLM-HIS-013"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå Tobler-Mussafias lag.",
+      "prompt": "Vad innebar den så kallade Tobler-Mussafias lag i fornitalienska?",
+      "options": [
+        {
+          "text": "Ett klitiskt pronomen fick aldrig inleda en huvudsats utan måste fästas som enklis efter verbet (t.ex. 'Rispuosegli')",
+          "correct": true,
+          "feedback": "Korrekt! Initial enklis var obligatorisk i fornitalienska när verbet stod först i en självständig utsaga."
+        },
+        {
+          "text": "Klitiska pronomen måste alltid placeras före det finita verbet oavsett position",
+          "correct": false,
+          "feedback": "Felaktigt. Det är regeln i modern italienska, raka motsatsen till fornitalienska i satsbörjan."
+        },
+        {
+          "text": "Dativpronomen fick aldrig kombineras med ackusativpronomen",
+          "correct": false,
+          "feedback": "Felaktigt. Klitikakombinationer förekom flitigt men följde strikta historiska distributionslagar."
+        }
+      ],
+      "solution": "Ett klitiskt pronomen fick aldrig inleda en huvudsats utan måste fästas som enklis efter verbet (t.ex. 'Rispuosegli')",
+      "explanation": "Tobler-Mussafias lag stipulerar att atona pronomen fordrar ett fonologiskt stöd till vänster; saknas detta blir enklisen obligatorisk."
+    },
+    {
+      "exerciseId": "EXC-HIS-010",
+      "articleId": "IT-HIS-05",
+      "claimIds": [
+        "CLM-HIS-014"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera historisk klitiksyntax efter konjunktion.",
+      "prompt": "Varför skrev äldre författare 'E fecesi avanti' i stället för modern italienskas 'E si fece avanti'?",
+      "options": [
+        {
+          "text": "Efter samordnande konjunktioner som 'e' och 'ma' gällde enligt Tobler-Mussafia att enklis vid verbet var normalt eller obligatoriskt",
+          "correct": true,
+          "feedback": "Korrekt! Konjunktionen 'e' bröt inte den syntaktiska initialiteten på samma sätt som i dag."
+        },
+        {
+          "text": "Därför att 'si' ursprungligen var ett betonat subjektspronomen",
+          "correct": false,
+          "feedback": "Felaktigt. 'Si' var klitiskt och atont."
+        },
+        {
+          "text": "Det var enbart ett metriskt knep för att få jämn verslängd i poesi",
+          "correct": false,
+          "feedback": "Felaktigt. Fenomenet är genomgående i all medeltida prosa, inklusive juridiska och historiska texter."
+        }
+      ],
+      "solution": "Efter samordnande konjunktioner som 'e' och 'ma' gällde enligt Tobler-Mussafia att enklis vid verbet var normalt eller obligatoriskt",
+      "explanation": "I forn- och renässansitalienska utlöste samordnande konjunktioner ofta enklis till följd av Tobler-Mussafias lag."
+    }
+  ]
+}

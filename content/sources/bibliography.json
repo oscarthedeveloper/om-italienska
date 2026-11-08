@@ -1157,6 +1157,50 @@
       "isbn": "978-0195126136",
       "accessStatus": "consultation-available",
       "notes": "Världsberömt verk om adverbens strikta hierarkiska placering i förhållande till funktionella huvuden i italienska och andra språk."
+    },
+    {
+      "sourceId": "SRC-PATOTA-2007",
+      "type": "book",
+      "title": "Nuovi lineamenti di grammatica storica dell'italiano",
+      "shortTitle": "Patota 2007",
+      "authors": [
+        "Giuseppe Patota"
+      ],
+      "year": 2007,
+      "publisher": "il Mulino",
+      "place": "Bologna",
+      "isbn": "978-8815119469",
+      "accessStatus": "consultation-available",
+      "notes": "Klassisk och pedagogisk introduktion till historisk italiensk fonetik och morfologi."
+    },
+    {
+      "sourceId": "SRC-ROHLFS-1966",
+      "type": "book-multi-volume",
+      "title": "Grammatica storica della lingua italiana e dei suoi dialetti",
+      "shortTitle": "Rohlfs 1966-1969",
+      "authors": [
+        "Gerhard Rohlfs"
+      ],
+      "year": 1966,
+      "publisher": "Einaudi",
+      "place": "Torino",
+      "accessStatus": "consultation-available",
+      "notes": "Monumentalt standardverk i tre volymer över italienskans historiska fonetik, morfologi och syntax."
+    },
+    {
+      "sourceId": "SRC-MARAZZINI-2002",
+      "type": "book",
+      "title": "La lingua italiana. Profilo storico",
+      "shortTitle": "Marazzini 2002",
+      "authors": [
+        "Claudio Marazzini"
+      ],
+      "year": 2002,
+      "publisher": "il Mulino",
+      "place": "Bologna",
+      "isbn": "978-8815086754",
+      "accessStatus": "consultation-available",
+      "notes": "Grundläggande översiktsverk över det italienska språkets externa och interna utveckling från vulgärlatin till modernt riksspråk."
     }
   ]
 }

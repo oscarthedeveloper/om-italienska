@@ -1,0 +1,170 @@
+{
+  "examples": [
+    {
+      "exampleId": "EX-HIS-001",
+      "articleId": "IT-HIS-01",
+      "claimIds": [
+        "CLM-HIS-001",
+        "CLM-HIS-002"
+      ],
+      "italian": "Lat. pedem > it. piede; lat. bonum > it. buono (ma lat. ferrum > it. ferro; lat. corpus > it. corpo).",
+      "swedish": "Lat. pedem > it. piede (fot); lat. bonum > it. buono (god); men lat. ferrum > it. ferro (järn); lat. corpus > it. corpo (kropp).",
+      "context": "Toskansk spontan diftongering i öppen kontra sluten stavelse.",
+      "analysis": "Diftongering av kort /ɛ/ och /ɔ/ sker i öppen betonad stavelse men blockeras i sluten stavelse."
+    },
+    {
+      "exampleId": "EX-HIS-002",
+      "articleId": "IT-HIS-01",
+      "claimIds": [
+        "CLM-HIS-003"
+      ],
+      "italian": "Lat. familiam > fameglia (altre regioni) > fiorentino famiglia; lat. linguam > lengua > fiorentino lingua.",
+      "swedish": "Lat. familiam > fameglia (andra regioner) > florentinska famiglia; lat. linguam > lengua > florentinska lingua.",
+      "context": "Florentinsk anafones före palatal lateral /ʎ/ och velar nasal /ŋg/.",
+      "analysis": "Den florentinska höjningen av /e/ till /i/ gav den toskanska och italienska standardformen, medan andra italienska dialekter behöll slutna /e/."
+    },
+    {
+      "exampleId": "EX-HIS-003",
+      "articleId": "IT-HIS-01",
+      "claimIds": [
+        "CLM-HIS-001"
+      ],
+      "italian": "Lat. lupum > it. lupo; lat. noctem > it. notte; lat. planum > it. piano.",
+      "swedish": "Lat. lupum > it. lupo (varg); lat. noctem > it. notte (natt); lat. planum > it. piano (slätt/stilla).",
+      "context": "Regelbundna ljudövergångar från vulgärlatin till toskanska/italienska.",
+      "analysis": "Ackusativformen med bortfall av -m utgör bas, följt av konsonantassimilering (-ct- > -tt-) och palatalisering av konsonantgrupp med l- (pl- > pi-)."
+    },
+    {
+      "exampleId": "EX-HIS-004",
+      "articleId": "IT-HIS-02",
+      "claimIds": [
+        "CLM-HIS-004"
+      ],
+      "italian": "Sao ko kelle terre, per kelle fini que ki contene, trenta anni le possette parte Sancti Benedicti (Placito Capuano, 960).",
+      "swedish": "Jag vet att de där jordarna, inom de gränser som här anges, ägdes under trettio år av Sankt Benedikts orden.",
+      "context": "Placito Capuano (960 e.Kr.): italienskans äldsta bevarade juridiska vittnesmål på folkspråk.",
+      "analysis": "Texten visar medveten användning av ett romanskt folkspråk (volgare) i kontrast mot det omgivande latinska protokollsspråket."
+    },
+    {
+      "exampleId": "EX-HIS-005",
+      "articleId": "IT-HIS-02",
+      "claimIds": [
+        "CLM-HIS-005"
+      ],
+      "italian": "Era la bella giovane ancora nella camera, non sapendo quello che avvenuto si fosse (Boccaccio, Decameron).",
+      "swedish": "Den vackra unga kvinnan var ännu kvar i rummet, ovetande om vad som hade skett.",
+      "context": "Boccaccios prosa i Decameron som normkälla hos Pietro Bembo (1525).",
+      "analysis": "Periodbyggnaden och morfosyntaxen i Trecento-florentinskan blev genom Bembo den bindande normen för italienskt skriftspråk under sekler."
+    },
+    {
+      "exampleId": "EX-HIS-006",
+      "articleId": "IT-HIS-02",
+      "claimIds": [
+        "CLM-HIS-006"
+      ],
+      "italian": "Quel ramo del lago di Como, che volge a mezzogiorno, tra due catene non interrotte di monti... (Manzoni, I promessi sposi, ed. 1840).",
+      "swedish": "Den gren av Comosjön som vänder sig mot söder, mellan två sammanhängande bergskedjor...",
+      "context": "Manzonis språkliga renovering mot det levande samtida florentinska borgarspråket.",
+      "analysis": "Manzoni rensade bort ålderdomliga och regionala lombardismer för att skapa ett gemensamt nationellt standardspråk."
+    },
+    {
+      "exampleId": "EX-HIS-007",
+      "articleId": "IT-HIS-03",
+      "claimIds": [
+        "CLM-HIS-007"
+      ],
+      "italian": "Lat. fucum (acc.) > fuoco; lat. matrem (acc.) > madre; lat. panem (acc.) > pane.",
+      "swedish": "Lat. fucum > fuoco (eld); lat. matrem > madre (moder); lat. panem > pane (bröd).",
+      "context": "Ackusativ som grundform för italienska nominaler.",
+      "analysis": "Ackusativändelsernas konsonantbortfall och vokalövergångar etablerade de italienska tre deklinationstyperna (-o/-i, -a/-e, -e/-i)."
+    },
+    {
+      "exampleId": "EX-HIS-008",
+      "articleId": "IT-HIS-03",
+      "claimIds": [
+        "CLM-HIS-008"
+      ],
+      "italian": "Il braccio / le braccia; l'osso / le ossa; il muro / le mura (accanto a 'i muri').",
+      "swedish": "Armen / armarna; benet / benen; muren / murarna (jämte 'stadsmurarna' resp. 'husväggarna').",
+      "context": "Latinska neutrumpluraler på -a i modernt italienskt språkbruk.",
+      "analysis": "Det latinska neutrumets pluraländelse -a tolkades i romansk tid som feminin singular, vilket gav dubbla pluraler med semantisk differentiering."
+    },
+    {
+      "exampleId": "EX-HIS-009",
+      "articleId": "IT-HIS-03",
+      "claimIds": [
+        "CLM-HIS-009"
+      ],
+      "italian": "Lat. illum lupum > lo lupo > il lupo; lat. illam feminam > la femmina; lat. illos lupos > li lupi > i lupi.",
+      "swedish": "Ur lat. illum > lo / il; ur illam > la; ur illos > li > i.",
+      "context": "Artikelns grammatikalisering ur demonstrativet ille.",
+      "analysis": "Demonstrativet förlorade sitt deiktiska fokus och reducerades till en obetonad bestämd artikel, där toskanska utvecklade 'il' ur 'lo' genom apokope."
+    },
+    {
+      "exampleId": "EX-HIS-010",
+      "articleId": "IT-HIS-04",
+      "claimIds": [
+        "CLM-HIS-010"
+      ],
+      "italian": "Lat. feci > it. feci; lat. dixi > it. dissi; lat. scripsi > it. scrissi; lat. veni > it. venni.",
+      "swedish": "Lat. feci > it. feci; lat. dixi > it. dissi; lat. scripsi > it. scrissi; lat. veni > it. venni.",
+      "context": "Starka perfekter (passato remoto forte) ärvda från latin.",
+      "analysis": "Italienska 'starka' passati remoti med betonad stam i 1:a och 3:e singular samt 3:e plural fortsätter direkt latinets perfekttyper."
+    },
+    {
+      "exampleId": "EX-HIS-011",
+      "articleId": "IT-HIS-04",
+      "claimIds": [
+        "CLM-HIS-011"
+      ],
+      "italian": "Lat. cantare *ao > it. canterò; lat. cantare *hebui > it. canterei (in dialetto meridionale: cantaria).",
+      "swedish": "Lat. cantare *ao > it. canterò (jag ska sjunga); lat. cantare *hebui > it. canterei (jag skulle sjunga).",
+      "context": "Perifrastiskt ursprung för romansk futurum och konditionalis.",
+      "analysis": "Syntetiseringen av infinitiv + presens/perfekt av habere ersatte det klassiska latinets syntetiska futurum (cantabo) som var sårbart för ljudsammanfall."
+    },
+    {
+      "exampleId": "EX-HIS-012",
+      "articleId": "IT-HIS-04",
+      "claimIds": [
+        "CLM-HIS-012"
+      ],
+      "italian": "Ch'i' veggio il meglio et al peggior m'appiglio (Petrarca, Canzoniere CCLXIV); Cosi avea detto ella a me (Dante).",
+      "swedish": "Ty jag ser det goda och klamrar mig fast vid det sämre (Petrarca); Så hade hon sagt till mig (Dante).",
+      "context": "Historiska och poetiska paradigmvarianter i klassisk text.",
+      "analysis": "'Veggio' är etymologiskt från *video med palatalisering, 'avea' är synkoperad imperfekt utan intervokaliskt -v-."
+    },
+    {
+      "exampleId": "EX-HIS-013",
+      "articleId": "IT-HIS-05",
+      "claimIds": [
+        "CLM-HIS-013"
+      ],
+      "italian": "Rispuosegli allora l'abate molto cortesemente (Boccaccio, Decameron).",
+      "swedish": "Då svarade abboten honom mycket artigt.",
+      "context": "Tobler-Mussafias lag i fornitalienska: enklis i absolut satsbörjan.",
+      "analysis": "I fornitalienska kunde en klitika aldrig stå först i en yttrandeenhet; därför tvingades klitikan 'gli' att fästas enklitiskt vid verbet 'rispuose'."
+    },
+    {
+      "exampleId": "EX-HIS-014",
+      "articleId": "IT-HIS-05",
+      "claimIds": [
+        "CLM-HIS-014"
+      ],
+      "italian": "Nel mezzo del cammin di nostra vita / mi ritrovai (Dante, Inf. I, 1-2) vs Rispuosemi: 'Non omo, omo gia fui' (Inf. I, 67).",
+      "swedish": "I mitten av vår levnads bana fann jag mig (Dante) vs Svarade mig [han]: 'Ej människa, människa var jag en gång'.",
+      "context": "Kontrast mellan proklis efter framförställt led och enklis vid verbinitial ställning.",
+      "analysis": "När prepositionsfrasen föregår verbet tillåts proklis ('mi ritrovai'); när verbet inleder versen/satsen inträder obligatorisk enklis ('rispuosemi')."
+    },
+    {
+      "exampleId": "EX-HIS-015",
+      "articleId": "IT-HIS-05",
+      "claimIds": [
+        "CLM-HIS-015"
+      ],
+      "italian": "E vidila partire con gran dolore (antico: enclisi con congiunzione 'e' vs moderno: 'E la vidi partire').",
+      "swedish": "Och han såg henne ge sig av med stor sorg (äldre italienska med enklis vs modernt: 'E la vidi partire').",
+      "context": "Enklis efter koordinerande konjunktioner i forn- och renässansitalienska.",
+      "analysis": "I äldre skeden behandlades konjunktionerna 'e' och 'ma' som svaga prosodiska gränser som kunde utlösa enklis, till skillnad från modern italienska."
+    }
+  ]
+}

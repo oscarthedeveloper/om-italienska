@@ -1,0 +1,124 @@
+{
+  "claims": [
+    {
+      "claimId": "CLM-HIS-001",
+      "articleId": "IT-HIS-01",
+      "statement": "Italienskans vokalsystem härstammar från det vulgärlatinska sjuvokalsystemet där vokalernas klassiska kvantitet ersattes av vokalöppenhet i betonad stavelse.",
+      "sourceId": "SRC-PATOTA-2007",
+      "chapter": "Cap. 2",
+      "section": "§2.1"
+    },
+    {
+      "claimId": "CLM-HIS-002",
+      "articleId": "IT-HIS-01",
+      "statement": "Toskansk spontan diftongering i öppen betonad stavelse utvecklade kort latin /ɛ/ till /jɛ/ (ie) och /ɔ/ till /wɔ/ (uo).",
+      "sourceId": "SRC-PATOTA-2007",
+      "chapter": "Cap. 3",
+      "section": "§3.1"
+    },
+    {
+      "claimId": "CLM-HIS-003",
+      "articleId": "IT-HIS-01",
+      "statement": "Den florentinska anafonesen höjde slutna vokaler /e/ och /o/ till /i/ och /u/ före palatala lateraler och nasaler samt före velar nasal.",
+      "sourceId": "SRC-ROHLFS-1966",
+      "chapter": "Vol. 1",
+      "section": "§32"
+    },
+    {
+      "claimId": "CLM-HIS-004",
+      "articleId": "IT-HIS-02",
+      "statement": "Italienskans språkhistoria indelas i förlitterär tid, det florentinska Trecento-genombrottet, Cinquecentos kodifiering och 1800-talets nationella standardisering.",
+      "sourceId": "SRC-MARAZZINI-2002",
+      "chapter": "Cap. 2",
+      "section": "§2.1"
+    },
+    {
+      "claimId": "CLM-HIS-005",
+      "articleId": "IT-HIS-02",
+      "statement": "Pietro Bembos Prose della volgar lingua (1525) kanoniserade 1300-talets florentinska litteraturspråk som nationell skriftnorm.",
+      "sourceId": "SRC-MARAZZINI-2002",
+      "chapter": "Cap. 6",
+      "section": "§6.2"
+    },
+    {
+      "claimId": "CLM-HIS-006",
+      "articleId": "IT-HIS-02",
+      "statement": "Alessandro Manzonis språkmodell förankrade det enade Italiens norm i levande florentinskt talspråk snarare än i arkaiserande klassicism.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. I",
+      "section": "§12"
+    },
+    {
+      "claimId": "CLM-HIS-007",
+      "articleId": "IT-HIS-03",
+      "statement": "Italienskans substantiv och adjektiv utgår regelmässigt från latinets ackusativformer efter det gradvisa bortfallet av slutljudande -m och kasusböjning.",
+      "sourceId": "SRC-PATOTA-2007",
+      "chapter": "Cap. 4",
+      "section": "§4.1"
+    },
+    {
+      "claimId": "CLM-HIS-008",
+      "articleId": "IT-HIS-03",
+      "statement": "Det latinska neutrumet uppgick i maskulinum i singular men efterlämnade spår i form av kollektiva feminina pluralformer på -a.",
+      "sourceId": "SRC-ROHLFS-1966",
+      "chapter": "Vol. 2",
+      "section": "§368"
+    },
+    {
+      "claimId": "CLM-HIS-009",
+      "articleId": "IT-HIS-03",
+      "statement": "De italienska bestämda artiklarna grammatikaliserades ur det latinska demonstrativa pronomenet ille/illa/illum.",
+      "sourceId": "SRC-PATOTA-2007",
+      "chapter": "Cap. 4",
+      "section": "§4.3"
+    },
+    {
+      "claimId": "CLM-HIS-010",
+      "articleId": "IT-HIS-04",
+      "statement": "Italienskans oregelbundna passati remoti härstammar direkt från latinets sigmatiska, apofoniska och reduplicerande perfektformer.",
+      "sourceId": "SRC-ROHLFS-1966",
+      "chapter": "Vol. 2",
+      "section": "§560"
+    },
+    {
+      "claimId": "CLM-HIS-011",
+      "articleId": "IT-HIS-04",
+      "statement": "Romanskt futurum och konditionalis uppstod som analytiska konstruktioner genom sammansmältning av infinitiv och former av hjälpverbet avere.",
+      "sourceId": "SRC-PATOTA-2007",
+      "chapter": "Cap. 5",
+      "section": "§5.3"
+    },
+    {
+      "claimId": "CLM-HIS-012",
+      "articleId": "IT-HIS-04",
+      "statement": "Klassisk litterär italienska bevarar systematiska paradigmvarianter som synkoperat imperfekt (avea för aveva) och etymologiskt presens (veggio för vedo).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. VII",
+      "section": "§42"
+    },
+    {
+      "claimId": "CLM-HIS-013",
+      "articleId": "IT-HIS-05",
+      "statement": "Tobler-Mussafias lag förbjöd klitiska pronomen att inleda en självständig sats i fornitalienska och krävde obligatorisk enklis till verbet.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. 1, Cap. III",
+      "section": "§3.8"
+    },
+    {
+      "claimId": "CLM-HIS-014",
+      "articleId": "IT-HIS-05",
+      "statement": "I fornitalienska utlöstes enklis obligatoriskt efter samordnande konjunktioner som e och ma samt i satsinitial ställning.",
+      "sourceId": "SRC-PATOTA-2007",
+      "chapter": "Cap. 6",
+      "section": "§6.2"
+    },
+    {
+      "claimId": "CLM-HIS-015",
+      "articleId": "IT-HIS-05",
+      "statement": "Fornitalienska klitika kluster uppvisade syntaktiska ordningsföljder och reduktioner som skilde sig från modern italiensk proklis.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 3",
+      "section": "§3.4"
+    }
+  ]
+}
