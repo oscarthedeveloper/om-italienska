@@ -1,0 +1,354 @@
+{
+  "moduleId": "ADJ",
+  "exercises": [
+    {
+      "exerciseId": "IT-ADJ-01-Q001",
+      "articleId": "IT-ADJ-01",
+      "claimIds": [
+        "IT-ADJ-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm böjningen av adjektiv ur treändelseklassen.",
+      "prompt": "Hur böjs adjektivet 'entusiasta' i maskulin respektive feminin plural?",
+      "options": [
+        {
+          "text": "entusiasti (maskulin plural) och entusiaste (feminin plural).",
+          "correct": true,
+          "feedback": "Korrekt! Adjektiv på -asta/-ista har -a i singularis för båda genus, men skiljer sig i plural med -i (mask.) och -e (fem.)."
+        },
+        {
+          "text": "entusiasti för båda genus.",
+          "correct": false,
+          "feedback": "Fel. Feminin plural heter entusiaste."
+        },
+        {
+          "text": "Det är invariabelt och heter entusiasta i alla former.",
+          "correct": false,
+          "feedback": "Fel. Entusiasta kongruensböjs i numerus."
+        }
+      ],
+      "solution": "entusiasti (maskulin plural) och entusiaste (feminin plural).",
+      "explanation": "Adjektiv ur treändelseklassen har singularformen på -a för både maskulinum och femininum, men regelbundna pluraländelser på -i (mask.) och -e (fem.)."
+    },
+    {
+      "exerciseId": "IT-ADJ-01-Q002",
+      "articleId": "IT-ADJ-01",
+      "claimIds": [
+        "IT-ADJ-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förklara varför vissa färgadjektiv är invariabla.",
+      "prompt": "Varför böjs inte ordet 'rosa' i meningen 'due magliette rosa'?",
+      "options": [
+        {
+          "text": "Eftersom det är ett substantivellt ursprungsord för färg och tillhör de invariabla adjektiven.",
+          "correct": true,
+          "feedback": "Korrekt! Färgnamn lånade från blommor, frukter eller föremål (rosa, viola, blu) är invariabla."
+        },
+        {
+          "text": "Eftersom magliette är ett feminint substantiv.",
+          "correct": false,
+          "feedback": "Fel. Regelbundna adjektiv böjs efter feminina substantiv (t.ex. magliette rosse)."
+        },
+        {
+          "text": "Det är ett tryckfel; det borde heta *rose.",
+          "correct": false,
+          "feedback": "Fel. *Magliette rose är felaktigt på italienska."
+        }
+      ],
+      "solution": "Eftersom det är ett substantivellt ursprungsord för färg och tillhör de invariabla adjektiven.",
+      "explanation": "Färgadjektiv med ursprung i substantiv (rosa, viola, lilla, blu) böjs varken i genus eller numerus."
+    },
+    {
+      "exerciseId": "IT-ADJ-02-Q001",
+      "articleId": "IT-ADJ-02",
+      "claimIds": [
+        "IT-ADJ-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera sekundär predikation.",
+      "prompt": "Vilken syntaktisk funktion har ordet 'stanchi' i meningen 'Gli studenti sono tornati stanchi a casa'?",
+      "options": [
+        {
+          "text": "Sekundärt predikativt komplement till subjektet (predicativo del soggetto).",
+          "correct": true,
+          "feedback": "Korrekt! Ordet beskriver subjektets tillstånd samtidigt som det modifierar verbhandlingen."
+        },
+        {
+          "text": "Ett rent attributivt adjektiv till 'casa'.",
+          "correct": false,
+          "feedback": "Fel. Stanchi kongruerar med studenti, inte casa."
+        },
+        {
+          "text": "Ett sättsadverb.",
+          "correct": false,
+          "feedback": "Fel. Det är ett böjt adjektiv som kongruerar med subjektet, inte ett oavhängigt adverb."
+        }
+      ],
+      "solution": "Sekundärt predikativt komplement till subjektet (predicativo del soggetto).",
+      "explanation": "Ett predikativt adjektiv knutet till ett fullverb fungerar som sekundär predikation och kongruerar med subjektet eller objektet."
+    },
+    {
+      "exerciseId": "IT-ADJ-02-Q002",
+      "articleId": "IT-ADJ-02",
+      "claimIds": [
+        "IT-ADJ-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm adjektivkongruensen vid samordning av olika genus.",
+      "prompt": "Hur böjs adjektivet när det predikativt modifierar ett maskulint och ett feminint substantiv samtidigt: 'Il ragazzo e la ragazza sono...'?",
+      "options": [
+        {
+          "text": "bravi (maskulinum plural).",
+          "correct": true,
+          "feedback": "Korrekt! Vid samordning av maskulinum och femininum prioriteras maskulinum plural."
+        },
+        {
+          "text": "brave (femininum plural).",
+          "correct": false,
+          "feedback": "Fel. Feminin plural används bara om alla samordnade substantiv är feminina."
+        },
+        {
+          "text": "bravo (maskulinum singular).",
+          "correct": false,
+          "feedback": "Fel. Plural krävs obligatoriskt vid samordning av två referenter."
+        }
+      ],
+      "solution": "bravi (maskulinum plural).",
+      "explanation": "Standardregeln i italiensk grammatik föreskriver maskulinum plural när samordnade nominalfraser har olika grammatiskt genus."
+    },
+    {
+      "exerciseId": "IT-ADJ-03-Q001",
+      "articleId": "IT-ADJ-03",
+      "claimIds": [
+        "IT-ADJ-03-C001",
+        "IT-ADJ-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan efterställt och föranställt adjektiv.",
+      "prompt": "Vilken är den principiella semantiska skillnaden mellan efterställt och föranställt adjektiv i italienskan?",
+      "options": [
+        {
+          "text": "Efterställt adjektiv är restriktivt och särskiljande, medan föranställt är deskriptivt och värderande.",
+          "correct": true,
+          "feedback": "Korrekt! Detta är den grundläggande funktionella dikotomin i italiensk nominalsyntax."
+        },
+        {
+          "text": "Efterställt adjektiv används enbart i poesi.",
+          "correct": false,
+          "feedback": "Fel. Efterställt adjektiv är den normala grundpositionen i vardagsspråket."
+        },
+        {
+          "text": "Det finns ingen betydelseskillnad, placeringen är helt godtycklig.",
+          "correct": false,
+          "feedback": "Fel. Placeringen styr informationsstruktur och betydelse."
+        }
+      ],
+      "solution": "Efterställt adjektiv är restriktivt och särskiljande, medan föranställt är deskriptivt och värderande.",
+      "explanation": "Efterställt adjektiv avgränsar referenten (restriktivt), medan föranställt adjektiv belyser en inneboende kvalitet (deskriptivt)."
+    },
+    {
+      "exerciseId": "IT-ADJ-03-Q002",
+      "articleId": "IT-ADJ-03",
+      "claimIds": [
+        "IT-ADJ-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förklara placeringen av färgadjektiv.",
+      "prompt": "Varför står adjektivet 'rossa' obligatoriskt efter substantivet i frasen 'una penna rossa'?",
+      "options": [
+        {
+          "text": "Eftersom färgadjektiv är restriktiva och klassificerande och därför normalt måste efterställas.",
+          "correct": true,
+          "feedback": "Korrekt! Färg, form och nationalitet placeras normalt strikt efter substantivet."
+        },
+        {
+          "text": "Eftersom rossa har två stavelser.",
+          "correct": false,
+          "feedback": "Fel. Stavelseantalet styr inte placeringen."
+        },
+        {
+          "text": "För att undvika allitteration med una.",
+          "correct": false,
+          "feedback": "Fel. Orsaken är semantiskt restriktiv."
+        }
+      ],
+      "solution": "Eftersom färgadjektiv är restriktiva och klassificerande och därför normalt måste efterställas.",
+      "explanation": "Adjektiv som anger färg, nationalitet, form och materiell egenskap har strikt restriktiv funktion och placeras efter substantivet."
+    },
+    {
+      "exerciseId": "IT-ADJ-04-Q001",
+      "articleId": "IT-ADJ-04",
+      "claimIds": [
+        "IT-ADJ-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj innebörden hos betydelseskiftande adjektiv.",
+      "prompt": "Vad innebär uttrycket 'un vecchio amico' i kontrast till 'un amico vecchio'?",
+      "options": [
+        {
+          "text": "'un vecchio amico' betyder en vän sedan länge; 'un amico vecchio' betyder en vän som är gammal till åren.",
+          "correct": true,
+          "feedback": "Korrekt! Föranställt vecchio är relationellt/affektivt; efterställt är konkret åldersangivelse."
+        },
+        {
+          "text": "De betyder exakt samma sak.",
+          "correct": false,
+          "feedback": "Fel. Placeringen ändrar tolkningen fundamentalt."
+        },
+        {
+          "text": "'un vecchio amico' betyder en före detta vän som man brutit med.",
+          "correct": false,
+          "feedback": "Fel. Vän sedan länge är den etablerade betydelsen."
+        }
+      ],
+      "solution": "'un vecchio amico' betyder en vän sedan länge; 'un amico vecchio' betyder en vän som är gammal till åren.",
+      "explanation": "Adjektivet vecchio betecknar relationens varaktighet vid föranställning, men personens kronologiska ålder vid efterställning."
+    },
+    {
+      "exerciseId": "IT-ADJ-04-Q002",
+      "articleId": "IT-ADJ-04",
+      "claimIds": [
+        "IT-ADJ-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera den grammatiska kategorin hos certo.",
+      "prompt": "Vilken funktion och betydelse har ordet 'certe' i frasen 'certe notizie' jämfört med 'notizie certe'?",
+      "options": [
+        {
+          "text": "Före substantivet fungerar det som obestämt determinativ ('vissa'); efter substantivet som kvalificerande adjektiv ('säkra/tillförlitliga').",
+          "correct": true,
+          "feedback": "Korrekt! Certo genomgår ett fullständigt kategoriskifte beroende på position."
+        },
+        {
+          "text": "Båda betyder 'tillförlitliga nyheter'.",
+          "correct": false,
+          "feedback": "Fel. Certe notizie betyder 'vissa nyheter'."
+        },
+        {
+          "text": "Före substantivet är ordet ett adverb.",
+          "correct": false,
+          "feedback": "Fel. Det är ett determinativ/pronomen."
+        }
+      ],
+      "solution": "Före substantivet fungerar det som obestämt determinativ ('vissa'); efter substantivet som kvalificerande adjektiv ('säkra/tillförlitliga').",
+      "explanation": "Certo fungerar som indefinit kvantifikator före substantivet, men som kvalitativt adjektiv med betydelsen 'säker' efter substantivet."
+    },
+    {
+      "exerciseId": "IT-ADJ-05-Q001",
+      "articleId": "IT-ADJ-05",
+      "claimIds": [
+        "IT-ADJ-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa allomorfreglerna för bello.",
+      "prompt": "Vilken form av 'bello' används framför substantivet 'spettacolo' i singularis?",
+      "options": [
+        {
+          "text": "bello (Che bello spettacolo!)",
+          "correct": true,
+          "feedback": "Korrekt! Eftersom spettacolo inleds med s+konsonant krävs formen bello, analogt med artikeln lo."
+        },
+        {
+          "text": "bel (Che bel spettacolo!)",
+          "correct": false,
+          "feedback": "Fel. Bel används bara framför vanlig konsonant (som il)."
+        },
+        {
+          "text": "bell' (Che bell'spettacolo!)",
+          "correct": false,
+          "feedback": "Fel. Bell' används bara framför vokal."
+        }
+      ],
+      "solution": "bello (Che bello spettacolo!)",
+      "explanation": "Föranställt bello följer den bestämda artikelns fonologiska regler: lo spettacolo -> bello spettacolo."
+    },
+    {
+      "exerciseId": "IT-ADJ-05-Q002",
+      "articleId": "IT-ADJ-05",
+      "claimIds": [
+        "IT-ADJ-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förklara skillnaden mellan apokope och elision vid buono.",
+      "prompt": "Varför skrivs 'buon'amica' med apostrof men 'buon amico' utan apostrof?",
+      "options": [
+        {
+          "text": "'buon amico' är apokope (slutar på konsonant även framför konsonant: buon giorno), medan 'buon'amica' är elision av femininum buona.",
+          "correct": true,
+          "feedback": "Korrekt! Apokope får aldrig apostrof i italienska, medan elision obligatoriskt apostroferas."
+        },
+        {
+          "text": "Det är ett godtyckligt skrivfel.",
+          "correct": false,
+          "feedback": "Fel. Det är en strikt ortografisk regel i italienska."
+        },
+        {
+          "text": "Eftersom amico är maskulint och amica feminint, och maskulinum aldrig får apostrof.",
+          "correct": false,
+          "feedback": "Fel. Maskulina ord elideras i andra kontexter (t.ex. un'altro är dock fel, l'amico rätt)."
+        }
+      ],
+      "solution": "'buon amico' är apokope (slutar på konsonant även framför konsonant: buon giorno), medan 'buon'amica' är elision av femininum buona.",
+      "explanation": "Trunkering av buono till buon sker oavsett följande bokstav (buon padre, buon amico) och tar ingen apostrof; buona framför vokal elideras och måste ha apostrof."
+    },
+    {
+      "exerciseId": "IT-ADJ-06-Q001",
+      "articleId": "IT-ADJ-06",
+      "claimIds": [
+        "IT-ADJ-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera restriktioner för relationella adjektiv.",
+      "prompt": "Varför kan man inte säga '*un calore molto solare' i bokstavlig mening?",
+      "options": [
+        {
+          "text": "Eftersom 'solare' är ett relationellt adjektiv som varken kan gradböjas eller modifieras med gradadverb.",
+          "correct": true,
+          "feedback": "Korrekt! Relationella adjektiv anger en binär tillhörighet och kan inte graderas."
+        },
+        {
+          "text": "Eftersom solare bara kan användas om människor.",
+          "correct": false,
+          "feedback": "Fel. Solare härleds ur sole (sol)."
+        },
+        {
+          "text": "Eftersom calore är ett maskulint ord.",
+          "correct": false,
+          "feedback": "Fel. Solare är ett tvåändelseadjektiv som passar både maskulinum och femininum."
+        }
+      ],
+      "solution": "Eftersom 'solare' är ett relationellt adjektiv som varken kan gradböjas eller modifieras med gradadverb.",
+      "explanation": "Relationella adjektiv anger relation till ett substantiv (sole -> solare) och tillåter varken komparation eller gradadverb som molto."
+    },
+    {
+      "exerciseId": "IT-ADJ-06-Q002",
+      "articleId": "IT-ADJ-06",
+      "claimIds": [
+        "IT-ADJ-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Karakterisera relationella adjektivs semantik.",
+      "prompt": "Vilken semantisk relation uttrycker ett relationellt adjektiv som 'presidenziale' i 'un decreto presidenziale'?",
+      "options": [
+        {
+          "text": "En relation till bas-substantivet 'presidente', motsvarande 'som utfärdas av eller rör presidenten'.",
+          "correct": true,
+          "feedback": "Korrekt! Relationella adjektiv motsvarar ofta en prepositionsfras (del presidente)."
+        },
+        {
+          "text": "En rent estetisk egenskap hos dekretet.",
+          "correct": false,
+          "feedback": "Fel. Det anger källan eller domänen, inte en visuell eller estetisk kvalitet."
+        },
+        {
+          "text": "Ett tidsadverbial.",
+          "correct": false,
+          "feedback": "Fel. Det är ett relationellt adjektiv."
+        }
+      ],
+      "solution": "En relation till bas-substantivet 'presidente', motsvarande 'som utfärdas av eller rör presidenten'.",
+      "explanation": "Relationella adjektiv ersätter semantiskt en genitivfras eller prepositionsfras med det underliggande substantivet."
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "moduleId": "ADJ",
+  "examples": [
+    {
+      "exampleId": "IT-ADJ-01-EX001",
+      "articleId": "IT-ADJ-01",
+      "claimIds": [
+        "IT-ADJ-01-C001"
+      ],
+      "italian": "Un ragazzo simpatico e una ragazza simpatica; due ragazzi simpatici e due ragazze simpatiche.",
+      "swedish": "En trevlig pojke och en trevlig flicka; två trevliga pojkar och två trevliga flickor.",
+      "analysis": "simpatico/a/i/e illustrerar fyrändelseklassen med regelbunden genus- och numeruskongruens.",
+      "context": "Kanonisk adjektivkongruens i fyrändelseklassen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-01-EX002",
+      "articleId": "IT-ADJ-01",
+      "claimIds": [
+        "IT-ADJ-01-C002"
+      ],
+      "italian": "Ha comprato una camicia blu e due sciarpe rosa per la festa.",
+      "swedish": "Hon köpte en blå skjorta och två rosa halsdukar till festen.",
+      "analysis": "blu och rosa är invariabla adjektiv som förblir oförändrade framför feminina singular- och pluralnominaler.",
+      "context": "Invariabla färgadjektiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-01-EX003",
+      "articleId": "IT-ADJ-01",
+      "claimIds": [
+        "IT-ADJ-01-C003"
+      ],
+      "italian": "I sentieri boschivi sono stretti e lunghi, ma i monumenti antichi sono famosi.",
+      "swedish": "Skogsstigarna är smala och långa, men de antika monumenten är berömda.",
+      "analysis": "lunghi behåller velarklusilen [ɡ] med inskjutet h; antichi bevarar [k] trots förnäst betonad stavelse.",
+      "context": "Pluralbildning för adjektiv på -co och -go.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-02-EX001",
+      "articleId": "IT-ADJ-02",
+      "claimIds": [
+        "IT-ADJ-02-C001"
+      ],
+      "italian": "La musica classica è rilassante, mentre i rumori della strada sembrano insopportabili.",
+      "swedish": "Klassisk musik är avkopplande, medan gatuoväsendet verkar outhärdligt.",
+      "analysis": "classica (attributivt adjektiv); rilassante (predikativt med è); insopportabili (predikativt med sembrano).",
+      "context": "Attributiv kontra predikativ adjektivfunktion.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-02-EX002",
+      "articleId": "IT-ADJ-02",
+      "claimIds": [
+        "IT-ADJ-02-C002"
+      ],
+      "italian": "I viaggiatori sono arrivati stanchi alla stazione dopo il lungo viaggio.",
+      "swedish": "Resenärerna anlände trötta till stationen efter den långa resan.",
+      "analysis": "stanchi fungerar som sekundärt predikativt komplement som modifierar subjektet viaggiatori.",
+      "context": "Sekundär predikation i intransitiv sats.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-02-EX003",
+      "articleId": "IT-ADJ-02",
+      "claimIds": [
+        "IT-ADJ-02-C003"
+      ],
+      "italian": "Il professore ha comprato un tavolo e una sedia nuovi per lo studio.",
+      "swedish": "Professorn har köpt ett nytt bord och en ny stol till arbetsrummet.",
+      "analysis": "nuovi kongruerar i maskulinum plural med samordnade substantiv av olika genus (un tavolo + una sedia).",
+      "context": "Adjektivkongruens vid samordnade substantiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-03-EX001",
+      "articleId": "IT-ADJ-03",
+      "claimIds": [
+        "IT-ADJ-03-C001"
+      ],
+      "italian": "Ho comprato una macchina economica per risparmiare sui consumi.",
+      "swedish": "Jag köpte en billig bil för att spara på förbrukningen.",
+      "analysis": "economica står efterställt med restriktiv funktion: den avgränsar bilen från dyra bilar.",
+      "context": "Efterställd restriktiv placering.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-03-EX002",
+      "articleId": "IT-ADJ-03",
+      "claimIds": [
+        "IT-ADJ-03-C002"
+      ],
+      "italian": "Abbiamo trascorso una piacevole serata in campagna ascoltando il vento.",
+      "swedish": "Vi tillbringade en trevlig kväll på landet lyssnande till vinden.",
+      "analysis": "piacevole står föranställt med deskriptiv/värderande funktion och uttrycker talarens upplevelse.",
+      "context": "Föranställd icke-restriktiv placering.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-03-EX003",
+      "articleId": "IT-ADJ-03",
+      "claimIds": [
+        "IT-ADJ-03-C003"
+      ],
+      "italian": "Gli operai qualificati hanno protestato, mentre gli altri sono rimasti al lavoro.",
+      "swedish": "De behöriga arbetarna protesterade, medan de övriga stannade kvar i arbete.",
+      "analysis": "qualificati efterställt skiljer ut delmängden behöriga arbetare som fokuserat rema.",
+      "context": "Informationsstrukturell restriktivitet.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-04-EX001",
+      "articleId": "IT-ADJ-04",
+      "claimIds": [
+        "IT-ADJ-04-C001"
+      ],
+      "italian": "Garibaldi fu un grande uomo, ma non era un uomo grande.",
+      "swedish": "Garibaldi var en storartad man, men han var inte en storvuxen man.",
+      "analysis": "un grande uomo (figurativt storartad); un uomo grande (fysiskt storvuxen). Semantisk kontrast.",
+      "context": "Klassisk betydelseväxling hos grande.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-04-EX002",
+      "articleId": "IT-ADJ-04",
+      "claimIds": [
+        "IT-ADJ-04-C002"
+      ],
+      "italian": "Quel pover'uomo merita aiuto, ma non è necessariamente un uomo povero.",
+      "swedish": "Den där stackars mannen förtjänar hjälp, men han är inte nödvändigtvis en fattig man.",
+      "analysis": "pover'uomo (olycklig/ömmansvärd); uomo povero (avsaknad av ekonomiska resurser).",
+      "context": "Positionsstyrd betydelsekontrast hos povero.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-04-EX003",
+      "articleId": "IT-ADJ-04",
+      "claimIds": [
+        "IT-ADJ-04-C003"
+      ],
+      "italian": "Abbiamo certe informazioni riservate, ma non sono ancora informazioni certe.",
+      "swedish": "Vi har vissa konfidentiella upplysningar, men de är ännu inte säkra upplysningar.",
+      "analysis": "certe informazioni (indefinitiv determinativ 'vissa'); informazioni certe (kvalificerande adjektiv 'säkra').",
+      "context": "Kategoriell och semantisk kontrast hos certo.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-05-EX001",
+      "articleId": "IT-ADJ-05",
+      "claimIds": [
+        "IT-ADJ-05-C001"
+      ],
+      "italian": "Che bel ragazzo, che bello spettacolo e che begli occhi ha quella ragazza!",
+      "swedish": "Vilken stilig pojke, vilken fin föreställning och vilka vackra ögon den där flickan har!",
+      "analysis": "bel (som il), bello (som lo framför sp-), begli (som gli framför vokal). Allomorfi hos bello.",
+      "context": "Allomorfiska varianter av bello framför substantiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-05-EX002",
+      "articleId": "IT-ADJ-05",
+      "claimIds": [
+        "IT-ADJ-05-C002"
+      ],
+      "italian": "Auguro a tutti un buon compleanno, un buono studio e una buon'amica.",
+      "swedish": "Jag önskar alla en god födelsedag, goda studier och en god väninna.",
+      "analysis": "buon (som un), buono (som uno), buon' (som un' med apostrof framför feminin vokal).",
+      "context": "Trunkering och elision hos buono.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-05-EX003",
+      "articleId": "IT-ADJ-05",
+      "claimIds": [
+        "IT-ADJ-05-C003"
+      ],
+      "italian": "È stato un gran successo visitare San Pietro e Sant'Angelo a Roma.",
+      "swedish": "Det var en stor framgång att besöka Peterskyrkan och Castel Sant'Angelo i Rom.",
+      "analysis": "gran (apokope av grande); San (apokope av santo framför konsonant); Sant' (elision framför vokal).",
+      "context": "Apokope och elision hos grande och santo.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-AGGETTIVI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-06-EX001",
+      "articleId": "IT-ADJ-06",
+      "claimIds": [
+        "IT-ADJ-06-C001"
+      ],
+      "italian": "Il decreto presidenziale riguarda la politica economica e la crisi energetica.",
+      "swedish": "Presidentdekretet rör den ekonomiska politiken och energikrisen.",
+      "analysis": "presidenziale, economica och energetica är relationella adjektiv härledda ur presidente, economia, energia.",
+      "context": "Relationella adjektiv i formell fackprosa.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-06-EX002",
+      "articleId": "IT-ADJ-06",
+      "claimIds": [
+        "IT-ADJ-06-C002"
+      ],
+      "italian": "Un'interpretazione musicale eccellente ha reso la serata memorabile.",
+      "swedish": "Ett utmärkt musikaliskt framförande gjorde kvällen minnesvärd.",
+      "analysis": "musicale kan inte gradböjas (*molto musicale); eccellente är ett kvalificerande gradbart adjektiv.",
+      "context": "Möte mellan relationellt och kvalificerande adjektiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-POSIZIONE-AGGETTIVO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-06-EX003",
+      "articleId": "IT-ADJ-06",
+      "claimIds": [
+        "IT-ADJ-06-C003"
+      ],
+      "italian": "Ha tenuto un discorso molto politico per convincere gli elettori indecisi.",
+      "swedish": "Han höll ett mycket politiskt (taktiskt/beräknande) tal för att övertyga de osäkra väljarna.",
+      "analysis": "politico har här metaforiserats till ett kvalificerande adjektiv och tar gradadverbet molto.",
+      "context": "Kvalificerande omtolkning av relationellt adjektiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}

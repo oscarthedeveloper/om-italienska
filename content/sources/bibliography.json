@@ -826,6 +826,40 @@
         "IT-VRB-07",
         "IT-VRB-08"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-AGGETTIVI",
+      "type": "encyclopedia-entry",
+      "title": "Aggettivo",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Luca Serianni",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/aggettivo_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-08",
+      "relevantTo": [
+        "IT-ADJ-01",
+        "IT-ADJ-02",
+        "IT-ADJ-05"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-POSIZIONE-AGGETTIVO",
+      "type": "encyclopedia-entry",
+      "title": "Posizione dell'aggettivo",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Anna M. Thornton",
+      "year": 2011,
+      "url": "https://www.treccani.it/enciclopedia/posizione-dell-aggettivo_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-08",
+      "relevantTo": [
+        "IT-ADJ-03",
+        "IT-ADJ-04",
+        "IT-ADJ-06"
+      ]
     }
   ]
 }

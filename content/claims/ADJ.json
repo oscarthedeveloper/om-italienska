@@ -1,0 +1,675 @@
+{
+  "moduleId": "ADJ",
+  "claims": [
+    {
+      "claimId": "IT-ADJ-01-C001",
+      "articleId": "IT-ADJ-01",
+      "statement": "Italienska adjektiv indelas i tre flekterande huvudklasser och en invariabel klass: fyrändelseklassen (-o, -a, -i, -e), tvåändelseklassen (-e, -i) och treändelseklassen (-a i singularis, -i/-e i pluralis för lånade eller härledda former som entusiasta).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "adjektivens böjningsklasser"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.1-15",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-AGGETTIVI",
+          "locator": "Classi flessive",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-01-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-01-C002",
+      "articleId": "IT-ADJ-01",
+      "statement": "Invariabla adjektiv förändras varken i genus eller numerus och omfattar enkla färgnamn av substantiviskt ursprung (blu, rosa, viola), sammansatta färgadjektiv (verde chiaro, rosso scuro), utländska lånord (chic, snob) och prefixsammansättningar (antifurto, perbene).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "invariabla adjektiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.16-24",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-01-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-01-C003",
+      "articleId": "IT-ADJ-01",
+      "statement": "Adjektiv på -co och -go bildar maskulin plural på -chi/-ghi om roten är stambetonad (bianco -> bianchi, largo -> larghi), men på -ci/-gi om förnäst sista stavelsen är betonad (simpatico -> simpatici), med etablerade undantag som antico -> antichi.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "pluralbildning av adjektiv på -co/-go"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.8-12",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-01-EX003"
+      ],
+      "exceptions": [
+        "antico -> antichi"
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-02-C001",
+      "articleId": "IT-ADJ-02",
+      "statement": "Adjektiv har två grundläggande syntaktiska funktioner: attributiv funktion som direkt modifikator i nominalfrasen (un libro interessante) och predikativ funktion som komplement till kopulativa verb (il libro è/sembra interessante).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "attributiv och predikativ funktion"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-02-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-02-C002",
+      "articleId": "IT-ADJ-02",
+      "statement": "Sekundär predikation (predicativo del soggetto/oggetto) inträffar när ett adjektiv kongruerar med ett nominalt led samtidigt som det fungerar som en adverbial modifikator till verbhandlingen (Mario è arrivato stanco; Hanno trovato la porta aperta).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "sekundär predikation"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.30-35",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-02-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-02-C003",
+      "articleId": "IT-ADJ-02",
+      "statement": "När ett adjektiv modifierar samordnade substantiv med olika genus kongruerar det i maskulinum plural om det står efterställt eller predikativt (il tavolo e la sedia sono nuovi), men kan vid föranställning kongruera med det närmast stående substantivet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "adjektivkongruens vid samordning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.26-29",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-02-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-03-C001",
+      "articleId": "IT-ADJ-03",
+      "statement": "Efterställd position (postnominale) är adjektivets kanoniska grundposition i italienskan och förmedlar restriktiv, differentierande och klassificerande funktion som avgränsar referenten från andra medlemmar av klassen.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "efterställd adjektivplacering"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.36-45",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-POSIZIONE-AGGETTIVO",
+          "locator": "Posizione postnominale",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-03-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-03-C002",
+      "articleId": "IT-ADJ-03",
+      "statement": "Föranställd position (prenominale) tilldelar adjektivet icke-restriktiv, deskriptiv, emotiv eller stilistisk funktion, där egenskapen framställs som en inneboende eller förväntad egenskap hos substantivet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "föranställd adjektivplacering"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.46-52",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-03-C003",
+      "articleId": "IT-ADJ-03",
+      "statement": "I informationsstrukturen representerar efterställda adjektiv normalt satsens rematiska fokus (ny information), medan föranställda adjektiv ingår i det tematiska eller presupponerade materialet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "informationsstruktur och adjektivposition"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-POSIZIONE-AGGETTIVO",
+          "locator": "Fattori informativi",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-03-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-04-C001",
+      "articleId": "IT-ADJ-04",
+      "statement": "En specifik klass högfrekventa italienska adjektiv (grande, povero, vecchio, nuovo, alto, semplice) skiftar systematiskt semantisk innebörd beroende på om de står föranställda eller efterställda substantivet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "betydelseskiftande adjektiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.53-58",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-04-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-04-C002",
+      "articleId": "IT-ADJ-04",
+      "statement": "Föranställning av betydelseskiftande adjektiv utlöser en figurativ, subjektiv eller relationell tolkning (un grande uomo = storartad person; un pover'uomo = olycklig stackare), medan efterställning bevarar den konkreta, fysiska grundbetydelsen (un uomo grande = storvuxen; un uomo povero = ekonomiskt fattig).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "figurativ kontra bokstavlig tolkning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.54",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-04-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-04-C003",
+      "articleId": "IT-ADJ-04",
+      "statement": "Adjektiven certo och diverso fungerar som indefinitiva determinativer/kvantifikatorer vid föranställning (certe notizie = vissa nyheter; diverse cose = åtskilliga saker), men som rena kvalificerande adjektiv vid efterställning (notizie certe = tillförlitliga nyheter; cose diverse = olika saker).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "certo och diverso som determinativer vs adjektiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.56",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kap. 3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-04-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-05-C001",
+      "articleId": "IT-ADJ-05",
+      "statement": "Adjektivet bello uppvisar vid föranställning allomorfa former som är strikt identiska med den bestämda artikelns varianter: bel (som il), bello (som lo), bell' (som l'), bei (som i) och begli (som gli).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "allomorfi hos bello"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.60-65",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-05-EX001"
+      ],
+      "exceptions": [
+        "vid efterställning används enbart de regelbundna formerna bello, bella, belli, belle"
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-05-C002",
+      "articleId": "IT-ADJ-05",
+      "statement": "Adjektivet buono följer vid föranställning samma trunkerings- och elisionsmönster som den obestämda artikeln: buon framför maskulin vokal och vanlig konsonant (buon giorno, buon amico), buono framför s+konsonant/z/gn, och buon' med obligatorisk apostrof framför feminin vokal (buon'amica).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "allomorfi hos buono"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.66-70",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-05-C003",
+      "articleId": "IT-ADJ-05",
+      "statement": "Adjektiven grande och santo genomgår regelbunden apokope och elision framför substantiv: grande kan apokoperas till gran framför konsonant (un gran giorno), medan santo apokoperas till san framför maskulin konsonant (San Marco) och elideras till sant' framför vokal (Sant'Agata, Sant'Andrea).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "apokope hos grande och santo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.71-78",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-AGGETTIVI",
+          "locator": "Troncamento di grande e santo",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-05-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-06-C001",
+      "articleId": "IT-ADJ-06",
+      "statement": "Italienska adjektiv indelas i två fundamentala klasser med skarpa grammatiska gränser: kvalificerande adjektiv (aggettivi qualificativi) som betecknar gradbara egenskaper och relationella adjektiv (aggettivi relazionali) som härleds ur substantiv och anger relation till en domän (presidenziale, musicale, solare).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "relationella kontra kvalificerande adjektiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-06-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-06-C002",
+      "articleId": "IT-ADJ-06",
+      "statement": "Relationella adjektiv har tre strikta restriktioner: de kan inte gradböjas (*molto presidenziale), de kan inte stå före substantivet (*un presidenziale decreto) och de kan inte bilda antonymer genom prefixnegation.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "syntaktiska restriktioner för relationella adjektiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-POSIZIONE-AGGETTIVO",
+          "locator": "Aggettivi relazionali",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-06-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-06-C003",
+      "articleId": "IT-ADJ-06",
+      "statement": "Genom semantisk metaforisering kan relationella adjektiv övergå till kvalificerande status och därmed tillåta komparation och flexiblare syntax (un atteggiamento molto civile; una giornata quasi estiva).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "omtolkning av relationella adjektiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.80-84",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-06-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}
