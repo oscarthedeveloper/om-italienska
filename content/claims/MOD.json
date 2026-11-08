@@ -293,6 +293,141 @@
       "sourceId": "SRC-SALVI-VANELLI-2004",
       "chapterOrSection": "Cap. 4, s. 121–128",
       "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-08-C001",
+      "articleId": "IT-MOD-08",
+      "moduleId": "MOD",
+      "statement": "I relativa bisatser styr icke-specifik eller hypotetisk antecedent obligatoriskt congiuntivo (Cerco una camera che abbia il balcone), medan specifik och känd antecedent kräver indikativ (Ho una camera che ha il balcone).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. XII, s. 786–794",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-08-C002",
+      "articleId": "IT-MOD-08",
+      "moduleId": "MOD",
+      "statement": "Koncessiva bisatser introducerade av subjunktionerna benché, sebbene, quantunque, malgrado, nonostante kräver obligatoriskt congiuntivo (Benché piova, usciamo), till skillnad från anche se som tar indikativ.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XIV, §78–84",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-08-C003",
+      "articleId": "IT-MOD-08",
+      "moduleId": "MOD",
+      "statement": "Finala satser (affinché, perché) och temporala anterioritetssatser med prima che styr strikt congiuntivo (Te lo dico affinché tu sappia; Prima che parta).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4, s. 129–135",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-09-C001",
+      "articleId": "IT-MOD-09",
+      "moduleId": "MOD",
+      "statement": "Självständigt optativt congiuntivo uttrycker en önskan: i presens för realiserbara önskningar i nutid/framtid (Volesse il cielo!, Viva l'Italia!), och i imperfetto/trapassato för overkliga eller svåruppfyllbara önskningar (Magari venisse!, Fossi stato più attento!).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §35–42",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-09-C002",
+      "articleId": "IT-MOD-09",
+      "moduleId": "MOD",
+      "statement": "Jussivt och koncessivt congiuntivo i självständiga satser fungerar som befallning eller medgivande riktat till 3:e person eller artigt tilltal (Entri pure; Faccia come desidera; Che parlino pure).",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997",
+      "chapterOrSection": "Cap. 6, s. 290–295",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-09-C003",
+      "articleId": "IT-MOD-09",
+      "moduleId": "MOD",
+      "statement": "Dubitativt congiuntivo inleder direkta eller retoriska frågor som uttrycker talarens osäkerhet, tvekan eller misstanke, ofta introducerade av konjunktionen che (Che sia già arrivato?; Che abbiano perso la strada?).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. XII, s. 795–802",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-10-C001",
+      "articleId": "IT-MOD-10",
+      "moduleId": "MOD",
+      "statement": "Condizionale presente bildas morfologiskt genom att till verbets framtidsstam addera personändelserna härledda från det vulgärlatinska perfektsystemet av habere: -ei, -esti, -ebbe, -emmo, -este, -ebbero (parlerei, scriverei, partirei).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §43–48",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-10-C002",
+      "articleId": "IT-MOD-10",
+      "moduleId": "MOD",
+      "statement": "Semantiskt och pragmatiskt används condizionale presente för att uttrycka artiga förfrågningar (condizionale di cortesia: Vorrei un caffè), dämpade påståenden (Mi sembrerebbe opportuno) samt journalistisk/epistemisk reservation (Secondo i testimoni, l'incendio sarebbe doloso).",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997",
+      "chapterOrSection": "Cap. 6, s. 296–301",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-10-C003",
+      "articleId": "IT-MOD-10",
+      "moduleId": "MOD",
+      "statement": "Syntaktiskt fungerar condizionale presente som apodosis (huvudsats) i hypotetiska villkorssatser av typ II (periodo ipotetico della possibilità), där villkoret uttrycks med congiuntivo imperfetto i bisatsen (Se avessi tempo, verrei).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4, s. 136–142",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-11-C001",
+      "articleId": "IT-MOD-11",
+      "moduleId": "MOD",
+      "statement": "Condizionale passato är en sammansatt form som konstrueras med hjälpverbet avere (avrei, avresti, avrebbe, avremmo, avreste, avrebbero) eller essere (sarei, saresti, sarebbe, saremmo, sareste, sarebbero) i condizionale presente och huvudverbets participio passato.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §49–54",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-11-C002",
+      "articleId": "IT-MOD-11",
+      "moduleId": "MOD",
+      "statement": "Den mest unika syntaktiska funktionen hos condizionale passato i italienskan är att uttrycka framtid sett ur en dåtida referenspunkt (futuro nel passato): Disse che sarebbe arrivato alle otto.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. XII, s. 803–812",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-11-C003",
+      "articleId": "IT-MOD-11",
+      "moduleId": "MOD",
+      "statement": "I kontrafaktiska villkorssatser av typ III (periodo ipotetico dell'irrealtà) uttrycker condizionale passato den uteblivna konsekvensen i huvudsatsen (Se fossi partito prima, non saresti arrivato in ritardo), samt betecknar orealiserade avsikter (Avrei voluto venire, ma non ho potuto).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4, s. 143–148",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-12-C001",
+      "articleId": "IT-MOD-12",
+      "moduleId": "MOD",
+      "statement": "Positiv imperativ för andra person singular (tu) och plural (voi) har egna distinkta böjningsformer: för -are-verb slutar 2sg på -a (parla!), medan -ere och -ire antar -i (scrivi!, parti!); formen för voi sammanfaller med indikativ presens (parlate!, scrivete!, partite!).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §55–60",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-12-C002",
+      "articleId": "IT-MOD-12",
+      "moduleId": "MOD",
+      "statement": "Vid artigt tilltal (Lei, Loro) och första person plural (noi) ersätts imperativen syntaktiskt av congiuntivo presente (parli Lei!, scrivano Loro!, parliamo noi!).",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997",
+      "chapterOrSection": "Cap. 6, s. 302–307",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-MOD-12-C003",
+      "articleId": "IT-MOD-12",
+      "moduleId": "MOD",
+      "statement": "Fem enstaviga basverb har oregelbundna korta former i 2sg med apostroferad apokop: va' (andare), da' (dare), fa' (fare), sta' (stare), di' (dire); när dessa förbinds med klitiska pronomen sker obligatorisk konsonantfördubbling (syntaktisk geminering: dimmi, fammi, vacci, dalle med undantag för gli).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4, s. 149–156",
+      "verificationStatus": "verified"
     }
   ]
 }

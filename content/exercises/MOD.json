@@ -447,6 +447,296 @@
       "solution": "Därför att congiuntivo styrs av emotionella värderingspredikat oberoende av objektiv fakticitet.",
       "explanation": "Faktiva affektpredikat aktiverar congiuntivo på grund av subjektiv värdering.",
       "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen."
+    },
+    {
+      "exerciseId": "IT-MOD-08-Q001",
+      "articleId": "IT-MOD-08",
+      "claimIds": [
+        "IT-MOD-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Varför används congiuntivo i meningen 'Cerco una segretaria che sappia l'inglese'?",
+      "options": [
+        {
+          "text": "Därför att referenten är icke-specifik och hypotetisk (vem som helst med kunskapen).",
+          "correct": true,
+          "feedback": "Korrekt! När antecedenten betecknar en ospecificerad sökmängd krävs congiuntivo i relativsatsen."
+        },
+        {
+          "text": "Därför att talaren vet exakt vem sekreteraren är och vill vara artig.",
+          "correct": false,
+          "feedback": "Fel, om talaren syftade på en specifik person skulle indikativ sa användas."
+        },
+        {
+          "text": "Därför att verbet cercare alltid styr congiuntivo i huvudsatsen.",
+          "correct": false,
+          "feedback": "Fel, styrningen sker i relativsatsen baserat på specificitet."
+        }
+      ],
+      "solution": "Därför att referenten är icke-specifik och hypotetisk (vem som helst med kunskapen).",
+      "explanation": "Icke-specifika antecedenter med villkorskvalificering aktiverar congiuntivo i italienska relativsatser."
+    },
+    {
+      "exerciseId": "IT-MOD-08-Q002",
+      "articleId": "IT-MOD-08",
+      "claimIds": [
+        "IT-MOD-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilken koncessiv konjunktion tar indikativ till skillnad från benché och sebbene?",
+      "options": [
+        {
+          "text": "anche se",
+          "correct": true,
+          "feedback": "Korrekt! 'Anche se' styr indikativ (t.ex. 'anche se piove'), medan benché/sebbene kräver congiuntivo."
+        },
+        {
+          "text": "malgrado",
+          "correct": false,
+          "feedback": "Malgrado styr congiuntivo."
+        },
+        {
+          "text": "nonostante",
+          "correct": false,
+          "feedback": "Nonostante styr congiuntivo."
+        }
+      ],
+      "solution": "anche se",
+      "explanation": "'Anche se' följs av indikativ i standarditalienska, medan benché, sebbene och nonostante styr congiuntivo."
+    },
+    {
+      "exerciseId": "IT-MOD-09-Q001",
+      "articleId": "IT-MOD-09",
+      "claimIds": [
+        "IT-MOD-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilket tempus av congiuntivo används för att uttrycka en svåruppfyllbar eller orealistisk önskan i nutid (t.ex. med magari)?",
+      "options": [
+        {
+          "text": "Congiuntivo imperfetto (t.ex. 'Magari venisse anche lui!').",
+          "correct": true,
+          "feedback": "Korrekt! Congiuntivo imperfetto uttrycker en orealistisk eller hypotetisk önskan i nuet."
+        },
+        {
+          "text": "Congiuntivo presente (t.ex. 'Magari venga anche lui!').",
+          "correct": false,
+          "feedback": "Congiuntivo presente uttrycker en fullt möjlig/realiserbar önskan i framtiden."
+        },
+        {
+          "text": "Indicativo presente.",
+          "correct": false,
+          "feedback": "Optativ funktion kodas inte med indikativ."
+        }
+      ],
+      "solution": "Congiuntivo imperfetto (t.ex. 'Magari venisse anche lui!').",
+      "explanation": "Hypotetisk eller svåruppnåelig önskan uttrycks självständigt med congiuntivo imperfetto."
+    },
+    {
+      "exerciseId": "IT-MOD-09-Q002",
+      "articleId": "IT-MOD-09",
+      "claimIds": [
+        "IT-MOD-09-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad förmedlar yttrandet 'Che sia lui alla porta?' i självständigt congiuntivo?",
+      "options": [
+        {
+          "text": "En dubitativ fråga präglad av osäkerhet, tvekan eller misstanke ('Kan det möjligen vara han?').",
+          "correct": true,
+          "feedback": "Korrekt! Che + congiuntivo uttrycker en tvivlande, gissande eller misstänksam fråga."
+        },
+        {
+          "text": "En direkt befallning om att öppna dörren.",
+          "correct": false,
+          "feedback": "Det är en fråga om vem det kan vara, inte en order."
+        },
+        {
+          "text": "Ett faktiskt påstående om att han står utanför.",
+          "correct": false,
+          "feedback": "Formen uttrycker osäkerhet, inte ett faktum."
+        }
+      ],
+      "solution": "En dubitativ fråga präglad av osäkerhet, tvekan eller misstanke ('Kan det möjligen vara han?').",
+      "explanation": "Dubitativt congiuntivo används för att ställa tvekande eller misstänksamma frågor."
+    },
+    {
+      "exerciseId": "IT-MOD-10-Q001",
+      "articleId": "IT-MOD-10",
+      "claimIds": [
+        "IT-MOD-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Hur bildas stammen för condizionale presente av regelbundna -are-verb som 'parlare'?",
+      "options": [
+        {
+          "text": "Vokalen -a- försvagas till -e- (parler-) precis som i futurum, följt av ändelserna -ei, -esti etc.",
+          "correct": true,
+          "feedback": "Korrekt! Parlare bildar stammen parler-, identisk med framtidsstammen."
+        },
+        {
+          "text": "Vokalen -a- bibehålls (parlar-ei).",
+          "correct": false,
+          "feedback": "I toskansk standarditalienska försvagas -ar- till -er- vid -are-verb."
+        },
+        {
+          "text": "Stammen hämtas från perfekt particip.",
+          "correct": false,
+          "feedback": "Konditionalis bygger på infinitivstammen, inte participet."
+        }
+      ],
+      "solution": "Vokalen -a- försvagas till -e- (parler-) precis som i futurum, följt av ändelserna -ei, -esti etc.",
+      "explanation": "Första konjugationen växlar -ar- till -er- i både futurum och condizionale: parler-ei."
+    },
+    {
+      "exerciseId": "IT-MOD-10-Q002",
+      "articleId": "IT-MOD-10",
+      "claimIds": [
+        "IT-MOD-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad avses med 'condizionale di cortesia' (artighetskonditionalis)?",
+      "options": [
+        {
+          "text": "Att använda konditionalis för att dämpa en begäran och göra den artigare (t.ex. 'Vorrei un favore').",
+          "correct": true,
+          "feedback": "Korrekt! Istället för direkt presens (Voglio) dämpar Vorrei yttrandet artigt."
+        },
+        {
+          "text": "Att böja alla verb i femininum vid samtal med kvinnor.",
+          "correct": false,
+          "feedback": "Artighet uttrycks inte genom genusbyte på verbet."
+        },
+        {
+          "text": "Att alltid använda dåtidsformer vid hälsningsfraser.",
+          "correct": false,
+          "feedback": "Det handlar om modal dämpning, inte hälsningstempus."
+        }
+      ],
+      "solution": "Att använda konditionalis för att dämpa en begäran och göra den artigare (t.ex. 'Vorrei un favore').",
+      "explanation": "Artighetskonditionalis dämpar den illokuta kraften i krav och förfrågningar."
+    },
+    {
+      "exerciseId": "IT-MOD-11-Q001",
+      "articleId": "IT-MOD-11",
+      "claimIds": [
+        "IT-MOD-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilket tempus används i modern italienska för att uttrycka 'framtid i dåtid' (futuro nel passato) i bisatsen efter ett dåtidsverb?",
+      "options": [
+        {
+          "text": "Condizionale passato (t.ex. 'Ha detto che sarebbe venuto').",
+          "correct": true,
+          "feedback": "Korrekt! Condizionale passato kodar framtida handlingar sedda från en dåtida referenspunkt."
+        },
+        {
+          "text": "Condizionale presente (t.ex. 'Ha detto che verrebbe').",
+          "correct": false,
+          "feedback": "Condizionale presente kan inte uttrycka futuro nel passato i standarditalienska."
+        },
+        {
+          "text": "Indicativo futuro (t.ex. 'Ha detto che verrà').",
+          "correct": false,
+          "feedback": "Futuro semplice används endast om händelsen fortfarande ligger i framtiden från talögonblicket."
+        }
+      ],
+      "solution": "Condizionale passato (t.ex. 'Ha detto che sarebbe venuto').",
+      "explanation": "Framtid sedd ur det förflutnas perspektiv uttrycks i italienskan med condizionale passato."
+    },
+    {
+      "exerciseId": "IT-MOD-11-Q002",
+      "articleId": "IT-MOD-11",
+      "claimIds": [
+        "IT-MOD-11-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad uttrycker meningen 'Avrei voluto parlarti, ma non c'era tempo'?",
+      "options": [
+        {
+          "text": "En orealiserad, förfelad avsikt i det förflutna.",
+          "correct": true,
+          "feedback": "Korrekt! Condizionale passato av modalverb (volere, dovere, potere) signalerar att handlingen inte blev av."
+        },
+        {
+          "text": "En framtida plan som är garanterad att genomföras.",
+          "correct": false,
+          "feedback": "Formen refererar till en förfluten avsikt som inte förverkligades."
+        },
+        {
+          "text": "En befallning riktad till samtalspartnern.",
+          "correct": false,
+          "feedback": "Det är inget imperativt yttrande."
+        }
+      ],
+      "solution": "En orealiserad, förfelad avsikt i det förflutna.",
+      "explanation": "Modalverb i condizionale passato markerar att avsikten förblev orealiserad i dåtiden."
+    },
+    {
+      "exerciseId": "IT-MOD-12-Q001",
+      "articleId": "IT-MOD-12",
+      "claimIds": [
+        "IT-MOD-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilken är den korrekta formen för positiv imperativ i 2:a person singular (tu) för verbet 'parlare' respektive 'scrivere'?",
+      "options": [
+        {
+          "text": "Parla! (med -a för -are) och Scrivi! (med -i för -ere).",
+          "correct": true,
+          "feedback": "Korrekt! I 2sg imperativ har -are-verb ändelsen -a, medan -ere/-ire-verb har ändelsen -i."
+        },
+        {
+          "text": "Parli! och Scriva!.",
+          "correct": false,
+          "feedback": "Dessa är congiuntivo-former för artigt tilltal (Lei)."
+        },
+        {
+          "text": "Parli! och Scrivi!.",
+          "correct": false,
+          "feedback": "Parla är 2sg imperativ för -are."
+        }
+      ],
+      "solution": "Parla! (med -a för -are) och Scrivi! (med -i för -ere).",
+      "explanation": "Positiv imperativ för 'tu' tar -a för första konjugationen och -i för andra och tredje konjugationen."
+    },
+    {
+      "exerciseId": "IT-MOD-12-Q002",
+      "articleId": "IT-MOD-12",
+      "claimIds": [
+        "IT-MOD-12-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad händer fonologiskt och ortografiskt när det korta imperativet 'di'' (av dire) förbinds med klitiska pronomenet 'mi'?",
+      "options": [
+        {
+          "text": "Konsonantfördubbling uppstår och formerna smälter samman till 'dimmi'.",
+          "correct": true,
+          "feedback": "Korrekt! De enstaviga formerna va', da', fa', sta', di' orsakar syntaktisk geminering (dimmi, fammi)."
+        },
+        {
+          "text": "Pronomenet placeras framför verbet ('mi di'').",
+          "correct": false,
+          "feedback": "Vid positiv imperativ är enklis obligatorisk."
+        },
+        {
+          "text": "Det skrivs med bindestreck ('di'-mi').",
+          "correct": false,
+          "feedback": "Italienska sammanfogar klitika utan bindestreck."
+        }
+      ],
+      "solution": "Konsonantfördubbling uppstår och formerna smälter samman till 'dimmi'.",
+      "explanation": "Enstaviga imperativer på vokal triggar konsonantfördubbling vid fusion med enklitiska pronomen."
     }
   ]
 }

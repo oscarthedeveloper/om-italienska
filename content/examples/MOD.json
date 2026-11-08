@@ -277,6 +277,126 @@
       "swedish": "Det är absolut nödvändigt att vi fattar ett beslut före ikväll.",
       "context": "Congiuntivo efter opersonligt uttryck (è necessario che).",
       "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-MOD-08-EX001",
+      "articleId": "IT-MOD-08",
+      "italian": "Cerchiamo un appartamento in centro che abbia almeno due camere da letto.",
+      "swedish": "Vi söker en lägenhet i centrum som har minst två sovrum.",
+      "context": "Congiuntivo i relativsats med icke-specifik antecedent (en hypotetisk sökt lägenhet).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-MOD-08-EX002",
+      "articleId": "IT-MOD-08",
+      "italian": "Benché fosse molto stanco dopo il lungo viaggio, ha voluto finire la relazione.",
+      "swedish": "Även om han var mycket trött efter den långa resan, ville han avsluta rapporten.",
+      "context": "Congiuntivo efter den koncessiva konjunktionen benché.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-08-EX003",
+      "articleId": "IT-MOD-08",
+      "italian": "Ti ho chiamato subito affinché tu potessi organizzare la partenza con calma.",
+      "swedish": "Jag ringde dig genast så att du kunde organisera avfärden i lugn och ro.",
+      "context": "Congiuntivo i final bisats introducerad av affinché.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-MOD-09-EX001",
+      "articleId": "IT-MOD-09",
+      "italian": "Magari potessimo trascorrere le prossime vacanze insieme in Sicilia!",
+      "swedish": "Om vi ändå kunde tillbringa nästa semester tillsammans på Sicilien!",
+      "context": "Självständigt optativt congiuntivo med magari som uttrycker en stark önskan.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-09-EX002",
+      "articleId": "IT-MOD-09",
+      "italian": "Prego, signora Rossi, entri pure e si accomodi in salotto.",
+      "swedish": "Varsågod, fru Rossi, kom gärna in och slå er ner i vardagsrummet.",
+      "context": "Jussivt congiuntivo för artig uppmaning (hövlighetsimperativ) till 3:e person (Lei).",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997"
+    },
+    {
+      "exampleId": "IT-MOD-09-EX003",
+      "articleId": "IT-MOD-09",
+      "italian": "Non risponde al telefono da ore: che gli sia successo qualcosa di grave?",
+      "swedish": "Han svarar inte i telefon på flera timmar: tänk om något allvarligt har hänt honom?",
+      "context": "Dubitativt congiuntivo som uttrycker misstanke och oro i en che-fråga.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-MOD-10-EX001",
+      "articleId": "IT-MOD-10",
+      "italian": "Vorrei ordinare un piatto di pasta al pomodoro e un bicchiere di vino bianco.",
+      "swedish": "Jag skulle vilja beställa en tallrik pasta med tomatsås och ett glas vitt vin.",
+      "context": "Condizionale di cortesia som dämpar en begäran vid beställning.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-10-EX002",
+      "articleId": "IT-MOD-10",
+      "italian": "Secondo le ultime notizie dell'agenzia, il ministro rassegnerebbe le dimissioni.",
+      "swedish": "Enligt byråns senaste nyheter lär ministern lämna in sin avskedsansökan.",
+      "context": "Journalistisk konditionalis för icke-bekräftade uppgifter.",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997"
+    },
+    {
+      "exampleId": "IT-MOD-10-EX003",
+      "articleId": "IT-MOD-10",
+      "italian": "Se Marco studiasse con maggiore costanza, supererebbe brillantemente l'esame.",
+      "swedish": "Om Marco studerade med större uthållighet skulle han klara tentamen briljant.",
+      "context": "Condizionale presente som apodosis i hypotetisk period typ II.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-MOD-11-EX001",
+      "articleId": "IT-MOD-11",
+      "italian": "Marco mi aveva promesso che sarebbe venuto a trovarmi prima del weekend.",
+      "swedish": "Marco hade lovat mig att han skulle komma och hälsa på mig före helgen.",
+      "context": "Condizionale passato uttrycker framtid i förhållande till ett dåtida löfte (futuro nel passato).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-MOD-11-EX002",
+      "articleId": "IT-MOD-11",
+      "italian": "Avrei voluto comprare quel bellissimo quadro, ma costava davvero troppo.",
+      "swedish": "Jag hade velat köpa den där vackra tavlan, men den kostade verkligen alldeles för mycket.",
+      "context": "Condizionale passato uttrycker en orealiserad dåtida vilja/avsikt.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-11-EX003",
+      "articleId": "IT-MOD-11",
+      "italian": "Se i soccorritori fossero arrivati subito, l'edificio non sarebbe crollato del tutto.",
+      "swedish": "Om räddningspersonalen hade kommit genast, skulle byggnaden inte ha rasat helt och hållet.",
+      "context": "Condizionale passato i apodosisen av en hypotetisk period typ III.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-MOD-12-EX001",
+      "articleId": "IT-MOD-12",
+      "italian": "Ascolta attentamente le mie parole e cerca di comprendere la situazione!",
+      "swedish": "Lyssna uppmärksamt på mina ord och försök förstå situationen!",
+      "context": "Positiv imperativ för 2:a person singular (tu) av regelbundna verb (ascolta, cerca).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-MOD-12-EX002",
+      "articleId": "IT-MOD-12",
+      "italian": "Prego, entri pure, Dottore, e mi dica tutto ciò che è successo.",
+      "swedish": "Varsågod, kom in Doktorn, och säg mig allt som har hänt.",
+      "context": "Hövlighetsimperativ för Lei uttryckt med congiuntivo presente (entri, dica).",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997"
+    },
+    {
+      "exampleId": "IT-MOD-12-EX003",
+      "articleId": "IT-MOD-12",
+      "italian": "Dimmi subito tutta la verità e fammi vedere i documenti riservati!",
+      "swedish": "Säg mig genast hela sanningen och låt mig se de konfidentiella dokumenten!",
+      "context": "Enstavig apokoperad imperativ (di' + mi = dimmi, fa' + mi = fammi) med syntaktisk geminering.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
     }
   ]
 }
