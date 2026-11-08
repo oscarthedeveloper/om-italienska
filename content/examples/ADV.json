@@ -161,6 +161,168 @@
       "swedish": "Gillar du att åka till Rom? - Ja, jag åker dit varje gång jag kan.",
       "context": "Pronominalisering av rumsadverbial med klitiska ci.",
       "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-ADV-07-EX001",
+      "articleId": "IT-ADV-07",
+      "moduleId": "ADV",
+      "italian": "Queste ragazze straniere sono molto brave a parlare l'italiano.",
+      "swedish": "Dessa utländska flickor är mycket duktiga på att tala italienska.",
+      "context": "Invariabelt gradadverb molto framför adjektivet brave.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-07-EX002",
+      "articleId": "IT-ADV-07",
+      "moduleId": "ADV",
+      "italian": "Non sono affatto d'accordo con la decisione presa dalla commissione.",
+      "swedish": "Jag håller inte alls med om beslutet som kommissionen fattade.",
+      "context": "Affatto med negation förstärker 'inte alls'.",
+      "sourceId": "SRC-TRECCANI-AVVERBIO"
+    },
+    {
+      "exampleId": "IT-ADV-07-EX003",
+      "articleId": "IT-ADV-07",
+      "moduleId": "ADV",
+      "italian": "Abbiamo camminato abbastanza per oggi; adesso possiamo riposarci.",
+      "swedish": "Vi har gått tillräckligt för idag; nu kan vi vila oss.",
+      "context": "Abbastanza som gradadverb till verbet camminato.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-ADV-08-EX001",
+      "articleId": "IT-ADV-08",
+      "moduleId": "ADV",
+      "italian": "Marco suona il pianoforte molto meglio di suo fratello minore.",
+      "swedish": "Marco spelar piano mycket bättre än sin lillebror.",
+      "context": "Suppletiv komparativ meglio (av bene) med jämförelseled di.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-08-EX002",
+      "articleId": "IT-ADV-08",
+      "moduleId": "ADV",
+      "italian": "Le cose sono andate peggio del previsto durante la trattativa sindacale.",
+      "swedish": "Saker och ting gick sämre än väntat under fackförhandlingen.",
+      "context": "Suppletiv komparativ peggio (av male).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-ADV-08-EX003",
+      "articleId": "IT-ADV-08",
+      "moduleId": "ADV",
+      "italian": "L'atleta ha corso velocissimamente per battere il record nazionale.",
+      "swedish": "Friidrottaren sprang ytterst snabbt för att slå det nationella rekordet.",
+      "context": "Absolut superlativ på -issimamente.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-ADV-09-EX001",
+      "articleId": "IT-ADV-09",
+      "moduleId": "ADV",
+      "italian": "Anche Marco è venuto alla riunione per esprimere la sua opinione.",
+      "swedish": "Även Marco kom till mötet för att uttrycka sin åsikt.",
+      "context": "Fokuspartikeln anche fokuserar subjektet Marco.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-ADV-09-EX002",
+      "articleId": "IT-ADV-09",
+      "moduleId": "ADV",
+      "italian": "Non ho incontrato nemmeno uno dei miei vecchi colleghi di lavoro.",
+      "swedish": "Jag träffade inte ens en enda av mina gamla arbetskamrater.",
+      "context": "Dubbelnegation med postverbal fokuspartikel nemmeno.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-09-EX003",
+      "articleId": "IT-ADV-09",
+      "moduleId": "ADV",
+      "italian": "È proprio questo il libro raro che cercavo da tanti mesi.",
+      "swedish": "Det är precis den här sällsynta boken som jag letade efter i så många månader.",
+      "context": "Proprio som specifikator och identifikationsfokuserare.",
+      "sourceId": "SRC-TRECCANI-AVVERBIO"
+    },
+    {
+      "exampleId": "IT-ADV-10-EX001",
+      "articleId": "IT-ADV-10",
+      "moduleId": "ADV",
+      "italian": "Purtroppo, non siamo riusciti a trovare i biglietti per il concerto.",
+      "swedish": "Tyvärr lyckades vi inte hitta biljetter till konserten.",
+      "context": "Evaluativt satsadverbial purtroppo i perifer position med komma.",
+      "sourceId": "SRC-CINQUE-1999"
+    },
+    {
+      "exampleId": "IT-ADV-10-EX002",
+      "articleId": "IT-ADV-10",
+      "moduleId": "ADV",
+      "italian": "Non è mica facile superare un concorso pubblico così selettivo!",
+      "swedish": "Det är faktiskt inte alls lätt att klara ett så selektivt statligt prov!",
+      "context": "Presuppositionell modalpartikel mica med non.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-10-EX003",
+      "articleId": "IT-ADV-10",
+      "moduleId": "ADV",
+      "italian": "Probabilmente domani il tempo migliorerà su tutta la penisola.",
+      "swedish": "Förmodligen kommer vädret att bli bättre i morgon över hela halvön.",
+      "context": "Epistemiskt satsadverb probabilmente.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-ADV-11-EX001",
+      "articleId": "IT-ADV-11",
+      "moduleId": "ADV",
+      "italian": "Hai capito la lezione? - Sì, l'ho capita perfettamente.",
+      "swedish": "Har du förstått lektionen? - Ja, jag har förstått den perfekt.",
+      "context": "Holofrastisk bekräftelse med accentuerat sì.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-11-EX002",
+      "articleId": "IT-ADV-11",
+      "moduleId": "ADV",
+      "italian": "Dobbiamo partire presto domani. - Già, hai perfettamente ragione.",
+      "swedish": "Vi måste resa tidigt i morgon. - Ja just det, du har helt rätt.",
+      "context": "Samtalsbekräftande partikel già.",
+      "sourceId": "SRC-TRECCANI-AVVERBIO"
+    },
+    {
+      "exampleId": "IT-ADV-11-EX003",
+      "articleId": "IT-ADV-11",
+      "moduleId": "ADV",
+      "italian": "Ecco i documenti ufficiali che dovevi firmare prima della scadenza.",
+      "swedish": "Här är de officiella dokumenten som du skulle underteckna före tidsfristen.",
+      "context": "Presentativ partikel ecco med nominalfras.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-ADV-12-EX001",
+      "articleId": "IT-ADV-12",
+      "moduleId": "ADV",
+      "italian": "A poco a poco la nebbia fitta si è diradata sulle colline toscane.",
+      "swedish": "Så småningom skingrades den täta dimman över de toskanska kullarna.",
+      "context": "Adverbiell lokution a poco a poco.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-12-EX002",
+      "articleId": "IT-ADV-12",
+      "moduleId": "ADV",
+      "italian": "Di punto in bianco ha deciso di cambiare lavoro e trasferirsi all'estero.",
+      "swedish": "Helt plötsligt bestämde han sig för att byta jobb och flytta utomlands.",
+      "context": "Idiomatisk lokution di punto in bianco (helt apropå / utan förvarning).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-ADV-12-EX003",
+      "articleId": "IT-ADV-12",
+      "moduleId": "ADV",
+      "italian": "I ragazzi hanno svolto il compito in fretta e furia prima di uscire.",
+      "swedish": "Ungdomarna gjorde uppgiften i vild hast innan de gick ut.",
+      "context": "Vardaglig expressiv lokution in fretta e furia.",
+      "sourceId": "SRC-TRECCANI-AVVERBIO"
     }
   ]
 }

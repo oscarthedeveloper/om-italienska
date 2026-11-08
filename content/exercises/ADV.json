@@ -407,6 +407,417 @@
       ],
       "solution": "lassù (là + su med konsonantfördubbling)",
       "explanation": "'Là + su' univerberas till 'lassù' med fonologisk fördubbling av s och accent på slutvokalen."
+    },
+    {
+      "exerciseId": "IT-ADV-07-Q001",
+      "articleId": "IT-ADV-07",
+      "claimIds": [
+        "IT-ADV-07-C001",
+        "IT-ADV-07-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Adverb vs. determinativ.",
+      "prompt": "Vilken mening innehåller 'molto' som ett oböjligt adverb?",
+      "options": [
+        {
+          "text": "Le mie cugine sono molto intelligenti (modifierar adjektivet intelligenti)",
+          "correct": true,
+          "feedback": "Korrekt! När molto modifierar ett adjektiv är det ett oböjligt adverb och förblir i formen molto."
+        },
+        {
+          "text": "Ho letto molti libri interessanti quest'anno",
+          "correct": false,
+          "feedback": "Fel. Molti är här ett determinativ som böjs efter libri."
+        },
+        {
+          "text": "In piazza c'erano molte persone",
+          "correct": false,
+          "feedback": "Fel. Molte är ett böjt determinativ."
+        },
+        {
+          "text": "Molti credono a questa leggenda",
+          "correct": false,
+          "feedback": "Fel. Molti är här ett självständigt pronomen."
+        }
+      ],
+      "solution": "Le mie cugine sono molto intelligenti (modifierar adjektivet intelligenti)",
+      "explanation": "Gradadverbet 'molto' är invariabelt när det modifierar adjektiv, verb eller andra adverb."
+    },
+    {
+      "exerciseId": "IT-ADV-07-Q002",
+      "articleId": "IT-ADV-07",
+      "claimIds": [
+        "IT-ADV-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Betydelse hos affatto.",
+      "prompt": "Vad betyder meningen 'Questo problema non è affatto semplice'?",
+      "options": [
+        {
+          "text": "Detta problem är inte alls enkelt",
+          "correct": true,
+          "feedback": "Korrekt! Non... affatto betyder 'inte alls' (stark emfatisk negation)."
+        },
+        {
+          "text": "Detta problem är ganska enkelt",
+          "correct": false,
+          "feedback": "Fel. Affatto med negation betyder inte alls, inte ganska."
+        },
+        {
+          "text": "Detta problem är mycket enkelt",
+          "correct": false,
+          "feedback": "Fel. Betydelsen är nekande."
+        },
+        {
+          "text": "Detta problem har gjorts enkelt",
+          "correct": false,
+          "feedback": "Fel. Affatto är ett gradadverb, inte ett particip av fare här."
+        }
+      ],
+      "solution": "Detta problem är inte alls enkelt",
+      "explanation": "'Non... affatto' uttrycker en total, förstärkt negation: inte alls."
+    },
+    {
+      "exerciseId": "IT-ADV-08-Q001",
+      "articleId": "IT-ADV-08",
+      "claimIds": [
+        "IT-ADV-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Oregelbunden komparation.",
+      "prompt": "Vilken är den korrekta komparativa formen av adverbet 'bene'?",
+      "options": [
+        {
+          "text": "meglio (Marco parla meglio di me)",
+          "correct": true,
+          "feedback": "Korrekt! Adverbet bene har den oregelbundna suppletiva komparativformen meglio (bättre)."
+        },
+        {
+          "text": "più bene",
+          "correct": false,
+          "feedback": "Fel. Più bene är ett grovt fel i standarditalienska."
+        },
+        {
+          "text": "migliore",
+          "correct": false,
+          "feedback": "Fel. Migliore är komparativformen av adjektivet buono, inte adverbet bene."
+        },
+        {
+          "text": "benissimo",
+          "correct": false,
+          "feedback": "Fel. Benissimo är absolut superlativ, inte komparativ."
+        }
+      ],
+      "solution": "meglio (Marco parla meglio di me)",
+      "explanation": "Adverbet 'bene' kompareras med suppletivformen 'meglio'; adjektivet 'buono' kompareras med 'migliore'."
+    },
+    {
+      "exerciseId": "IT-ADV-08-Q002",
+      "articleId": "IT-ADV-08",
+      "claimIds": [
+        "IT-ADV-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Oregelbunden komparation av male.",
+      "prompt": "Vilken är den korrekta komparativa adverbformen som betyder 'sämre' vid modifiering av verb?",
+      "options": [
+        {
+          "text": "peggio (Le cose sono andate peggio del previsto)",
+          "correct": true,
+          "feedback": "Korrekt! Adverbet male bildar komparativen peggio."
+        },
+        {
+          "text": "più male",
+          "correct": false,
+          "feedback": "Fel. Più male undviks i standardnorm till förmån för peggio."
+        },
+        {
+          "text": "peggiore",
+          "correct": false,
+          "feedback": "Fel. Peggiore är komparativ av adjektivet cattivo."
+        },
+        {
+          "text": "malissimo",
+          "correct": false,
+          "feedback": "Fel. Malissimo är absolut superlativ."
+        }
+      ],
+      "solution": "peggio (Le cose sono andate peggio del previsto)",
+      "explanation": "Adverbet 'male' har den suppletiva komparativformen 'peggio' (sämre)."
+    },
+    {
+      "exerciseId": "IT-ADV-09-Q001",
+      "articleId": "IT-ADV-09",
+      "claimIds": [
+        "IT-ADV-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Räckvidd hos fokuspartikeln anche.",
+      "prompt": "Vad är skillnaden i betydelse mellan sats A: 'Anche Marco ha letto questo libro' och sats B: 'Marco ha letto anche questo libro'?",
+      "options": [
+        {
+          "text": "I sats A fokuseras Marco (andra har läst boken, och även Marco); i sats B fokuseras boken (Marco har läst andra böcker, och även denna)",
+          "correct": true,
+          "feedback": "Korrekt! Fokuspartikeln anche har räckvidd över det element som omedelbart följer efter den."
+        },
+        {
+          "text": "Det finns ingen betydelseskillnad, ordföljden är helt fri",
+          "correct": false,
+          "feedback": "Fel. Fokuspartiklar ändrar räckvidd beroende på position."
+        },
+        {
+          "text": "Sats B är agrammatisk på standarditalienska",
+          "correct": false,
+          "feedback": "Fel. Båda satserna är helt korrekta med olika fokus."
+        },
+        {
+          "text": "I sats A betyder anche 'bara'",
+          "correct": false,
+          "feedback": "Fel. Anche betyder även/också."
+        }
+      ],
+      "solution": "I sats A fokuseras Marco (andra har läst boken, och även Marco); i sats B fokuseras boken (Marco har läst andra böcker, och även denna)",
+      "explanation": "Fokuspartiklar styr informationsfokus över det omedelbart efterföljande konstituenten (scope)."
+    },
+    {
+      "exerciseId": "IT-ADV-09-Q002",
+      "articleId": "IT-ADV-09",
+      "claimIds": [
+        "IT-ADV-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Negativa fokuspartiklar.",
+      "prompt": "Hur formuleras meningen 'Inte ens Marco kom till festen' med 'nemmeno' i initial position?",
+      "options": [
+        {
+          "text": "Nemmeno Marco è venuto alla festa (utan non)",
+          "correct": true,
+          "feedback": "Korrekt! När nemmeno står initialt före verbet utelämnas negationen non."
+        },
+        {
+          "text": "Non nemmeno Marco è venuto alla festa",
+          "correct": false,
+          "feedback": "Fel. Non kan inte stå före initialt nemmeno."
+        },
+        {
+          "text": "Nemmeno Marco non è venuto alla festa",
+          "correct": false,
+          "feedback": "Fel. Dubbelnegation med non används endast när partikeln står efter verbet."
+        },
+        {
+          "text": "Marco nemmeno è venuto non",
+          "correct": false,
+          "feedback": "Fel. Felaktig ordföljd."
+        }
+      ],
+      "solution": "Nemmeno Marco è venuto alla festa (utan non)",
+      "explanation": "Vid preverbal placering av negativa ord som 'nemmeno, neanche, nessuno' faller negationen 'non' bort."
+    },
+    {
+      "exerciseId": "IT-ADV-10-Q001",
+      "articleId": "IT-ADV-10",
+      "claimIds": [
+        "IT-ADV-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Funktionen hos modalpartikeln mica.",
+      "prompt": "Vad förmedlar modalpartikeln 'mica' i meningen 'Non sono mica sordo!'?",
+      "options": [
+        {
+          "text": "Den tillbakavisar en implicit förmodan hos lyssnaren (Jag är väl faktiskt inte döv!)",
+          "correct": true,
+          "feedback": "Korrekt! Mica används för att avvisa ett antagande som talaren uppfattar att samtalspartnern gör."
+        },
+        {
+          "text": "Den uttrycker att talaren är döv till hälften",
+          "correct": false,
+          "feedback": "Fel. Mica är en presuppositionell modalpartikel, inte en kvantitet."
+        },
+        {
+          "text": "Den betyder att talaren kanske är döv",
+          "correct": false,
+          "feedback": "Fel. Betydelsen är bestämt nekande."
+        },
+        {
+          "text": "Den fungerar som ett tidsadverb för 'nyss'",
+          "correct": false,
+          "feedback": "Fel. Det är apenas funktion."
+        }
+      ],
+      "solution": "Den tillbakavisar en implicit förmodan hos lyssnaren (Jag är väl faktiskt inte döv!)",
+      "explanation": "'Mica' är en presuppositionell negation som bemöter en motpartens förväntan eller antagande."
+    },
+    {
+      "exerciseId": "IT-ADV-10-Q002",
+      "articleId": "IT-ADV-10",
+      "claimIds": [
+        "IT-ADV-10-C001",
+        "IT-ADV-10-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Satsadverbial och interpunktion.",
+      "prompt": "Vilken mening är ortografiskt och syntaktiskt bäst strukturerad för ett evaluativt satsadverbial?",
+      "options": [
+        {
+          "text": "Purtroppo, il treno ha accumulato un ritardo notevole",
+          "correct": true,
+          "feedback": "Korrekt! Satsadverbial i initial position avskiljs regelmässigt med kommatecken."
+        },
+        {
+          "text": "Purtroppo il treno ha accumulato non un ritardo",
+          "correct": false,
+          "feedback": "Fel. Felaktig negationsplacering."
+        },
+        {
+          "text": "Il purtroppo treno ha accumulato un ritardo",
+          "correct": false,
+          "feedback": "Fel. Satsadverbial kan inte kilas in mellan artikel och substantiv."
+        },
+        {
+          "text": "Il treno ha purtroppo accumulato senza ritardo",
+          "correct": false,
+          "feedback": "Fel. Motsägelsefull sats."
+        }
+      ],
+      "solution": "Purtroppo, il treno ha accumulato un ritardo notevole",
+      "explanation": "Satsadverbial som uttrycker talarattityd ställs typiskt i periferin och markeras med kommatecken."
+    },
+    {
+      "exerciseId": "IT-ADV-11-Q001",
+      "articleId": "IT-ADV-11",
+      "claimIds": [
+        "IT-ADV-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Ortografi vid responsordet sì.",
+      "prompt": "Varför skrivs det jakande svaret 'sì' alltid med grav accent på italienska?",
+      "options": [
+        {
+          "text": "För att grafiskt skilja det från den obetonade reflexiva och opersonliga klitiska partikeln si",
+          "correct": true,
+          "feedback": "Korrekt! Accenten markerar distinktionen mellan adverbialt sì (ja) och klitiskt si (sig/man)."
+        },
+        {
+          "text": "Därför att ordet har tre stavelser",
+          "correct": false,
+          "feedback": "Fel. Sì är en enstavig form."
+        },
+        {
+          "text": "Därför att alla italienska ord som slutar på i har accent",
+          "correct": false,
+          "feedback": "Fel. De flesta ord på -i har ingen grafisk accent (t.ex. qui, lupi, oggi)."
+        },
+        {
+          "text": "Därför att det härstammar från franskans oui",
+          "correct": false,
+          "feedback": "Fel. Det härstammar från latinets sic."
+        }
+      ],
+      "solution": "För att grafiskt skilja det från den obetonade reflexiva och opersonliga klitiska partikeln si",
+      "explanation": "Grafisk accent används differentierande på enstaviga homografer: 'sì' (ja) mot 'si' (klitiskt pronomen)."
+    },
+    {
+      "exerciseId": "IT-ADV-11-Q002",
+      "articleId": "IT-ADV-11",
+      "claimIds": [
+        "IT-ADV-11-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Optativt magari.",
+      "prompt": "Vad uttrycker utropet 'Magari!' som respons på frågan 'Verrai anche tu in vacanza con noi in Italia'?",
+      "options": [
+        {
+          "text": "Ett intensivt önskemål ('Om det ändå vore så! / Det skulle jag verkligen önska!')",
+          "correct": true,
+          "feedback": "Korrekt! Magari! som fristående respons uttrycker en stark optativ önskan om något eftertraktat."
+        },
+        {
+          "text": "Ett bestämt nej ('Aldrig i livet!')",
+          "correct": false,
+          "feedback": "Fel. Magari är positivt och önskande."
+        },
+        {
+          "text": "Att talaren är arg och vill vara ensam",
+          "correct": false,
+          "feedback": "Fel. Det har ingen sådan betydelse."
+        },
+        {
+          "text": "Att resan redan är avslutad",
+          "correct": false,
+          "feedback": "Fel. Det refererar till en hypotetisk framtid."
+        }
+      ],
+      "solution": "Ett intensivt önskemål ('Om det ändå vore så! / Det skulle jag verkligen önska!')",
+      "explanation": "'Magari!' som fristående interjektion uttrycker en stark, ofta drömmande önskan (motsvarande engelskans 'I wish!' eller svenskans 'Om det ändå vore så!')."
+    },
+    {
+      "exerciseId": "IT-ADV-12-Q001",
+      "articleId": "IT-ADV-12",
+      "claimIds": [
+        "IT-ADV-12-C001",
+        "IT-ADV-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Egenskaper hos adverbiella lokutioner.",
+      "prompt": "Vad kännetecknar en adverbiell lokution (locuzione avverbiale) som 'di punto in bianco'?",
+      "options": [
+        {
+          "text": "Det är en lexikaliserad flerordsenhet med fast ordningsföljd som fungerar syntaktiskt som ett enhetligt adverb och inte kan böjas eller modifieras internt",
+          "correct": true,
+          "feedback": "Korrekt! Adverbiella lokutioner är fasta grammatikaliserade fraser."
+        },
+        {
+          "text": "Den måste kongruera i genus med satsens subjekt",
+          "correct": false,
+          "feedback": "Fel. Adverbiella uttryck är oböjliga."
+        },
+        {
+          "text": "Den kan endast användas i slutet av en mening",
+          "correct": false,
+          "feedback": "Fel. Lokutioner kan inta olika syntaktiska positioner."
+        },
+        {
+          "text": "Den består alltid av ett enda långt ord på -mente",
+          "correct": false,
+          "feedback": "Fel. En lokution består av flera separata ord."
+        }
+      ],
+      "solution": "Det är en lexikaliserad flerordsenhet med fast ordningsföljd som fungerar syntaktiskt som ett enhetligt adverb och inte kan böjas eller modifieras internt",
+      "explanation": "Adverbiella lokutioner är stelnade frasala konstruktioner som bildar en semantisk och syntaktisk helhet."
+    },
+    {
+      "exerciseId": "IT-ADV-12-Q002",
+      "articleId": "IT-ADV-12",
+      "claimIds": [
+        "IT-ADV-12-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Idiomatisk tolkning av italienska lokutioner.",
+      "prompt": "Vad betyder det italienska idiomatiska uttrycket 'parlare a vanvera'?",
+      "options": [
+        {
+          "text": "Prata strunt / prata oövertänkt och utan eftertanke",
+          "correct": true,
+          "feedback": "Korrekt! Parlare a vanvera betyder att prata i nattmössan eller prata utan att tänka sig för."
+        },
+        {
+          "text": "Tala mycket högt och skrika",
+          "correct": false,
+          "feedback": "Fel. Att skrika högt heter parlare/gridare a squarciagola."
+        },
+        {
+          "text": "Tala i hemlighet mellan fyra ögon",
+          "correct": false,
+          "feedback": "Fel. Det heter parlare a quattr'occhi."
+        },
+        {
+          "text": "Tala ett främmande språk flytande",
+          "correct": false,
+          "feedback": "Fel. Det heter parlare correntemente."
+        }
+      ],
+      "solution": "Prata strunt / prata oövertänkt och utan eftertanke",
+      "explanation": "'A vanvera' är en idiomatisk adverbiell lokution som betyder 'utan eftertanke / på måfå / struntprat'."
     }
   ]
 }

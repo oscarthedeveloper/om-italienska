@@ -1,47 +1,21 @@
-# Om-Italienska — Nästa steg och återupptagningspunkt (NEXT.md)
+# Nästa etapp: Batch 35 — Start av Produktionsvåg 3 (Modul MOD Del 1: IT-MOD-01..06)
 
-Detta dokument anger den exakta återupptagningspunkten för nästa session/etapp.
+## Mål
+Inleda **Produktionsvåg 3: Satslära, modalitet och hypotax** genom att producera den första delbatchen i **Modul MOD (Modus och modalitet)**: artiklarna `IT-MOD-01` t.o.m. `IT-MOD-06` (6 artiklar: grundläggande modusdefinition, congiuntivo presente, passato, imperfetto, trapassato samt styrande matrispredikat).
 
----
+## Omfattning i Batch 35
+1. **IT-MOD-01: Modus och modalitet** (Epistemisk, deontisk och dynamisk modalitet; modusens indelning: finita modi vs. infinita modi; talarattityd och verklighetsgrad).
+2. **IT-MOD-02: Congiuntivo presente** (Böjningsmönster för -are, -ere, -ire; oregelbundna verb abbia, sia, vada, faccia, sappia; samtida händelse i presens).
+3. **IT-MOD-03: Congiuntivo passato** (Sammansatt form: congiuntivo presente av avere/essere + participio passato; föregående handling i nutidskontext).
+4. **IT-MOD-04: Congiuntivo imperfetto** (Böjningsmönster på -assi, -essi, -issi; historiska rötter och oregelbundenheter fosse, desse, stesse, facesse; dåtidssammanhang och hypotetiska konstruktioner).
+5. **IT-MOD-05: Congiuntivo trapassato** (Sammansatt form: congiuntivo imperfetto av avere/essere + participio passato; föregående handling i dåtidskontext; kontrafaktiska villkorssatser).
+6. **IT-MOD-06: Congiuntivo efter styrande predikat** (Klassificering av matrisverb: vilje- och önskeverb, känslouttryck, tvivel och osäkerhet, opersonliga uttryck *è necessario che / bisogna che*).
 
-## 1. Aktuell etapp: Fas 4, Batch 33 avslutad (Modul ADV Del 1: IT-ADV-01 t.o.m. IT-ADV-06 klara!)
-
-Sex artiklar om adverbklassificering, ordföljd och spatial/temporal deixis i **Modul ADV (Adverb och adverbial)** är nu fullständigt författade, granskade och validerade:
-- `IT-ADV-01` (Adverbens klasser: semantisk och formell indelning; modifiering av verb, adjektiv, adverb och satser)
-- `IT-ADV-02` (Adverb på -mente: härledning från femininum singular, apokope vid -le/-re och semantiska restriktioner)
-- `IT-ADV-03` (Adverbiella adjektiv: fasta kollokationer som parlare chiaro, correre forte, costare caro; absolut invariabilitet)
-- `IT-ADV-04` (Adverbets placering: obligatorisk interposition mellan hjälpverb och particip vid già/mai/sempre/appena; satsadverb i periferin)
-- `IT-ADV-05` (Tidsadverb: deiktiska tidsankare, fasaspekt med già/ancora/appena/ormai samt dubbelnegation med mai)
-- `IT-ADV-06` (Plats och riktning: qui/qua vs. lì/là, sammansatta former som lassù/laggiù samt pronominalisering med ci)
-
-**Milstolpe i projektet:**
-- Totalt **207 artiklar** av 396 (**52,3 %** av hela referensgrammatiken) är nu producerade och validerade med **0 fel och 0 varningar**.
-- **15 av 31 moduler är 100 % klara:** MET, FON, ORT, NOM, ART, VRB, ADJ, DET, PRO, CLI, NUM, AUX, TAM, VAL, PRE.
-- Databasen omfattar **555 claims**, **650 språkexempel**, **400 övningar** och **70 källor**.
-
----
-
-## 2. Exakt nästa uppgift: Fas 4, Batch 34 (Modul ADV Del 2: IT-ADV-07 t.o.m. IT-ADV-12 — Slutför hela Modul ADV och hela VÅG 2!)
-
-I Batch 34 slutförs Modul ADV med dess återstående 6 artiklar, vilket gör **hela Våg 2 (samtliga 10 syntaktiska moduler) 100 % komplett**:
-1. **`IT-ADV-07` (Grad och mängd):**
-   - *Täckning:* Gradadverb (*molto, poco, abbastanza, troppo, assai, oltremodo*); komparativa modifierare och skalära strukturer; skillnaden mellan adverb och determinativ.
-2. **`IT-ADV-08` (Jämförande adverb):**
-   - *Täckning:* *Più, meno, tanto... quanto, così... come*; oregelbundna komparativer (*meglio, peggio*); absolut superlativ på *-issimamente*.
-3. **`IT-ADV-09` (Fokuspartiklar):**
-   - *Täckning:* *Anche, perfino, persino, neanche, nemmeno, neppure, solo, soltanto, proprio*; räckvidd (*scope*) och informationsstrukturell fokusering.
-4. **`IT-ADV-10` (Satsadverb och modalpartiklar):**
-   - *Täckning:* Epistemiska och evidensiella adverb (*sicuramente, probabilmente, forse, magari, chissà*); evaluativa adverb (*purtroppo, fortunatamente*); pragmatisk räckvidd.
-5. **`IT-ADV-11` (Affirmation, respons och interjektion):**
-   - *Täckning:* Jakande, nekande och responsiva partiklar (*sì, no, già, infatti, mica, affatto, appunto*); negativa polaritetsord.
-6. **`IT-ADV-12` (Adverbiella fraser och lexikalisering):**
-   - *Täckning:* Fasta flerordsuttryck (*a poco a poco, d'un tratto, alla carlona, in fretta e furia*); diakronisk stelning och registerfördelning.
-
----
-
-## 3. Handlingsplan för Batch 34
-1. Berika `content/claims/ADV.json`, `content/examples/ADV.json` och `content/exercises/ADV.json` för `IT-ADV-07` t.o.m. `IT-ADV-12`.
-2. Författa de 6 MDX-filerna enligt tiopunktskontraktet.
-3. Uppdatera status till `drafted` och intern review i `content/registry/articles.json`.
-4. Kör validering (`node scripts/validate-content.js`) — målsättning: 213 artiklar (53,8 %), 0 fel, 0 varningar, 16 moduler 100 % klara och hela Våg 2 fullbordad!
-5. Uppdatera `STATUS.md` och `NEXT.md`, samt committa till git.
+## Arbetsmoment i Batch 35
+1. Berika `content/claims/MOD.json` med 18 atomära claims (3 per artikel) för `IT-MOD-01..06` med källor (GGIC, Serianni, Salvi & Vanelli, Dardano & Trifone).
+2. Berika `content/examples/MOD.json` med 18 granskade exempel (3 per artikel) med fullständiga glosor och svenska översättningar.
+3. Berika `content/exercises/MOD.json` med 12 pedagogiska övningar (2 per artikel) av typen `multiple-choice`.
+4. Författa de 6 MDX-artiklarna i `content/articles/MOD/` enligt tiopunktskontraktet.
+5. Uppdatera status till `"drafted"` i `content/registry/articles.json`.
+6. Köra valideringsskriptet `scripts/validate-content.js` (Mål: 219 artiklar, 0 fel, 0 varningar).
+7. Uppdatera `planning/STATUS.md` och committa till git.

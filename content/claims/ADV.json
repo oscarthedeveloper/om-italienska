@@ -161,6 +161,168 @@
       "sourceId": "SRC-GGIC",
       "chapterOrSection": "Vol. II, s. 440–450",
       "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-07-C001",
+      "articleId": "IT-ADV-07",
+      "moduleId": "ADV",
+      "statement": "Grad- och intensitetsadverb (molto, poco, troppo, abbastanza, tanto, assai, piuttosto) modifierar adjektiv, verb och andra adverb; när de modifierar adjektiv och adverb är de strikt invariabla (Queste ragazze sono molto simpatiche).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §46–54",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-07-C002",
+      "articleId": "IT-ADV-07",
+      "moduleId": "ADV",
+      "statement": "Gradadverbet affatto förstärker negationer i kombination med non (non è affatto vero = det är inte alls sant), men kan i isolerade elliptiska svar ensamt anta nekande betydelse (Niente affatto!).",
+      "sourceId": "SRC-TRECCANI-AVVERBIO",
+      "chapterOrSection": "Voce 'Avverbi di quantità', uso di affatto",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-07-C003",
+      "articleId": "IT-ADV-07",
+      "moduleId": "ADV",
+      "statement": "Syntaktiskt skiljer sig gradadverb från determinativ genom att determinativ bestämmer ett substantiv och kongruerar i genus och numerus (molti libri, molte case), medan adverb saknar nominal böjning.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 8 'Avverbi di quantità vs quantificatori', s. 215–218",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-08-C001",
+      "articleId": "IT-ADV-08",
+      "moduleId": "ADV",
+      "statement": "Jämförande adverb bildas analytiskt med più eller meno (più chiaramente, meno velocemente), men adverben bene och male har oregelbundna suppletiva komparativer: meglio (bättre) och peggio (sämre).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §50–54",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-08-C002",
+      "articleId": "IT-ADV-08",
+      "moduleId": "ADV",
+      "statement": "Jämlikhetskomparativ uttrycks korrelativt med tanto... quanto eller così... come (corre tanto velocemente quanto Marco / corre veloce come Marco).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 8, s. 222–225",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-08-C003",
+      "articleId": "IT-ADV-08",
+      "moduleId": "ADV",
+      "statement": "Adverb kan bilda absolut superlativ antingen genom suffixet -issimamente (velocissimamente, chiarissimamente) eller genom oregelbundna former (benissimo, malissimo).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. V, s. 455–462",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-09-C001",
+      "articleId": "IT-ADV-09",
+      "moduleId": "ADV",
+      "statement": "Fokuspartiklar (anche, pure, solo, soltanto, perfino, persino, proprio, addirittura) styr räckvidden (scope) för informationsfokus i satsen och associeras med det element som omedelbart följer dem.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. V, s. 465–475",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-09-C002",
+      "articleId": "IT-ADV-09",
+      "moduleId": "ADV",
+      "statement": "De negativa fokuspartiklarna neanche, nemmeno och neppure kräver dubbel negation med non när de placeras efter verbet (non ho visto nemmeno lui), men utesluter non vid initial placering (nemmeno lui è venuto).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §58–62",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-09-C003",
+      "articleId": "IT-ADV-09",
+      "moduleId": "ADV",
+      "statement": "Partikeln proprio fungerar som en universell specifikator och fokuserare som preciserar identitet (proprio lui), lokalt läge (proprio qui) eller emfatisk sanningshalt (è proprio vero).",
+      "sourceId": "SRC-TRECCANI-AVVERBIO",
+      "chapterOrSection": "Voce 'Focalizzatori e avverbi di messa a fuoco'",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-10-C001",
+      "articleId": "IT-ADV-10",
+      "moduleId": "ADV",
+      "statement": "Satsadverb (avverbi frasali: sicuramente, probabilmente, forse, purtroppo, fortunatamente) modifierar hela satsens propositionella värde och uttrycker talarens epistemiska sannolikhetsbedömning eller affektiva värdering.",
+      "sourceId": "SRC-CINQUE-1999",
+      "chapterOrSection": "Cap. 1 'Epistemic and evaluative adverbs', s. 15–28",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-10-C002",
+      "articleId": "IT-ADV-10",
+      "moduleId": "ADV",
+      "statement": "Modalpartikeln mica uttrycker presuppositionell negation och vederlägger en explicit eller implicit förväntan hos samtalspartnern (Non è mica facile! = Det är faktiskt inte alls lätt; Mica sono stupido!).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §60–64",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-10-C003",
+      "articleId": "IT-ADV-10",
+      "moduleId": "ADV",
+      "statement": "Satsadverb intar typiskt satsens absoluta periferi (initialt eller finalt) och avgränsas i skrift med kommatecken samt i tal med en tydlig prosodisk paus.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, s. 460–470",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-11-C001",
+      "articleId": "IT-ADV-11",
+      "moduleId": "ADV",
+      "statement": "Partiklarna sì och no fungerar som självständiga holofrastiska responser; sì skrivs obligatoriskt med grav accent för att särskiljas från reflexiva och opersonliga klitikan si, medan det isolerade negationsordet no skiljer sig från preverbala non.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §63–75",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-11-C002",
+      "articleId": "IT-ADV-11",
+      "moduleId": "ADV",
+      "statement": "Partiklarna già, infatti och appunto fungerar i samtalsstrukturen som bekräftande instämmanden till en föregående talares påstående (Già, hai ragione; Infatti, è proprio così).",
+      "sourceId": "SRC-TRECCANI-AVVERBIO",
+      "chapterOrSection": "Voce 'Avverbi olofrastici e di risposta'",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-11-C003",
+      "articleId": "IT-ADV-11",
+      "moduleId": "ADV",
+      "statement": "Presentatören ecco och optativa interjektionen magari fungerar som mångfunktionella diskursmarkörer med deiktisk och modalt önskande funktion (Ecco il treno!; Magari potessi venire!).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 8, s. 226–230",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-12-C001",
+      "articleId": "IT-ADV-12",
+      "moduleId": "ADV",
+      "statement": "Adverbiella lokutioner (locuzioni avverbiali) är fasta flerordsförbindelser som syntaktiskt och semantiskt fungerar som enhetliga adverb (a poco a poco, d'un tratto, in fretta e furia, alla carlona).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §76–85",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-12-C002",
+      "articleId": "IT-ADV-12",
+      "moduleId": "ADV",
+      "statement": "Adverbiella fraser uppvisar hög grad av lexikal stelning och grammatikalisering, vilket innebär att beståndsdelarna inte kan böjas, separeras eller modifieras fritt med interna bestämningar.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. V, s. 475–480",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-12-C003",
+      "articleId": "IT-ADV-12",
+      "moduleId": "ADV",
+      "statement": "Adverbiella lokutioner fördelar sig i italienskan över specifika stilistiska register: idiomatiska vardagsfraser (a casaccio, a vanvera, alla bell'e meglio) kontrasterar mot formella skriftliga lokutioner (in fin dei conti, di proposito, a ragion veduta).",
+      "sourceId": "SRC-TRECCANI-AVVERBIO",
+      "chapterOrSection": "Voce 'Locuzioni avverbiali'",
+      "verificationStatus": "verified"
     }
   ]
 }
