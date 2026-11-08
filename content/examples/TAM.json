@@ -532,6 +532,295 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "exampleId": "IT-TAM-07-EX001",
+      "articleId": "IT-TAM-07",
+      "claimIds": [
+        "IT-TAM-07-C001"
+      ],
+      "italian": "L'anno prossimo l'azienda aprirà una nuova filiale a Torino.",
+      "swedish": "Nästa år kommer företaget att öppna ett nytt filialkontor i Turin.",
+      "analysis": "Aprirà (futuro semplice för planerad och officiellt fastställd framtid).",
+      "context": "Temporalt futurum i formell och officiell information.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-07-EX002",
+      "articleId": "IT-TAM-07",
+      "claimIds": [
+        "IT-TAM-07-C002"
+      ],
+      "italian": "Chi bussa alla porta a quest'ora? Sarà il postino.",
+      "swedish": "Vem knackar på dörren vid den här tiden? Det är nog brevbäraren.",
+      "analysis": "Sarà (epistemiskt futurum som uttrycker antagande/förmodan i nuet).",
+      "context": "Epistemisk framtid i samtalsdialog.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-07-EX003",
+      "articleId": "IT-TAM-07",
+      "claimIds": [
+        "IT-TAM-07-C003"
+      ],
+      "italian": "Sarà pure bravo come dicono, ma a me non convince affatto.",
+      "swedish": "Han må för all del vara så duktig som de säger, men mig övertygar han inte alls.",
+      "analysis": "Sarà pure (konsessivt futurum som medger ett påstående som utgångspunkt).",
+      "context": "Konsessiv modalanvändning av futurum.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-08-EX001",
+      "articleId": "IT-TAM-08",
+      "claimIds": [
+        "IT-TAM-08-C001"
+      ],
+      "italian": "Quando avrò superato tutti gli esami, farò un lungo viaggio.",
+      "swedish": "När jag har klarat alla tentor ska jag göra en lång resa.",
+      "analysis": "Avrò superato (futuro anteriore anger förtidighet i relation till framtidshandlingen farò).",
+      "context": "Framtida förtidighet i temporal bisats.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-08-EX002",
+      "articleId": "IT-TAM-08",
+      "claimIds": [
+        "IT-TAM-08-C002"
+      ],
+      "italian": "Non trovo più le chiavi: le avrò dimenticate sul tavolo dell'ufficio.",
+      "swedish": "Jag hittar inte nycklarna längre: jag har nog glömt dem på kontorsbordet.",
+      "analysis": "Le avrò dimenticate (epistemiskt futuro anteriore som uttrycker förmodan om en förfluten handling).",
+      "context": "Epistemisk rekonstruktion av förflutenhet.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-08-EX003",
+      "articleId": "IT-TAM-08",
+      "claimIds": [
+        "IT-TAM-08-C003"
+      ],
+      "italian": "Appena avremo ricevuto la conferma ufficiale, vi contatteremo.",
+      "swedish": "Så snart vi har tagit emot den officiella bekräftelsen kommer vi att kontakta er.",
+      "analysis": "Appena avremo ricevuto (futuro anteriore inlett av appena med huvudsats i futurum).",
+      "context": "Underordnad temporalsats med framtidsreferens.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-10-EX001",
+      "articleId": "IT-TAM-10",
+      "claimIds": [
+        "IT-TAM-10-C001"
+      ],
+      "italian": "Marco ha corso nel parco per due ore senza fermarsi.",
+      "swedish": "Marco sprang i parken i två timmar utan att stanna.",
+      "analysis": "Ha corso per due ore (atelisk aktivitet som är kompatibel med varaktighetsadverbial med per).",
+      "context": "Atelisk aktivitet (attività) testad med per.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-10-EX002",
+      "articleId": "IT-TAM-10",
+      "claimIds": [
+        "IT-TAM-10-C002",
+        "IT-TAM-10-C003"
+      ],
+      "italian": "L'architetto ha costruito il ponte in sei mesi.",
+      "swedish": "Arkitekten byggde bron på sex månader.",
+      "analysis": "Ha costruito il ponte in sei mesi (teliskt fullbordande / accomplishment testat med in).",
+      "context": "Telisk klassifikation med in X tempo.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-10-EX003",
+      "articleId": "IT-TAM-10",
+      "claimIds": [
+        "IT-TAM-10-C002"
+      ],
+      "italian": "Il vaso è caduto e si è rotto in un istante.",
+      "swedish": "Vasen föll och gick sönder på ett ögonblick.",
+      "analysis": "È caduto e si è rotto (punktuell telisk övergång / achievement utan inre varaktighet).",
+      "context": "Momentana verb och resultatövergång.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-11-EX001",
+      "articleId": "IT-TAM-11",
+      "claimIds": [
+        "IT-TAM-11-C001"
+      ],
+      "italian": "In questo momento sto scrivendo un'e-mail urgente al direttore.",
+      "swedish": "Just nu håller jag på att skriva ett brådskande mejl till chefen.",
+      "analysis": "Sto scrivendo (progressiv aspekt fokaliserad mitt i skeendets förlopp).",
+      "context": "Presens progressiv i pågående nu.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-11-EX002",
+      "articleId": "IT-TAM-11",
+      "claimIds": [
+        "IT-TAM-11-C002"
+      ],
+      "italian": "Mentre stavo cucinando, qualcuno ha bussato con forza alla porta.",
+      "swedish": "Medan jag höll på att laga mat knackade någon hårt på dörren.",
+      "analysis": "Stavo cucinando (imperfekt progressiv som kontinuerlig bakgrund till punktuell händelse).",
+      "context": "Imperfekt progressiv i dåtidsberättelse.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-11-EX003",
+      "articleId": "IT-TAM-11",
+      "claimIds": [
+        "IT-TAM-11-C003"
+      ],
+      "italian": "Non disturbare papà adesso: starà sicuramente riposando in camera.",
+      "swedish": "Stör inte pappa nu: han ligger säkert och vilar i rummet.",
+      "analysis": "Starà riposando (kombination av futurum epistemico och progressiv perifras med dynamiskt verb).",
+      "context": "Epistemisk progressiv perifras.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-12-EX001",
+      "articleId": "IT-TAM-12",
+      "claimIds": [
+        "IT-TAM-12-C001",
+        "IT-TAM-12-C002"
+      ],
+      "italian": "Prendi l'ombrello: il cielo è nerissimo e sta per piovere a dirotto.",
+      "swedish": "Ta paraplyet: himlen är kolsvart och det är på vippen att börja ösregna.",
+      "analysis": "Sta per piovere (inkoativ perifras som anger omedelbar föreståendehet).",
+      "context": "Inkoativ fasperifras med stare per.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-12-EX002",
+      "articleId": "IT-TAM-12",
+      "claimIds": [
+        "IT-TAM-12-C001",
+        "IT-TAM-12-C003"
+      ],
+      "italian": "Ha iniziato a studiare medicina nel 2020 e continua a frequentare i corsi con passione.",
+      "swedish": "Hon började studera medicin 2020 och fortsätter att gå på kurserna med passion.",
+      "analysis": "Ha iniziato a studiare ... continua a frequentare (ingressiv och kontinuativ perifras styrda av prepositionen a).",
+      "context": "Ingressiv och kontinuativ fas.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-12-EX003",
+      "articleId": "IT-TAM-12",
+      "claimIds": [
+        "IT-TAM-12-C001",
+        "IT-TAM-12-C003"
+      ],
+      "italian": "Quando finisci di leggere questo capitolo, spegni la lampada e dormi.",
+      "swedish": "När du läst klart det här kapitlet, släck lampan och sov.",
+      "analysis": "Finisci di leggere (terminativ fasperifras med prepositionen di).",
+      "context": "Terminativ perifras med finire di.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

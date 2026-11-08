@@ -799,6 +799,566 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-TAM-07-C001",
+      "articleId": "IT-TAM-07",
+      "statement": "Futuro semplice uttrycker temporalt handlingar och tillstånd som är lokaliserade efter talögonblicket (T_E > T_S), särskilt i formellt skrivande, officiella tillkännagivanden och förutsägelser.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formal"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "futuro semplice temporale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 469-485",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.78-81",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-07-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-07-C002",
+      "articleId": "IT-TAM-07",
+      "statement": "Futuro semplice har en utbredd epistemisk funktion i modernt tal och skrift för att uttrycka förmodan, gissning eller uppskattning rörande nutiden.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "spoken"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "futuro epistemico"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 486-502",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 168-170",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-07-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-07-C003",
+      "articleId": "IT-TAM-07",
+      "statement": "Futuro semplice kan användas deontiskt för kategoriska påbud och lagbud, samt konsessivt för att medge en omständighet utan att ändra huvudargumentet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formal",
+          "literary"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "futuro deontico e concessivo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.82-84",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-TEMPO",
+          "locator": "futuro",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-07-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-08-C001",
+      "articleId": "IT-TAM-08",
+      "statement": "Futuro anteriore uttrycker förtidighet i framtiden (T_E < R där R > T_S), dvs. en handling som kommer att vara fullbordad innan en annan framtida referenshändelse inträffar.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "futuro anteriore temporale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 503-518",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.85-87",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-08-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-08-C002",
+      "articleId": "IT-TAM-08",
+      "statement": "Futuro anteriore uppvisar en högfrekvent epistemisk funktion i nutida italienska för att uttrycka förmodan, gissning eller rekonstruktion av en förfluten händelse.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "spoken"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "futuro anteriore epistemico"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 519-525",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 170-172",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-08-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-08-C003",
+      "articleId": "IT-TAM-08",
+      "statement": "I temporala bisatser inledda av quando, appena eller dopo che kombineras futuro anteriore regelbundet med huvudsats i futuro semplice eller imperativ.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "subordinazione temporale futuro anteriore"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.86",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-TEMPO",
+          "locator": "futuro anteriore",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-08-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-10-C001",
+      "articleId": "IT-TAM-10",
+      "statement": "Aktionsart (azionalità verbale) utgör verbets lexikaliska och inneboende temporala struktur, vilken skiljer sig principiellt från grammatisk aspekt (aspetto morfologico).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "azionalità vs aspetto"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 75-120",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.18-22",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-10-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-10-C002",
+      "articleId": "IT-TAM-10",
+      "statement": "Italienska verb klassificeras enligt Vendlers fyrdelade aktionsartstypologi i stati, attività, trasformazioni durative (accomplishments) och trasformazioni puntuali (achievements).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "classi di Vendler"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 92-115",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 147-149",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-10-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-10-C003",
+      "articleId": "IT-TAM-10",
+      "statement": "Teliska predikat (med inbyggd slutpunkt) testas och differentieras med adverbialet in X tempo, medan ateliska predikat (utan inneboende slutpunkt) kombineras med per X tempo.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "test av telicitet"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 101-110",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 45-48",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-10-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-11-C001",
+      "articleId": "IT-TAM-11",
+      "statement": "Den progressiva perifrasen stare + gerundio uttrycker strikt fokaliserad progressiv aspekt där skeendet betraktas mitt i dess genomförande (in fieri).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "stare + gerundio progressivo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 125-155",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.95-97",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-11-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-11-C002",
+      "articleId": "IT-TAM-11",
+      "statement": "Stare + gerundio kan kombineras med presens, imperfetto och futurum, men blockeras kanoniskt av enkla perfektiva dåtidstempus (passato remoto och passato prossimo) i standarditalienska.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "tempuskompatibilitet stare + gerundio"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 142-150",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 176-178",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-11-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-11-C003",
+      "articleId": "IT-TAM-11",
+      "statement": "Stare + gerundio är begränsat till dynamiska verb och blockeras kanoniskt av stativa verb samt rena punktuella förändringsverb.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "lexikaliska restriktioner stare + gerundio"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 131-139",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-TEMPO",
+          "locator": "perifrasi progressive",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-11-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-12-C001",
+      "articleId": "IT-TAM-12",
+      "statement": "Aspektuella fasperifraser specificerar ett bestämt skede i verbalhandlingens utveckling: inkoativt, ingressivt, kontinuativt eller terminativt.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "perifrasi aspettuali fasiche"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 156-180",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.98-102",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-12-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-12-C002",
+      "articleId": "IT-TAM-12",
+      "statement": "Den inkoativa perifrasen stare per + infinitiv uttrycker att handlingen är omedelbart förestående och på vippen att inträffa.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "stare per + infinito imminenziale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 162-168",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 178-180",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-12-C003",
+      "articleId": "IT-TAM-12",
+      "statement": "Fasperifraser uppvisar strikt prepositionell styrning: inkoativa/ingressiva tar kanoniskt a (iniziare a, cominciare a) och kontinuativa a (continuare a), medan terminativa tar di (finire di, smettere di).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reggenza preposizionale perifrasi fasiche"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.100",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 112-115",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-12-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

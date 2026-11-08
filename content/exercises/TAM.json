@@ -505,6 +505,348 @@
       ],
       "solution": "En temporal bisats inledd med konjunktioner som appena, non appena, dopo che, quando.",
       "explanation": "Trapassato remoto är syntaktiskt bundet till temporala bisatser som uttrycker omedelbar fullbordan innan huvudsatsens handling vidtar."
+    },
+    {
+      "exerciseId": "IT-TAM-07-Q001",
+      "articleId": "IT-TAM-07",
+      "claimIds": [
+        "IT-TAM-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Epistemisk tolkning av futurum.",
+      "prompt": "Vilken funktion fyller verbet i meningen: 'Che ore sono? - Saranno le tre'?",
+      "options": [
+        {
+          "text": "Det uttrycker en epistemisk förmodan/gissning om den rådande klockan i nuet.",
+          "correct": true,
+          "feedback": "Korrekt! Detta är det klassiska 'futuro epistemico'."
+        },
+        {
+          "text": "Det anger att klockan kommer att bli tre i morgon.",
+          "correct": false,
+          "feedback": "Fel. Satsen handlar om nuläget."
+        },
+        {
+          "text": "Det är ett hypotetiskt konditionalt fel.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Det är en strikt imperativ befallning.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Det uttrycker en epistemisk förmodan/gissning om den rådande klockan i nuet.",
+      "explanation": "Futuro semplice används mycket frekvent i italienskan för att framföra gissningar eller antaganden om rådande förhållanden."
+    },
+    {
+      "exerciseId": "IT-TAM-07-Q002",
+      "articleId": "IT-TAM-07",
+      "claimIds": [
+        "IT-TAM-07-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Deontisk användning av futurum.",
+      "prompt": "I sammanhang som lagbud och religiösa föreskrifter ('Non ruberai', 'I contraffattori saranno puniti'), vilken modal funktion har futurum?",
+      "options": [
+        {
+          "text": "Deontisk funktion (kategoriskt bud, förbud eller juridisk föreskrift).",
+          "correct": true,
+          "feedback": "Korrekt! Futurum fungerar här som ett absolut påbud."
+        },
+        {
+          "text": "Konsessiv funktion.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Optativ funktion.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Progressiv aspekt.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Deontisk funktion (kategoriskt bud, förbud eller juridisk föreskrift).",
+      "explanation": "Futuro deontico uttrycker bindande lagar, budord och kategoriska direktiv."
+    },
+    {
+      "exerciseId": "IT-TAM-08-Q001",
+      "articleId": "IT-TAM-08",
+      "claimIds": [
+        "IT-TAM-08-C001",
+        "IT-TAM-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förtidighet i framtiden med futuro anteriore.",
+      "prompt": "Vilken mening uttrycker korrekt att tentamen måste avslutas INNAN resan påbörjas i framtiden?",
+      "options": [
+        {
+          "text": "Quando avrò fatto l'esame, partirò per il mare.",
+          "correct": true,
+          "feedback": "Korrekt! Futuro anteriore i bisatsen markerar förtidighet i förhållande till partirò."
+        },
+        {
+          "text": "Quando farò l'esame, sarò partito per il mare.",
+          "correct": false,
+          "feedback": "Fel. Detta vänder på den temporala ordningen."
+        },
+        {
+          "text": "Quando facevo l'esame, partirò per il mare.",
+          "correct": false,
+          "feedback": "Fel. Imperfetto är inkompatibelt här."
+        },
+        {
+          "text": "Quando avessi fatto l'esame, parto.",
+          "correct": false,
+          "feedback": "Fel. Ogrammatisk konjunktivblandning."
+        }
+      ],
+      "solution": "Quando avrò fatto l'esame, partirò per il mare.",
+      "explanation": "Futuro anteriore uttrycker en handling som fullbordas före en annan framtida referenspunkt."
+    },
+    {
+      "exerciseId": "IT-TAM-08-Q002",
+      "articleId": "IT-TAM-08",
+      "claimIds": [
+        "IT-TAM-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Epistemisk funktion hos futuro anteriore.",
+      "prompt": "Vad innebär yttrandet: 'Marco non è venuto alla festa: si sarà dimenticato dell'invito'?",
+      "options": [
+        {
+          "text": "Talaren förmodar eller gissar att Marco glömde inbjudan i det förflutna.",
+          "correct": true,
+          "feedback": "Korrekt! Futuro anteriore uttrycker en förmodan om ett redan inträffat skeende."
+        },
+        {
+          "text": "Marco kommer definitivt att glömma inbjudan i morgon.",
+          "correct": false,
+          "feedback": "Fel. Skeendet rör förfluten tid."
+        },
+        {
+          "text": "Marco beordras att glömma festen.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Marco har lovat att komma till festen.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Talaren förmodar eller gissar att Marco glömde inbjudan i det förflutna.",
+      "explanation": "Futuro anteriore används som en modal dåtidsgissning (epistemic past)."
+    },
+    {
+      "exerciseId": "IT-TAM-10-Q001",
+      "articleId": "IT-TAM-10",
+      "claimIds": [
+        "IT-TAM-10-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Telicitetstest med tidsadverbial.",
+      "prompt": "Varför säger man 'ha corso per due ore' men 'ha corso la maratona in tre ore'?",
+      "options": [
+        {
+          "text": "Att springa i sig är en atelisk aktivitet (kräver per), medan att springa ett maratonlopp har en inneboende slutpunkt och är teliskt (kräver in).",
+          "correct": true,
+          "feedback": "Korrekt! Ackusativobjektet 'la maratona' avgränsar händelsen och gör predikatet teliskt."
+        },
+        {
+          "text": "Eftersom 'in tre ore' bara kan användas med futurum.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "För att 'correre' är ett transitivt verb i båda fallen.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Det är bara en stilistisk smakfråga utan grammatisk regel.",
+          "correct": false,
+          "feedback": "Fel. Detta är ett fundamentalt telicitetstest."
+        }
+      ],
+      "solution": "Att springa i sig är en atelisk aktivitet (kräver per), medan att springa ett maratonlopp har en inneboende slutpunkt och är teliskt (kräver in).",
+      "explanation": "Adverbialet 'in X tempo' mäter den tid som krävs för att nå en telisk slutpunkt, medan 'per X tempo' mäter en homogen atelisk tidsutsträckning."
+    },
+    {
+      "exerciseId": "IT-TAM-10-Q002",
+      "articleId": "IT-TAM-10",
+      "claimIds": [
+        "IT-TAM-10-C001",
+        "IT-TAM-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skiljelinjen mellan aktionsart och grammatisk aspekt.",
+      "prompt": "Vad är den principiella skillnaden mellan aktionsart (azionalità) och grammatisk aspekt (aspetto)?",
+      "options": [
+        {
+          "text": "Aktionsart är verbets lexikala, inneboende natur (statisk, dynamisk, telisk), medan aspekt är talarens grammatiska perspektiv på skeendet (perfektivt eller imperfektivt).",
+          "correct": true,
+          "feedback": "Korrekt! Denna distinktion är grundläggande i modern italiensk lingvistik (Bertinetto)."
+        },
+        {
+          "text": "Aktionsart finns bara i skönlitteratur, aspekt bara i talspråk.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Det finns ingen skillnad; termerna är fullständiga synonymer.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Aktionsart styr bara val av hjälpverb, inget annat.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Aktionsart är verbets lexikala, inneboende natur (statisk, dynamisk, telisk), medan aspekt är talarens grammatiska perspektiv på skeendet (perfektivt eller imperfektivt).",
+      "explanation": "Aktionsart tillhör lexikonet (verbets semantiska karaktär), medan aspekt tillhör morfologin och grammatiken."
+    },
+    {
+      "exerciseId": "IT-TAM-11-Q001",
+      "articleId": "IT-TAM-11",
+      "claimIds": [
+        "IT-TAM-11-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Lexikala restriktioner för stare + gerundio.",
+      "prompt": "Med vilken typ av verb är den progressiva perifrasen 'stare + gerundio' normalt blockerad i standarditalienska?",
+      "options": [
+        {
+          "text": "Stativa verb (som sapere, conoscere, possedere, appartenere).",
+          "correct": true,
+          "feedback": "Korrekt! Progressiv perifras kräver dynamiska förlopp; former som '*sto sapendo' är ogrammatiska."
+        },
+        {
+          "text": "Transitiva rörelseverb.",
+          "correct": false,
+          "feedback": "Fel. Dynamiska verb tar gärna progressiv form."
+        },
+        {
+          "text": "Verb i första konjugationen (-are).",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Verb som har oregelbundet particip.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Stativa verb (som sapere, conoscere, possedere, appartenere).",
+      "explanation": "Stativa predikat uttrycker icke-dynamiska tillstånd och kan därför inte fokaliseras med en progressiv förloppsperifras."
+    },
+    {
+      "exerciseId": "IT-TAM-11-Q002",
+      "articleId": "IT-TAM-11",
+      "claimIds": [
+        "IT-TAM-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tempusrestriktioner för progressiv perifras.",
+      "prompt": "I vilket tempus är perifrasen 'stare + gerundio' kanoniskt OGRAMMATISK i italienskt standardspråk?",
+      "options": [
+        {
+          "text": "Passato remoto (*stetti leggendo) och passato prossimo (*sono stato leggendo).",
+          "correct": true,
+          "feedback": "Korrekt! Enkla perfektiva dåtidstempus blockerar den imperfektiva progressiva perifrasen."
+        },
+        {
+          "text": "Presens indikativ (sto leggendo).",
+          "correct": false,
+          "feedback": "Fel. Detta är den vanligaste formen."
+        },
+        {
+          "text": "Imperfetto (stavo leggendo).",
+          "correct": false,
+          "feedback": "Fel. Mycket vanlig i dåtidsberättelse."
+        },
+        {
+          "text": "Futuro semplice (starà leggendo).",
+          "correct": false,
+          "feedback": "Fel. Används ofta med epistemisk funktion."
+        }
+      ],
+      "solution": "Passato remoto (*stetti leggendo) och passato prossimo (*sono stato leggendo).",
+      "explanation": "Eftersom stare + gerundio är strikt imperfektivt kan det inte förenas med en perfektiv dåtidsram."
+    },
+    {
+      "exerciseId": "IT-TAM-12-Q001",
+      "articleId": "IT-TAM-12",
+      "claimIds": [
+        "IT-TAM-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Inkoativ fasperifras.",
+      "prompt": "Vad förmedlar konstruktionen 'stare per + infinitiv' (t.ex. 'Il treno sta per partire')?",
+      "options": [
+        {
+          "text": "Att en händelse är omedelbart förestående och på vippen att inträffa inom kort.",
+          "correct": true,
+          "feedback": "Korrekt! Detta är italienskans kanoniska inkoativa fasperifras."
+        },
+        {
+          "text": "Att handlingen redan har avslutats för länge sedan.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Att handlingen upprepas varje dag.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Att tåget har ställts in.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Att en händelse är omedelbart förestående och på vippen att inträffa inom kort.",
+      "explanation": "Perifrasen stare per + infinitiv betecknar en process som står precis inför sitt förverkligande."
+    },
+    {
+      "exerciseId": "IT-TAM-12-Q002",
+      "articleId": "IT-TAM-12",
+      "claimIds": [
+        "IT-TAM-12-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionsstyrning vid fasperifraser.",
+      "prompt": "Vilka prepositioner styr respektive perifras: 'iniziare ___ parlare' och 'finire ___ mangiare'?",
+      "options": [
+        {
+          "text": "iniziare A parlare / finire DI mangiare",
+          "correct": true,
+          "feedback": "Korrekt! Ingressiva perifraser styr A, terminativa styr DI."
+        },
+        {
+          "text": "iniziare DI parlare / finire A mangiare",
+          "correct": false,
+          "feedback": "Fel. Detta kastar om prepositionerna."
+        },
+        {
+          "text": "iniziare PER parlare / finire DA mangiare",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Båda styr utan preposition direkt med infinitiv.",
+          "correct": false,
+          "feedback": "Fel. Båda kräver preposition."
+        }
+      ],
+      "solution": "iniziare A parlare / finire DI mangiare",
+      "explanation": "Ingressiva fasverb tar 'a' (iniziare a, cominciare a), medan terminativa fasverb tar 'di' (finire di, smettere di, cessare di)."
     }
   ]
 }

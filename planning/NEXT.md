@@ -4,42 +4,43 @@ Detta dokument anger den exakta återupptagningspunkten för nästa session/etap
 
 ---
 
-## 1. Aktuell etapp: Fas 4, Batch 25 avslutad (Modul TAM Del 1: IT-TAM-01 t.o.m. IT-TAM-06 klara!)
+## 1. Aktuell etapp: Fas 4, Batch 26 avslutad (Modul TAM Del 2: IT-TAM-07..12 klara!)
 
-Sex artiklar om italienskans nutids- och dåtidstempus i **Modul TAM (Tempus, aspekt och aktionsart)** är nu fullständigt författade och validerade:
-- `IT-TAM-01` (Presente: deiktisk nutid, habituell nutid, presente storico, presente pro futuro, presente gnomico)
-- `IT-TAM-02` (Passato prossimo: perfektiv dåtid med psykologisk/materiell nutidsrelevans, neo-standardens expansion, adverbialkoppling)
-- `IT-TAM-03` (Imperfetto: imperfektivitet, narrativ bakgrund vs. förgrund, vanor, modala tillämpningar: cortesia, ludico, ipotetico, onirico)
-- `IT-TAM-04` (Passato remoto: historisk aorist utan nutidsanknytning, skönlitterärt bärande tempus, geografisk variation mellan nord och syd)
-- `IT-TAM-05` (Trapassato prossimo: förtidighet i förfluten tid i relation till en referenspunkt, kausal och narrativ bakgrund, upphävt resultat)
-- `IT-TAM-06` (Trapassato remoto: omedelbar förtidighet i litterär stil bunden till tidsbisatser med huvudsats i passato remoto)
+Fem artiklar om italienskans framtid, aktionsart och aspektuella perifraser i **Modul TAM (Tempus, aspekt och aktionsart)** är nu fullständigt författade och validerade:
+- `IT-TAM-07` (Futuro semplice: temporalt futurum, futuro epistemico, deontiskt futurum och konsessivt futurum)
+- `IT-TAM-08` (Futuro anteriore: framtida förtidighet i temporala bisatser med quando/appena/dopo che, epistemisk dåtidsförmodan)
+- `IT-TAM-10` (Aktionsart och telicitet: Vendlers verbklasser, diagnostiska test med in X tempo vs. per X tempo, aspektuell koercion vid stativverb)
+- `IT-TAM-11` (Progressiv perifras: stare + gerundio, fokalisering in fieri, lexikala restriktioner mot stativa verb, förbud mot passato prossimo/remoto)
+- `IT-TAM-12` (Aspektuella fasperifraser: inkoativt stare per, ingressivt iniziare/cominciare a, kontinuativt continuare a, terminativt finire/smettere di)
 
-Tillsammans med pilotartikeln `IT-TAM-09` (*Perfektivitet och imperfektivitet*) är **7 av 18 artiklar i Modul TAM** nu klara.  
-Totalt är **159 artiklar** (**40,2 %** av hela referensgrammatiken) producerade och validerade med **0 fel och 0 varningar**.  
-Databasen innehåller **411 claims**, **506 språkexempel**, **304 övningar** och **63 källor**.
-
----
-
-## 2. Exakt nästa uppgift: Fas 4, Batch 26 (Modul TAM Del 2: IT-TAM-07, 08, 10, 11, 12 — Framtid, aktionsart och aspektuella perifraser)
-
-I Batch 26 produceras fem artiklar (`IT-TAM-09` är redan klar sedan Fas 2):
-
-1. **`IT-TAM-07` (Futuro semplice):**
-   - *Täckning:* Temporalt futurum; epistemisk framtid (gissning, antagande: *Avrà trent'anni*); deontisk framtid (påbud: *Non ruberai*); konsessiv framtid (*Sarà anche intelligente, ma...*).
-2. **`IT-TAM-08` (Futuro anteriore):**
-   - *Täckning:* Förtidighet i framtiden (*Quando avrò finito, ti chiamerò*); epistemisk dåtidsförmodan (*A quest'ora sarà già arrivato*).
-3. **`IT-TAM-10` (Aktionsart och telicitet):**
-   - *Täckning:* Vendlers verbklasser (states, activities, accomplishments, achievements); semantiska tester med tidsadverbial (*in un'ora* vs. *per un'ora*); durativitet och telicitet.
-4. **`IT-TAM-11` (Progressiv perifras: stare + gerundio):**
-   - *Täckning:* Fokaliserat skeende *in fieri*; restriktioner med stativa och punktuella verb; kompatibilitet med tempus (*sta leggendo, stava leggendo, starà leggendo*); kontrast mot engelska *be + -ing*.
-5. **`IT-TAM-12` (Aspektuella perifraser: stare per, iniziare a, finire di, continuare a):**
-   - *Täckning:* Inkoativa perifraser (*stare per + inf*, *accingersi a*); ingressiva perifraser (*cominciare/iniziare a*); kontinuativa perifraser (*continuare a, seguitare a*); terminativa perifraser (*finire di, smettere di, cessare di*).
+Tillsammans med Del 1 (`IT-TAM-01..06`) och pilotartikeln `IT-TAM-09` (*Perfektivitet och imperfektivitet*) är **12 av 18 artiklar i Modul TAM** nu klara.  
+Totalt är **164 artiklar** (**41,4 %** av hela referensgrammatiken) producerade och validerade med **0 fel och 0 varningar**.  
+Databasen innehåller **426 claims**, **521 språkexempel**, **314 övningar** och **63 källor**.
 
 ---
 
-## 3. Handlingsplan för Batch 26
-1. Skapa claims, examples och exercises för IT-TAM-07, IT-TAM-08, IT-TAM-10, IT-TAM-11, IT-TAM-12 i `content/claims/TAM.json`, `content/examples/TAM.json` och `content/exercises/TAM.json`.
-2. Författa MDX-filerna för de 5 artiklarna enligt tiopunktskontraktet.
+## 2. Exakt nästa uppgift: Fas 4, Batch 27 (Modul TAM Del 3: IT-TAM-13 t.o.m. IT-TAM-18 — Slutför hela Modul TAM!)
+
+I Batch 27 produceras de sista sex artiklarna i Modul TAM, vilket gör Modul TAM till den **13:e fullbordade modulen (100 % klar)**:
+
+1. **`IT-TAM-13` (Aspektuell koercion):**
+   - *Täckning:* Hur kontext och grammatisk form tvingar fram en ändrad aktionsart (t.ex. stativa verb som blir inkoativa i perfektiv dåtid; punktuella händelser som blir iterativa i durativ kontext).
+2. **`IT-TAM-14` (Consecutio temporum i indikativ):**
+   - *Täckning:* Tempusföljd i indikativ; samtidighet, förtidighet och eftertidighet i relation till överordnad sats i presens eller dåtid.
+3. **`IT-TAM-15` (Framtid i dåtid: condizionale composto):**
+   - *Täckning:* Hur eftertidighet i relation till ett dåtidsankare uttrycks med dåtidsbetingad konditionalis (*Disse che sarebbe venuto*); kontrast mot konjunktiv och presens.
+4. **`IT-TAM-16` (Tempus och textbindning):**
+   - *Täckning:* Tempusens diskursiva roller i narrativ; växling mellan förgrund (passato prossimo/remoto) och bakgrund (imperfetto); dramatiskt presens i textflödet.
+5. **`IT-TAM-17` (Diatopisk och sociolingvistisk variation i TAM):**
+   - *Täckning:* Regionala skillnader i tempusval: norditaliensk expansion av passato prossimo, syditaliensk vitalitet för passato remoto, imperfetto i stället för konditionalis.
+6. **`IT-TAM-18` (Systemmatris för tempus, aspekt och aktionsart):**
+   - *Täckning:* Fullständig sammanfattande matris och beslutsalgoritm för alla indikativtempus och perifraser; diagnostiskt schema och referensöversikt.
+
+---
+
+## 3. Handlingsplan för Batch 27
+1. Skapa claims, examples och exercises för IT-TAM-13 t.o.m. IT-TAM-18 i `content/claims/TAM.json`, `content/examples/TAM.json` och `content/exercises/TAM.json`.
+2. Författa MDX-filerna för de 6 artiklarna enligt tiopunktskontraktet.
 3. Uppdatera status till `drafted` och intern review i `content/registry/articles.json`.
-4. Kör validering (`node scripts/validate-content.js`) — målsättning: 164 artiklar, 0 fel, 0 varningar.
+4. Kör validering (`node scripts/validate-content.js`) — målsättning: 170 artiklar, 0 fel, 0 varningar.
 5. Uppdatera `STATUS.md` och `NEXT.md`, samt committa till git.
