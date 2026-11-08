@@ -1,0 +1,355 @@
+{
+  "exercises": [
+    {
+      "exerciseId": "EXC-DIS-001",
+      "articleId": "IT-DIS-01",
+      "claimIds": [
+        "CLM-DIS-001",
+        "CLM-DIS-002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj den mest naturliga textbindningen i en italiensk berättelse.",
+      "prompt": "Hur binder man bäst samman: 'Marco è arrivato ieri. [Marco] è andato subito in albergo'?",
+      "options": [
+        {
+          "text": "Marco è arrivato ieri. È andato subito in albergo. (Nollsubjekt / anaforisk ellips)",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan undviker upprepning av subjektet när referenten är etablerad."
+        },
+        {
+          "text": "Marco è arrivato ieri. Lui è andato subito in albergo.",
+          "correct": false,
+          "feedback": "Felaktigt. Att upprepa lui utan kontrastivt fokus uppfattas som onaturligt och klumpigt."
+        },
+        {
+          "text": "Marco è arrivato ieri. Questo uomo è andato subito in albergo.",
+          "correct": false,
+          "feedback": "Felaktigt. Questo uomo låter styltigt och onödigt distanserande här."
+        }
+      ],
+      "solution": "Marco è arrivato ieri. È andato subito in albergo. (Nollsubjekt / anaforisk ellips)",
+      "explanation": "Topikkontinuitet upprätthålls i italienskan genom nollsubjekt tack vare verbets rika böjningsmorfologi."
+    },
+    {
+      "exerciseId": "EXC-DIS-002",
+      "articleId": "IT-DIS-01",
+      "claimIds": [
+        "CLM-DIS-003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera kataforisk referens.",
+      "prompt": "Vilket exempel innehåller en kataforisk referens?",
+      "options": [
+        {
+          "text": "Quando l'ho vista, Anna sembrava preoccupata.",
+          "correct": true,
+          "feedback": "Korrekt! Klitikan l' föregår dess fulla substantiv Anna."
+        },
+        {
+          "text": "Anna è entrata e mi ha salutato.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en vanlig anaforisk följd (namn före nollsubjekt)."
+        },
+        {
+          "text": "Ho letto il libro che mi hai prestato.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en vanlig relativsats med restriktiv funktion."
+        }
+      ],
+      "solution": "Quando l'ho vista, Anna sembrava preoccupata.",
+      "explanation": "Katafor innebär att det pronominella elementet föregår den fulla nominala antecedenten i texten."
+    },
+    {
+      "exerciseId": "EXC-DIS-003",
+      "articleId": "IT-DIS-02",
+      "claimIds": [
+        "CLM-DIS-004",
+        "CLM-DIS-005"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt textuellt konnektiv för att markera en motsättning.",
+      "prompt": "Vilket konnektiv passar bäst: 'Aveva studiato moltissimo; [...], non è riuscito a superare l'esame'?",
+      "options": [
+        {
+          "text": "tuttavia",
+          "correct": true,
+          "feedback": "Korrekt! Tuttavia introducerar en adversativ/koncessiv motsättning mot bakgrund av pluggandet."
+        },
+        {
+          "text": "inoltre",
+          "correct": false,
+          "feedback": "Felaktigt. Inoltre är additivt ('dessutom') och passar inte vid en motsättning."
+        },
+        {
+          "text": "quindi",
+          "correct": false,
+          "feedback": "Felaktigt. Quindi är konsekutivt ('således') och förutsätter en logisk följd."
+        }
+      ],
+      "solution": "tuttavia",
+      "explanation": "Tuttavia är det mest typiska formella adversativa konnektivet för att markera oväntade utfall."
+    },
+    {
+      "exerciseId": "EXC-DIS-004",
+      "articleId": "IT-DIS-02",
+      "claimIds": [
+        "CLM-DIS-006"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera konnektivet insomma.",
+      "prompt": "Vad är funktionen hos 'insomma' i: 'Non rispondeva alle mail, non si faceva trovare al telefono: insomma, era scomparso'?",
+      "options": [
+        {
+          "text": "Att rekapitulera och sammanfatta flera detaljer till en övergripande slutsats.",
+          "correct": true,
+          "feedback": "Korrekt! Insomma fungerar här som ett sammanfattande konnektiv ('kort sagt')."
+        },
+        {
+          "text": "Att uttrycka en tidsföljd ('därefter').",
+          "correct": false,
+          "feedback": "Felaktigt. Insomma anger inte kronologisk succession."
+        },
+        {
+          "text": "Att ställa en direkt fråga till samtalspartnern.",
+          "correct": false,
+          "feedback": "Felaktigt. Det är inte en frågepartikel här."
+        }
+      ],
+      "solution": "Att rekapitulera och sammanfatta flera detaljer till en övergripande slutsats.",
+      "explanation": "Insomma sammanfattar en rad tidigare nämnda argument eller observationer till en syntes."
+    },
+    {
+      "exerciseId": "EXC-DIS-005",
+      "articleId": "IT-DIS-03",
+      "claimIds": [
+        "CLM-DIS-008"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera diskurspartikeln cioè.",
+      "prompt": "Vad signalerar 'cioè' i: 'Ci vediamo giovedì, cioè venerdì'?",
+      "options": [
+        {
+          "text": "En omedelbar självreparation och korrigering av föregående yttrande.",
+          "correct": true,
+          "feedback": "Korrekt! Cioè används universellt i italienskt tal för att omedelbart rätta sig själv."
+        },
+        {
+          "text": "En orsakssamband ('eftersom').",
+          "correct": false,
+          "feedback": "Felaktigt. Cioè fungerar inte som kausalkonjunktion här."
+        },
+        {
+          "text": "Ett formellt avsked.",
+          "correct": false,
+          "feedback": "Felaktigt. Det är en intern samtalsmarkör."
+        }
+      ],
+      "solution": "En omedelbar självreparation och korrigering av föregående yttrande.",
+      "explanation": "Cioè fungerar som en central korrektiv och förtydligande diskursmarkör i talspråk."
+    },
+    {
+      "exerciseId": "EXC-DIS-006",
+      "articleId": "IT-DIS-03",
+      "claimIds": [
+        "CLM-DIS-007"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera funktion hos inledande allora.",
+      "prompt": "Hur fungerar 'allora' i början av ett möte: 'Allora, possiamo cominciare'?",
+      "options": [
+        {
+          "text": "Som en samtalsöppnande markör som samlar deltagarnas uppmärksamhet.",
+          "correct": true,
+          "feedback": "Korrekt! Partikeln allora bryter tystnaden och signalerar start på en gemensam fas."
+        },
+        {
+          "text": "Som ett strikt tidsadverb som betyder 'på den tiden / då för länge sedan'.",
+          "correct": false,
+          "feedback": "Felaktigt. Den historiska tidsbetydelsen är avblekt här till förmån för pragmatisk funktion."
+        },
+        {
+          "text": "Som en negation.",
+          "correct": false,
+          "feedback": "Felaktigt. Allora har ingen negerande kraft."
+        }
+      ],
+      "solution": "Som en samtalsöppnande markör som samlar deltagarnas uppmärksamhet.",
+      "explanation": "Allora används frekvent i italienskan som startsignal och avgränsare (boundary marker) vid turskifte."
+    },
+    {
+      "exerciseId": "EXC-DIS-007",
+      "articleId": "IT-DIS-04",
+      "claimIds": [
+        "CLM-DIS-011"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bedöm den illokutionära kraften i ett artigt yttrande.",
+      "prompt": "Vad är den faktiska handlingen när någon säger: 'Potresti passarmi il sale'?",
+      "options": [
+        {
+          "text": "En artig begäran om handling (direktiv talhandling).",
+          "correct": true,
+          "feedback": "Korrekt! Yttrandet är formulerat som en fråga om förmåga men fungerar pragmatiskt som en uppmaning."
+        },
+        {
+          "text": "En rent medicinsk fråga om mottagarens fysiska förmåga att lyfta saltkaret.",
+          "correct": false,
+          "feedback": "Felaktigt. Den bokstavliga lokutionära betydelsen åsidosätts i kontexten."
+        },
+        {
+          "text": "Ett löfte från talarens sida.",
+          "correct": false,
+          "feedback": "Felaktigt. Det är mottagaren som uppmanas agera."
+        }
+      ],
+      "solution": "En artig begäran om handling (direktiv talhandling).",
+      "explanation": "Konstruktionen är en konventionell indirekt talhandling för att mildra ett påbud."
+    },
+    {
+      "exerciseId": "EXC-DIS-008",
+      "articleId": "IT-DIS-04",
+      "claimIds": [
+        "CLM-DIS-012"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera dämpande modifierare (hedges).",
+      "prompt": "Vilket alternativ använder en dämpande form för att inte framstå som burdus?",
+      "options": [
+        {
+          "text": "Vorrei fare una piccola osservazione, se posso.",
+          "correct": true,
+          "feedback": "Korrekt! Kombinationen av konditionalis (vorrei), diminutivt adjektiv (piccola) och villkorssats (se posso) minskar ansiktshotet maximalt."
+        },
+        {
+          "text": "Voglio parlare adesso!",
+          "correct": false,
+          "feedback": "Felaktigt. Direkt indikativ presens och utropstecken är omodifierat och potentiellt hotande."
+        },
+        {
+          "text": "Stai zitto e ascolta!",
+          "correct": false,
+          "feedback": "Felaktigt. Direkt imperativ utan någon dämpning."
+        }
+      ],
+      "solution": "Vorrei fare una piccola osservazione, se posso.",
+      "explanation": "Konditionalis och förmildrande bisatser fungerar som hedges för att värna samtalspartnerns positiva ansikte."
+    },
+    {
+      "exerciseId": "EXC-DIS-009",
+      "articleId": "IT-DIS-05",
+      "claimIds": [
+        "CLM-DIS-013",
+        "CLM-DIS-014"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt kongruens vid formellt tilltal till en manlig gäst.",
+      "prompt": "Hur säger du artigt till herr Rossi: 'Är Ni nöjd med rummet'?",
+      "options": [
+        {
+          "text": "È soddisfatto della camera, signor Rossi?",
+          "correct": true,
+          "feedback": "Korrekt! Verbet står i 3:e person (è), medan predikativet soddisfatto kongruerar maskulint efter den naturliga personen."
+        },
+        {
+          "text": "È soddisfatta della camera, signor Rossi?",
+          "correct": false,
+          "feedback": "Felaktigt. Predikativa adjektiv kongruerar med mottagarens verkliga kön (maskulint), inte med pronominet Leis grammatiska genus."
+        },
+        {
+          "text": "Sei soddisfatto della camera, signor Rossi?",
+          "correct": false,
+          "feedback": "Felaktigt. Sei är informellt tu och passar inte med formellt herr-tilltal."
+        }
+      ],
+      "solution": "È soddisfatto della camera, signor Rossi?",
+      "explanation": "Vid tilltal med Lei kongruerar adjektiv och particip efter personens naturliga biologiska kön."
+    },
+    {
+      "exerciseId": "EXC-DIS-010",
+      "articleId": "IT-DIS-05",
+      "claimIds": [
+        "CLM-DIS-015"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bedöm modernt tilltal till en grupp i formella sammanhang.",
+      "prompt": "Vilken tilltalsform är modern standard när en föreläsare vänder sig till en universitetsauditorium?",
+      "options": [
+        {
+          "text": "Voi (t.ex. Come sapete tutti...)",
+          "correct": true,
+          "feedback": "Korrekt! I modern italienska har voi ersatt det ålderdomliga Loro som allmänt pluralt tilltal."
+        },
+        {
+          "text": "Loro (t.ex. Come sanno Loro...)",
+          "correct": false,
+          "feedback": "Felaktigt. Loro i plural upplevs idag som extremt stelt och föråldrat i de flesta miljöer."
+        },
+        {
+          "text": "Tu (t.ex. Come sai tutti...)",
+          "correct": false,
+          "feedback": "Felaktigt. Tu kan inte användas till en grupp."
+        }
+      ],
+      "solution": "Voi (t.ex. Come sapete tutti...)",
+      "explanation": "Voi är det etablerade och neutrala plurala tilltalsordet i nutida italiensk standard."
+    },
+    {
+      "exerciseId": "EXC-DIS-011",
+      "articleId": "IT-DIS-06",
+      "claimIds": [
+        "CLM-DIS-017"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera preferensstruktur vid inbjudningar.",
+      "prompt": "Vad kännetecknar ett disprefererat svar (avböjande av en inbjudan) i italiensk konversationsanalys?",
+      "options": [
+        {
+          "text": "Tvekan, tvekpartiklar (beh, veramente), pauser och en ursäktande motivering.",
+          "correct": true,
+          "feedback": "Korrekt! Disprefererade handlingar är strukturellt markerade och kräver fördröjning och förklaring."
+        },
+        {
+          "text": "Ett omedelbart, kort och entydigt 'Nej'.",
+          "correct": false,
+          "feedback": "Felaktigt. Ett abrupt nej är socialt markerat som oartigt och bryter mot preferensnormen."
+        },
+        {
+          "text": "Total tystnad och ignorering.",
+          "correct": false,
+          "feedback": "Felaktigt. Samtalsdeltagare undviker tystnad genom att ge respons."
+        }
+      ],
+      "solution": "Tvekan, tvekpartiklar (beh, veramente), pauser och en ursäktande motivering.",
+      "explanation": "Disprefererade samtalsdrag undviker direkt konfrontation genom dämpning och motiverande redogörelser."
+    },
+    {
+      "exerciseId": "EXC-DIS-012",
+      "articleId": "IT-DIS-06",
+      "claimIds": [
+        "CLM-DIS-018"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera självreparationsmekanism.",
+      "prompt": "Vilken signal indikerar en självreparation (self-repair) mitt i en törn?",
+      "options": [
+        {
+          "text": "...ehm, volevo dire...",
+          "correct": true,
+          "feedback": "Korrekt! Volevo dire signalerar att talaren själv korrigerar det senast sagda."
+        },
+        {
+          "text": "...e poi basta.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta markerar avslutning på en lista."
+        },
+        {
+          "text": "...non c'è di che.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är ett svar på ett tack ('ingen orsak')."
+        }
+      ],
+      "solution": "...ehm, volevo dire...",
+      "explanation": "Volevo dire och cioè är kanoniska verktyg för självreparation i spontant samtal."
+    }
+  ]
+}

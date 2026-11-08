@@ -1,0 +1,148 @@
+{
+  "claims": [
+    {
+      "claimId": "CLM-DIS-001",
+      "articleId": "IT-DIS-01",
+      "statement": "Textbindning (coesione testuale) etableras genom anaforiska referenskedjor med pronomen, nollsubjekt, synonymer och hyperonymer.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. IX §2"
+    },
+    {
+      "claimId": "CLM-DIS-002",
+      "articleId": "IT-DIS-01",
+      "statement": "Italienskans rika verbalböjning möjliggör utsträckt användning av nollanafor (elliptiskt null-subjekt) för topikkontinuitet över satsgränser.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§16-20"
+    },
+    {
+      "claimId": "CLM-DIS-003",
+      "articleId": "IT-DIS-01",
+      "statement": "Kataforisk referens placerar ett pronomen före det fulla nominala ledet för att skapa tematisk spänning och fokus.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 5",
+      "section": "§5.2"
+    },
+    {
+      "claimId": "CLM-DIS-004",
+      "articleId": "IT-DIS-02",
+      "statement": "Textuella konnektiver (tuttavia, difatti, d'altronde, insomma) strukturerar logiska och argumentativa relationer mellan meningar och stycken.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§185-190"
+    },
+    {
+      "claimId": "CLM-DIS-005",
+      "articleId": "IT-DIS-02",
+      "statement": "Adversativa konnektiver som tuttavia, eppure och nondimeno markerar en oväntad vändning mot bakgrund av tidigare information.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. VII §3"
+    },
+    {
+      "claimId": "CLM-DIS-006",
+      "articleId": "IT-DIS-02",
+      "statement": "Reformulerande och sammanfattande konnektiver som insomma och in altre parole rekapitulerar och förenklar argumentationen.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 8",
+      "section": "§8.6"
+    },
+    {
+      "claimId": "CLM-DIS-007",
+      "articleId": "IT-DIS-03",
+      "statement": "Diskurspartiklar (segnali discorsivi: allora, guarda, senti, cioè, dai) förlorar lexikal betydelse och fyller pragmatiska samtalsfunktioner.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 3",
+      "section": "§3.3"
+    },
+    {
+      "claimId": "CLM-DIS-008",
+      "articleId": "IT-DIS-03",
+      "statement": "Partikeln cioè fungerar som universell reformulator för självreparation, förtydligande och precisering i talspråk.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 7",
+      "section": "§7.2"
+    },
+    {
+      "claimId": "CLM-DIS-009",
+      "articleId": "IT-DIS-03",
+      "statement": "Fatiska och kontaktbevarande partiklar som senti, guarda och vedi upprätthåller kontakten och introducerar nya samtalsfaser.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§192"
+    },
+    {
+      "claimId": "CLM-DIS-010",
+      "articleId": "IT-DIS-04",
+      "statement": "Talhandlingar (atti linguistici) förenar lokutionärt yttrande, illokutionär avsikt och perlokutionär effekt på mottagaren.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. I §1"
+    },
+    {
+      "claimId": "CLM-DIS-011",
+      "articleId": "IT-DIS-04",
+      "statement": "Indirekta talhandlingar förmedlar begäran och uppmaningar under formen av frågor eller modala påståenden för att bevara artighet.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 2",
+      "section": "§2.5"
+    },
+    {
+      "claimId": "CLM-DIS-012",
+      "articleId": "IT-DIS-04",
+      "statement": "Dämpande modifierare (hedges) som konditionalis (vorrei) och diminutiver (un attimino) minskar yttrandets ansiktshotande tyngd.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XI",
+      "section": "§180"
+    },
+    {
+      "claimId": "CLM-DIS-013",
+      "articleId": "IT-DIS-05",
+      "statement": "Italienskans pronominella tilltalssystem skiljer mellan informellt tu (2:a person) och formellt Lei (grammatiskt 3:e person singular femininum).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. VII",
+      "section": "§78-83"
+    },
+    {
+      "claimId": "CLM-DIS-014",
+      "articleId": "IT-DIS-05",
+      "statement": "Vid formellt tilltal med Lei står verbet i 3:e person singular medan predikativa adjektiv och particip följer personens naturliga genus.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 5",
+      "section": "§5.1.2"
+    },
+    {
+      "claimId": "CLM-DIS-015",
+      "articleId": "IT-DIS-05",
+      "statement": "Pluralt formellt tilltal med Loro har i modern italienska till stor del ersatts av voi förutom i extremt ceremoniell stil.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 2",
+      "section": "§2.4"
+    },
+    {
+      "claimId": "CLM-DIS-016",
+      "articleId": "IT-DIS-06",
+      "statement": "Samtalsstrukturen regleras genom ett tursystem med övergångsrelevanta platser (TRP) där talarbyte sker smidigt.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 3",
+      "section": "§3.2"
+    },
+    {
+      "claimId": "CLM-DIS-017",
+      "articleId": "IT-DIS-06",
+      "statement": "Parsekvenser (coppie adiacenti) styr samtalsförväntan där svar delas in i prefererade handlingar och disprefererade handlingar.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. I §3"
+    },
+    {
+      "claimId": "CLM-DIS-018",
+      "articleId": "IT-DIS-06",
+      "statement": "Samtalsreparationer (riparazioni) hanterar fel och tvekan genom självreparation med tvekmarkörer som cioè och volevo dire.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 7",
+      "section": "§7.3"
+    }
+  ]
+}

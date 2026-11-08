@@ -1,0 +1,207 @@
+{
+  "examples": [
+    {
+      "exampleId": "EX-DIS-001",
+      "articleId": "IT-DIS-01",
+      "claimIds": [
+        "CLM-DIS-001",
+        "CLM-DIS-002"
+      ],
+      "italian": "Ieri ho incontrato Marco. Era stanco, ma mi ha salutato con un sorriso.",
+      "swedish": "I går träffade jag Marco. Han var trött, men han hälsade på mig med ett leende.",
+      "context": "Anaforisk referenskedja med nollsubjekt.",
+      "analysis": "Marco introduceras som objekt och hålls kvar som nollsubjekt i följande satser."
+    },
+    {
+      "exampleId": "EX-DIS-002",
+      "articleId": "IT-DIS-01",
+      "claimIds": [
+        "CLM-DIS-001"
+      ],
+      "italian": "La polizia cercava il sospettato da giorni; finalmente l'uomo è stato arrestato stamattina.",
+      "swedish": "Polisen hade sökt den misstänkte i flera dagar; slutligen greps mannen i morse.",
+      "context": "Lexikal anaforisk substitution med hyperonym.",
+      "analysis": "L'uomo återupptar il sospettato genom lexikal varierad kohesion."
+    },
+    {
+      "exampleId": "EX-DIS-003",
+      "articleId": "IT-DIS-01",
+      "claimIds": [
+        "CLM-DIS-003"
+      ],
+      "italian": "Prima di firmarlo, ho riletto attentamente il contratto.",
+      "swedish": "Innan jag skrev under det, läste jag noggrant igenom avtalet.",
+      "context": "Kataforisk referens med klitiskt pronomen.",
+      "analysis": "Klitikan lo föregår dess fulla nominala antecedent il contratto."
+    },
+    {
+      "exampleId": "EX-DIS-004",
+      "articleId": "IT-DIS-02",
+      "claimIds": [
+        "CLM-DIS-004",
+        "CLM-DIS-005"
+      ],
+      "italian": "Le previsioni davano pioggia; tuttavia, la giornata è rimasta soleggiata.",
+      "swedish": "Prognosen förutspådde regn; likväl förblev dagen solig.",
+      "context": "Adversativt textuellt konnektiv.",
+      "analysis": "Tuttavia introducerar en motsats mot den förväntade slutsatsen."
+    },
+    {
+      "exampleId": "EX-DIS-005",
+      "articleId": "IT-DIS-02",
+      "claimIds": [
+        "CLM-DIS-004"
+      ],
+      "italian": "Non abbiamo fondi sufficienti; d'altronde, il progetto era troppo ambizioso.",
+      "swedish": "Vi har inte tillräckliga medel; å andra sidan var projektet alltför ambitiöst.",
+      "context": "Argumentativt konnektiv.",
+      "analysis": "D'altronde tillför ett stödjande argument till det tidigare konstaterandet."
+    },
+    {
+      "exampleId": "EX-DIS-006",
+      "articleId": "IT-DIS-02",
+      "claimIds": [
+        "CLM-DIS-006"
+      ],
+      "italian": "Abbiamo perso il treno, pioveva a dirotto e non c'erano taxi: insomma, un disastro.",
+      "swedish": "Vi missade tåget, det ösregnade och det fanns inga taxibilar: kort sagt, en katastrof.",
+      "context": "Rekapitulerande och sammanfattande konnektiv.",
+      "analysis": "Insomma sammanfattar en sekvens av incidenter till en helhetsbedömning."
+    },
+    {
+      "exampleId": "EX-DIS-007",
+      "articleId": "IT-DIS-03",
+      "claimIds": [
+        "CLM-DIS-007"
+      ],
+      "italian": "Allora, siamo tutti d'accordo sul piano?",
+      "swedish": "Nåväl, är vi alla överens om planen?",
+      "context": "Inledande diskurspartikel i samtal.",
+      "analysis": "Allora markerar övergång till samtalsämnet och begär uppmärksamhet."
+    },
+    {
+      "exampleId": "EX-DIS-008",
+      "articleId": "IT-DIS-03",
+      "claimIds": [
+        "CLM-DIS-008"
+      ],
+      "italian": "Partiamo alle sette, cioè volevo dire alle otto.",
+      "swedish": "Vi åker klockan sju, eller alltså, jag menade klockan åtta.",
+      "context": "Självreparationsmarkör i talspråk.",
+      "analysis": "Cioè signalerar omedelbar korrigering av tidigare felsägning."
+    },
+    {
+      "exampleId": "EX-DIS-009",
+      "articleId": "IT-DIS-03",
+      "claimIds": [
+        "CLM-DIS-009"
+      ],
+      "italian": "Senti, hai un minuto per parlare del progetto?",
+      "swedish": "Hördu, har du en minut att prata om projektet?",
+      "context": "Fatisk och appellativ samtalsmarkör.",
+      "analysis": "Imperativformen senti fungerar avblekt som kontaktetablerare."
+    },
+    {
+      "exampleId": "EX-DIS-010",
+      "articleId": "IT-DIS-04",
+      "claimIds": [
+        "CLM-DIS-010",
+        "CLM-DIS-011"
+      ],
+      "italian": "Le dispiacerebbe chiudere la finestra?",
+      "swedish": "Skulle Ni ha något emot att stänga fönstret?",
+      "context": "Indirekt artig begäran.",
+      "analysis": "Frågans illokutionära kraft är en uppmaning, mildrad via konditionalis och tilltal."
+    },
+    {
+      "exampleId": "EX-DIS-011",
+      "articleId": "IT-DIS-04",
+      "claimIds": [
+        "CLM-DIS-012"
+      ],
+      "italian": "Vorrei un caffè macchiato, per favore.",
+      "swedish": "Jag skulle vilja ha en caffè macchiato, tack.",
+      "context": "Dämpad viljeyttring i servicekontext.",
+      "analysis": "Konditionalisen vorrei ersätter indikativ voglio för att visa artighet."
+    },
+    {
+      "exampleId": "EX-DIS-012",
+      "articleId": "IT-DIS-04",
+      "claimIds": [
+        "CLM-DIS-012"
+      ],
+      "italian": "Aspetta solo un attimino, arrivo subito.",
+      "swedish": "Vänta bara ett litet ögonblick, jag kommer strax.",
+      "context": "Diminutiv som mildrande tidsmodifierare.",
+      "analysis": "Attimino dämpar påbudets tyngd och gör väntan psykologiskt kortare."
+    },
+    {
+      "exampleId": "EX-DIS-013",
+      "articleId": "IT-DIS-05",
+      "claimIds": [
+        "CLM-DIS-013",
+        "CLM-DIS-014"
+      ],
+      "italian": "Come sta, dottoressa? È stata informata della decisione?",
+      "swedish": "Hur mår Ni, doktorn? Har Ni blivit informerad om beslutet?",
+      "context": "Formellt tilltal med Lei till kvinnlig mottagare.",
+      "analysis": "Verbet står i 3:e person (sta, è stata) och participet kongruerar feminint (informata)."
+    },
+    {
+      "exampleId": "EX-DIS-014",
+      "articleId": "IT-DIS-05",
+      "claimIds": [
+        "CLM-DIS-013"
+      ],
+      "italian": "Prego, si accomodi pure, signor Bianchi.",
+      "swedish": "Varsågod, slå Er gärna ner, herr Bianchi.",
+      "context": "Formell artig uppmaning med reflexivt pronomen.",
+      "analysis": "Si accomodi står i konjunktiv presens 3:e person med klitiskt si."
+    },
+    {
+      "exampleId": "EX-DIS-015",
+      "articleId": "IT-DIS-05",
+      "claimIds": [
+        "CLM-DIS-015"
+      ],
+      "italian": "Ragazzi, potete accomodarvi tutti quanti.",
+      "swedish": "Hörrni, ni kan slå er ner allesammans.",
+      "context": "Informellt pluraltilltal med voi.",
+      "analysis": "Voi används som standard vid tilltal till flera personer."
+    },
+    {
+      "exampleId": "EX-DIS-016",
+      "articleId": "IT-DIS-06",
+      "claimIds": [
+        "CLM-DIS-016",
+        "CLM-DIS-017"
+      ],
+      "italian": "— Buongiorno! — Buongiorno, mi dica.",
+      "swedish": "— God dag! — God dag, vad kan jag hjälpa till med?",
+      "context": "Kanonisk intilliggande parsekvens vid butiksinträde.",
+      "analysis": "Hälsningen besvaras omedelbart och öppnar för kundens begäran."
+    },
+    {
+      "exampleId": "EX-DIS-017",
+      "articleId": "IT-DIS-06",
+      "claimIds": [
+        "CLM-DIS-017"
+      ],
+      "italian": "— Vieni alla cena stasera? — Beh, veramente... ho un impegno di lavoro.",
+      "swedish": "— Kommer du på middagen i kväll? — Nja, egentligen... jag har en jobbaktivitet.",
+      "context": "Disprefererat avböjande svar med tvekpaus och förklaring.",
+      "analysis": "Disprefererade turer inleds med tvekan (beh, veramente) och motivering."
+    },
+    {
+      "exampleId": "EX-DIS-018",
+      "articleId": "IT-DIS-06",
+      "claimIds": [
+        "CLM-DIS-018"
+      ],
+      "italian": "Ho visto Giorgio... ehm, volevo dire suo fratello.",
+      "swedish": "Jag såg Giorgio... öh, jag menade hans bror.",
+      "context": "Självreparation under pågående törn.",
+      "analysis": "Volevo dire reparerar den oavsiktliga referensen omedelbart i turen."
+    }
+  ]
+}
