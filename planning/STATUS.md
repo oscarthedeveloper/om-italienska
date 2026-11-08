@@ -1,16 +1,16 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Batch 65 slutförd — **Modul SVE Del 1 klar** (IT-SVE-01..06 validerade — **370 artiklar validerade, 93,4 % totalt!**).
+Uppdaterad: 8 november 2026 · Etapp: Batch 66 slutförd — **Modul SVE och hela Våg 4 fullbordade!** (IT-SVE-07..12 validerade — **376 artiklar validerade, 94,9 % totalt, 29 av 31 moduler klara!**).
 
 ## 1. Övergripande lägesbild
 
 - **Arbetsyta:** `/Users/oscarpagerup/Desktop/Git Repo/Om-Italienska`
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
-- **Aktuell fas:** **Fas 6 (Produktionsvåg 4: Semantik, diskurs, ordbildning, variation och kontrastiv grammatik)** — 62 artiklar över 5 moduler.
-- **Producerade artiklar:** **370 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 + 56 i Våg 4).
-- **Procentuell progress:** Projektet når **93,4 %** (370 av 396 artiklar i hela referensgrammatiken — **28 fullbordade moduler!**).
-- **Fullbordade moduler (100 % klara — 28 av 31 moduler):**
+- **Aktuell fas:** **Fas 7 (Produktionsvåg 5: Historisk/litterär italienska och referensverktyg)** — 20 artiklar över 2 moduler (HIS & REF).
+- **Producerade artiklar:** **376 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 + 62 i Våg 4).
+- **Procentuell progress:** Projektet når **94,9 %** (376 av 396 artiklar i hela referensgrammatiken — **29 fullbordade moduler!**).
+- **Fullbordade moduler (100 % klara — 29 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
   - **Modul ORT (Ortografi och interpunktion):** 12 av 12 klara (**100 %**)
@@ -39,11 +39,13 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 65 slutförd — **Modul SVE Del 1 k
   - **Modul DIS (Diskurs, textbindning och samtalsanalys):** 12 av 12 klara (**100 %**)
   - **Modul WOR (Ordbildning och lexikal grammatik):** 12 av 12 klara (**100 %**)
   - **Modul VAR (Variation, norm och register):** 12 av 12 klara (**100 %**)
-- **Pågående modul i Våg 4 (SISTA MODULEN I VÅG 4):**
-  - **Modul SVE (Svensk–italiensk kontrast och felanalys):** 6 av 12 artiklar klara (`IT-SVE-01..06`).
-- **Kommande etapp i Våg 4:**
-  - **Batch 66: Modul SVE Del 2 (FINAL FÖR VÅG 4 OCH MODUL SVE):** `IT-SVE-07..12` (6 artiklar: Man, sig och passiv; Det, där och pronominell ersättning; Prepositioner och valens; Betydelse och falska vänner; Svenska transferfel i uttal och skrift; Feltypologi och åtgärd — tar projektet till **376 artiklar, 94,9 % och fullbordar 29 av 31 moduler och hela Våg 4!**).
-- **Valideringsresultat:** **0 fel, 0 varningar** (370 artiklar, 1044 claims, 1139 exempel, 726 övningar, 70 källor).
+  - **Modul SVE (Svensk–italiensk kontrast och felanalys):** 12 av 12 klara (**100 %**)
+- **Återstående moduler (Våg 5 — ENDAST 2 MODULER OCH 20 ARTIKLAR KVAR I PROJEKTET!):**
+  - **Modul HIS (Historisk och litterär italienska):** 10 artiklar (`IT-HIS-01..10`).
+  - **Modul REF (Referensregister och syntes):** 10 artiklar (`IT-REF-01..10`).
+- **Kommande etapp:**
+  - **Batch 67: Modul HIS Del 1:** `IT-HIS-01..05` (5 artiklar: Från latin till italienska, Italienskans historiska stadier, Historisk nominalmorfologi, Historisk verbmorfologi, Historisk klitiksyntax — tar projektet till **381 artiklar, 96,2 %**).
+- **Valideringsresultat:** **0 fel, 0 varningar** (376 artiklar, 1062 claims, 1157 exempel, 738 övningar, 70 källor).
 
 ## 2. Status per artikelgrupp och fas
 
@@ -78,6 +80,8 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 65 slutförd — **Modul SVE Del 1 k
 | **Våg 4: DIS (Diskurs och textbindning)**| IT-DIS-01 t.o.m. IT-DIS-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 4: WOR (Ordbildning)** | IT-WOR-01 t.o.m. IT-WOR-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 4: VAR (Sociolingvistisk variation)**| IT-VAR-01 t.o.m. IT-VAR-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 4: SVE (Svensk-italiensk kontrastiv)**| IT-SVE-01 t.o.m. IT-SVE-06 (6 av 12)    | 12 | 6 | 6 | 6 | 6 |
+| **Våg 4: SVE (Svensk-italiensk kontrastiv)**| IT-SVE-01 t.o.m. IT-SVE-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
+| **Våg 5: HIS (Språkhistoria)** | IT-HIS-01 t.o.m. IT-HIS-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |
+| **Våg 5: REF (Referensregister och index)**| IT-REF-01 t.o.m. IT-REF-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |
 | **Våg 5: HIS (Språkhistoria)** | IT-HIS-01 t.o.m. IT-HIS-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |
 | **Våg 5: REF (Referensregister och index)**| IT-REF-01 t.o.m. IT-REF-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |

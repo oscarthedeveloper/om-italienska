@@ -143,6 +143,150 @@
       "sourceId": "SRC-GGIC",
       "chapter": "Vol. III",
       "section": "Cap. IV §1"
+    },
+    {
+      "claimId": "CLM-SVE-019",
+      "articleId": "IT-SVE-07",
+      "statement": "Svenskt 'man' motsvaras i italienskan primärt av klitikan 'si' (si impersonale och si passivante), inte av ett isolerat subjektspronomen.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. VII",
+      "section": "§45-48"
+    },
+    {
+      "claimId": "CLM-SVE-020",
+      "articleId": "IT-SVE-07",
+      "statement": "Vid transitiva verb med explicit objekt fungerar konstruktionen som si passivante med obligatorisk verbkongruens i pluralis (in Italia si mangia la pizza / si mangiano le pizze).",
+      "sourceId": "SRC-TRECCANI-SI",
+      "chapter": "Si passivante",
+      "section": "§1"
+    },
+    {
+      "claimId": "CLM-SVE-021",
+      "articleId": "IT-SVE-07",
+      "statement": "Svenskt reflexivt 'sig' begränsas till 3:e person medan italienskan har ett fullständigt personböjt reflexivsystem (mi, ti, si, ci, vi, si).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 4",
+      "section": "§4.5"
+    },
+    {
+      "claimId": "CLM-SVE-022",
+      "articleId": "IT-SVE-08",
+      "statement": "Svenskt 'det' som ersätter en hel sats eller adjektiviskt predikat motsvaras av den invariabla klitikan 'lo' (lo so, lo credo).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 5",
+      "section": "§5.2"
+    },
+    {
+      "claimId": "CLM-SVE-023",
+      "articleId": "IT-SVE-08",
+      "statement": "Prepositionsfraser med a, in, su och lokala komplement motsvarande svenskt 'där/dit/på det' pronominaliseras obligatoriskt med klitikan 'ci' (ci vado, ci penso).",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. I",
+      "section": "Cap. IV §3"
+    },
+    {
+      "claimId": "CLM-SVE-024",
+      "articleId": "IT-SVE-08",
+      "statement": "Svenskt partitivt 'av det / av dem' eller kvantifierade objekt kräver den partitiva klitikan 'ne' (ne voglio tre) där svenskan ofta har nollersättning.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. VII",
+      "section": "§30-33"
+    },
+    {
+      "claimId": "CLM-SVE-025",
+      "articleId": "IT-SVE-09",
+      "statement": "Italienska verbstyrningar (rektion) skiljer sig systematiskt från svenskans prepositionsval (pensare a vs tänka på, credere a vs tro på).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 7",
+      "section": "§7.2"
+    },
+    {
+      "claimId": "CLM-SVE-026",
+      "articleId": "IT-SVE-09",
+      "statement": "Vissa verb som är transitiva i svenskan kräver indirekt objekt med 'a' i italienskan (telefonare a, chiedere a, ubbidire a).",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. I",
+      "section": "Cap. II §4"
+    },
+    {
+      "claimId": "CLM-SVE-027",
+      "articleId": "IT-SVE-09",
+      "statement": "Prepositionen 'da' uttrycker i italienskan ursprung, agent, funktion och vistelse hos en person (vado da Marco) där svenskan använder skilda prepositioner.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. VIII",
+      "section": "§15-18"
+    },
+    {
+      "claimId": "CLM-SVE-028",
+      "articleId": "IT-SVE-10",
+      "statement": "Falska vänner mellan svenska och italienska orsakar allvarliga betydelsefel (eventualmente = eventuellt vs ifall att/vid behov; morbido = mjuk vs morbid).",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 6",
+      "section": "§6.3"
+    },
+    {
+      "claimId": "CLM-SVE-029",
+      "articleId": "IT-SVE-10",
+      "statement": "Verbet 'ordinare' betyder i kommersiella sammanhang 'beställa', medan svenskt 'ordna' motsvaras av 'organizzare/sistemare'.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XV",
+      "section": "§90-92"
+    },
+    {
+      "claimId": "CLM-SVE-030",
+      "articleId": "IT-SVE-10",
+      "statement": "Latinrotade akademiska termer uppvisar asymmetrisk semantisk spridning mellan italienska och svenska (confrontare = jämföra vs konfrontera).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 9",
+      "section": "§9.9"
+    },
+    {
+      "claimId": "CLM-SVE-031",
+      "articleId": "IT-SVE-11",
+      "statement": "Svenskt tonaccentmönster (grav/akut accent) överförs felaktigt på italienska ord som har en rent dynamisk tryckaccent.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. I",
+      "section": "§60-65"
+    },
+    {
+      "claimId": "CLM-SVE-032",
+      "articleId": "IT-SVE-11",
+      "statement": "Italienska enkla konsonanter får inte förlängas efter kort betonad vokal till skillnad från svenskans obligatoriska komplementära längd.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. I §2"
+    },
+    {
+      "claimId": "CLM-SVE-033",
+      "articleId": "IT-SVE-11",
+      "statement": "Slutvokaler i italienska flerstaviga ord får aldrig reduceras till schwa eller stum vokal som i svenskt talspråk.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 4",
+      "section": "§4.2"
+    },
+    {
+      "claimId": "CLM-SVE-034",
+      "articleId": "IT-SVE-12",
+      "statement": "Kontrastiv felanalys hos svensktalande inlärare identifierar tre huvudkällor: interlingval interferens, intralingval övergeneralisering och kommunikationsstrategier.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 8",
+      "section": "§8.2"
+    },
+    {
+      "claimId": "CLM-SVE-035",
+      "articleId": "IT-SVE-12",
+      "statement": "Systematiska interferensfel försvinner genom explicit metalingvistisk kontrast och riktad syntaktisk återkoppling.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 1",
+      "section": "§1.3"
+    },
+    {
+      "claimId": "CLM-SVE-036",
+      "articleId": "IT-SVE-12",
+      "statement": "En vetenskaplig feltypologi graderar avvikelser från ren agrammatikalitet till stilistisk oacceptabilitet och registerbrott.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Introduzione",
+      "section": "§1-4"
     }
   ]
 }

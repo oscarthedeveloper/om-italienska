@@ -197,6 +197,204 @@
       "swedish": "Pojken som jag såg; Vit som snö; Som liten (när jag var liten).",
       "context": "Svenskt 'som' i skilda funktioner.",
       "analysis": "Relativt 'som' kräver che/cui, komparativt 'som' kräver come, och temporalt 'som' kräver quando."
+    },
+    {
+      "exampleId": "EX-SVE-019",
+      "articleId": "IT-SVE-07",
+      "claimIds": [
+        "CLM-SVE-019"
+      ],
+      "italian": "In Italia si mangia bene (inte: *L'uomo mangia bene / *Uno mangia bene i neutral stil).",
+      "swedish": "I Italien äter man gott (svenskt 'man' som generellt subjekt).",
+      "context": "Svenskt 'man' översatt med opersonligt si.",
+      "analysis": "Klitikan si skapar en opersonlig konstruktion med verbet i 3:e person singular."
+    },
+    {
+      "exampleId": "EX-SVE-020",
+      "articleId": "IT-SVE-07",
+      "claimIds": [
+        "CLM-SVE-020"
+      ],
+      "italian": "Si vendono libri usati (pluralt verb: libri usati är grammatiskt subjekt i passiv konstruktion).",
+      "swedish": "Man säljer begagnade böcker / Begagnade böcker säljes.",
+      "context": "Si passivante med pluralt objekt.",
+      "analysis": "Med si passivante blir det semantiska objektet syntaktiskt subjekt, vilket tvingar fram pluralverb."
+    },
+    {
+      "exampleId": "EX-SVE-021",
+      "articleId": "IT-SVE-07",
+      "claimIds": [
+        "CLM-SVE-021"
+      ],
+      "italian": "Io mi lavo, tu ti lavi, lui si lava, noi ci laviamo, voi vi lavate, loro si lavano.",
+      "swedish": "Jag tvättar mig, du tvättar dig, han tvättar sig, vi tvättar oss, ni tvättar er, de tvättar sig.",
+      "context": "Reflexivt pronomenparadigm.",
+      "analysis": "Italienska reflexiva pronomen kongruerar i person; 'si' används enbart i 3:e person."
+    },
+    {
+      "exampleId": "EX-SVE-022",
+      "articleId": "IT-SVE-08",
+      "claimIds": [
+        "CLM-SVE-022"
+      ],
+      "italian": "Hai capito la spiegazione? – Sì, l'ho capita (fem. lo); Sai che ore sono? – Sì, lo so (invariabelt lo).",
+      "swedish": "Förstod du förklaringen? – Ja, jag förstod den; Vet du vad klockan är? – Ja, jag vet det.",
+      "context": "Klitikan 'lo' för satsreferens.",
+      "analysis": "När det som ersätts är en hel sats eller ett påstående används invariabelt maskulint 'lo'."
+    },
+    {
+      "exampleId": "EX-SVE-023",
+      "articleId": "IT-SVE-08",
+      "claimIds": [
+        "CLM-SVE-023"
+      ],
+      "italian": "Vai a Roma domani? – Sì, ci vado (inte: *Sì, vado lì / *Sì, vado).",
+      "swedish": "Åker du till Rom imorgon? – Ja, jag åker dit (eller: Ja, det gör jag).",
+      "context": "Klitikan 'ci' för lokala komplement.",
+      "analysis": "Klitikan ci ersätter obligatoriskt platsfraser inledda med a/in/su vid rörelseverb."
+    },
+    {
+      "exampleId": "EX-SVE-024",
+      "articleId": "IT-SVE-08",
+      "claimIds": [
+        "CLM-SVE-024"
+      ],
+      "italian": "Quanti caffè hai preso? – Ne ho presi due (inte: *Ho preso due).",
+      "swedish": "Hur många koppar kaffe har du druckit? – Jag har druckit två (svenskan har nollersättning).",
+      "context": "Partitiva 'ne' vid kvantifierade objekt.",
+      "analysis": "När ett substantiv kvantifieras och utelämnas måste 'ne' sättas ut och participet kongruera (presi)."
+    },
+    {
+      "exampleId": "EX-SVE-025",
+      "articleId": "IT-SVE-09",
+      "claimIds": [
+        "CLM-SVE-025"
+      ],
+      "italian": "Penso a te (inte: *Penso su di te); Credo a quello che dici (inte: *Credo su...).",
+      "swedish": "Jag tänker på dig; Jag tror på det du säger.",
+      "context": "Prepositionsval och valensfel.",
+      "analysis": "Verben pensare och credere styr prepositionen 'a', medan svenskan använder 'på'."
+    },
+    {
+      "exampleId": "EX-SVE-026",
+      "articleId": "IT-SVE-09",
+      "claimIds": [
+        "CLM-SVE-026"
+      ],
+      "italian": "Ho telefonato a Maria (inte: *Ho telefonato Maria); Ho chiesto a Paolo (inte: *Ho chiesto Paolo).",
+      "swedish": "Jag ringde Maria (transitivt direkt objekt); Jag frågade Paolo.",
+      "context": "Indirekt objekt med 'a' i italienska.",
+      "analysis": "Telefonare och chiedere styr dativkomplement (indirekt objekt med a), till skillnad från svenskans transitiva verb."
+    },
+    {
+      "exampleId": "EX-SVE-027",
+      "articleId": "IT-SVE-09",
+      "claimIds": [
+        "CLM-SVE-027"
+      ],
+      "italian": "Vado dal medico (till läkaren); Abito da Marco (hos Marco); Un libro scritto da Calvino (av Calvino).",
+      "swedish": "Jag går till läkaren; Jag bor hos Marco; En bok skriven av Calvino.",
+      "context": "Prepositionen 'da' och dess mångsidiga funktioner.",
+      "analysis": "Prepositionen da täcker destination/vistelse hos personer, agent vid passiv samt ursprung."
+    },
+    {
+      "exampleId": "EX-SVE-028",
+      "articleId": "IT-SVE-10",
+      "claimIds": [
+        "CLM-SVE-028"
+      ],
+      "italian": "Se hai bisogno, eventualmente chiamami (eventualmente = om nödvändigt / vid behov, inte 'eventuellt').",
+      "swedish": "Om du behöver, ring mig vid behov (svenskt 'eventuellt' översätts med 'forse' eller 'probabilmente').",
+      "context": "Falsk vän: eventualmente.",
+      "analysis": "Eventualmente betyder 'om situationen kräver / vid behov', inte svenskans 'kanske / möjligen'."
+    },
+    {
+      "exampleId": "EX-SVE-029",
+      "articleId": "IT-SVE-10",
+      "claimIds": [
+        "CLM-SVE-029"
+      ],
+      "italian": "Vorrei ordinare una pizza (beställa); Devo sistemare la camera (ordna/städa rummet).",
+      "swedish": "Jag skulle vilja beställa en pizza; Jag måste ordna/städa rummet.",
+      "context": "Falsk vän: ordinare vs ordna.",
+      "analysis": "Ordinare betyder beställa eller ställa i ordning, medan svenskt 'ordna' (fixa/ordna till) är sistemare/organizzare."
+    },
+    {
+      "exampleId": "EX-SVE-030",
+      "articleId": "IT-SVE-10",
+      "claimIds": [
+        "CLM-SVE-030"
+      ],
+      "italian": "Dobbiamo confrontare i due testi (jämföra, inte konfrontera/ställa till svars).",
+      "swedish": "Vi måste jämföra de två texterna (svenskt 'konfrontera' = affrontare/mettere a confronto).",
+      "context": "Falsk vän: confrontare.",
+      "analysis": "Confrontare betyder rent 'jämföra'; svenskans aggressiva 'konfrontera' är affrontare."
+    },
+    {
+      "exampleId": "EX-SVE-031",
+      "articleId": "IT-SVE-11",
+      "claimIds": [
+        "CLM-SVE-031"
+      ],
+      "italian": "Pronuncia corretta: ca-fé [ka'f-fɛ] con accento dinamico e raddoppiamento sintattico.",
+      "swedish": "Svensk felöverföring: uttal med grav accent (tonaccent 2) som i svenskans 'kaffe'.",
+      "context": "Prosodisk transfer från svensk tonaccent till italiensk tryckaccent.",
+      "analysis": "Svenskar överför ofta sin melodiösa tvåtoppsaccent (akut/grav) på italienska enkla dynamiska stavelser."
+    },
+    {
+      "exampleId": "EX-SVE-032",
+      "articleId": "IT-SVE-11",
+      "claimIds": [
+        "CLM-SVE-032"
+      ],
+      "italian": "casa ['ka:sa] con s scempia; cassa ['kas:sa] con s doppia e geminata.",
+      "swedish": "Svenskt transferfel: att förlänga konsonanten i 'casa' så att det låter som 'cassa'.",
+      "context": "Komplementär längd i svenska vs distinkt geminering i italienska.",
+      "analysis": "I svenskan följs kort vokal alltid av lång konsonant; i italienskan är vokallängd och konsonantlängd oberoende."
+    },
+    {
+      "exampleId": "EX-SVE-033",
+      "articleId": "IT-SVE-11",
+      "claimIds": [
+        "CLM-SVE-033"
+      ],
+      "italian": "Pronuncia: par-la-te ['parlate] con la 'e' finale chiaramente articolata e mai muta.",
+      "swedish": "Svenskt transferfel: att reducera slutvokalen till schwa eller göra den stum som i svenskt talspråk.",
+      "context": "Vokalreduktion i slutstavelser.",
+      "analysis": "Italienska slutvokaler bär grammatisk kongruens och får aldrig reduceras fonetiskt."
+    },
+    {
+      "exampleId": "EX-SVE-034",
+      "articleId": "IT-SVE-12",
+      "claimIds": [
+        "CLM-SVE-034"
+      ],
+      "italian": "Errore di transfer tipico: *'Io penso che questo è buono' invece di 'Penso che sia buono'.",
+      "swedish": "Typiskt transferfel: att använda 'io' i onödan, välja indikativ istället för konjunktiv och sätta maskulint 'questo'.",
+      "context": "Samverkande interferensfel i en och samma sats.",
+      "analysis": "Analysen bryter ner felet i pro-drop-åsidosättande, modusförenkling och pronominellt felval."
+    },
+    {
+      "exampleId": "EX-SVE-035",
+      "articleId": "IT-SVE-12",
+      "claimIds": [
+        "CLM-SVE-035"
+      ],
+      "italian": "Diagnostica dell'errore: isolare se l'errore è morfologico (accordo), sintattico (V2/ordine) o lessicale (reggenza).",
+      "swedish": "Feldiagnostik: isolera om felet är morfologiskt (kongruens), syntaktiskt (V2/ordföljd) eller lexikalt (rektion).",
+      "context": "Systematisk felanalys i grammatikundervisning.",
+      "analysis": "Genom metalingvistisk diagnostik kan inläraren själv korrigera systematiska fossileringar."
+    },
+    {
+      "exampleId": "EX-SVE-036",
+      "articleId": "IT-SVE-12",
+      "claimIds": [
+        "CLM-SVE-036"
+      ],
+      "italian": "Gradazione dell'errore: *'La libro' (agrammaticale assoluto) vs 'Se venivo' (substandard / neo-standard colloquiale).",
+      "swedish": "Felgradering: 'La libro' (absolut agrammatiskt) vs 'Se venivo' (vardaglig nystandard).",
+      "context": "Distinktion mellan rena språkfel och acceptabla registervariationer.",
+      "analysis": "En modern referensgrammatika skiljer mellan regelbrott i basmorfologin och kontextuell stilvariation."
     }
   ]
 }

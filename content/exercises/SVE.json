@@ -347,6 +347,354 @@
       ],
       "solution": "che (Il cane che corre nel giardino è mio)",
       "explanation": "Svenskt relativt 'som' i subjekts- eller objektsroll översätts alltid med 'che' i italienskan."
+    },
+    {
+      "exerciseId": "EXC-SVE-013",
+      "articleId": "IT-SVE-07",
+      "claimIds": [
+        "CLM-SVE-019"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Översätt svenskt 'man' med korrekt italiensk konstruktion.",
+      "prompt": "Hur översätts 'Här talar man italienska' mest naturligt?",
+      "options": [
+        {
+          "text": "Qui si parla italiano.",
+          "correct": true,
+          "feedback": "Korrekt! Klitikan si med verbet i 3:e person singular är standardkonstruktionen för generellt 'man'."
+        },
+        {
+          "text": "Qui l'uomo parla italiano.",
+          "correct": false,
+          "feedback": "Felaktigt. 'L'uomo' betyder 'människan / mannen' och kan inte användas som generellt subjekt här."
+        },
+        {
+          "text": "Qui uno parla italiano.",
+          "correct": false,
+          "feedback": "Ovanligt och talspråkligt stilbrytande på en skylt eller i ett neutralt påstående."
+        }
+      ],
+      "solution": "Qui si parla italiano.",
+      "explanation": "Opersonligt si är det etablerade verktyget i italienskan för att återge svenskans 'man'."
+    },
+    {
+      "exerciseId": "EXC-SVE-014",
+      "articleId": "IT-SVE-07",
+      "claimIds": [
+        "CLM-SVE-020"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kongruens vid si passivante.",
+      "prompt": "Vilken form är korrekt i meningen: 'In questa libreria si ________ (vendere) molti libri'?",
+      "options": [
+        {
+          "text": "vendono (Si vendono molti libri)",
+          "correct": true,
+          "feedback": "Korrekt! 'Molti libri' är pluralt grammatiskt subjekt i konstruktionen med si passivante, vilket kräver pluralverb."
+        },
+        {
+          "text": "vende (Si vende molti libri)",
+          "correct": false,
+          "feedback": "Felaktigt. Vid explicit pluralt objekt/subjekt måste verbet stå i plural."
+        },
+        {
+          "text": "venduto (Si venduto molti libri)",
+          "correct": false,
+          "feedback": "Agrammatiskt utan hjälpverb."
+        }
+      ],
+      "solution": "vendono (Si vendono molti libri)",
+      "explanation": "I konstruktionen si passivante kongruerar verbet i numerus med det efterställda substantivet."
+    },
+    {
+      "exerciseId": "EXC-SVE-015",
+      "articleId": "IT-SVE-08",
+      "claimIds": [
+        "CLM-SVE-023"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt klitiskt pronomen för platskomplement.",
+      "prompt": "Hur svarar du jakande på frågan: 'Sei mai stato a Venezia?' med hjälp av ett pronomen?",
+      "options": [
+        {
+          "text": "Sì, ci sono stato / Sì, ci sono stata.",
+          "correct": true,
+          "feedback": "Korrekt! Klitikan ci ersätter 'a Venezia' (prepositionen a + ortsnamn)."
+        },
+        {
+          "text": "Sì, ne sono stato.",
+          "correct": false,
+          "feedback": "Felaktigt. Ne ersätter komplement inledda med di/da eller partitiva mängder."
+        },
+        {
+          "text": "Sì, lo sono stato.",
+          "correct": false,
+          "feedback": "Felaktigt. Lo ersätter direkta objekt eller predikatsfyllnader, inte platsadverbial."
+        }
+      ],
+      "solution": "Sì, ci sono stato / Sì, ci sono stata.",
+      "explanation": "Klitikan ci fungerar som lokalt pronomen ('där/dit') och ersätter prepositionsfraser med a, in eller su."
+    },
+    {
+      "exerciseId": "EXC-SVE-016",
+      "articleId": "IT-SVE-08",
+      "claimIds": [
+        "CLM-SVE-024"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Använd partitiva 'ne' korrekt.",
+      "prompt": "Du har köpt fyra äpplen. Någon frågar hur många du har och du vill svara: 'Jag har köpt fyra'. Hur säger du på italienska?",
+      "options": [
+        {
+          "text": "Ne ho comprate quattro.",
+          "correct": true,
+          "feedback": "Korrekt! Partitiva ne är obligatoriskt när substantivet utelämnas, och participet kongruerar med det feminina äpplet (comprate)."
+        },
+        {
+          "text": "Ho comprato quattro.",
+          "correct": false,
+          "feedback": "Felaktigt. Utan 'ne' blir satsen ofullständig på italienska."
+        },
+        {
+          "text": "Le ho comprate quattro.",
+          "correct": false,
+          "feedback": "Felaktigt. Le och ett räkneord kan inte kombineras på detta sätt; det partitiva ne krävs."
+        }
+      ],
+      "solution": "Ne ho comprate quattro.",
+      "explanation": "När ett kvantifierat substantiv utelämnas kräver italienskan obligatoriskt klitikan ne och participkongruens."
+    },
+    {
+      "exerciseId": "EXC-SVE-017",
+      "articleId": "IT-SVE-09",
+      "claimIds": [
+        "CLM-SVE-025"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Korrekt preposition vid verbet pensare.",
+      "prompt": "Hur översätts 'Jag tänker ofta på min framtid'?",
+      "options": [
+        {
+          "text": "Penso spesso al mio futuro.",
+          "correct": true,
+          "feedback": "Korrekt! Verbet pensare styr prepositionen 'a' framför det man tänker på."
+        },
+        {
+          "text": "Penso spesso sul mio futuro.",
+          "correct": false,
+          "feedback": "Felaktigt. En direktöversättning av svenskans 'på' med 'su' är ett allvarligt rektionsfel."
+        },
+        {
+          "text": "Penso spesso per il mio futuro.",
+          "correct": false,
+          "feedback": "Felaktigt. Per betyder för/i syfte att, inte 'på'."
+        }
+      ],
+      "solution": "Penso spesso al mio futuro.",
+      "explanation": "Italienska verbstyrningar måste läras in separat: pensare styr 'a' (pensare a qualcosa)."
+    },
+    {
+      "exerciseId": "EXC-SVE-018",
+      "articleId": "IT-SVE-09",
+      "claimIds": [
+        "CLM-SVE-027"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Användning av prepositionen 'da' vid personer.",
+      "prompt": "Hur säger man 'Jag ska gå till tandläkaren' på idiomatisk italienska?",
+      "options": [
+        {
+          "text": "Vado dal dentista.",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen da + bestämd artikel (dal) används för rörelse eller vistelse hos en person eller yrkesutövare."
+        },
+        {
+          "text": "Vado al dentista.",
+          "correct": false,
+          "feedback": "Felaktigt. 'A' används för platser och städer (a scuola, a Roma), inte för personer."
+        },
+        {
+          "text": "Vado verso il dentista.",
+          "correct": false,
+          "feedback": "Betyder rent fysiskt att gå i riktning mot tandläkaren utan att nödvändigtvis besöka honom."
+        }
+      ],
+      "solution": "Vado dal dentista.",
+      "explanation": "Prepositionen da uttrycker destination eller vistelse hos en person (*andare da qualcuno*)."
+    },
+    {
+      "exerciseId": "EXC-SVE-019",
+      "articleId": "IT-SVE-10",
+      "claimIds": [
+        "CLM-SVE-028"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Undvik falska vänner: eventualmente.",
+      "prompt": "Vad betyder meningen 'Se ci sono problemi, ti chiamo eventualmente più tardi'?",
+      "options": [
+        {
+          "text": "Om det blir problem ringer jag dig om det behövs / ifall det krävs senare.",
+          "correct": true,
+          "feedback": "Korrekt! Eventualmente betyder 'vid behov / om nödvändigt', inte 'kanske/eventuellt'."
+        },
+        {
+          "text": "Om det blir problem ringer jag dig absolut säkert senare.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Om det blir problem har jag redan ringt dig.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Om det blir problem ringer jag dig om det behövs / ifall det krävs senare.",
+      "explanation": "Italienskans eventualmente är en klassisk falsk vän som betyder 'om omständigheterna kräver det'."
+    },
+    {
+      "exerciseId": "EXC-SVE-020",
+      "articleId": "IT-SVE-10",
+      "claimIds": [
+        "CLM-SVE-029"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Översätt svenskt 'ordna' korrekt.",
+      "prompt": "Hur översätts 'Oroa dig inte, jag ordnar det (jag löser/fixar situationen)'?",
+      "options": [
+        {
+          "text": "Non ti preoccupare, ci penso io / sistemo tutto io.",
+          "correct": true,
+          "feedback": "Korrekt! Sistemare, organizzare eller ci penso io är de naturliga italienska uttrycken för att ordna/fixa."
+        },
+        {
+          "text": "Non ti preoccupare, ordino io questo.",
+          "correct": false,
+          "feedback": "Felaktigt. Ordinare betyder att beställa (en pizza) eller ge en befallning."
+        },
+        {
+          "text": "Non ti preoccupare, faccio l'ordine di questo.",
+          "correct": false,
+          "feedback": "Betyder att göra en varubeställning."
+        }
+      ],
+      "solution": "Non ti preoccupare, ci penso io / sistemo tutto io.",
+      "explanation": "Svenskt 'ordna' i betydelsen fixa en situation motsvaras av sistemare eller ci penso io, inte ordinare."
+    },
+    {
+      "exerciseId": "EXC-SVE-021",
+      "articleId": "IT-SVE-11",
+      "claimIds": [
+        "CLM-SVE-032"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå konsonantlängd och undvik fonetisk transfer.",
+      "prompt": "Vad händer om en svensktalande uttalar ordet 'fata' (fe) med långt t-ljud som i svenskans 'fatta'?",
+      "options": [
+        {
+          "text": "Ordet förväxlas med 'fatta' (gjord / perfekt particip av fare), vilket skapar ett allvarligt betydelsefel.",
+          "correct": true,
+          "feedback": "Korrekt! Konsonantlängden är betydelseskiljande (fonematisk) i italienskan."
+        },
+        {
+          "text": "Ingenting, det låter bara lite mer formellt.",
+          "correct": false,
+          "feedback": "Felaktigt. Betydelsen förändras helt."
+        },
+        {
+          "text": "Ordet blir omöjligt att förstå men förblir ett substantiv.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Ordet förväxlas med 'fatta' (gjord / perfekt particip av fare), vilket skapar ett allvarligt betydelsefel.",
+      "explanation": "Geminering är fonematisk i italienskan: fata [t] betyder fe, fatta [tt] betyder gjord."
+    },
+    {
+      "exerciseId": "EXC-SVE-022",
+      "articleId": "IT-SVE-11",
+      "claimIds": [
+        "CLM-SVE-033"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Artikulation av italienska slutvokaler.",
+      "prompt": "Varför är det kritiskt att inte reducera slutvokalen i italienska ord som 'ragazzi' och 'ragazze' till ett otydligt schwaljud?",
+      "options": [
+        {
+          "text": "Eftersom slutvokalen bär hela den grammatiska informationen om genus (maskulinum -i vs femininum -e).",
+          "correct": true,
+          "feedback": "Korrekt! I italienskan skiljer slutvokalen mellan kön och numerus; att svälja den raderar kongruensen."
+        },
+        {
+          "text": "Eftersom italienska inte tillåter några konsonanter.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Eftersom slutvokaler alltid är betonade.",
+          "correct": false,
+          "feedback": "Felaktigt. Slutvokaler i dessa ord är obetonade men måste artikuleras tydligt."
+        }
+      ],
+      "solution": "Eftersom slutvokalen bär hela den grammatiska informationen om genus (maskulinum -i vs femininum -e).",
+      "explanation": "Italiensk morfologi vilar på tydliga vokaler; reduktion till schwa raserar genussystemets tydlighet."
+    },
+    {
+      "exerciseId": "EXC-SVE-023",
+      "articleId": "IT-SVE-12",
+      "claimIds": [
+        "CLM-SVE-034"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera orsaken till ett typiskt svenskt transferfel.",
+      "prompt": "I meningen *'Ieri abbiamo noi parlato di questo', vilken är den underliggande felkällan?",
+      "options": [
+        {
+          "text": "Interlingval syntaktisk interferens: talaren har mekaniskt applicerat svensk V2-inversion (igår talade vi).",
+          "correct": true,
+          "feedback": "Korrekt! Detta är ett rent transferfel från svenskans ordföljdsregler."
+        },
+        {
+          "text": "Ett vokabulärfel i valet av prepositionen 'di'.",
+          "correct": false,
+          "feedback": "Felaktigt. 'Parlare di' är korrekt rektion."
+        },
+        {
+          "text": "Ett felaktigt val av tempus; imperfetto borde ha använts.",
+          "correct": false,
+          "feedback": "Felaktigt. Passato prossimo är helt korrekt för en avslutad gårdagshandling."
+        }
+      ],
+      "solution": "Interlingval syntaktisk interferens: talaren har mekaniskt applicerat svensk V2-inversion (igår talade vi).",
+      "explanation": "Felet beror på att inläraren överför modersmålets V2-regel där subjektet skjuts in efter hjälpverbet."
+    },
+    {
+      "exerciseId": "EXC-SVE-024",
+      "articleId": "IT-SVE-12",
+      "claimIds": [
+        "CLM-SVE-036"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Gradera språkfelens svårighetsgrad.",
+      "prompt": "Vilket av följande fel representerar ett absolut brott mot italiensk grundgrammatik (agrammatikalitet)?",
+      "options": [
+        {
+          "text": "*La libro è bella.",
+          "correct": true,
+          "feedback": "Korrekt! Artikel och adjektiv i femininum med ett maskulint substantiv är ett rent systemfel."
+        },
+        {
+          "text": "Se venivi, ti divertivi.",
+          "correct": false,
+          "feedback": "Detta är informell nystandard (modalt imperfekt), inte ett absolut grammatiskt brott."
+        },
+        {
+          "text": "A me mi piace il gelato.",
+          "correct": false,
+          "feedback": "Detta är en talspråklig topikalisering med klitisk resumptering, accepterad i informellt tal."
+        }
+      ],
+      "solution": "*La libro è bella.",
+      "explanation": "Intern kongruenskollaps inom nominalfrasen är ett absolut agrammatiskt fel oavsett register."
     }
   ]
 }
