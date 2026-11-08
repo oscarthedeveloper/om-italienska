@@ -350,6 +350,357 @@
       ],
       "solution": "...ehm, volevo dire...",
       "explanation": "Volevo dire och cioè är kanoniska verktyg för självreparation i spontant samtal."
+    },
+    {
+      "exerciseId": "EXC-DIS-013",
+      "articleId": "IT-DIS-07",
+      "claimIds": [
+        "CLM-DIS-020"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera ett hängande tema (tema sospeso).",
+      "prompt": "Vilket alternativ representerar ett autentiskt hängande tema i talad italienska?",
+      "options": [
+        {
+          "text": "Mario, non gli parlo più da anni.",
+          "correct": true,
+          "feedback": "Korrekt! Mario introduceras i nominativ utan prepositionen a och återupptas av klitikan gli."
+        },
+        {
+          "text": "A Mario non parlo più da anni.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en vanlig vänsterdislokation med preposition (a Mario)."
+        },
+        {
+          "text": "Non parlo più a Mario da anni.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är standardsatsens neutrala SVO-ordföljd."
+        }
+      ],
+      "solution": "Mario, non gli parlo più da anni.",
+      "explanation": "I ett tema sospeso står det topikaliserade substantivet i nominativform utan preposition, och dess syntaktiska roll markeras först genom det efterföljande återupptagande pronomenet."
+    },
+    {
+      "exerciseId": "EXC-DIS-014",
+      "articleId": "IT-DIS-07",
+      "claimIds": [
+        "CLM-DIS-021"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tolka che polivalente i talspråk.",
+      "prompt": "Vad betyder 'Vieni qui che ti devo dire una cosa' i standardgrammatisk parafras?",
+      "options": [
+        {
+          "text": "Vieni qui perché / affinché ti dica una cosa (kausal/final innebörd: 'så att / eftersom').",
+          "correct": true,
+          "feedback": "Korrekt! Che polivalente fungerar här som en smidig talspråklig länk för orsak eller syfte."
+        },
+        {
+          "text": "Vieni qui quale cosa ti devo dire.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är meningslöst på italienska."
+        },
+        {
+          "text": "Vieni qui nel momento in cui parli.",
+          "correct": false,
+          "feedback": "Felaktigt. Det är inte en strikt tidslikhet som uttrycks."
+        }
+      ],
+      "solution": "Vieni qui perché / affinché ti dica una cosa (kausal/final innebörd: 'så att / eftersom').",
+      "explanation": "Det talspråkliga che polivalente ersätter ofta specifika subjunktioner som perché, affinché eller cosicché."
+    },
+    {
+      "exerciseId": "EXC-DIS-015",
+      "articleId": "IT-DIS-08",
+      "claimIds": [
+        "CLM-DIS-022"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt deiktisk transponering vid indirekt anföring.",
+      "prompt": "Hur omvandlas tidsadverbialet 'domani' när satsen 'Luca ha detto: Verrò domani' återges i indirekt anföring i förfluten tid?",
+      "options": [
+        {
+          "text": "il giorno dopo (eller il giorno seguente)",
+          "correct": true,
+          "feedback": "Korrekt! Det deiktiska nu-anknutna domani måste ersättas med det anaforiska il giorno dopo."
+        },
+        {
+          "text": "domani mattina",
+          "correct": false,
+          "feedback": "Felaktigt. Domani förblir bundet till talögonblicket och skapar tidsförvirring i dåtidsrapporter."
+        },
+        {
+          "text": "ieri",
+          "correct": false,
+          "feedback": "Felaktigt. Ieri betyder 'i går'."
+        }
+      ],
+      "solution": "il giorno dopo (eller il giorno seguente)",
+      "explanation": "I indirekt anföring efter förflutet anföringsverb transponeras deiktiska tidsadverbial till anaforiska motsvarigheter."
+    },
+    {
+      "exerciseId": "EXC-DIS-016",
+      "articleId": "IT-DIS-08",
+      "claimIds": [
+        "CLM-DIS-023"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa consecutio temporum för framtid i det förflutna.",
+      "prompt": "Hur återges 'Anna ha detto: «Finirò il lavoro»' i indirekt anföring?",
+      "options": [
+        {
+          "text": "Anna ha detto che avrebbe finito il lavoro.",
+          "correct": true,
+          "feedback": "Korrekt! Futuro nel passato uttrycks obligatoriskt med konditionalis preteritum (avrebbe finito)."
+        },
+        {
+          "text": "Anna ha detto che finirà il lavoro.",
+          "correct": false,
+          "feedback": "Felaktigt. Futuro semplice kräver presens i anföringsverbet om handlingen inte fortfarande ligger i framtiden."
+        },
+        {
+          "text": "Anna ha detto che finiva il lavoro.",
+          "correct": false,
+          "feedback": "Felaktigt. Imperfekt betecknar samtidighet i dåtid, inte framtid relativt anföringen."
+        }
+      ],
+      "solution": "Anna ha detto che avrebbe finito il lavoro.",
+      "explanation": "Italienskan kodar framtid i det förflutna (futuro nel passato) med condizionale passato."
+    },
+    {
+      "exerciseId": "EXC-DIS-017",
+      "articleId": "IT-DIS-09",
+      "claimIds": [
+        "CLM-DIS-025",
+        "CLM-DIS-026"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Känn igen kännetecken för fritt indirekt tal.",
+      "prompt": "Vad kännetecknar syntaktiskt och stilistiskt ett fritt indirekt tal?",
+      "options": [
+        {
+          "text": "Frånvaro av anföringsverb (dire che) och citationstecken, kombinerat med tredje person och expressiva drag som frågor och utrop.",
+          "correct": true,
+          "feedback": "Korrekt! Den narrativa rösten smälter samman med karaktärens inre tankar utan syntaktisk underordning."
+        },
+        {
+          "text": "Obligatorisk användning av kolon, citattecken och första person presens.",
+          "correct": false,
+          "feedback": "Felaktigt. Det är definitionen av direkt anföring."
+        },
+        {
+          "text": "Striktiv användning av konjunktiv presens och andra person tilltal.",
+          "correct": false,
+          "feedback": "Felaktigt. Fritt indirekt tal står i förflutet narrativt tempus och 3:e person."
+        }
+      ],
+      "solution": "Frånvaro av anföringsverb (dire che) och citationstecken, kombinerat med tredje person och expressiva drag som frågor och utrop.",
+      "explanation": "Fritt indirekt tal är polyfont och integrerar karaktärens medvetandeström direkt i berättelsens förflutna tempus."
+    },
+    {
+      "exerciseId": "EXC-DIS-018",
+      "articleId": "IT-DIS-09",
+      "claimIds": [
+        "CLM-DIS-025"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera ett exempel på fritt indirekt tal.",
+      "prompt": "Vilken mening är författad i fritt indirekt tal?",
+      "options": [
+        {
+          "text": "Cosa avrebbe fatto adesso? Era mai possibile che nessuno lo aiutasse?",
+          "correct": true,
+          "feedback": "Korrekt! Retorisk tanke i dåtidskonditionalis/imperfekt kombinerad med nutidsdeiktiska adesso utan anföringsverb."
+        },
+        {
+          "text": "Disse: «Cosa farò adesso? È mai possibile che nessuno mi aiuti?»",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är direkt tal med citattecken."
+        },
+        {
+          "text": "Si chiedeva cosa avrebbe fatto e se fosse possibile che nessuno lo aiutasse.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är konventionellt indirekt tal underställt matrisverbet si chiedeva."
+        }
+      ],
+      "solution": "Cosa avrebbe fatto adesso? Era mai possibile che nessuno lo aiutasse?",
+      "explanation": "Avsaknaden av anföringsmatris i förening med deiktiska markörer definierar fritt indirekt tal."
+    },
+    {
+      "exerciseId": "EXC-DIS-019",
+      "articleId": "IT-DIS-10",
+      "claimIds": [
+        "CLM-DIS-029"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj lämplig evidentiell distansering i sakprosa.",
+      "prompt": "Hur formulerar en journalist bäst en obekräftad uppgift om en förskingring?",
+      "options": [
+        {
+          "text": "Secondo indiscrezioni, il funzionario si sarebbe appropriato di fondi pubblici.",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionell källa (secondo indiscrezioni) och konditionalis (si sarebbe appropriato) friskriver skribenten."
+        },
+        {
+          "text": "Il funzionario ha rubato i soldi, lo so per certo.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är ett juridiskt riskfyllt kategoriskt påstående utan evidentiellt förbehåll."
+        },
+        {
+          "text": "Forse che sì, forse che no, i soldi non ci sono.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är oseriöst och oacceptabelt i professionell journalistik."
+        }
+      ],
+      "solution": "Secondo indiscrezioni, il funzionario si sarebbe appropriato di fondi pubblici.",
+      "explanation": "Konditionalis i kombination med secondo markerar att uppgiften är ett obekräftat rykte."
+    },
+    {
+      "exerciseId": "EXC-DIS-020",
+      "articleId": "IT-DIS-10",
+      "claimIds": [
+        "CLM-DIS-030"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera korrekt interpunktion vid textellips i ett akademiskt citat.",
+      "prompt": "Hur markeras korrekt att ord har uteslutits ur ett citat?",
+      "options": [
+        {
+          "text": "[...] (tre punkter inom hakparenteser)",
+          "correct": true,
+          "feedback": "Korrekt! Detta är italiensk och internationell standard för redaktionell textellips."
+        },
+        {
+          "text": "(etc.)",
+          "correct": false,
+          "feedback": "Felaktigt. Etc. betyder 'och så vidare' och används inte för intern uteslutning."
+        },
+        {
+          "text": "/.../",
+          "correct": false,
+          "feedback": "Felaktigt. Snedstreck används för fonematisk transkription, inte textellips."
+        }
+      ],
+      "solution": "[...] (tre punkter inom hakparenteser)",
+      "explanation": "Hakparenteser med tre punkter markerar att författaren medvetet har utelämnat ett textparti ur originalcitatet."
+    },
+    {
+      "exerciseId": "EXC-DIS-021",
+      "articleId": "IT-DIS-11",
+      "claimIds": [
+        "CLM-DIS-032"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Öka informationspackningen genom nominalisering.",
+      "prompt": "Hur komprimeras 'Dopo che il presidente è arrivato, la seduta è iniziata' med hög informationsdensitet?",
+      "options": [
+        {
+          "text": "Dopo l'arrivo del presidente, la seduta è iniziata.",
+          "correct": true,
+          "feedback": "Korrekt! Verbet è arrivato omvandlas till verbalabstraktet l'arrivo med genitivattribut."
+        },
+        {
+          "text": "Il presidente è arrivato e poi la seduta è iniziata.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en parataktisk uppluckring med lägre densitet."
+        },
+        {
+          "text": "Arrivando il presidente, si faceva la seduta.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en talspråklig gerundiumkonstruktion, inte nominalisering."
+        }
+      ],
+      "solution": "Dopo l'arrivo del presidente, la seduta è iniziata.",
+      "explanation": "Nominalisering är det främsta medlet i formell italienska för att öka textens konceptuella densitet."
+    },
+    {
+      "exerciseId": "EXC-DIS-022",
+      "articleId": "IT-DIS-11",
+      "claimIds": [
+        "CLM-DIS-031",
+        "CLM-DIS-033"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Klassificera texttyp utifrån stil och bindning.",
+      "prompt": "Vilken texttyp representerar: 'Il contraente è tenuto a comunicare il recesso entro trenta giorni via raccomandata'?",
+      "options": [
+        {
+          "text": "Regulativ / preskriptiv text (mycket bunden text enligt Sabatini).",
+          "correct": true,
+          "feedback": "Korrekt! Syftet är att styra mottagarens handlande med juridisk precision och minimal tolkningsfrihet."
+        },
+        {
+          "text": "Narrativ text (berättande skönlitteratur).",
+          "correct": false,
+          "feedback": "Felaktigt. Det finns ingen handling, intrig eller karaktärsutveckling här."
+        },
+        {
+          "text": "Deskriptiv text (målande naturskildring).",
+          "correct": false,
+          "feedback": "Felaktigt. Texten beskriver inte ett tillstånd i rummet utan stadgar en plikt."
+        }
+      ],
+      "solution": "Regulativ / preskriptiv text (mycket bunden text enligt Sabatini).",
+      "explanation": "Regulativa texter stadgar normer och förpliktelser med hjälp av entydiga deontiska formler (è tenuto a)."
+    },
+    {
+      "exerciseId": "EXC-DIS-023",
+      "articleId": "IT-DIS-12",
+      "claimIds": [
+        "CLM-DIS-034"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tolka konversationsanalytisk transkription.",
+      "prompt": "Vad betyder hakparenteser i transkriptionen: 'A: Vuoi venire? [B: Certo!] A: [Alle otto]'?",
+      "options": [
+        {
+          "text": "Att talare A och B yttrar de markerade orden samtidigt (överlappande tal).",
+          "correct": true,
+          "feedback": "Korrekt! Hakparenteser i konversationsanalytisk standard (Jeffersonian transcription) betecknar simultant tal."
+        },
+        {
+          "text": "Att talarna viskar orden så att ingen annan hör.",
+          "correct": false,
+          "feedback": "Felaktigt. Viskningar markeras med gradtecken (°ord°)."
+        },
+        {
+          "text": "Att orden har lagts till i efterhand av transkriberaren som en gissning.",
+          "correct": false,
+          "feedback": "Felaktigt. Osäkra ord markeras med enkla parenteser (ord)."
+        }
+      ],
+      "solution": "Att talare A och B yttrar de markerade orden samtidigt (överlappande tal).",
+      "explanation": "I samtalsanalys markerar hakparenteser exakt var i talströmmen en överlappning påbörjas och avslutas."
+    },
+    {
+      "exerciseId": "EXC-DIS-024",
+      "articleId": "IT-DIS-12",
+      "claimIds": [
+        "CLM-DIS-035",
+        "CLM-DIS-036"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera periodbyggnad i italiensk sakprosa.",
+      "prompt": "Vad utmärker den traditionella italienska perioden (periodo ipotattico)?",
+      "options": [
+        {
+          "text": "En hierarkisk syntaktisk arkitektur med balanserade underordnade bisatser före och efter huvudsatsen.",
+          "correct": true,
+          "feedback": "Korrekt! Den klassiska italienska perioden förgrenar sig i protasis och apodosis med rik hypotax."
+        },
+        {
+          "text": "Korta, lösryckta huvudsatser sammanbundna uteslutande med punkter (staccato-stil).",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är modern fragmenterad stil, inte den klassiska perioden."
+        },
+        {
+          "text": "Slumpmässigt staplade satser utan sambandsmarkörer.",
+          "correct": false,
+          "feedback": "Felaktigt. Den italienska perioden är minutiöst strukturerad med konnektiver."
+        }
+      ],
+      "solution": "En hierarkisk syntaktisk arkitektur med balanserade underordnade bisatser före och efter huvudsatsen.",
+      "explanation": "Italiensk humanistisk och modern formell prosa bygger på den klassiska periodens symmetriska hypotax."
     }
   ]
 }

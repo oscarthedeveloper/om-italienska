@@ -202,6 +202,207 @@
       "swedish": "Jag såg Giorgio... öh, jag menade hans bror.",
       "context": "Självreparation under pågående törn.",
       "analysis": "Volevo dire reparerar den oavsiktliga referensen omedelbart i turen."
+    },
+    {
+      "exampleId": "EX-DIS-019",
+      "articleId": "IT-DIS-07",
+      "claimIds": [
+        "CLM-DIS-019",
+        "CLM-DIS-020"
+      ],
+      "italian": "Io, i film dell'orrore mi fanno troppa paura.",
+      "swedish": "Jag, skräckfilmer gör mig alldeles för rädd.",
+      "context": "Hängande tema (tema sospeso) i spontant tal.",
+      "analysis": "Pronomenet io introducerar temat i nominativ och återupptas av klitikan mi."
+    },
+    {
+      "exampleId": "EX-DIS-020",
+      "articleId": "IT-DIS-07",
+      "claimIds": [
+        "CLM-DIS-021"
+      ],
+      "italian": "Sbrigati che perdiamo il treno.",
+      "swedish": "Skynda dig så att vi inte missar tåget.",
+      "context": "Polyvalent che med konsekutiv/kausal funktion.",
+      "analysis": "Che ersätter här en mer formell omskrivning som altrimenti / affinché non."
+    },
+    {
+      "exampleId": "EX-DIS-021",
+      "articleId": "IT-DIS-07",
+      "claimIds": [
+        "CLM-DIS-021"
+      ],
+      "italian": "Quel signore che gli hanno rubato la macchina è un mio vicino.",
+      "swedish": "Den där herren som de stal bilen för är en granne till mig.",
+      "context": "Talspråklig relativsats med che polivalente och klitika.",
+      "analysis": "Che + gli ersätter normens syntaktiska relativ a cui hanno rubato."
+    },
+    {
+      "exampleId": "EX-DIS-022",
+      "articleId": "IT-DIS-08",
+      "claimIds": [
+        "CLM-DIS-022"
+      ],
+      "italian": "Marco disse che partiva il giorno dopo per Roma.",
+      "swedish": "Marco sa att han skulle resa till Rom dagen efter.",
+      "context": "Indirekt anföring med deiktiskt skifte.",
+      "analysis": "Direkt tal 'parto domani' omvandlas till imperfekt partiva och il giorno dopo."
+    },
+    {
+      "exampleId": "EX-DIS-023",
+      "articleId": "IT-DIS-08",
+      "claimIds": [
+        "CLM-DIS-023"
+      ],
+      "italian": "Ha promesso che sarebbe arrivato alle otto in punto.",
+      "swedish": "Han lovade att han skulle anlända klockan åtta prick.",
+      "context": "Framtid i det förflutna (futuro nel passato).",
+      "analysis": "Hjälpverbet i konditionalis preteritum (sarebbe arrivato) kodar framtida händelse sedd från dåtiden."
+    },
+    {
+      "exampleId": "EX-DIS-024",
+      "articleId": "IT-DIS-08",
+      "claimIds": [
+        "CLM-DIS-024"
+      ],
+      "italian": "Mi ha chiesto se andassi alla festa insieme a loro.",
+      "swedish": "Han frågade mig om jag skulle gå på festen tillsammans med dem.",
+      "context": "Indirekt fråga med konjunktiv och deiktiskt skifte.",
+      "analysis": "Frågan underordnas med se och verbet andare i konjunktiv imperfekt."
+    },
+    {
+      "exampleId": "EX-DIS-025",
+      "articleId": "IT-DIS-09",
+      "claimIds": [
+        "CLM-DIS-025",
+        "CLM-DIS-027"
+      ],
+      "italian": "Povero Rosso Malpelo! Perché mai tutti lo odiavano tanto? Domani gliel'avrebbe fatta vedere lui!",
+      "swedish": "Stackars Rosso Malpelo! Varför hatade alla honom så mycket? I morgon skulle han minsann visa dem!",
+      "context": "Fritt indirekt tal i veristisk prosa (Verga).",
+      "analysis": "Karaktärens inre tanke och deiktiska domani återges i tredje person med konditionalis preteritum."
+    },
+    {
+      "exampleId": "EX-DIS-026",
+      "articleId": "IT-DIS-09",
+      "claimIds": [
+        "CLM-DIS-026"
+      ],
+      "italian": "Guardò l'orologio con ansia. Che disastro! Era già tardi e il treno stava per partire.",
+      "swedish": "Han tittade oroligt på klockan. Vilken katastrof! Det var redan sent och tåget höll på att gå.",
+      "context": "Polyfon narration utan anföringsmatris.",
+      "analysis": "Utropet che disastro och tanken fästs direkt i dåtidsberättelsen."
+    },
+    {
+      "exampleId": "EX-DIS-027",
+      "articleId": "IT-DIS-09",
+      "claimIds": [
+        "CLM-DIS-025"
+      ],
+      "italian": "Cosa doveva fare adesso? Andare dal padre o fingere di non sapere nulla?",
+      "swedish": "Vad borde han göra nu? Gå till fadern eller låtsas som ingenting?",
+      "context": "Deliberativ fråga i fritt indirekt tal.",
+      "analysis": "Kombinationen av imperfetto (doveva) och presensdeiktiska adesso utmärker stilen."
+    },
+    {
+      "exampleId": "EX-DIS-028",
+      "articleId": "IT-DIS-10",
+      "claimIds": [
+        "CLM-DIS-028"
+      ],
+      "italian": "Il ministro ha ribadito: «Non arretreremo di un millimetro sulla riforma».",
+      "swedish": "Ministern upprepade: «Vi kommer inte att backa en millimeter när det gäller reformen».",
+      "context": "Direkt citat med citationstecken.",
+      "analysis": "Citatet återges ordagrant mellan virgolette caporali efter kolon."
+    },
+    {
+      "exampleId": "EX-DIS-029",
+      "articleId": "IT-DIS-10",
+      "claimIds": [
+        "CLM-DIS-029"
+      ],
+      "italian": "Stando a quanto riferito dalle autorità locali, non ci sarebbero vittime.",
+      "swedish": "Enligt vad som rapporterats av lokala myndigheter ska det inte finnas några dödsoffer.",
+      "context": "Evidentiell källhänvisning med distansering.",
+      "analysis": "Stando a quanto riferito och konditionalisen ci sarebbero markerar obekräftad uppgift."
+    },
+    {
+      "exampleId": "EX-DIS-030",
+      "articleId": "IT-DIS-10",
+      "claimIds": [
+        "CLM-DIS-030"
+      ],
+      "italian": "Lo studioso precisa che «l'evoluzione fonetica [...] ha seguito regole precise».",
+      "swedish": "Forskaren preciserar att «den fonetiska utvecklingen [...] har följt exakta regler».",
+      "context": "Citat med uteslutning i vetenskaplig text.",
+      "analysis": "Hakparentesen markerar ett redaktionellt utelämnande i källtexten."
+    },
+    {
+      "exampleId": "EX-DIS-031",
+      "articleId": "IT-DIS-11",
+      "claimIds": [
+        "CLM-DIS-031",
+        "CLM-DIS-032"
+      ],
+      "italian": "La tempestiva approvazione della legge favorirà il rilancio economico.",
+      "swedish": "Det snabba godkännandet av lagen kommer att gynna den ekonomiska återhämtningen.",
+      "context": "Hög informationspackning via nominalisering.",
+      "analysis": "Nominaliseringarna approvazione och rilancio komprimerar två hela satser."
+    },
+    {
+      "exampleId": "EX-DIS-032",
+      "articleId": "IT-DIS-11",
+      "claimIds": [
+        "CLM-DIS-032"
+      ],
+      "italian": "Dato il maltempo, la partenza è stata rimandata a data da destinarsi.",
+      "swedish": "Med anledning av det dåliga vädret har avresan skjutits upp till ett obestämt datum.",
+      "context": "Syntaktisk kondensering med absolut particip.",
+      "analysis": "Dato il maltempo ersätter en kausal bisats (Poiché faceva brutto tempo)."
+    },
+    {
+      "exampleId": "EX-DIS-033",
+      "articleId": "IT-DIS-11",
+      "claimIds": [
+        "CLM-DIS-033"
+      ],
+      "italian": "È severamente vietato salire o scendere con il veicolo in movimento.",
+      "swedish": "Det är strängt förbjudet att stiga på eller av medan fordonet är i rörelse.",
+      "context": "Strikt bunden regulativ texttyp (lag/reglemente).",
+      "analysis": "Opersonlig infinitiv och preskriptivt ordförråd minimerar tolkningsutrymmet."
+    },
+    {
+      "exampleId": "EX-DIS-034",
+      "articleId": "IT-DIS-12",
+      "claimIds": [
+        "CLM-DIS-034"
+      ],
+      "italian": "A: Allora ci vediamo stasera? [B: Sì per-] A: [alle otto?] B: Perfetto, alle otto.",
+      "swedish": "A: Så vi ses i kväll? [B: Ja för-] A: [klockan åtta?] B: Perfekt, klockan åtta.",
+      "context": "Autentisk konversationsanalys med överlappande tal.",
+      "analysis": "Hakparenteserna markerar simultant tal och snabb turtagningskoordinering."
+    },
+    {
+      "exampleId": "EX-DIS-035",
+      "articleId": "IT-DIS-12",
+      "claimIds": [
+        "CLM-DIS-035"
+      ],
+      "italian": "Benché i costi fossero elevati, il consiglio ha deliberato l'acquisto del nuovo immobile.",
+      "swedish": "Även om kostnaderna var höga beslöt styrelsen att köpa den nya fastigheten.",
+      "context": "Komplex sakprosaperiod med koncessiv underordning.",
+      "analysis": "Koncessiv bisats med konjunktiv balanserar huvudsatsens beslut."
+    },
+    {
+      "exampleId": "EX-DIS-036",
+      "articleId": "IT-DIS-12",
+      "claimIds": [
+        "CLM-DIS-036"
+      ],
+      "italian": "I risultati evidenziano una netta discrepanza rispetto alle stime precedenti.",
+      "swedish": "Resultaten visar en tydlig avvikelse jämfört med tidigare uppskattningar.",
+      "context": "Vetenskaplig formalstil med hög abstraktion.",
+      "analysis": "Verbet evidenziare styr en nominalfras med relationellt substantiv (discrepanza)."
     }
   ]
 }

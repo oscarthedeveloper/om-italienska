@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Batch 59 slutförd — **Modul DIS Del 1 klar** (IT-DIS-01..06 validerade — 334 artiklar validerade, 84,3 % totalt!).
+Uppdaterad: 8 november 2026 · Etapp: Batch 60 slutförd — **MODUL DIS 100 % FULLBORDAD!** (IT-DIS-07..12 validerade — 340 artiklar validerade, 85,9 % totalt!).
 
 ## 1. Övergripande lägesbild
 
@@ -8,9 +8,9 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 59 slutförd — **Modul DIS Del 1 k
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 6 (Produktionsvåg 4: Semantik, diskurs, ordbildning, variation och kontrastiv grammatik)** — 62 artiklar över 5 moduler.
-- **Producerade artiklar:** **334 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 + 20 i Våg 4).
-- **Procentuell progress:** Projektet når **84,3 %** (334 av 396 artiklar i hela referensgrammatiken — 25 fullbordade moduler!).
-- **Fullbordade moduler (100 % klara — 25 av 31 moduler):**
+- **Producerade artiklar:** **340 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 + 26 i Våg 4).
+- **Procentuell progress:** Projektet når **85,9 %** (340 av 396 artiklar i hela referensgrammatiken — 26 fullbordade moduler!).
+- **Fullbordade moduler (100 % klara — 26 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
   - **Modul ORT (Ortografi och interpunktion):** 12 av 12 klara (**100 %**)
@@ -36,11 +36,12 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 59 slutförd — **Modul DIS Del 1 k
   - **Modul REL (Relativsatser och relativpronomen):** 10 av 10 klara (**100 %**)
   - **Modul HYP (Villkor, frågor och satshandlingar):** 12 av 12 klara (**100 %**)
   - **Modul SEM (Semantik, negation och informationsstruktur):** 14 av 14 klara (**100 %**)
-- **Pågående modul i Våg 4:**
-  - **Modul DIS (Diskurs, textbindning och samtalsanalys):** 6 av 12 artiklar klara (`IT-DIS-01..06`).
+  - **Modul DIS (Diskurs, textbindning och samtalsanalys):** 12 av 12 klara (**100 % — NYLIGEN FULLBORDAD I BATCH 60!**)
+- **Kommande modul i Våg 4:**
+  - **Modul WOR (Ordbildning: avledning, sammansättning och alterering):** 0 av 12 artiklar klara (`IT-WOR-01..12`).
 - **Kommande etapp i Våg 4:**
-  - **Batch 60: Modul DIS Del 2 (FINAL FÖR MODUL DIS):** `IT-DIS-07..12` (6 artiklar: Talad syntax; Direkt och indirekt anföring; Fritt indirekt tal; Citat och rapporterad uppgift; Texttyper och informationspackning; Analyserade samtal och texter — tar projektet till 340 artiklar, 85,9 % och gör Modul DIS till den 26:e fullbordade modulen!).
-- **Valideringsresultat:** **0 fel, 0 varningar** (334 artiklar, 936 claims, 1031 exempel, 654 övningar, 70 källor).
+  - **Batch 61: Modul WOR Del 1:** `IT-WOR-01..06` (6 artiklar: Böjning kontra avledning; Nominala suffix; Adjektiviska suffix; Verbavledning; Prefixation; Alterati och expressiv morfologi — tar projektet till 346 artiklar, 87,4 %!).
+- **Valideringsresultat:** **0 fel, 0 varningar** (340 artiklar, 954 claims, 1049 exempel, 666 övningar, 70 källor).
 
 ## 2. Status per artikelgrupp och fas
 
@@ -72,8 +73,8 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 59 slutförd — **Modul DIS Del 1 k
 | **Våg 3: REL (Relativsatser & pronomen)**| IT-REL-01 t.o.m. IT-REL-10 (**100 % KLAR**) | 10 | 10 | 10 | 10 | 10 |
 | **Våg 3: HYP (Villkor, frågor, talhandling)**| IT-HYP-01 t.o.m. IT-HYP-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 4: SEM (Semantik och negation)** | IT-SEM-01 t.o.m. IT-SEM-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
-| **Våg 4: DIS (Diskurs och textbindning)**| IT-DIS-01 t.o.m. IT-DIS-06 (6 av 12)    | 12 | 6 | 6 | 6 | 6 |
-| **Våg 4: WOR (Ordbildning)** | IT-WOR-01 t.o.m. IT-WOR-12 (Planerad) | 12 | 0 | 0 | 0 | 0 |
+| **Våg 4: DIS (Diskurs och textbindning)**| IT-DIS-01 t.o.m. IT-DIS-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
+| **Våg 4: WOR (Ordbildning)** | IT-WOR-01 t.o.m. IT-WOR-06 (Planerad) | 12 | 0 | 0 | 0 | 0 |
 | **Våg 4: VAR (Sociolingvistisk variation)**| IT-VAR-01 t.o.m. IT-VAR-12 (Planerad) | 12 | 0 | 0 | 0 | 0 |
 | **Våg 4: SVE (Svensk-italiensk kontrastiv)**| IT-SVE-01 t.o.m. IT-SVE-12 (Planerad) | 12 | 0 | 0 | 0 | 0 |
 | **Våg 5: HIS (Språkhistoria)** | IT-HIS-01 t.o.m. IT-HIS-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |

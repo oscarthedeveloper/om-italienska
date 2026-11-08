@@ -143,6 +143,150 @@
       "sourceId": "SRC-DARCHILLE-2010",
       "chapter": "Cap. 7",
       "section": "§7.3"
+    },
+    {
+      "claimId": "CLM-DIS-019",
+      "articleId": "IT-DIS-07",
+      "statement": "Talad italiensk syntax kännetecknas av paratax, intonationsbunden segmentering, fragmentering och anakoluter.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 3",
+      "section": "§3.1"
+    },
+    {
+      "claimId": "CLM-DIS-020",
+      "articleId": "IT-DIS-07",
+      "statement": "Hängande tema (tema sospeso) introducerar ett tema i nominativ utan preposition och återupptas av ett klitiskt pronomen.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§172-174"
+    },
+    {
+      "claimId": "CLM-DIS-021",
+      "articleId": "IT-DIS-07",
+      "statement": "Det mångfunktionella che polivalente fungerar i talspråk som en allmän underordnare för kausala, temporala och relativa relationer.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 7",
+      "section": "§7.1"
+    },
+    {
+      "claimId": "CLM-DIS-022",
+      "articleId": "IT-DIS-08",
+      "statement": "Övergång från direkt till indirekt anföring utlöser systematisk transponering av person-, tids- och rumsdeixis relativt anföringsögonblicket.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. X §1"
+    },
+    {
+      "claimId": "CLM-DIS-023",
+      "articleId": "IT-DIS-08",
+      "statement": "När anföringsverbet står i förfluten tid tillämpas consecutio temporum där framtid uttrycks med konditionalis preteritum (futuro nel passato).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§266-271"
+    },
+    {
+      "claimId": "CLM-DIS-024",
+      "articleId": "IT-DIS-08",
+      "statement": "Direkta ja/nej-frågor omvandlas i indirekt anföring till bisatser inledda med se med bibehållen deiktisk anpassning.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 8",
+      "section": "§8.3"
+    },
+    {
+      "claimId": "CLM-DIS-025",
+      "articleId": "IT-DIS-09",
+      "statement": "Fritt indirekt tal förenar indirekt tals grammatiska ram (tredje person, dåtid) med direkt tals expressiva drag och samtalsmarkörer.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§272-274"
+    },
+    {
+      "claimId": "CLM-DIS-026",
+      "articleId": "IT-DIS-09",
+      "statement": "Konstruktionen saknar inledande anföringsverb och subjunktion, vilket skapar narrativ polyfoni mellan berättare och karaktär.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. X §3"
+    },
+    {
+      "claimId": "CLM-DIS-027",
+      "articleId": "IT-DIS-09",
+      "statement": "Fritt indirekt tal är särskilt framträdande i italiensk veristisk och modernistisk romankonst (Verga, Pirandello, Svevo).",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 8",
+      "section": "§8.4"
+    },
+    {
+      "claimId": "CLM-DIS-028",
+      "articleId": "IT-DIS-10",
+      "statement": "Citatteknik i italiensk sakprosa nyttjar citationstecken (virgolette caporali eller alte) för exakta ordagranna återgivningar.",
+      "sourceId": "SRC-TRECCANI-PUNTEGGIATURA",
+      "chapter": "Voci di grammatica",
+      "section": "Virgolette"
+    },
+    {
+      "claimId": "CLM-DIS-029",
+      "articleId": "IT-DIS-10",
+      "statement": "Distanserande rapportering markeras med evidentiella ramar (secondo X, stando a quanto riferito) eller verbet sostenere.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§275"
+    },
+    {
+      "claimId": "CLM-DIS-030",
+      "articleId": "IT-DIS-10",
+      "statement": "Textuella uteslutningar i citat markeras med hakparenteser och tre punkter ([...]), och kommentarer sätts inom klamrar.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. I",
+      "section": "§220"
+    },
+    {
+      "claimId": "CLM-DIS-031",
+      "articleId": "IT-DIS-11",
+      "statement": "Texttypologin indelar texter funktionellt i narrativa, deskriptiva, informativa, argumentativa och regulativa texttyper.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. IV §1"
+    },
+    {
+      "claimId": "CLM-DIS-032",
+      "articleId": "IT-DIS-11",
+      "statement": "Hög informationspackning (densità informativa) uppnås i italiensk fackprosa genom nominalisering och participkonstruktioner.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 8",
+      "section": "§8.2"
+    },
+    {
+      "claimId": "CLM-DIS-033",
+      "articleId": "IT-DIS-11",
+      "statement": "Sabatinis modell indelar texter efter graden av tolkningsbindning: mycket bundna, medelbundna och fria texter.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 4",
+      "section": "§4.2"
+    },
+    {
+      "claimId": "CLM-DIS-034",
+      "articleId": "IT-DIS-12",
+      "statement": "Analys av autentiska samtal integrerar prosodiska turskiftesmarkörer med pragmatiska diskurspartiklar och återkopplingssignaler.",
+      "sourceId": "SRC-KIPARLA-CORPUS",
+      "chapter": "Criteri di trascrizione",
+      "section": "Trascrizione conversazionale"
+    },
+    {
+      "claimId": "CLM-DIS-035",
+      "articleId": "IT-DIS-12",
+      "statement": "Sakprosaanalys avtäcker samspelet mellan styckesstruktur, textbindande konnektiver, topikkedjor och informationsfokus.",
+      "sourceId": "SRC-UNIBO-CORIS",
+      "chapter": "Descrizione del corpus",
+      "section": "Struttura testuale"
+    },
+    {
+      "claimId": "CLM-DIS-036",
+      "articleId": "IT-DIS-12",
+      "statement": "Kontrastiv diskursanalys belyser italienskans preferens för hypotaktisk periodbyggnad och syntaktisk kondensation i formell skrift.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§1-10"
     }
   ]
 }

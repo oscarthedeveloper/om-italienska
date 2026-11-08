@@ -1,22 +1,22 @@
-# Nästa etapp: Batch 60 — Modul DIS Del 2 (IT-DIS-07..12: Talad syntax, anföring, texttyper och autentiska analyser — FINAL FÖR MODUL DIS!)
+# Nästa etapp: Batch 61 — Modul WOR Del 1 (IT-WOR-01..06: Avledning, suffix, prefix och alterati)
 
 ## Mål
-Fullborda **Modul DIS (Diskurs, textbindning och samtalsanalys)** genom att författa och validera de sista 6 artiklarna: `IT-DIS-07` t.o.m. `IT-DIS-12`.
-Modul DIS blir därmed projektets **26:e fullbordade modul (12 av 12 artiklar, 100 %)**, och projektet når **340 validerade artiklar (85,9 %)**.
+Inleda **Modul WOR (Ordbildning: avledning, sammansättning och alterering)** genom att författa och validera de första 6 artiklarna: `IT-WOR-01` t.o.m. `IT-WOR-06`.
+Projektet avancerar från 340 till **346 validerade artiklar (87,4 %)**.
 
-## Omfattning i Batch 60
-1. **IT-DIS-07: Talad syntax** (*Sintassi del parlato*: fragmentering, anakoluter, hängande teman [tema sospeso], *che polivalente*, segmentering och repetitioner i spontant tal).
-2. **IT-DIS-08: Direkt och indirekt anföring** (*Discorso diretto e indiretto*: skifte av person-, rums- och tidsdeixis, *consecutio temporum* vid anföring, inledande anföringsverb).
-3. **IT-DIS-09: Fritt indirekt tal** (*Discorso indiretto libero*: litterär stilblandning, polyfoni, tredje person med förflutet tempus kombinerat med deiktiska presensmarkörer och utrop).
-4. **IT-DIS-10: Citat och rapporterad uppgift** (*Citazione e fonti*: citatteknik, interpunktion, distanserande förbehåll, evidentiella uttryck och akademisk källhänvisning).
-5. **IT-DIS-11: Texttyper och informationspackning** (*Tipi testuali e densità informativa*: narrativa, deskriptiva, argumentativa, informativa och preskriptiva texter; nominalisering, informationsdensitet och syntaktisk komplexitet).
-6. **IT-DIS-12: Analyserade samtal och texter** (*Analisi di testi e conversazioni autentiche*: heltäckande tillämpad analys av autentiska dialogtranskriptioner och sakprosastycken utifrån projektets grammatiska begreppsapparat).
+## Omfattning i Batch 61
+1. **IT-WOR-01: Böjning kontra avledning** (*Flessione vs derivazione*: lexikal klassbyte, semantisk förutsägbarhet, produktivitet, suffix- och prefixmorfem samt lexikalisering).
+2. **IT-WOR-02: Nominala suffix** (*Suffissazione nominale*: denominala och deverbella substantiv; handlings- och resultatnamn *-zione, -mento, -aggio*; aktörs- och instrumentnamn *-tore, -trice, -ista*; abstrakta namn *-ità, -ezza*).
+3. **IT-WOR-03: Adjektiviska suffix** (*Suffissazione aggettivale*: denominala och deverbella adjektiv; potentiella och modala *-abile, -ibile*; relations- och tillhörighetssuffix *-ale, -ico, -are, -ano*; egenskapsbetecknande *-oso, -ivo*).
+4. **IT-WOR-04: Verbavledning** (*Derivazione verbale*: första konjugationens produktivitet *-are*; suffixen *-izzare, -eggiare, -ificare*; parasyntetiska verb med prefix och suffix samtidigt: *in-, s-, a- + stam + -ire/-are* som *ingiallire, sdoganare, arricchire*).
+5. **IT-WOR-05: Prefixation** (*Prefissazione*: prefixens semantiska klasser; negation och motsats *s-, dis-, in-*; rum och tid *ante-, pre-, post-, retro-, trans-*; grad och intensifiering *stra-, super-, iper-, ultra-*; avsaknad av klassbyte).
+6. **IT-WOR-06: Alterati och expressiv morfologi** (*Alterazione ed espressività*: modifierande avledning utan ordklassbyte; diminutiver *-ino, -etto, -ello, -icciolo*; augmentativer *-one*; pejorativer/nedsättande *-accio, -astro, -ucolo*; falska alterati och lexikaliserade former).
 
-## Arbetsmoment i Batch 60
-1. Berika `content/claims/DIS.json` med 18 atomära claims för `IT-DIS-07..12` (totalt 36 claims i DIS).
-2. Berika `content/examples/DIS.json` med 18 autentiska språk- och textanalyser (totalt 36 exempel i DIS).
-3. Berika `content/exercises/DIS.json` med 12 pedagogiska flervalsuppgifter (totalt 24 övningar i DIS).
-4. Författa de 6 MDX-artiklarna i `content/articles/DIS/` enligt tiopunktskontraktet.
+## Arbetsmoment i Batch 61
+1. Skapa eller berika `content/claims/WOR.json` med 18 atomära claims för `IT-WOR-01..06` med källor (GGIC, Serianni, Grossmann & Rainer, Berretta).
+2. Skapa eller berika `content/examples/WOR.json` med 18 autentiska språk- och morfemexempel.
+3. Skapa eller berika `content/exercises/WOR.json` med 12 pedagogiska flervalsuppgifter.
+4. Författa de 6 MDX-artiklarna i `content/articles/WOR/` enligt tiopunktskontraktet.
 5. Sätta status till `"drafted"` och uppdatera review-metadata i `content/registry/articles.json`.
-6. Köra valideraren `scripts/validate-content.js` (Mål: 340 artiklar, 0 fel, 0 varningar).
+6. Köra valideraren `scripts/validate-content.js` (Mål: 346 artiklar, 0 fel, 0 varningar).
 7. Uppdatera `planning/STATUS.md` och committa till git.
