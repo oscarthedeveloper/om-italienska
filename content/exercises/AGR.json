@@ -1,0 +1,345 @@
+{
+  "moduleId": "AGR",
+  "exercises": [
+    {
+      "exerciseId": "IT-AGR-01-Q001",
+      "articleId": "IT-AGR-01",
+      "claimIds": [
+        "IT-AGR-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt böjningsform av verbet för att undvika attraktionsfel.",
+      "prompt": "Hur böjs verbet korrekt i meningen: 'La raccolta di dati statistici sui dialetti regionali ______ pubblicata entro il mese prossimo'?",
+      "options": [
+        {
+          "text": "sarà (singularis, kongruerar med huvudsubjektet 'la raccolta')",
+          "correct": true,
+          "feedback": "Korrekt! Huvudsubjektet är la raccolta i femininum singular. Mellanliggande plurala bestämningar (dati, dialetti) får inte påverka verbets böjning."
+        },
+        {
+          "text": "saranno (pluralis, kongruerar med 'dati statistici')",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är ett klassiskt attraktionsfel (attrazione al vicino). Verbet måste styras av kärnsubjektet la raccolta."
+        },
+        {
+          "text": "sarà stato (maskulinum singularis)",
+          "correct": false,
+          "feedback": "Felaktigt. Participet måste kongruera med la raccolta i femininum."
+        },
+        {
+          "text": "saranno state (femininum pluralis)",
+          "correct": false,
+          "feedback": "Felaktigt. Både numerus och referent blir felaktiga."
+        }
+      ],
+      "solution": "sarà (singularis, kongruerar med huvudsubjektet 'la raccolta')",
+      "explanation": "I italiensk standardsyntax kongruerar predikatet alltid med nominalfrasens syntaktiska huvud (la raccolta i singularis), oavsett hur många plurala attribut som skjuts in däremellan."
+    },
+    {
+      "exerciseId": "IT-AGR-01-Q002",
+      "articleId": "IT-AGR-01",
+      "claimIds": [
+        "IT-AGR-01-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt form av predikatet vid postverbalt enkelt subjekt.",
+      "prompt": "Vilken form är korrekt i: 'Ieri mattina ______ tutti i documenti necessari per il visto'?",
+      "options": [
+        {
+          "text": "sono arrivati (pluralis, kongruerar fullt med 'tutti i documenti')",
+          "correct": true,
+          "feedback": "Korrekt! Ett enkelt subjekt i plural kräver obligatoriskt pluralt predikat även när det står efter verbet."
+        },
+        {
+          "text": "è arrivato (singularis)",
+          "correct": false,
+          "feedback": "Felaktigt. Närhetskongruens i singularis gäller samordnade subjekt, inte enkla plurala subjekt."
+        },
+        {
+          "text": "sono arrivate (femininum pluralis)",
+          "correct": false,
+          "feedback": "Felaktigt. Documenti är maskulinum."
+        },
+        {
+          "text": "è arrivata (femininum singularis)",
+          "correct": false,
+          "feedback": "Felaktigt. Både numerus och genus blir fel."
+        }
+      ],
+      "solution": "sono arrivati (pluralis, kongruerar fullt med 'tutti i documenti')",
+      "explanation": "När ett enkelt pluralt subjekt (tutti i documenti) placeras postverbalt fordrar standarditalienskan full numeruskongruens: 'sono arrivati'."
+    },
+    {
+      "exerciseId": "IT-AGR-02-Q001",
+      "articleId": "IT-AGR-02",
+      "claimIds": [
+        "IT-AGR-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa personhierarkin vid samordnade pronomen.",
+      "prompt": "Vilken form av verbet ska väljas i: 'Io e te ______ insieme a quella conferenza'?",
+      "options": [
+        {
+          "text": "andremo (1:a person plural: io + te = noi)",
+          "correct": true,
+          "feedback": "Korrekt! Personhierarkin ger 1:a person plural när 1:a person kombineras med 2:a person (Io + te = noi)."
+        },
+        {
+          "text": "andrete (2:a person plural)",
+          "correct": false,
+          "feedback": "Felaktigt. 1:a person har företräde framför 2:a person."
+        },
+        {
+          "text": "andranno (3:e person plural)",
+          "correct": false,
+          "feedback": "Felaktigt. 3:e person används aldrig när talaren (io) ingår i subjektet."
+        },
+        {
+          "text": "andrò (1:a person singularis)",
+          "correct": false,
+          "feedback": "Felaktigt. Två personer kräver pluralform."
+        }
+      ],
+      "solution": "andremo (1:a person plural: io + te = noi)",
+      "explanation": "I italiensk personhierarki har 1:a person företräde framför 2:a och 3:e person: 'Io e te' motsvarar 'noi' och fordrar 1:a person plural ('andremo')."
+    },
+    {
+      "exerciseId": "IT-AGR-02-Q002",
+      "articleId": "IT-AGR-02",
+      "claimIds": [
+        "IT-AGR-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt kongruens vid disjunktivt samordnade subjekt i singular.",
+      "prompt": "I meningen 'O Marco o suo fratello ______ scelto come rappresentante degli studenti', vilken form föreskriver normen vid exklusivt val?",
+      "options": [
+        {
+          "text": "sarà (singularis, eftersom endast den ene kan väljas)",
+          "correct": true,
+          "feedback": "Korrekt! Vid exklusiv disjunktion (där endast en kandidat kan väljas) står predikatet i singularis."
+        },
+        {
+          "text": "saranno (pluralis)",
+          "correct": false,
+          "feedback": "Felaktigt. Pluralis signalerar att båda väljs samtidigt, vilket strider mot den exklusiva innebörden."
+        },
+        {
+          "text": "è (presens singularis)",
+          "correct": false,
+          "feedback": "Felaktigt. Satsens tidsram förutsätter futurum eller passivitet anpassad till sammanhanget."
+        },
+        {
+          "text": "sia (konjunktiv)",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en huvudsats i indikativ."
+        }
+      ],
+      "solution": "sarà (singularis, eftersom endast den ene kan väljas)",
+      "explanation": "När samordnade singulära subjekt förbinds med disjunktivt 'o' och valet är ömsesidigt uteslutande (exklusivt) sätts predikatet i singularis ('sarà scelto')."
+    },
+    {
+      "exerciseId": "IT-AGR-03-Q001",
+      "articleId": "IT-AGR-03",
+      "claimIds": [
+        "IT-AGR-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bedöm stilistisk acceptans för kollektivsubstantiv.",
+      "prompt": "Vilken mening representerar korrekt skriven standarditalienska?",
+      "options": [
+        {
+          "text": "La folla ha applaudito il discorso del sindaco.",
+          "correct": true,
+          "feedback": "Korrekt! La folla är ett kollektivsubstantiv i singular och styr singularis på verbet i standardprosa."
+        },
+        {
+          "text": "La folla hanno applaudito il discorso del sindaco.",
+          "correct": false,
+          "feedback": "Felaktigt. Kongruens ad sensum i pluralis med kollektiva singularis är subnormalt i standarditalienska."
+        },
+        {
+          "text": "La gente dicono che il prezzo aumenterà.",
+          "correct": false,
+          "feedback": "Felaktigt. 'La gente dicono' är ett mycket välkänt talspråkligt fel."
+        },
+        {
+          "text": "La squadra hanno vinto la partita.",
+          "correct": false,
+          "feedback": "Felaktigt. La squadra kräver ha vinto."
+        }
+      ],
+      "solution": "La folla ha applaudito il discorso del sindaco.",
+      "explanation": "Kollektivsubstantiv i grammatisk singularis (la folla, la gente, la squadra) kräver strikt singularis på verbet i vårdad italienska ('ha applaudito')."
+    },
+    {
+      "exerciseId": "IT-AGR-03-Q002",
+      "articleId": "IT-AGR-03",
+      "claimIds": [
+        "IT-AGR-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj godkänd kongruens vid partitiva fraser.",
+      "prompt": "Vad gäller för meningen: 'La maggior parte dei cittadini ______ a favore della riforma'?",
+      "options": [
+        {
+          "text": "Både 'è' (grammatisk kongruens) och 'sono' (kongruens ad sensum) är accepterade i modern standarditalienska.",
+          "correct": true,
+          "feedback": "Korrekt! Vid la maggior parte + pluralt substantiv tolererar och använder modern norm både singular och plural."
+        },
+        {
+          "text": "Endast 'sono' är tillåtet eftersom cittadini är plural.",
+          "correct": false,
+          "feedback": "Felaktigt. Grammatisk singularis (è) är den striktaste traditionella formen."
+        },
+        {
+          "text": "Endast 'è' är tillåtet och 'sono' betraktas som grovt fel.",
+          "correct": false,
+          "feedback": "Felaktigt. Pluralis är mycket väletablerad i journalistik och facklitteratur."
+        },
+        {
+          "text": "Verbet måste stå i konjunktiv.",
+          "correct": false,
+          "feedback": "Felaktigt. Satsen kräver indikativ."
+        }
+      ],
+      "solution": "Både 'è' (grammatisk kongruens) och 'sono' (kongruens ad sensum) är accepterade i modern standarditalienska.",
+      "explanation": "Vid partitiva subjektskonstruktioner som 'la maggior parte di + plural' tillåter modern italienska både grammatisk singularis ('è') och semantisk pluralis ('sono')."
+    },
+    {
+      "exerciseId": "IT-AGR-04-Q001",
+      "articleId": "IT-AGR-04",
+      "claimIds": [
+        "IT-AGR-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt predikativ form vid artigt tilltal.",
+      "prompt": "Hur säger man artigt till en manlig professor: 'Ni är mycket vänlig, professor Bianchi'?",
+      "options": [
+        {
+          "text": "«Lei è molto gentile / Lei è stato molto gentile, professor Bianchi.»",
+          "correct": true,
+          "feedback": "Korrekt! Vid artigt tilltal med Lei till en man kongruerar predikativa adjektiv och particip med referentens biologiska kön (è stato)."
+        },
+        {
+          "text": "«Lei è stata molto gentile, professor Bianchi.»",
+          "correct": false,
+          "feedback": "Felaktigt. Femininum particip (stata) används inte till en man vid predikativa essere-konstruktioner."
+        },
+        {
+          "text": "«Voi siete stato molto gentile, professor Bianchi.»",
+          "correct": false,
+          "feedback": "Felaktigt. Voi-tilltal till enskild person är regionalt eller arkaiskt."
+        },
+        {
+          "text": "«Lei sono stato molto gentile, professor Bianchi.»",
+          "correct": false,
+          "feedback": "Felaktigt. Verbet måste stå i 3:e person singularis (è)."
+        }
+      ],
+      "solution": "«Lei è molto gentile / Lei è stato molto gentile, professor Bianchi.»",
+      "explanation": "Vid artighetstilltal med 'Lei' till en man anpassas predikativa adjektiv och particip som styrs av 'essere' till referentens manliga kön: 'Lei è stato molto gentile'."
+    },
+    {
+      "exerciseId": "IT-AGR-04-Q002",
+      "articleId": "IT-AGR-04",
+      "claimIds": [
+        "IT-AGR-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm kongruensen för objektspredikativ.",
+      "prompt": "Vilken form av adjektivet 'adatto' passar i: 'Riteniamo queste misure assolutamente ______ alla situazione attuale'?",
+      "options": [
+        {
+          "text": "adatte (femininum pluralis, kongruerar med objektet 'queste misure')",
+          "correct": true,
+          "feedback": "Korrekt! Objektspredikativet kongruerar i genus och numerus med objektet queste misure (f.pl)."
+        },
+        {
+          "text": "adatti (maskulinum pluralis)",
+          "correct": false,
+          "feedback": "Felaktigt. Misure är ett feminint substantiv."
+        },
+        {
+          "text": "adatta (femininum singularis)",
+          "correct": false,
+          "feedback": "Felaktigt. Misure står i plural."
+        },
+        {
+          "text": "adatto (maskulinum singularis)",
+          "correct": false,
+          "feedback": "Felaktigt. Adjektivet måste anpassas till objektet."
+        }
+      ],
+      "solution": "adatte (femininum pluralis, kongruerar med objektet 'queste misure')",
+      "explanation": "Ett predikativt attribut till ett direkt objekt (objektspredikativ) kongruerar i genus och numerus med objektet: 'queste misure (f.pl) ... adatte (f.pl)'."
+    },
+    {
+      "exerciseId": "IT-AGR-05-Q001",
+      "articleId": "IT-AGR-05",
+      "claimIds": [
+        "IT-AGR-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt adjektivform vid samordnade substantiv med blandat genus.",
+      "prompt": "Vilken form av 'nuovo' ska väljas när det står efter 'una camicia (f.sg) e un cappotto (m.sg)'?",
+      "options": [
+        {
+          "text": "nuovi (maskulinum pluralis: maskulinum prioriteras vid blandat genus)",
+          "correct": true,
+          "feedback": "Korrekt! Vid efterställt adjektiv som modifierar substantiv med olika genus gäller maskulinum pluralis (nuovi)."
+        },
+        {
+          "text": "nuove (femininum pluralis)",
+          "correct": false,
+          "feedback": "Felaktigt. Femininum plural kan endast användas om alla substantiv är feminina."
+        },
+        {
+          "text": "nuovo (maskulinum singularis)",
+          "correct": false,
+          "feedback": "Felaktigt. Pluralis krävs eftersom båda plaggen är nya."
+        },
+        {
+          "text": "nuova (femininum singularis)",
+          "correct": false,
+          "feedback": "Felaktigt. Singularis femininum kan inte omfatta båda substantiven."
+        }
+      ],
+      "solution": "nuovi (maskulinum pluralis: maskulinum prioriteras vid blandat genus)",
+      "explanation": "När ett efterställt adjektiv bestämmer flera samordnade substantiv med skilda genus är maskulinum pluralis ('nuovi') den universella standardregeln i italienskan."
+    },
+    {
+      "exerciseId": "IT-AGR-05-Q002",
+      "articleId": "IT-AGR-05",
+      "claimIds": [
+        "IT-AGR-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bedöm kongruensen vid ett förställt adjektiv.",
+      "prompt": "I uttrycket 'con ______ affetto (m.sg) e stima (f.sg)', vilken form av 'grande' eller motsvarande förställt adjektiv är naturligast?",
+      "options": [
+        {
+          "text": "grande (kongruerar i singular med det omedelbart följande substantivet 'affetto')",
+          "correct": true,
+          "feedback": "Korrekt! Förställda adjektiv uppvisar närhetskongruens med det första substantivet (grande affetto e stima)."
+        },
+        {
+          "text": "grandi (pluralis)",
+          "correct": false,
+          "feedback": "Felaktigt. Förställt adjektiv i plural före singulära substantiv upplevs som onaturligt och forcerat i normal prosa."
+        },
+        {
+          "text": "grandissimo (superlativ utan räckvidd)",
+          "correct": false,
+          "feedback": "Felaktigt. Även superlativ anpassas efter närhetsprincipen."
+        },
+        {
+          "text": "grando (agrammatisk form)",
+          "correct": false,
+          "feedback": "Felaktigt. Formen existerar inte."
+        }
+      ],
+      "solution": "grande (kongruerar i singular med det omedelbart följande substantivet 'affetto')",
+      "explanation": "När ett adjektiv föregår samordnade substantiv kongruerar det i normal standardprosa med det närmaste substantivet: 'grande affetto e stima'."
+    }
+  ]
+}

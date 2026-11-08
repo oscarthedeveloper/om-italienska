@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 47 klar (Modul SYN FULLBORDAD 100 %: IT-SYN-14..16 klara — 268 artiklar validerade, 67,7 % nått!)
+Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 48 klar (Modul AGR Del 1: IT-AGR-01..05 klara — 273 artiklar validerade, 68,9 % nått!)
 
 ## 1. Övergripande lägesbild
 
@@ -8,8 +8,8 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 47 klar (Modul SYN
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 5 (Produktionsvåg 3: Satslära, modalitet och hypotax)** — 97 artiklar över 8 moduler.
-- **Producerade artiklar:** **268 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 58 i Våg 3).
-- **Milstolpe:** Projektet uppgår nu till **67,7 %** (268 av 396 artiklar i hela referensgrammatiken).
+- **Producerade artiklar:** **273 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 63 i Våg 3).
+- **Milstolpe:** Projektet uppgår nu till **68,9 %** (273 av 396 artiklar i hela referensgrammatiken).
 - **Fullbordade moduler (100 % klara — 20 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
@@ -31,9 +31,11 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 47 klar (Modul SYN
   - **Modul SI (Klitikan si, diates och opersonliga konstruktioner):** 14 av 14 klara (**100 %**)
   - **Modul INF (Infinita verbformer: infinitivo, gerundio, participio):** 12 av 12 klara (**100 %**)
   - **Modul SYN (Satsstruktur och ordföljd):** 16 av 16 klara (**100 %**)
-- **Kommande modul i Våg 3:**
-  - **Modul AGR (Kongruens och nominalfrasens gränsfall):** 0 av 10 artiklar klara (`IT-AGR-01..10`).
-- **Valideringsresultat:** **0 fel, 0 varningar** (268 artiklar, 738 claims, 833 exempel, 522 övningar, 70 källor).
+- **Pågående modul i Våg 3:**
+  - **Modul AGR (Kongruens och nominalfrasens gränsfall):** 5 av 10 artiklar klara (`IT-AGR-01..05`).
+- **Kommande etapp i Våg 3:**
+  - **Modul AGR Del 2 (FINAL FÖR MODUL AGR):** `IT-AGR-06..10` (5 artiklar: Apposition; Mått-, mängd- och behållarfraser; Nominalfrasens lager; Namn och titlar i nominalfrasen; Kongruenskonflikt och variation — vilket fullbordar modulen till 100 % och tar projektet över 70 %-gränsen till 278 artiklar, 70,2 %!).
+- **Valideringsresultat:** **0 fel, 0 varningar** (273 artiklar, 753 claims, 848 exempel, 532 övningar, 70 källor).
 
 ## 2. Status per artikelgrupp och fas
 
@@ -60,5 +62,5 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 47 klar (Modul SYN
 | **Våg 3: SI (Klitikan si & diates)** | IT-SI-01 t.o.m. IT-SI-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
 | **Våg 3: INF (Infinita verbformer)** | IT-INF-01 t.o.m. IT-INF-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 3: SYN (Satsstruktur & ordföljd)** | IT-SYN-01 t.o.m. IT-SYN-16 (**100 % KLAR**) | 16 | 16 | 16 | 16 | 16 |
-| **Våg 3: AGR (Kongruens och gränsfall)** | IT-AGR-01 t.o.m. IT-AGR-10 (0 av 10)   | 10 | 0 | 0 | 0 | 0 |
+| **Våg 3: AGR (Kongruens och gränsfall)** | IT-AGR-01 t.o.m. IT-AGR-05 (5 av 10)    | 10 | 5 | 5 | 5 | 5 |
 | **Våg 3: Övriga moduler** | SUB, REL, HYP | 36 | 0 | 0 | 0 | 0 |

@@ -1,0 +1,215 @@
+{
+  "moduleId": "AGR",
+  "examples": [
+    {
+      "exampleId": "IT-AGR-01-EX001",
+      "articleId": "IT-AGR-01",
+      "claimIds": [
+        "IT-AGR-01-C001"
+      ],
+      "italian": "Gli studenti del dipartimento di fisica quantistica hanno organizzato un seminario internazionale.",
+      "swedish": "Studenterna vid institutionen för kvantfysik anordnade ett internationellt seminarium.",
+      "analysis": "Subjektet studenti (m.pl) styr predikatet hanno organizzato (3.pl) trots långt avstånd.",
+      "context": "Avståndskongruens mellan subjekt och predikat.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-01-EX002",
+      "articleId": "IT-AGR-01",
+      "claimIds": [
+        "IT-AGR-01-C002"
+      ],
+      "italian": "La serie di conferenze organizzate dalla facoltà si è conclusa ieri sera con successo.",
+      "swedish": "Fakultetens serie av föreläsningar avslutades framgångsrikt igår kväll.",
+      "analysis": "Kärnsubjektet la serie (f.sg) styr verbet si è conclusa i singular, trots pluralt komplement conferenze.",
+      "context": "Korrekt kongruens som motstår attraktion.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-AGR-01-EX003",
+      "articleId": "IT-AGR-01",
+      "claimIds": [
+        "IT-AGR-01-C003"
+      ],
+      "italian": "Ieri sera sono partiti per Roma tutti i rappresentanti sindacali dell'azienda.",
+      "swedish": "Igår kväll reste alla fackliga representanter från företaget till Rom.",
+      "analysis": "Postverbalt subjekt tutti i rappresentanti styr verbet sono partiti i pluralis.",
+      "context": "Postverbalt enkelt subjekt med full kongruens.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-AGR-02-EX001",
+      "articleId": "IT-AGR-02",
+      "claimIds": [
+        "IT-AGR-02-C001"
+      ],
+      "italian": "Io e tuo fratello abbiamo chiarito la questione durante la pausa pranzo.",
+      "swedish": "Jag och din bror redde ut frågan under lunchpausen.",
+      "analysis": "Personhierarki: 1:a person (io) + 3:e person (tuo fratello) styr 1:a person plural (abbiamo chiarito).",
+      "context": "Personhierarki vid samordnade subjekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-02-EX002",
+      "articleId": "IT-AGR-02",
+      "claimIds": [
+        "IT-AGR-02-C001"
+      ],
+      "italian": "Tu e Maria dovreste collaborare più strettamente alla stesura del rapporto finale.",
+      "swedish": "Du och Maria borde samarbeta närmare vid författandet av slutrapporten.",
+      "analysis": "Personhierarki: 2:a person (tu) + 3:e person (Maria) styr 2:a person plural (dovreste).",
+      "context": "Personhierarki 2:a + 3:e person.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-AGR-02-EX003",
+      "articleId": "IT-AGR-02",
+      "claimIds": [
+        "IT-AGR-02-C002"
+      ],
+      "italian": "O il presidente o il segretario generale firmerà il trattato di cooperazione bilaterale.",
+      "swedish": "Antingen presidenten eller generalsekreteraren kommer att underteckna det bilaterala samarbetsavtalet.",
+      "analysis": "Exklusiv disjunktion mellan två singulära subjekt ger predikat i singularis (firmerà).",
+      "context": "Disjunktivt samordnat subjekt med singularis.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-AGR-03-EX001",
+      "articleId": "IT-AGR-03",
+      "claimIds": [
+        "IT-AGR-03-C001"
+      ],
+      "italian": "La folla radunata davanti al municipio ha acclamato a lungo la squadra vincitrice.",
+      "swedish": "Folkmassan som samlats framför stadshuset hyllade det segrande laget länge.",
+      "analysis": "Kollektivsubstantivet la folla står i grammatisk singularis och styr singularis ha acclamato.",
+      "context": "Kollektivsubstantiv med grammatisk kongruens.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-03-EX002",
+      "articleId": "IT-AGR-03",
+      "claimIds": [
+        "IT-AGR-03-C002"
+      ],
+      "italian": "La maggior parte dei partecipanti ha approvato la mozione finale con entusiasmo.",
+      "swedish": "Majoriteten av deltagarna godkände den slutliga motionen med entusiasm.",
+      "analysis": "Partitiv konstruktion la maggior parte dei partecipanti med normativ singularis ha approvato (hanno approvato är också möjligt ad sensum).",
+      "context": "Partitiv konstruktion med la maggior parte.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-AGR-03-EX003",
+      "articleId": "IT-AGR-03",
+      "claimIds": [
+        "IT-AGR-03-C003"
+      ],
+      "italian": "Un centinaio di manifestanti hanno bloccato il traffico sul viale centrale per due ore.",
+      "swedish": "Ett hundratal demonstranter blockerade trafiken på centrala avenyn under två timmar.",
+      "analysis": "Obestämt mängdord i singularis un centinaio di styr pluralt predikat hanno bloccato.",
+      "context": "Obestämt mängdord med pluralt predikat.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-04-EX001",
+      "articleId": "IT-AGR-04",
+      "claimIds": [
+        "IT-AGR-04-C001"
+      ],
+      "italian": "Tutti i colleghi considerano Maria estremamente competente nella gestione dei conflitti.",
+      "swedish": "Alla kollegor anser att Maria är ytterst kompetent i konflikthantering.",
+      "analysis": "Objektspredikativt adjektiv competente kongruerar med det direkta objektet Maria.",
+      "context": "Objektspredikativ kongruens.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-AGR-04-EX002",
+      "articleId": "IT-AGR-04",
+      "claimIds": [
+        "IT-AGR-04-C002"
+      ],
+      "italian": "«Lei è stato davvero generoso con la nostra fondazione, ingegnere», disse la direttrice.",
+      "swedish": "”Ni har verkligen varit generös mot vår stiftelse, ingenjören”, sade direktören.",
+      "analysis": "Artighetsformen Lei med manlig adressat styr maskulint particip och adjektiv è stato generoso.",
+      "context": "Predikativ kongruens vid formellt tilltal Lei till manlig referent.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-04-EX003",
+      "articleId": "IT-AGR-04",
+      "claimIds": [
+        "IT-AGR-04-C003"
+      ],
+      "italian": "Luca è sempre stato una guida preziosa e affidabile per tutti i giovani ricercatori.",
+      "swedish": "Luca har alltid varit en värdefull och pålitlig vägledare för alla unga forskare.",
+      "analysis": "Predikativt substantiv i femininum una guida preziosa behåller sitt lexikala genus trots manligt subjekt Luca.",
+      "context": "Predikativt substantiv med eget grammatiskt genus.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-AGR-05-EX001",
+      "articleId": "IT-AGR-05",
+      "claimIds": [
+        "IT-AGR-05-C002"
+      ],
+      "italian": "Abbiamo acquistato un tavolo e una sedia usati per arredare il nuovo studio.",
+      "swedish": "Vi köpte ett begagnat bord och en begagnad stol för att inreda det nya arbetsrummet.",
+      "analysis": "Efterställt adjektiv usati modifierar både tavolo (m.sg) och sedia (f.sg) och antager maskulinum pluralis.",
+      "context": "Efterställt adjektiv vid blandat genus.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-05-EX002",
+      "articleId": "IT-AGR-05",
+      "claimIds": [
+        "IT-AGR-05-C003"
+      ],
+      "italian": "Ha dimostrato una straordinaria tenacia e dedizione durante tutto il percorso formativo.",
+      "swedish": "Hon visade en extraordinär uthållighet och hängivenhet under hela utbildningsförloppet.",
+      "analysis": "Förställt adjektiv straordinaria kongruerar uteslutande med det närmaste substantivet tenacia (f.sg).",
+      "context": "Förställt adjektiv med närhetskongruens.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-AGR-05-EX003",
+      "articleId": "IT-AGR-05",
+      "claimIds": [
+        "IT-AGR-05-C001"
+      ],
+      "italian": "Le studentesse e le docenti universitarie si sono riunite nell'aula magna.",
+      "swedish": "De kvinnliga studenterna och universitetslärarna samlades i aulan.",
+      "analysis": "Två feminina substantiv modifieras av efterställt adjektiv i femininum pluralis universitarie.",
+      "context": "Adjektiv vid flera feminina substantiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "moduleId": "AGR",
+  "claims": [
+    {
+      "claimId": "IT-AGR-01-C001",
+      "articleId": "IT-AGR-01",
+      "moduleId": "AGR",
+      "statement": "Italienska finitverb kongruerar obligatoriskt i person och numerus med satsens grammatiska subjekt, oavsett om subjektet är fonetiskt realiserat eller ett nollsubjekt (pro).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §1–10",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 145–158",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo soggetto-verbo base"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-01-C002",
+      "articleId": "IT-AGR-01",
+      "moduleId": "AGR",
+      "statement": "När subjekt och predikat skiljs åt av långa syntaktiska led (enskilda komplement, attribut eller inskjutna satser) kan felaktig attraktionskongruens (attrazione al vicino) uppstå i talspråk, vilket i standardnormen betraktas som ett regelbrott.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §11–18",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 290–305",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo a distanza e attrazione"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-01-C003",
+      "articleId": "IT-AGR-01",
+      "moduleId": "AGR",
+      "statement": "Vid postverbalt placerat enkelt subjekt bibehålls person- och numeruskongruensen obligatoriskt intakt i standarditalienska (Sono arrivati i documenti, ej *È arrivato i documenti), till skillnad från samordnade subjekt som tillåter närhetskongruens.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 305–315",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ACCORDO",
+          "locator": "Sez. 1 (Accordo soggetto-verbo postverbale)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo con soggetto postverbale semplice"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-02-C001",
+      "articleId": "IT-AGR-02",
+      "moduleId": "AGR",
+      "statement": "Vid samordnade subjekt med olika grammatisk person styr den absoluta personhierarkin (1:a person > 2:a person > 3:e person): 1:a + 2:a/3:e ger 1:a person plural (Io e te andremo; Io e lui siamo partiti), medan 2:a + 3:e ger 2:a person plural (Tu e Marco farete).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §19–25",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 159–168",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "gerarchia di persona nei soggetti coordinati"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-02-C002",
+      "articleId": "IT-AGR-02",
+      "moduleId": "AGR",
+      "statement": "När samordnade subjekt i singular förenas med disjunktiv konjunktion (o, oppure) är predikatet i singular vid exklusiv tolkning, men kan stå i plural om båda subjekten tillsammans kan delta i handlingen (inklusiv tolkning).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §26–32",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 315–325",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo con soggetti disgiuntivi"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-02-C003",
+      "articleId": "IT-AGR-02",
+      "moduleId": "AGR",
+      "statement": "Vid korrelativa konjunktioner (né... né, sia... sia) och preverbal placering är predikatet i plural, medan postverbal placering tillåter singularis vid distributiv eller asymmetrisk tolkning.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 320–330",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §33–38",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo con coordinazione correlativa"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-03-C001",
+      "articleId": "IT-AGR-03",
+      "moduleId": "AGR",
+      "statement": "Substantiv med kollektiv betydelse i grammatisk singular (folla, gente, comitato, esercito) fordrar i strikt normativ standard singularis på predikatet (la folla applaudiva), och konstruktion ad sensum i plural (la gente dicono) klassificeras som subnormalt talspråk.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §39–45",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-COLLETTIVI",
+          "locator": "Sez. 1–2 (I nomi collettivi e l'accordo)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo con nomi collettivi singolari"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-03-C002",
+      "articleId": "IT-AGR-03",
+      "moduleId": "AGR",
+      "statement": "Vid partitiva subjektskonstruktioner bestående av en kvantifierande eller fraktionell singularis med bestämd artikel + di + pluralt substantiv (la maggior parte dei presenti, la metà degli studenti) accepterar modern italiensk standard både grammatisk singularis och pluralis ad sensum (ha votato / hanno votato).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §46–54",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 169–178",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo con partitivi la maggior parte"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-03-C003",
+      "articleId": "IT-AGR-03",
+      "moduleId": "AGR",
+      "statement": "När det partitiva subjektet utgörs av ett obestämt mängdord i singularis (un milione di, un centinaio di, una decina di) + pluralt substantiv är pluralis på predikatet den dominerande och naturliga formen i standarditalienska (Un centinaio di manifestanti sono scesi in piazza).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §55–60",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 325–335",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo con quantificatori indefiniti singolari"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-04-C001",
+      "articleId": "IT-AGR-04",
+      "moduleId": "AGR",
+      "statement": "Predikativa adjektiv kongruerar i genus och numerus med den nominalfras de bestämmer, oavsett om predikatet är kopulativt (essere, sembrare) eller komplext transitivt med predikativ fyllnad (ritenere, considerare, nominare).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §61–68",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 179–190",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo del predicativo del soggetto e dell'oggetto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-04-C002",
+      "articleId": "IT-AGR-04",
+      "moduleId": "AGR",
+      "statement": "Vid artigt tilltal med pronomenet Lei (grammatiskt 3:e person femininum) kongruerar predikativa adjektiv och particip som styrs av essere med referentens biologiska kön (Lei è molto gentile, signor Rossi; Lei è arrivato ieri).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §69–75",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ALLOCUTIVI",
+          "locator": "Sez. 2 (Accordo con l'allocutivo di cortesia Lei)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formellt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo con pronome di cortesia Lei"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-04-C003",
+      "articleId": "IT-AGR-04",
+      "moduleId": "AGR",
+      "statement": "När ett predikativt substantiv har ett inherent grammatiskt genus som skiljer sig från subjektets referent (Marco è una persona leale; Questo colle è una bellezza), behåller substantivet sitt genus och interna attribut anpassas till predikativet.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §76–82",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 180–195",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo con predicativo nominale a genere fisso"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-05-C001",
+      "articleId": "IT-AGR-05",
+      "moduleId": "AGR",
+      "statement": "När ett adjektiv modifierar flera samordnade substantiv av samma grammatiska genus sätts adjektivet i pluralis med samma genus (un ragazzo e un uomo generosi; una camicia e una giacca rosse).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §83–90",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 191–202",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo aggettivo con più sostantivi stesso genere"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-05-C002",
+      "articleId": "IT-AGR-05",
+      "moduleId": "AGR",
+      "statement": "När de samordnade substantiven har olika genus sätts ett efterställt adjektiv som modifierar alla substantiv obligatoriskt i maskulinum pluralis (un ragazzo e una ragazza generosi; una sedia e un tavolo usati).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §91–98",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 200–215",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo aggettivo con più sostantivi genere misto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-05-C003",
+      "articleId": "IT-AGR-05",
+      "moduleId": "AGR",
+      "statement": "När ett adjektiv föregår flera samordnade substantiv kongruerar det i normal standardprosa enbart med det första, omedelbart följande substantivet (con straordinario coraggio e determinazione; una bella casa e giardino).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §99–105",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-AGGETTIVI",
+          "locator": "Sez. 3 (Accordo dell'aggettivo preposto a più nomi)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo di vicinanza aggettivo preposto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}
