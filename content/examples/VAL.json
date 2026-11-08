@@ -773,6 +773,168 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "exampleId": "IT-VAL-13-EX001",
+      "articleId": "IT-VAL-13",
+      "moduleId": "VAL",
+      "italian": "Marco ha deciso di partire per Roma domani mattina.",
+      "swedish": "Marco har bestämt sig för att åka till Rom i morgon bitti.",
+      "context": "Subjektskontroll: subjektet i huvudverbet Marco styr det underförstådda subjektet i infinitiven partire.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-VAL-13-EX002",
+      "articleId": "IT-VAL-13",
+      "moduleId": "VAL",
+      "italian": "L'insegnante ha convinto gli studenti a leggere il romanzo classico.",
+      "swedish": "Läraren har övertygat eleverna om att läsa den klassiska romanen.",
+      "context": "Objektskontroll: direktobjektet gli studenti styr infinitivens subjekt (eleverna läser).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-VAL-13-EX003",
+      "articleId": "IT-VAL-13",
+      "moduleId": "VAL",
+      "italian": "Paolo ha promesso a sua madre di studiare con impegno per l'esame.",
+      "swedish": "Paolo lovade sin mor att studera flitigt inför tentamen.",
+      "context": "Undantag från närhetsprincipen: promettere med indirekt objekt behåller subjektskontroll (Paolo ska studera).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-VAL-14-EX001",
+      "articleId": "IT-VAL-14",
+      "moduleId": "VAL",
+      "italian": "Gli studenti sembrano aver compreso la lezione sui clitici.",
+      "swedish": "Studenterna verkar ha förstått lektionen om klitiska pronomen.",
+      "context": "Subjektshöjning: gli studenti är logiskt subjekt till ha compreso men har höjts till matrisverbets subjektsplats och kongruerar med sembrano.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-VAL-14-EX002",
+      "articleId": "IT-VAL-14",
+      "moduleId": "VAL",
+      "italian": "Oggi a Milano sembra piovere senza interruzione.",
+      "swedish": "I dag i Milano verkar det regna utan uppehåll.",
+      "context": "Opersonlig höjning med väderverb: sembra saknar tematiskt subjekt och tar ett meteorologiskt predikat.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-VAL-14-EX003",
+      "articleId": "IT-VAL-14",
+      "moduleId": "VAL",
+      "italian": "Mi sembra di aver già chiarito questo punto grammaticale.",
+      "swedish": "Jag tycker mig redan ha klargjort denna grammatiska punkt.",
+      "context": "Opersonlig sembrare med dativ: dativreferenten mi fungerar pragmatiskt som infinitivens erfararsubjekt.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-VAL-15-EX001",
+      "articleId": "IT-VAL-15",
+      "moduleId": "VAL",
+      "italian": "Ti vorrei presentare il nostro nuovo collega di lavoro.",
+      "swedish": "Jag skulle vilja presentera vår nye arbetskollega för dig.",
+      "context": "Klitisk klättring vid modalt verb: klitikan ti har klättrat från presentare till vorrei (jfr vorrei presentarti).",
+      "sourceId": "SRC-RIZZI-1982"
+    },
+    {
+      "exampleId": "IT-VAL-15-EX002",
+      "articleId": "IT-VAL-15",
+      "moduleId": "VAL",
+      "italian": "Lucia è voluta tornare a casa subito dopo il concerto.",
+      "swedish": "Lucia ville återvända hem direkt efter konserten.",
+      "context": "Ausiliarbyte vid restrukturering: inackusativa tornare kräver essere, vilket sprider sig till det modala verbet voluta.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-VAL-15-EX003",
+      "articleId": "IT-VAL-15",
+      "moduleId": "VAL",
+      "italian": "Lo comincio a capire molto meglio adesso dopo le tue spiegazioni.",
+      "swedish": "Jag börjar förstå det mycket bättre nu efter dina förklaringar.",
+      "context": "Klitisk klättring vid aspektuellt verb: lo klättrar förbi prepositionen a till comincio.",
+      "sourceId": "SRC-CINQUE-2004"
+    },
+    {
+      "exampleId": "IT-VAL-16-EX001",
+      "articleId": "IT-VAL-16",
+      "moduleId": "VAL",
+      "italian": "Ieri sera abbiamo fatto una lunga passeggiata nel centro storico.",
+      "swedish": "I går kväll tog vi en lång promenad i den historiska stadskärnan.",
+      "context": "Funktionsverb fare med predikativt substantiv una passeggiata; modifieras fritt med adjektivet lunga.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-VAL-16-EX002",
+      "articleId": "IT-VAL-16",
+      "moduleId": "VAL",
+      "italian": "I bambini hanno paura del temporale e dei tuoni notturni.",
+      "swedish": "Barnen är rädda för åskvädret och nattens åskmuller.",
+      "context": "Funktionsverb avere: komplementet del temporale styrs semantiskt av substantivet paura.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-VAL-16-EX003",
+      "articleId": "IT-VAL-16",
+      "moduleId": "VAL",
+      "italian": "Quella notizia improvvisa ha messo una grande ansia a tutti noi.",
+      "swedish": "Den plötsliga nyheten skapade stor oro hos oss alla.",
+      "context": "Kausativt funktionsverb mettere mot erfararverb avere ansia: oron orsakades av stimulus.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-VAL-17-EX001",
+      "articleId": "IT-VAL-17",
+      "moduleId": "VAL",
+      "italian": "Vado a Firenze domani per lavoro, ma stasera vengo da te a cena.",
+      "swedish": "Jag åker till Florens i morgon i jobbet, men i kväll kommer jag hem till dig på middag.",
+      "context": "Deiktisk kontrast: andare för rörelse bort från talaren/lyssnaren; venire för rörelse mot lyssnaren.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-VAL-17-EX002",
+      "articleId": "IT-VAL-17",
+      "moduleId": "VAL",
+      "italian": "Marco ha messo le chiavi dell'auto sopra il comodino.",
+      "swedish": "Marco lade bilnycklarna ovanpå nattduksbordet.",
+      "context": "Placeringsverb med obligatoriskt lokativt argument: sopra il comodino är en nödvändig kärnaktant.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-VAL-17-EX003",
+      "articleId": "IT-VAL-17",
+      "moduleId": "VAL",
+      "italian": "Dopo anni di studio appassionato, Elena è diventata una valente professoressa.",
+      "swedish": "Efter år av hängivna studier har Elena blivit en skicklig professor.",
+      "context": "Förändringsverb med direkt predikativ fyllnad: diventare tar nominalfras utan preposition.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-VAL-18-EX001",
+      "articleId": "IT-VAL-18",
+      "moduleId": "VAL",
+      "italian": "Il dizionario classifica 'regalare' come verbo trivalente con formula: [Sogg - V - Arg_dir - a Arg_indir].",
+      "swedish": "Ordboken klassificerar 'regalare' som ett trivalent verb med formeln: [Subj - V - DirObj - till IndirObj].",
+      "context": "Valenslexikografisk notation: tydlig representation av aktanter och prepositionskrav.",
+      "sourceId": "SRC-SABATINI-COLETTI-2008"
+    },
+    {
+      "exampleId": "IT-VAL-18-EX002",
+      "articleId": "IT-VAL-18",
+      "moduleId": "VAL",
+      "italian": "Nella frase 'Mario ha letto un saggio in biblioteca con cura', solo 'un saggio' è argomento nucleare del verbo.",
+      "swedish": "I meningen 'Mario läste en essä i biblioteket med omsorg' är endast 'en essä' ett kärnargument till verbet.",
+      "context": "Differentiering mellan argument och omständigheter (in biblioteca och con cura är fria expansioner).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-VAL-18-EX003",
+      "articleId": "IT-VAL-18",
+      "moduleId": "VAL",
+      "italian": "Il lemma 'passare' possiede diversi profili valenziali: monovalente (il tempo passa), bivalente intransitivo (passare da un luogo) e bivalente transitivo (passare il sale).",
+      "swedish": "Uppslagsordet 'passare' har flera valensprofiler: monovalent (tiden går), bivalent intransitivt (passera genom en plats) och bivalent transitivt (skicka saltet).",
+      "context": "Polysemi och valensskiften i lexikografisk beskrivning.",
+      "sourceId": "SRC-SABATINI-COLETTI-2008"
     }
   ]
 }

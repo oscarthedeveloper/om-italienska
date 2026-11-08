@@ -1,0 +1,170 @@
+---
+id: "IT-VAL-18"
+title: "Valenslexikonets metod"
+slug: "valenslexikonets-metod"
+moduleId: "VAL"
+wave: 2
+level: "C1"
+prerequisites: ["MET", "VRB", "VAL"]
+summary: "Metodologiskt ramverk för valenslexikografisk analys i italienska: formell notation, särskiljandet mellan kärnargument och omständigheter, konstruktions-ID och polysemihantering baserad på Sabatini-Coletti-modellen."
+reviewStatus: "drafted"
+---
+
+## 1. Situation och funktion
+
+När man slår upp ett italienskt verb i en traditionell ordbok anges ofta endast om verbet är transitivt (*v. tr.*) eller intransitivt (*v. intr.*). Denna grova uppdelning är otillräcklig för att beskriva hur verbet faktiskt kombineras i konkreta satser. Ett verb som *contare* kan till exempel vara:
+- Monovalent: *Ciò che conta è la salute.* (Det som räknas/spelar roll).
+- Bivalent transitivt: *Il pastore conta le pecore.* (Räknar fåren).
+- Bivalent prepositionellt med *su*: *Conto su di te.* (Litar på dig).
+
+För att ge en exakt och vetenskapligt stringent bild av italienska verb tillämpar modern italiensk lingvistik och pedagogik en **valenslexikografisk metod** (initierad av Lucien Tesnière och införd i den italienska lexikografin av Francesco Sabatini och Vittorio Coletti i ordboken DISC / *Il Sabatini Coletti*).
+
+Valenslexikonet kartlägger verbets predikativa kärna genom att specificera:
+1. Antalet obligatoriska aktanter/kärnargument (valens 0 till 4).
+2. Den syntaktiska formen för varje argument (ackusativ, dativ, specifik prepositionsfras eller bisats).
+3. Kopplingen mellan en viss betydelse (semantisk ram) och en specifik argumentstruktur via unika **konstruktions-ID**.
+
+```
+       [Verb / Predikatskärna]
+         ├── Argument 1: Subjekt (obligatoriskt kärnargument)
+         ├── Argument 2: Direkt objekt / Prepositionskomplement
+         └── Argument 3: Indirekt objekt / Lokativt mål
+       [Omständigheter / Adverbial: tid, sätt, orsak — rörliga och utelämnbara]
+```
+
+## 2. Kärnregel och systematik
+
+### Valensklasser i italiensk valensgrammatik
+
+| Valensklass | Beteckning | Formel | Typexempel |
+| :--- | :--- | :--- | :--- |
+| **0-valent** | Nollvärda / Opersonliga verb | `[V]` | *piovere, nevicare, grandinare* |
+| **1-valent** | Monovalenta verb | `[Sogg - V]` | *dormire, nascere, brillare, tossire* |
+| **2-valent transitivt** | Bivalenta direkta verb | `[Sogg - V - Arg_dir]` | *leggere, incontrare, costruire* |
+| **2-valent prepositionellt** | Bivalenta indirekta verb | `[Sogg - V - prep Arg_prep]` | *credere a, contare su, dipendere da* |
+| **3-valent ditransitivt** | Trivalenta verb med dativ | `[Sogg - V - Arg_dir - a Arg_indir]` | *dare, regalare, inviare, confidare* |
+| **3-valent translokativt** | Trivalenta verb med läge/mål | `[Sogg - V - Arg_dir - prep Arg_loc]` | *mettere, collocare, spostare* |
+| **4-valent** | Tetravalenta verb | `[Sogg - V - Arg_dir - da Arg_loc - a Arg_loc]` | *trasferire, tradurre (da... a)* |
+
+### Tester för att skilja kärnargument från omständigheter
+
+Ett rigoröst valenslexikon måste skilja **kärnargument** (*argomenti nucleari*) från **omständigheter** (*circostanziali* / *espansioni* / *aggiunti*). Tre diagnostiska tester tillämpas:
+
+1. **Utelämnbarhetstestet (*test di cancellabilità*):**
+   Kärnargument kan i normalfallet inte utelämnas utan att satsen blir grammatiskt felaktig eller radikalt ändrar betydelse:
+   - *Mario mette il libro sul tavolo.* $\rightarrow$ *\*Mario mette il libro.* (Lokativet är argument).
+   - *Mario legge un libro in giardino.* $\rightarrow$ *Mario legge un libro.* (*in giardino* är fri omständighet).
+
+2. **Klitikiserings- och proformstestet:**
+   Kärnargument kan ersättas av rena pronominella klitika (*lo, la, le, gli, ne, ci*):
+   - *Penso a questo esame.* $\rightarrow$ *Ci penso.* (Prepositionellt argument).
+
+3. **Pseudo-klyvningstestet (*test della frase scissa*):**
+   Omständigheter kan enkelt brytas ut med fristående perifraser (*È con piacere che...*, *È per questo motivo che...*), medan kärnargument binds snävt till predikatskärnan.
+
+## 3. Analyserat grundexempel med glosor
+
+```
+Il dizionario     classifica            "regalare"        come verbo trivalente.
+[Art-Nom-MascSg]  [Pres-3sg]            [Verb-Inf]        [Prep-Nom-MascSing]
+Ordboken          klassificerar         "ge bort"         som trivalent verb.
+```
+
+Valenslexikografisk post för *regalare*:
+- **Lemma:** REGALARE
+- **Konstruktions-ID:** REGALARE_01
+- **Definition:** Donare spontaneamente qualcosa a qualcuno senza corrispettivo.
+- **Valensformel:** `[Sogg - V - Arg_dir - a Arg_indir]`
+- **Semantiska roller:** Agent [Mänsklig], Tema [Föremål/Abstrakt], Mottagare [Mänsklig/Institution].
+- **Exempel:** *Paolo ha regalato un libro a sua sorella.*
+- **Klitiskt paradigm:** *Glielo ha regalato.*
+
+## 4. Morfologiska och syntaktiska mönster
+
+### Polysemi och valensskiften (Konstruktions-ID)
+Ett enskilt verblemma delas i valenslexikonet upp i separata konstruktions-ID när semantik och valens samvarierar. Exempel på *passare*:
+
+| ID | Valensformel | Preposition | Betydelse | Korpusbelägg |
+| :--- | :--- | :--- | :--- | :--- |
+| **PASSARE_01** | `[Sogg - V]` | $\emptyset$ | Tiden förflyter | *Il tempo passa in fretta.* |
+| **PASSARE_02** | `[Sogg - V - da Arg_loc]` | *da* | Färdas via en plats | *Il treno passa da Bologna.* |
+| **PASSARE_03** | `[Sogg - V - Arg_dir]` | $\emptyset$ | Räck/skicka ngt | *Mi passi il sale, per favore?* |
+| **PASSARE_04** | `[Sogg - V - a Arg_prep]` | *a* | Övergå till ny uppgift | *Passiamo al prossimo esercizio.* |
+| **PASSARE_05** | `[Sogg - V - per Arg_prep]` | *per* | Bli tagen för ngt | *Vuole passare per un eroe.* |
+
+### Fakultativa argument vs. Cirkumstanter
+Vissa kärnargument är **fakultativt realiserade** (*argomenti impliciti*), t.ex. objektet vid *mangiare* eller *fumare*:
+- *Mario mangia una mela.* (Bivalent realiserad).
+- *Mario mangia.* (Bivalent med latent objekt; refererar till aktiviteten att inta föda, ej identiskt med rent monovalenta verb som *dormire*).
+
+## 5. Grammatiska fallgropar och diagnostik
+
+### Fallgrop 1: Att förväxla adverbial med prepositionella argument
+Inlärare tror ofta att alla prepositionsfraser är adverbial. Men vid verb som *dipendere*, *consistere* eller *contare* är prepositionsfrasen ett **obligatoriskt kärnargument**:
+- *Tutto dipende dalle circostanze.* (*dalle circostanze* är inte ett frivilligt rums- eller sättsadverbial, utan ett nödvändigt valensargument).
+
+### Fallgrop 2: Ignorera prepositionsbyte vid förändrad betydelse
+Att använda fel preposition ändrar direkt konstruktions-ID och kan skapa nonsens:
+- *Pensare a qualcosa* (tänka på, rikta uppmärksamhet mot).
+- *Pensare di fare qualcosa* (ha för avsikt att göra något / tycka något om).
+
+## 6. Register och stilistiska variationer
+
+- **Pedagogisk tillämpning:** Den valensgrammatiska metoden rekommenderas officiellt av italienska utbildningsdepartementet (MIUR) och *Accademia della Crusca* för modersmålsundervisning i italienska skolor sedan 2000-talet, eftersom den ger eleverna en direkt intuitiv och logisk modell för satsanalys utan traditionell mekanisk satsdelsuppräkning.
+- **Akademisk lingvistik:** I korpuslingvistik och datorlingvistik (NLP) används valensresurser som *Valence Lexicon* och *ItalWordNet* för att automatiskt annotera argumentstrukturer och extrahera semantiska relationer ur textmassor.
+
+## 7. Övningar med fullständiga lösningar
+
+### Övning 1: Valensklassificering
+Klassificera följande satser enligt valensformlerna (`[V]`, `[Sogg - V]`, `[Sogg - V - Arg_dir]`, `[Sogg - V - prep Arg_prep]`, `[Sogg - V - Arg_dir - a Arg_indir]`):
+1. *Ieri notte ha nevicato intensamente sulle Alpi.*
+2. *La nonna ha raccontato una fiaba ai bambini.*
+3. *Molti cittadini dubitano delle promesse elettorali.*
+4. *Il bambino dorme profondamente nella culla.*
+
+**Lösning:**
+1. `[V]` (Nollvalent opersonligt väderverb; *sulle Alpi* och *intensamente* är fria omständigheter).
+2. `[Sogg - V - Arg_dir - a Arg_indir]` (Trivalent ditransitivt verb: *la nonna* [subj], *una fiaba* [dir], *ai bambini* [indir]).
+3. `[Sogg - V - di Arg_prep]` (Bivalent prepositionellt verb: *molti cittadini* [subj], *delle promesse elettorali* [prep-arg]).
+4. `[Sogg - V]` (Monovalent verb: *il bambino* [subj]; *profondamente* och *nella culla* är omständigheter).
+
+### Övning 2: Kärnargument vs. Omständighet
+I meningen: *Lucia ha restituito il libro alla biblioteca ieri pomeriggio con molta gentilezza.*
+Vilka element utgör verbets kärna och vilka är omständigheter?
+
+**Lösning:**
+- **Verbets kärna:** *Lucia* (subjekt) + *ha restituito* (verb) + *il libro* (direktobjekt) + *alla biblioteca* (indirekt målobjekt).
+- **Omständigheter (*circostanziali*):** *ieri pomeriggio* (tidsadverbial) och *con molta gentilezza* (sättsadverbial).
+
+## 8. Svensk kontrastiv analys
+
+Valensteorin är lika tillämpbar på svenskan som på italienskan. De två språken uppvisar dock intressanta kontrastiva strukturer:
+1. **Partikelverbens roll på svenska:**
+   Svenskan ändrar ofta valens och betydelse via fasta partiklar (*hålla* $\rightarrow$ *hålla av, hålla om, hålla med, hålla på*). Italienskan saknar germaniska partikelverb och löser samma valensdifferentiering genom **prepositioner** eller **olika lexikala verb**:
+   - Hålla med någon = *essere d'accordo con qcn*
+   - Tycka om någon = *voler bene a qcn*
+   - Fortsätta med något = *continuare a fare qcs*.
+
+2. **Valensnotering i ordböcker:**
+   Medan svenska ordböcker (SAOL, SO) anger konstruktioner i löpande text (*byggd med prep...*), har italienska moderna lexikon som *Sabatini-Coletti (DISC)* formella valensformler direkt vid varje uppslagsord, vilket gör valenslexikografin till en integrerad del av standardiserad italiensk språkvård.
+
+## 9. Vidare läsning och relaterade moduler
+
+- **[IT-VAL-01](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/VAL/IT-VAL-01.mdx):** *Argumentstruktur och semantiska roller* — grunden för valensteori och roller.
+- **[IT-VAL-02](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/VAL/IT-VAL-02.mdx):** *Transitiva och intransitiva användningar* — transitivitetens mekanismer.
+- **[IT-VAL-06](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/VAL/IT-VAL-06.mdx):** *Rektionsväxling och betydelse* — konkreta fall av polysemi och prepositionsbyte.
+- **[IT-MET-03](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/MET/IT-MET-03.mdx):** *Valens och satsens grundstruktur* — metodmodulens teoretiska definitioner.
+
+## 10. Sammanfattning och källor
+
+### Kärnpunkter
+- **Valensbegreppet:** Beskriver hur många och vilka argument ett verb kräver för att bilda en grammatiskt komplett och semantiskt mättad sats (0 till 4 aktanter).
+- **Kärnargument vs. Omständigheter:** Kärnargument selekteras av verbet och är svåra att stryka; omständigheter tillför perifer information om tid, rum och sätt.
+- **Formell notation:** Valensformler som `[Sogg - V - Arg_dir - a Arg_indir]` gör argumentstrukturen transparent och entydig.
+- **Konstruktions-ID:** Polysema verb tilldelas separata profiler för varje unik kombination av betydelse och valensmönster.
+
+### Referensverk
+- **Sabatini, Francesco & Coletti, Vittorio (2008):** *Il Sabatini Coletti: Dizionario della Lingua Italiana con modello valenziale*, Milano: Rizzoli Larousse, metodologiskt förord (s. VII–XXVIII).
+- **GGIC (1988):** *Grande grammatica italiana di consultazione*, vol. I, kap. I (La struttura della frase nucleare: argomenti vs espansioni, s. 35–55).
+- **Prandi, Michele (2004):** *The Building Blocks of Meaning: Ideas for a Philosophical Grammar*, Amsterdam: John Benjamins, kap. 3 om valens och konceptuell integration.
+- **Tesnière, Lucien (1959):** *Éléments de syntaxe structurale*, Paris: Klincksieck.

@@ -4,42 +4,60 @@ Detta dokument anger den exakta återupptagningspunkten för nästa session/etap
 
 ---
 
-## 1. Aktuell etapp: Fas 4, Batch 28 avslutad (Modul VAL Del 1: IT-VAL-01 t.o.m. IT-VAL-06 klara!)
+## 1. Aktuell etapp: Fas 4, Batch 30 avslutad (Modul VAL 100 % KLAR: IT-VAL-01 t.o.m. IT-VAL-18!)
 
-Sex artiklar om argumentstruktur, transitivitet och verbrektion i **Modul VAL (Valens, transitivitet och argumentstruktur)** är nu fullständigt författade och validerade:
-- `IT-VAL-01` (Argumentstruktur och semantiska roller: valensklasser 0–4, kärnargument vs. omständigheter, tematisk rollhierarki)
-- `IT-VAL-02` (Transitiva och intransitiva användningar: direkt ackusativ utan preposition, passivering, absolut användning, kognat objekt)
-- `IT-VAL-03` (Ditransitivitet och dativ: trivalenta verb, indirekt objekt med a, klitiska pronomen och kombinerade kluster som glielo)
-- `IT-VAL-04` (Verbrektion med a och di: semantisk polaritet mellan riktning/mål [a] och ursprung/innehåll [di], infinitivstyrning och pronominalisering)
-- `IT-VAL-05` (Verbrektion med övriga prepositioner: da för ursprung/separation, su för tillit/ämne, con för samverkan, per för ändamål, in för innehåll)
-- `IT-VAL-06` (Rektionsväxling och betydelse: pensare a vs. pensare di, mancare di vs. mancare a, servire transitivt vs. ändamål)
+Samtliga 18 artiklar i **Modul VAL (Valens, transitivitet och argumentstruktur)** är nu fullständigt författade, granskade och validerade:
+- `IT-VAL-01` (Argumentstruktur och semantiska roller)
+- `IT-VAL-02` (Transitiva och intransitiva användningar)
+- `IT-VAL-03` (Ditransitivitet och dativ)
+- `IT-VAL-04` (Verbrektion med a och di)
+- `IT-VAL-05` (Verbrektion med övriga prepositioner)
+- `IT-VAL-06` (Rektionsväxling och betydelse)
+- `IT-VAL-07` (Piacere och psykologiska verb)
+- `IT-VAL-08` (Essere, stare och andra kopulor)
+- `IT-VAL-09` (Predikativ och småsatser)
+- `IT-VAL-10` (Kausativ med fare — pilot)
+- `IT-VAL-11` (Lasciare och tillåtelsekonstruktioner)
+- `IT-VAL-12` (Perceptionsverb)
+- `IT-VAL-13` (Subjektskontroll och objektskontroll)
+- `IT-VAL-14` (Höjning och opersonliga predikat)
+- `IT-VAL-15` (Verbperifraser och restrukturering)
+- `IT-VAL-16` (Funktionsverb och kollokationer)
+- `IT-VAL-17` (Rörelse, placering och förändring)
+- `IT-VAL-18` (Valenslexikonets metod)
 
-Tillsammans med pilotartikeln `IT-VAL-10` (*Kausativ med fare*) är **7 av 18 artiklar i Modul VAL** nu klara.  
-Totalt är **176 artiklar** (**44,4 %** av hela referensgrammatiken) producerade och validerade med **0 fel och 0 varningar**.  
-Databasen innehåller **462 claims**, **557 språkexempel**, **338 övningar** och **64 källor**.
-
----
-
-## 2. Exakt nästa uppgift: Fas 4, Batch 29 (Modul VAL Del 2: IT-VAL-07, 08, 09, 11, 12 — Psykologiska verb, kopulor, predikativ, lasciare och perceptionsverb)
-
-I Batch 29 produceras fem artiklar (`IT-VAL-10` är redan klar sedan Fas 2):
-
-1. **`IT-VAL-07` (Piacere och psykologiska verb):**
-   - *Täckning:* Psykologiska verb med dativkonstruktion (*piacere, dispiacere, importare, sembrare, bastare*); omvänd syntaktisk struktur där stimulit är subjekt och erfararen är dativkomplement; kongruens och ordföljd.
-2. **`IT-VAL-08` (Essere, stare och andra kopulor):**
-   - *Täckning:* Kopulativa och semikopulativa verb (*essere, stare, sembrare, apparire, diventare, restare*); predikatsfyllnadens kongruens; skiljelinjen mellan kopula och hjälpvärd/autonomt verb.
-3. **`IT-VAL-09` (Predikativ och småsatser):**
-   - *Täckning:* Subjektspredikativ och objektspredikativ (*complemento predicativo del soggetto / dell'oggetto*); småsatser (*small clauses*); verb som *nominare, eleggere, ritenere, considerare*.
-4. **`IT-VAL-11` (Lasciare och tillåtelsekonstruktioner):**
-   - *Täckning:* Permissiva konstruktioner med *lasciare + infinitiv*; kontrast mot kausativt *fare*; agentens och patientens kasus; passiv förmåga och klitisk klättring.
-5. **`IT-VAL-12` (Perceptionsverb):**
-   - *Täckning:* Perceptionsverb (*vedere, sentire, ascoltare, guardare*) med infinitiv eller pseudorelativa bisatser (*Ho visto Marco uscire / Ho visto Marco che usciva*); argumentdelning och aspektuell fokalitet.
+**Milstolpe i projektet:**
+- Totalt **187 artiklar** av 396 (**47,2 %** av hela referensgrammatiken) är nu producerade och validerade med **0 fel och 0 varningar**.
+- **14 av 31 moduler är nu 100 % klara:** MET, FON, ORT, NOM, ART, VRB, ADJ, DET, PRO, CLI, NUM, AUX, TAM, VAL.
+- Databasen omfattar **495 claims**, **590 språkexempel**, **360 övningar** och **67 källor**.
 
 ---
 
-## 3. Handlingsplan för Batch 29
-1. Skapa claims, examples och exercises för IT-VAL-07, 08, 09, 11, 12 i `content/claims/VAL.json`, `content/examples/VAL.json` och `content/exercises/VAL.json`.
-2. Författa MDX-filerna för de 5 artiklarna enligt tiopunktskontraktet.
+## 2. Exakt nästa uppgift: Fas 4, Batch 31 (Modul PRE Del 1: IT-PRE-01 t.o.m. IT-PRE-07 — Prepositionssystemets grunder och enkla prepositioner)
+
+I Batch 31 påbörjas **Modul PRE (Prepositioner och prepositionsfraser)**, bestående av totalt 14 artiklar. Modulen delas upp i två etapper om 7 artiklar vardera:
+
+### Batch 31: De 7 första artiklarna i Modul PRE (`IT-PRE-01..07`)
+1. **`IT-PRE-01` (Prepositionssystemets struktur):**
+   - *Täckning:* Enkla prepositioner (*di, a, da, in, con, su, per, tra, fra*); artikulerade prepositioner (*preposizioni articolate*); syntaktiska funktioner (styrning, semantiska roller, frasstruktur).
+2. **`IT-PRE-02` (Di):**
+   - *Täckning:* Genitiv/specifikation, material/innehåll, orsak, jämförelseobjekt, tidsavgränsning och verbal rektion.
+3. **`IT-PRE-03` (A):**
+   - *Täckning:* Riktning och destination (städer, öar), recipient/dativ, tidpunkt, sätt och verbal rektion.
+4. **`IT-PRE-04` (Da):**
+   - *Täckning:* Ursprung/källa, agent vid passiv, varaktighet i dåtid fram till nu (*da tre anni*), besök hos person (*da Marco, dal medico*), ändamål/karaktär (*occhiali da sole*).
+5. **`IT-PRE-05` (In):**
+   - *Täckning:* Befintlighet och riktning till regioner, länder, gator, fortskaffningsmedel och butiker/rum (*in treno, in camera, in farmacia*), tidsrymd (*in un'ora*).
+6. **`IT-PRE-06` (Con, su, per, tra och fra):**
+   - *Täckning:* *Con* (instrument, ackompanjemang), *su* (yta, ämne, tillit), *per* (mål, orsak, sträcka, tidslängd), *tra/fra* (intervall, val, framtid).
+7. **`IT-PRE-07` (Rumsrelationer och rörelse):**
+   - *Täckning:* Lokativa kontraster mellan *a* och *in*; *moto a luogo* vs. *stato in luogo*; *moto da luogo* och *moto per luogo*.
+
+---
+
+## 3. Handlingsplan för Batch 31
+1. Skapa claims, examples och exercises för `IT-PRE-01` t.o.m. `IT-PRE-07` i `content/claims/PRE.json`, `content/examples/PRE.json` och `content/exercises/PRE.json`.
+2. Författa de 7 MDX-filerna enligt det strikta tiopunktskontraktet.
 3. Uppdatera status till `drafted` och intern review i `content/registry/articles.json`.
-4. Kör validering (`node scripts/validate-content.js`) — målsättning: 181 artiklar, 0 fel, 0 varningar.
+4. Kör validering (`node scripts/validate-content.js`) — målsättning: 194 artiklar, 0 fel, 0 varningar.
 5. Uppdatera `STATUS.md` och `NEXT.md`, samt committa till git.

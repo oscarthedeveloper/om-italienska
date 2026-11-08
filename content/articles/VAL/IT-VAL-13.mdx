@@ -1,0 +1,160 @@
+---
+id: "IT-VAL-13"
+title: "Subjektskontroll och objektskontroll"
+slug: "subjektskontroll-och-objektskontroll"
+moduleId: "VAL"
+wave: 2
+level: "C1"
+prerequisites: ["MET", "VRB", "PRO"]
+summary: "Systematisk analys av kontrollteori i italiensk syntax: hur infinitivers dolda subjekt (PRO) styrs av matrisens subjekt, direkta objekt eller dativ, samt undantag från närhetsprincipen."
+reviewStatus: "drafted"
+---
+
+## 1. Situation och funktion
+
+När en sats innehåller ett finitivt matrisverb som styr en infinitiv komplementsats (t.ex. *Ho deciso di partire* eller *Ti ho convinto a venire*), har den underordnade infinitiven inget uttryckt grammatiskt subjekt. Semantiskt och kognitivt vet talaren och lyssnaren dock omedelbart vem som utför handlingen i infinitiven:
+- I *Ho deciso di partire* är det subjektet (*jag*) som ska resa (**subjektskontroll**).
+- I *Ti ho convinto a venire* är det direktobjektet (*du*) som ska komma (**objektskontroll**).
+- I *Ho ordinato a Marco di uscire* är det det indirekta objektet (*Marco*) som beordras att gå ut (**dativkontroll**).
+
+I modern formell och generativ syntax analyseras infinitivens outtalade subjekt som en abstrakt pronominell kategori benämnd **PRO**. Kontrollteorin kartlägger de syntaktiska och lexikala regler som avgör hur referensen för PRO fastställs utifrån matrisverbets argumentstruktur.
+
+```
+       [Matrissats]                                 [Infinita komplementet]
+       Soggetto / Oggetto ──────── (Kontrollrelation) ───────► [PRO + Infinito]
+```
+
+## 2. Kärnregel och systematik
+
+Kontrollrelationen styrs principiellt av **huvudverbets lexikala valensegenskaper**:
+
+1. **Subjektskontrollverb:**
+   Matrisens subjekt kontrollerar PRO i infinitivsatsen:
+   - Verb: *decidere di*, *cercare di*, *sperare di*, *credere di*, *promettere di*, *rifiutare di*, *pensare di*.
+   - Exempel: *Maria ha deciso di [PRO andare a Parigi]* (*Maria* åker).
+
+2. **Objektskontrollverb (Direkt ackusativ):**
+   Matrisens direkta objekt kontrollerar PRO:
+   - Verb: *convincere qcn a*, *costringere qcn a*, *invitare qcn a*, *indurre qcn a*, *obbligare qcn a*, *pregare qcn di*.
+   - Exempel: *Ho convinto i ragazzi a [PRO studiare]* (*pojkarna* studerar).
+
+3. **Dativkontrollverb (Indirekt objekt):**
+   Matrisens indirekta dativobjekt kontrollerar PRO:
+   - Verb: *ordinare a qcn di*, *chiedere a qcn di*, *permettere a qcn di*, *consigliare a qcn di*, *proporre a qcn di*, *vietare a qcn di*.
+   - Exempel: *Il medico ha consigliato a Paolo di [PRO riposare]* (*Paolo* vilar).
+
+4. **Lexikala undantag från närhetsprincipen (Minimal Distance Principle):**
+   Enligt den allmänna närhetsprincipen förväntas det strukturellt närmaste nominala argumentet styra infinitiven. Verbet *promettere* bryter dock systematiskt mot denna princip:
+   - *Paolo ha promesso a Maria di [PRO partire presto].*
+   - Trots närvaron av dativkomplementet *a Maria* är det **subjektet** (*Paolo*) som kontrollerar infinitiven (det är Paolo som lovar att han själv ska resa).
+
+5. **Arbiträr kontroll ($PRO_{arb}$):**
+   När infinitiven fungerar som subjekt eller styrs av ett opersonligt predikat utan dativargument tolkas PRO generiskt eller allmängiltigt:
+   - *È difficile [PRO_arb vivere da soli in questa città].* (Man / vem som helst).
+
+## 3. Analyserat grundexempel med glosor
+
+```
+L'insegnante      ha convinto           gli studenti      a leggere      il romanzo.
+[Det-Subj-Sing]   [Hjälpv-Perf-3sg]     [DirObj-MascPl]   [Prep-Inf]     [DirObj-Inf]
+Läraren           har övertygat         eleverna          om att läsa    romanen.
+```
+
+Syntaktisk analys:
+- Matrisverb: *convincere* är ett bivalent transitivt verb som selekterar en personlig ackusativaktant (*gli studenti*) och ett propositionellt infinitivkomplement introducerat av prepositionen *a*.
+- Kontrollkoppling: Ackusativargumentet *gli studenti* utövar obligatorisk objektskontroll över infinitivens latenta subjekt: `[gli studenti]_i a [PRO_i leggere...]`.
+- Läsning: Det är eleverna som utför läsningen, inte läraren.
+
+## 4. Morfologiska och syntaktiska mönster
+
+Följande tabell sammanfattar kontrollkategorierna i italienska:
+
+| Kontrolltyp | Matrisverb | Preposition före infinitiv | Kontrollerande aktant | Exempel |
+| :--- | :--- | :--- | :--- | :--- |
+| **Subjektskontroll** | *decidere, tentare, sperare* | *di* | Subjekt | *Lucia tenta di dormire.* |
+| **Subjektskontroll (med dativ)** | *promettere* | *di* | Subjekt (undantag) | *Lucia promette a Marco di tornare.* |
+| **Objektskontroll (DirObj)** | *convincere, costringere, invitare* | *a* | Direkt objekt | *Lucia invita Marco a sedersi.* |
+| **Objektskontroll (DirObj)** | *pregare* | *di* | Direkt objekt | *Lucia prega Marco di tacere.* |
+| **Dativkontroll (IndirObj)** | *ordinare, consigliare, chiedere* | *di* | Indirekt objekt (*a*) | *Lucia chiede a Marco di aiutarla.* |
+| **Dativkontroll (IndirObj)** | *insegnare* | *a* | Indirekt objekt (*a*) | *Lucia insegna ai ragazzi a nuotare.* |
+| **Arbiträr kontroll** | *è bello, bisogna, occorre* | $\emptyset$ / *di* | Generiskt ($PRO_{arb}$) | *Bisogna partire presto.* |
+
+### Kongruens vid particip och adjektiv i infinitivsatsen
+PRO överför genus och numerus från sitt kontrollerande argument till predikativa adjektiv och sammansatta tempus i den infinita satsen:
+- *Maria ha deciso di essere [PRO sincera-FemSing].*
+- *I genitori hanno convinto le figlie a restare [PRO calme-FemPlur].*
+- *Paolo ha promesso a Maria di essere [PRO pronto-MascSing] alle otto.* (Kongruerar med Paolo, inte Maria!).
+
+## 5. Grammatiska fallgropar och diagnostik
+
+### Fallgrop 1: Missförstånd kring *promettere* och *chiedere*
+Inlärare blandar ofta ihop vem som gör vad vid *promettere* jämfört med *chiedere*:
+- *Ho promesso a Maria di venire.* $\rightarrow$ **Jag** kommer (subjektskontroll).
+- *Ho chiesto a Maria di venire.* $\rightarrow$ **Maria** kommer (dativkontroll).
+
+### Fallgrop 2: Onödig finit bisats (*che*) vid koreferens
+När subjektet i bisatsen sammanfaller med matrisens kontrollerande argument kräver italienska i allmänhet infinitiv med *di*, där svenskan eller engelskan kan frestas att konstruera en finit bisats med konjunktiv:
+- Fel: *\*Spero che io superi l'esame.*
+- Korrekt: *Spero di superare l'esame.*
+En finit konjunktivsats (*Spero che tu superi l'esame*) används endast när subjekten är **olika** (disjunkta).
+
+## 6. Register och stilistiska variationer
+
+- **Formell och administrativ stil:** Vid verb som *autorizzare*, *diffidare*, *ingiungere* och *invitare* i myndighetstext är kontrollrelationen strikt kodifierad för att undvika juridisk tvetydighet:
+  - *Si diffida la cittadinanza dall'abbandonare rifiuti.* (Objektskontroll: allmänheten förbjuds att kasta skräp).
+- **Vardagsspråk:** I ledigt talspråk ersätts ibland dativkontrollerade infinitiver med en explicit finit bisats med indikativ eller konjunktiv för att minska komprimeringsgraden:
+  - Formellt/Standard: *Gli ho detto di venire subito.*
+  - Talspråkligt: *Gli ho detto che doveva venire subito.*
+
+## 7. Övningar med fullständiga lösningar
+
+### Övning 1: Analys av kontrollant
+Avgör för varje mening vem som utför infinitivens handling (subjekt, direkt objekt eller indirekt objekt):
+1. *Il capitano ha ordinato ai soldati di avanzare.*
+2. *Marta ha promesso a suo fratello di non rivelare il segreto.*
+3. *Abbiamo convinto i nostri vicini a vendere la loro vecchia auto.*
+
+**Lösning:**
+1. *Ai soldati* (indirekt objekt/dativkontroll) $\rightarrow$ Det är soldaterna som avancerar.
+2. *Marta* (subjekt/subjektskontroll vid *promettere*) $\rightarrow$ Det är Marta som lovar att inte avslöja hemligheten.
+3. *I nostri vicini* (direkt ackusativobjekt/objektskontroll) $\rightarrow$ Det är grannarna som säljer bilen.
+
+### Övning 2: Val av konstruktion vid koreferens
+Översätt till korrekt italienska: "Marco hoppas att han (själv) klarar provet."
+
+**Lösning:**
+- *Marco spera di superare l'esame.* (Infinitivkomplement med *di* på grund av obligatorisk subjektskontroll vid identiska subjekt; inte *\*Marco spera che lui superi...*).
+
+## 8. Svensk kontrastiv analys
+
+Svenska och italienska delar i stor utsträckning principerna för subjekts- och objektskontroll (*bestämma sig för att...*, *övertala någon att...*, *lova någon att...*). Två avgörande skillnader måste dock beaktas:
+
+1. **Prepositionsdifferentiering:**
+   Medan svenska nästan uteslutande använder infinitivmärket *att* (med eventuell matrispreposition som *om att*, *på att*, *för att*), kräver italienska en strikt lexikal fördelning mellan **di** och **a**:
+   - *decidere di* (bestämma sig för att)
+   - *convincere a* (övertala att / om att)
+   - *costringere a* (tvinga att)
+
+2. **Koreferensrestriktion med bisatser:**
+   På svenska kan man säga "Jag hoppas att jag vinner". På italienska är en sådan finit bisats med identiskt subjekt kraftigt stilistiskt markerad eller agrammatisk: man måste obligatoriskt använda infinitivkonstruktionen *Spero di vincere*.
+
+## 9. Vidare läsning och relaterade moduler
+
+- **[IT-VAL-03](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/VAL/IT-VAL-03.mdx):** *Ditransitivitet och dativ* — grunden för matrisens indirekta argument.
+- **[IT-VAL-04](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/VAL/IT-VAL-04.mdx):** *Verbrektion med a och di* — distributionen av prepositioner före infinita satser.
+- **[IT-VAL-14](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/VAL/IT-VAL-14.mdx):** *Höjning och opersonliga predikat* — kontrasten mellan kontrollverb och höjningsverb (*raising*).
+- **[IT-VAL-15](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/VAL/IT-VAL-15.mdx):** *Verbperifraser och restrukturering* — när matrisverb och infinitiv bildar ett enda komplext predikat.
+
+## 10. Sammanfattning och källor
+
+### Kärnpunkter
+- **PRO:** Infinitivens outtalade subjekt kallas PRO och tilldelas referens genom kontrollteorins mekanismer.
+- **Subjektskontroll:** Subjektet i matrisen styr PRO vid verb som *decidere di*, *cercare di*, *sperare di*.
+- **Objekts- och dativkontroll:** Direktobjekt styr PRO vid *convincere a*, *costringere a*; indirekt dativ styr vid *ordinare di*, *consigliare di*.
+- **Undantaget *promettere*:** Trots ett explicit dativobjekt behåller *promettere* subjektskontroll (*Paolo promette a Maria di partire* $\rightarrow$ Paolo åker).
+- **Identitetsregel:** Vid koreferens mellan matrisens subjekt och komplementets subjekt är infinitiv obligatorisk (*Spero di vincere*, ej *\*Spero che io vinca*).
+
+### Referensverk
+- **Salvi & Vanelli (2004):** *Nuova grammatica italiana*, Bologna: il Mulino, kap. 10 (Le frasi subordinate infinitive e la teoria del controllo, s. 248–255).
+- **GGIC (1991):** *Grande grammatica italiana di consultazione*, vol. II, kap. IV (La subordinazione completiva e il controllo di PRO, s. 570–585).
+- **Serianni, Luca (1989):** *Grammatica italiana*, Torino: UTET, kap. XIV (§65–68 om infinitivstyrda satser).

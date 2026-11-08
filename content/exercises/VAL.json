@@ -848,6 +848,416 @@
       ],
       "solution": "L'ho vista attraversare la strada. (ackusativklitika la med participkongruens vista)",
       "explanation": "Subjektet till infinitiven under ett perceptionsverb blir ackusativobjekt och pronominaliseras med lo/la/li/le, vilket framför avere tvingar fram participkongruens (l'ho vista)."
+    },
+    {
+      "exerciseId": "IT-VAL-13-Q001",
+      "articleId": "IT-VAL-13",
+      "claimIds": [
+        "IT-VAL-13-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera kontrollerande argument.",
+      "prompt": "Vilket argument i matrisen kontrollerar infinitivens subjekt i meningen: 'Il professore ha ordinato agli studenti di consegnare il compito entro mezzogiorno'?",
+      "options": [
+        {
+          "text": "Indirekt objekt (agli studenti — eleverna ska lämna in uppgiften)",
+          "correct": true,
+          "feedback": "Korrekt! Verbet ordinare är ett dativkontrollverb där handlingen i infinitiven (consegnare) styrs av dativkomplementet."
+        },
+        {
+          "text": "Grammatiskt subjekt (il professore — professorn lämnar in uppgiften)",
+          "correct": false,
+          "feedback": "Fel. Professorn beordrar, men utför inte inlämningen."
+        },
+        {
+          "text": "Direktobjekt (il compito)",
+          "correct": false,
+          "feedback": "Fel. Il compito är objekt till infinitiven consegnare, inte ett argument i matrissatsen."
+        },
+        {
+          "text": "Det är arbiträr kontroll utan specifik referent",
+          "correct": false,
+          "feedback": "Fel. Referenten är specifikt eleverna (agli studenti)."
+        }
+      ],
+      "solution": "Indirekt objekt (agli studenti — eleverna ska lämna in uppgiften)",
+      "explanation": "Verbet ordinare är ett dativkontrollverb där handlingen i infinitiven (consegnare) tillskrivs mottagaren av ordern (agli studenti)."
+    },
+    {
+      "exerciseId": "IT-VAL-13-Q002",
+      "articleId": "IT-VAL-13",
+      "claimIds": [
+        "IT-VAL-13-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Undantag från närhetsprincipen.",
+      "prompt": "Varför utgör verbet promettere ett teoretiskt undantag vid kontrollanalys i meningen 'Marco ha promesso a Giulia di tornare presto'?",
+      "options": [
+        {
+          "text": "Därför att subjektet Marco kontrollerar infinitiven trots att dativkomplementet Giulia står närmast infinitiven",
+          "correct": true,
+          "feedback": "Korrekt! Verbet promettere bryter mot närhetsprincipen (Minimal Distance Principle) genom att ha strikt subjektskontroll trots närvaron av ett indirekt objekt."
+        },
+        {
+          "text": "Därför att Giulia är den som måste komma tillbaka tidigt",
+          "correct": false,
+          "feedback": "Fel. Det är Marco som lovar att han själv ska återvända."
+        },
+        {
+          "text": "Därför att promettere alltid kräver konjunktiv och inte infinitiv",
+          "correct": false,
+          "feedback": "Fel. Infinitiv med di är standard vid koreferens."
+        },
+        {
+          "text": "Därför att verbet promettere saknar semantiska roller",
+          "correct": false,
+          "feedback": "Fel. Verbet har full uppsättning tematiska roller (källa/agent, mål/mottagare, proposition)."
+        }
+      ],
+      "solution": "Därför att subjektet Marco kontrollerar infinitiven trots att dativkomplementet Giulia står närmast infinitiven",
+      "explanation": "Verbet promettere bryter mot närhetsprincipen (Minimal Distance Principle) genom att ha strikt subjektskontroll trots närvaron av ett indirekt objekt."
+    },
+    {
+      "exerciseId": "IT-VAL-14-Q001",
+      "articleId": "IT-VAL-14",
+      "claimIds": [
+        "IT-VAL-14-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Egenskaper hos höjningsverb.",
+      "prompt": "Vad kännetecknar ett höjningsverb (som sembrare eller parere) i syntaktisk analys?",
+      "options": [
+        {
+          "text": "Verbet tilldelar ingen semantisk roll till sitt ytsubjekt; subjektet höjs ur den infinita bisatsen",
+          "correct": true,
+          "feedback": "Korrekt! Höjningsverb tilldelar inte någon semantisk roll (theta-roll) till ytsubjektet; argumentet flyttas till matrisens subjektsplats för att få kasus."
+        },
+        {
+          "text": "Verbet kräver alltid två obligatoriska nominala ackusativobjekt",
+          "correct": false,
+          "feedback": "Fel. Höjningsverb är inte transitiva."
+        },
+        {
+          "text": "Verbet tilldelar agentroll till matrisens subjekt och patientroll till infinitiven",
+          "correct": false,
+          "feedback": "Fel. Detta beskriver kontroll- och transitiva verb, inte höjningsverb."
+        },
+        {
+          "text": "Verbet kan aldrig konstrueras med explicit dativpronomen",
+          "correct": false,
+          "feedback": "Fel. Sembrare kan mycket väl ha dativ (t.ex. mi sembra di capire)."
+        }
+      ],
+      "solution": "Verbet tilldelar ingen semantisk roll till sitt ytsubjekt; subjektet höjs ur den infinita bisatsen",
+      "explanation": "Höjningsverb tilldelar inte någon semantisk roll (theta-roll) till ytsubjektet; argumentet genereras i den inbäddade satsen och flyttas till matrisens subjektsplats för att få kasus."
+    },
+    {
+      "exerciseId": "IT-VAL-14-Q002",
+      "articleId": "IT-VAL-14",
+      "claimIds": [
+        "IT-VAL-14-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Diagnostiskt test för höjning.",
+      "prompt": "Vilken mening demonstrerar att sembrare är ett höjningsverb och inte ett kontrollverb?",
+      "options": [
+        {
+          "text": "Sembra piovere a dirotto sulla città (väderverb utan semantiskt subjekt kan stå i infinitiv)",
+          "correct": true,
+          "feedback": "Korrekt! Endast höjningsverb kan ta icke-referentiella väderverb som infinitivkomplement eftersom de inte tilldelar någon tematisk roll till subjektet."
+        },
+        {
+          "text": "Marco vuole piovere a dirotto sulla città",
+          "correct": false,
+          "feedback": "Fel. Denna mening är agrammatisk."
+        },
+        {
+          "text": "Ieri sera ho deciso di piovere",
+          "correct": false,
+          "feedback": "Fel. Denna mening är semantiskt och pragmatiskt omöjlig."
+        },
+        {
+          "text": "Giulia promette di nevicare sui monti",
+          "correct": false,
+          "feedback": "Fel. Denna mening är agrammatisk."
+        }
+      ],
+      "solution": "Sembra piovere a dirotto sulla città (väderverb utan semantiskt subjekt kan stå i infinitiv)",
+      "explanation": "Endast höjningsverb kan ta icke-referentiella väderverb som infinitivkomplement eftersom de inte tilldelar någon tematisk roll till subjektet."
+    },
+    {
+      "exerciseId": "IT-VAL-15-Q001",
+      "articleId": "IT-VAL-15",
+      "claimIds": [
+        "IT-VAL-15-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Diagnostik för restrukturering.",
+      "prompt": "Vad kallas det syntaktiska fenomenet där ett klitiskt pronomen placeras före det modala verbet istället för att fästas på infinitiven (t.ex. 'Lo posso fare' istället för 'Posso farlo')?",
+      "options": [
+        {
+          "text": "Klitisk klättring (risalita del clitico)",
+          "correct": true,
+          "feedback": "Korrekt! Klitisk klättring (risalita del pronome clitico) inträffar när matrisverb och infinitiv bildar ett restrukturerat monolokalt predikat."
+        },
+        {
+          "text": "Klitisk dislokation till vänster",
+          "correct": false,
+          "feedback": "Fel. Dislokation flyttar en hel satsdel till periferin med kommatecken."
+        },
+        {
+          "text": "Klitisk fördubbling (raddoppiamento clitico)",
+          "correct": false,
+          "feedback": "Fel. Fördubbling innebär samtidig förekomst av nominalfras och klitika."
+        },
+        {
+          "text": "Klitisk assimilation",
+          "correct": false,
+          "feedback": "Fel. Assimilation är ett fonologiskt fenomen."
+        }
+      ],
+      "solution": "Klitisk klättring (risalita del clitico)",
+      "explanation": "Klitisk klättring (risalita del pronome clitico) inträffar när matrisverb och infinitiv bildar ett restrukturerat monolokalt predikat."
+    },
+    {
+      "exerciseId": "IT-VAL-15-Q002",
+      "articleId": "IT-VAL-15",
+      "claimIds": [
+        "IT-VAL-15-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Ausiliarbyte vid restrukturering.",
+      "prompt": "Varför är meningen 'Maria è voluta andare alla festa' fullständigt korrekt på modern italienska?",
+      "options": [
+        {
+          "text": "På grund av ausiliarbyte: det inackusativa verbet andare väljer essere, vilket sprider sig till det modala verbet volere vid restrukturering",
+          "correct": true,
+          "feedback": "Korrekt! Vid restrukturering med modala verb kan hjälpverbet skifta från avere till essere om huvudverbet är inackusativt eller reflexivt."
+        },
+        {
+          "text": "Därför att volere alltid obligatoriskt böjs med essere oavsett underordnat verb",
+          "correct": false,
+          "feedback": "Fel. Volere tar normalt avere (ha voluto leggere)."
+        },
+        {
+          "text": "Därför att Maria är femininum och måste ha passiv diates",
+          "correct": false,
+          "feedback": "Fel. Meningen är aktiv, inte passiv."
+        },
+        {
+          "text": "Därför att modala verb inte tillåter avere i dåtid",
+          "correct": false,
+          "feedback": "Fel. Modala verb tar standardmässigt avere när infinitiven är transitiv."
+        }
+      ],
+      "solution": "På grund av ausiliarbyte: det inackusativa verbet andare väljer essere, vilket sprider sig till det modala verbet volere vid restrukturering",
+      "explanation": "Vid restrukturering med modala verb kan hjälpverbet skifta från avere till essere om huvudverbet är inackusativt eller reflexivt."
+    },
+    {
+      "exerciseId": "IT-VAL-16-Q001",
+      "articleId": "IT-VAL-16",
+      "claimIds": [
+        "IT-VAL-16-C001",
+        "IT-VAL-16-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Predikatskärna vid funktionsverb.",
+      "prompt": "I konstruktionen 'Paolo ha paura dei cani', vilket element fungerar som semantisk predikatskärna och bestämmer komplementet 'dei cani'?",
+      "options": [
+        {
+          "text": "Substantivet paura (det predikativa substantivet)",
+          "correct": true,
+          "feedback": "Korrekt! I konstruktioner med funktionsverb (verbi supporto) är verbet semantiskt blekt och det predikativa substantivet (paura) avgör argumentstrukturen (paura di qcs)."
+        },
+        {
+          "text": "Verbet avere (som fungerar som fullt transitivt verb)",
+          "correct": false,
+          "feedback": "Fel. Avere fungerar här enbart som stödverb (verbo supporto)."
+        },
+        {
+          "text": "Subjektet Paolo",
+          "correct": false,
+          "feedback": "Fel. Paolo är subjekt/erfarare, inte predikatets semantiska kärna."
+        },
+        {
+          "text": "Prepositionen di utan semantisk koppling till substantivet",
+          "correct": false,
+          "feedback": "Fel. Prepositionen styrs direkt av rektionen hos paura."
+        }
+      ],
+      "solution": "Substantivet paura (det predikativa substantivet)",
+      "explanation": "I konstruktioner med funktionsverb (verbi supporto) är verbet semantiskt blekt och det predikativa substantivet (paura) avgör argumentstrukturen (paura di qcs)."
+    },
+    {
+      "exerciseId": "IT-VAL-16-Q002",
+      "articleId": "IT-VAL-16",
+      "claimIds": [
+        "IT-VAL-16-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kausativ växling med funktionsverb.",
+      "prompt": "Vilket funktionsverb används för att göra konstruktionen med 'paura' kausativ, dvs. där stimulus görs till grammatiskt subjekt?",
+      "options": [
+        {
+          "text": "Fare / mettere (t.ex. Questo film mette paura ai bambini)",
+          "correct": true,
+          "feedback": "Korrekt! Genom byte av funktionsverb från avere till fare/mettere omvandlas erfararkonstruktionen till ett kausativt predikat där orsaken/stimulit är subjekt."
+        },
+        {
+          "text": "Prendere (t.ex. Questo film prende paura)",
+          "correct": false,
+          "feedback": "Fel. Prendere paura betyder 'bli skrämd' med mänskligt subjekt."
+        },
+        {
+          "text": "Tenere (t.ex. Questo film tiene paura)",
+          "correct": false,
+          "feedback": "Fel. Tenere används inte som standardfunktionverb här."
+        },
+        {
+          "text": "Dare i imperativ",
+          "correct": false,
+          "feedback": "Fel. Dare kombineras snarare med fastidio (dare fastidio)."
+        }
+      ],
+      "solution": "Fare / mettere (t.ex. Questo film mette paura ai bambini)",
+      "explanation": "Genom byte av funktionsverb från avere till fare/mettere omvandlas erfararkonstruktionen till ett kausativt predikat där orsaken/stimulit är subjekt."
+    },
+    {
+      "exerciseId": "IT-VAL-17-Q001",
+      "articleId": "IT-VAL-17",
+      "claimIds": [
+        "IT-VAL-17-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Deiktisk rörelse.",
+      "prompt": "Om en talare i Rom pratar med en vän i Milano i telefon och vill säga att hen åker till Milano nästa vecka, vilket verb kräver deiktiska regler på italienska?",
+      "options": [
+        {
+          "text": "Venire (Vengo a Milano la prossima settimana)",
+          "correct": true,
+          "feedback": "Korrekt! På italienska uttrycks rörelse mot lyssnaren obligatoriskt med venire, även när talaren befinner sig på annan ort vid yttrandetillfället."
+        },
+        {
+          "text": "Andare uteslutande (Vado a Milano la prossima settimana, venire är omöjligt)",
+          "correct": false,
+          "feedback": "Fel. Vado a Milano skulle signalera rörelse till en plats där lyssnaren inte är."
+        },
+        {
+          "text": "Partire utan preposition",
+          "correct": false,
+          "feedback": "Fel. Partire kräver per vid destinationsangivelse."
+        },
+        {
+          "text": "Tornare obligatoriskt",
+          "correct": false,
+          "feedback": "Fel. Tornare förutsätter att talaren tidigare bott eller vistats där."
+        }
+      ],
+      "solution": "Venire (Vengo a Milano la prossima settimana)",
+      "explanation": "På italienska uttrycks rörelse mot lyssnaren obligatoriskt med venire, även när talaren befinner sig på annan ort vid yttrandetillfället."
+    },
+    {
+      "exerciseId": "IT-VAL-17-Q002",
+      "articleId": "IT-VAL-17",
+      "claimIds": [
+        "IT-VAL-17-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Valens hos placeringsverb.",
+      "prompt": "Varför betraktas placeringsverb som 'mettere' och 'porre' som obligatoriskt trivalenta i valensteori?",
+      "options": [
+        {
+          "text": "Därför att de kräver subjekt, direktobjekt och ett obligatoriskt lokativt argument (*Mario ha messo il libro är ofullständigt)",
+          "correct": true,
+          "feedback": "Korrekt! Placeringsverb har tre oumbärliga aktanter: den som placerar, föremålet som placeras och målplatsen/riktningen."
+        },
+        {
+          "text": "Därför att de alltid måste ha tre olika verb i samma sats",
+          "correct": false,
+          "feedback": "Fel. Valensen avser argumentens antal, inte antalet verb."
+        },
+        {
+          "text": "Därför att de kräver dativ, ackusativ och genitiv samtidigt",
+          "correct": false,
+          "feedback": "Fel. Argumenten är subjekt, direktobjekt och lokativ prepositionsfras."
+        },
+        {
+          "text": "Därför att de endast kan böjas i tre tempus",
+          "correct": false,
+          "feedback": "Fel. Valens har inget att göra med verbets böjningsparadigm."
+        }
+      ],
+      "solution": "Därför att de kräver subjekt, direktobjekt och ett obligatoriskt lokativt argument (*Mario ha messo il libro är ofullständigt)",
+      "explanation": "Placeringsverb har tre oumbärliga aktanter: den som placerar, föremålet som placeras och målplatsen/riktningen."
+    },
+    {
+      "exerciseId": "IT-VAL-18-Q001",
+      "articleId": "IT-VAL-18",
+      "claimIds": [
+        "IT-VAL-18-C001",
+        "IT-VAL-18-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kärnargument kontra omständigheter.",
+      "prompt": "Hur särskiljer man i valenslexikografisk analys ett kärnargument (argomento) från en fri omständighet (circostanziale/aggiunto)?",
+      "options": [
+        {
+          "text": "Ett kärnargument är syntaktiskt eller semantiskt förutsatt av verbets predikationskärna och kan i regel inte strykas utan meningsförlust eller grammatikalitetsbrott",
+          "correct": true,
+          "feedback": "Korrekt! Kärnargument selekteras direkt av predikatet och tilldelas specifika semantiska roller, medan omständigheter modifierar hela satsen fritt."
+        },
+        {
+          "text": "Omständigheter står alltid före verbet medan argument står efter verbet",
+          "correct": false,
+          "feedback": "Fel. Ordföljden i italienska är flexibel och definierar inte argumentstatus."
+        },
+        {
+          "text": "Kärnargument kan endast bestå av enstaka pronomen",
+          "correct": false,
+          "feedback": "Fel. Kärnargument realiseras oftast som fulla nominalfraser eller prepositionsfraser."
+        },
+        {
+          "text": "Det finns ingen formell skillnad i modern syntax",
+          "correct": false,
+          "feedback": "Fel. Distinktionen argument vs. adjunct är fundamental i modern lingvistik."
+        }
+      ],
+      "solution": "Ett kärnargument är syntaktiskt eller semantiskt förutsatt av verbets predikationskärna och kan i regel inte strykas utan meningsförlust eller grammatikalitetsbrott",
+      "explanation": "Kärnargument selekteras direkt av predikatet och tilldelas specifika semantiska roller, medan omständigheter modifierar hela satsen fritt."
+    },
+    {
+      "exerciseId": "IT-VAL-18-Q002",
+      "articleId": "IT-VAL-18",
+      "claimIds": [
+        "IT-VAL-18-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Polysemi och valensskiften.",
+      "prompt": "Varför tilldelar Sabatini-Colettis valensordbok verbet 'mancare' flera skilda valensmönster?",
+      "options": [
+        {
+          "text": "Därför att verbet är polysemt och uppvisar olika argumentstrukturer (t.ex. monovalent 'mancare' = vara borta/avlida vs bivalent 'mancare a qcn' = saknas för någon vs bivalent 'mancare di qcs' = brista i)",
+          "correct": true,
+          "feedback": "Korrekt! Valenslexikografi kopplar varje distinkt lexikal betydelse hos ett verb till en specifik argumentram och rektionsstruktur."
+        },
+        {
+          "text": "Därför att italienska verb ändrar valens efter talarens ålder",
+          "correct": false,
+          "feedback": "Fel. Valensprofiler baseras på semantiska och syntaktiska mönster i språksystemet."
+        },
+        {
+          "text": "Därför att mancare är ett defektivt verb som saknar particip",
+          "correct": false,
+          "feedback": "Fel. Mancare har fullständigt paradigm (mancato)."
+        },
+        {
+          "text": "Därför att alla italienska verb måste ha minst fem mönster i ordboken",
+          "correct": false,
+          "feedback": "Fel. Antalet mönster beror på verbets faktiska polysemi."
+        }
+      ],
+      "solution": "Därför att verbet är polysemt och uppvisar olika argumentstrukturer (t.ex. monovalent 'mancare' = vara borta/avlida vs bivalent 'mancare a qcn' = saknas för någon vs bivalent 'mancare di qcs' = brista i)",
+      "explanation": "Valenslexikografi kopplar varje distinkt lexikal betydelse hos ett verb till en specifik argumentram och rektionsstruktur."
     }
   ]
 }

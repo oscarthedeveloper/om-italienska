@@ -1055,6 +1055,52 @@
       "isbn": "978-8842042730",
       "accessStatus": "consultation-available",
       "notes": "Grundläggande referensstudie över morfologiska tendenser och förenklingar i talad neo-standard (italiano dell'uso medio)."
+    },
+    {
+      "sourceId": "SRC-RIZZI-1982",
+      "type": "book",
+      "title": "Issues in Italian Syntax",
+      "shortTitle": "Rizzi 1982",
+      "authors": [
+        "Luigi Rizzi"
+      ],
+      "year": 1982,
+      "publisher": "Foris Publications",
+      "place": "Dordrecht",
+      "isbn": "978-9070176334",
+      "accessStatus": "consultation-available",
+      "notes": "Klassiskt generativt verk om italiensk syntax, särskilt om restrukturering, klitisk klättring och nollsubjektsparametern."
+    },
+    {
+      "sourceId": "SRC-CINQUE-2004",
+      "type": "book",
+      "title": "Restructuring and Functional Heads: The Cartography of Syntactic Structures, Volume 4",
+      "shortTitle": "Cinque 2004",
+      "authors": [
+        "Guglielmo Cinque"
+      ],
+      "year": 2004,
+      "publisher": "Oxford University Press",
+      "place": "Oxford / New York",
+      "isbn": "978-0195179545",
+      "accessStatus": "consultation-available",
+      "notes": "Standardverk om restrukturering, modala och aspektuella verb samt funktionella huvuden i italiensk syntax."
+    },
+    {
+      "sourceId": "SRC-SABATINI-COLETTI-2008",
+      "type": "dictionary",
+      "title": "Il Sabatini Coletti: Dizionario della Lingua Italiana (con modello valenziale)",
+      "shortTitle": "DISC / Sabatini-Coletti",
+      "authors": [
+        "Francesco Sabatini",
+        "Vittorio Coletti"
+      ],
+      "year": 2008,
+      "publisher": "Rizzoli Larousse",
+      "place": "Milano",
+      "isbn": "978-8817018043",
+      "accessStatus": "consultation-available",
+      "notes": "Kanoniskt italienskt ordboksverk baserat på valensgrammatisk modell för verbens argumentstrukturer."
     }
   ]
 }

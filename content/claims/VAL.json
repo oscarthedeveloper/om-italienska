@@ -1352,6 +1352,168 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-VAL-13-C001",
+      "articleId": "IT-VAL-13",
+      "moduleId": "VAL",
+      "statement": "Vid subjektskontroll verb (som decidere di, promettere di, tentare di) samrefererar det fonetiskt nollställda subjektet (PRO) i den infinitiva komplementssatsen obligatoriskt med matrisverbets grammatiska subjekt.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 10 'Le frasi subordinate infinitive', s. 248–255",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-13-C002",
+      "articleId": "IT-VAL-13",
+      "moduleId": "VAL",
+      "statement": "Vid objektskontroll verb (som convincere qcn a, costringere qcn a, invitare qcn a) eller dativkontroll verb (som ordinare a qcn di, permettere a qcn di) styrs PRO i infinitiven av matrisens direkta eller indirekta objekt.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. IV 'La subordinazione completiva', s. 570–585",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-13-C003",
+      "articleId": "IT-VAL-13",
+      "moduleId": "VAL",
+      "statement": "Verbet promettere utgör ett klassiskt undantag från närhetsprincipen (Minimal Distance Principle): trots närvaron av ett indirekt objekt styr matrisens subjekt alltid infinitivens PRO (Paolo promette a Maria di partire -> Paolo är den som reser).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XIV, §65–68",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-14-C001",
+      "articleId": "IT-VAL-14",
+      "moduleId": "VAL",
+      "statement": "Höjningsverb (som sembrare, parere, risultare) tilldelar ingen tematisk roll till sitt ytsubjekt; subjektet genereras i den inbäddade infinita satsen och höjs syntaktiskt till matrisens subjektsplats för att motta nominativt kasus och styra finit verbkongruens.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. IV 'Frasi a sollevamento del soggetto', s. 590–602",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-14-C002",
+      "articleId": "IT-VAL-14",
+      "moduleId": "VAL",
+      "statement": "Diagnostiskt skiljer sig höjningsverb från kontrollverb genom att höjning bevarar idiomatiska tolkningar (Il ghiaccio sembra rompersi) och tillåter väderverb/opersonliga verb utan semantiskt argument (Sembra piovere).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 10 'Verbi a sollevamento vs verbi a controllo', s. 256–260",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-14-C003",
+      "articleId": "IT-VAL-14",
+      "moduleId": "VAL",
+      "statement": "När sembrare och parere konstrueras opersonligt i 3:e person singular med explicit dativkomplement (Mi sembra di...), uppstår en kontrolliknande struktur där infinitivens underförstådda agent sammanfaller med dativreferenten.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §21–25",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-15-C001",
+      "articleId": "IT-VAL-15",
+      "moduleId": "VAL",
+      "statement": "Restrukturering (ristrutturazione) är en syntaktisk process där ett överordnat verb (modalt, aspektuellt eller rörelseverb) bildar ett monolokalt sammansatt predikat med ett underordnat infinitivt verb.",
+      "sourceId": "SRC-RIZZI-1982",
+      "chapterOrSection": "Cap. 1 'A Restructuring Rule in Italian Syntax', s. 1–48",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-15-C002",
+      "articleId": "IT-VAL-15",
+      "moduleId": "VAL",
+      "statement": "Klitisk klättring (risalita del clitico) är den främsta diagnostiken på restrukturering: ett klitiskt pronomen som hör till det infinita huvudverbet kan valfritt klättra upp och placeras före det finita hjälpverbet (lo voglio fare vs voglio farlo).",
+      "sourceId": "SRC-CINQUE-2004",
+      "chapterOrSection": "Cap. 1 'The syntax of restructuring verbs', s. 12–35",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-15-C003",
+      "articleId": "IT-VAL-15",
+      "moduleId": "VAL",
+      "statement": "Vid restrukturering med modala verb kan hjälpverbet i sammansatta tempus anpassas efter det underordnade verbets selektion (ausiliarbyte: Paolo ha voluto uscire vs Paolo è voluto uscire, där è väljs på grund av inackusativa uscire).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 4 'Scambio dell ausiliare con i verbi modali', s. 78–84",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-16-C001",
+      "articleId": "IT-VAL-16",
+      "moduleId": "VAL",
+      "statement": "Funktionsverb (verbi supporto / light verbs, främst fare, dare, avere, prendere, mettere) är semantiskt blekta verb som bildar ett predikatskomplex tillsammans med ett substantiv (nome predicativo), där substantivet bestämmer tematiska roller och argumentstruktur.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3 'Costruzioni a verbo supporto', s. 65–72",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-16-C002",
+      "articleId": "IT-VAL-16",
+      "moduleId": "VAL",
+      "statement": "I konstruktioner med funktionsverb styr det predikativa substantivet komplementens semantiska rektion (Paolo ha paura di Marco -> di Marco är argument till substantivet paura, inte till verbet avere).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. I 'I verbi supporto e la struttura argomentale', s. 145–160",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-16-C003",
+      "articleId": "IT-VAL-16",
+      "moduleId": "VAL",
+      "statement": "Genom byte av funktionsverb kan kausativitet och diates varieras systematiskt: avere paura (erfarare/upplevare som subjekt) kontrasterar mot dare paura a qcn eller mettere paura a qcn (kausativ stimulus som subjekt).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §90–93",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-17-C001",
+      "articleId": "IT-VAL-17",
+      "moduleId": "VAL",
+      "statement": "Italienska basala rörelseverb andare och venire skiljer sig deiktiskt i argumentvalens: andare uttrycker rörelse bort från talaren eller samtalscentrum, medan venire obligatoriskt kräver rörelse mot talaren eller samtalspartnern vid yttrande- eller referenstidpunkten.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. III 'Verbi di moto e deissi spaziale', s. 215–228",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-17-C002",
+      "articleId": "IT-VAL-17",
+      "moduleId": "VAL",
+      "statement": "Placeringsverb som mettere, porre och collocare är syntaktiskt obligatoriskt trivalenta [Sogg - V - Arg_dir - Arg_loc]: det lokativa måladverbialet är ett kärnargument och kan inte utelämnas utan att satsen blir grammatiskt ofullständig.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 2 'Verbi di collocazione e valenza locativa', s. 42–47",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-17-C003",
+      "articleId": "IT-VAL-17",
+      "moduleId": "VAL",
+      "statement": "Förändrings- och tillblivelseverb uppvisar två valensmönster: kopulativa förloppsverb som diventare tar direkt predikatsfyllnad utan preposition, medan inkoativa förändringsverb som trasformarsi in och ridursi a kräver prepositionellt argument.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. XI, §45–48",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-18-C001",
+      "articleId": "IT-VAL-18",
+      "moduleId": "VAL",
+      "statement": "Valenslexikografisk analys delar in verbens användningar i formella valensklasser baserade på antalet obligatoriska aktanter (kärnargument 0–4) och deras syntaktiska realisering (direkt ackusativ, indirekt prepositionsfras, satskomplement).",
+      "sourceId": "SRC-SABATINI-COLETTI-2008",
+      "chapterOrSection": "Introduzione metodologica 'La grammatica valenziale nel DISC', s. VII–XXII",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-18-C002",
+      "articleId": "IT-VAL-18",
+      "moduleId": "VAL",
+      "statement": "Ett rigoröst valenslexikon särskiljer kärnargument (argomenti nucleari) från fria omständigheter (circostanziali/aggiunti) genom tre formella tester: utelämnbarhetstest, proform/klitikiseringstest och pseudo-klyvningstest.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. I 'La struttura della frase nucleare: argomenti vs espansioni', s. 35–55",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-VAL-18-C003",
+      "articleId": "IT-VAL-18",
+      "moduleId": "VAL",
+      "statement": "Verbs polysemi medför ofta skiften i argumentstruktur (valensväxling): samma lemma tilldelas unika konstruktions-ID i lexikonet beroende på transitivitet, prepositionsval och aktionsart (t.ex. passare intransitivt rörelseverb vs passare transitivt).",
+      "sourceId": "SRC-SABATINI-COLETTI-2008",
+      "chapterOrSection": "Guida alla consultazione, lemmi polisemici, s. XXIII–XXVIII",
+      "verificationStatus": "verified"
     }
   ]
 }
