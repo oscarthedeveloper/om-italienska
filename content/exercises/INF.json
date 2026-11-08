@@ -1,0 +1,277 @@
+{
+  "moduleId": "INF",
+  "exercises": [
+    {
+      "exerciseId": "IT-INF-01-Q001",
+      "articleId": "IT-INF-01",
+      "claimIds": [
+        "IT-INF-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt infinitivform för att uttrycka att handlingen 'att skriva brevet' avslutades innan det överordnade verbet ägde rum.",
+      "prompt": "Dopo ______ la lettera con cura, Giovanni l'ha imbucata nella cassetta postale.",
+      "options": [
+        {
+          "text": "avere scritto",
+          "correct": true,
+          "feedback": "Korrekt! Infinito passato (avere scritto) uttrycker förtidighet i förhållande till huvudsatsens dåtidsverb l'ha imbucata."
+        },
+        {
+          "text": "scrivere",
+          "correct": false,
+          "feedback": "Felaktigt. Presensinfinitiven uttrycker samtidighet eller eftertidighet, inte fullbordad förtidighet efter dopo."
+        },
+        {
+          "text": "avendo scritto",
+          "correct": false,
+          "feedback": "Felaktigt. Formen är ett gerundium, men efter prepositionen dopo krävs en infinitivform."
+        },
+        {
+          "text": "scritto",
+          "correct": false,
+          "feedback": "Felaktigt. Ett rent particip utan hjälpverb kan inte styras direkt av dopo på detta sätt."
+        }
+      ],
+      "solution": "avere scritto",
+      "explanation": "Efter prepositionen 'dopo' används obligatoriskt infinito passato ('avere/essere' + participio passato) för att markera att handlingen är fullbordad innan matrisverbet inträffar."
+    },
+    {
+      "exerciseId": "IT-INF-01-Q002",
+      "articleId": "IT-INF-01",
+      "claimIds": [
+        "IT-INF-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera vilken funktion den understrukna infinitiven har i meningen: 'Il viaggiare apre la mente e arricchisce la cultura.'",
+      "prompt": "I meningen 'Il viaggiare apre la mente', vad representerar 'Il viaggiare' syntaktiskt?",
+      "options": [
+        {
+          "text": "En substantiverad infinitiv (infinito sostantivato) som fungerar som grammatiskt subjekt.",
+          "correct": true,
+          "feedback": "Korrekt! Infinitiven viaggiare har försetts med bestämd artikel och uppträder syntaktiskt som satsens subjekt."
+        },
+        {
+          "text": "Ett adverbial som anger syfte och mål.",
+          "correct": false,
+          "feedback": "Felaktigt. Ledet är ett nominalt subjekt som styr verbet apre, inte ett adverbial."
+        },
+        {
+          "text": "Ett direkt ackusativobjekt till verbet apre.",
+          "correct": false,
+          "feedback": "Felaktigt. Direkt objekt är la mente, medan il viaggiare är subjekt."
+        },
+        {
+          "text": "En opersonlig passiv perifras.",
+          "correct": false,
+          "feedback": "Felaktigt. Det finns inga passivmarkörer eller klitika si här."
+        }
+      ],
+      "solution": "En substantiverad infinitiv (infinito sostantivato) som fungerar som grammatiskt subjekt.",
+      "explanation": "När en infinitiv förses med den maskulina artikeln 'il' kallas den 'infinito sostantivato' och kan fylla alla vanliga nominala syntaktiska funktioner, framför allt subjektspositionen."
+    },
+    {
+      "exerciseId": "IT-INF-02-Q001",
+      "articleId": "IT-INF-02",
+      "claimIds": [
+        "IT-INF-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken preposition krävs framför infinitiven efter modala hjälpverb som dovere och potere?",
+      "prompt": "Oggi non possiamo ______ uscire prima delle sei dall'ufficio.",
+      "options": [
+        {
+          "text": "(Ingen preposition — direkt infinitiv)",
+          "correct": true,
+          "feedback": "Korrekt! Modala hjälpverb (dovere, potere, volere, sapere) styr direkt infinitiv (infinito nudo) helt utan preposition."
+        },
+        {
+          "text": "di",
+          "correct": false,
+          "feedback": "Felaktigt. Att sätta di efter modala verb är ett klassiskt inbärarfel (*possiamo di uscire är agrammatiskt)."
+        },
+        {
+          "text": "a",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositionen a används inte med modala hjälpverb i italienska."
+        },
+        {
+          "text": "per",
+          "correct": false,
+          "feedback": "Felaktigt. Per uttrycker avsikt/ändamål, men efter modala hjälpverb krävs nollmorfologi."
+        }
+      ],
+      "solution": "(Ingen preposition — direkt infinitiv)",
+      "explanation": "De modala hjälpverben ('servili': dovere, potere, volere) bildar ett komplext predikat med infinitiven och tar aldrig någon preposition."
+    },
+    {
+      "exerciseId": "IT-INF-02-Q002",
+      "articleId": "IT-INF-02",
+      "claimIds": [
+        "IT-INF-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken preposition krävs obligatoriskt efter verbet 'riuscire' framför en infinitiv?",
+      "prompt": "Finalmente sono riuscito ______ comprendere tutte le regole della grammatica.",
+      "options": [
+        {
+          "text": "a",
+          "correct": true,
+          "feedback": "Korrekt! Verbet riuscire styr obligatoriskt prepositionen a (riuscire a fare qualcosa)."
+        },
+        {
+          "text": "di",
+          "correct": false,
+          "feedback": "Felaktigt. *Riuscire di göra något är agrammatiskt i italienskan."
+        },
+        {
+          "text": "da",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositionen da används inte för att binda infinitiver till riuscire."
+        },
+        {
+          "text": "(Ingen preposition)",
+          "correct": false,
+          "feedback": "Felaktigt. Riuscire är inte ett modalt verb och kan inte ta direkt infinitiv."
+        }
+      ],
+      "solution": "a",
+      "explanation": "Verb som betecknar lyckande, ansträngning eller strävan (riuscire, provare, mettersi, cominciare) styr obligatoriskt prepositionen 'a'."
+    },
+    {
+      "exerciseId": "IT-INF-03-Q001",
+      "articleId": "IT-INF-03",
+      "claimIds": [
+        "IT-INF-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vem är det underförstådda subjektet som ska utföra handlingen i infinitiven: 'Il professore ha ordinato agli studenti di uscire dall'aula'?",
+      "prompt": "Vem är det som ska gå ut (uscire) i satsen ovan?",
+      "options": [
+        {
+          "text": "Studenterna (objektkontroll: dativobjektet agli studenti styr infinitiven).",
+          "correct": true,
+          "feedback": "Korrekt! Direktivverbet ordinare uppvisar objektkontroll, vilket innebär att handlingen utförs av mottagaren av ordern (studenterna)."
+        },
+        {
+          "text": "Professorn (subjektkontroll: matrisens subjekt il professore styr infinitiven).",
+          "correct": false,
+          "feedback": "Felaktigt. Professorn ger ordern, men det är studenterna som måste utföra handlingen att gå ut."
+        },
+        {
+          "text": "En godtycklig, ospecificerad person (generisk kontroll).",
+          "correct": false,
+          "feedback": "Felaktigt. Subjektet är mycket specifikt bestämt till dativargumentet agli studenti."
+        },
+        {
+          "text": "Både professorn och studenterna tillsammans.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta vore reciprok eller kollektiv kontroll, vilket ordinare inte tillåter här."
+        }
+      ],
+      "solution": "Studenterna (objektkontroll: dativobjektet agli studenti styr infinitiven).",
+      "explanation": "Vid påbudsverb och direktiva verb ('ordinare, chiedere, permettere, consigliare a qcn di...') styrs infinitivens underförstådda subjekt av dativobjektet, ett fenomen som kallas objektkontroll."
+    },
+    {
+      "exerciseId": "IT-INF-03-Q002",
+      "articleId": "IT-INF-03",
+      "claimIds": [
+        "IT-INF-03-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken typ av kontroll föreligger i satsen: 'È pericoloso attraversare i binari del treno'?",
+      "prompt": "Vilken referens har det underförstådda subjektet till 'attraversare'?",
+      "options": [
+        {
+          "text": "Godtycklig / universell referens (PRO arb: gäller vem som helst i allmänhet).",
+          "correct": true,
+          "feedback": "Korrekt! Vid opersonliga konstruktioner med kopula + adjektiv (è pericoloso) är infinitivens referens generisk och universell."
+        },
+        {
+          "text": "Subjektkontroll bunden till tåget (i binari del treno).",
+          "correct": false,
+          "feedback": "Felaktigt. Tåget är ett prepositionsattribut i predikatsledet, inte agent till attraversare."
+        },
+        {
+          "text": "Dold talarkontroll (syftar enbart på talaren 'jag').",
+          "correct": false,
+          "feedback": "Felaktigt. Satsen uttrycker en allmän norm/varning, inte en specifik handling för talaren."
+        },
+        {
+          "text": "Obligatorisk objektkontroll.",
+          "correct": false,
+          "feedback": "Felaktigt. Det finns inget överordnat objekt i satsen."
+        }
+      ],
+      "solution": "Godtycklig / universell referens (PRO arb: gäller vem som helst i allmänhet).",
+      "explanation": "I opersonliga satser ('è necessario, è vietato, è pericoloso...') finns inget specifikt argument i matrisen som styr infinitiven; referensen är godtycklig ('arbitraria', PRO arb) och tolkas som 'för alla / vem som helst'."
+    },
+    {
+      "exerciseId": "IT-INF-04-Q001",
+      "articleId": "IT-INF-04",
+      "claimIds": [
+        "IT-INF-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj den korrekta och stilistiskt felfria meningen i standarditalienska när subjektet i huvudsats och bisats är identiskt ('jag vill resa').",
+      "prompt": "Vilken mening är helt korrekt i standarditalienska?",
+      "options": [
+        {
+          "text": "Voglio partire domani mattina con il primo treno.",
+          "correct": true,
+          "feedback": "Korrekt! Vid identiskt subjekt reduceras satsen obligatoriskt till direkt infinitiv (voglio partire)."
+        },
+        {
+          "text": "Voglio che io parta domani mattina con il primo treno.",
+          "correct": false,
+          "feedback": "Felaktigt. *Voglio che io parta är en grov felkonstruktion; italienskan förbjuder che + konjunktiv när subjekten är identiska."
+        },
+        {
+          "text": "Voglio di partire domani mattina con il primo treno.",
+          "correct": false,
+          "feedback": "Felaktigt. Verbet volere tar inte prepositionen di före infinitiven (*voglio di partire är fel)."
+        },
+        {
+          "text": "Voglio a partire domani mattina con il primo treno.",
+          "correct": false,
+          "feedback": "Felaktigt. Volere tar inte prepositionen a."
+        }
+      ],
+      "solution": "Voglio partire domani mattina con il primo treno.",
+      "explanation": "När subjektet i huvudsatsen är detsamma som i bisatsen (koreferens) är infinitivkonstruktion obligatorisk. Att konstruera en konjunktivsats med identiskt subjekt (*Voglio che io parta) är ett allvarligt grammatiskt fel."
+    },
+    {
+      "exerciseId": "IT-INF-04-Q002",
+      "articleId": "IT-INF-04",
+      "claimIds": [
+        "IT-INF-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad krävs grammatiskt när matrisens subjekt (Marco) och den önskade handlingens utförare (studenterna) är olika personer?",
+      "prompt": "Marco desidera fortemente che gli studenti ______ il testo prima di lezione.",
+      "options": [
+        {
+          "text": "leggano (finit konjunktiv i presens)",
+          "correct": true,
+          "feedback": "Korrekt! Vid referensskifte krävs en finit bisats med konjunktionen che och verbet i konjunktiv (leggano)."
+        },
+        {
+          "text": "leggere (infinitiv)",
+          "correct": false,
+          "feedback": "Felaktigt. *Marco desidera che gli studenti leggere eller *Marco desidera gli studenti leggere är agrammatiskt i italienskan."
+        },
+        {
+          "text": "leggono (indikativ presens)",
+          "correct": false,
+          "feedback": "Felaktigt. Desiderare che fordrar konjunktiv, inte indikativ."
+        },
+        {
+          "text": "avendo letto (gerundium)",
+          "correct": false,
+          "feedback": "Felaktigt. Gerundium kan inte fungera som komplementsats till desiderare che."
+        }
+      ],
+      "solution": "leggano (finit konjunktiv i presens)",
+      "explanation": "När subjekten skiljer sig åt (referensskifte) kan infinitiven inte användas. Matrisverbet 'desiderare' kräver då en fullständig bisats med 'che' följt av konjunktiv ('leggano')."
+    }
+  ]
+}

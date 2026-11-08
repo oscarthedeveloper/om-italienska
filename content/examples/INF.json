@@ -1,0 +1,174 @@
+{
+  "moduleId": "INF",
+  "examples": [
+    {
+      "exampleId": "IT-INF-01-EX001",
+      "articleId": "IT-INF-01",
+      "claimIds": [
+        "IT-INF-01-C001"
+      ],
+      "italian": "Dopo aver controllato tutti i documenti, il funzionario ha approvato la richiesta.",
+      "swedish": "Efter att ha kontrollerat alla dokument godkände tjänstemannen ansökan.",
+      "analysis": "aver controllato: infinito passato som uttrycker förtidighet i förhållande till matrisens ha approvato.",
+      "context": "Temporal relation av förtidighet med infinitiv i prepositionsled med dopo.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-01-EX002",
+      "articleId": "IT-INF-01",
+      "claimIds": [
+        "IT-INF-01-C002"
+      ],
+      "italian": "Il continuo lamentarsi non risolverà certo i problemi finanziari dell'azienda.",
+      "swedish": "Det ständiga klagandet kommer säkerligen inte att lösa företagets ekonomiska problem.",
+      "analysis": "Il continuo lamentarsi: substantiverad infinitiv med bestämd maskulin artikel och framförställt adjektiv, kombinerat med enklitisk reflexivklitika si.",
+      "context": "Substantiverad infinitiv som grammatiskt subjekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-INF-01-EX003",
+      "articleId": "IT-INF-01",
+      "claimIds": [
+        "IT-INF-01-C003"
+      ],
+      "italian": "Il bere troppi caffè durante la giornata può provocare un forte senso di agitazione.",
+      "swedish": "Att dricka för mycket kaffe under dagen kan framkalla en stark känsla av oro.",
+      "analysis": "Il bere troppi caffè: hybrid infinitiv med artikel il som styr ett direkt ackusativobjekt (troppi caffè) utan preposition di.",
+      "context": "Verbalt transitiv infinitiv med substantiverande artikel.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-INF-02-EX001",
+      "articleId": "IT-INF-02",
+      "claimIds": [
+        "IT-INF-02-C001"
+      ],
+      "italian": "I ragazzi devono consegnare la relazione finale entro venerdì pomeriggio.",
+      "swedish": "Ungdomarna måste lämna in slutrapporten senast fredag eftermiddag.",
+      "analysis": "devono consegnare: modalt hjälpverb dovere styr direkt infinitiv (infinito nudo) utan någon preposition.",
+      "context": "Modalt komplement med direkt infinitiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-02-EX002",
+      "articleId": "IT-INF-02",
+      "claimIds": [
+        "IT-INF-02-C002"
+      ],
+      "italian": "La commissione ha deciso di rinviare la seduta a data da destinarsi.",
+      "swedish": "Kommissionen har beslutat att skjuta upp sammanträdet till ett senare datum.",
+      "analysis": "ha deciso di rinviare: beslutsverbet decidere fordrar obligatoriskt prepositionen di före det infinitiva komplementet.",
+      "context": "Infinitivkomplement styrt av prepositionen di.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-INF-02-EX003",
+      "articleId": "IT-INF-02",
+      "claimIds": [
+        "IT-INF-02-C003"
+      ],
+      "italian": "Nonostante le molteplici difficoltà, siamo riusciti a concludere le trattative con successo.",
+      "swedish": "Trots mångfaldiga svårigheter lyckades vi slutföra förhandlingarna med framgång.",
+      "analysis": "siamo riusciti a concludere: prestationsverbet riuscire fordrar obligatoriskt prepositionen a före infinitiven.",
+      "context": "Infinitivkomplement styrt av prepositionen a.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-INF-03-EX001",
+      "articleId": "IT-INF-03",
+      "claimIds": [
+        "IT-INF-03-C001",
+        "IT-INF-03-C002"
+      ],
+      "italian": "Il sindaco ha promesso ai cittadini di riparare rapidamente le strade del centro.",
+      "swedish": "Borgmästaren lovade medborgarna att snabbt reparera gatorna i centrum.",
+      "analysis": "ha promesso ai cittadini di riparare: subjektkontroll. Det implicita subjektet (PRO) för reparera är satsens subjekt (borgmästaren), inte dativobjektet (medborgarna).",
+      "context": "Subjektkontroll vid löftesverbet promettere.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-INF-03-EX002",
+      "articleId": "IT-INF-03",
+      "claimIds": [
+        "IT-INF-03-C002"
+      ],
+      "italian": "Il medico ha ordinato a Paolo di seguire una dieta rigorosa e di non fumare.",
+      "swedish": "Läkaren beordrade Paolo att följa en strikt diet och att inte röka.",
+      "analysis": "ha ordinato a Paolo di seguire: objektkontroll. Det implicita subjektet för infinitiverna seguire och fumare styrs av matrisens indirekta objekt (Paolo).",
+      "context": "Objektkontroll vid direktivt verb (ordinare).",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-03-EX003",
+      "articleId": "IT-INF-03",
+      "claimIds": [
+        "IT-INF-03-C003"
+      ],
+      "italian": "È fondamentale mantenere la calma durante le situazioni di emergenza impreviste.",
+      "swedish": "Det är fundamentalt att behålla lugnet under oförutsedda nödsituationer.",
+      "analysis": "È fondamentale mantenere: godtycklig kontroll (PRO arb) styrt av opersonligt adjektiviskt predikat; regeln gäller vem som helst i allmänhet.",
+      "context": "Godtycklig/generisk kontroll vid opersonlig matris.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-INF-04-EX001",
+      "articleId": "IT-INF-04",
+      "claimIds": [
+        "IT-INF-04-C001"
+      ],
+      "italian": "Marco spera vivamente di ottenere quella borsa di studio prestigiosa all'estero.",
+      "swedish": "Marco hoppas innerligt att få det prestigefyllda stipendiet utomlands.",
+      "analysis": "spera di ottenere: obligatorisk infinitivreduktion vid subjektskoreferens; *spera che lui ottenga är stilistiskt blockerat i standardnormen.",
+      "context": "Infinitivreduktion vid identiska subjekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-04-EX002",
+      "articleId": "IT-INF-04",
+      "claimIds": [
+        "IT-INF-04-C002"
+      ],
+      "italian": "I genitori sperano vivamente che i loro figli ottengano quella borsa di studio.",
+      "swedish": "Föräldrarna hoppas innerligt att deras barn ska få det där stipendiet.",
+      "analysis": "sperano che i loro figli ottengano: referensskifte mellan matris (föräldrarna) och bisats (barnen) kräver finit konjunktivsats (che ottengano).",
+      "context": "Finit konjunktivsats vid disjunkt referens.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-INF-04-EX003",
+      "articleId": "IT-INF-04",
+      "claimIds": [
+        "IT-INF-04-C003"
+      ],
+      "italian": "Dalla finestra ho visto i bambini giocare allegramente nel cortile della scuola.",
+      "swedish": "Från fönstret såg jag barnen leka glatt på skolgården.",
+      "analysis": "ho visto i bambini giocare: ackusativ med infinitiv vid perceptionsverb (vedere), betecknar en direkt visuell observation av handlingen medan den pågår.",
+      "context": "Perceptionsverb med infinitiv vs. finit komplementsats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    }
+  ]
+}

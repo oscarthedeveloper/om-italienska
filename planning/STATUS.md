@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 40 klar (Modul SI slutförd 100 %! IT-SI-11..14 klara — 241 artiklar validerade, 60,9 % nått, 18 moduler fullbordade!)
+Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 41 klar (Modul INF Del 1: IT-INF-01..04 klara — 245 artiklar validerade, 61,9 % nått!)
 
 ## 1. Övergripande lägesbild
 
@@ -8,8 +8,8 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 40 klar (Modul SI 
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 5 (Produktionsvåg 3: Satslära, modalitet och hypotax)** — 97 artiklar över 8 moduler.
-- **Producerade artiklar:** **241 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 31 i Våg 3).
-- **Milstolpe:** Projektet har passerat 60 % och uppgår nu till **60,9 %** (241 av 396 artiklar i hela referensgrammatiken).
+- **Producerade artiklar:** **245 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 35 i Våg 3).
+- **Milstolpe:** Projektet uppgår nu till **61,9 %** (245 av 396 artiklar i hela referensgrammatiken).
 - **Fullbordade moduler (100 % klara — 18 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
@@ -29,9 +29,11 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 40 klar (Modul SI 
   - **Modul ADV (Adverb och adverbial):** 12 av 12 klara (**100 %**)
   - **Modul MOD (Modus, modalitet och imperativ):** 16 av 16 klara (**100 %**)
   - **Modul SI (Klitikan si, diates och opersonliga konstruktioner):** 14 av 14 klara (**100 %**)
-- **Kommande modul i Våg 3:**
-  - **Modul INF (Infinita verbformer: infinitivo, gerundio, participio):** 12 artiklar (`IT-INF-01..12`).
-- **Valideringsresultat:** **0 fel, 0 varningar** (241 artiklar, 657 claims, 752 exempel, 468 övningar, 70 källor).
+- **Pågående modul i Våg 3:**
+  - **Modul INF (Infinita verbformer: infinitivo, gerundio, participio):** 4 av 12 artiklar klara (`IT-INF-01..04`).
+- **Kommande etapp i Våg 3:**
+  - **Modul INF Del 2:** `IT-INF-05..08` (4 artiklar: Självständig infinitiv; Participio presente; Participio passato; Absoluta participkonstruktioner).
+- **Valideringsresultat:** **0 fel, 0 varningar** (245 artiklar, 669 claims, 764 exempel, 476 övningar, 70 källor).
 
 ## 2. Status per artikelgrupp och fas
 
@@ -56,4 +58,5 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 40 klar (Modul SI 
 | **Våg 2: ADV (Adverb och adverbial)** | IT-ADV-01 t.o.m. IT-ADV-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 3: MOD (Modus & modalitet)** | IT-MOD-01 t.o.m. IT-MOD-16 (**100 % KLAR**) | 16 | 16 | 16 | 16 | 16 |
 | **Våg 3: SI (Klitikan si & diates)** | IT-SI-01 t.o.m. IT-SI-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
-| **Våg 3: Övriga moduler** | INF, SYN, AGR, SUB, REL, HYP | 67 | 1 | 1 | 1 | 1 |
+| **Våg 3: INF (Infinita verbformer)** | IT-INF-01 t.o.m. IT-INF-04 (4 av 12) | 12 | 4 | 4 | 4 | 4 |
+| **Våg 3: Övriga moduler** | SYN, AGR, SUB, REL, HYP | 55 | 1 | 1 | 1 | 1 |

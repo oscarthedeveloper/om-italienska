@@ -1,0 +1,413 @@
+{
+  "moduleId": "INF",
+  "claims": [
+    {
+      "claimId": "IT-INF-01-C001",
+      "articleId": "IT-INF-01",
+      "moduleId": "INF",
+      "statement": "Infinitiven i italienskan har två temporala former: infinito presente (enkelt verb: cantare, credere, partire) för samtidighet eller eftertidighet, och infinito passato (sammansatt med avere/essere: aver cantato, essere partito) för förtidighet i förhållande till matrisverbets tid.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §1–7",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, Cap. I, s. 493–510",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "infinito presente e passato"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-01-C002",
+      "articleId": "IT-INF-01",
+      "moduleId": "INF",
+      "statement": "Infinitiven besitter en dubbel natur: verbal (kan ta direkta objekt, adverbial och fästa klitiska pronomen enklitiskt: mangiarlo) och nominal (kan förses med bestämd artikel, demonstrativ och bilda substantiverad infinitiv: il continuo viaggiare).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 185–194",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §8–15",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "infinito sostantivato e proprietà verbali"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-01-C003",
+      "articleId": "IT-INF-01",
+      "moduleId": "INF",
+      "statement": "Som substantiverad infinitiv uppvisar italienskan en distinktion mellan helnominal konstruktion (där objektet introduceras med di: il leggere dei libri) och hybrid verbal konstruktion (där infinitiven tar artikel men bibehåller direkt transitivt ackusativobjekt: il leggere libri ogni sera).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 511–525",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "11.1–11.2",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "infinito nominale vs verbale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-02-C001",
+      "articleId": "IT-INF-02",
+      "moduleId": "INF",
+      "statement": "Direkt infinitiv utan preposition (infinito nudo) förekommer obligatoriskt efter modala verb (dovere, potere, volere), det kognitiva verbet sapere i betydelsen kunna, perceptionella verb (vedere, sentire) samt kausativa/permissiva perifraser (fare, lasciare).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §16–23",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 195–202",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "infinito nudo senza preposizione"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-02-C002",
+      "articleId": "IT-INF-02",
+      "moduleId": "INF",
+      "statement": "Prepositionen di styr infinitiv efter deklarativa verb (dire, affermare), besluts- och viljeverb (decidere, promettere, sperare, rifiutare), kognitiva bedömningsverb (credere, pensare) samt efter substantiv och adjektiv (la paura di sbagliare, contento di venire).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §24–32",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 526–540",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "infinito retto da di"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-02-C003",
+      "articleId": "IT-INF-02",
+      "moduleId": "INF",
+      "statement": "Prepositionen a styr infinitiv efter rörelseverb (andare, venire), inkoativa aspektverb (cominciare, iniziare, mettersi), verb för uthållighet/strävan (riuscire, provare, continuare) samt adjektiviska konstruktioner som betecknar böjelse eller benägenhet (pronto a, disposto a).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §33–42",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 203–210",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "infinito retto da a"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-03-C001",
+      "articleId": "IT-INF-03",
+      "moduleId": "INF",
+      "statement": "Infinitiva satser i italienskan saknar fonetiskt uttalat subjekt och styrs syntaktiskt av kontrollteori (PRO), där det underförstådda subjektet referentiellt binds till ett överordnat nominalt argument i matrissatsen.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, Cap. II, s. 545–560",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 211–219",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "teoria del controllo e soggetto sottinteso PRO"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-03-C002",
+      "articleId": "IT-INF-03",
+      "moduleId": "INF",
+      "statement": "Italienskan uppvisar en strikt distinktion mellan subjektkontroll (där matrisens subjekt bestämmer infinitivens agent: Mario ha promesso di venire) och objektkontroll (där matrisens direkta eller indirekta objekt styr infinitiven: Il medico ha ordinato a Mario di smettere).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 220–228",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §43–48",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "controllo del soggetto vs controllo dell oggetto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-03-C003",
+      "articleId": "IT-INF-03",
+      "moduleId": "INF",
+      "statement": "Vid opersonliga matrispredikat och självständiga nominala infinitiver har det implicita subjektet godtycklig referens (PRO arb), vilket ger satsen en universell eller generisk tolkning (È indispensabile studiare con costanza).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 561–570",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "11.3",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "controllo arbitrario PRO arb"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-04-C001",
+      "articleId": "IT-INF-04",
+      "moduleId": "INF",
+      "statement": "När matrissubjektet och det underordnade subjektet är koreferentiella (syftar på samma entitet) kräver italienskan obligatorisk infinitivreduktion med di vid vilje-, önskans- och åsiktsverb i standardprosa (Voglio partire, inte *Voglio che io parta; Penso di aver ragione, inte *Penso che io abbia ragione).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §49–56",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 229–238",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "riduzione all infinito per coreferenza"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-04-C002",
+      "articleId": "IT-INF-04",
+      "moduleId": "INF",
+      "statement": "Referensskifte (disjunkt referens) mellan matrisens subjekt och den underordnade satsens subjekt blockerar infinitivreduktion och kräver obligatoriskt en finit bisats inledd med konjunktionen che + congiuntivo (Voglio che tu parta; Desidero che gli studenti leggano il libro).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §57–62",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 571–582",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "frase finita che + congiuntivo per referenza disgiunta"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-04-C003",
+      "articleId": "IT-INF-04",
+      "moduleId": "INF",
+      "statement": "Vid perceptionsverb (vedere, sentire) innebär växlingen mellan ackusativ med infinitiv (AcI) och en finit che-bisats en semantisk distinktion mellan direkt bevittnande i realtid (Ho visto Paolo attraversare la strada) och indirekt eller efterhandsmässig vetskap (Ho visto che Paolo ha attraversato la strada).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 583–595",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 239–246",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "costruzione pseudorelativa e infinitivale con verbi percettivi"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}
