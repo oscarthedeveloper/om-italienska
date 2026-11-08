@@ -542,6 +542,420 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-SYN-05-C001",
+      "articleId": "IT-SYN-05",
+      "moduleId": "SYN",
+      "statement": "Italienskan är ett konsistent nullsubjektsspråk (pro-drop): referentiella pronominala subjekt realiseras som standard som ett tyst element (pro) vars person- och numerusdrag fullständigt identifieras av verbets rika böjningsmorfologi (Parto domani; pro = 1sg).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 103–112",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §39–45",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "parametro del soggetto nullo pro-drop"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-05-C002",
+      "articleId": "IT-SYN-05",
+      "moduleId": "SYN",
+      "statement": "Italienskan saknar fonetiska expletiva subjekt (motsvarande svenskans 'det' eller engelskans 'it/there'): väderverb (zerovalenta: piove, nevica) och opersonliga satser med finit bisats (sembra che, bisogna che) bildas utan något uttalat pronomen (*Esso piove eller *Ciò sembra che är agrammatiskt).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, Cap. I, s. 173–185",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.4",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "assenza di soggetti espletivi"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-05-C003",
+      "articleId": "IT-SYN-05",
+      "moduleId": "SYN",
+      "statement": "Utsättande av explicit subjektpronomen (io, tu, lui...) är i standarditalienska pragmatiskt markerat och reserverat för kontrast, emfas (L'ho fatto io, non tu!) eller för att undvika potentiell morfosyntaktisk tvetydighet vid identiska böjningsformer i konjunktiv presens (è necessario che io vada).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §46–52",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 113–120",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "soggetto pronominale esplicito enfatico"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-06-C001",
+      "articleId": "IT-SYN-06",
+      "moduleId": "SYN",
+      "statement": "Existentiella satser bildas med det lokativa klitikat ci och kopulaverbet essere (esserci); i presens används c'è före singular och ci sono före plural, där det postverbala nominella argumentet fungerar som syntaktiskt subjekt och styr strikt numeruskongruens (C'è un errore vs Ci sono molti errori).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §53–60",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 121–130",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "costruzione esistenziale esserci"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-06-C002",
+      "articleId": "IT-SYN-06",
+      "moduleId": "SYN",
+      "statement": "Konstruktionen c'è / ci sono uppvisar en stark definithetseffekt (effetto di definitezza): med obestämda nominalfraser uttrycks ren existens och nyhet i diskursen, medan konstruktioner med bestämda nominalfraser omtolkas till lokal närvaro eller tillgänglighet (C'è il direttore in ufficio = Direktören är inne på kontoret).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 186–198",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.5",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "effetto di definitezza con esserci"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-06-C003",
+      "articleId": "IT-SYN-06",
+      "moduleId": "SYN",
+      "statement": "Den deiktiska presentationspartikeln ecco bildar satser som presenterar föremål eller personer i talögonblicket och samtalsrummet; ecco kan ta enklitiska pronomen (eccomi, eccolo, eccone) men kombineras aldrig med finita kopulaverb (*ecco è un libro är agrammatiskt).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §61–65",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 131–136",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "deittico presentativo ecco"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-08-C001",
+      "articleId": "IT-SYN-08",
+      "moduleId": "SYN",
+      "statement": "Högerdislokation (dislocazione a destra) är en informationsstrukturell mekanism där ett tema placeras i satsens högra periferi och obligatoriskt återtas kataforiskt av ett klitiskt pronomen fäst på det föregående verbet (L'ho già letto, quel libro).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, Cap. I, s. 199–212",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 137–146",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "talspråk"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dislocazione a destra e clitico cataforico"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-08-C002",
+      "articleId": "IT-SYN-08",
+      "moduleId": "SYN",
+      "statement": "Pragmatiskt fungerar det högerdislokerade ledet som en eftertanke (ripensamento) eller som en explicitering av ett givet tema i kontexten; prosodiskt kännetecknas det av en låg, plan intonationskontur efter huvudsatsens fokalaccent och markeras i skrift obligatoriskt med komma.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §66–72",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.6",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "talspråk"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "prosodia e funzione di ripensamento"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-08-C003",
+      "articleId": "IT-SYN-08",
+      "moduleId": "SYN",
+      "statement": "Högerdislokation kan tillämpas på direkta objekt (Non la sopporto più, questa situazione), indirekta dativobjekt (Gli ho parlato ieri, a Marco) och prepositionsadverbial (Non ci vado volentieri, in quel posto), varvid klitikat i huvudsatsen måste matcha argumentets syntaktiska typ.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 147–154",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 213–222",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "tipologia di argomenti dislocati a destra"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-09-C001",
+      "articleId": "IT-SYN-09",
+      "moduleId": "SYN",
+      "statement": "Hängande tema (tema sospeso eller anacoluto) är en topikaliserande konstruktion där en nominalfras placeras i satsens absoluta början i ren nominativform utan preposition, även när dess underliggande funktion i satsen är indirekt objekt eller prepositionskomplement (Giorgio, non gli parlo più da un anno).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §73–80",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 155–164",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "neostandard",
+          "talspråk",
+          "litterärt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "tema sospeso anacoluto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-09-C002",
+      "articleId": "IT-SYN-09",
+      "moduleId": "SYN",
+      "statement": "Hängande tema skiljer sig principiellt från vänsterdislokation genom att det saknar preposition (Giorgio vs A Giorgio), och genom att det kan återtas i huvudsatsen inte bara med klitiska pronomen utan även med starka toniska pronomen eller demonstrativ (Quella ragazza, preferisco non parlare di lei; Il problema energetico, questa è una questione complessa).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 223–236",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.7",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "neostandard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "distinzione tema sospeso vs dislocazione a sinistra"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-09-C003",
+      "articleId": "IT-SYN-09",
+      "moduleId": "SYN",
+      "statement": "Stilistiskt utgör hängande tema ett av de mest framträdande dragen i modern italiensk neostandard och talspråk; det är historiskt belagt hos klassiker som Dante, Boccaccio och Manzoni, men undviks i strikt normativ administrativ sakprosa till förmån för vänsterdislokation med preposition.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §81–86",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 165–170",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "neostandard",
+          "litterärt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "registro e tradizione del tema sospeso"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

@@ -301,6 +301,174 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-05-EX001",
+      "articleId": "IT-SYN-05",
+      "claimIds": [
+        "IT-SYN-05-C001"
+      ],
+      "italian": "Domani andremo tutti insieme in montagna a fare un'escursione impegnativa.",
+      "swedish": "Imorgon ska vi alla tillsammans åka till bergen för att göra en krävande vandring.",
+      "analysis": "pro-drop: subjektet noi utelämnas; person och numerus (1pl) kodas fullständigt av verbändelsen -emo i andremo.",
+      "context": "Typisk neutral pro-drop-sats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-05-EX002",
+      "articleId": "IT-SYN-05",
+      "claimIds": [
+        "IT-SYN-05-C002"
+      ],
+      "italian": "Ieri pomeriggio pioveva a dirotto e tirava un vento fortissimo da nord.",
+      "swedish": "Igår eftermiddag ösregnade det och blåste en mycket kraftig vind från norr.",
+      "analysis": "Pioveva: zerovalent väderverb helt utan expletivt subjekt; svenskans 'det' motsvaras av nollmorfologi.",
+      "context": "Väderverb utan expletivt subjekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-05-EX003",
+      "articleId": "IT-SYN-05",
+      "claimIds": [
+        "IT-SYN-05-C003"
+      ],
+      "italian": "L'ho fatto io con le mie mani, non puoi certo incolpare gli altri!",
+      "swedish": "Det har jag gjort med mina egna händer, du kan verkligen inte klandra de andra!",
+      "analysis": "L'ho fatto io: utsättande av subjektpronomenet io är starkt emfatiskt och kontrastivt i relation till gli altri.",
+      "context": "Emfatiskt explicit subjektpronomen.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-06-EX001",
+      "articleId": "IT-SYN-06",
+      "claimIds": [
+        "IT-SYN-06-C001"
+      ],
+      "italian": "In questo antico palazzo rinascimentale ci sono venti sale affrescate da maestri famosi.",
+      "swedish": "I detta gamla renässanspalats finns det tjugo salar smyckade med fresker av berömda mästare.",
+      "analysis": "ci sono venti sale: existentiell konstruktion med ci sono och pluralt subjekt venti sale med strikt kongruens.",
+      "context": "Existentiell sats med ci sono och numeruskongruens.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-06-EX002",
+      "articleId": "IT-SYN-06",
+      "claimIds": [
+        "IT-SYN-06-C002"
+      ],
+      "italian": "Non disturbare: c'è il direttore nel suo ufficio che sta parlando con un cliente importante.",
+      "swedish": "Stör inte: doktorn/direktören är inne på sitt kontor och pratar med en viktig kund.",
+      "analysis": "c'è il direttore: bestämd nominalfras med c'è omtolkas till lokal närvaro och tillgänglighet i samtalsögonblicket.",
+      "context": "Definithetseffekt: esserci med bestämd nominalfras.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-06-EX003",
+      "articleId": "IT-SYN-06",
+      "claimIds": [
+        "IT-SYN-06-C003"
+      ],
+      "italian": "Ecco le chiavi dell'appartamento che avevi dimenticato sul tavolo della cucina!",
+      "swedish": "Här är nycklarna till lägenheten som du hade glömt på köksbordet!",
+      "analysis": "Ecco le chiavi: deiktisk presentation med ecco, kräver inget kopulaverb och fokuserar föremålet direkt.",
+      "context": "Deiktisk presentation med ecco.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-08-EX001",
+      "articleId": "IT-SYN-08",
+      "claimIds": [
+        "IT-SYN-08-C001"
+      ],
+      "italian": "L'ho già letto due volte, quel bellissimo romanzo storico ambientato a Firenze.",
+      "swedish": "Jag har redan läst den två gånger, den där vackra historiska romanen som utspelar sig i Florens.",
+      "analysis": "L'ho già letto ..., quel romanzo: högerdislokation av direkt objekt med kataforisk ackusativklitika l'.",
+      "context": "Högerdislokation av ackusativobjekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-08-EX002",
+      "articleId": "IT-SYN-08",
+      "claimIds": [
+        "IT-SYN-08-C002"
+      ],
+      "italian": "Non la sopporto proprio più, questa continua incertezza economica.",
+      "swedish": "Jag står verkligen inte ut med den längre, den här ständiga ekonomiska osäkerheten.",
+      "analysis": "Non la sopporto ..., questa continua incertezza: eftertanke med plan låg intonation och komma i skrift.",
+      "context": "Högerdislokation som eftertanke.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-08-EX003",
+      "articleId": "IT-SYN-08",
+      "claimIds": [
+        "IT-SYN-08-C003"
+      ],
+      "italian": "Gli ho già telefonato ieri sera, a Marco, per spiegargli ogni dettaglio.",
+      "swedish": "Jag ringde redan till honom igår kväll, till Marco, för att förklara varje detalj för honom.",
+      "analysis": "Gli ho telefonato ..., a Marco: högerdislokation av indirekt dativobjekt med klitikan gli och prepositionen a.",
+      "context": "Högerdislokation av dativobjekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-09-EX001",
+      "articleId": "IT-SYN-09",
+      "claimIds": [
+        "IT-SYN-09-C001"
+      ],
+      "italian": "Mario, non gli parlo più da quando abbiamo litigato lo scorso anno.",
+      "swedish": "Mario, jag pratar inte med honom längre sedan vi bråkade förra året.",
+      "analysis": "Mario, non gli parlo: hängande tema i ren nominativform (utan prepositionen a) återtas med dativklitikan gli.",
+      "context": "Hängande tema i ren nominativ.",
+      "category": "editorial",
+      "register": "colloquial",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-09-EX002",
+      "articleId": "IT-SYN-09",
+      "claimIds": [
+        "IT-SYN-09-C002"
+      ],
+      "italian": "Quella conferenza sulla politica monetaria, preferisco non esprimermi su di essa in questa sede.",
+      "swedish": "Den där föreläsningen om penningpolitik, jag föredrar att inte uttala mig om den här och nu.",
+      "analysis": "Quella conferenza, ... su di essa: hängande tema återtas av en stark prepositionsfras med toniskt pronomen.",
+      "context": "Hängande tema återtaget med starkt toniskt pronomen.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-09-EX003",
+      "articleId": "IT-SYN-09",
+      "claimIds": [
+        "IT-SYN-09-C003"
+      ],
+      "italian": "I soldi, chi ce li ha fa quello che vuole in questa società.",
+      "swedish": "Pengar, den som har dem gör vad han vill i det här samhället.",
+      "analysis": "I soldi, chi ce li ha: klassiskt anakolutiskt hängande tema, frekvent i tal och levande litterär dialog.",
+      "context": "Litterärt och talspråkligt hängande tema (anacoluto).",
+      "category": "editorial",
+      "register": "literary",
+      "source": "SRC-SALVI-VANELLI-2004"
     }
   ]
 }

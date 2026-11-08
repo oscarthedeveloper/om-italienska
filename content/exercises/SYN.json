@@ -378,6 +378,278 @@
       ],
       "solution": "Principen om tunga led (legge del carico): det direkta objektet är mycket långt och komplext och förskjuts därför till slutet.",
       "explanation": "Enligt principen om tunga led ('legge del carico' eller 'end-weight') förskjuts syntaktiskt tunga, modifierade led till satsens slut, vilket gör ordningen 'V + IndirObj + DirObj' helt naturlig när ackusativobjektet har flera bestämningar."
+    },
+    {
+      "exerciseId": "IT-SYN-05-Q001",
+      "articleId": "IT-SYN-05",
+      "claimIds": [
+        "IT-SYN-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur uttrycks det svenska väderpåståendet 'Det snöar mycket idag' korrekt på italienska?",
+      "prompt": "Vilken form är helt korrekt på standarditalienska?",
+      "options": [
+        {
+          "text": "Nevica molto oggi. (Helt utan subjektspronomen)",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan är ett pro-drop-språk som saknar expletiva/formella subjekt: väderverb bildar satser med enbart verbet."
+        },
+        {
+          "text": "Esso nevica molto oggi.",
+          "correct": false,
+          "feedback": "Felaktigt. *Esso nevica är en grov anglicism/felform; personliga pronomen kan inte användas som expletiva subjekt."
+        },
+        {
+          "text": "Ciò nevica molto oggi.",
+          "correct": false,
+          "feedback": "Felaktigt. Ciò är ett demonstrativt pronomen som betyder 'detta', inte ett opersonligt formellt subjekt."
+        },
+        {
+          "text": "C'è nevica molto oggi.",
+          "correct": false,
+          "feedback": "Felaktigt. C'è kan inte kombineras med finita verb på detta sätt."
+        }
+      ],
+      "solution": "Nevica molto oggi. (Helt utan subjektspronomen)",
+      "explanation": "I italienskan finns inget motsvarighet till svenskans formella subjekt 'det' vid väderverb ('zerovalenta verb'). Man säger helt enkelt 'Nevica', 'Piove', 'Tira vento'."
+    },
+    {
+      "exerciseId": "IT-SYN-05-Q002",
+      "articleId": "IT-SYN-05",
+      "claimIds": [
+        "IT-SYN-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "När är det motiverat och naturligt att sätta ut ett explicit subjektspronomen (io, tu, lui...) i en italiensk mening?",
+      "prompt": "I vilken situation är utsättandet av 'io' i 'Io ho telefonato' funktionellt motiverat?",
+      "options": [
+        {
+          "text": "När talaren vill uttrycka stark kontrast eller emfas ('Det var JAG som ringde, inte Marco').",
+          "correct": true,
+          "feedback": "Korrekt! Explicita personliga pronomen sätts endast ut vid kontrast, emfas eller vid morfosyntaktisk tvetydighet i konjunktiv."
+        },
+        {
+          "text": "I varje neutral mening, precis som på engelska och svenska.",
+          "correct": false,
+          "feedback": "Felaktigt. I neutral italienska utelämnas subjektpronomenet nästan alltid (pro-drop)."
+        },
+        {
+          "text": "Endast i formella brev till myndigheter.",
+          "correct": false,
+          "feedback": "Felaktigt. Formell stil utelämnar också pronomen om det inte finns särskild orsak."
+        },
+        {
+          "text": "När verbet står i preteritum.",
+          "correct": false,
+          "feedback": "Felaktigt. Tempuset påverkar inte regeln om pro-drop."
+        }
+      ],
+      "solution": "När talaren vill uttrycka stark kontrast eller emfas ('Det var JAG som ringde, inte Marco').",
+      "explanation": "Eftersom verbändelsen entydigt visar vem som utför handlingen, betraktas onödigt utsättande av 'io, tu...' som styltigt och tjatigt. De används uteslutande för emfatiskt eller kontrastivt fokus."
+    },
+    {
+      "exerciseId": "IT-SYN-06-Q001",
+      "articleId": "IT-SYN-06",
+      "claimIds": [
+        "IT-SYN-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt form av verbet esserci framför ett pluralt substantiv i presens.",
+      "prompt": "In biblioteca ______ molti studenti che preparano l'esame di storia.",
+      "options": [
+        {
+          "text": "ci sono (obligatorisk pluralkongruens med molti studenti)",
+          "correct": true,
+          "feedback": "Korrekt! Vid esserci fungerar det efterföljande substantivet som grammatiskt subjekt och tvingar kopulan till kongruens: ci sono molti studenti."
+        },
+        {
+          "text": "c'è (singularform)",
+          "correct": false,
+          "feedback": "Felaktigt. *C'è molti studenti är ett talspråkligt kongruensfel som är strängt underkänt i standarditalienska."
+        },
+        {
+          "text": "ecco sono",
+          "correct": false,
+          "feedback": "Felaktigt. Ecco kombineras inte med kopulaverbet essere."
+        },
+        {
+          "text": "ci è",
+          "correct": false,
+          "feedback": "Felaktigt. Framför è elideras ci alltid till c'è, men här krävs plural."
+        }
+      ],
+      "solution": "ci sono (obligatorisk pluralkongruens med molti studenti)",
+      "explanation": "I italienskan styr det efterställda argumentet numeruskongruensen vid 'esserci': 'c'è un problema' (singular) kontra 'ci sono molti studenti' (plural)."
+    },
+    {
+      "exerciseId": "IT-SYN-06-Q002",
+      "articleId": "IT-SYN-06",
+      "claimIds": [
+        "IT-SYN-06-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken egenskap skiljer partikeln 'ecco' från 'c'è / ci sono'?",
+      "prompt": "Vad kännetecknar 'ecco' syntaktiskt?",
+      "options": [
+        {
+          "text": "Ecco kombineras aldrig med finita kopulaverb och tar klitiska pronomen enklitiskt (eccomi, eccolo).",
+          "correct": true,
+          "feedback": "Korrekt! Ecco är en deiktisk partikel som pekar direkt på något i rummet/tiden och tar klitika enklitiskt utan verb."
+        },
+        {
+          "text": "Ecco kräver alltid hjälpverbet avere.",
+          "correct": false,
+          "feedback": "Felaktigt. Ecco är inget verb och tar inga hjälpverb."
+        },
+        {
+          "text": "Ecco kan endast användas i dåtid.",
+          "correct": false,
+          "feedback": "Felaktigt. Ecco är strikt närvarande i talögonblicket (deiktiskt presens)."
+        },
+        {
+          "text": "Ecco är en synonym till kanske (forse).",
+          "correct": false,
+          "feedback": "Felaktigt. Ecco betyder 'här är / se där', inte kanske."
+        }
+      ],
+      "solution": "Ecco kombineras aldrig med finita kopulaverb och tar klitiska pronomen enklitiskt (eccomi, eccolo).",
+      "explanation": "'Ecco' är en deiktisk presentationspartikel som härstammar från latinet och fungerar självständigt utan verb (*Ecco il treno!*, *Eccolo!*)."
+    },
+    {
+      "exerciseId": "IT-SYN-08-Q001",
+      "articleId": "IT-SYN-08",
+      "claimIds": [
+        "IT-SYN-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad kännetecknar en högerdislokation (dislocazione a destra) syntaktiskt?",
+      "prompt": "Vilken mening är ett korrekt exempel på högerdislokation av ett direkt objekt?",
+      "options": [
+        {
+          "text": "L'ho già comprato ieri, quel bel quadro.",
+          "correct": true,
+          "feedback": "Korrekt! Det direkta objektet 'quel bel quadro' står i högerperiferin och föregås kataforiskt av klitikan l' på verbet."
+        },
+        {
+          "text": "Quel bel quadro l'ho già comprato ieri.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en vänsterdislokation (objektet står till vänster före verbet)."
+        },
+        {
+          "text": "Ho comprato quel bel quadro ieri.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en neutral kanonisk ordföljd utan dislokation och utan klitika."
+        },
+        {
+          "text": "QUEL BEL QUADRO ho comprato ieri!",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är kontrastiv fokalisering (OVS) utan klitika."
+        }
+      ],
+      "solution": "L'ho già comprato ieri, quel bel quadro.",
+      "explanation": "Högerdislokation kännetecknas av att det dislokerade ledet står till höger (efter verbet) och föregås av ett återupptagande klitiskt pronomen ('L'ho già comprato, quel quadro')."
+    },
+    {
+      "exerciseId": "IT-SYN-08-Q002",
+      "articleId": "IT-SYN-08",
+      "claimIds": [
+        "IT-SYN-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur skiljer sig intonationsmönstret vid högerdislokation från ett vanligt postverbalt objekt?",
+      "prompt": "Hur uttalas det dislokerade ledet 'quel libro' i 'L'ho letto, quel libro'?",
+      "options": [
+        {
+          "text": "Med en låg, plan intonation efter huvudsatsens fokalaccent och en liten paus (eftertanke).",
+          "correct": true,
+          "feedback": "Korrekt! Det högerdislokerade ledet bär inte satsens tryckaccent utan uttalas monotont och lågt som en eftertanke."
+        },
+        {
+          "text": "Med satsens absolut högsta tonsteg och emfatiskt tryck.",
+          "correct": false,
+          "feedback": "Felaktigt. Stark fokalaccent bärs av fokuserade led, inte av högerdislokerade teman."
+        },
+        {
+          "text": "Med stigande frågeintonation.",
+          "correct": false,
+          "feedback": "Felaktigt. Satsen är deklarativ, inte en fråga."
+        },
+        {
+          "text": "Exakt likadant som i neutrala SVO-satser utan paus.",
+          "correct": false,
+          "feedback": "Felaktigt. En paus och tonfall är obligatoriska markörer för högerdislokation."
+        }
+      ],
+      "solution": "Med en låg, plan intonation efter huvudsatsens fokalaccent och en liten paus (eftertanke).",
+      "explanation": "Högerdislokation fungerar som ett deakzentuerat tema: informationskärnan avslutas på verbet, och det efterställda ledet tillfogas i en låg tonhöjd ('ripensamento / intonazione piatta')."
+    },
+    {
+      "exerciseId": "IT-SYN-09-Q001",
+      "articleId": "IT-SYN-09",
+      "claimIds": [
+        "IT-SYN-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad är det mest utmärkande syntaktiska draget hos ett 'hängande tema' (tema sospeso)?",
+      "prompt": "I meningen 'Giorgio, non gli parlo più', vad kännetecknar 'Giorgio'?",
+      "options": [
+        {
+          "text": "Det står i ren nominativform utan preposition, trots att verbet parla kräver prepositionen a (parlare a qualcuno).",
+          "correct": true,
+          "feedback": "Korrekt! Hängande tema utmärks av att nominalfrasen saknar den preposition som verbets valens kräver (Giorgio istället för A Giorgio)."
+        },
+        {
+          "text": "Det är grammatiskt subjekt till verbet parlo.",
+          "correct": false,
+          "feedback": "Felaktigt. Subjektet till parlo är io (1sg); Giorgio är semantisk mottagare i dativ."
+        },
+        {
+          "text": "Det är ett adverbial som anger plats.",
+          "correct": false,
+          "feedback": "Felaktigt. Giorgio är en person, inte ett rumsadverbial."
+        },
+        {
+          "text": "Det är en kluven sats med kopula.",
+          "correct": false,
+          "feedback": "Felaktigt. Det finns inget kopulaverb här."
+        }
+      ],
+      "solution": "Det står i ren nominativform utan preposition, trots att verbet parla kräver prepositionen a (parlare a qualcuno).",
+      "explanation": "Ett hängande tema ('tema sospeso' eller anakolut) 'hänger' utanför satsens formella grammatiska struktur genom att introduceras i naken nominativform utan preposition, varpå relationen etableras först inne i huvudsatsen via pronomenet ('non gli parlo')."
+    },
+    {
+      "exerciseId": "IT-SYN-09-Q002",
+      "articleId": "IT-SYN-09",
+      "claimIds": [
+        "IT-SYN-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken är den avgörande skillnaden mellan vänsterdislokation och hängande tema?",
+      "prompt": "Jämför 'A Giorgio, non gli parlo' och 'Giorgio, non gli parlo'. Vilken analys är korrekt?",
+      "options": [
+        {
+          "text": "'A Giorgio' är en vänsterdislokation (bevarar prepositionen), medan 'Giorgio' är ett hängande tema (saknar preposition).",
+          "correct": true,
+          "feedback": "Korrekt! Vänsterdislokation respekterar verbets kasus och prepositionskrav (a Giorgio), medan hängande tema klipper bandet till prepositionen."
+        },
+        {
+          "text": "'A Giorgio' är felaktig italienska, medan 'Giorgio' är den enda korrekta formen.",
+          "correct": false,
+          "feedback": "Felaktigt. Båda formerna existerar, men vänsterdislokation med preposition är formellt striktare."
+        },
+        {
+          "text": "Båda är exakt samma konstruktion utan lingvistisk skillnad.",
+          "correct": false,
+          "feedback": "Felaktigt. Lingvistiken skiljer skarpt mellan dislocazione a sinistra och tema sospeso."
+        },
+        {
+          "text": "'Giorgio' är en högerdislokation.",
+          "correct": false,
+          "feedback": "Felaktigt. Giorgio står i början till vänster, inte till höger."
+        }
+      ],
+      "solution": "'A Giorgio' är en vänsterdislokation (bevarar prepositionen), medan 'Giorgio' är ett hängande tema (saknar preposition).",
+      "explanation": "Vänsterdislokation är syntaktiskt integrerad och bevarar prepositionen ('A Giorgio, gli ho dato...'), medan det hängande temat är syntaktiskt frikopplat i absolut nominativ ('Giorgio, gli ho dato...')."
     }
   ]
 }
