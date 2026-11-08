@@ -4,14 +4,28 @@
     {
       "exerciseId": "IT-CLI-02-Q001",
       "articleId": "IT-CLI-02",
-      "claimIds": ["IT-CLI-02-C001"],
+      "claimIds": [
+        "IT-CLI-02-C001"
+      ],
       "type": "transformation",
       "instruction": "Ersätt de understrukna objekten med ett kombinerat klitikkluster: 'Presto il libro a te.'",
       "prompt": "Presto il libro (ack.) a te (dat.). -> ______ presto.",
       "options": [
-        { "text": "Te lo", "correct": true, "feedback": "Korrekt! Dativ 'ti' blir allomorfiskt 'te' och föregår maskulin ackusativ 'lo'." },
-        { "text": "Ti lo", "correct": false, "feedback": "Fel. 'Ti' måste ändras till 'te' framför 'lo'." },
-        { "text": "Lo ti", "correct": false, "feedback": "Fel. I italienska föregår dativklitiken alltid ackusativklitiken." }
+        {
+          "text": "Te lo",
+          "correct": true,
+          "feedback": "Korrekt! Dativ 'ti' blir allomorfiskt 'te' och föregår maskulin ackusativ 'lo'."
+        },
+        {
+          "text": "Ti lo",
+          "correct": false,
+          "feedback": "Fel. 'Ti' måste ändras till 'te' framför 'lo'."
+        },
+        {
+          "text": "Lo ti",
+          "correct": false,
+          "feedback": "Fel. I italienska föregår dativklitiken alltid ackusativklitiken."
+        }
       ],
       "solution": "Te lo",
       "explanation": "Klitikordningen är Dativ + Ackusativ, och 'ti' genomgår allomorfi till 'te': 'Te lo presto'."
@@ -19,14 +33,28 @@
     {
       "exerciseId": "IT-CLI-02-Q002",
       "articleId": "IT-CLI-02",
-      "claimIds": ["IT-CLI-02-C002"],
+      "claimIds": [
+        "IT-CLI-02-C002"
+      ],
       "type": "multiple-choice",
       "instruction": "Hur kombineras dativ till Maria ('a lei' = le) med ackusativ ('la mela' = la)?",
       "prompt": "Do la mela a Maria. -> ______ do.",
       "options": [
-        { "text": "Gliela", "correct": true, "feedback": "Korrekt! Både maskulint och feminint dativ i 3:e person blir 'glie-' och skrivs ihop med ackusativen: 'gliela'." },
-        { "text": "Le la", "correct": false, "feedback": "Fel. 'Le la' existerar inte; 'le' ersätts av 'glie-' i kluster." },
-        { "text": "Glie la", "correct": false, "feedback": "Fel. Tredje persons kluster skrivs alltid ihop som ett enda ord: 'gliela'." }
+        {
+          "text": "Gliela",
+          "correct": true,
+          "feedback": "Korrekt! Både maskulint och feminint dativ i 3:e person blir 'glie-' och skrivs ihop med ackusativen: 'gliela'."
+        },
+        {
+          "text": "Le la",
+          "correct": false,
+          "feedback": "Fel. 'Le la' existerar inte; 'le' ersätts av 'glie-' i kluster."
+        },
+        {
+          "text": "Glie la",
+          "correct": false,
+          "feedback": "Fel. Tredje persons kluster skrivs alltid ihop som ett enda ord: 'gliela'."
+        }
       ],
       "solution": "Gliela",
       "explanation": "I 3:e persons kluster ersätts både 'gli' och 'le' av 'glie-' som sammanskrivs med 'lo/la/li/le/ne': 'gliela'."
@@ -34,14 +62,28 @@
     {
       "exerciseId": "IT-CLI-07-Q001",
       "articleId": "IT-CLI-07",
-      "claimIds": ["IT-CLI-07-C002"],
+      "claimIds": [
+        "IT-CLI-07-C002"
+      ],
       "type": "multiple-choice",
       "instruction": "Välj rätt participform i sammansatt tid med partitivt 'ne'.",
       "prompt": "Quante lettere hai scritto stamattina? -> Ne ho ______ tre.",
       "options": [
-        { "text": "scritte", "correct": true, "feedback": "Korrekt! 'Lettere' är feminin plural; 'ne' kräver obligatorisk participkongruens: 'scritte'." },
-        { "text": "scritto", "correct": false, "feedback": "Fel. Vid partitivt 'ne' är neutral participform med 'avere' ett allvarligt fel; participet måste kongruera med det refererade substantivet." },
-        { "text": "scritti", "correct": false, "feedback": "Fel genus. 'Lettera' är ett feminint substantiv ('le lettere')." }
+        {
+          "text": "scritte",
+          "correct": true,
+          "feedback": "Korrekt! 'Lettere' är feminin plural; 'ne' kräver obligatorisk participkongruens: 'scritte'."
+        },
+        {
+          "text": "scritto",
+          "correct": false,
+          "feedback": "Fel. Vid partitivt 'ne' är neutral participform med 'avere' ett allvarligt fel; participet måste kongruera med det refererade substantivet."
+        },
+        {
+          "text": "scritti",
+          "correct": false,
+          "feedback": "Fel genus. 'Lettera' är ett feminint substantiv ('le lettere')."
+        }
       ],
       "solution": "scritte",
       "explanation": "Partitivt 'ne' kräver obligatorisk böjning av dåtidsparticipet efter det substantiv det ersätter: 'ne ho scritte tre'."
@@ -49,17 +91,440 @@
     {
       "exerciseId": "IT-CLI-07-Q002",
       "articleId": "IT-CLI-07",
-      "claimIds": ["IT-CLI-07-C001", "IT-CLI-07-C002"],
+      "claimIds": [
+        "IT-CLI-07-C001",
+        "IT-CLI-07-C002"
+      ],
       "type": "error-analysis",
       "instruction": "Identifiera felet i svarsmeningen nedan.",
       "prompt": "Fråga: 'Hai comprato dei panini?' Svar: 'Sì, ho comprati due.' Vad är fel?",
       "options": [
-        { "text": "Partitivklitiken 'ne' saknas: man måste säga 'Sì, ne ho comprati due'.", "correct": true, "feedback": "Korrekt! När en delmängd anges med räkneord måste det underförstådda substantivet ersättas av 'ne'." },
-        { "text": "'comprati' borde vara 'comprato'.", "correct": false, "feedback": "Om 'ne' sätts in är 'comprati' helt korrekt form." },
-        { "text": "'due' måste föregås av bestämd artikel.", "correct": false, "feedback": "Fel. Räkneordet tar ingen artikel här." }
+        {
+          "text": "Partitivklitiken 'ne' saknas: man måste säga 'Sì, ne ho comprati due'.",
+          "correct": true,
+          "feedback": "Korrekt! När en delmängd anges med räkneord måste det underförstådda substantivet ersättas av 'ne'."
+        },
+        {
+          "text": "'comprati' borde vara 'comprato'.",
+          "correct": false,
+          "feedback": "Om 'ne' sätts in är 'comprati' helt korrekt form."
+        },
+        {
+          "text": "'due' måste föregås av bestämd artikel.",
+          "correct": false,
+          "feedback": "Fel. Räkneordet tar ingen artikel här."
+        }
       ],
       "solution": "Partitivklitiken 'ne' saknas ('Sì, ne ho comprati due').",
       "explanation": "Till skillnad från svenskan kan man inte utelämna det partitiva ledet: 'Jag köpte två' kräver italienskt 'Ne ho comprati due'."
+    },
+    {
+      "exerciseId": "IT-CLI-01-Q001",
+      "articleId": "IT-CLI-01",
+      "claimIds": [
+        "IT-CLI-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Enklis vid infinitiv.",
+      "prompt": "Vad händer med infinitiven prendere när pronomenet lo fogas till den som enklis?",
+      "options": [
+        {
+          "text": "Infinitivens slutvokal -e faller bort och pronomenet skrivs ihop med stammen: prenderlo.",
+          "correct": true,
+          "feedback": "Korrekt! Infinitiver apokoperar alltid slut-e före enklitika: prendere + lo -> prenderlo."
+        },
+        {
+          "text": "Formen behålls oförändrad och skrivs med bindestreck: prendere-lo.",
+          "correct": false,
+          "feedback": "Fel. Bindestreck används inte vid italiensk enklis."
+        },
+        {
+          "text": "Pronomenet skrivs som ett separat ord efter verbet: prendere lo.",
+          "correct": false,
+          "feedback": "Fel. Enklis innebär obligatorisk grafisk hopskrivning."
+        },
+        {
+          "text": "Pronomenet förvandlas till quello: prendere quello.",
+          "correct": false,
+          "feedback": "Fel. Detta är ett självständigt demonstrativ, inte enklis av lo."
+        }
+      ],
+      "solution": "Infinitivens slutvokal -e faller bort och pronomenet skrivs ihop med stammen: prenderlo.",
+      "explanation": "Vid infinitiv apokoperas den avslutande vokalen -e obligatoriskt när klitikan fästs enklitiskt: prenderlo, vederti, ascoltarci."
+    },
+    {
+      "exerciseId": "IT-CLI-01-Q002",
+      "articleId": "IT-CLI-01",
+      "claimIds": [
+        "IT-CLI-01-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Konsonantdubblering vid enstavig imperativ.",
+      "prompt": "Vilken form är korrekt när pronomenet mi fogas till imperativen da' ('ge!')?",
+      "options": [
+        {
+          "text": "Dammi",
+          "correct": true,
+          "feedback": "Korrekt! Enstaviga imperativer dubblerar klitikans konsonant vid enklis: dammi!"
+        },
+        {
+          "text": "Dami",
+          "correct": false,
+          "feedback": "Fel. Konsonanten måste dubbleras enligt regeln för raddoppiamento sintattico."
+        },
+        {
+          "text": "Da'mi",
+          "correct": false,
+          "feedback": "Fel. Apostrofen försvinner när ordet skrivs samman."
+        },
+        {
+          "text": "Dami a me",
+          "correct": false,
+          "feedback": "Fel. Tautologisk och grammatiskt felaktig konstruktion."
+        }
+      ],
+      "solution": "Dammi",
+      "explanation": "Enstaviga imperativer (da', fa', va', sta', di') assimileras och dubblerar klitikans första konsonant: dammi, fammi, vacci, dimmi."
+    },
+    {
+      "exerciseId": "IT-CLI-03-Q001",
+      "articleId": "IT-CLI-03",
+      "claimIds": [
+        "IT-CLI-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vokalväxling i kluster.",
+      "prompt": "Vad händer med pronomenet ti när det kombineras med ackusativet lo före ett finit verb?",
+      "options": [
+        {
+          "text": "Ti ändras till te och skrivs som två ord: Te lo dico.",
+          "correct": true,
+          "feedback": "Korrekt! Dativ- och reflexivklitika ändrar -i till -e framför ackusativklitika och ne."
+        },
+        {
+          "text": "Formen behålls som ti lo: Ti lo dico.",
+          "correct": false,
+          "feedback": "Fel. *Ti lo är ett direkt morfologiskt fel på italienska."
+        },
+        {
+          "text": "De smälter samman till ett enda ord: Telo dico.",
+          "correct": false,
+          "feedback": "Fel. Endast glie-former skrivs samman i ett ord."
+        },
+        {
+          "text": "Lo försvinner helt.",
+          "correct": false,
+          "feedback": "Fel. Båda pronomina måste finnas kvar."
+        }
+      ],
+      "solution": "Ti ändras till te och skrivs som två ord: Te lo dico.",
+      "explanation": "När mi, ti, si, ci, vi kombineras med lo, la, li, le eller ne ändras slutvokalen -i till -e: te lo dico, me ne vado."
+    },
+    {
+      "exerciseId": "IT-CLI-03-Q002",
+      "articleId": "IT-CLI-03",
+      "claimIds": [
+        "IT-CLI-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Klustret glie- i femininum.",
+      "prompt": "Hur uttrycks 'Jag ger det till henne' med klitiskt kluster (le + lo)?",
+      "options": [
+        {
+          "text": "Glielo do.",
+          "correct": true,
+          "feedback": "Korrekt! Klustret glielo används för både maskulinum ('till honom') och femininum ('till henne')."
+        },
+        {
+          "text": "Lelo do.",
+          "correct": false,
+          "feedback": "Fel. Formen *lelo existerar inte i modern italienska."
+        },
+        {
+          "text": "Le lo do.",
+          "correct": false,
+          "feedback": "Fel. De två pronomenen måste smälta samman till glielo."
+        },
+        {
+          "text": "Gliela do.",
+          "correct": false,
+          "feedback": "Fel. Gliela vore feminin ackusativ ('det/den feminina tingen')."
+        }
+      ],
+      "solution": "Glielo do.",
+      "explanation": "Kombinationen av 3:e person dativ och ackusativ skrivs alltid samman som glielo/gliela/glieli/gliele för BÅDE maskulint gli och feminint le."
+    },
+    {
+      "exerciseId": "IT-CLI-04-Q001",
+      "articleId": "IT-CLI-04",
+      "claimIds": [
+        "IT-CLI-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Valfrihet vid klitisk klättring.",
+      "prompt": "Vilka två konstruktioner är båda fullt korrekta för 'Jag måste säga dig det' med verbet dovere?",
+      "options": [
+        {
+          "text": "Te lo devo dire OCH Devo dirtelo.",
+          "correct": true,
+          "feedback": "Korrekt! Vid modala hjälpverb är klitisk klättring (proklis före modalverbet) och enklis (efter infinitiven) helt likvärdiga."
+        },
+        {
+          "text": "Te lo devo dire OCH Devo te lo dire.",
+          "correct": false,
+          "feedback": "Fel. Pronomen kan inte sväva mittemellan två verb utan att fästas."
+        },
+        {
+          "text": "Lo devo dirti OCH Devo dirtelo.",
+          "correct": false,
+          "feedback": "Fel. Man kan inte dela upp klustret me lo mellan de två verben."
+        },
+        {
+          "text": "Endast Devo dirtelo är tillåtet.",
+          "correct": false,
+          "feedback": "Fel. Båda formerna är fullständigt naturliga och etablerade."
+        }
+      ],
+      "solution": "Te lo devo dire OCH Devo dirtelo.",
+      "explanation": "Vid modala hjälpverb kan klitikan antingen klättra före modalverbet (Te lo devo dire) eller fästas enklitiskt vid infinitiven (Devo dirtelo)."
+    },
+    {
+      "exerciseId": "IT-CLI-04-Q002",
+      "articleId": "IT-CLI-04",
+      "claimIds": [
+        "IT-CLI-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Barriärer för klättring.",
+      "prompt": "Kan ett klitiskt pronomen klättra över verbet promettere i meningen 'Ho promesso di farlo'?",
+      "options": [
+        {
+          "text": "Nej, deklarativa verb med prepositionen di tillåter inte klitisk klättring (*L'ho promesso di fare är agrammatiskt).",
+          "correct": true,
+          "feedback": "Korrekt! Klitisk klättring är lexikalt begränsad till modala, aspektuella och rörelseverb."
+        },
+        {
+          "text": "Ja, det är fullständigt tillåtet i modern standard.",
+          "correct": false,
+          "feedback": "Fel. Detta vore ett gravt syntaktiskt fel."
+        },
+        {
+          "text": "Ja, men bara i talspråk.",
+          "correct": false,
+          "feedback": "Fel. Inte ens i talspråk förekommer detta."
+        },
+        {
+          "text": "Ja, om pronomenet är feminint.",
+          "correct": false,
+          "feedback": "Fel. Genus påverkar inte syntaktisk barriärstatus."
+        }
+      ],
+      "solution": "Nej, deklarativa verb med prepositionen di tillåter inte klitisk klättring (*L'ho promesso di fare är agrammatiskt).",
+      "explanation": "Verb som promettere di, decidere di, credere di bildar starka satssyntaktiska barriärer som blockerar klitisk klättring."
+    },
+    {
+      "exerciseId": "IT-CLI-05-Q001",
+      "articleId": "IT-CLI-05",
+      "claimIds": [
+        "IT-CLI-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Ci som ersättare för a + sak.",
+      "prompt": "Hur besvaras frågan 'Hai pensato al problema?' med pronomenet ci?",
+      "options": [
+        {
+          "text": "Sì, ci ho pensato.",
+          "correct": true,
+          "feedback": "Korrekt! Ci ersätter prepositionskomplementet al problema (a + maskulint substantiv)."
+        },
+        {
+          "text": "Sì, l'ho pensato.",
+          "correct": false,
+          "feedback": "Fel. Lo används vid direkta objekt, men pensare tar prepositionen a."
+        },
+        {
+          "text": "Sì, ne ho pensato.",
+          "correct": false,
+          "feedback": "Fel. Ne ersätter di, inte a."
+        },
+        {
+          "text": "Sì, gli ho pensato.",
+          "correct": false,
+          "feedback": "Fel. Gli är personligt dativpronomen ('till honom')."
+        }
+      ],
+      "solution": "Sì, ci ho pensato.",
+      "explanation": "Eftersom verbet pensare konstrueras med a (pensare a qualcosa) ersätts komplementet av ci: Ci ho pensato."
+    },
+    {
+      "exerciseId": "IT-CLI-05-Q002",
+      "articleId": "IT-CLI-05",
+      "claimIds": [
+        "IT-CLI-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Personrestriktion för ci.",
+      "prompt": "Varför är meningen *Ci penso felaktig om talaren syftar på sin mamma ('Jag tänker på mamma')?",
+      "options": [
+        {
+          "text": "Eftersom ci i standarditalienska inte kan ersätta personer; man måste säga Penso a lei.",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionella personkomplement kräver preposition + toniskt pronomen (a lui, a lei)."
+        },
+        {
+          "text": "Eftersom ci bara fungerar med maskulina substantiv.",
+          "correct": false,
+          "feedback": "Fel. Ci är oböjligt och saknar genus."
+        },
+        {
+          "text": "Eftersom verbet pensare inte tillåter pronomen.",
+          "correct": false,
+          "feedback": "Fel. Pronomen är fullt tillåtna."
+        },
+        {
+          "text": "Det är inget fel, det är helt korrekt italienska.",
+          "correct": false,
+          "feedback": "Fel. Det betraktas som icke-standard i vårdad norm."
+        }
+      ],
+      "solution": "Eftersom ci i standarditalienska inte kan ersätta personer; man måste säga Penso a lei.",
+      "explanation": "I standardnormen refererar ci till platser, saker och satser, medan personkomplement kräver toniska pronomen: Penso a lei."
+    },
+    {
+      "exerciseId": "IT-CLI-06-Q001",
+      "articleId": "IT-CLI-06",
+      "claimIds": [
+        "IT-CLI-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kongruens vid volerci.",
+      "prompt": "Vilken form av volerci ska väljas för att säga 'Det krävs två timmar'?",
+      "options": [
+        {
+          "text": "Ci vogliono due ore.",
+          "correct": true,
+          "feedback": "Korrekt! Volerci konstrueras opersonligt men kongruerar i numerus med det efterställda subjektet (due ore = plural)."
+        },
+        {
+          "text": "Ci vuole due ore.",
+          "correct": false,
+          "feedback": "Fel. Eftersom due ore är plural måste verbet stå i plural: ci vogliono."
+        },
+        {
+          "text": "Ci mette due ore.",
+          "correct": false,
+          "feedback": "Fel. Metterci kräver ett personligt subjekt."
+        },
+        {
+          "text": "Ci prende due ore.",
+          "correct": false,
+          "feedback": "Fel. *Prenderci används inte för tidsåtgång på italienska."
+        }
+      ],
+      "solution": "Ci vogliono due ore.",
+      "explanation": "Volerci kongruerar i singular eller plural beroende på det som krävs: ci vuole un minuto (sing.), ci vogliono due ore (plur.)."
+    },
+    {
+      "exerciseId": "IT-CLI-06-Q002",
+      "articleId": "IT-CLI-06",
+      "claimIds": [
+        "IT-CLI-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skillnad mellan volerci och metterci.",
+      "prompt": "Vad är skillnaden i betydelse mellan 'Ci vogliono tre ore per finire' och 'Ci metto tre ore per finire'?",
+      "options": [
+        {
+          "text": "Ci vogliono är opersonligt (det krävs objektivt tre timmar), medan ci metto är personligt (jag personligen behöver/lägger ner tre timmar).",
+          "correct": true,
+          "feedback": "Korrekt! Volerci anger objektiv nödvändighet; metterci anger subjektets personliga tidsåtgång."
+        },
+        {
+          "text": "Det finns ingen skillnad; de är fullständiga synonymer.",
+          "correct": false,
+          "feedback": "Fel. Subjektet och perspektivet skiljer sig fundamentalt åt."
+        },
+        {
+          "text": "Ci vogliono används bara om maskulina substantiv.",
+          "correct": false,
+          "feedback": "Fel. Det styrs av numerus, inte genus."
+        },
+        {
+          "text": "Metterci används bara i södra Italien.",
+          "correct": false,
+          "feedback": "Fel. Båda verben är pan-italienska standardverb."
+        }
+      ],
+      "solution": "Ci vogliono är opersonligt (det krävs objektivt tre timmar), medan ci metto är personligt (jag personligen behöver/lägger ner tre timmar).",
+      "explanation": "Volerci uttrycker objektiv nödvändighet (ci vogliono tre ore); metterci uttrycker en specifik persons aktiva tidsåtgång (ci metto tre ore)."
+    },
+    {
+      "exerciseId": "IT-CLI-08-Q001",
+      "articleId": "IT-CLI-08",
+      "claimIds": [
+        "IT-CLI-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Ne som ersättare för samtalsämne.",
+      "prompt": "Hur ersätter man prepositionsfrasen del film i 'Abbiamo parlato a lungo del film' med ett klitiskt pronomen?",
+      "options": [
+        {
+          "text": "Ne abbiamo parlato a lungo.",
+          "correct": true,
+          "feedback": "Korrekt! Ne ersätter prepositionskomplement med di som uttrycker samtalsämne."
+        },
+        {
+          "text": "Ci abbiamo parlato a lungo.",
+          "correct": false,
+          "feedback": "Fel. Ci ersätter a/in/su, inte di."
+        },
+        {
+          "text": "L'abbiamo parlato a lungo.",
+          "correct": false,
+          "feedback": "Fel. Parlare är inte transitivt här; det kräver prepositionen di."
+        },
+        {
+          "text": "Lo abbiamo parlato a lungo.",
+          "correct": false,
+          "feedback": "Fel. Ackusativ kan inte ersätta ett di-komplement."
+        }
+      ],
+      "solution": "Ne abbiamo parlato a lungo.",
+      "explanation": "När ett verb styr prepositionen di (parlare di qualcosa) ersätts komplementet av ne: Ne abbiamo parlato."
+    },
+    {
+      "exerciseId": "IT-CLI-08-Q002",
+      "articleId": "IT-CLI-08",
+      "claimIds": [
+        "IT-CLI-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Participkongruens vid icke-partitivt ne.",
+      "prompt": "Varför kongruerar inte participet i meningen 'Tutti hanno parlato della conferenza, ma nessuno ne ha parlato' (*parlata)?",
+      "options": [
+        {
+          "text": "Eftersom ne här fungerar som prepositionsersättare (di qualcosa), och endast partitivt ackusativ-ne styr participkongruens.",
+          "correct": true,
+          "feedback": "Korrekt! Icke-partitivt ne framkallar aldrig participkongruens."
+        },
+        {
+          "text": "Eftersom conferenza är maskulint.",
+          "correct": false,
+          "feedback": "Fel. Conferenza är feminint."
+        },
+        {
+          "text": "Eftersom nessuno blockerar kongruens.",
+          "correct": false,
+          "feedback": "Fel. Det beror på ne:s grammatiska natur."
+        },
+        {
+          "text": "Det är ett tryckfel; det måste heta ne ha parlata.",
+          "correct": false,
+          "feedback": "Fel. Formen ne ha parlato är helt korrekt."
+        }
+      ],
+      "solution": "Eftersom ne här fungerar som prepositionsersättare (di qualcosa), och endast partitivt ackusativ-ne styr participkongruens.",
+      "explanation": "Participkongruens med ne sker uteslutande när ne fungerar som ett direkt ackusativobjekt av partitiv art (Ne ho comprate tre). När ne ersätter en di-fras förblir participet på -o."
     }
   ]
 }

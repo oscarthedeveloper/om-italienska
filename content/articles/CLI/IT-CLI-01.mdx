@@ -1,0 +1,197 @@
+---
+id: "IT-CLI-01"
+title: "Proklis och enklis"
+slug: "proklis-och-enklis"
+module: "CLI"
+wave: 2
+prerequisites: ["IT-PRO-03", "IT-VRB-01"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-CLI-01-C001", "IT-CLI-01-C002", "IT-CLI-01-C003"]
+sources: ["SRC-SERIANNI-1989", "SRC-SALVI-VANELLI-2004", "SRC-MAIDEN-2007", "SRC-TRECCANI-CLITICI"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-08"
+---
+
+# Proklis och enklis (Proclisi ed enclisi dei pronomi clitici)
+
+## 1. Situation: Före eller efter verbet – och när skrivs orden ihop?
+
+Klitiska pronomen (*mi, ti, lo, la, ci, vi, si, ne*) saknar egen fonologisk tyngd och måste luta sig mot ett intilliggande verb. Men *var* de lutar sig och *hur* de stavas beror fullständigt på verbets modus och finita status:
+- Ibland står pronomenet före verbet som ett separat litet ord: **ti vedo** ("jag ser dig"), **mi parli** ("du talar till mig"). Detta kallas **proklis**.
+- Ibland sugs pronomenet in i verbets slut och smälter samman med det i en enda grafisk enhet: **vederti** ("att se dig"), **guardami!** ("se på mig!"). Detta kallas **enklis**.
+
+Men reglerna stannar inte där:
+- Varför tappar infinitiven sitt slut-e i *parlarti* (*parlare + ti*)?
+- Varför dubbleras konsonanten i imperativer som **dammi** (*ge mig!*) och **dimmi** (*säg mig!*), medan **dagli** (*ge honom!*) förblir enkelt?
+- Och varför kan man välja mellan *non mi guardare!* och *non guardarmi!* i nekande uppmaningar?
+
+Denna artikel lägger grunden för hela modulen CLI genom att systematisera reglerna för proklitisk kontra enklitisk placering och den ortografiska sammansmältningen.
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel:**  
+> 1. **Proklis (före verbet):**  
+>    Vid alla **finita verbformer** (indikativ, konjunktiv, konditionalis) placeras klitiska pronomen omedelbart före verbet som ett **fristående ord**:  
+>    *ti ascolto* (jag lyssnar på dig), *lo saprei* (jag skulle veta det), *se mi cercassi* (om du sökte mig).  
+> 2. **Enklis (hopskrivet efter verbet):**  
+>    Vid alla **icke-finita verbformer** samt vid **jakande imperativ** fogas klitiska pronomen direkt till verbets slut som en **hopskriven grafisk enhet**:  
+>    - **Infinitiv:** Slutvokalen *-e* apokoperas obligatoriskt: *ascoltare + ti $\rightarrow$ **ascoltarti***; *prendere + lo $\rightarrow$ **prenderlo***.  
+>    - **Gerundium:** Fogas utan förändring: *guardando + la $\rightarrow$ **guardandola***.  
+>    - **Jakande imperativ:** Fogas direkt: *ascolta + mi $\rightarrow$ **ascoltami!***  
+> 3. **Konsonantdubblering vid enstaviga imperativer:**  
+>    De enstaviga imperativerna *da'*, *fa'*, *va'*, *sta'*, *di'* utlöser fonosyntaktisk dubblering (*raddoppiamento sintattico*) som stavas ut i enklis:  
+>    - *da' + mi $\rightarrow$ **dammi***; *fa' + lo $\rightarrow$ **fallo***; *di' + mi $\rightarrow$ **dimmi***; *va' + ci $\rightarrow$ **vacci***.  
+>    - *Undantag:* Klitikan **gli** dubbleras **aldrig**: *da' + gli $\rightarrow$ **dagli*** (inte \**daggli*).
+
+---
+
+## 3. Analyserat grundexempel och strukturell analys
+
+Studera kontrasten mellan proklis vid finita verb och enklis vid infinitiv och imperativ:
+
+```text
+Ti  ho cercato  per  dirti  che non posso venire:  scusami!
+[Klit] [Finit-V] [Prep] [Inf+Klit]                       [Imp+Klit]
+(Jag sökte dig för att säga dig att jag inte kan komma: förlåt mig!)
+```
+
+### Morfosyntaktisk analys
+1. **Ti ho cercato (Proklis):**  
+   - Hjälpverbet *ho* är en finit form (1:a person singular presens indikativ).  
+   - Klitikan *ti* står proklitiskt före verbet som ett självständigt grafiskt ord.
+2. **per dirti (Enklis vid infinitiv):**  
+   - Infinitiven är *dire*.  
+   - Den avslutande vokalen *-e* apokoperas: *dire $\rightarrow$ dir-*.  
+   - Klitikan *ti* smälter samman till **dirti**.
+3. **scusami! (Enklis vid imperativ):**  
+   - *scusa* är jakande imperativ till andra person singularis (*tu*).  
+   - Klitikan *mi* fästs enklitiskt vid slutet: **scusami**.
+
+---
+
+## 4. Den syntaktiska distributionsmatrisen: Proklis vs Enklis
+
+Följande tabell visar den exakta fördelningen av proklis och enklis över italienskans verbböjning:
+
+| Verbmodus / Verbkategori | Status | Klitikans placering | Rätt form | Felaktig form |
+| :--- | :--- | :--- | :--- | :--- |
+| **Indikativ (alla tempus)** | Finit | **Proklis** (före) | **ti vedo, l'ho visto** | *\*vedoti, \*ho vistolo* |
+| **Konjunktiv** | Finit | **Proklis** (före) | **che tu mi ascolti** | *\*che tu ascoltimi* |
+| **Konditionalis** | Finit | **Proklis** (före) | **ti aiuterei** | *\*aiutereiti* |
+| **Infinitiv** | Icke-finit | **Enklis** (efter, -e faller) | **aiutarti, vederlo** | *\*ti aiutare, \*lo vedere* |
+| **Gerundium** | Icke-finit | **Enklis** (efter) | **aiutandoti, vedendolo** | *\*ti aiutando* |
+| **Particip (absolut)** | Icke-finit | **Enklis** (efter) | **vistolo, salutatala** | *\*lo visto* |
+| **Jakande imperativ (tu, noi, voi)**| Finit (uppmaning)| **Enklis** (efter) | **chiamami!, facciamolo!** | *\*mi chiama!* |
+| **Artighetsimperativ (Lei)** | Finit konjunktiv | **Proklis** (före) | **Mi scusi!, La prego!** | *\*Scusimi!* |
+
+### Hövlighetsimperativen: Det viktiga undantaget för "Lei"
+När man ger en artig uppmaning med *Lei* (*dare del Lei*) används grammatiskt konjunktiv i 3:e person singularis. Eftersom formen är en konjunktiv behåller den **proklis**:
+- Informellt (tu): *Ascolta**mi**!* (enklis).
+- Formellt (Lei): ***Mi** ascolti, per favore!* (proklis).
+- Informellt (tu): *Accomoda**ti**!* (enklis).
+- Formellt (Lei): ***Si** accomodi!* (proklis).
+
+---
+
+## 5. Raddoppiamento sintattico vid enstaviga imperativer
+
+De trunkerade imperativerna från verben *dare, fare, stare, andare, dire* slutar på en betonad vokal (*da', fa', sta', va', di'*). När en klitika fästs enklitiskt vid dessa verb aktiveras fonosyntaktisk konsonantdubblering:
+
+```text
+da'  + mi  --> dammi!     (ge mig!)
+fa'  + lo  --> fallo!     (gör det!)
+va'  + ci  --> vacci!     (gå dit!)
+sta' + mi  --> stammi a sentire! (hör på mig!)
+di'  + mi  --> dimmi!     (säg mig!)
+di'  + le  --> dille!     (säg till henne!)
+```
+
+### Det avgörande undantaget: "gli"
+Det palatala laterala ljudet som stavas *gli* (/ʎ/) dubbleras **aldrig** ortografiskt:
+- *da' + gli $\rightarrow$ **dagli*** (inte \**daggli*).
+- *di' + gli $\rightarrow$ **digli*** (inte \**diggli*).
+- *fa' + gli $\rightarrow$ **fagli*** (inte \**faggli*).
+
+---
+
+## 6. Nekande imperativ till "tu"
+
+När en uppmaning till *tu* negeras bildas imperativen med **non + infinitiv**. Eftersom infinitiven är en icke-finit form uppstår en unik valfrihet mellan proklis och enklis:
+
+```text
+1. Non mi disturbare!     [Proklis före infinitiven]
+2. Non disturbarmi!       [Enklis hopskrivet efter infinitiven]
+```
+
+Båda varianterna är fullständigt korrekta och lika vanliga i modern italienska:
+- *Non lo fare!* = *Non farlo!*
+- *Non ti preoccupare!* = *Non preoccuparti!*
+
+---
+
+## 7. Övningar med didaktisk återkoppling
+
+### Övning 1: Enklis och trunkering vid infinitiv
+`IT-CLI-01-Q001`  
+Vad händer med infinitiven *prendere* när pronomenet *lo* fogas till den som enklis?
+- A) **Infinitivens slutvokal -e faller bort och pronomenet skrivs ihop med stammen: prenderlo**. *(Korrekt)*
+- B) Formen behålls oförändrad och skrivs med bindestreck: *prendere-lo*.
+- C) Pronomenet skrivs som ett separat ord efter verbet: *prendere lo*.
+- D) Pronomenet förvandlas till quello: *prendere quello*.
+
+*Förklaring:* Vid enklis till en infinitiv faller slutvokalen *-e* obligatoriskt bort och klitikan fogas samman i ett enda ord: *prendere + lo $\rightarrow$ prenderlo*.
+
+### Övning 2: Konsonantdubblering vid enstavig imperativ
+`IT-CLI-01-Q002`  
+Vilken form är korrekt när pronomenet *mi* fogas till imperativen *da'* ("ge!")?
+- A) **Dammi** *(Korrekt)*
+- B) *Dami*
+- C) *Da'mi*
+- D) *Dami a me*
+
+*Förklaring:* Enstaviga imperativer utlöser fonosyntaktisk dubblering av klitikans konsonant vid enklis: *da' + mi $\rightarrow$ dammi!*
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+För svensktalande är dessa strukturer en källa till återkommande misstag:
+
+1. **Separatskrivning vid imperativ:**  
+   På svenska skriver vi "hör på mig" som tre separata ord. Många svenskar skriver felaktigt \**ascolta mi*. Kom ihåg att enklis i italienskan kräver **fullständig grafisk hopskrivning**: **ascoltami!**, **aiutami!**
+2. **Glömt bortfall av -e vid infinitiv:**  
+   Att skriva \**vedere-lo* eller \**vederelo* är ett grovt ortografiskt fel. Slut-e måste strykas: **vederlo**, **parlarti**.
+3. **Placering vid artighetsimperativ (Lei):**  
+   Säg inte \**Mi scusi!* som \**Scusimi!*. Artigt tilltal styrs av konjunktiv och kräver proklis: **Mi scusi!**, **Si accomodi!**
+
+---
+
+## 9. Kulturell och historisk kontext
+
+I fornitalienskan styrdes klitikas placering av den berömda **Tobler-Mussafia-lagen**, som förbjöd att en sats inleddes med ett proklitiskt pronomen. 
+
+Därför inledde Dante Alighieri satser med enklis även vid finita verb:  
+> *«Fecemi la divina podestate»* ("Den gudomliga makten skapade mig" – *Inferno*, III).
+
+I modern italienska har Tobler-Mussafia-lagen upphört, och proklis är den absoluta härskaren vid finita påståendesatser (*Mi fece*). Men minnet av enklisen lever kvar i arkaiserande fasta fraser som *«Volsi»* och i de formella brevhälsningarna *«Distinti saluti, ringraziandoVi...»*.
+
+---
+
+## 10. Sammanfattning och källor
+
+### Sammanfattning
+- **Proklis (före verbet):** Vid alla finita verb i indikativ, konjunktiv och konditionalis (*ti vedo*), samt vid artighetsimperativ (*Mi scusi!*).
+- **Enklis (efter verbet):** Vid infinitiv (med trunkerat *-e*: *vederti*), gerundium (*vedendoti*) och jakande imperativ (*ascoltami!*).
+- **Raddoppiamento vid imperativ:** Enstaviga *da', fa', va', sta', di'* dubblerar klitikans konsonant (*dammi, fallo, dimmi*), utom vid *gli* (*dagli*).
+- **Nekande imperativ (tu):** Valfri placering (*non mi parlare* eller *non parlarmi*).
+
+### Källhänvisningar
+- **Serianni, Luca (1989):** *Grammatica italiana*, kapitel VII, §§ 30 och 40–44 (Proclisi ed enclisi).
+- **Salvi, Giampaolo & Vanelli, Laura (2004):** *Nuova grammatica italiana*, kapitel 4.3.
+- **Maiden, Martin & Robustelli, Cecilia (2007):** *A Reference Grammar of Modern Italian*, kapitel 8.3 (Position of clitic pronouns).
+- **Treccani:** *Enciclopedia dell'Italiano*, uppslagsorden "Clitici" och "Enclisi".

@@ -4,7 +4,9 @@
     {
       "exampleId": "IT-CLI-02-EX001",
       "articleId": "IT-CLI-02",
-      "claimIds": ["IT-CLI-02-C001"],
+      "claimIds": [
+        "IT-CLI-02-C001"
+      ],
       "italian": "Marco mi ha prestato il libro e io me lo leggo volentieri.",
       "swedish": "Marco lånade mig boken och jag läser den (åt mig) med nöje.",
       "analysis": "me lo: mi (dativ) ändras allomorfiskt till me framför ackusativklitiken lo.",
@@ -12,12 +14,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CLITICI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-02-EX002",
       "articleId": "IT-CLI-02",
-      "claimIds": ["IT-CLI-02-C001"],
+      "claimIds": [
+        "IT-CLI-02-C001"
+      ],
       "italian": "Se vuoi una spiegazione, te la do subito.",
       "swedish": "Om du vill ha en förklaring, ger jag dig den genast.",
       "analysis": "te la: ti (dativ) blir te framför feminint ackusativpronomen la.",
@@ -25,12 +33,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-02-EX003",
       "articleId": "IT-CLI-02",
-      "claimIds": ["IT-CLI-02-C001"],
+      "claimIds": [
+        "IT-CLI-02-C001"
+      ],
       "italian": "Ci hanno offerto dei biscotti e ce ne siamo presi due.",
       "swedish": "De erbjöd oss kex och vi tog två av dem.",
       "analysis": "ce ne: ci ändras till ce framför partitivt ne.",
@@ -38,12 +52,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-02-EX004",
       "articleId": "IT-CLI-02",
-      "claimIds": ["IT-CLI-02-C002"],
+      "claimIds": [
+        "IT-CLI-02-C002"
+      ],
       "italian": "Ho visto Lucia e gliel'ho detto subito.",
       "swedish": "Jag träffade Lucia och jag sade det till henne genast.",
       "analysis": "gliel'ho (glielo ho): feminint dativ le ersätts av glie- och sammanskrivs med lo (apostroferat före ho).",
@@ -51,12 +71,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CLITICI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-02-EX005",
       "articleId": "IT-CLI-02",
-      "claimIds": ["IT-CLI-02-C002"],
+      "claimIds": [
+        "IT-CLI-02-C002"
+      ],
       "italian": "Paolo voleva delle ciliegie e gliene ho comprate un chilo.",
       "swedish": "Paolo ville ha körsbär och jag köpte honom ett kilo av dem.",
       "analysis": "gliene: dativ gli + partitivt ne sammanskrivs till ett enda ord med bindevokal -e-.",
@@ -64,12 +90,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-02-EX006",
       "articleId": "IT-CLI-02",
-      "claimIds": ["IT-CLI-02-C003"],
+      "claimIds": [
+        "IT-CLI-02-C003"
+      ],
       "italian": "Mi presento a te con grande piacere.",
       "swedish": "Jag presenterar mig för dig med stor glädje.",
       "analysis": "Mi presento a te: två 1:a/2:a persons klitiker kan inte kombineras (*Mi ti presento är blockerat); stark form 'a te' krävs.",
@@ -77,12 +109,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-GGIC",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-02-EX007",
       "articleId": "IT-CLI-02",
-      "claimIds": ["IT-CLI-02-C003"],
+      "claimIds": [
+        "IT-CLI-02-C003"
+      ],
       "italian": "La domenica ci si alza più tardi.",
       "swedish": "På söndagar stiger man upp senare.",
       "analysis": "ci si alza: reflexivt si framför opersonligt si realiseras obligatoriskt som ci si (*si si är blockerat).",
@@ -90,12 +128,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CLITICI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-07-EX001",
       "articleId": "IT-CLI-07",
-      "claimIds": ["IT-CLI-07-C001"],
+      "claimIds": [
+        "IT-CLI-07-C001"
+      ],
       "italian": "Quanti caffè bevi al giorno? Ne bevo due.",
       "swedish": "Hur många koppar kaffe dricker du om dagen? Jag dricker två (av dem).",
       "analysis": "ne bevo due: ne ersätter caffè, kvantiteten due står kvar i satsen.",
@@ -103,12 +147,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-PARTITIVO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-07-EX002",
       "articleId": "IT-CLI-07",
-      "claimIds": ["IT-CLI-07-C001"],
+      "claimIds": [
+        "IT-CLI-07-C001"
+      ],
       "italian": "Hai trovato dei funghi nel bosco? Non ne ho trovato nessuno.",
       "swedish": "Hittade du svamp i skogen? Jag hittade inte en enda (ingen av dem).",
       "analysis": "non ne ho trovato nessuno: nollkvantitet med ne och nessuno.",
@@ -116,12 +166,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-07-EX003",
       "articleId": "IT-CLI-07",
-      "claimIds": ["IT-CLI-07-C001"],
+      "claimIds": [
+        "IT-CLI-07-C001"
+      ],
       "italian": "C'è ancora del pane? Sì, ce n'è molto sul tavolo.",
       "swedish": "Finns det bröd kvar? Ja, det finns mycket (av det) på bordet.",
       "analysis": "ce n'è molto: lokativt ci (ce) kombinerat med partitivt ne, följt av mängdadverbet molto.",
@@ -129,12 +185,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-07-EX004",
       "articleId": "IT-CLI-07",
-      "claimIds": ["IT-CLI-07-C002"],
+      "claimIds": [
+        "IT-CLI-07-C002"
+      ],
       "italian": "Quante mele hai raccolto dall'albero? Ne ho raccolte dieci.",
       "swedish": "Hur många äpplen har du plockat från trädet? Jag har plockat tio (av dem).",
       "analysis": "ne ho raccolte dieci: ne syftar på det feminina pluralordet mele; dåtidsparticipet raccolte kongruerar obligatoriskt i femininum plural (-e).",
@@ -142,12 +204,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-07-EX005",
       "articleId": "IT-CLI-07",
-      "claimIds": ["IT-CLI-07-C002"],
+      "claimIds": [
+        "IT-CLI-07-C002"
+      ],
       "italian": "Quanti libri hai comprato ieri? Ne ho comprati tre.",
       "swedish": "Hur många böcker köpte du igår? Jag köpte tre (av dem).",
       "analysis": "ne ho comprati tre: participet comprati kongruerar i maskulinum plural (-i) med libri.",
@@ -155,12 +223,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-CLI-07-EX006",
       "articleId": "IT-CLI-07",
-      "claimIds": ["IT-CLI-07-C002"],
+      "claimIds": [
+        "IT-CLI-07-C002"
+      ],
       "italian": "Ho visto della bella stoffa e ne ho comprata poca.",
       "swedish": "Jag såg ett fint tyg och köpte lite (av det).",
       "analysis": "ne ho comprata poca: stoffa är femininum singular; participet comprata kongruerar i femininum singular (-a).",
@@ -168,7 +242,353 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-01-EX001",
+      "articleId": "IT-CLI-01",
+      "claimIds": [
+        "IT-CLI-01-C001"
+      ],
+      "italian": "Non ti vedo da molto tempo e ti scriverò una lettera al più presto.",
+      "swedish": "Jag har inte sett dig på länge och jag ska skriva ett brev till dig så snart som möjligt.",
+      "analysis": "ti vedo / ti scriverò (proklis före finita verbformer).",
+      "context": "Proklitisk placering före finita verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-01-EX002",
+      "articleId": "IT-CLI-01",
+      "claimIds": [
+        "IT-CLI-01-C002"
+      ],
+      "italian": "Vorrei parlarti per spiegarti il motivo: guardami negli occhi!",
+      "swedish": "Jag skulle vilja tala med dig för att förklara skälet för dig: se mig i ögonen!",
+      "analysis": "parlarti (infinitiv med trunkerat -e); spiegarti; guardami (enklis till jakande imperativ).",
+      "context": "Enklitisk placering med hopskrivning.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-01-EX003",
+      "articleId": "IT-CLI-01",
+      "claimIds": [
+        "IT-CLI-01-C003"
+      ],
+      "italian": "Dammi il tuo numero e dimmi a che ora arrivi; digli di aspettare.",
+      "swedish": "Ge mig ditt nummer och säg mig vilken tid du kommer; säg till honom att vänta.",
+      "analysis": "Dammi (da' + mi med dubblerat m); dimmi (di' + mi); digli (di' + gli utan dubblering).",
+      "context": "Konsonantdubblering vid enstaviga imperativer.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-03-EX001",
+      "articleId": "IT-CLI-03",
+      "claimIds": [
+        "IT-CLI-03-C001"
+      ],
+      "italian": "Me lo ha detto ieri e te lo ripeterà domani senza dubbio.",
+      "swedish": "Han sa det till mig igår och han kommer att upprepa det för dig imorgon utan tvekan.",
+      "analysis": "Me lo (mi -> me framför lo); te lo (ti -> te framför lo).",
+      "context": "Vokalväxling i kluster.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-03-EX002",
+      "articleId": "IT-CLI-03",
+      "claimIds": [
+        "IT-CLI-03-C002"
+      ],
+      "italian": "A Giorgio glielo spiegherò io, ma anche a Lucia glielo dirò con calma.",
+      "swedish": "För Giorgio förklarar jag det själv, men även för Lucia säger jag det med lugn.",
+      "analysis": "glielo (sammansmält form för både maskulint gli och feminint le kombinerat med lo).",
+      "context": "Klustret glie- för maskulinum och femininum.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-03-EX003",
+      "articleId": "IT-CLI-03",
+      "claimIds": [
+        "IT-CLI-03-C003"
+      ],
+      "italian": "La lettera? Me l'ha spedita ieri e glieli ho mostrati subito.",
+      "swedish": "Brevet? Hon skickade det till mig igår och jag visade dem för honom genast.",
+      "analysis": "Me l'ha spedita (feminin participkongruens med la lettera); glieli ho mostrati (maskulin plural participkongruens).",
+      "context": "Participkongruens vid sammansatta kluster.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-ACCORDO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-04-EX001",
+      "articleId": "IT-CLI-04",
+      "claimIds": [
+        "IT-CLI-04-C001"
+      ],
+      "italian": "Lo posso fare subito oppure posso farlo domani con calma.",
+      "swedish": "Jag kan göra det genast eller så kan jag göra det imorgon i lugn och ro.",
+      "analysis": "Lo posso fare (klitisk klättring före modalverbet); posso farlo (enklis efter infinitiven).",
+      "context": "Valfri klitisk klättring vid modalverb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-04-EX002",
+      "articleId": "IT-CLI-04",
+      "claimIds": [
+        "IT-CLI-04-C002"
+      ],
+      "italian": "Lo comincio a capire adesso, ma ho promesso di farlo presto.",
+      "swedish": "Jag börjar förstå det nu, men jag har lovat att göra det snart.",
+      "analysis": "Lo comincio a capire (klättring tillåten vid aspektuellt verb); promesso di farlo (klättring blockerad vid promettere: inte *lo ho promesso di fare).",
+      "context": "Aspektuell klättring och deklarativa barriärer.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-04-EX003",
+      "articleId": "IT-CLI-04",
+      "claimIds": [
+        "IT-CLI-04-C003"
+      ],
+      "italian": "Mario ci è voluto andare subito (klättring med essere) / Mario ha voluto andarci subito (avere).",
+      "swedish": "Mario ville gå dit genast.",
+      "analysis": "ci è voluto andare (klättring gör att infinitivens krav på essere smittar av sig på modalverbet).",
+      "context": "Hjälpverbsväxling vid klitisk klättring.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-05-EX001",
+      "articleId": "IT-CLI-05",
+      "claimIds": [
+        "IT-CLI-05-C001"
+      ],
+      "italian": "Vai spesso a Roma? — Sì, ci vado ogni mese per motivi di lavoro.",
+      "swedish": "Åker du ofta till Rom? — Ja, jag åker dit varje månad av arbetsskäl.",
+      "analysis": "ci vado (lokativt ci ersätter rumsadverbialet a Roma).",
+      "context": "Lokativt ci som rumsadverbial.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-05-EX002",
+      "articleId": "IT-CLI-05",
+      "claimIds": [
+        "IT-CLI-05-C002"
+      ],
+      "italian": "Credi ai miracoli? — No, non ci credo affatto.",
+      "swedish": "Tror du på mirakel? — Nej, jag tror inte alls på det.",
+      "analysis": "non ci credo (ci ersätter prepositionskomplementet ai miracoli).",
+      "context": "Ci som argumentersättare för a + sak.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-05-EX003",
+      "articleId": "IT-CLI-05",
+      "claimIds": [
+        "IT-CLI-05-C003"
+      ],
+      "italian": "Pensi ancora a Giulia? — Sì, penso a lei tutti i giorni.",
+      "swedish": "Tänker du fortfarande på Giulia? — Ja, jag tänker på henne varje dag.",
+      "analysis": "penso a lei (toniskt pronomen för person; formen *ci penso är icke-standard vid personreferens).",
+      "context": "Begränsning: personkomplement kräver toniskt pronomen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-06-EX001",
+      "articleId": "IT-CLI-06",
+      "claimIds": [
+        "IT-CLI-06-C001"
+      ],
+      "italian": "C'è un problema grave nella rete e ci sono molti clienti in attesa.",
+      "swedish": "Det finns ett allvarligt problem i nätverket och det finns många kunder som väntar.",
+      "analysis": "C'è un problema (singularis); ci sono molti clienti (plural kongruens med postverbalt subjekt).",
+      "context": "Existentiellt esserci i singular och plural.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-06-EX002",
+      "articleId": "IT-CLI-06",
+      "claimIds": [
+        "IT-CLI-06-C002"
+      ],
+      "italian": "Per arrivare a Milano ci vogliono due ore, ma io ci metto solo un'ora e mezza.",
+      "swedish": "För att komma till Milano krävs det två timmar, men jag lägger ner bara en och en halv timme på det.",
+      "analysis": "ci vogliono due ore (opersonligt volerci i plural); ci metto (personligt metterci med subjektet io).",
+      "context": "Volerci kontra metterci för tidsåtgång.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-06-EX003",
+      "articleId": "IT-CLI-06",
+      "claimIds": [
+        "IT-CLI-06-C003"
+      ],
+      "italian": "C'ho una fame da lupi! (talspråk) vs Ho molta fame! (standardskrift).",
+      "swedish": "Jag är hungrig som en varg!",
+      "analysis": "C'ho (talspråkligt averci med aktualiserande ci; undviks i formell skrift).",
+      "context": "Aktualiserande ci med avere i talat register.",
+      "category": "canonical",
+      "register": "regional",
+      "source": "SRC-BERRUTO-1987",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-08-EX001",
+      "articleId": "IT-CLI-08",
+      "claimIds": [
+        "IT-CLI-08-C001"
+      ],
+      "italian": "Abbiamo discusso a lungo del contratto e ne riparleremo domani.",
+      "swedish": "Vi diskuterade avtalet länge och vi kommer att tala om det igen imorgon.",
+      "analysis": "ne riparleremo (ne ersätter prepositionskomplementet del contratto med di).",
+      "context": "Ne som ersättare för di + ämne.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-08-EX002",
+      "articleId": "IT-CLI-08",
+      "claimIds": [
+        "IT-CLI-08-C002"
+      ],
+      "italian": "È entrato in banca dieci minuti fa e ne è appena uscito.",
+      "swedish": "Han gick in i banken för tio minuter sedan och han har precis kommit ut därifrån.",
+      "analysis": "ne è uscito (ne ersätter rumsadverbialet dalla banca med da).",
+      "context": "Ne som ersättare för da + rörelse från plats.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-08-EX003",
+      "articleId": "IT-CLI-08",
+      "claimIds": [
+        "IT-CLI-08-C003"
+      ],
+      "italian": "Tutti hanno parlato di questa vicenda, ma nessuno ne ha riso.",
+      "swedish": "Alla talade om den här händelsen, men ingen skrattade åt det.",
+      "analysis": "ne ha riso (participet riso är oförändrat; icke-partitivt ne styr ingen participkongruens).",
+      "context": "Invariabelt particip vid icke-partitivt ne.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-PARTITIVO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

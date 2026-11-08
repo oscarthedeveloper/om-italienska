@@ -1,0 +1,191 @@
+---
+id: "IT-CLI-03"
+title: "Mi blir me: kombinationsformer"
+slug: "mi-blir-me-kombinationsformer"
+module: "CLI"
+wave: 2
+prerequisites: ["IT-CLI-01", "IT-CLI-02", "IT-PRO-03"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-CLI-03-C001", "IT-CLI-03-C002", "IT-CLI-03-C003"]
+sources: ["SRC-SERIANNI-1989", "SRC-SALVI-VANELLI-2004", "SRC-MAIDEN-2007", "SRC-TRECCANI-CLITICI"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-08"
+---
+
+# Mi blir me: kombinationsformer (I clitici combinati e la mutazione vocalica)
+
+## 1. Situation: Vad händer när två klitiska pronomen möts?
+
+När vi vill uttrycka både ett indirekt objekt ("till mig", "till dig") och ett direkt objekt ("det", "den", "dem") i samma sats – som i "han ger *mig det*", "jag säger *dig det*", "hon lånar *honom dem*" – måste två klitiska pronomen staplas intill varandra i ett **klitiskt kluster** (*clitico combinato*).
+
+I italienskan kan man dock inte bara ställa orden bredvid varandra i deras grundform (\**mi lo dice*, \**ti la do*). Så snart två klitika möts inträffar en regelbunden fonologisk och grafisk förvandling:
+- Varför förvandlas **mi, ti, si, ci, vi** till **me, te, se, ce, ve**?
+- Varför skrivs **me lo** som två ord, medan **glielo** obligatoriskt smälter samman till ett enda ord?
+- Varför används **glielo** även när mottagaren är en kvinna (till henne), trots att det enkla dativpronomenet heter *le*?
+- Och hur kongruerar perfekt particip när ett sådant kluster möter hjälpverbet *avere* (*me l'ha data* kontra *me l'ha dato*)?
+
+Denna artikel analyserar den exakta mekaniken bakom italienskans kombinerade klitika.
+
+---
+
+## 2. Kärnregel
+
+> **Kärnregel:**  
+> 1. **Vokalväxlingen -i $\rightarrow$ -e i första positionen:**  
+>    När dativ- eller reflexivpronomenen *mi, ti, si, ci, vi* placeras före ett ackusativpronomen i 3:e person (*lo, la, li, le*) eller partitivt *ne*, ändras deras slutvokal obligatoriskt till **-e**:  
+>    $$\text{mi} \rightarrow \textbf{me} \quad \text{ti} \rightarrow \textbf{te} \quad \text{si} \rightarrow \textbf{se} \quad \text{ci} \rightarrow \textbf{ce} \quad \text{vi} \rightarrow \textbf{ve}$$  
+>    Dessa skrivs som **två separata ord** framför finita verb:  
+>    *me lo dai*, *te la presto*, *se li compra*, *ce ne andiamo*, *ve lo prometto*.  
+> 2. **Klustret glie- (Sammansmältning och neutralisering):**  
+>    För 3:e person dativ smälter *gli* (till honom) och *le* (till henne) samman med efterföljande *lo, la, li, le, ne* via ett bindande *-e-* till **ett enda sammanskrivet ord**:  
+>    $$\textbf{glielo} \quad \textbf{gliela} \quad \textbf{glieli} \quad \textbf{gliele} \quad \textbf{gliene}$$  
+>    *Viktigt:* Den feminina distinktionen neutraliseras fullständigt: formen \**lelo* existerar inte. Att ge något till Anna heter lika fullt **glielo do** som att ge det till Mario!  
+> 3. **Participkongruens vid kombinerade klitika:**  
+>    I sammansatta tempus med *avere* måste perfekt particip obligatoriskt kongruera i genus och numerus med det **andra** pronomenet i klustret (det direkta ackusativobjektet):  
+>    *La mela? **Me l'ha data** Mario.* (fem. sing.)  
+>    *I libri? **Glieli ho mostrati** ieri.* (mask. plur.)
+
+---
+
+## 3. Analyserat grundexempel och strukturell analys
+
+Studera vokalväxlingen och participkongruensen i följande mening:
+
+```text
+La chiave,  te la porto  subito,  mentre i documenti  glieli ho già spediti.
+[Antecedent] [Dat+Ack]   [Verb]   [Konj]  [Antecedent]  [Dat+Ack(hopskr)] [Part-Kongr]
+(Nyckeln, den tar jag med till dig genast, medan dokumenten har jag redan skickat till honom/henne.)
+```
+
+### Morfosyntaktisk analys
+1. **te la porto:**  
+   - Dativet är *ti* (till dig), ackusativet är *la* (nyckeln, fem. sing.).  
+   - Framför *la* växlar *ti* till **te**.  
+   - Orden skrivs separat före det finita verbet *porto*.
+2. **glieli ho già spediti:**  
+   - Dativet är *gli/le* (till honom/henne), ackusativet är *li* (dokumenten, mask. plur.).  
+   - Pronomenen smälter samman till den enkla enheten **glieli**.  
+   - Hjälpverbet är *ho*, och eftersom det direkta objektet är maskulin pluralis (*li*), kongruerar participet obligatoriskt med ändelsen **-i**: **spediti**.
+
+---
+
+## 4. Den kompletta kombinationsmatrisen
+
+Tabellen nedan visar samtliga godkända italienska klusterbildningar:
+
+| Dativ / Reflexiv | + lo (mask. sing.) | + la (fem. sing.) | + li (mask. plur.) | + le (fem. plur.) | + ne (partitiv) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **mi** (till mig) | **me lo** | **me la** | **me li** | **me le** | **me ne** |
+| **ti** (till dig) | **te lo** | **te la** | **te li** | **te le** | **te ne** |
+| **gli / le** (till honom/henne) | **glielo** | **gliela** | **glieli** | **gliele** | **gliene** |
+| **si** (sig själv) | **se lo** | **se la** | **se li** | **se le** | **se ne** |
+| **ci** (till oss / dit) | **ce lo** | **ce la** | **ce li** | **ce le** | **ce ne** |
+| **vi** (till er) | **ve lo** | **ve la** | **ve li** | **ve le** | **ve ne** |
+
+### Observera noga:
+- Alla kombinationer i tabellen skrivs som **två separata ord** med mellanslag, **förutom raden med glie-**, som alltid skrivs ihop i ett enda ord.
+- Det finns inga former som \**melo*, \**telo*, \**celo* i italiensk standardortografi; att skriva ihop dem är ett stavfel.
+
+---
+
+## 5. Elision i sammansatta tempus: "me l'ha" vs "te la"
+
+När klustret slutar på singularformerna *lo* eller *la* framför en form av verbet *avere* som börjar på vokal (*ho, hai, ha, abbiamo, avete, hanno*), sker **elision**:
+
+```text
+me lo ha detto  -->  me l'ha detto
+te la ha data   -->  te l'ha data
+se lo è preso   -->  se l'è preso
+ce lo ha fatto  -->  ce l'ha fatto
+```
+
+### Pluralformerna li och le elideras aldrig!
+- *Me **li** ha dati* (inte \**me l'ha dati*).
+- *Te **le** ha mostrate* (inte \**te l'ha mostrate*).
+- *Glieli ha regalati* (ingen apostrof).
+
+---
+
+## 6. Kluster i enklis (hopskrivning efter verbet)
+
+När ett kluster fogas till en infinitiv, ett gerundium eller en imperativ, fästs **båda pronomenen i en obruten sekvens** vid verbets slut:
+
+### A. Vid infinitiv (slut-e faller bort)
+- *Devo dir**telo*** (*dire + te + lo*).
+- *Voleva regalar**gliela*** (*regalare + glie + la*).
+- *Spero di portar**vene*** (*portare + ve + ne*).
+
+### B. Vid jakande imperativ
+- *Di'**melo** subito!* (Säg mig det genast!)
+- *Porta**celi** a casa!* (Ta dem med till oss hem!)
+- *Compratelo!* (Köp det!)
+
+*Notera konsonantdubblering vid enstaviga imperativer:*  
+- *da' + me + lo $\rightarrow$ **dammelo!***
+- *fa' + me + lo $\rightarrow$ **fammelo!***
+- *di' + me + lo $\rightarrow$ **dimmelo!***
+
+---
+
+## 7. Övningar med didaktisk återkoppling
+
+### Övning 1: Vokalväxling i kluster
+`IT-CLI-03-Q001`  
+Vad händer med pronomenet *ti* när det kombineras med ackusativet *lo* före ett finit verb?
+- A) **Ti ändras till te och skrivs som två ord: Te lo dico.** *(Korrekt)*
+- B) Formen behålls som *ti lo*: *Ti lo dico*.
+- C) De smälter samman till ett enda ord: *Telo dico*.
+- D) *Lo* försvinner helt.
+
+*Förklaring:* När klitiska dativ- och reflexivpronomen (*mi, ti, si, ci, vi*) föregår *lo, la, li, le* eller *ne* ändras slutvokalen *-i* obligatoriskt till *-e*: *te lo dico*, *me ne vado*.
+
+### Övning 2: Klustret glie- i femininum
+`IT-CLI-03-Q002`  
+Hur uttrycks "Jag ger det till henne" med klitiskt kluster (*le + lo*)?
+- A) **Glielo do.** *(Korrekt)*
+- B) *Lelo do.*
+- C) *Le lo do.*
+- D) *Gliela do.*
+
+*Förklaring:* Kombinationen av 3:e person dativ och ackusativ smälter alltid samman till *glielo* (eller *gliela, glieli, gliele*). Formen är identisk för både maskulint *gli* och feminint *le*. Formen \**lelo* existerar inte i italienskan.
+
+---
+
+## 8. Svensk kontrast och fallgropar
+
+För svensktalande är klusterbildningen en av de mest intensiva grammatiska drillarna:
+
+1. **Den förbjudna formen "lelo":**  
+   Eftersom "till henne" heter *le*, konstruerar svenskar nästan reflexmässigt \**le lo do*. Detta är absolut förbjudet i italienskan: du **måste** använda **glielo do**, även om mottagaren är din mormor!
+2. **Ihopskrivning av me lo:**  
+   Skriv inte ihop \**melo do* eller \**telo do* som ett ord framför verbet. Det stavas alltid med mellanslag: **me lo do**, **te lo do**. Endast *glie-*-formerna skrivs ihop (*glielo*).
+3. **Glömd participkongruens:**  
+   I sammansatta tempus styrs participet av det andra pronomenet:  
+   *La macchina? Me **l'ha prestata** Mario* (inte \**prestato*).
+
+---
+
+## 9. Kulturell och historisk kontext
+
+Sammansmältningen av *gli* och *le* till det gemensamma *glielo* har sina rötter i fornflorentinskan. Redan under 1300-talet började dativformerna konvergera fonologiskt framför ackusativklitika för att undvika det svåruttalade klustret *le-lo*. 
+
+Detta historiska drag är en av de få punkter där italienskan helt har offrat en grammatisk genusdistinktion till förmån för fonetiskt flyt (*eufonia*).
+
+---
+
+## 10. Sammanfattning och källor
+
+### Sammanfattning
+- **Vokalväxling:** *mi, ti, si, ci, vi* blir **me, te, se, ce, ve** framför *lo, la, li, le, ne*. Skrivs som två separata ord (*me lo, te ne*).
+- **Glie-klustret:** *gli* och *le* smälter samman med *lo, la, li, le, ne* till ett enda ord: **glielo, gliela, glieli, gliele, gliene**. Representerar både maskulinum och femininum.
+- **Participkongruens:** Obligatorisk med det direkta objektet i klustret (*me l'ha data, glieli ho scritti*).
+- **Enklis:** Båda pronomenen fogas till verbets slut som en obruten enhet (*dirtelo, darmelo*).
+
+### Källhänvisningar
+- **Serianni, Luca (1989):** *Grammatica italiana*, kapitel VII, §§ 50–54 (I pronomi doppi o combinati).
+- **Salvi, Giampaolo & Vanelli, Laura (2004):** *Nuova grammatica italiana*, kapitel 4.3.3.
+- **Maiden, Martin & Robustelli, Cecilia (2007):** *A Reference Grammar of Modern Italian*, kapitel 8.3.2 (Combined clitics).
+- **Treccani:** *Enciclopedia dell'Italiano*, uppslagsordet "Clitici combinati".
