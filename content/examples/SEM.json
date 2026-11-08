@@ -1,0 +1,237 @@
+{
+  "examples": [
+    {
+      "exampleId": "EX-SEM-001",
+      "articleId": "IT-SEM-01",
+      "claimIds": [
+        "CLM-SEM-001"
+      ],
+      "italian": "Non lo vedo da molti mesi.",
+      "swedish": "Jag har inte sett honom på många månader.",
+      "context": "Direkt negation före klitisk ackusativ och finit verb.",
+      "analysis": "Partikeln non föregår proklitiska lo och verbet vedo."
+    },
+    {
+      "exampleId": "EX-SEM-002",
+      "articleId": "IT-SEM-01",
+      "claimIds": [
+        "CLM-SEM-002"
+      ],
+      "italian": "Non abbiamo ancora ricevuto la conferma.",
+      "swedish": "Vi har ännu inte fått bekräftelsen.",
+      "context": "Negering av sammansatt tempus.",
+      "analysis": "Non föregår hjälpverbet abbiamo; räckvidden omfattar hela predikatet."
+    },
+    {
+      "exampleId": "EX-SEM-003",
+      "articleId": "IT-SEM-01",
+      "claimIds": [
+        "CLM-SEM-003"
+      ],
+      "italian": "Abbiamo scelto non per interesse, ma per sincera convinzione.",
+      "swedish": "Vi valde inte av egenintresse, utan av uppriktig övertygelse.",
+      "context": "Konstituentnegation med kontrastivt ma.",
+      "analysis": "Non modifierar uteslutande prepositionsfrasen per interesse."
+    },
+    {
+      "exampleId": "EX-SEM-004",
+      "articleId": "IT-SEM-02",
+      "claimIds": [
+        "CLM-SEM-004"
+      ],
+      "italian": "Non abbiamo trovato nessuno in ufficio.",
+      "swedish": "Vi hittade ingen på kontoret.",
+      "context": "Postverbalt n-ord med obligatoriskt non.",
+      "analysis": "Nessuno efter verbet kräver non före abbiamo."
+    },
+    {
+      "exampleId": "EX-SEM-005",
+      "articleId": "IT-SEM-02",
+      "claimIds": [
+        "CLM-SEM-005"
+      ],
+      "italian": "Nessuno sa la risposta a questa domanda.",
+      "swedish": "Ingen vet svaret på denna fråga.",
+      "context": "Preverbalt n-ord i subjektsställning.",
+      "analysis": "Nessuno inleder satsen; partikeln non blockeras helt."
+    },
+    {
+      "exampleId": "EX-SEM-006",
+      "articleId": "IT-SEM-02",
+      "claimIds": [
+        "CLM-SEM-006"
+      ],
+      "italian": "Non dirò mai niente a nessuno.",
+      "swedish": "Jag kommer aldrig att säga något till någon.",
+      "context": "Flera n-ord i ackumulerad negativ konkordans.",
+      "analysis": "Non samverkar med mai, niente och a nessuno till en sammanhållen negation."
+    },
+    {
+      "exampleId": "EX-SEM-007",
+      "articleId": "IT-SEM-03",
+      "claimIds": [
+        "CLM-SEM-007"
+      ],
+      "italian": "Non ti devi mica preoccupare per noi.",
+      "swedish": "Du behöver verkligen inte oroa dig för oss.",
+      "context": "Presuppositionell negation i talspråk.",
+      "analysis": "Mica avvisar förutsättningen att mottagaren borde oroa sig."
+    },
+    {
+      "exampleId": "EX-SEM-008",
+      "articleId": "IT-SEM-03",
+      "claimIds": [
+        "CLM-SEM-008"
+      ],
+      "italian": "La situazione non è affatto chiara come sembra.",
+      "swedish": "Situationen är inte alls så klar som den verkar.",
+      "context": "Förstärkt negation med affatto.",
+      "analysis": "Affatto förstärker non è till total icke-klarhet."
+    },
+    {
+      "exampleId": "EX-SEM-009",
+      "articleId": "IT-SEM-03",
+      "claimIds": [
+        "CLM-SEM-009"
+      ],
+      "italian": "Non ha salutato neanche i suoi colleghi.",
+      "swedish": "Han hälsade inte ens på sina kollegor.",
+      "context": "Fokuserande negator postverbalt.",
+      "analysis": "Neanche fokuserar objektet och kräver non före ha salutato."
+    },
+    {
+      "exampleId": "EX-SEM-010",
+      "articleId": "IT-SEM-04",
+      "claimIds": [
+        "CLM-SEM-010"
+      ],
+      "italian": "Dubito che alcuno possa risolvere questo enigma.",
+      "swedish": "Jag tvivlar på att någon kan lösa denna gåta.",
+      "context": "NPI-element under tvivelsverb med subjunktiv.",
+      "analysis": "Alcuno licensieras i icke-affirmativ nedåtriktad kontext."
+    },
+    {
+      "exampleId": "EX-SEM-011",
+      "articleId": "IT-SEM-04",
+      "claimIds": [
+        "CLM-SEM-011"
+      ],
+      "italian": "Puoi chiamarmi a qualunque ora del giorno e della notte.",
+      "swedish": "Du kan ringa mig vilken tid som helst på dygnet.",
+      "context": "Fri-val-bestämmare i modal tillåtande sats.",
+      "analysis": "Qualunque indikerar full valfrihet över alla tidpunkter."
+    },
+    {
+      "exampleId": "EX-SEM-012",
+      "articleId": "IT-SEM-04",
+      "claimIds": [
+        "CLM-SEM-012"
+      ],
+      "italian": "Se mai avessi bisogno di aiuto, fammelo sapere.",
+      "swedish": "Om du någonsin skulle behöva hjälp, låt mig veta.",
+      "context": "Polaritetsadverbet mai i hypotetisk protasis.",
+      "analysis": "Mai fungerar som NPI i villkorssats ('någonsin', inte 'aldrig')."
+    },
+    {
+      "exampleId": "EX-SEM-013",
+      "articleId": "IT-SEM-05",
+      "claimIds": [
+        "CLM-SEM-013"
+      ],
+      "italian": "Aspettami qui finché non torno dall'ufficio.",
+      "swedish": "Vänta på mig här tills jag kommer tillbaka från kontoret.",
+      "context": "Expletiv negation med finché non.",
+      "analysis": "Non ger ingen negerande verkan; satsen betyder 'tills jag kommer tillbaka'."
+    },
+    {
+      "exampleId": "EX-SEM-014",
+      "articleId": "IT-SEM-05",
+      "claimIds": [
+        "CLM-SEM-014"
+      ],
+      "italian": "La riunione è durata più a lungo di quanto non avessimo previsto.",
+      "swedish": "Mötet varade längre än vad vi hade förutsett.",
+      "context": "Fakultativt expletivt non i komparativ bisats.",
+      "analysis": "Di quanto non avessimo previsto har samma sanningshalt som utan non."
+    },
+    {
+      "exampleId": "EX-SEM-015",
+      "articleId": "IT-SEM-05",
+      "claimIds": [
+        "CLM-SEM-015"
+      ],
+      "italian": "Temo che il treno non arrivi in ritardo.",
+      "swedish": "Jag är rädd att tåget kommer för sent.",
+      "context": "Fruktansverb med formell expletiv negation.",
+      "analysis": "Non uttrycker talarens apprehension inför händelsens inträffande."
+    },
+    {
+      "exampleId": "EX-SEM-016",
+      "articleId": "IT-SEM-06",
+      "claimIds": [
+        "CLM-SEM-016",
+        "CLM-SEM-017"
+      ],
+      "italian": "Non tutti gli invitati hanno confermato la loro presenza.",
+      "swedish": "Inte alla gäster har bekräftat sin närvaro.",
+      "context": "Partiell negation med universell kvantifikator.",
+      "analysis": "Negationen tar skop över tutti; några har bekräftat, andra inte."
+    },
+    {
+      "exampleId": "EX-SEM-017",
+      "articleId": "IT-SEM-06",
+      "claimIds": [
+        "CLM-SEM-018"
+      ],
+      "italian": "Ogni studente ha scelto un argomento diverso per la tesina.",
+      "swedish": "Varje student har valt ett eget ämne för uppsatsen.",
+      "context": "Distributiv kvantifiering med ogni.",
+      "analysis": "Ogni tvingar fram en distributiv tolkning per enskild individ."
+    },
+    {
+      "exampleId": "EX-SEM-018",
+      "articleId": "IT-SEM-06",
+      "claimIds": [
+        "CLM-SEM-018"
+      ],
+      "italian": "Tutti gli studenti hanno sollevato il tavolo insieme.",
+      "swedish": "Alla studenterna lyfte bordet tillsammans.",
+      "context": "Kollektiv tolkning med adverbialet insieme.",
+      "analysis": "Tutti tolkas som ett gemensamt kollektivt agerande."
+    },
+    {
+      "exampleId": "EX-SEM-019",
+      "articleId": "IT-SEM-07",
+      "claimIds": [
+        "CLM-SEM-019",
+        "CLM-SEM-021"
+      ],
+      "italian": "C'è una lettera per te sulla scrivania.",
+      "swedish": "Det finns ett brev till dig på skrivbordet.",
+      "context": "Existenssats med indefinit rema.",
+      "analysis": "C'è introducerar nytt referentobjekt (una lettera) i diskursen."
+    },
+    {
+      "exampleId": "EX-SEM-020",
+      "articleId": "IT-SEM-07",
+      "claimIds": [
+        "CLM-SEM-020"
+      ],
+      "italian": "Cerchiamo una guida turistica che conosca bene la città medievale.",
+      "swedish": "Vi söker en turistguide som känner till den medeltida staden väl.",
+      "context": "Icke-specifik referens med konjunktiv.",
+      "analysis": "Konjunktiven conosca markerar att personen ännu inte är identifierad."
+    },
+    {
+      "exampleId": "EX-SEM-021",
+      "articleId": "IT-SEM-07",
+      "claimIds": [
+        "CLM-SEM-019"
+      ],
+      "italian": "Il direttore ha ricevuto la lettera ieri mattina.",
+      "swedish": "Direktören mottog brevet igår morse.",
+      "context": "Bestämd unik referent i känd kontext.",
+      "analysis": "Bestämda artikeln il och la signalerar identifierbara entiteter."
+    }
+  ]
+}

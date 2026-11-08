@@ -1,0 +1,172 @@
+{
+  "claims": [
+    {
+      "claimId": "CLM-SEM-001",
+      "articleId": "IT-SEM-01",
+      "statement": "Satsnegationen non placeras obligatoriskt omedelbart före det finita verbet eller omedelbart före eventuella proklitiska pronomen.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§198-202"
+    },
+    {
+      "claimId": "CLM-SEM-002",
+      "articleId": "IT-SEM-01",
+      "statement": "Vid sammansatta verbformer med hjälpverb föregår non hjälpverbet och dess semantiska skop omfattar hela predikationen.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. III §1"
+    },
+    {
+      "claimId": "CLM-SEM-003",
+      "articleId": "IT-SEM-01",
+      "statement": "Konstituentnegation fokuserar ett enskilt satsled eller en syntaktisk kontrast, ofta realiserad som non... ma.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 2",
+      "section": "§2.2"
+    },
+    {
+      "claimId": "CLM-SEM-004",
+      "articleId": "IT-SEM-02",
+      "statement": "Italienskan tillämpar asymmetrisk negativ konkordans: postverbala n-ord kräver obligatoriskt non före det finita verbet.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. III §2"
+    },
+    {
+      "claimId": "CLM-SEM-005",
+      "articleId": "IT-SEM-02",
+      "statement": "När ett n-ord intar preverbal position som subjekt eller fokus blockeras partikeln non och verbet står ensamt.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. VII",
+      "section": "§212-215"
+    },
+    {
+      "claimId": "CLM-SEM-006",
+      "articleId": "IT-SEM-02",
+      "statement": "Flera postverbala n-ord kan samverka med non utan att upphäva varandra och ger en enda kumulativ negativ tolkning.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 2",
+      "section": "§2.2.3"
+    },
+    {
+      "claimId": "CLM-SEM-007",
+      "articleId": "IT-SEM-03",
+      "statement": "Partikeln mica fungerar som presuppositionell negator som tillbakavisar en antagen förväntan; postverbalt samverkar den med non, preverbalt utesluter den non.",
+      "sourceId": "SRC-CINQUE-1999",
+      "chapter": "Cap. 1",
+      "section": "§1.4"
+    },
+    {
+      "claimId": "CLM-SEM-008",
+      "articleId": "IT-SEM-03",
+      "statement": "Intensifierarna affatto och per niente förstärker negationens grad till absolut icke-giltighet och föregås normalt av non.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§205"
+    },
+    {
+      "claimId": "CLM-SEM-009",
+      "articleId": "IT-SEM-03",
+      "statement": "Fokuserade negatorer som neppure, nemmeno och neanche följer samma asymmetriska konkordansmönster som övriga n-ord.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. III §3"
+    },
+    {
+      "claimId": "CLM-SEM-010",
+      "articleId": "IT-SEM-04",
+      "statement": "Negativa polaritetselement (NPI) kräver en nedåtriktad (downward-entailing) miljö såsom negation, konditionalsats eller direkt fråga.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. III §4"
+    },
+    {
+      "claimId": "CLM-SEM-011",
+      "articleId": "IT-SEM-04",
+      "statement": "Fribestämmande element (free-choice items) som qualsiasi och qualunque betecknar godtyckligt urval och licensieras i modala och generiska kontexter.",
+      "sourceId": "SRC-TRECCANI-QUANTIFICATORI",
+      "chapter": "Voci di grammatica",
+      "section": "Quantificatori indefiniti"
+    },
+    {
+      "claimId": "CLM-SEM-012",
+      "articleId": "IT-SEM-04",
+      "statement": "Fri-val-element kan inte fungera som n-ord och uttrycker inte i sig själva negation utan universell potential.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 4",
+      "section": "§4.5"
+    },
+    {
+      "claimId": "CLM-SEM-013",
+      "articleId": "IT-SEM-05",
+      "statement": "Expletiv negation innebär att partikeln non saknar semantisk negationsverkan i temporala bisatser inledda med finché non.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§207"
+    },
+    {
+      "claimId": "CLM-SEM-014",
+      "articleId": "IT-SEM-05",
+      "statement": "I komparativa bisatser med più/meno di quanto uppträder ett fakultativt expletivt non som stilistisk markör utan att ändra satsens sanning.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. III §5"
+    },
+    {
+      "claimId": "CLM-SEM-015",
+      "articleId": "IT-SEM-05",
+      "statement": "Efter predikat som uttrycker fruktan (temere, aver paura) kan expletivt non i formellt register signalera befarad händelse.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§208"
+    },
+    {
+      "claimId": "CLM-SEM-016",
+      "articleId": "IT-SEM-06",
+      "statement": "Universella och existentiella kvantifikatorer kan interagera med negation och modalitet så att skopambiguitet uppstår.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. I",
+      "section": "Cap. IV §2"
+    },
+    {
+      "claimId": "CLM-SEM-017",
+      "articleId": "IT-SEM-06",
+      "statement": "Följden non tutti genererar en partiell negation (vissa gör inte), till skillnad från nessuno som anger universell negation (ingen gör).",
+      "sourceId": "SRC-TRECCANI-QUANTIFICATORI",
+      "chapter": "Voci di grammatica",
+      "section": "Portata e quantificazione"
+    },
+    {
+      "claimId": "CLM-SEM-018",
+      "articleId": "IT-SEM-06",
+      "statement": "Distributiv läsning (ciascuno, ogni) fördelar predikationen individuellt till varje element, till skillnad från kollektiv läsning med tutti insieme.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 4",
+      "section": "§4.6"
+    },
+    {
+      "claimId": "CLM-SEM-019",
+      "articleId": "IT-SEM-07",
+      "statement": "Nominalfrasens definithet styrs av artikelsystemet där bestämd artikel kodar unik identifierbarhet och obestämd artikel nyintroduktion.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. I",
+      "section": "Cap. III §1-2"
+    },
+    {
+      "claimId": "CLM-SEM-020",
+      "articleId": "IT-SEM-07",
+      "statement": "Specificitet skiljer mellan en känd individ i talarens medvetande och en godtycklig individ, vilket ofta markeras av modusskillnad i bisats.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 3",
+      "section": "§3.2"
+    },
+    {
+      "claimId": "CLM-SEM-021",
+      "articleId": "IT-SEM-07",
+      "statement": "Existenssatser bildas med lokativklitikan ci och verbet essere (c'è / ci sono) och presenterar ett obestämt tema postverbalt.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XI",
+      "section": "§92-94"
+    }
+  ]
+}

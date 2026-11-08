@@ -1,0 +1,412 @@
+{
+  "exercises": [
+    {
+      "exerciseId": "EXC-SEM-001",
+      "articleId": "IT-SEM-01",
+      "claimIds": [
+        "CLM-SEM-001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt placering av satsnegationen och klitiska pronomen.",
+      "prompt": "Hur översätts 'Jag ger det inte till honom' till italienska?",
+      "options": [
+        {
+          "text": "Non glielo do.",
+          "correct": true,
+          "feedback": "Korrekt! Partikeln non placeras omedelbart före det klitiska klustret glielo och verbet."
+        },
+        {
+          "text": "Glielo non do.",
+          "correct": false,
+          "feedback": "Felaktigt. Negationen non kan inte placeras mellan klitiska pronomen och verbet."
+        },
+        {
+          "text": "Do non glielo.",
+          "correct": false,
+          "feedback": "Felaktigt. Non kan inte placeras efter det finita verbet."
+        }
+      ],
+      "solution": "Non glielo do.",
+      "explanation": "Satsnegationen non föregår obligatoriskt proklitiska pronomen och det finita verbet."
+    },
+    {
+      "exerciseId": "EXC-SEM-002",
+      "articleId": "IT-SEM-01",
+      "claimIds": [
+        "CLM-SEM-003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera typen av negation i satsen.",
+      "prompt": "Vad är funktionen hos 'non' i: 'Ho ordinato non la carne, ma il pesce'?",
+      "options": [
+        {
+          "text": "Konstituentnegation (lednegation som fokuserar frasen 'la carne')",
+          "correct": true,
+          "feedback": "Korrekt! Negationen träffar endast objektet, inte hela satsens predikation."
+        },
+        {
+          "text": "Satsnegation som negerar hela påståendet",
+          "correct": false,
+          "feedback": "Felaktigt. Verbet ho ordinato är affirmativt."
+        },
+        {
+          "text": "Expletiv negation utan semantisk verkan",
+          "correct": false,
+          "feedback": "Felaktigt. Här finns ett reellt semantiskt avvisande av köttet."
+        }
+      ],
+      "solution": "Konstituentnegation (lednegation som fokuserar frasen 'la carne')",
+      "explanation": "När non föregår en nominalfras med ma negeras endast det specifika ledet."
+    },
+    {
+      "exerciseId": "EXC-SEM-003",
+      "articleId": "IT-SEM-02",
+      "claimIds": [
+        "CLM-SEM-004",
+        "CLM-SEM-005"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj den grammatiskt korrekta meningen med n-ord.",
+      "prompt": "Vilken mening är korrekt när subjektet är 'ingen'?",
+      "options": [
+        {
+          "text": "Nessuno è venuto alla riunione.",
+          "correct": true,
+          "feedback": "Korrekt! Preverbalt nessuno utesluter partikeln non."
+        },
+        {
+          "text": "Nessuno non è venuto alla riunione.",
+          "correct": false,
+          "feedback": "Felaktigt. Preverbalt n-ord tillåter inte non (dubbelnegationsfel)."
+        },
+        {
+          "text": "Non è venuto a nessuno.",
+          "correct": false,
+          "feedback": "Felaktigt. Subjektet ska inte ha prepositionen a."
+        }
+      ],
+      "solution": "Nessuno è venuto alla riunione.",
+      "explanation": "I preverbal position blockerar n-ordet partikeln non helt."
+    },
+    {
+      "exerciseId": "EXC-SEM-004",
+      "articleId": "IT-SEM-02",
+      "claimIds": [
+        "CLM-SEM-006"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera negationskonkordans med flera n-ord.",
+      "prompt": "Vad betyder: 'Non ho mai detto niente a nessuno'?",
+      "options": [
+        {
+          "text": "Jag har aldrig sagt något till någon.",
+          "correct": true,
+          "feedback": "Korrekt! Flera n-ord ackumuleras till en gemensam enkel negation i italienskan."
+        },
+        {
+          "text": "Jag har alltid sagt allting till alla.",
+          "correct": false,
+          "feedback": "Felaktigt. Negationerna tar inte ut varandra som i formell logik."
+        },
+        {
+          "text": "Jag har inte sagt ingenting till någon.",
+          "correct": false,
+          "feedback": "Felaktigt. Det är en felaktig bokstavlig översättning."
+        }
+      ],
+      "solution": "Jag har aldrig sagt något till någon.",
+      "explanation": "Italiensk negationskonkordans innebär att non + mai + niente + a nessuno samverkar kumulativt."
+    },
+    {
+      "exerciseId": "EXC-SEM-005",
+      "articleId": "IT-SEM-03",
+      "claimIds": [
+        "CLM-SEM-007"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt syntax för partikeln mica.",
+      "prompt": "Vilken formel är korrekt när mica står efter verbet?",
+      "options": [
+        {
+          "text": "Non + Verb + mica (t.ex. Non sono mica matto)",
+          "correct": true,
+          "feedback": "Korrekt! Postverbalt kräver mica partikeln non före verbet."
+        },
+        {
+          "text": "Verb + mica (t.ex. Sono mica matto)",
+          "correct": false,
+          "feedback": "Felaktigt. Postverbalt mica utan non är agrammatiskt i standarden."
+        },
+        {
+          "text": "Mica non + Verb (t.ex. Mica non sono matto)",
+          "correct": false,
+          "feedback": "Felaktigt. Preverbalt mica utesluter partikeln non."
+        }
+      ],
+      "solution": "Non + Verb + mica (t.ex. Non sono mica matto)",
+      "explanation": "Postverbalt kräver mica obligatoriskt non före verbet."
+    },
+    {
+      "exerciseId": "EXC-SEM-006",
+      "articleId": "IT-SEM-03",
+      "claimIds": [
+        "CLM-SEM-009"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt konstruktion med nemmeno.",
+      "prompt": "Hur uttrycks 'Inte ens Marco kom' på italienska?",
+      "options": [
+        {
+          "text": "Nemmeno Marco è venuto.",
+          "correct": true,
+          "feedback": "Korrekt! Preverbalt nemmeno fungerar utan non."
+        },
+        {
+          "text": "Nemmeno Marco non è venuto.",
+          "correct": false,
+          "feedback": "Felaktigt. Preverbalt nemmeno blockerar non."
+        },
+        {
+          "text": "È venuto non nemmeno Marco.",
+          "correct": false,
+          "feedback": "Felaktigt. Agrammatisk ordningsföljd."
+        }
+      ],
+      "solution": "Nemmeno Marco è venuto.",
+      "explanation": "Preverbala fokuserande negatorer kräver inte och tolererar inte non."
+    },
+    {
+      "exerciseId": "EXC-SEM-007",
+      "articleId": "IT-SEM-04",
+      "claimIds": [
+        "CLM-SEM-010"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bedöm licensiering av negativt polaritetselement.",
+      "prompt": "I vilken kontext kan ordet 'mai' betyda 'någonsin' utan negation?",
+      "options": [
+        {
+          "text": "I en villkorssats eller direkt ja/nej-fråga (t.ex. Se mai lo vedessi / Sei mai stato a Roma?)",
+          "correct": true,
+          "feedback": "Korrekt! Dessa miljöer är nedåtriktade (downward-entailing) och licensierar NPI."
+        },
+        {
+          "text": "I en positiv påståendesats i presens (t.ex. Marco mangia mai la mela)",
+          "correct": false,
+          "feedback": "Felaktigt. En positiv påståendesats licensierar inte NPI."
+        },
+        {
+          "text": "Endast i förfluten tid med passato remoto",
+          "correct": false,
+          "feedback": "Felaktigt. Tempus styr inte NPI-licensieringen på det sättet."
+        }
+      ],
+      "solution": "I en villkorssats eller direkt ja/nej-fråga (t.ex. Se mai lo vedessi / Sei mai stato a Roma?)",
+      "explanation": "NPI-ord som mai betyder 'någonsin' i icke-veridiska, nedåtriktade miljöer som frågor och villkor."
+    },
+    {
+      "exerciseId": "EXC-SEM-008",
+      "articleId": "IT-SEM-04",
+      "claimIds": [
+        "CLM-SEM-011",
+        "CLM-SEM-012"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan n-ord och fri-val-kvantifikator.",
+      "prompt": "Vad betyder: 'Puoi prendere qualsiasi treno'?",
+      "options": [
+        {
+          "text": "Du kan ta vilket tåg som helst (valfritt urval).",
+          "correct": true,
+          "feedback": "Korrekt! Qualsiasi uttrycker free choice, inte negation."
+        },
+        {
+          "text": "Du får inte ta något tåg alls.",
+          "correct": false,
+          "feedback": "Felaktigt. Qualsiasi är inte ett negativt ord."
+        },
+        {
+          "text": "Du måste ta alla tåg samtidigt.",
+          "correct": false,
+          "feedback": "Felaktigt. Det anger ett godtyckligt val av enskild enhet, inte kollektivitet."
+        }
+      ],
+      "solution": "Du kan ta vilket tåg som helst (valfritt urval).",
+      "explanation": "Qualsiasi är en fri-val-kvantifikator som licensieras i modala kontexter."
+    },
+    {
+      "exerciseId": "EXC-SEM-009",
+      "articleId": "IT-SEM-05",
+      "claimIds": [
+        "CLM-SEM-013"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera expletiv negation.",
+      "prompt": "Vad är den verkliga betydelsen av: 'Resta qui finché non arrivo'?",
+      "options": [
+        {
+          "text": "Stanna här tills jag kommer.",
+          "correct": true,
+          "feedback": "Korrekt! Partikeln non efter finché är expletiv och negerar inte ankomsten."
+        },
+        {
+          "text": "Stanna här så länge jag inte kommer.",
+          "correct": false,
+          "feedback": "Felaktigt. Finché non betyder 'tills', inte 'så länge som inte'."
+        },
+        {
+          "text": "Gå inte härifrån även om jag inte kommer.",
+          "correct": false,
+          "feedback": "Felaktigt. Satsen handlar om att vänta fram till ankomstpunkten."
+        }
+      ],
+      "solution": "Stanna här tills jag kommer.",
+      "explanation": "Finché non är ett idiomatiskt mönster med expletivt non som betecknar gränstidpunkten 'tills'."
+    },
+    {
+      "exerciseId": "EXC-SEM-010",
+      "articleId": "IT-SEM-05",
+      "claimIds": [
+        "CLM-SEM-014"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bedöm expletiv negation i komparativsatser.",
+      "prompt": "Vilken funktion fyller 'non' i: 'Costa più di quanto non pensassi'?",
+      "options": [
+        {
+          "text": "Det är en fakultativ expletiv negation som inte ändrar innebörden ('Det kostar mer än jag trodde').",
+          "correct": true,
+          "feedback": "Korrekt! I di quanto non är non rent stilistiskt och ändrar inte propositionens polaritet."
+        },
+        {
+          "text": "Det negerar tron, så att satsen betyder 'Det kostar mer än jag inte trodde'.",
+          "correct": false,
+          "feedback": "Felaktigt. Negationen är syntaktiskt expletiv och tolkas inte semantiskt."
+        },
+        {
+          "text": "Det gör hela meningen falsk.",
+          "correct": false,
+          "feedback": "Felaktigt. Meningen är fullständigt grammatisk och naturlig italienska."
+        }
+      ],
+      "solution": "Det är en fakultativ expletiv negation som inte ändrar innebörden ('Det kostar mer än jag trodde').",
+      "explanation": "I komparativa bisatser är non stilistiskt expletivt och likställt med konstruktionen utan non."
+    },
+    {
+      "exerciseId": "EXC-SEM-011",
+      "articleId": "IT-SEM-06",
+      "claimIds": [
+        "CLM-SEM-017"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj på partiell och universell negation.",
+      "prompt": "Vad innebär påståendet: 'Non tutti i colleghi sono d'accordo'?",
+      "options": [
+        {
+          "text": "Vissa kollegor håller med, men inte alla (partiell negation).",
+          "correct": true,
+          "feedback": "Korrekt! Non tutti innebär att negationen begränsar allmängiltigheten, inte att ingen håller med."
+        },
+        {
+          "text": "Ingen kollega håller med (total negation).",
+          "correct": false,
+          "feedback": "Felaktigt. Total negation hade uttryckts med Nessun collega è d'accordo."
+        },
+        {
+          "text": "Alla kollegor är oense.",
+          "correct": false,
+          "feedback": "Felaktigt. Det utesluter inte att flera faktiskt instämmer."
+        }
+      ],
+      "solution": "Vissa kollegor håller med, men inte alla (partiell negation).",
+      "explanation": "Skopet hos non tutti negerar universaliteten (¬∀x), vilket logiskt motsvarar ∃x(¬P(x))."
+    },
+    {
+      "exerciseId": "EXC-SEM-012",
+      "articleId": "IT-SEM-06",
+      "claimIds": [
+        "CLM-SEM-018"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan distributiv och kollektiv kvantifiering.",
+      "prompt": "Vilken mening uttrycker en obligatoriskt distributiv handling?",
+      "options": [
+        {
+          "text": "Ciascun partecipante ha ricevuto un premio individuale.",
+          "correct": true,
+          "feedback": "Korrekt! Ciascuno fördelar handlingen individuellt per enhet."
+        },
+        {
+          "text": "I partecipanti hanno sollevato il peso insieme.",
+          "correct": false,
+          "feedback": "Felaktigt. Insieme markerar en kollektiv handling."
+        },
+        {
+          "text": "Tutti i ragazzi si sono riuniti in piazza.",
+          "correct": false,
+          "feedback": "Felaktigt. Si sono riuniti är en kollektiv predikation."
+        }
+      ],
+      "solution": "Ciascun partecipante ha ricevuto un premio individuale.",
+      "explanation": "Ciascuno och ogni tvingar fram en distributiv läsning där varje enhet behandlas separat."
+    },
+    {
+      "exerciseId": "EXC-SEM-013",
+      "articleId": "IT-SEM-07",
+      "claimIds": [
+        "CLM-SEM-020"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj på specifik och icke-specifik referens via modus.",
+      "prompt": "Vad signalerar konjunktiv i: 'Cerco una casa che abbia tre camere'?",
+      "options": [
+        {
+          "text": "Att talaren söker vilken bostad som helst med dessa egenskaper (icke-specifik referens).",
+          "correct": true,
+          "feedback": "Korrekt! Konjunktiven markerar att referenten inte är en konkret redan utpekad bostad."
+        },
+        {
+          "text": "Att talaren redan har hittat en specifik bostad och tänker köpa den.",
+          "correct": false,
+          "feedback": "Felaktigt. För en specifik känd bostad används indikativ (che ha tre camere)."
+        },
+        {
+          "text": "Att det inte finns några bostäder med tre rum.",
+          "correct": false,
+          "feedback": "Felaktigt. Det uttrycker ett villkor eller ett önskemål vid sökning."
+        }
+      ],
+      "solution": "Att talaren söker vilken bostad som helst med dessa egenskaper (icke-specifik referens).",
+      "explanation": "I relativsatser efter indefinit objekt signalerar konjunktiv icke-specificitet och intensionalitet."
+    },
+    {
+      "exerciseId": "EXC-SEM-014",
+      "articleId": "IT-SEM-07",
+      "claimIds": [
+        "CLM-SEM-021"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bedöm nominalfrasens form i existenssatser.",
+      "prompt": "Vilken nominalfras är mest typisk som rema i en presentationssats med 'c'è'?",
+      "options": [
+        {
+          "text": "En indefinit nominalfras (t.ex. C'è una persona alla porta).",
+          "correct": true,
+          "feedback": "Korrekt! Existenssatser har en stark definithetseffekt (definiteness effect) och introducerar nya indefinita referenter."
+        },
+        {
+          "text": "Ett egennamn i bestämd form (t.ex. C'è il Marco).",
+          "correct": false,
+          "feedback": "Felaktigt. Definit nominalfras i existenssats kräver särskild listläsning."
+        },
+        {
+          "text": "Ett personligt pronomen i nominativ (t.ex. C'è io).",
+          "correct": false,
+          "feedback": "Felaktigt. C'è tar inte subjektspronomen på detta sätt (ci sono io)."
+        }
+      ],
+      "solution": "En indefinit nominalfras (t.ex. C'è una persona alla porta).",
+      "explanation": "Existenssatser introducerar prototypt nya indefinita referenter i diskursen."
+    }
+  ]
+}

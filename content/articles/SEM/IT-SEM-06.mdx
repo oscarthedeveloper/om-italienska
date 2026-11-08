@@ -1,0 +1,141 @@
+---
+id: "IT-SEM-06"
+title: "Kvantifiering och räckvidd"
+slug: "kvantifiering-och-rackvidd"
+moduleId: "SEM"
+wave: 4
+level: "B2"
+prerequisites: ["SYN", "MOD", "DET"]
+summary: "Kvantifikatorernas semantik och räckvidd (scope): universella och existentiella kvantifikatorer, interaktion med negation samt distributiva och kollektiva läsningar."
+reviewStatus: "drafted"
+---
+
+# Kvantifiering och räckvidd
+
+Kvantifiering berör hur språkliga uttryck anger omfånget eller antalet individer som en egenskap eller handling gäller för. Samspelet mellan **universella kvantifikatorer** (*tutti, ogni, ciascuno*), **existentiella kvantifikatorer** (*qualche, alcuni, uno*) och **negation** ger upphov till subtila semantiska räckviddsskillnader (*scope*).
+
+---
+
+## 1. Situation och funktion
+
+När flera kvantifierande element och operatorer förekommer i samma mening kan tolkningen skifta beroende på vilken operator som tar bredare räckvidd:
+
+> *Tutti gli studenti non hanno capito la lezione.*
+
+Denna sats kan betyda två vitt skilda saker:
+1. **Bred negation (partiell negation):** Inte alla studenter förstod lektionen (några förstod, andra inte).
+2. **Bred universell kvantifiering (total negation):** För varje student gäller att denne inte förstod lektionen (ingen förstod).
+
+Italienskan löser i tal och skrift denna tvetydighet genom specifik ordföljd, prosodi eller val av dedikerade kvantifikatorer.
+
+---
+
+## 2. Kärnregel
+
+1. **Partiell negation med *non tutti*:**
+   * För att otvetydigt uttrycka att "inte alla" omfattas placeras negationen *non* **före** den universella kvantifikatorn: *Non tutti gli studenti hanno capito*. Formell logik: $\neg \forall x P(x) \equiv \exists x \neg P(x)$.
+2. **Total negation med *nessuno*:**
+   * För att otvetydigt uttrycka att "ingen" omfattas används n-ordet *nessuno*: *Nessuno studente ha capito*. Formell logik: $\forall x \neg P(x) \equiv \neg \exists x P(x)$.
+3. **Distributiv kontra kollektiv läsning:**
+   * *Ogni* och *ciascuno* tvingar fram en **distributiv** tolkning (egenskapen tillskrivs varje individ enskilt: *Ciascun ragazzo ha comprato un biglietto* = varje person köpte sin egen biljett).
+   * *Tutti* tillåter både distributiv och **kollektiv** läsning (gruppen agerar som en samlad enhet: *Tutti i ragazzi hanno sollevato il pianoforte* = tillsammans bar de pianot).
+
+---
+
+## 3. Analyserat grundexempel
+
+Vi granskar en sats med partiell negation och universell kvantifikator:
+
+> **Non tutti gli invitati hanno confermato la loro presenza.**  
+> *(Inte alla gäster har bekräftat sin närvaro.)*
+
+* **Negation:** `Non` — Har bredare räckvidd än *tutti*.
+* **Universell kvantifikator:** `tutti` — Modiferar nominalfrasen *gli invitati*.
+* **Semantisk innebörd:** Det finns åtminstone en gäst som inte har bekräftat. Påståendet utesluter dock inte att flertalet faktiskt har bekräftat.
+* **Kontrast:** Hade satsen lytt *Nessun invitato ha confermato*, hade antalet bekräftelser varit noll.
+
+---
+
+## 4. Formellt mönster
+
+```
+Partiell negation (Inte alla):
+Non + tutti / tutte + [Substantiv] + [Verb]
+Exempel: Non tutti i mali vengono per nuocere.
+
+Total negation (Ingen):
+Nessuno / Nessuna + [Substantiv] + [Verb]
+Exempel: Nessun partecipante si è lamentato.
+
+Distributiv kvantifiering:
+Ogni / Ciascun(o/a) + [Substantiv i singular] + [Verb i singular]
+Exempel: Ogni casa ha un giardino privato.
+
+Kollektiv markering:
+Tutti + [Substantiv i plural] + [Verb i plural] + insieme / contemporaneamente
+Exempel: Tutti hanno collaborato al progetto insieme.
+```
+
+---
+
+## 5. Fördjupning
+
+Inom formell semantik och logisk form (LF) genomgår kvantifikatorer *Quantifier Raising* (QR), vilket etablerar deras relativa hierarki vid tolkningen.
+
+Vid satser som kombinerar en existentiell kvantifikator i subjektsposition och en universell i objektsposition (*Un medico ha visitato tutti i pazienti*) uppstår klassisk skopambiguitet:
+* **Existentiell > Universell ($\exists > \forall$):** Det finns en och samma läkare som har undersökt samtliga patienter.
+* **Universell > Existentiell ($\forall > \exists$):** För varje enskild patient finns det en läkare (eventuellt olika) som har utfört undersökningen.
+
+I italienskan signaleras preferensen för den ena läsningen ofta genom passivering (*Tutti i pazienti sono stati visitati da un medico* ger företräde åt $\forall > \exists$) eller genom användning av *ciascuno* (*...da un medico ciascuno*).
+
+---
+
+## 6. Kontrastiva exempel
+
+| Formulering | Räckvidd (Scope) | Logisk tolkning | Svensk motsvarighet |
+| :--- | :--- | :--- | :--- |
+| *Non tutti sanno sciare.* | Negation > Universell | Vissa kan åka skidor, andra inte. | Inte alla kan åka skidor. |
+| *Nessuno sa sciare.* | Universell > Negation | Noll personer kan åka skidor. | Ingen kan åka skidor. |
+| *Ogni studente ha letto un libro.* | Distributiv | Varje student läste en (egen) bok. | Varje student läste en bok. |
+| *Tutti hanno firmato una lettera.* | Kollektiv eller distributiv | Antingen ett gemensamt brev eller varsitt. | Alla undertecknade ett brev. |
+
+---
+
+## 7. Vanliga fallgropar
+
+* **Använda *tutti non* i stället för *nessuno*:** Att säga *\*Tutti i treni non partono* för att uttrycka "inga tåg avgår" leder till allvarlig tvetydighet eller felaktig tolkning ("vissa tåg avgår"). Rätt och otvetydigt är *Nessun treno parte*.
+* **Kongruensfel med *ogni* och *ciascuno*:** *Ogni* och *ciascuno* kombineras **alltid med singular**, aldrig med plural (*Ogni persona ha...*, inte *\*Ogni persone hanno...*).
+
+---
+
+## 8. Svensk kontrast
+
+Både svenska och italienska delar samma grundläggande logiska strukturer vid kvantifiering. En viktig stilistisk skillnad är dock att svenskan gärna placerar negation före subjektet i ledigt tal:
+* Svenska: *Inte alla ville komma.* = Italienska: *Non tutti volevano venire.*
+* Svenska: *Alla ville inte komma.* = Italienska: *Tutti non volevano venire* (ambiguöst) eller *Non tutti...*.
+
+På italienska är inledningen *Non tutti...* stilistiskt elegant och standardmässig i såväl formell skrift som ledigt talspråk.
+
+---
+
+## 9. Sammanfattande översikt
+
+| Kvantifikator | Typ | Numerus | Tolkningspreferens |
+| :--- | :--- | :--- | :--- |
+| *tutti / tutte* | Universell | Plural | Kollektiv eller distributiv |
+| *ogni* | Universell | Singular (invariabelt) | Strikt distributiv |
+| *ciascuno / -a* | Universell | Singular | Strikt distributiv |
+| *qualche* | Existentiell | Singular | Icke-specifik/specifik existens |
+| *alcuni / -e* | Existentiell | Plural | Partitiv existens |
+| *nessuno / -a* | Negativ | Singular | Total avsaknad |
+
+---
+
+## 10. Sammanfattning och källor
+
+Kvantifiering och räckvidd handlar om precision i logiska förhållanden. Genom medveten användning av ordföljd (*non tutti* kontra *nessuno*) och distinktionen mellan distributiva singularformer (*ogni/ciascuno*) och kollektiva pluralformer (*tutti*) undviks ambiguitet i italiensk textuppbyggnad.
+
+### Källor
+* Renzi, L., Salvi, G. & Cardinaletti, A. (red.) (2001). *Grande grammatica italiana di consultazione* (GGIC), vol. I, kap. IV (§2).
+* Salvi, G. & Vanelli, L. (2004). *Nuova grammatica italiana*, kap. 4 (§4.6).
+* Treccani Enciclopedia dell'Italiano (online). *Quantificatori*.
