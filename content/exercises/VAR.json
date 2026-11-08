@@ -347,6 +347,354 @@
       ],
       "solution": "Varorna säljs till kampanjpris / på rea (från tyskans Aktion).",
       "explanation": "'Azione' i kommersiell mening är ett kalklån från schweizertyska Aktion (erbjudande/rabatt)."
+    },
+    {
+      "exerciseId": "EXC-VAR-013",
+      "articleId": "IT-VAR-07",
+      "claimIds": [
+        "CLM-VAR-019"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera språkdrag i den italienska emigrationen.",
+      "prompt": "Vad är ett typiskt drag för s.k. 'italiese' i engelsktalande länder som USA och Australien?",
+      "options": [
+        {
+          "text": "Morfologisk integrering av engelska rötter med italienska böjningssuffix (t.ex. 'carro' för bil, 'fattoria' som kalk på factory).",
+          "correct": true,
+          "feedback": "Korrekt! Emigranterna anpassade engelska lånord till italienskans ljud- och formlära."
+        },
+        {
+          "text": "Att konsekvent tala 1300-talsflorentinska utan engelsk påverkan.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Fullständigt bortfall av italienska verb och uteslutande användning av latinska prepositioner.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Morfologisk integrering av engelska rötter med italienska böjningssuffix (t.ex. 'carro' för bil, 'fattoria' som kalk på factory).",
+      "explanation": "Emigrantspråk karakteriseras av kontaktbetingade kalker och hybridord mellan ursprungsspråket och det nya dominerande språket."
+    },
+    {
+      "exerciseId": "EXC-VAR-014",
+      "articleId": "IT-VAR-07",
+      "claimIds": [
+        "CLM-VAR-020"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kännetecken för italienskt ungdomsspråk.",
+      "prompt": "Vilken ordbildningsmekanism är särskilt produktiv i samtida italienskt ungdomsspråk?",
+      "options": [
+        {
+          "text": "Intensifierande prefix som mega-, super-, stra- och iper- samt lånord och metaforer.",
+          "correct": true,
+          "feedback": "Korrekt! Hyperboliska och intensifierande prefix är mycket frekventa i ungdomsspråk."
+        },
+        {
+          "text": "Konsekvent användning av latinska ablativformer.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Total avsaknad av adjektiv och adverb.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Intensifierande prefix som mega-, super-, stra- och iper- samt lånord och metaforer.",
+      "explanation": "Ungdomsspråket drivs av expressivitet, identitet och tillhörighet, vilket gynnar lekfulla och förstärkande prefix."
+    },
+    {
+      "exerciseId": "EXC-VAR-015",
+      "articleId": "IT-VAR-08",
+      "claimIds": [
+        "CLM-VAR-022"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bilda feminina yrkesbeteckningar enligt modern norm.",
+      "prompt": "Vilken form rekommenderar Accademia della Crusca för en kvinnlig borgmästare respektive kvinnlig minister?",
+      "options": [
+        {
+          "text": "la sindaca, la ministra",
+          "correct": true,
+          "feedback": "Korrekt! Dessa former följer italienskans naturliga böjningsmönster på -a för kvinnliga aktörer."
+        },
+        {
+          "text": "il sindaco donna, il ministro donna",
+          "correct": false,
+          "feedback": "Felaktigt. Crusca avråder från att använda 'donna' som apposition när regelbunden böjning är möjlig."
+        },
+        {
+          "text": "la sindachessa, la ministressa",
+          "correct": false,
+          "feedback": "Felaktigt. Suffixet -essa har ofta en lätt ironisk eller föråldrad klang i dessa fall."
+        }
+      ],
+      "solution": "la sindaca, la ministra",
+      "explanation": "Italiensk grammatik bildar regelbundet feminina substantiv på -a från maskulina på -o (sindaco -> sindaca, ministro -> ministra)."
+    },
+    {
+      "exerciseId": "EXC-VAR-016",
+      "articleId": "IT-VAR-08",
+      "claimIds": [
+        "CLM-VAR-024"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå debatten kring schwa och inkluderande skrift.",
+      "prompt": "Varför har förslaget att använda schwa (ə) som könsneutral slutvokal mött lingvistiskt motstånd i Italien?",
+      "options": [
+        {
+          "text": "Eftersom det saknar motsvarande fonem i standarditalienskan och bryter sönder det vokalbaserade kongruenssystemet för artiklar och adjektiv.",
+          "correct": true,
+          "feedback": "Korrekt! Italienskans rika kongruens gör att schwa skapar svårlösta fonetiska och morfologiska problem i tal."
+        },
+        {
+          "text": "Eftersom bokstaven ə är förbjuden enligt italiensk grundlag.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Eftersom det redan betyder plural på latin.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Eftersom det saknar motsvarande fonem i standarditalienskan och bryter sönder det vokalbaserade kongruenssystemet för artiklar och adjektiv.",
+      "explanation": "Språkvetare påpekar att schwa är svårt att uttala i standarditalienska och att det inte kan integreras naturligt i kongruenssystemet (*l' studentə bravə?)."
+    },
+    {
+      "exerciseId": "EXC-VAR-017",
+      "articleId": "IT-VAR-09",
+      "claimIds": [
+        "CLM-VAR-025"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera egenskaper hos 'italiano digitato'.",
+      "prompt": "Vad kännetecknar 'italiano digitato' (chatt, meddelanden och sociala medier)?",
+      "options": [
+        {
+          "text": "Det är en hybridform som kombinerar talspråklig spontanitet och snabbhet med skriftspråklig visualitet.",
+          "correct": true,
+          "feedback": "Korrekt! Det kallas ofta 'parlato-scritto' eller 'italiano trasmesso'."
+        },
+        {
+          "text": "Det är uteslutande skrivet på klassiskt latin.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Det förbjuder all användning av substantiv och artiklar.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Det är en hybridform som kombinerar talspråklig spontanitet och snabbhet med skriftspråklig visualitet.",
+      "explanation": "Digital kommunikation skapar nya semiotiska resurser där skriftlig text används för omedelbar synkron dialog."
+    },
+    {
+      "exerciseId": "EXC-VAR-018",
+      "articleId": "IT-VAR-09",
+      "claimIds": [
+        "CLM-VAR-027"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera meningsbyggnad i digitala meddelanden.",
+      "prompt": "Vilken syntaktisk struktur dominerar i snabb meddelandekommunikation?",
+      "options": [
+        {
+          "text": "Korta, fristående och ofta elliptiska satser (paratax och fragmentering) snarare än djupa bisatsträd.",
+          "correct": true,
+          "feedback": "Korrekt! Realtidskommunikation gynnar korta, modulära informationsblock."
+        },
+        {
+          "text": "Hypotaktiska perioder med upp till sju inbäddade konjunktivbisatser.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta förekommer i juridisk och litterär prosa, inte i chatt."
+        },
+        {
+          "text": "Bannlysning av alla former av frågesatser.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Korta, fristående och ofta elliptiska satser (paratax och fragmentering) snarare än djupa bisatsträd.",
+      "explanation": "Snabbmeddelanden förlitar sig på delad kontext och omedelbar feedback, vilket gör att formella bindeled kan sparas in."
+    },
+    {
+      "exerciseId": "EXC-VAR-019",
+      "articleId": "IT-VAR-10",
+      "claimIds": [
+        "CLM-VAR-028"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera burocratese (byråkratisk stil).",
+      "prompt": "Vad är ett typiskt drag för traditionell italiensk förvaltningsstil (burocratese)?",
+      "options": [
+        {
+          "text": "Överdriven nominalstil, passiva konstruktioner och tunga formella perifraser (t.ex. 'procedere alla verifica').",
+          "correct": true,
+          "feedback": "Korrekt! Byråkratstilen föredrar substantivkedjor och opersonliga uttryck."
+        },
+        {
+          "text": "Enkel syntax med korta huvudsatser och frekvent användning av slangord.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Frånvaro av underordnade bisatser och uteslutande användning av talspråksord.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Överdriven nominalstil, passiva konstruktioner och tunga formella perifraser (t.ex. 'procedere alla verifica').",
+      "explanation": "Burocratese kritiserades redan av Italo Calvino ('l'antilingua') för dess förmåga att dölja det konkreta budskapet bakom abstrakta substantiv."
+    },
+    {
+      "exerciseId": "EXC-VAR-020",
+      "articleId": "IT-VAR-10",
+      "claimIds": [
+        "CLM-VAR-030"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå principerna för administrativt klarspråk.",
+      "prompt": "Vad är målet med klarspråksreformerna (semplificazione del linguaggio amministrativo)?",
+      "options": [
+        {
+          "text": "Att göra myndighetstexter mer begripliga genom att använda aktiva verb, rak ordföljd och rensa bort onödiga klichéer.",
+          "correct": true,
+          "feedback": "Korrekt! Klarspråk ökar transparensen och medborgarnas delaktighet."
+        },
+        {
+          "text": "Att ersätta italienska med engelska i alla officiella dokument.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Att förbjuda all användning av skiljetecken och punkter.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Att göra myndighetstexter mer begripliga genom att använda aktiva verb, rak ordföljd och rensa bort onödiga klichéer.",
+      "explanation": "Semplificazione strävar efter att gå från krånglig nominalstil till tydlig, handlingsorienterad kommunikation."
+    },
+    {
+      "exerciseId": "EXC-VAR-021",
+      "articleId": "IT-VAR-11",
+      "claimIds": [
+        "CLM-VAR-032"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bedöm konstruktionen 'a me mi'.",
+      "prompt": "Hur bedömer modern lingvistik konstruktionen 'A me mi piace'?",
+      "options": [
+        {
+          "text": "Som en legitim talspråklig vänsterdislokation med klitisk resumptering för att markera topik, men olämplig i vårdad skrift.",
+          "correct": true,
+          "feedback": "Korrekt! Den fyller en specifik informationsstrukturell funktion i talat språk."
+        },
+        {
+          "text": "Som ett absolut grovt fel i alla register utan någon funktion.",
+          "correct": false,
+          "feedback": "Felaktigt. Denna föråldrade syn ignorerar satsens pragmatiska fokusstruktur."
+        },
+        {
+          "text": "Som den enda tillåtna formen i akademisk juridisk prosa.",
+          "correct": false,
+          "feedback": "Felaktigt. Den undviks i formell skrift."
+        }
+      ],
+      "solution": "Som en legitim talspråklig vänsterdislokation med klitisk resumptering för att markera topik, men olämplig i vårdad skrift.",
+      "explanation": "'A me mi' betonar samtalsämnet ('när det gäller mig') och bekräftas av klitikan *mi* i enlighet med talspråkets topikregler."
+    },
+    {
+      "exerciseId": "EXC-VAR-022",
+      "articleId": "IT-VAR-11",
+      "claimIds": [
+        "CLM-VAR-033"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå skillnaden mellan grammatikalitet och acceptabilitet.",
+      "prompt": "Vad innebär det att en språklig struktur har hög acceptabilitet men låg formalitetsgrad?",
+      "options": [
+        {
+          "text": "Att den används naturligt och förstås utan problem i vardagligt tal, men avråds i formella och officiella texter.",
+          "correct": true,
+          "feedback": "Korrekt! Acceptabilitet är beroende av kontext och genre."
+        },
+        {
+          "text": "Att den är helt obegriplig för alla modersmålstalare.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Att den endast kan uttalas av utbildade skådespelare.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Att den används naturligt och förstås utan problem i vardagligt tal, men avråds i formella och officiella texter.",
+      "explanation": "Språklig norm är inte en absolut dikotomi mellan rätt och fel, utan en skala av stilistisk lämplighet i olika situationer."
+    },
+    {
+      "exerciseId": "EXC-VAR-023",
+      "articleId": "IT-VAR-12",
+      "claimIds": [
+        "CLM-VAR-034"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå korpuslingvistikens roll i grammatikstudiet.",
+      "prompt": "Vad är CORIS/CODIS och vilken funktion fyller det i studiet av italienska?",
+      "options": [
+        {
+          "text": "En stor representativ textkorpus för skriven samtida italienska som används för att studera ords och konstruktioners faktiska frekvens och distribution.",
+          "correct": true,
+          "feedback": "Korrekt! Skapad vid Universitetet i Bologna som referenskorpus."
+        },
+        {
+          "text": "En italiensk lagbok som listar straff för felaktig grammatik.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Ett dialektalt lexikon enbart för sardiska ord.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "En stor representativ textkorpus för skriven samtida italienska som används för att studera ords och konstruktioners faktiska frekvens och distribution.",
+      "explanation": "Korpusar ger empirisk evidens för vilka konstruktioner som faktiskt används i olika genrer."
+    },
+    {
+      "exerciseId": "EXC-VAR-024",
+      "articleId": "IT-VAR-12",
+      "claimIds": [
+        "CLM-VAR-036"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Principer för vetenskaplig evidensredovisning.",
+      "prompt": "Varför bör en referensgrammatika specificera genre och korpusdata snarare än att bara skriva 'detta sägs i talspråk'?",
+      "options": [
+        {
+          "text": "Eftersom talspråk varierar kraftigt beroende på region, utbildning och grad av formalitet, vilket kräver exakta empiriska parametrar.",
+          "correct": true,
+          "feedback": "Korrekt! En vetenskaplig grammatik måste förankra påståenden i dokumenterad evidens."
+        },
+        {
+          "text": "Eftersom alla italienare talar exakt likadant i alla sammanhang.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Eftersom skriftligt språk inte har några grammatiska regler.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Eftersom talspråk varierar kraftigt beroende på region, utbildning och grad av formalitet, vilket kräver exakta empiriska parametrar.",
+      "explanation": "Exakt kontext- och frekvensredovisning är grunden för en deskriptivt tillförlitlig referensgrammatik."
     }
   ]
 }

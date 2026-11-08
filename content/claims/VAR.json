@@ -143,6 +143,150 @@
       "sourceId": "SRC-SERIANNI-1989",
       "chapter": "Cap. XV",
       "section": "§85-88"
+    },
+    {
+      "claimId": "CLM-VAR-019",
+      "articleId": "IT-VAR-07",
+      "statement": "Italienskan i diasporan uppvisar kontaktfenomen, förenklad morfosyntax och lånordskalker från lokala majoritetsspråk i Amerika och Australien.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 1",
+      "section": "§1.5"
+    },
+    {
+      "claimId": "CLM-VAR-020",
+      "articleId": "IT-VAR-07",
+      "statement": "Generationsväxlingar i samtida språkbruk präglas av ungdomsspråkets expressiva markörer, låneord och lekfulla affix.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 4",
+      "section": "§4.3"
+    },
+    {
+      "claimId": "CLM-VAR-021",
+      "articleId": "IT-VAR-07",
+      "statement": "Etnolekter och invandrarspråkliga varieteter i dagens Italien utvecklas mot stabiliserade varieteter med specifik prosodi och förenklad artikelanvändning.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 2",
+      "section": "§2.4"
+    },
+    {
+      "claimId": "CLM-VAR-022",
+      "articleId": "IT-VAR-08",
+      "statement": "Feminina yrkestitlar och ämbeten bildas med reguljära italienska morfologiska regler (-a, -essa, -trice: la sindaca, la ministra, la direttrice).",
+      "sourceId": "SRC-CRUSCA-FEMMINILE-PROFESSIONI",
+      "chapter": "Linee guida per l'uso del genere",
+      "section": "§1"
+    },
+    {
+      "claimId": "CLM-VAR-023",
+      "articleId": "IT-VAR-08",
+      "statement": "Övergripande maskulinum (maschile sovraesteso) förblir den vedertagna morfologiska standarden för ospecificerade eller könsblandade grupper i institutionell italienska.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. III",
+      "section": "§20-24"
+    },
+    {
+      "claimId": "CLM-VAR-024",
+      "articleId": "IT-VAR-08",
+      "statement": "Grafiska förslag som schwa (ə) och asterisk (*) möter starkt fonologiskt och morfologiskt motstånd på grund av italienskans vokalbaserade kongruenssystem.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 3",
+      "section": "§3.6"
+    },
+    {
+      "claimId": "CLM-VAR-025",
+      "articleId": "IT-VAR-09",
+      "statement": "Dator- och mobilmedierad kommunikation har skapat en hybridvarietet (italiano digitato / trasmesso) som kombinerar talspråklig snabbhet med skriftlig form.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 3",
+      "section": "§3.5"
+    },
+    {
+      "claimId": "CLM-VAR-026",
+      "articleId": "IT-VAR-09",
+      "statement": "I digitala snabbmeddelanden ersätter emojis, interpunktionella kedjor och versaler prosodisk intonation och mimik.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 7",
+      "section": "§7.4"
+    },
+    {
+      "claimId": "CLM-VAR-027",
+      "articleId": "IT-VAR-09",
+      "statement": "Syntaktisk fragmentering och utelämnande av underordnande konjunktioner präglar digital chattsyntax utan att upphäva grundläggande ordföljdsregler.",
+      "sourceId": "SRC-SABATINI-1987",
+      "chapter": "Cap. 2",
+      "section": "§2.3"
+    },
+    {
+      "claimId": "CLM-VAR-028",
+      "articleId": "IT-VAR-10",
+      "statement": "Administrativ och juridisk italienska (burocratese) kännetecknas av extrem nominalstil, arkaiska bindeled och kognitivt belastande periodbyggnad.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§210-215"
+    },
+    {
+      "claimId": "CLM-VAR-029",
+      "articleId": "IT-VAR-10",
+      "statement": "Akademisk och vetenskaplig prosa prioriterar passiva konstruktioner och si passivante för att anonymisera talaren och etablera vetenskaplig objektivitet.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 7",
+      "section": "§7.3"
+    },
+    {
+      "claimId": "CLM-VAR-030",
+      "articleId": "IT-VAR-10",
+      "statement": "Klarspråksreformer (semplificazione del linguaggio amministrativo) strävar efter att ersätta dunkla fraser med aktiva verb och kortare huvudsatsstrukturer.",
+      "sourceId": "SRC-SABATINI-1987",
+      "chapter": "Cap. 3",
+      "section": "§3.1"
+    },
+    {
+      "claimId": "CLM-VAR-031",
+      "articleId": "IT-VAR-11",
+      "statement": "Språklig norm i italienskan är inte statisk utan förhandlas kontinuerligt genom språkbrukarnas praxis och institutionell rådgivning (Accademia della Crusca).",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 8",
+      "section": "§8.1"
+    },
+    {
+      "claimId": "CLM-VAR-032",
+      "articleId": "IT-VAR-11",
+      "statement": "Konstruktionen 'a me mi' har utvecklats från ett fördömt dubbelfel till en erkänd informell topikalisering med klitiskt återupptagande.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. VII",
+      "section": "§38-40"
+    },
+    {
+      "claimId": "CLM-VAR-033",
+      "articleId": "IT-VAR-11",
+      "statement": "Grammatikalitet och acceptabilitet beror på texttyp, genre och social situation snarare än absoluta binära regler.",
+      "sourceId": "SRC-TRECCANI-GRAMMATICALITA",
+      "chapter": "Grammaticalità e norma",
+      "section": "§1"
+    },
+    {
+      "claimId": "CLM-VAR-034",
+      "articleId": "IT-VAR-12",
+      "statement": "Empirisk variationsforskning i italienska vilar på korpuslingvistiska databaser (som CORIS för skrift och LIP/KIParla för talat språk).",
+      "sourceId": "SRC-UNIBO-CORIS",
+      "chapter": "Struttura del corpus CORIS",
+      "section": "§1"
+    },
+    {
+      "claimId": "CLM-VAR-035",
+      "articleId": "IT-VAR-12",
+      "statement": "Frekvens och distributionsanalys i korpusar gör det möjligt att kvantitativt skilja lokala regionalismer från rikstäckande nystandard.",
+      "sourceId": "SRC-KIPARLA-CORPUS",
+      "chapter": "Il corpus di parlato KIParla",
+      "section": "§1"
+    },
+    {
+      "claimId": "CLM-VAR-036",
+      "articleId": "IT-VAR-12",
+      "statement": "En vetenskaplig referensgrammatika måste redovisa variationsbelägg med textgenre, geografi och register istället för ospecificerade talspråksgeneraliseringar.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 1",
+      "section": "§1.5"
     }
   ]
 }

@@ -197,6 +197,204 @@
       "swedish": "Schweizisk italienska: 'Söka en reservation för fyra'; Standard: 'prenotazione'.",
       "context": "Syntaktiskt och lexikalt kontaktfenomen i schweizisk italienska.",
       "analysis": "'Riservazione' används systematiskt i Ticino där Italien har 'prenotazione'."
+    },
+    {
+      "exampleId": "EX-VAR-019",
+      "articleId": "IT-VAR-07",
+      "claimIds": [
+        "CLM-VAR-019"
+      ],
+      "italian": "Italo-americano: 'Ho fatto la fattoria' (från eng. 'I did the farm' = 'Ho lavorato nella fattoria'); 'morga' för bolån (mortgage).",
+      "swedish": "Italoamerikanska: 'Ho fatto la fattoria'; 'morga' för bolån.",
+      "context": "Diasporaitalienska och engelsk kontaktpåverkan i USA.",
+      "analysis": "Kalkering och lexikala lån från engelska i italienska emigrantvarieteter."
+    },
+    {
+      "exampleId": "EX-VAR-020",
+      "articleId": "IT-VAR-07",
+      "claimIds": [
+        "CLM-VAR-020"
+      ],
+      "italian": "Giovanile: 'Quella festa è stata un botto assurdo, mi sono mega-divertito!'.",
+      "swedish": "Ungdomsspråk: 'Den där festen var helt galen, jag hade sjukt kul!'.",
+      "context": "Sociolekt och generationsvariation i italienskt ungdomsspråk.",
+      "analysis": "Prefixet mega- och det metaforiska substantivet botto kännetecknar expressivt ungdomsspråk."
+    },
+    {
+      "exampleId": "EX-VAR-021",
+      "articleId": "IT-VAR-07",
+      "claimIds": [
+        "CLM-VAR-021"
+      ],
+      "italian": "Varietà di contatto: 'Io domani va questura per fare rinnovo di permesso'.",
+      "swedish": "Kontaktvarietet: 'Jag imorgon går polisen för att förnya tillstånd'.",
+      "context": "Förenklad morfosyntax hos inlärare av italienska som andraspråk.",
+      "analysis": "Utelämnande av prepositioner och artikel samt generaliserad 3:e person av verbet."
+    },
+    {
+      "exampleId": "EX-VAR-022",
+      "articleId": "IT-VAR-08",
+      "claimIds": [
+        "CLM-VAR-022"
+      ],
+      "italian": "Uso moderno istituzionale: 'La sindaca di Roma e la ministra della Giustizia hanno aperto il convegno'.",
+      "swedish": "Modernt institutionellt bruk: 'Roms borgmästare (fem.) och justitieministern (fem.) öppnade konferensen'.",
+      "context": "Regelbundna feminina yrkesbeteckningar i modern italienska.",
+      "analysis": "Feminin bildning med -a (sindaca, ministra) i enlighet med Accademia della Cruscas riktlinjer."
+    },
+    {
+      "exampleId": "EX-VAR-023",
+      "articleId": "IT-VAR-08",
+      "claimIds": [
+        "CLM-VAR-023"
+      ],
+      "italian": "Forma tradizionale: 'I cittadini italiani aventi diritto di voto (include sia uomini sia donne)'.",
+      "swedish": "Traditionell form: 'De italienska medborgarna med rösträtt (omfattar både män och kvinnor)'.",
+      "context": "Övergripande maskulinum (maschile sovraesteso).",
+      "analysis": "Maskulinum pluralis fungerar traditionellt som könsneutral referens för hela medborgarkollektivet."
+    },
+    {
+      "exampleId": "EX-VAR-024",
+      "articleId": "IT-VAR-08",
+      "claimIds": [
+        "CLM-VAR-024"
+      ],
+      "italian": "Proposta sperimentale: 'Benvenutə a tuttə / Benvenut* a tutt*' vs standard 'Benvenuti a tutte e a tutti'.",
+      "swedish": "Experimentellt förslag: 'Benvenutə a tuttə' vs standard 'Benvenuti a tutte e a tutti'.",
+      "context": "Debatt om grafiskt schwa och dubbelnämning.",
+      "analysis": "Schwa möter svårigheter i uttal och kongruens, varför dubbelnämning är Cruscas rekommenderade norm."
+    },
+    {
+      "exampleId": "EX-VAR-025",
+      "articleId": "IT-VAR-09",
+      "claimIds": [
+        "CLM-VAR-025"
+      ],
+      "italian": "Messaggistica: 'Cm ti chiami? C vediamo dp x un caffè?'.",
+      "swedish": "Snabbmeddelande: 'Vad heter du? Ses vi efteråt för en fika?'.",
+      "context": "Digital avkortning och förkortningar i italiensk SMS- och chattsyntax.",
+      "analysis": "Vokalbortfall (cm, dp) och matematiska tecken (x = per) i informell mobilkommunikation."
+    },
+    {
+      "exampleId": "EX-VAR-026",
+      "articleId": "IT-VAR-09",
+      "claimIds": [
+        "CLM-VAR-026"
+      ],
+      "italian": "Chat moderna: 'Ma davvero??? Nooo non ci credo!! 😂❤️'.",
+      "swedish": "Modern chatt: 'Men verkligen??? Näää jag tror inte på det!! 😂❤️'.",
+      "context": "Interpunktion och emojis som substitut för intonation och mimik.",
+      "analysis": "Upprepade interpunktionstecken och emojis kompenserar för talspråklig prosodi i skriven form."
+    },
+    {
+      "exampleId": "EX-VAR-027",
+      "articleId": "IT-VAR-09",
+      "claimIds": [
+        "CLM-VAR-027"
+      ],
+      "italian": "Chat rapida: 'Arrivo tardi. Traffico pazzesco. Tu dove sei?'.",
+      "swedish": "Snabbchatt: 'Blir sen. Helt galen trafik. Var är du?'.",
+      "context": "Syntaktisk fragmentering och paratax i digital dialog.",
+      "analysis": "Utsagorna bryts upp i autonoma nominella och elliptiska satser."
+    },
+    {
+      "exampleId": "EX-VAR-028",
+      "articleId": "IT-VAR-10",
+      "claimIds": [
+        "CLM-VAR-028"
+      ],
+      "italian": "Burocratese: 'Al fine di consentire l'ottemperanza alle vigenti disposizioni in materia di smaltimento...'.",
+      "swedish": "Byråkratspråk: 'I syfte att möjliggöra efterlevnaden av gällande bestämmelser rörande avfallshantering...'.",
+      "context": "Extrem nominalstil och formella perifraser i italiensk förvaltningssvenska.",
+      "analysis": "Substantiviska kedjor och arkaiska prepositioner ('in materia di', 'al fine di') belastar satssyntaxen."
+    },
+    {
+      "exampleId": "EX-VAR-029",
+      "articleId": "IT-VAR-10",
+      "claimIds": [
+        "CLM-VAR-029"
+      ],
+      "italian": "Saggio accademico: 'Si è proceduto alla rilevazione dei dati mediante analisi statistica multivariata'.",
+      "swedish": "Akademisk uppsats: 'Datainsamlingen genomfördes medelst multivariat statistisk analys'.",
+      "context": "Opersonlig och passiv syntax i italiensk akademisk prosa.",
+      "analysis": "Reflexivt si (si è proceduto) anonymiserar forskaren och etablerar vetenskaplig distans."
+    },
+    {
+      "exampleId": "EX-VAR-030",
+      "articleId": "IT-VAR-10",
+      "claimIds": [
+        "CLM-VAR-030"
+      ],
+      "italian": "Semplificazione: 'Per rispettare le regole sui rifiuti...' (invece di 'Al fine di consentire l'ottemperanza...').",
+      "swedish": "Förenkling: 'För att följa reglerna om avfall...' (istället för 'I syfte att möjliggöra efterlevnaden...').",
+      "context": "Klarspråksreform i modern italiensk offentlig förvaltning.",
+      "analysis": "Aktiva verb och klara prepositionsfraser ökar begripligheten för allmänheten."
+    },
+    {
+      "exampleId": "EX-VAR-031",
+      "articleId": "IT-VAR-11",
+      "claimIds": [
+        "CLM-VAR-031"
+      ],
+      "italian": "Quesito alla Crusca: 'Si può dire \"scendere il cane\"?' -> Crusca: 'Forma transitiva regionale ammessa solo in usi popolari locali, sconsigliata nello standard'.",
+      "swedish": "Fråga till Crusca: 'Kan man säga \"scendere il cane\" (gå ner med hunden)?' -> Crusca avråder i standardspråk.",
+      "context": "Språklig normprövning hos Accademia della Crusca.",
+      "analysis": "Språkakademin bedömer och nyanserar regionala transitiveringar mot neutral standard."
+    },
+    {
+      "exampleId": "EX-VAR-032",
+      "articleId": "IT-VAR-11",
+      "claimIds": [
+        "CLM-VAR-032"
+      ],
+      "italian": "Colloquiale: 'A me mi piace la musica'; Standard formale: 'A me piace la musica' / 'Mi piace la musica'.",
+      "swedish": "Vardagligt: 'Mig mig behagar musiken'; Standard: 'Jag gillar musiken'.",
+      "context": "Topikalisering och 'a me mi' i modernt språkbruk.",
+      "analysis": "Konstruktionen 'a me mi' accepteras idag som en funktionell talspråklig vänsterdislokation, men undviks i formell skrift."
+    },
+    {
+      "exampleId": "EX-VAR-033",
+      "articleId": "IT-VAR-11",
+      "claimIds": [
+        "CLM-VAR-033"
+      ],
+      "italian": "Giudizio: 'L'accordo a senso (\"la maggior parte sono venuti\") è accettato nell'uso giornalistico ma evitato nella prosa formale'.",
+      "swedish": "Bedömning: 'Semantisk kongruens (\"majoriteten kom\") accepteras i pressprosa men undviks i formell text'.",
+      "context": "Gradvis acceptabilitet beroende på genre och register.",
+      "analysis": "Grammatikalitet är inte binärt utan relativt till kontext och textgenre."
+    },
+    {
+      "exampleId": "EX-VAR-034",
+      "articleId": "IT-VAR-12",
+      "claimIds": [
+        "CLM-VAR-034"
+      ],
+      "italian": "CORIS/CODIS: 150 milioni di parole di italiano scritto contemporaneo, suddiviso per generi (stampa, narrativa, prosa scientifica).",
+      "swedish": "CORIS/CODIS: 150 miljoner ord samtida skriven italienska, uppdelat på genrer.",
+      "context": "Korpuslingvistisk evidensbas vid Università di Bologna.",
+      "analysis": "Möjliggör statistiskt säkerställd analys av faktiskt språkbruk och konstruktioners frekvens."
+    },
+    {
+      "exampleId": "EX-VAR-035",
+      "articleId": "IT-VAR-12",
+      "claimIds": [
+        "CLM-VAR-035"
+      ],
+      "italian": "KIParla: Corpus di parlato spontaneo a Bologna e Torino per studiare l'italiano dell'uso medio in contesti universitari e informali.",
+      "swedish": "KIParla: Korpus av spontant talspråk i Bologna och Turin för att studera talspråk i universitets- och vardagsmiljö.",
+      "context": "Talspråkskorpus för sociolingvistisk analys.",
+      "analysis": "Dokumenterar faktiska dislokationer, bindeled och talspråksmarkörer i realtid."
+    },
+    {
+      "exampleId": "EX-VAR-036",
+      "articleId": "IT-VAR-12",
+      "claimIds": [
+        "CLM-VAR-036"
+      ],
+      "italian": "Metodologia: 'La dislocazione a sinistra di oggetto diretto è attestata nell'85% dei campioni di parlato informale (LIP), contro il 4% nei saggi scientifici (CORIS)'.",
+      "swedish": "Metod: 'Vänsterdislokation av direkt objekt är belagd i 85 % av informella talprov mot 4 % i vetenskapliga essäer'.",
+      "context": "Kvantitativ distribution av syntaktiska konstruktioner.",
+      "analysis": "Visar att vetenskaplig grammatik måste koppla syntaktiska drag till empirisk distributionsdata."
     }
   ]
 }
