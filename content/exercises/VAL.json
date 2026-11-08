@@ -505,6 +505,349 @@
       ],
       "solution": "i miei amici (det är vännerna som saknas för mig i dativ 'mi')",
       "explanation": "I den affektiva konstruktionen 'mi manchi / mi mancano' är den saknade parten syntaktiskt subjekt, medan 'mi' är dativobjekt."
+    },
+    {
+      "exerciseId": "IT-VAL-07-Q001",
+      "articleId": "IT-VAL-07",
+      "claimIds": [
+        "IT-VAL-07-C001",
+        "IT-VAL-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Subjektskongruens vid piacere.",
+      "prompt": "Vilken mening är grammatiskt korrekt konstruerad: 'A me ___ questi libri'?",
+      "options": [
+        {
+          "text": "piacciono (verbet kongruerar med det plurala subjektet 'questi libri')",
+          "correct": true,
+          "feedback": "Korrekt! Subjektet är 'questi libri', vilket kräver verbformen piacciono i plural."
+        },
+        {
+          "text": "piace (singular)",
+          "correct": false,
+          "feedback": "Fel. 'Questi libri' är plural och styr verbet."
+        },
+        {
+          "text": "piaccio",
+          "correct": false,
+          "feedback": "Fel. 'A me' är dativ, inte subjekt."
+        },
+        {
+          "text": "piacciamo",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "piacciono (verbet kongruerar med det plurala subjektet 'questi libri')",
+      "explanation": "Vid verbet piacere är den omtyckta företeelsen grammatiskt subjekt och styr verbets kongruens; 'questi libri' kräver 3:e person plural 'piacciono'."
+    },
+    {
+      "exerciseId": "IT-VAL-07-Q002",
+      "articleId": "IT-VAL-07",
+      "claimIds": [
+        "IT-VAL-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hjälpverb och particip vid piacere i dåtid.",
+      "prompt": "Hur konstrueras dåtidsformen för 'Mi piace questa canzone' i passato prossimo?",
+      "options": [
+        {
+          "text": "Mi è piaciuta questa canzone. (ausiliare essere + participkongruens i femininum singular)",
+          "correct": true,
+          "feedback": "Korrekt! Piacere tar alltid essere och participet kongruerar med subjektet 'questa canzone'."
+        },
+        {
+          "text": "Mi ha piaciuto questa canzone.",
+          "correct": false,
+          "feedback": "Fel. Piacere kan inte ta avere."
+        },
+        {
+          "text": "Ho piaciuto questa canzone.",
+          "correct": false,
+          "feedback": "Fel. Omvänd struktur med dativ krävs."
+        },
+        {
+          "text": "Mi è piaciuto questa canzone.",
+          "correct": false,
+          "feedback": "Fel. Participet måste kongruera i femininum: piaciuta."
+        }
+      ],
+      "solution": "Mi è piaciuta questa canzone. (ausiliare essere + participkongruens i femininum singular)",
+      "explanation": "Verbet piacere tar alltid hjälperbet essere i sammansatta tempus, och participet kongruerar obligatoriskt med subjektet (canzone -> piaciuta)."
+    },
+    {
+      "exerciseId": "IT-VAL-08-Q001",
+      "articleId": "IT-VAL-08",
+      "claimIds": [
+        "IT-VAL-08-C001",
+        "IT-VAL-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Predikatsfyllnadens kongruens vid essere.",
+      "prompt": "Vilken form av adjektivet krävs i meningen: 'Le decisioni del consiglio sono state ___'?",
+      "options": [
+        {
+          "text": "rapide (femininum plural för att kongruera med le decisioni)",
+          "correct": true,
+          "feedback": "Korrekt! Predikatsfyllnaden kongruerar fullt ut i genus och numerus med subjektet."
+        },
+        {
+          "text": "rapido (maskulinum singular)",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "rapidi (maskulinum plural)",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "rapida (femininum singular)",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "rapide (femininum plural för att kongruera med le decisioni)",
+      "explanation": "Predikatsfyllnaden (adjektivet) efter kopulaverbet essere kongruerar obligatoriskt i genus och numerus med subjektet."
+    },
+    {
+      "exerciseId": "IT-VAL-08-Q002",
+      "articleId": "IT-VAL-08",
+      "claimIds": [
+        "IT-VAL-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiering av semikopulativa verb.",
+      "prompt": "I vilken av följande meningar fungerar verbet som ett semikopulativt verb (verbo semipredicativo)?",
+      "options": [
+        {
+          "text": "Il cielo è diventato improvvisamente scuro.",
+          "correct": true,
+          "feedback": "Korrekt! 'Diventare' binder subjektet till adjektivpredikativet 'scuro'."
+        },
+        {
+          "text": "Il ragazzo ha mangiato una mela.",
+          "correct": false,
+          "feedback": "Fel. Mangiare är ett fullbetydande transitivt verb."
+        },
+        {
+          "text": "Marco dorme profondamente.",
+          "correct": false,
+          "feedback": "Fel. Dormire är ett fullbetydande intransitivt verb."
+        },
+        {
+          "text": "La nave è arrivata in porto.",
+          "correct": false,
+          "feedback": "Fel. Arrivare är ett inackusativt rörelseverb."
+        }
+      ],
+      "solution": "Il cielo è diventato improvvisamente scuro.",
+      "explanation": "Verbet diventare är ett semikopulativt förändringsverb som kräver ett predikativ (scuro) för att bilda en fullständig sats."
+    },
+    {
+      "exerciseId": "IT-VAL-09-Q001",
+      "articleId": "IT-VAL-09",
+      "claimIds": [
+        "IT-VAL-09-C001",
+        "IT-VAL-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Objektspredikativ vid estimativa verb.",
+      "prompt": "I satsen 'Tutti ritengono Maria colpevole', vilken syntaktisk funktion har ordet 'colpevole'?",
+      "options": [
+        {
+          "text": "Complemento predicativo dell'oggetto (objektspredikativ som bestämmer Maria)",
+          "correct": true,
+          "feedback": "Korrekt! Colpevole är ett objektspredikativ som via verbet ritenere tillskriver Maria en egenskap."
+        },
+        {
+          "text": "Complemento predicativo del soggetto",
+          "correct": false,
+          "feedback": "Fel. Subjektet är Tutti."
+        },
+        {
+          "text": "Complemento di modo",
+          "correct": false,
+          "feedback": "Fel. Det är ett adjektiviskt predikativ."
+        },
+        {
+          "text": "Oggetto diretto",
+          "correct": false,
+          "feedback": "Fel. Direkt objekt är Maria."
+        }
+      ],
+      "solution": "Complemento predicativo dell'oggetto (objektspredikativ som bestämmer Maria)",
+      "explanation": "Ett predikativ som bestämmer det direkta ackusativobjektet kallas complemento predicativo dell'oggetto."
+    },
+    {
+      "exerciseId": "IT-VAL-09-Q002",
+      "articleId": "IT-VAL-09",
+      "claimIds": [
+        "IT-VAL-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Passivering av objektspredikativ.",
+      "prompt": "När satsen 'Hanno eletto Paolo presidente' passiveras, vad blir resultatet?",
+      "options": [
+        {
+          "text": "Paolo è stato eletto presidente. (presidente blir subjektspredikativ)",
+          "correct": true,
+          "feedback": "Korrekt! Vid passivering upphöjs objektet Paolo till subjekt, varvid objektspredikativet blir subjektspredikativ."
+        },
+        {
+          "text": "Presidente è stato eletto Paolo.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "È stato eletto a Paolo presidente.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Paolo ha eletto presidente.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Paolo è stato eletto presidente. (presidente blir subjektspredikativ)",
+      "explanation": "I passiv form transformeras det tidigare objektspredikativet till ett subjektspredikativ (complemento predicativo del soggetto)."
+    },
+    {
+      "exerciseId": "IT-VAL-11-Q001",
+      "articleId": "IT-VAL-11",
+      "claimIds": [
+        "IT-VAL-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kasustilldelning vid intransitiv infinitiv med lasciare.",
+      "prompt": "Hur ersätts 'Marco' med ett klitiskt pronomen i satsen: 'Lascio parlare Marco'?",
+      "options": [
+        {
+          "text": "Lo lascio parlare. (ackusativklitika lo)",
+          "correct": true,
+          "feedback": "Korrekt! Eftersom parlare är intransitivt realiseras agenten som ackusativobjekt."
+        },
+        {
+          "text": "Gli lascio parlare. (dativklitika gli)",
+          "correct": false,
+          "feedback": "Fel. Dativ används endast om infinitiven redan har ett eget ackusativobjekt."
+        },
+        {
+          "text": "Ne lascio parlare.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Ci lascio parlare.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Lo lascio parlare. (ackusativklitika lo)",
+      "explanation": "Vid intransitiv infinitiv under lasciare (och fare) tilldelas agenten direkt ackusativobjektsstatus (lo/la/li/le)."
+    },
+    {
+      "exerciseId": "IT-VAL-11-Q002",
+      "articleId": "IT-VAL-11",
+      "claimIds": [
+        "IT-VAL-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kasustilldelning vid transitiv infinitiv med lasciare.",
+      "prompt": "Hur ersätts 'Marco' med ett klitiskt pronomen i satsen: 'Lascio leggere il libro a Marco'?",
+      "options": [
+        {
+          "text": "Gli lascio leggere il libro. (dativklitika gli)",
+          "correct": true,
+          "feedback": "Korrekt! Eftersom infinitiven har ett eget ackusativobjekt (il libro), tilldelas agenten dativ (gli)."
+        },
+        {
+          "text": "Lo lascio leggere il libro.",
+          "correct": false,
+          "feedback": "Fel. Två ackusativer är inte tillåtna i denna konstruktion."
+        },
+        {
+          "text": "Ne lascio leggere il libro.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Lascio leggergli il libro.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Gli lascio leggere il libro. (dativklitika gli)",
+      "explanation": "När infinitiven är transitiv och ackusativplatsen är upptagen, tvingas agenten in i dativpositionen (gli/le/a Marco)."
+    },
+    {
+      "exerciseId": "IT-VAL-12-Q001",
+      "articleId": "IT-VAL-12",
+      "claimIds": [
+        "IT-VAL-12-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Aspektkrav i pseudorelativ sats vid perceptionsverb.",
+      "prompt": "I den pseudorelativa konstruktionen efter ett perceptionsverb ('Ho visto Marco che ___'), vilket tempus krävs för att uttrycka pågående observation?",
+      "options": [
+        {
+          "text": "usciva (imperfetto indicativo som uttrycker öppen pågående process)",
+          "correct": true,
+          "feedback": "Korrekt! Pseudorelativa satser kräver imperfektiv aspekt (presens eller imperfetto)."
+        },
+        {
+          "text": "uscì (passato remoto)",
+          "correct": false,
+          "feedback": "Fel. Passato remoto är perfektivt och blockerat i pseudorelativ sats."
+        },
+        {
+          "text": "è uscito (passato prossimo)",
+          "correct": false,
+          "feedback": "Fel. Perfektiva dåtidstempus blockeras här."
+        },
+        {
+          "text": "fosse uscito (congiuntivo trapassato)",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "usciva (imperfetto indicativo som uttrycker öppen pågående process)",
+      "explanation": "Den pseudorelativa konstruktionen förmedlar en direkt observerad pågående process och kräver obligatoriskt imperfektiv aspekt (imperfetto eller presens)."
+    },
+    {
+      "exerciseId": "IT-VAL-12-Q002",
+      "articleId": "IT-VAL-12",
+      "claimIds": [
+        "IT-VAL-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Pronominalisering vid perceptionsverb.",
+      "prompt": "Hur pronominaliseras 'Maria' med klitiskt pronomen i meningen: 'Ho visto Maria attraversare la strada'?",
+      "options": [
+        {
+          "text": "L'ho vista attraversare la strada. (ackusativklitika la med participkongruens vista)",
+          "correct": true,
+          "feedback": "Korrekt! Maria fungerar som ackusativobjekt till perceptionsverbet, vilket utlöser participkongruens l'ho vista."
+        },
+        {
+          "text": "Le ho visto attraversare la strada. (dativklitika le)",
+          "correct": false,
+          "feedback": "Fel. Perceptionsverb tar inte dativobjekt här."
+        },
+        {
+          "text": "Ne ho vista attraversare la strada.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Ho vistola attraversare.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "L'ho vista attraversare la strada. (ackusativklitika la med participkongruens vista)",
+      "explanation": "Subjektet till infinitiven under ett perceptionsverb blir ackusativobjekt och pronominaliseras med lo/la/li/le, vilket framför avere tvingar fram participkongruens (l'ho vista)."
     }
   ]
 }

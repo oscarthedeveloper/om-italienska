@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Fas 4, Batch 28 avslutad (Modul VAL Del 1 klar: IT-VAL-01..06 — 176 artiklar validerade!)
+Uppdaterad: 8 november 2026 · Etapp: Fas 4, Batch 29 avslutad (Modul VAL Del 2 klar: IT-VAL-07,08,09,11,12 — 181 artiklar validerade!)
 
 ## 1. Övergripande lägesbild
 
@@ -8,8 +8,8 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 4, Batch 28 avslutad (Modul VAL Del 1 
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 4 (Produktionsvåg 2: Syntaktiska kategorier och predikatsstruktur)**.
-- **Producerade artiklar:** **176 artiklar** färdigställda och validerade (76 i Våg 1 + 12 i ADJ + 12 i DET + 12 i PRO + 16 i CLI + 8 i NUM + 12 i AUX + 18 i TAM + 7 i VAL + 3 tidigare pilotartiklar i Våg 3).
-- **Milstolpe:** Projektet uppgår nu till **44,4 %** (176 av 396 artiklar i hela referensgrammatiken).
+- **Producerade artiklar:** **181 artiklar** färdigställda och validerade (76 i Våg 1 + 12 i ADJ + 12 i DET + 12 i PRO + 16 i CLI + 8 i NUM + 12 i AUX + 18 i TAM + 12 i VAL + 3 tidigare pilotartiklar i Våg 3).
+- **Milstolpe:** Projektet uppgår nu till **45,7 %** (181 av 396 artiklar i hela referensgrammatiken).
 - **Fullbordade moduler (100 % klara — 13 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
@@ -25,11 +25,11 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 4, Batch 28 avslutad (Modul VAL Del 1 
   - **Modul AUX (Hjälpverb och perifraser):** 12 av 12 klara (**100 %**)
   - **Modul TAM (Tempus, aspekt och aktionsart):** 18 av 18 klara (**100 %**)
 - **Pågående modul i Våg 2:**
-  - **Modul VAL (Valens, transitivitet och argumentstruktur):** 7 av 18 artiklar klara (`IT-VAL-01..06`, `IT-VAL-10`).
+  - **Modul VAL (Valens, transitivitet och argumentstruktur):** 12 av 18 artiklar klara (`IT-VAL-01..12`).
 - **Kommande moduler i Våg 2:**
   - **Modul PRE (Prepositioner och prepositionsfraser):** 15 artiklar.
   - **Modul ADV (Adverb och adverbial):** 10 artiklar.
-- **Valideringsresultat:** **0 fel, 0 varningar** (176 artiklar, 462 claims, 557 exempel, 338 övningar, 64 källor).
+- **Valideringsresultat:** **0 fel, 0 varningar** (181 artiklar, 477 claims, 572 exempel, 348 övningar, 64 källor).
 
 ## 2. Status per artikelgrupp och fas
 

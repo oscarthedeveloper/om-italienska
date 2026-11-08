@@ -482,6 +482,297 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "exampleId": "IT-VAL-07-EX001",
+      "articleId": "IT-VAL-07",
+      "claimIds": [
+        "IT-VAL-07-C001"
+      ],
+      "italian": "A Maria piace molto la musica lirica italiana.",
+      "swedish": "Maria tycker mycket om italiensk operamusik.",
+      "analysis": "Piacere styr dativ erfarare (a Maria) och nominativt stimulus som subjekt (la musica lirica).",
+      "context": "Kanoniskt psykologiskt verb med dativ erfarare.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-07-EX002",
+      "articleId": "IT-VAL-07",
+      "claimIds": [
+        "IT-VAL-07-C002"
+      ],
+      "italian": "Mi sono piaciuti tutti i film presentati al festival.",
+      "swedish": "Jag tyckte om alla filmer som presenterades på festivalen.",
+      "analysis": "Piacere tar essere i dåtid; participet kongruerar i maskulinum plural (piaciuti) med subjektet tutti i film.",
+      "context": "Kongruens och hjälpverbet essere vid piacere.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-07-EX003",
+      "articleId": "IT-VAL-07",
+      "claimIds": [
+        "IT-VAL-07-C003"
+      ],
+      "italian": "Questo improvviso cambiamento preoccupa tutti i cittadini.",
+      "swedish": "Denna plötsliga förändring oroar alla medborgare.",
+      "analysis": "Preoccupare (Klass 2) har stimulus som subjekt och erfararen som direkt ackusativobjekt (tutti i cittadini).",
+      "context": "Psykologiskt verb i klass 2 (preoccupare).",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-08-EX001",
+      "articleId": "IT-VAL-08",
+      "claimIds": [
+        "IT-VAL-08-C001",
+        "IT-VAL-08-C002"
+      ],
+      "italian": "Maria è un'insegnante molto competente e appassionata.",
+      "swedish": "Maria är en mycket kompetent och passionerad lärare.",
+      "analysis": "È fungerar som kopula och förbinder subjektet Maria med nominalfrasen un'insegnante.",
+      "context": "Kopulaverbet essere med nominellt predikativ.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-08-EX002",
+      "articleId": "IT-VAL-08",
+      "claimIds": [
+        "IT-VAL-08-C003"
+      ],
+      "italian": "I negozi del centro sono rimasti chiusi per tutto il fine settimana.",
+      "swedish": "Butikerna i centrum förblev stängda under hela helgen.",
+      "analysis": "Rimanere fungerar som semikopula och kräver adjektivpredikativet chiusi i maskulinum plural.",
+      "context": "Semikopulativt verb med adjektivkongruens.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-08-EX003",
+      "articleId": "IT-VAL-08",
+      "claimIds": [
+        "IT-VAL-08-C003"
+      ],
+      "italian": "Quella decisione è risultata decisiva per le sorti dell'azienda.",
+      "swedish": "Det beslutet visade sig vara avgörande för företagets öde.",
+      "analysis": "Risultare fungerar som semikopulativt verb som kräver predikativet decisiva i femininum singular.",
+      "context": "Semikopulativt risultare.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-09-EX001",
+      "articleId": "IT-VAL-09",
+      "claimIds": [
+        "IT-VAL-09-C001",
+        "IT-VAL-09-C002"
+      ],
+      "italian": "Tutti i colleghi considerano Marco una persona di grandissima integrità.",
+      "swedish": "Alla kollegor anser Marco vara en person med mycket stor integritet.",
+      "analysis": "Considerare styr det direkta objektet Marco och objektspredikativet una persona di grandissima integrità.",
+      "context": "Objektspredikativ vid estimativt verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-09-EX002",
+      "articleId": "IT-VAL-09",
+      "claimIds": [
+        "IT-VAL-09-C001"
+      ],
+      "italian": "Paolo è stato eletto sindaco all'unanimità dal consiglio comunale.",
+      "swedish": "Paolo valdes till borgmästare enhälligt av kommunfullmäktige.",
+      "analysis": "I passiv omvandlas objektspredikativet till subjektspredikativet sindaco som bestämmer Paolo.",
+      "context": "Subjektspredikativ i passiv konstruktion.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-09-EX003",
+      "articleId": "IT-VAL-09",
+      "claimIds": [
+        "IT-VAL-09-C003"
+      ],
+      "italian": "Lo ritengo assolutamente innocente da ogni accusa.",
+      "swedish": "Jag anser honom vara absolut oskyldig till alla anklagelser.",
+      "analysis": "Innocente fungerar som predikativ i en småsats [lo innocente] styrd av ritengo.",
+      "context": "Småsats med klitiskt ackusativobjekt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-11-EX001",
+      "articleId": "IT-VAL-11",
+      "claimIds": [
+        "IT-VAL-11-C001",
+        "IT-VAL-11-C002"
+      ],
+      "italian": "La madre ha lasciato uscire i ragazzi con gli amici.",
+      "swedish": "Modern lät pojkarna gå ut med sina vänner.",
+      "analysis": "Lasciare + infinitiv uscire (intransitiv); agenten i ragazzi realiseras i ackusativ som direkt objekt.",
+      "context": "Permissiv konstruktion med intransitiv infinitiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-11-EX002",
+      "articleId": "IT-VAL-11",
+      "claimIds": [
+        "IT-VAL-11-C001",
+        "IT-VAL-11-C002"
+      ],
+      "italian": "Gli ho lasciato guidare la macchina nuova per tutto il viaggio.",
+      "swedish": "Jag lät honom köra den nya bilen under hela resan.",
+      "analysis": "Guidare är transitivt med ackusativobjekt la macchina; agenten realiseras i dativ gli (till honom).",
+      "context": "Permissiv konstruktion med transitiv infinitiv och dativagent.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-11-EX003",
+      "articleId": "IT-VAL-11",
+      "claimIds": [
+        "IT-VAL-11-C003"
+      ],
+      "italian": "Lascialo parlare senza interromperlo continuamente!",
+      "swedish": "Låt honom tala utan att avbryta honom hela tiden!",
+      "analysis": "Lascialo parlare (proklitisk klättring till imperativformen lascia med enklis på imperativen).",
+      "context": "Klitikplacering vid lasciare.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-12-EX001",
+      "articleId": "IT-VAL-12",
+      "claimIds": [
+        "IT-VAL-12-C001",
+        "IT-VAL-12-C002"
+      ],
+      "italian": "Ho visto Paolo uscire di fretta dal portone di casa.",
+      "swedish": "Jag såg Paolo gå ut i all hast från porten.",
+      "analysis": "Vedere + infinitiv uscire; Paolo fungerar som semantiskt subjekt till uscire och ackusativobjekt till vedere.",
+      "context": "Infinitivkonstruktion med perceptionsverb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-12-EX002",
+      "articleId": "IT-VAL-12",
+      "claimIds": [
+        "IT-VAL-12-C001",
+        "IT-VAL-12-C003"
+      ],
+      "italian": "Ho visto Paolo che usciva di fretta dal portone di casa.",
+      "swedish": "Jag såg Paolo när han höll på att gå ut i all hast från porten.",
+      "analysis": "Pseudorelativ konstruktion med che + imperfetto (usciva) som fokuserar det pågående förloppet i realtid.",
+      "context": "Pseudorelativ sats med perceptionsverb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-12-EX003",
+      "articleId": "IT-VAL-12",
+      "claimIds": [
+        "IT-VAL-12-C002"
+      ],
+      "italian": "L'ho sentito cantare a squarciagola sotto la doccia.",
+      "swedish": "Jag hörde honom sjunga för full hals under duschen.",
+      "analysis": "L' är ackusativklitika som representerar det erfarits subjekt och objektet till sentito.",
+      "context": "Pronominalisering vid perceptionsverb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

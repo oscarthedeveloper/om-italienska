@@ -4107,11 +4107,11 @@
         "VRB",
         "PRO"
       ],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
       }
     },
     {
@@ -4127,11 +4127,11 @@
         "VRB",
         "PRO"
       ],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
       }
     },
     {
@@ -4147,11 +4147,11 @@
         "VRB",
         "PRO"
       ],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
       }
     },
     {
@@ -4187,11 +4187,11 @@
         "VRB",
         "PRO"
       ],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
       }
     },
     {
@@ -4207,11 +4207,11 @@
         "VRB",
         "PRO"
       ],
-      "status": "planned",
+      "status": "drafted",
       "review": {
-        "linguistic": "pending",
-        "reviewer": null,
-        "date": null
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
       }
     },
     {

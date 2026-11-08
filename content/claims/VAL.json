@@ -797,6 +797,561 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-VAL-07-C001",
+      "articleId": "IT-VAL-07",
+      "statement": "Psykologiska verb av piacere-klassen (piacere, dispiacere, bastare, importare, servire, sembrare, mancare) uppvisar en omvänd argumentstruktur där erfararen (esperiente) realiseras som dativkomplement och stimulit som syntaktiskt subjekt.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "verbi psicologici classe piacere"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 68-75",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.47",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-07-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-07-C002",
+      "articleId": "IT-VAL-07",
+      "statement": "Verbet kongruerar alltid med stimulit (subjektet) i person och numerus, och i sammansatta tempus tar dessa verb obligatoriskt hjälpverbet essere med participkongruens.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo e ausiliare essere piacere"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.47",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 245-247",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-07-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-07-C003",
+      "articleId": "IT-VAL-07",
+      "statement": "Psykologiska verb indelas syntaktiskt i tre klasser (Belletti & Rizzi 1988): Klass 1 (temere: nominativ erfarare), Klass 2 (preoccupare: ackusativ erfarare) och Klass 3 (piacere: dativ erfarare).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "classi di verbi psicologici"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 65-78",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 72-75",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-07-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-08-C001",
+      "articleId": "IT-VAL-08",
+      "statement": "Kopulativa verb (verbi copulativi) saknar eget autonomt semantiskt predikatsinnehåll och fungerar som ett syntaktiskt länkelement mellan subjektet och en predikatsfyllnad.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "verbi copulativi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IX.11-15",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 120-128",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-08-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-08-C002",
+      "articleId": "IT-VAL-08",
+      "statement": "Det primära kopulaverbet essere tilldelar full kongruens i genus och numerus till adjektiviska eller substantiviska predikatsfyllnader.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo del predicato nominale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IX.12",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 250-252",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-08-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-08-C003",
+      "articleId": "IT-VAL-08",
+      "statement": "Semikopulativa verb (verbi semipredicativi som stare, sembrare, diventare, rimanere, risultare) kräver obligatoriskt ett predikativt attribut för att bilda en fullständig sats.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "verbi semipredicativi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IX.14",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 120-135",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-08-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-09-C001",
+      "articleId": "IT-VAL-09",
+      "statement": "Predikativ (complementi predicativi) bestämmer subjektet eller det direkta objektet via ett fullbetydande predikatsverb.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "predicativo del soggetto e oggetto"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IX.16-25",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 130-142",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-09-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-09-C002",
+      "articleId": "IT-VAL-09",
+      "statement": "Objektspredikativ styrs kanoniskt av estimativa, elektiva och appellativa verb (considerare, ritenere, nominare, eleggere, chiamare) och kongruerar med det direkta objektet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "predicativo dell'oggetto verbi estimativi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IX.20",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 252-255",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-09-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-09-C003",
+      "articleId": "IT-VAL-09",
+      "statement": "I formell syntax analyseras konstruktioner med objektspredikativ som småsatser (small clauses), där objektet och predikativet bildar ett nexus utan finit kopula.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "small clause analisi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 140-155",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 135-140",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-09-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-11-C001",
+      "articleId": "IT-VAL-11",
+      "statement": "Den permissiva kausativkonstruktionen lasciare + infinitiv förmedlar tillåtelse eller icke-ingripande och bildar ett komplext predikat parallellt med fare + infinitiv.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "lasciare + infinito permissivo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.86",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 150-158",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-11-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-11-C002",
+      "articleId": "IT-VAL-11",
+      "statement": "När infinitiven är intransitiv realiseras agenten som ackusativobjekt; när infinitiven är transitiv med eget objekt realiseras agenten i dativ med a eller agentfras med da.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "assegnazione caso agente lasciare"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.86",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 280-285",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-11-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-11-C003",
+      "articleId": "IT-VAL-11",
+      "statement": "Vid lasciare + infinitiv kan klitiska pronomen antingen klättra proklitiskt till lasciare eller stanna enklitiskt på infinitiven, till skillnad från fare där klättring är strikt obligatorisk.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "risalita facoltativa clitico lasciare"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 165-175",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 155",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-11-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-12-C001",
+      "articleId": "IT-VAL-12",
+      "statement": "Perceptionsverb (vedere, sentire, ascoltare, guardare, udire) kan konstrueras antingen med infinitiv eller med en pseudorelativ bisats med che.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "verbi di percezione infinitiva e pseudorelativa"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.87-90",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 160-172",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-12-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-12-C002",
+      "articleId": "IT-VAL-12",
+      "statement": "I infinitivkonstruktionen delas argumentstrukturen så att infinitivens subjekt realiseras som direkt ackusativobjekt till perceptionsverbet (Ho visto Paolo uscire -> L'ho visto uscire).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "infinitiva percezione oggetto accusativo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 162-166",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 285-288",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-12-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-12-C003",
+      "articleId": "IT-VAL-12",
+      "statement": "Den pseudorelativa konstruktionen (Ho visto Paolo che usciva) kräver obligatoriskt imperfektiv aspekt i presens eller imperfetto och förmedlar direkt visuell eller auditiv uppfattning i realtid.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "pseudorelativa percezione aspetto imperfettivo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.89",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 180-192",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }
