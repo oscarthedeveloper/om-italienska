@@ -475,6 +475,483 @@
       ],
       "solution": "per (per il centro storico)",
       "explanation": "Rörelse genom eller kring ett rumsligt område (moto per luogo) uttrycks med prepositionen per."
+    },
+    {
+      "exerciseId": "IT-PRE-08-Q001",
+      "articleId": "IT-PRE-08",
+      "claimIds": [
+        "IT-PRE-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Aspektuell tidsangivelse.",
+      "prompt": "Vilken mening uttrycker att talaren har bott i Rom under tre år och fortfarande bor kvar där?",
+      "options": [
+        {
+          "text": "Vivo a Roma da tre anni",
+          "correct": true,
+          "feedback": "Korrekt! Presens indikativ + da anger en handling som påbörjades i det förflutna och fortfarande pågår."
+        },
+        {
+          "text": "Ho vissuto a Roma per tre anni",
+          "correct": false,
+          "feedback": "Fel. Ho vissuto per tre anni anger en avslutad tidsperiod i det förflutna."
+        },
+        {
+          "text": "Vivrà a Roma tra tre anni",
+          "correct": false,
+          "feedback": "Fel. Tra tre anni anger en tidpunkt i framtiden."
+        },
+        {
+          "text": "Vivo a Roma in tre anni",
+          "correct": false,
+          "feedback": "Fel. In anger tidsåtgång för att slutföra något, inte varaktighet."
+        }
+      ],
+      "solution": "Vivo a Roma da tre anni",
+      "explanation": "Verbet i presens tillsammans med 'da' markerar en process som startade i dåtid och fortsätter i nutid."
+    },
+    {
+      "exerciseId": "IT-PRE-08-Q002",
+      "articleId": "IT-PRE-08",
+      "claimIds": [
+        "IT-PRE-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tidsfrist med entro.",
+      "prompt": "Vad är den exakta betydelsen av 'Consegna la relazione entro le cinque'?",
+      "options": [
+        {
+          "text": "Lämna in rapporten senast klockan fem",
+          "correct": true,
+          "feedback": "Korrekt! Entro anger en absolut tidsfrist ('senast vid denna tidpunkt')."
+        },
+        {
+          "text": "Lämna in rapporten under fem timmars tid",
+          "correct": false,
+          "feedback": "Fel. Varaktighet uttrycks med per."
+        },
+        {
+          "text": "Lämna in rapporten om fem minuter",
+          "correct": false,
+          "feedback": "Fel. Framtida intervall uttrycks med tra/fra."
+        },
+        {
+          "text": "Lämna in rapporten på fem minuter",
+          "correct": false,
+          "feedback": "Fel. Tidsåtgång uttrycks med in."
+        }
+      ],
+      "solution": "Lämna in rapporten senast klockan fem",
+      "explanation": "'Entro' anger en oöverskridlig tidsgräns eller deadline (senast)."
+    },
+    {
+      "exerciseId": "IT-PRE-09-Q001",
+      "articleId": "IT-PRE-09",
+      "claimIds": [
+        "IT-PRE-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionsval vid komplexa uttryck.",
+      "prompt": "Vilken preposition kräver det komplexa uttrycket 'davanti' framför ett substantiv: 'Ci vediamo davanti ___ teatro'?",
+      "options": [
+        {
+          "text": "al (davanti al teatro)",
+          "correct": true,
+          "feedback": "Korrekt! Davanti styr obligatoriskt prepositionen a (davanti a + il = davanti al teatro)."
+        },
+        {
+          "text": "del (davanti del teatro)",
+          "correct": false,
+          "feedback": "Fel. Davanti di används inte i modern standarditalienska."
+        },
+        {
+          "text": "dal (davanti dal teatro)",
+          "correct": false,
+          "feedback": "Fel. Davanti styr aldrig da."
+        },
+        {
+          "text": "il (davanti il teatro utan prep)",
+          "correct": false,
+          "feedback": "Fel. Framför substantiv kräver davanti prepositionen a i standarditalienska."
+        }
+      ],
+      "solution": "al (davanti al teatro)",
+      "explanation": "Uttrycket davanti selekterar obligatoriskt prepositionen a (davanti a qcs/qcn)."
+    },
+    {
+      "exerciseId": "IT-PRE-09-Q002",
+      "articleId": "IT-PRE-09",
+      "claimIds": [
+        "IT-PRE-09-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Oegentliga prepositioner utan mellanled.",
+      "prompt": "Vilken av följande oegentliga prepositioner konstrueras DIREKT med substantiv utan mellanliggande a eller di?",
+      "options": [
+        {
+          "text": "durante (durante la notte)",
+          "correct": true,
+          "feedback": "Korrekt! Durante är ett presensparticip som fungerar som oegentlig preposition och styr nominalfras direkt."
+        },
+        {
+          "text": "invece",
+          "correct": false,
+          "feedback": "Fel. Invece kräver di (invece di)."
+        },
+        {
+          "text": "vicino",
+          "correct": false,
+          "feedback": "Fel. Vicino kräver a (vicino a)."
+        },
+        {
+          "text": "a causa",
+          "correct": false,
+          "feedback": "Fel. A causa kräver di (a causa di)."
+        }
+      ],
+      "solution": "durante (durante la notte)",
+      "explanation": "Prepositionen 'durante' styr sitt komplement direkt utan stödpreposition: durante la notte, durante le vacanze."
+    },
+    {
+      "exerciseId": "IT-PRE-10-Q001",
+      "articleId": "IT-PRE-10",
+      "claimIds": [
+        "IT-PRE-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionen su med personligt pronomen.",
+      "prompt": "Hur uttrycker man korrekt 'Lita på mig' på italienska?",
+      "options": [
+        {
+          "text": "Conta su di me",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen su kräver ett inskjutet eufoniskt di framför betonade personliga pronomen (su di me)."
+        },
+        {
+          "text": "Conta su me",
+          "correct": false,
+          "feedback": "Fel. Konstruktionen su me utan di är agrammatisk i standarditalienska."
+        },
+        {
+          "text": "Conta a me",
+          "correct": false,
+          "feedback": "Fel. Verbet contare i betydelsen lita på styr su, inte a."
+        },
+        {
+          "text": "Conta per me",
+          "correct": false,
+          "feedback": "Fel. Conta per me betyder 'räknas för mig / är viktigt för mig'."
+        }
+      ],
+      "solution": "Conta su di me",
+      "explanation": "Prepositionen 'su' kräver obligatoriskt ett inskjutet 'di' framför personliga pronomen: su di me, su di te, su di noi."
+    },
+    {
+      "exerciseId": "IT-PRE-10-Q002",
+      "articleId": "IT-PRE-10",
+      "claimIds": [
+        "IT-PRE-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kasusform vid pronomen efter preposition.",
+      "prompt": "Vilken pronomenform krävs obligatoriskt efter en preposition på italienska?",
+      "options": [
+        {
+          "text": "Betonad oblik form (forme toniche: me, te, lui, lei, noi, voi, loro)",
+          "correct": true,
+          "feedback": "Korrekt! Prepositioner styr obligatoriskt de starka, betonade pronomenformerna."
+        },
+        {
+          "text": "Obetonad klitisk form (mi, ti, gli, le, ci, vi)",
+          "correct": false,
+          "feedback": "Fel. Klitiska pronomen kan aldrig styras direkt av en preposition."
+        },
+        {
+          "text": "Nominativformerna (io, tu) i alla sammanhang",
+          "correct": false,
+          "feedback": "Fel. Nominativformerna kan inte styras av prepositioner (*per io är fel)."
+        },
+        {
+          "text": "Possessiva former uteslutande",
+          "correct": false,
+          "feedback": "Fel. Possessiva former krävs endast vid ägande."
+        }
+      ],
+      "solution": "Betonad oblik form (forme toniche: me, te, lui, lei, noi, voi, loro)",
+      "explanation": "Prepositioner styr alltid starka betonade pronomenformer (t.ex. per me, con te, da lui)."
+    },
+    {
+      "exerciseId": "IT-PRE-11-Q001",
+      "articleId": "IT-PRE-11",
+      "claimIds": [
+        "IT-PRE-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Upprepning av artikulerad preposition.",
+      "prompt": "Vilken formulering är mest korrekt i vårdad italiensk stil: 'Ho parlato del fratello e ___ sorella di Marco'?",
+      "options": [
+        {
+          "text": "della (della sorella — prepositionen upprepas vid skiftande genus)",
+          "correct": true,
+          "feedback": "Korrekt! När samordnade substantiv har olika genus eller numerus måste den artikulerade prepositionen upprepas."
+        },
+        {
+          "text": "sorella (utelämnar helt preposition och artikel)",
+          "correct": false,
+          "feedback": "Fel. Att utelämna den artikulerade prepositionen skapar asymmetri vid skilda genus."
+        },
+        {
+          "text": "la (bara artikeln utan preposition)",
+          "correct": false,
+          "feedback": "Fel. Del fratello e la sorella är syntaktiskt inkonsekvent."
+        },
+        {
+          "text": "di (bara enkel preposition)",
+          "correct": false,
+          "feedback": "Fel. Kräver artikulerad form."
+        }
+      ],
+      "solution": "della (della sorella — prepositionen upprepas vid skiftande genus)",
+      "explanation": "Artikulerade prepositioner upprepas regelmässigt vid samordning när substantiven har skilda genus eller numerus."
+    },
+    {
+      "exerciseId": "IT-PRE-11-Q002",
+      "articleId": "IT-PRE-11",
+      "claimIds": [
+        "IT-PRE-11-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Asyndetisk tidsangivelse.",
+      "prompt": "Vilken mening innehåller en grammatiskt korrekt prepositionslös tidsangivelse?",
+      "options": [
+        {
+          "text": "Questa mattina ho fatto una lunga camminata nel bosco",
+          "correct": true,
+          "feedback": "Korrekt! Tidsbestämningar med demonstrativ (questa mattina, questo pomeriggio) står regelmässigt utan preposition."
+        },
+        {
+          "text": "In questa mattina ho fatto una lunga camminata",
+          "correct": false,
+          "feedback": "Fel. In questa mattina är onödigt och oidiomatiskt."
+        },
+        {
+          "text": "A questa mattina ho fatto una camminata",
+          "correct": false,
+          "feedback": "Fel. A används inte med questa mattina."
+        },
+        {
+          "text": "Da questa mattina ho fatto una camminata (om en avslutad handling)",
+          "correct": false,
+          "feedback": "Fel. Da kräver pågående handling."
+        }
+      ],
+      "solution": "Questa mattina ho fatto una lunga camminata nel bosco",
+      "explanation": "Tidsangivelser ledda av demonstrativa pronomen (som questa mattina, questa sera) uppträder standardmässigt som autonoma prepositionslösa adverbial."
+    },
+    {
+      "exerciseId": "IT-PRE-12-Q001",
+      "articleId": "IT-PRE-12",
+      "claimIds": [
+        "IT-PRE-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Substantivisk rektion.",
+      "prompt": "Vilken preposition styrs av substantivet 'fiducia' i meningen 'Ho molta fiducia ___ te'?",
+      "options": [
+        {
+          "text": "in (fiducia in te)",
+          "correct": true,
+          "feedback": "Korrekt! Substantivet fiducia styr prepositionen in (ha förtroende/tillit för någon)."
+        },
+        {
+          "text": "a (fiducia a te)",
+          "correct": false,
+          "feedback": "Fel. Fiducia a förekommer inte."
+        },
+        {
+          "text": "su (fiducia su te)",
+          "correct": false,
+          "feedback": "Fel. Även om contare styr su, styr substantivet fiducia prepositionen in."
+        },
+        {
+          "text": "di (fiducia di te)",
+          "correct": false,
+          "feedback": "Fel. Fiducia di betyder 'ditt förtroende', inte förtroende för dig."
+        }
+      ],
+      "solution": "in (fiducia in te)",
+      "explanation": "Substantivet 'fiducia' styr prepositionen 'in': avere fiducia in qualcuno/qualcosa."
+    },
+    {
+      "exerciseId": "IT-PRE-12-Q002",
+      "articleId": "IT-PRE-12",
+      "claimIds": [
+        "IT-PRE-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Adjektivisk rektion.",
+      "prompt": "Vilken preposition styrs av adjektivet 'contento' framför en nominalfras: 'Siamo molto contenti ___ viaggio'?",
+      "options": [
+        {
+          "text": "del (contenti del viaggio — di + il)",
+          "correct": true,
+          "feedback": "Korrekt! Adjektivet contento styr prepositionen di (contento di qcs)."
+        },
+        {
+          "text": "al (contenti al viaggio)",
+          "correct": false,
+          "feedback": "Fel. Contento styr inte a."
+        },
+        {
+          "text": "per il (contenti per il viaggio)",
+          "correct": false,
+          "feedback": "Fel. Per förekommer i talspråk vid orsak men standardrektionen för komplementet är di."
+        },
+        {
+          "text": "con il (contenti con il viaggio)",
+          "correct": false,
+          "feedback": "Fel. Con används inte här."
+        }
+      ],
+      "solution": "del (contenti del viaggio — di + il)",
+      "explanation": "Känslomässiga adjektiv som 'contento, fiero, soddisfatto' styr prepositionen 'di': contento di qualcosa."
+    },
+    {
+      "exerciseId": "IT-PRE-13-Q001",
+      "articleId": "IT-PRE-13",
+      "claimIds": [
+        "IT-PRE-13-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionsspridning (Preposition stranding).",
+      "prompt": "Varför är den engelska meningen 'Who are you waiting for?' omöjlig att översätta ordagrant till italienska som '*Chi aspetti per?'?",
+      "options": [
+        {
+          "text": "Italienska förbjuder strikt prepositionsspridning (preposition stranding); prepositionen måste stå före pronomenet (Pied-piping) och dessutom är aspettare direkt transitivt (Chi aspetti?)",
+          "correct": true,
+          "feedback": "Korrekt! Italienska tillåter aldrig att en preposition lämnas ensam i slutet av en sats."
+        },
+        {
+          "text": "Därför att frågeord inte kan kombineras med verb",
+          "correct": false,
+          "feedback": "Fel. Chi kan kombineras fritt med verb."
+        },
+        {
+          "text": "Därför att per aldrig får användas i frågor",
+          "correct": false,
+          "feedback": "Fel. Per chi lavori? är helt grammatiskt."
+        },
+        {
+          "text": "Därför att italienska saknar frågeord för personer",
+          "correct": false,
+          "feedback": "Fel. Chi betyder vem."
+        }
+      ],
+      "solution": "Italienska förbjuder strikt prepositionsspridning (preposition stranding); prepositionen måste stå före pronomenet (Pied-piping) och dessutom är aspettare direkt transitivt (Chi aspetti?)",
+      "explanation": "Italiensk syntax kräver obligatoriskt Pied-piping: prepositionen kan aldrig strandas ensam utan sitt komplement."
+    },
+    {
+      "exerciseId": "IT-PRE-13-Q002",
+      "articleId": "IT-PRE-13",
+      "claimIds": [
+        "IT-PRE-13-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Modifiering av prepositionsfras.",
+      "prompt": "I meningen 'La macchina è parcheggiata proprio dietro al municipio', vilken syntaktisk funktion har ordet 'proprio'?",
+      "options": [
+        {
+          "text": "Specifikator / modifierare till hela prepositionsfrasen bakom den",
+          "correct": true,
+          "feedback": "Korrekt! Proprio fungerar som specifikator i SP/PP och modifierar riktningen/positionen med emfas."
+        },
+        {
+          "text": "Huvudsubjekt i satsen",
+          "correct": false,
+          "feedback": "Fel. Subjektet är la macchina."
+        },
+        {
+          "text": "Direkt objekt till verbet parcheggiata",
+          "correct": false,
+          "feedback": "Fel. Parcheggiata är particip i passiv konstruktion."
+        },
+        {
+          "text": "Preposition",
+          "correct": false,
+          "feedback": "Fel. Proprio är här ett förstärkande adverb."
+        }
+      ],
+      "solution": "Specifikator / modifierare till hela prepositionsfrasen bakom den",
+      "explanation": "Gradadverb och förstärkare som 'proprio, subito, esattamente' fungerar som specifikatorer till prepositionsfrasen."
+    },
+    {
+      "exerciseId": "IT-PRE-14-Q001",
+      "articleId": "IT-PRE-14",
+      "claimIds": [
+        "IT-PRE-14-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kontrastiv interferens: tänka på.",
+      "prompt": "Hur översätts det svenska uttrycket 'Vad tänker du på?' till korrekt italienska?",
+      "options": [
+        {
+          "text": "A che cosa pensi? (eller A cosa pensi?)",
+          "correct": true,
+          "feedback": "Korrekt! Verbet pensare i betydelsen rikta tankarna mot något styr prepositionen a."
+        },
+        {
+          "text": "Su che cosa pensi?",
+          "correct": false,
+          "feedback": "Fel. Direkta interferensfel från svenskans 'på'."
+        },
+        {
+          "text": "Di che cosa pensi? (när man menar mentalt fokus)",
+          "correct": false,
+          "feedback": "Fel. Di che cosa pensi betyder 'Vad anser/tycker du om...?'."
+        },
+        {
+          "text": "Cosa pensi per?",
+          "correct": false,
+          "feedback": "Fel. Både prepositionsspridning och fel preposition."
+        }
+      ],
+      "solution": "A che cosa pensi? (eller A cosa pensi?)",
+      "explanation": "'Tänka på' (mentalt fokus) heter på italienska 'pensare a': A cosa pensi? / Penso a te."
+    },
+    {
+      "exerciseId": "IT-PRE-14-Q002",
+      "articleId": "IT-PRE-14",
+      "claimIds": [
+        "IT-PRE-14-C002",
+        "IT-PRE-14-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kontrastiv interferens: vänta på.",
+      "prompt": "Vilken italiensk mening översätter korrekt 'Jag väntar på tåget'?",
+      "options": [
+        {
+          "text": "Aspetto il treno (direkt transitivt utan preposition)",
+          "correct": true,
+          "feedback": "Korrekt! Verbet aspettare är direkt transitivt på italienska och tar inte prepositionen su eller per."
+        },
+        {
+          "text": "Aspetto al treno",
+          "correct": false,
+          "feedback": "Fel. Aspettare styr inte a."
+        },
+        {
+          "text": "Aspetto sul treno (i betydelsen 'jag väntar på att tåget ska komma')",
+          "correct": false,
+          "feedback": "Fel. Aspetto sul treno betyder 'jag sitter redan på tåget och väntar'."
+        },
+        {
+          "text": "Aspetto per il treno",
+          "correct": false,
+          "feedback": "Fel. Oidiomatiskt interferensfel."
+        }
+      ],
+      "solution": "Aspetto il treno (direkt transitivt utan preposition)",
+      "explanation": "Det italienska verbet 'aspettare' motsvarar svenskans 'vänta på' men är strikt transitivt och tar direkt ackusativobjekt."
     }
   ]
 }

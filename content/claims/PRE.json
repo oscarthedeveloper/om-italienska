@@ -188,6 +188,195 @@
       "sourceId": "SRC-SALVI-VANELLI-2004",
       "chapterOrSection": "Cap. 7, s. 188–194",
       "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-08-C001",
+      "articleId": "IT-PRE-08",
+      "moduleId": "PRE",
+      "statement": "Italienska temporala prepositioner samspelar direkt med verbets aspekt och tempus: da markerar pågående handling med presens (vivo qui da tre anni), medan per markerar en helt avslutad tidsrymd med dåtid (ho vissuto qui per tre anni).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §60–65",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-08-C002",
+      "articleId": "IT-PRE-08",
+      "moduleId": "PRE",
+      "statement": "Tidsintervall från talögonblicket in i framtiden uttrycks med tra eller fra (parto tra due giorni), medan tidsdifferens bakåt i det förflutna uttrycks med den postponerade partikeln fa (due giorni fa).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 7 'Espressioni temporali', s. 182–186",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-08-C003",
+      "articleId": "IT-PRE-08",
+      "moduleId": "PRE",
+      "statement": "Prepositionen entro anger en absolut tidsfrist före vilken en handling måste vara avslutad (entro lunedì, entro la fine del mese), till skillnad från in som anger processens tidsåtgång.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. I, s. 245–252",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-09-C001",
+      "articleId": "IT-PRE-09",
+      "moduleId": "PRE",
+      "statement": "Komplexa prepositioner (locuzioni preposizionali) bildas genom fasta kombinationer av substantiv, adverb eller adjektiv som avslutas med en enkel preposition (vanligen a, di eller da) för att styra sitt komplement.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §76–85",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-09-C002",
+      "articleId": "IT-PRE-09",
+      "moduleId": "PRE",
+      "statement": "Lokutiva uttryck ledda av a (som davanti a, vicino a, in base a, rispetto a, attorno a) skiljer sig systematiskt från uttryck ledda av di (som invece di, a causa di, prima di, a favore di).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 7, s. 188–194",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-09-C003",
+      "articleId": "IT-PRE-09",
+      "moduleId": "PRE",
+      "statement": "Vissa oegentliga prepositioner (som durante, secondo, mediante, nonostante, tramite) konstrueras i modernt skriftspråk direkt med nominalfras utan mellanliggande preposition.",
+      "sourceId": "SRC-TRECCANI-PREPOSIZIONI",
+      "chapterOrSection": "Voce 'Preposizioni improprie'",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-10-C001",
+      "articleId": "IT-PRE-10",
+      "moduleId": "PRE",
+      "statement": "Prepositioner styr obligatoriskt starka betonade pronomenformer (forme toniche: me, te, lui, lei, noi, voi, loro); obetonade klitiska pronomen kan aldrig styras direkt av en preposition.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §6–8",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-10-C002",
+      "articleId": "IT-PRE-10",
+      "moduleId": "PRE",
+      "statement": "Prepositionen su kräver obligatoriskt ett inskjutet eufoniskt di framför betonade personliga pronomen (su di me, su di te, su di noi, su di loro), medan konstruktioner utan di är agrammatiska i standarditalienska.",
+      "sourceId": "SRC-MAIDEN-2007",
+      "chapterOrSection": "Cap. 14 'Prepositions with pronouns', s. 392–395",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-10-C003",
+      "articleId": "IT-PRE-10",
+      "moduleId": "PRE",
+      "statement": "Vid prepositionen senza är användningen av di fakultativ framför personliga pronomen men starkt dominerande i modern standard (senza di me / senza me; senza di lui / senza lui).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 7, s. 180–182",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-11-C001",
+      "articleId": "IT-PRE-11",
+      "moduleId": "PRE",
+      "statement": "Vid samordning med konjunktionerna e, o eller ma krävs upprepning av prepositionen när komplementen styrs av olika prepositioner eller när två samordnade led uppfattas som distinkta individuella referenter.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §86–92",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-11-C002",
+      "articleId": "IT-PRE-11",
+      "moduleId": "PRE",
+      "statement": "Artikulerade prepositioner upprepas normalt framför varje samordnat substantiv när substantiven har olika genus eller numerus (parlo del padre e della madre, inte del padre e madre).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, s. 70–82",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-11-C003",
+      "articleId": "IT-PRE-11",
+      "moduleId": "PRE",
+      "statement": "Prepositioner utelämnas systematiskt (asyndetisk konstruktion) vid bestämda tidsangivelser med demonstrativ eller ordningstal (questa mattina, lunedì prossimo) samt vid direkta måttsangivelser (pesa cento chili, costa dieci euro).",
+      "sourceId": "SRC-TRECCANI-PREPOSIZIONI",
+      "chapterOrSection": "Voce 'Omissione della preposizione'",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-12-C001",
+      "articleId": "IT-PRE-12",
+      "moduleId": "PRE",
+      "statement": "Substantiv och adjektiv besitter lexikal valens och styr specifika prepositioner: substantiv styr främst di (bisogno di, paura di), in (fiducia in) eller a (opposizione a).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §93–102",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-12-C002",
+      "articleId": "IT-PRE-12",
+      "moduleId": "PRE",
+      "statement": "Adjektiv selekterar lexikaliskt distinkta prepositioner: di för känslomässiga tillstånd (contento di, fiero di, stanco di) och a för färdighet och beredskap (bravo a, pronto a, abituato a).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 7 'La reggenza degli aggettivi', s. 195–202",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-12-C003",
+      "articleId": "IT-PRE-12",
+      "moduleId": "PRE",
+      "statement": "När ett adjektiv eller substantiv följs av en infinitiv är valet av preposition (di eller a) identiskt med komplementeringen vid motsvarande basala verbkonstruktion.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. II, s. 280–295",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-13-C001",
+      "articleId": "IT-PRE-13",
+      "moduleId": "PRE",
+      "statement": "I prepositionsfrasens interna struktur (SP / PP) kan prepositionen (huvudet) modifieras av gradadverb och specifikatorer som föregår prepositionen (proprio davanti alla chiesa, subito dopo la lezione).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. I, s. 55–68",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-13-C002",
+      "articleId": "IT-PRE-13",
+      "moduleId": "PRE",
+      "statement": "Italienska tillåter under inga omständigheter prepositionsspridning (preposition stranding); prepositionen måste obligatoriskt följa med sitt komplement vid topikalisering, frågebildning och relativsatser (Pied-piping).",
+      "sourceId": "SRC-RIZZI-1982",
+      "chapterOrSection": "Cap. 2 'Wh-movement in Italian', s. 55–72",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-13-C003",
+      "articleId": "IT-PRE-13",
+      "moduleId": "PRE",
+      "statement": "Prepositionsfraser kan rekursivt bädda in andra prepositionsfraser i hierarkiska lager (il libro [sul tavolo [nella stanza [di Maria]]]]).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 7, s. 165–170",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-14-C001",
+      "articleId": "IT-PRE-14",
+      "moduleId": "PRE",
+      "statement": "Svenskans förbindelse 'tänka på' översätts obligatoriskt med pensare a (mentalt fokus) och inte su eller di; 'tro på' översätts med credere a (om vittnesbörd/personer) eller credere in (om existens/värderingar).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §20–25",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-14-C002",
+      "articleId": "IT-PRE-14",
+      "moduleId": "PRE",
+      "statement": "De svenska verben 'vänta på' (aspettare) och 'leta efter' (cercare) är direkt transitiva på italienska och tar direkt ackusativobjekt utan preposition (ti aspetto, cerco le chiavi).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 2 'I verbi transitivi diretti', s. 35–40",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-14-C003",
+      "articleId": "IT-PRE-14",
+      "moduleId": "PRE",
+      "statement": "Svenskt 'gift med' motsvaras på italienska av sposato con; 'intresserad av' motsvaras av interessato a; 'bero på' motsvaras av dipendere da.",
+      "sourceId": "SRC-MAIDEN-2007",
+      "chapterOrSection": "Cap. 14 'Idiomatic uses of prepositions', s. 405–412",
+      "verificationStatus": "verified"
     }
   ]
 }

@@ -188,6 +188,195 @@
       "swedish": "Bilen är parkerad framför stadshuset.",
       "context": "Oegentlig preposition / lokutivt adverb davanti kombinerat med dativiskt al.",
       "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-PRE-08-EX001",
+      "articleId": "IT-PRE-08",
+      "moduleId": "PRE",
+      "italian": "Vivo in questa meravigliosa città da dieci anni.",
+      "swedish": "Jag bor i denna underbara stad sedan tio år (har bott här i tio år).",
+      "context": "Presens + da uttrycker pågående handling som inleddes för tio år sedan.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-08-EX002",
+      "articleId": "IT-PRE-08",
+      "moduleId": "PRE",
+      "italian": "Abbiamo vissuto a Firenze per tre anni durante gli studi universitari.",
+      "swedish": "Vi bodde i Florens under tre år under universitetsstudierna.",
+      "context": "Passato prossimo + per uttrycker en helt avslutad tidsperiod.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-PRE-08-EX003",
+      "articleId": "IT-PRE-08",
+      "moduleId": "PRE",
+      "italian": "Tutti i candidati devono consegnare la domanda entro venerdì prossimo.",
+      "swedish": "Alla sökande måste lämna in ansökan senast nästa fredag.",
+      "context": "Entro anger absolut tidsfrist.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-PRE-09-EX001",
+      "articleId": "IT-PRE-09",
+      "moduleId": "PRE",
+      "italian": "La conferenza è stata annullata a causa di un improvviso sciopero dei treni.",
+      "swedish": "Konferensen ställdes in på grund av en plötslig tågstrejk.",
+      "context": "Komplex preposition a causa di som anger orsak.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-09-EX002",
+      "articleId": "IT-PRE-09",
+      "moduleId": "PRE",
+      "italian": "Ci siamo dati appuntamento davanti alla fontana monumentale.",
+      "swedish": "Vi stämde träff framför den monumentala fontänen.",
+      "context": "Komplex preposition davanti a med lokativt komplement.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-PRE-09-EX003",
+      "articleId": "IT-PRE-09",
+      "moduleId": "PRE",
+      "italian": "Abbiamo raggiunto un ottimo accordo tramite la mediazione del sindaco.",
+      "swedish": "Vi nådde en utmärkt överenskommelse genom borgmästarens medling.",
+      "context": "Oegentlig preposition tramite med direkt nominalfras.",
+      "sourceId": "SRC-TRECCANI-PREPOSIZIONI"
+    },
+    {
+      "exampleId": "IT-PRE-10-EX001",
+      "articleId": "IT-PRE-10",
+      "moduleId": "PRE",
+      "italian": "Puoi sempre contare su di me per qualsiasi difficoltà lavorativa.",
+      "swedish": "Du kan alltid lita på mig vid alla slags arbetssvårigheter.",
+      "context": "Prepositionen su med inskjutet di framför betonat pronomen me.",
+      "sourceId": "SRC-MAIDEN-2007"
+    },
+    {
+      "exampleId": "IT-PRE-10-EX002",
+      "articleId": "IT-PRE-10",
+      "moduleId": "PRE",
+      "italian": "Non possiamo prendere una decisione così importante senza di lui.",
+      "swedish": "Vi kan inte fatta ett så viktigt beslut utan honom.",
+      "context": "Senza di med betonat personligt pronomen.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-PRE-10-EX003",
+      "articleId": "IT-PRE-10",
+      "moduleId": "PRE",
+      "italian": "Vieni al cinema insieme con noi stasera dopo cena?",
+      "swedish": "Följer du med på bio tillsammans med oss i kväll efter middagen?",
+      "context": "Con med betonat pronomen noi.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-11-EX001",
+      "articleId": "IT-PRE-11",
+      "moduleId": "PRE",
+      "italian": "Il professore ha parlato a lungo del padre e della madre dello studente.",
+      "swedish": "Professorn talade länge om studentens far och mor.",
+      "context": "Upprepning av artikulerad preposition (del padre e della madre) vid olika genus.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-PRE-11-EX002",
+      "articleId": "IT-PRE-11",
+      "moduleId": "PRE",
+      "italian": "Lunedì prossimo partirò per Milano alle prime luci dell'alba.",
+      "swedish": "Nästa måndag reser jag till Milano i gryningen.",
+      "context": "Utelämning av preposition (asyndetisk tidsangivelse: lunedì prossimo).",
+      "sourceId": "SRC-TRECCANI-PREPOSIZIONI"
+    },
+    {
+      "exampleId": "IT-PRE-11-EX003",
+      "articleId": "IT-PRE-11",
+      "moduleId": "PRE",
+      "italian": "Quel pacco voluminoso pesa venti chili e costa cinquanta euro.",
+      "swedish": "Det där skrymmande paketet väger tjugo kilo och kostar femtio euro.",
+      "context": "Måtts- och prisangivelser utan preposition.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-12-EX001",
+      "articleId": "IT-PRE-12",
+      "moduleId": "PRE",
+      "italian": "I cittadini ripongono grande fiducia nella magistratura indipendente.",
+      "swedish": "Medborgarna sätter stor tillit till det oberoende rättsväsendet.",
+      "context": "Substantivet fiducia styr prepositionen in (fiducia in qcs).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-12-EX002",
+      "articleId": "IT-PRE-12",
+      "moduleId": "PRE",
+      "italian": "Siamo tutti molto contenti del brillante risultato raggiunto dalla squadra.",
+      "swedish": "Vi är alla mycket nöjda med lagets strålande resultat.",
+      "context": "Adjektivet contento styr prepositionen di (contento di qcs).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-PRE-12-EX003",
+      "articleId": "IT-PRE-12",
+      "moduleId": "PRE",
+      "italian": "Marco è straordinariamente bravo a risolvere problemi matematici complessi.",
+      "swedish": "Marco är utomordentligt duktig på att lösa komplexa matematiska problem.",
+      "context": "Adjektivet bravo styr infinitiv med a (bravo a fare qcs).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-PRE-13-EX001",
+      "articleId": "IT-PRE-13",
+      "moduleId": "PRE",
+      "italian": "L'albergo si trova proprio davanti alla stazione ferroviaria.",
+      "swedish": "Hotellet ligger precis framför järnvägsstationen.",
+      "context": "Specifikatorn proprio modifierar prepositionsfrasen davanti alla stazione.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-PRE-13-EX002",
+      "articleId": "IT-PRE-13",
+      "moduleId": "PRE",
+      "italian": "La persona a cui ho consegnato i documenti è il segretario generale.",
+      "swedish": "Personen som jag lämnade dokumenten till är generalsekreteraren.",
+      "context": "Pied-piping: prepositionen a måste följa med pronomenet cui vid relativsats.",
+      "sourceId": "SRC-RIZZI-1982"
+    },
+    {
+      "exampleId": "IT-PRE-13-EX003",
+      "articleId": "IT-PRE-13",
+      "moduleId": "PRE",
+      "italian": "Il gatto si è nascosto sotto il divano del salotto di casa nostra.",
+      "swedish": "Katten gömde sig under soffan i vardagsrummet i vårt hus.",
+      "context": "Hierarkisk inbäddning av prepositionsfraser i flera nivåer.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-PRE-14-EX001",
+      "articleId": "IT-PRE-14",
+      "moduleId": "PRE",
+      "italian": "Penso sempre a te quando ascolto questa vecchia canzone.",
+      "swedish": "Jag tänker alltid på dig när jag lyssnar på den här gamla låten.",
+      "context": "Svenskt 'tänka på' motsvaras av pensare a (inte pensare su eller di).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-14-EX002",
+      "articleId": "IT-PRE-14",
+      "moduleId": "PRE",
+      "italian": "Ti aspetto da mezz'ora davanti all'ingresso principale del cinema.",
+      "swedish": "Jag har väntat på dig i en halvtimme framför biografens huvudentré.",
+      "context": "Aspettare är direkt transitivt (ti aspetto, inte aspetto a te).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-PRE-14-EX003",
+      "articleId": "IT-PRE-14",
+      "moduleId": "PRE",
+      "italian": "Lucia è sposata con un ingegnere civile ed è molto interessata alla musica.",
+      "swedish": "Lucia är gift med en civilingenjör och är mycket intresserad av musik.",
+      "context": "Sposato con ('gift med') och interessato a ('intresserad av').",
+      "sourceId": "SRC-MAIDEN-2007"
     }
   ]
 }
