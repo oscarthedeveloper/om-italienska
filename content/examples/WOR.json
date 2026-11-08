@@ -1,0 +1,202 @@
+{
+  "examples": [
+    {
+      "exampleId": "EX-WOR-001",
+      "articleId": "IT-WOR-01",
+      "claimIds": [
+        "CLM-WOR-001"
+      ],
+      "italian": "gatto (substantiv) -> gatti (böjning: numerus); gatto -> gattile (avledning: nytt lexem).",
+      "swedish": "katt -> katter (böjning); katt -> katthärbärge (avledning).",
+      "context": "Morfologisk kontrast mellan böjning och avledning.",
+      "analysis": "Pluraländelsen -i ändrar inte lexemet, medan suffixet -ile bildar ett nytt substantiv med ny innebörd."
+    },
+    {
+      "exampleId": "EX-WOR-002",
+      "articleId": "IT-WOR-01",
+      "claimIds": [
+        "CLM-WOR-002"
+      ],
+      "italian": "bello -> bellezza; buono -> bontà (buonezza är blockerat).",
+      "swedish": "vacker -> skönhet; god -> godhet (buonezza är blockerat).",
+      "context": "Morfologisk blockering vid avledning.",
+      "analysis": "Förekomsten av det etablerade ordet bontà blockerar bildningen av *buonezza."
+    },
+    {
+      "exampleId": "EX-WOR-003",
+      "articleId": "IT-WOR-01",
+      "claimIds": [
+        "CLM-WOR-003"
+      ],
+      "italian": "carta -> cartina (geografisk karta / rullpapper / liten papperslapp).",
+      "swedish": "papper -> karta / rullpapper (lexikalisering).",
+      "context": "Semantisk lexikalisering hos avlett ord.",
+      "analysis": "Cartina har utvecklat specialiserade betydelser bortom 'litet papper'."
+    },
+    {
+      "exampleId": "EX-WOR-004",
+      "articleId": "IT-WOR-02",
+      "claimIds": [
+        "CLM-WOR-004"
+      ],
+      "italian": "organizzare -> organizzazione; cambiare -> cambiamento; montare -> montaggio.",
+      "swedish": "organisera -> organisation; byta/ändra -> förändring; montera -> montering.",
+      "context": "Deverbella handlings- och resultatnamn.",
+      "analysis": "Suffixen -zione, -mento och -aggio bildar abstrakta handlingsnamn."
+    },
+    {
+      "exampleId": "EX-WOR-005",
+      "articleId": "IT-WOR-02",
+      "claimIds": [
+        "CLM-WOR-005"
+      ],
+      "italian": "tradurre -> traduttore / traduttrice; arte -> artista; giornale -> giornalista.",
+      "swedish": "översätta -> översättare; konst -> konstnär; tidning -> journalist.",
+      "context": "Aktörs-, instrument- och yrkesnamn.",
+      "analysis": "Suffixet -tore bildar agenter från verb, medan -ista bildar yrkesbeteckningar från substantiv."
+    },
+    {
+      "exampleId": "EX-WOR-006",
+      "articleId": "IT-WOR-02",
+      "claimIds": [
+        "CLM-WOR-006"
+      ],
+      "italian": "felice -> felicità; rapido -> rapidità; chiaro -> chiarezza; bello -> bellezza.",
+      "swedish": "lycklig -> lycka; snabb -> snabbhet; klar -> klarhet; vacker -> skönhet.",
+      "context": "Deadjektiviska egenskapsnamn.",
+      "analysis": "Suffixen -ità och -ezza bildar substantiv som betecknar egenskapens abstrakta natur."
+    },
+    {
+      "exampleId": "EX-WOR-007",
+      "articleId": "IT-WOR-03",
+      "claimIds": [
+        "CLM-WOR-007"
+      ],
+      "italian": "lavare -> lavabile; leggere -> leggibile; gestire -> gestibile.",
+      "swedish": "tvätta -> tvättbar; läsa -> läsbar; hantera -> hanterbar.",
+      "context": "Modala och potentiella adjektiv på -abile / -ibile.",
+      "analysis": "Konjugation 1 ger -abile, medan konjugation 2 och 3 ger -ibile."
+    },
+    {
+      "exampleId": "EX-WOR-008",
+      "articleId": "IT-WOR-03",
+      "claimIds": [
+        "CLM-WOR-008"
+      ],
+      "italian": "posta -> postale; centro -> centrale; atomo -> atomico; sole -> solare.",
+      "swedish": "post -> post-; centrum -> central; atom -> atomär; sol -> sol-.",
+      "context": "Denominala relationsadjektiv.",
+      "analysis": "Relationsadjektiv uttrycker tillhörighet och kan normalt inte kompareras (*molto postale)."
+    },
+    {
+      "exampleId": "EX-WOR-009",
+      "articleId": "IT-WOR-03",
+      "claimIds": [
+        "CLM-WOR-009"
+      ],
+      "italian": "coraggio -> coraggioso; fama -> famoso; creare -> creativo.",
+      "swedish": "mod -> modig; berömmelse -> berömd; skapa -> kreativ.",
+      "context": "Kvalifikativa egenskapsadjektiv på -oso och -ivo.",
+      "analysis": "Suffixet -oso anger att basens egenskap föreligger i riklig grad."
+    },
+    {
+      "exampleId": "EX-WOR-010",
+      "articleId": "IT-WOR-04",
+      "claimIds": [
+        "CLM-WOR-010"
+      ],
+      "italian": "moderno -> modernizzare; parco -> parcheggiare; classe -> classificare.",
+      "swedish": "modern -> modernisera; park -> parkera; klass -> klassificera.",
+      "context": "Produktiv verbavledning i 1:a konjugationen.",
+      "analysis": "Suffixen -izzare, -eggiare och -ificare bildar nya verb med -are-ändelse."
+    },
+    {
+      "exampleId": "EX-WOR-011",
+      "articleId": "IT-WOR-04",
+      "claimIds": [
+        "CLM-WOR-011"
+      ],
+      "italian": "giallo -> ingiallire; rosso -> arrossire; bottone -> abbottonare.",
+      "swedish": "gul -> gulna; röd -> rodna; knapp -> knäppa.",
+      "context": "Parasyntetiska verb bildade med prefix och suffix samtidigt.",
+      "analysis": "In- och ar- fästs simultant med verbaländelsen -ire/-are utan mellanliggande verb."
+    },
+    {
+      "exampleId": "EX-WOR-012",
+      "articleId": "IT-WOR-04",
+      "claimIds": [
+        "CLM-WOR-012"
+      ],
+      "italian": "vecchio -> invecchiare (*vecchiare existerar inte; *invecchio som verb existerar inte).",
+      "swedish": "gammal -> åldras (parasyntetisk struktur).",
+      "context": "Avsaknad av mellanliggande form i parasyntes.",
+      "analysis": "Verbet bildas genom en odelbar process direkt från adjektivroten."
+    },
+    {
+      "exampleId": "EX-WOR-013",
+      "articleId": "IT-WOR-05",
+      "claimIds": [
+        "CLM-WOR-013"
+      ],
+      "italian": "capace (adj) -> incapace (adj); fare (vrb) -> rifare (vrb); presidente (subst) -> vicepresidente (subst).",
+      "swedish": "kapabel -> inkompetent; göra -> göra om; president -> vicepresident.",
+      "context": "Klassbevarande egenskap hos prefixation.",
+      "analysis": "Prefixation ändrar ordets betydelse men bevarar dess grammatiska ordklass."
+    },
+    {
+      "exampleId": "EX-WOR-014",
+      "articleId": "IT-WOR-05",
+      "claimIds": [
+        "CLM-WOR-014"
+      ],
+      "italian": "possibile -> impossibile; logico -> illogico; reale -> irreale; legare -> slegare.",
+      "swedish": "möjlig -> omöjlig; logisk -> ologisk; verklig -> overklig; binda -> binda upp.",
+      "context": "Negativa och reversiva prefix med assimilation.",
+      "analysis": "In- assimileras till im- framför p/b, il- framför l, och ir- framför r."
+    },
+    {
+      "exampleId": "EX-WOR-015",
+      "articleId": "IT-WOR-05",
+      "claimIds": [
+        "CLM-WOR-015"
+      ],
+      "italian": "ricco -> straricco; rapido -> superveloce; carico -> sovraccarico.",
+      "swedish": "rik -> stenrik; snabb -> supersnabb; lastad -> överlastad.",
+      "context": "Intensifierande och elativa prefix.",
+      "analysis": "Stra-, super- och iper- fungerar som elativa förstärkare motsvarande superlativen."
+    },
+    {
+      "exampleId": "EX-WOR-016",
+      "articleId": "IT-WOR-06",
+      "claimIds": [
+        "CLM-WOR-016"
+      ],
+      "italian": "casa (hus) -> casina (litet hus), casetta (mysigt litet hus), casona (stort hus), casaccia (ruckel).",
+      "swedish": "hus -> litet hus, stuga, stort hus, ruckel.",
+      "context": "Expressiv morfologisk alterering av substantiv.",
+      "analysis": "Referenten förblir ett hus, men nyanseras affektivt och storleksmässigt."
+    },
+    {
+      "exampleId": "EX-WOR-017",
+      "articleId": "IT-WOR-06",
+      "claimIds": [
+        "CLM-WOR-017"
+      ],
+      "italian": "ragazzo -> ragazzino (diminutiv), ragazzetto (lätt diminutiv), ragazzone (stor), ragazzaccio (slyngel).",
+      "swedish": "pojke -> småkille, grabb, stor grabb, busfrö/slyngel.",
+      "context": "Spektrum av altererande suffix.",
+      "analysis": "Suffixen uttrycker affekt, fysisk storlek eller moralisk värdering."
+    },
+    {
+      "exampleId": "EX-WOR-018",
+      "articleId": "IT-WOR-06",
+      "claimIds": [
+        "CLM-WOR-018"
+      ],
+      "italian": "bottone (knapp; inte stor botte [tunna]); spaghetti (spagetti; inte små spaghi [snören]).",
+      "swedish": "knapp (ej stor tunna); spagetti (ej små snören).",
+      "context": "Falska alterati med fullständig lexikalisering.",
+      "analysis": "Historiska alterati har stelnat till självständiga lexem i ordförrådet."
+    }
+  ]
+}

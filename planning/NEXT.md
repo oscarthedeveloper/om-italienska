@@ -1,22 +1,22 @@
-# Nästa etapp: Batch 61 — Modul WOR Del 1 (IT-WOR-01..06: Avledning, suffix, prefix och alterati)
+# Nästa etapp: Batch 62 — Modul WOR Del 2 (IT-WOR-07..12: Sammansättning, konversion, lånord och frasologi — FINAL FÖR MODUL WOR!)
 
 ## Mål
-Inleda **Modul WOR (Ordbildning: avledning, sammansättning och alterering)** genom att författa och validera de första 6 artiklarna: `IT-WOR-01` t.o.m. `IT-WOR-06`.
-Projektet avancerar från 340 till **346 validerade artiklar (87,4 %)**.
+Fullborda **Modul WOR (Ordbildning: avledning, sammansättning och alterering)** genom att författa och validera de sista 6 artiklarna: `IT-WOR-07` t.o.m. `IT-WOR-12`.
+Modul WOR blir därmed projektets **27:e fullbordade modul (12 av 12 artiklar, 100 %)**, och projektet når **352 validerade artiklar (88,9 %)**.
 
-## Omfattning i Batch 61
-1. **IT-WOR-01: Böjning kontra avledning** (*Flessione vs derivazione*: lexikal klassbyte, semantisk förutsägbarhet, produktivitet, suffix- och prefixmorfem samt lexikalisering).
-2. **IT-WOR-02: Nominala suffix** (*Suffissazione nominale*: denominala och deverbella substantiv; handlings- och resultatnamn *-zione, -mento, -aggio*; aktörs- och instrumentnamn *-tore, -trice, -ista*; abstrakta namn *-ità, -ezza*).
-3. **IT-WOR-03: Adjektiviska suffix** (*Suffissazione aggettivale*: denominala och deverbella adjektiv; potentiella och modala *-abile, -ibile*; relations- och tillhörighetssuffix *-ale, -ico, -are, -ano*; egenskapsbetecknande *-oso, -ivo*).
-4. **IT-WOR-04: Verbavledning** (*Derivazione verbale*: första konjugationens produktivitet *-are*; suffixen *-izzare, -eggiare, -ificare*; parasyntetiska verb med prefix och suffix samtidigt: *in-, s-, a- + stam + -ire/-are* som *ingiallire, sdoganare, arricchire*).
-5. **IT-WOR-05: Prefixation** (*Prefissazione*: prefixens semantiska klasser; negation och motsats *s-, dis-, in-*; rum och tid *ante-, pre-, post-, retro-, trans-*; grad och intensifiering *stra-, super-, iper-, ultra-*; avsaknad av klassbyte).
-6. **IT-WOR-06: Alterati och expressiv morfologi** (*Alterazione ed espressività*: modifierande avledning utan ordklassbyte; diminutiver *-ino, -etto, -ello, -icciolo*; augmentativer *-one*; pejorativer/nedsättande *-accio, -astro, -ucolo*; falska alterati och lexikaliserade former).
+## Omfattning i Batch 62
+1. **IT-WOR-07: Sammansättningar** (*Composizione*: endocentriska och exocentriska sammansättningar, verb+substantiv [*portacenere, lavastoviglie*], substantiv+substantiv [*capostazione*], substantiv+adjektiv [*terrasferma*], bindning och pluralböjning).
+2. **IT-WOR-08: Konversion och substantivering** (*Conversione e sostantivazione*: ordklassbyte utan affix, infinitiver som substantiv [*il dovere, il potere*], particip och adjektiv som substantiv [*il cantante, i giovani*], adverb som substantiv).
+3. **IT-WOR-09: Förkortning och nybildning** (*Accorciamento, sigle e neologia*: akronymer, initialförkortningar [*FIAT, ISTAT, RAI*], avkortningar [*auto, moto, foto, bici*], teleskopord / portmanteau [*apericena, ristobar*]).
+4. **IT-WOR-10: Lånord och integration** (*Prestiti e integrazione*: anpassade och oanpassade lånord [*prestiti adattati e non adattati*], fonologisk och morfologisk anpassning, genus- och pluraltilldelning hos lånord från engelska, franska och spanska).
+5. **IT-WOR-11: Morfologisk allomorfi** (*Allomorfia e suppletivismo*: stamskiften vid avledning, latinska dubbletter [*fiume/fluviale, cavallo/equestre, cuore/cardiaco*], rotallomorfi och historisk fonetik).
+6. **IT-WOR-12: Lexikala konstruktioner och idiom** (*Costruzioni lessicali e fraseologia*: fasta fraser, kollokationer, idiomatiserade syntagmer [*a furia di, a squarciagola, a gambe levate*], icke-kompositionell semantik).
 
-## Arbetsmoment i Batch 61
-1. Skapa eller berika `content/claims/WOR.json` med 18 atomära claims för `IT-WOR-01..06` med källor (GGIC, Serianni, Grossmann & Rainer, Berretta).
-2. Skapa eller berika `content/examples/WOR.json` med 18 autentiska språk- och morfemexempel.
-3. Skapa eller berika `content/exercises/WOR.json` med 12 pedagogiska flervalsuppgifter.
+## Arbetsmoment i Batch 62
+1. Berika `content/claims/WOR.json` med 18 atomära claims för `IT-WOR-07..12` (totalt 36 claims i WOR).
+2. Berika `content/examples/WOR.json` med 18 autentiska språk- och lexikonexempel (totalt 36 exempel i WOR).
+3. Berika `content/exercises/WOR.json` med 12 pedagogiska flervalsuppgifter (totalt 24 övningar i WOR).
 4. Författa de 6 MDX-artiklarna i `content/articles/WOR/` enligt tiopunktskontraktet.
 5. Sätta status till `"drafted"` och uppdatera review-metadata i `content/registry/articles.json`.
-6. Köra valideraren `scripts/validate-content.js` (Mål: 346 artiklar, 0 fel, 0 varningar).
+6. Köra valideraren `scripts/validate-content.js` (Mål: 352 artiklar, 0 fel, 0 varningar).
 7. Uppdatera `planning/STATUS.md` och committa till git.

@@ -1,0 +1,148 @@
+{
+  "claims": [
+    {
+      "claimId": "CLM-WOR-001",
+      "articleId": "IT-WOR-01",
+      "statement": "Böjning skapar former inom samma lexem utan ordklassbyte medan avledning bildar nya lexem och ofta ändrar ordklass.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. V §1"
+    },
+    {
+      "claimId": "CLM-WOR-002",
+      "articleId": "IT-WOR-01",
+      "statement": "Böjning är paradigmatiskt tvingande medan avledning är fakultativ och begränsas av morfologisk blockering.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XV",
+      "section": "§1-5"
+    },
+    {
+      "claimId": "CLM-WOR-003",
+      "articleId": "IT-WOR-01",
+      "statement": "Avledda ord genomgår ofta lexikalisering där betydelsen glider och inte längre kan härledas rent kompositionellt.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 9",
+      "section": "§9.1"
+    },
+    {
+      "claimId": "CLM-WOR-004",
+      "articleId": "IT-WOR-02",
+      "statement": "Handlings- och resultatnamn bildas deverbelt med de högproduktiva suffixen -zione, -mento och -aggio.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. V §2.1"
+    },
+    {
+      "claimId": "CLM-WOR-005",
+      "articleId": "IT-WOR-02",
+      "statement": "Aktörs- och instrumentnamn bildas med -tore/-trice och yrkestillhörighet denominalt med -ista.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XV",
+      "section": "§12-18"
+    },
+    {
+      "claimId": "CLM-WOR-006",
+      "articleId": "IT-WOR-02",
+      "statement": "Abstrakta egenskapsnamn bildas deadjektiviskt med suffixen -ità/-età och -ezza.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 9",
+      "section": "§9.2.2"
+    },
+    {
+      "claimId": "CLM-WOR-007",
+      "articleId": "IT-WOR-03",
+      "statement": "Potentiella och passiviska adjektiv bildas deverbelt med -abile (1:a konj.) och -ibile (2:a/3:e konj.).",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. V §3.1"
+    },
+    {
+      "claimId": "CLM-WOR-008",
+      "articleId": "IT-WOR-03",
+      "statement": "Relationsadjektiv bildas denominalt med suffixen -ale, -ico, -are och tillhörighetssuffixet -ano.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XV",
+      "section": "§25-29"
+    },
+    {
+      "claimId": "CLM-WOR-009",
+      "articleId": "IT-WOR-03",
+      "statement": "Egenskapsadjektiv med betydelsen överflöd eller tendens bildas med suffixen -oso och -ivo.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 9",
+      "section": "§9.3"
+    },
+    {
+      "claimId": "CLM-WOR-010",
+      "articleId": "IT-WOR-04",
+      "statement": "Nya verb bildas i modern italienska produktivt i första konjugationen (-are) med suffix som -izzare och -eggiare.",
+      "sourceId": "SRC-BERRETTA-1993",
+      "chapter": "Cap. 3",
+      "section": "§3.2"
+    },
+    {
+      "claimId": "CLM-WOR-011",
+      "articleId": "IT-WOR-04",
+      "statement": "Parasyntetiska verb bildas samtidigt med ett prefix (in-, a-, s-) och ett verbsuffix (-ire/-are) från substantiv eller adjektiv.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XV",
+      "section": "§35-37"
+    },
+    {
+      "claimId": "CLM-WOR-012",
+      "articleId": "IT-WOR-04",
+      "statement": "Parasyntetiska bildningar saknar en mellanliggande form utan prefix, vilket bevisar simultan afixation.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. V §4.3"
+    },
+    {
+      "claimId": "CLM-WOR-013",
+      "articleId": "IT-WOR-05",
+      "statement": "Prefixation ändrar aldrig basordets grammatiska ordklass utan modifierar endast dess lexikala innebörd.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 9",
+      "section": "§9.4"
+    },
+    {
+      "claimId": "CLM-WOR-014",
+      "articleId": "IT-WOR-05",
+      "statement": "Negativa och reversiva prefix (s-, dis-, in-) uttrycker motsats eller avlägsnande med assimilation hos in- framför konsonanter.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XV",
+      "section": "§42-46"
+    },
+    {
+      "claimId": "CLM-WOR-015",
+      "articleId": "IT-WOR-05",
+      "statement": "Intensifierande prefix som stra-, super-, iper- och ultra- är högproduktiva markörer för elativ grad.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 5",
+      "section": "§5.3"
+    },
+    {
+      "claimId": "CLM-WOR-016",
+      "articleId": "IT-WOR-06",
+      "statement": "Alterering modifierar basordets betydelse affektivt eller storleksmässigt utan att ändra dess ordklass eller grundreferens.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. V §5"
+    },
+    {
+      "claimId": "CLM-WOR-017",
+      "articleId": "IT-WOR-06",
+      "statement": "Altererande suffix indelas i diminutiver (-ino, -etto), augmentativer (-one) och pejorativer (-accio, -astro).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XV",
+      "section": "§50-65"
+    },
+    {
+      "claimId": "CLM-WOR-018",
+      "articleId": "IT-WOR-06",
+      "statement": "Falska alterati är ord som formellt liknar altererade former men som har genomgått fullständig lexikalisering med egen betydelse.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 9",
+      "section": "§9.5"
+    }
+  ]
+}

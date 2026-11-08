@@ -1,0 +1,354 @@
+{
+  "exercises": [
+    {
+      "exerciseId": "EXC-WOR-001",
+      "articleId": "IT-WOR-01",
+      "claimIds": [
+        "CLM-WOR-001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan böjning och avledning.",
+      "prompt": "Vilket av följande par representerar en avledning (derivazione) och inte en böjning?",
+      "options": [
+        {
+          "text": "fiore -> fioraio (substantiv -> nytt substantiv för person som säljer blommor)",
+          "correct": true,
+          "feedback": "Korrekt! Suffixet -aio bildar ett nytt lexem med ny ordklass och betydelse."
+        },
+        {
+          "text": "fiore -> fiori (singular -> plural)",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är rent numerusböjning av samma lexem."
+        },
+        {
+          "text": "parlo -> parliamo (1:a pers sing -> 1:a pers plur)",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är verbal personböjning."
+        }
+      ],
+      "solution": "fiore -> fioraio (substantiv -> nytt substantiv för person som säljer blommor)",
+      "explanation": "Avledning bildar ett nytt lexem i ordboken, medan böjning bildar olika grammatiska former av samma ord."
+    },
+    {
+      "exerciseId": "EXC-WOR-002",
+      "articleId": "IT-WOR-01",
+      "claimIds": [
+        "CLM-WOR-002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera fenomenet morfologisk blockering.",
+      "prompt": "Varför är bildningen *buonezza agrammatisk i standarditalienska?",
+      "options": [
+        {
+          "text": "Den blockeras av existensen av det etablerade lexemet bontà.",
+          "correct": true,
+          "feedback": "Korrekt! Förekomsten av ett synonymerat etablerat ord blockerar nybildning med -ezza."
+        },
+        {
+          "text": "Suffixet -ezza kan aldrig kombineras med adjektiv.",
+          "correct": false,
+          "feedback": "Felaktigt. -ezza kombineras regelbundet med adjektiv (bellezza, chiarezza)."
+        },
+        {
+          "text": "Ordet buono har inget abstrakt substantiv.",
+          "correct": false,
+          "feedback": "Felaktigt. Det abstrakta substantivet är bontà."
+        }
+      ],
+      "solution": "Den blockeras av existensen av det etablerade lexemet bontà.",
+      "explanation": "Morfologisk blockering (blocking) inträffar när ett redan existerande ord hindrar tillämpningen av en produktiv regel."
+    },
+    {
+      "exerciseId": "EXC-WOR-003",
+      "articleId": "IT-WOR-02",
+      "claimIds": [
+        "CLM-WOR-004"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt deverbelt handlingsnamn.",
+      "prompt": "Vilket handlingsnamn bildas regelbundet från verbet 'pubblicare'?",
+      "options": [
+        {
+          "text": "pubblicazione",
+          "correct": true,
+          "feedback": "Korrekt! Verbet i 1:a konjugationen tar suffixet -zione (pubblicazione)."
+        },
+        {
+          "text": "pubblicamento",
+          "correct": false,
+          "feedback": "Felaktigt. Denna form är obelagd och blockerad av pubblicazione."
+        },
+        {
+          "text": "pubblicaggio",
+          "correct": false,
+          "feedback": "Felaktigt. Suffixet -aggio används inte här."
+        }
+      ],
+      "solution": "pubblicazione",
+      "explanation": "Suffixet -zione är det mest produktiva handlingssuffixet för verb på -are."
+    },
+    {
+      "exerciseId": "EXC-WOR-004",
+      "articleId": "IT-WOR-02",
+      "claimIds": [
+        "CLM-WOR-005"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera bildning av yrkesnamn.",
+      "prompt": "Vilket yrkesnamn bildas av substantivet 'dente' (tand)?",
+      "options": [
+        {
+          "text": "dentista",
+          "correct": true,
+          "feedback": "Korrekt! Suffixet -ista bildar yrkesbeteckningar denominalt."
+        },
+        {
+          "text": "dentatore",
+          "correct": false,
+          "feedback": "Felaktigt. -tore kräver en verbal bas (dentare finns inte i denna betydelse)."
+        },
+        {
+          "text": "dentiero",
+          "correct": false,
+          "feedback": "Felaktigt. Dentiera betyder löständer, inte tandläkare."
+        }
+      ],
+      "solution": "dentista",
+      "explanation": "Suffixet -ista är högproduktivt för yrken och specialister (dentista, farmacista, giornalista)."
+    },
+    {
+      "exerciseId": "EXC-WOR-005",
+      "articleId": "IT-WOR-03",
+      "claimIds": [
+        "CLM-WOR-007"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt suffix mellan -abile och -ibile.",
+      "prompt": "Vilken form bildas från verbet 'leggere' (läsa, 2:a konjugationen)?",
+      "options": [
+        {
+          "text": "leggibile",
+          "correct": true,
+          "feedback": "Korrekt! Verb i 2:a och 3:e konjugationen bildar potentiella adjektiv på -ibile."
+        },
+        {
+          "text": "leggabile",
+          "correct": false,
+          "feedback": "Felaktigt. -abile används uteslutande för 1:a konjugationen (-are)."
+        },
+        {
+          "text": "leggoso",
+          "correct": false,
+          "feedback": "Felaktigt. Suffixet -oso uttrycker riklighet, inte potential."
+        }
+      ],
+      "solution": "leggibile",
+      "explanation": "Suffixets vokal styrs av verbets temavokal: -are ger -abile, medan -ere/-ire ger -ibile."
+    },
+    {
+      "exerciseId": "EXC-WOR-006",
+      "articleId": "IT-WOR-03",
+      "claimIds": [
+        "CLM-WOR-008"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera ett relationsadjektiv.",
+      "prompt": "Vilket adjektiv är ett typiskt relationsadjektiv som inte kan kompareras (*molto...)?",
+      "options": [
+        {
+          "text": "ferroviario (t.ex. rete ferroviaria)",
+          "correct": true,
+          "feedback": "Korrekt! Ett spårvägsnät kan inte vara 'mer eller mindre järnvägsmässigt'; det uttrycker strikt relation till järnvägen."
+        },
+        {
+          "text": "famoso (berömd)",
+          "correct": false,
+          "feedback": "Felaktigt. Famoso är ett graderbart egenskapsadjektiv (molto famoso)."
+        },
+        {
+          "text": "caldo (varm)",
+          "correct": false,
+          "feedback": "Felaktigt. Caldo är ett graderbart kvalitativt adjektiv."
+        }
+      ],
+      "solution": "ferroviario (t.ex. rete ferroviaria)",
+      "explanation": "Relationsadjektiv (som postale, solare, ferroviario) klassificerar en domän och är icke-graderbara."
+    },
+    {
+      "exerciseId": "EXC-WOR-007",
+      "articleId": "IT-WOR-04",
+      "claimIds": [
+        "CLM-WOR-011",
+        "CLM-WOR-012"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Känn igen ett parasyntetiskt verb.",
+      "prompt": "Vilket av följande verb är ett parasyntetiskt verb bildat från ett adjektiv?",
+      "options": [
+        {
+          "text": "arricchire (från ricco: a- + ricch + -ire)",
+          "correct": true,
+          "feedback": "Korrekt! Verbet bildas med prefix och suffix simultant; varken *ricchire eller *arricco finns."
+        },
+        {
+          "text": "cantare (sjunga)",
+          "correct": false,
+          "feedback": "Felaktigt. Cantare är ett enkelt rotverb."
+        },
+        {
+          "text": "modernizzare (från moderno: moderno + -izzare)",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är vanlig suffixation utan prefix."
+        }
+      ],
+      "solution": "arricchire (från ricco: a- + ricch + -ire)",
+      "explanation": "Parasyntes innebär att prefix och verbsuffix fästs samtidigt vid basen."
+    },
+    {
+      "exerciseId": "EXC-WOR-008",
+      "articleId": "IT-WOR-04",
+      "claimIds": [
+        "CLM-WOR-010"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj produktivt verbsuffix för modern neologism.",
+      "prompt": "Hur bildar man på modern italienska ett verb från engelskans 'global' / italienskans 'globale'?",
+      "options": [
+        {
+          "text": "globalizzare",
+          "correct": true,
+          "feedback": "Korrekt! Suffixet -izzare är det mest produktiva för internationella neologismer."
+        },
+        {
+          "text": "globaleggiare",
+          "correct": false,
+          "feedback": "Felaktigt. -eggiare används mer för frekventativa eller imiterande verb."
+        },
+        {
+          "text": "globalire",
+          "correct": false,
+          "feedback": "Felaktigt. 3:e konjugationen är inte produktiv för enkla avledningar på detta sätt."
+        }
+      ],
+      "solution": "globalizzare",
+      "explanation": "-izzare är standardmönstret för moderna transitiva och kausativa verbavledningar."
+    },
+    {
+      "exerciseId": "EXC-WOR-009",
+      "articleId": "IT-WOR-05",
+      "claimIds": [
+        "CLM-WOR-014"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa fonologisk assimilation vid prefixation med in-.",
+      "prompt": "Vilken form är korrekt när prefixet in- sätts framför 'possibile'?",
+      "options": [
+        {
+          "text": "impossibile",
+          "correct": true,
+          "feedback": "Korrekt! Den nasala konsonanten assimileras till bilabialt m framför p och b."
+        },
+        {
+          "text": "inpossibile",
+          "correct": false,
+          "feedback": "Felaktigt. Den fonologiska regeln förbjuder np i skrift och tal."
+        },
+        {
+          "text": "ilpossibile",
+          "correct": false,
+          "feedback": "Felaktigt. Assimilation till l sker endast framför l (illogico)."
+        }
+      ],
+      "solution": "impossibile",
+      "explanation": "Prefixet in- uppvisar allomorfierna im- (framför p, b, m), il- (framför l), ir- (framför r) och in- (övriga)."
+    },
+    {
+      "exerciseId": "EXC-WOR-010",
+      "articleId": "IT-WOR-05",
+      "claimIds": [
+        "CLM-WOR-014"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera funktionen hos reversivt s-.",
+      "prompt": "Vad betyder prefixet 's-' i verbet 'scongelare' (av congelare = frysa)?",
+      "options": [
+        {
+          "text": "Reversiv handling: att upphäva eller göra det motsatta (tina upp).",
+          "correct": true,
+          "feedback": "Korrekt! S- fungerar reversivt och upphäver frysningen."
+        },
+        {
+          "text": "Intensifiering: att frysa extremt hårt.",
+          "correct": false,
+          "feedback": "Felaktigt. S- är inte ett intensifierande prefix här."
+        },
+        {
+          "text": "Repetition: att frysa om på nytt.",
+          "correct": false,
+          "feedback": "Felaktigt. Repetition uttrycks med ri- (ricongelare)."
+        }
+      ],
+      "solution": "Reversiv handling: att upphäva eller göra det motsatta (tina upp).",
+      "explanation": "Prefixet s- (härstammande från latinska ex-) har primärt en reversiv och privativ innebörd."
+    },
+    {
+      "exerciseId": "EXC-WOR-011",
+      "articleId": "IT-WOR-06",
+      "claimIds": [
+        "CLM-WOR-016",
+        "CLM-WOR-017"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt altererat suffix för nedsättande/pejorativ betydelse.",
+      "prompt": "Hur gör man substantivet 'giornata' (dag) pejorativt för att uttrycka 'en hemsk/usel dag'?",
+      "options": [
+        {
+          "text": "giornataccia",
+          "correct": true,
+          "feedback": "Korrekt! Suffixet -accia är det typiska pejorativa och nedsättande suffixet."
+        },
+        {
+          "text": "giornatina",
+          "correct": false,
+          "feedback": "Felaktigt. -ina är diminutivt och ofta positivt affektivt."
+        },
+        {
+          "text": "giornatona",
+          "correct": false,
+          "feedback": "Felaktigt. -ona är augmentativt och betecknar en stor eller fantastisk dag."
+        }
+      ],
+      "solution": "giornataccia",
+      "explanation": "-accio / -accia är det kanoniska pejorativa suffixet för att uttrycka dålig kvalitet eller irritation."
+    },
+    {
+      "exerciseId": "EXC-WOR-012",
+      "articleId": "IT-WOR-06",
+      "claimIds": [
+        "CLM-WOR-018"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera ett falskt alterat (falso alterato).",
+      "prompt": "Vilket av följande ord är ett falskt alterat som inte betyder 'en liten tråd'?",
+      "options": [
+        {
+          "text": "spaghetto (pastasort)",
+          "correct": true,
+          "feedback": "Korrekt! Spaghetto är ett självständigt lexikaliserat substantiv (inte 'en liten tråd')."
+        },
+        {
+          "text": "librino (liten bok)",
+          "correct": false,
+          "feedback": "Felaktigt. Librino är en genuin diminutiv av libro."
+        },
+        {
+          "text": "tavolino (litet bord)",
+          "correct": false,
+          "feedback": "Felaktigt. Tavolino är en genuin diminutiv av tavolo."
+        }
+      ],
+      "solution": "spaghetto (pastasort)",
+      "explanation": "Falska alterati har stelnat lexikalt och syftar på helt andra begrepp än basordet."
+    }
+  ]
+}
