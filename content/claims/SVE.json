@@ -1,0 +1,148 @@
+{
+  "claims": [
+    {
+      "claimId": "CLM-SVE-001",
+      "articleId": "IT-SVE-01",
+      "statement": "Italienskan är ett pro-drop-språk med fakultativt subjekt medan svenskan har strikt subjektstvång inklusive formellt subjekt ('det regnar' -> 'piove').",
+      "sourceId": "SRC-RIZZI-1982",
+      "chapter": "Cap. 4",
+      "section": "§4.1"
+    },
+    {
+      "claimId": "CLM-SVE-002",
+      "articleId": "IT-SVE-01",
+      "statement": "Svenskans strikta V2-regel (verbet på andra plats vid fundamentering) saknas i italienskan, där fundamentering ofta bevarar subjektet före verbet eller använder fri inversion.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 2",
+      "section": "§2.4"
+    },
+    {
+      "claimId": "CLM-SVE-003",
+      "articleId": "IT-SVE-01",
+      "statement": "Subjektets placering efter verbet i italienska styrs av fokus och informationsstruktur (rema) snarare än syntaktisk inversion.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. I",
+      "section": "Cap. II §3"
+    },
+    {
+      "claimId": "CLM-SVE-004",
+      "articleId": "IT-SVE-02",
+      "statement": "Svensk dubbel bestämdhet (den stora boken) kontrasterar mot italiensk enkel bestämd artikel före adjektivet (il grande libro).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. III",
+      "section": "§1-5"
+    },
+    {
+      "claimId": "CLM-SVE-005",
+      "articleId": "IT-SVE-02",
+      "statement": "Italienskan kräver normalt bestämd artikel framför possessivt pronomen (la mia macchina), till skillnad från svenskan (min bil).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 4",
+      "section": "§4.2"
+    },
+    {
+      "claimId": "CLM-SVE-006",
+      "articleId": "IT-SVE-02",
+      "statement": "Vid kroppsdelar och personliga tillhörigheter ersätter italienskan possessivpronomen med reflexiv klitika och bestämd artikel (mi lavo le mani vs jag tvättar mina händer).",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. I",
+      "section": "Cap. IV §2"
+    },
+    {
+      "claimId": "CLM-SVE-007",
+      "articleId": "IT-SVE-03",
+      "statement": "Svenskans utrum/neutrum-system motsvaras inte av italienskans maskulinum/femininum, vilket gör mekanisk överföring av svenskt 'det' till ett vanligt fel.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. III",
+      "section": "§10-15"
+    },
+    {
+      "claimId": "CLM-SVE-008",
+      "articleId": "IT-SVE-03",
+      "statement": "Abstrakt eller situationellt 'det' återges på italienska med maskulinum ental (questo, ciò, lo) eller utelämnas helt med pro-drop.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 5",
+      "section": "§5.3"
+    },
+    {
+      "claimId": "CLM-SVE-009",
+      "articleId": "IT-SVE-03",
+      "statement": "Predikatsfyllnader och particip kongruerar i genus och numerus i italienskan oberoende av svenskans genusfria pluralformer.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. XI §2"
+    },
+    {
+      "claimId": "CLM-SVE-010",
+      "articleId": "IT-SVE-04",
+      "statement": "Svenskt preteritum motsvaras i italienskan av två skilda aspekter: imperfetto (ofullbordad/vanemässig) och passato prossimo/remoto (avslutad/perfektiv).",
+      "sourceId": "SRC-BERTINETTO-1986",
+      "chapter": "Cap. 2",
+      "section": "§2.1"
+    },
+    {
+      "claimId": "CLM-SVE-011",
+      "articleId": "IT-SVE-04",
+      "statement": "Tillståndsverb som i svenskan står i preteritum (jag visste, jag ville) kräver imperfetto i italienska vid bakgrundstillstånd men passato prossimo vid punktuell förändring.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 3",
+      "section": "§3.4"
+    },
+    {
+      "claimId": "CLM-SVE-012",
+      "articleId": "IT-SVE-04",
+      "statement": "Svenskt perfektum med 'har' översätts till passato prossimo med antingen avere eller essere beroende på verbets inaccusativa valens.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. IX §1"
+    },
+    {
+      "claimId": "CLM-SVE-013",
+      "articleId": "IT-SVE-05",
+      "statement": "Svenskans 'ska / kommer att' motsvaras i italienskan av presens indikativ (planerad närtid), futuro semplice (antagande/avlägsen framtid) eller dovere (plikt).",
+      "sourceId": "SRC-BERTINETTO-1986",
+      "chapter": "Cap. 3",
+      "section": "§3.2"
+    },
+    {
+      "claimId": "CLM-SVE-014",
+      "articleId": "IT-SVE-05",
+      "statement": "Svenska 'skulle' har flera funktioner som i italienskan skiljs morfologiskt: konditionalis presens (artighet/hypotes), condizionale passato (framtid i dåtid) och imperfetto (avsikt).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XI",
+      "section": "§40-44"
+    },
+    {
+      "claimId": "CLM-SVE-015",
+      "articleId": "IT-SVE-05",
+      "statement": "Epistemisk framtid (futuro epistemico) uttrycker förmodan i italienskan där svenskan använder 'lär / torde / måste vara'.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 3",
+      "section": "§3.6"
+    },
+    {
+      "claimId": "CLM-SVE-016",
+      "articleId": "IT-SVE-06",
+      "statement": "Svenskt 'att' motsvaras av bisatsinledaren 'che' före finita verb men av prepositionerna 'di', 'a' eller nollpreposition före infinitiv.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 8",
+      "section": "§8.2"
+    },
+    {
+      "claimId": "CLM-SVE-017",
+      "articleId": "IT-SVE-06",
+      "statement": "Svenskt 'om' motsvaras av 'se' vid villkor och indirekta frågor men av 'circa/di' (om ett ämne) eller 'tra/fra' (tidsintervall).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§50-55"
+    },
+    {
+      "claimId": "CLM-SVE-018",
+      "articleId": "IT-SVE-06",
+      "statement": "Svenskt 'som' fördelas på italienska mellan relativpronomen (che, cui), jämförelseadverb (come) och temporala/kausala bindeled (quando, dato che).",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. IV §1"
+    }
+  ]
+}

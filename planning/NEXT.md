@@ -1,23 +1,22 @@
-# Nästa etapp: Batch 65 — Modul SVE Del 1 (IT-SVE-01..06: Svensk–italiensk kontrast och felanalys)
+# Nästa etapp: Batch 66 — Modul SVE Del 2 (IT-SVE-07..12: Man, sig, passiv, pronominell ersättning, valensfel, falska vänner, transferfel och feltypologi — FINAL FÖR VÅG 4!)
 
 ## Mål
-Inleda **Modul SVE (Svensk–italiensk kontrast och felanalys)** genom att författa och validera de första 6 artiklarna: `IT-SVE-01` t.o.m. `IT-SVE-06`.
-Modul SVE är den femte och sista modulen i **Produktionsvåg 4** och fungerar som projektets unika kontrastiva nav för svensktalande inlärare av italienska, med djupgående analyser av svensk V2-ordföljd, subjektstvång, dubbel bestämdhet, genusöverföring, aspektuella dåtidsval samt partiklarna "att, om och som".
-Projektet når efter Batch 65 **370 validerade artiklar (93,4 %)**!
+Fullborda **Modul SVE (Svensk–italiensk kontrast och felanalys)** och därmed **slutföra hela Produktionsvåg 4** genom att författa och validera de sista 6 artiklarna: `IT-SVE-07` t.o.m. `IT-SVE-12`.
+Modul SVE blir projektets **29:e fullbordade modul (12 av 12 artiklar, 100 %)**, och projektet når **376 validerade artiklar (94,9 %)**. Endast Våg 5 (HIS och REF) återstår därefter!
 
-## Omfattning i Batch 65
-1. **IT-SVE-01: Subjektstvång och ordföljd** (*Soggetto obbligatorio e ordine V2*: svenskans obligatoriska subjekt och V2-ordföljd vid fundamentering kontra italienskans pro-drop och informationsstrukturella ordföljd [SVO/VSO/OVS]).
-2. **IT-SVE-02: Bestämdhet och nominalfras** (*Determinatezza e sintagma nominale*: svensk dubbel bestämdhet [*den stora boken*] kontra italiensk enkel artikel [*il grande libro*], artikelbruk vid possessiv och kroppsdelar samt generisk referens).
-3. **IT-SVE-03: Genus och kongruens** (*Genere e accordo*: svenskans utrum/neutrum kontra italienskans maskulinum/femininum, felaktig överföring av svenskt "det", semantiskt vs grammatiskt genus).
-4. **IT-SVE-04: Dåtid och aspekt** (*Passato e aspetto verbale*: svenskt preteritum och perfekt kontra italienska val i samma situation: imperfetto, passato prossimo och passato remoto, aktionsart och tidsliga markörer).
-5. **IT-SVE-05: Framtid, skulle och modalitet** (*Futuro, condizionale e modalità*: svenskans "ska / kommer att / skulle" och deras mångfaldiga italienska ekvivalenter [futuro semplice, condizionale, dovere, imperfetto modale]).
-6. **IT-SVE-06: Att, om och som** (*Le particelle polivalenti: att, om e som*: infinitivmärke [*di/a/ø*], komplementerare [*che*], villkors-/frågepartikel [*se*], relativpronomen [*che/cui/il quale*] och jämförelsepartikel [*come*]).
+## Omfattning i Batch 66
+1. **IT-SVE-07: Man, sig och passiv** (*Il pronome indefinito 'man' e il sistema del 'si'*: svenskans mångtydiga "man", reflexiva "sig", opersonligt och passiverande *si*, generiska subjekt med *uno* kontra italienska syntaktiska motsvarigheter).
+2. **IT-SVE-08: Det, där och pronominell ersättning** (*I pronomi clitici di ripresa: lo, ci, ne*: svenskans "det", "där", "därav", pronominalisering av prepositionella komplement med *ci* och partitiva *ne* samt nollersättning).
+3. **IT-SVE-09: Prepositioner och valens** (*Reggenza verbale e preposizioni*: systematiska rektions- och valensskillnader som orsakar interferensfel [*pensare a vs tänka på*, *ringraziare per vs tacka för*, *credere a vs tro på*]).
+4. **IT-SVE-10: Betydelse och falska vänner** (*Falsi amici e interferenza lessicale*: grammatiskt relevanta lexikala fallgropar [*magazzino vs magasin*, *affrontare vs konfrontera*, *ordinare vs ordna*] och ordboksfällor).
+5. **IT-SVE-11: Svenska transferfel i uttal och skrift** (*Errori fonetici e grafici da transfer*: svensk grav/akut accent och prosodi överförd på italienska, konsonantkvantitet, vokalreduktion, apostrofering och accentmarkering).
+6. **IT-SVE-12: Feltypologi och åtgärd** (*Tipologia dell'errore e strategie correttive*: sammanfattande register över de 20 vanligaste svensk-italienska språkfelen, diagnostiska test och riktade korrigeringsstrategier).
 
-## Arbetsmoment i Batch 65
-1. Skapa `content/claims/SVE.json` med 18 atomära claims för `IT-SVE-01..06`.
-2. Skapa `content/examples/SVE.json` med 18 autentiska kontrastiva språkexempel med detaljerad felanalys och svensk spegling.
-3. Skapa `content/exercises/SVE.json` med 12 pedagogiska övningar inriktade på typiska svensk-italienska interferensfällor.
+## Arbetsmoment i Batch 66
+1. Berika `content/claims/SVE.json` med 18 atomära claims för `IT-SVE-07..12` (totalt 36 claims i SVE, 1062 i projektet).
+2. Berika `content/examples/SVE.json` med 18 autentiska kontrastiva språkexempel med djup felanalys (totalt 36 exempel i SVE, 1157 i projektet).
+3. Berika `content/exercises/SVE.json` med 12 pedagogiska övningar (totalt 24 övningar i SVE, 738 i projektet).
 4. Författa de 6 MDX-artiklarna i `content/articles/SVE/` enligt tiopunktskontraktet.
 5. Sätta status till `"drafted"` och uppdatera review-metadata i `content/registry/articles.json`.
-6. Köra valideraren `scripts/validate-content.js` (Mål: 370 artiklar, 93,4 %, 0 fel, 0 varningar).
+6. Köra valideraren `scripts/validate-content.js` (Mål: 376 artiklar, 94,9 %, 0 fel, 0 varningar).
 7. Uppdatera `planning/STATUS.md` och committa till git.

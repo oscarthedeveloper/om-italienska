@@ -1,0 +1,202 @@
+{
+  "examples": [
+    {
+      "exampleId": "EX-SVE-001",
+      "articleId": "IT-SVE-01",
+      "claimIds": [
+        "CLM-SVE-001"
+      ],
+      "italian": "Piove a dirotto (inte: *Esso piove / *Fa piovere).",
+      "swedish": "Det ösregnar (obligatoriskt formellt subjekt 'det').",
+      "context": "Pro-drop vid meteorologiska verb.",
+      "analysis": "Italienskan saknar formellt subjekt ('dummy it'); verbet piovere står ensamt i 3:e person."
+    },
+    {
+      "exampleId": "EX-SVE-002",
+      "articleId": "IT-SVE-01",
+      "claimIds": [
+        "CLM-SVE-002"
+      ],
+      "italian": "Ieri Marco è arrivato in ritardo (inte: *Ieri è Marco arrivato...); Inversion: Ieri è arrivato Marco.",
+      "swedish": "Igår kom Marco för sent (svensk V2 kräver finit verb omedelbart efter tidsadverbialet).",
+      "context": "Ordföljd efter tidsfundamentering.",
+      "analysis": "Italienskan tvingar inte fram verbet till position 2; subjektet kan stå före verbet eller sist som rema."
+    },
+    {
+      "exampleId": "EX-SVE-003",
+      "articleId": "IT-SVE-01",
+      "claimIds": [
+        "CLM-SVE-003"
+      ],
+      "italian": "Ha telefonato Giovanni (inte: *Giovanni ha telefonato om man svarar på 'Vem har ringt?').",
+      "swedish": "Giovanni ringde / Det var Giovanni som ringde.",
+      "context": "Postverbalt fokussubjekt i italienska.",
+      "analysis": "I italienskan placeras ny information (fokus) sist i satsen, vilket ger fri subjekt-verb-inversion."
+    },
+    {
+      "exampleId": "EX-SVE-004",
+      "articleId": "IT-SVE-02",
+      "claimIds": [
+        "CLM-SVE-004"
+      ],
+      "italian": "la grande casa (inte: *la grande la casa / *la casa grande la).",
+      "swedish": "det stora huset (svensk dubbel bestämdhet med fristående artikel 'det' och slutartikel '-et').",
+      "context": "Bestämdhet i adjektivmodifierad nominalfras.",
+      "analysis": "Italienskan har endast en bestämd artikel i frasen och saknar svenskans dubbla markering."
+    },
+    {
+      "exampleId": "EX-SVE-005",
+      "articleId": "IT-SVE-02",
+      "claimIds": [
+        "CLM-SVE-005"
+      ],
+      "italian": "la mia macchina, i miei amici (undantag: släktingar i singular: mia madre).",
+      "swedish": "min bil, mina vänner (svenskan utesluter artikel före possessiv).",
+      "context": "Artikelbruk framför possessiva pronomen.",
+      "analysis": "Italienska possessiver fungerar syntaktiskt som adjektiv och kräver determinerande artikel."
+    },
+    {
+      "exampleId": "EX-SVE-006",
+      "articleId": "IT-SVE-02",
+      "claimIds": [
+        "CLM-SVE-006"
+      ],
+      "italian": "Mi lavo le mani (inte: *Lavo le mie mani).",
+      "swedish": "Jag tvättar mina händer (eller: Jag tvättar händerna).",
+      "context": "Kroppsdelar och reflexiv konstruktion.",
+      "analysis": "Italienskan kodar ägaren till kroppsdelen med reflexiv klitika (mi) och använder bestämd artikel."
+    },
+    {
+      "exampleId": "EX-SVE-007",
+      "articleId": "IT-SVE-03",
+      "claimIds": [
+        "CLM-SVE-007"
+      ],
+      "italian": "la sedia (fem.) -> la vedo; il tavolo (mask.) -> lo vedo; la casa (fem.) -> è bella.",
+      "swedish": "stolen (utrum) -> jag ser den; bordet (neutrum) -> jag ser det; huset (neutrum) -> det är fint.",
+      "context": "Genusskillnad mellan svenskans utrum/neutrum och italienskans maskulinum/femininum.",
+      "analysis": "Svenskt 'det' kan inte automatiskt översättas till maskulinum; genus avgörs av italienska substantivets genus."
+    },
+    {
+      "exampleId": "EX-SVE-008",
+      "articleId": "IT-SVE-03",
+      "claimIds": [
+        "CLM-SVE-008"
+      ],
+      "italian": "Lo so; Questo è vero; È difficile imparare l'italiano.",
+      "swedish": "Jag vet det; Det är sant; Det är svårt att lära sig italienska.",
+      "context": "Abstrakt och formellt 'det'.",
+      "analysis": "Vid referens till satser används 'lo' eller 'questo'; vid formellt subjekt utelämnas pronomenet."
+    },
+    {
+      "exampleId": "EX-SVE-009",
+      "articleId": "IT-SVE-03",
+      "claimIds": [
+        "CLM-SVE-009"
+      ],
+      "italian": "Le ragazze sono arrivate stanche (fem. plur. kongruens på både particip och predikatsfyllnad).",
+      "swedish": "Flickorna har anlänt trötta (svenskan saknar genuskongruens i plural).",
+      "context": "Kongruens hos particip och adjektiv.",
+      "analysis": "Italienskan upprätthåller strikt genus- och numeruskongruens även i pluralis (-e för femininum)."
+    },
+    {
+      "exampleId": "EX-SVE-010",
+      "articleId": "IT-SVE-04",
+      "claimIds": [
+        "CLM-SVE-010"
+      ],
+      "italian": "Mentre leggevo (imperfetto: bakgrund), è squillato il telefono (passato prossimo: avbrott).",
+      "swedish": "Medan jag läste (preteritum), ringde telefonen (preteritum).",
+      "context": "Aspektuell kontrast mellan imperfetto och passato prossimo.",
+      "analysis": "Svenskan använder samma preteritumform för båda verben; italienskan tvingar fram ett val mellan pågående bakgrund och punktuell händelse."
+    },
+    {
+      "exampleId": "EX-SVE-011",
+      "articleId": "IT-SVE-04",
+      "claimIds": [
+        "CLM-SVE-011"
+      ],
+      "italian": "Sapevo la verità (imperfetto: tillstånd); Ho saputo la verità ieri (passato prossimo: fick veta).",
+      "swedish": "Jag visste sanningen (tillstånd) vs Jag fick veta sanningen igår (punktuell förändring).",
+      "context": "Betydelseförskjutning hos tillståndsverb.",
+      "analysis": "Passato prossimo av sapere/conoscere/volere förändrar verbets betydelse till inchoativ aktionsart."
+    },
+    {
+      "exampleId": "EX-SVE-012",
+      "articleId": "IT-SVE-04",
+      "claimIds": [
+        "CLM-SVE-012"
+      ],
+      "italian": "Marco è andato a casa (inte: *Marco ha andato a casa).",
+      "swedish": "Marco har gått hem (svenskan använder alltid 'har' som temporalt hjälpverb).",
+      "context": "Val av hjälpverb i passato prossimo.",
+      "analysis": "Inaccusativa rörelseverb kräver essere i italienskan med obligatorisk subjektskongruens."
+    },
+    {
+      "exampleId": "EX-SVE-013",
+      "articleId": "IT-SVE-05",
+      "claimIds": [
+        "CLM-SVE-013"
+      ],
+      "italian": "Domani vado a Roma (presens: plan); Arriverò alle otto (futur: distans); Devo studiare (dovere: plikt).",
+      "swedish": "Imorgon ska jag åka till Rom; Jag kommer att anlända klockan åtta; Jag ska plugga.",
+      "context": "Realisering av svensk framtid och ska.",
+      "analysis": "Svenskt 'ska' motsvaras inte av en enda form utan delas upp på presens, futurum och modala hjälpverb."
+    },
+    {
+      "exampleId": "EX-SVE-014",
+      "articleId": "IT-SVE-05",
+      "claimIds": [
+        "CLM-SVE-014"
+      ],
+      "italian": "Vorrei un caffè (artighet: cond. pres.); Ha detto che sarebbe venuto (framtid i dåtid: cond. pass.).",
+      "swedish": "Jag skulle vilja ha en kaffe; Han sade att han skulle komma.",
+      "context": "Svenskans 'skulle' i olika funktioner.",
+      "analysis": "Italienskan skiljer mellan konditionalis presens för hypotetisk nutid/artighet och konditionalis preteritum för framtid i förfluten tid."
+    },
+    {
+      "exampleId": "EX-SVE-015",
+      "articleId": "IT-SVE-05",
+      "claimIds": [
+        "CLM-SVE-015"
+      ],
+      "italian": "Saranno le tre (futuro epistemico = Det är nog/torde vara klockan tre).",
+      "swedish": "Klockan lär/måste vara tre.",
+      "context": "Epistemiskt futurum.",
+      "analysis": "Italienskan använder futurum morfologiskt för att uttrycka antagande i nutid."
+    },
+    {
+      "exampleId": "EX-SVE-016",
+      "articleId": "IT-SVE-06",
+      "claimIds": [
+        "CLM-SVE-016"
+      ],
+      "italian": "Penso che sia vero (che + finit sats); Ho deciso di partire (di + infinitiv); Vado a mangiare (a + infinitiv).",
+      "swedish": "Jag tror att det är sant; Jag bestämde mig för att resa; Jag ska gå för att äta.",
+      "context": "Svenskt 'att' före finit verb vs infinitiv.",
+      "analysis": "Svenskt 'att' översätts med che före bisatser, men med prepositioner (di/a) eller noll före infinitiv."
+    },
+    {
+      "exampleId": "EX-SVE-017",
+      "articleId": "IT-SVE-06",
+      "claimIds": [
+        "CLM-SVE-017"
+      ],
+      "italian": "Se piove resto a casa (villkor); Non so se verrà (indirekt fråga); Parliamo di politica (om ett ämne); Arrivo tra due ore (tidsintervall).",
+      "swedish": "Om det regnar stannar jag hemma; Jag vet inte om han kommer; Vi talar om politik; Jag kommer om två timmar.",
+      "context": "Svenskt 'om' i skilda funktioner.",
+      "analysis": "Svenskans 'om' splittras i italienskan på konjunktionen se, prepositionen di och tidsprepositionen tra/fra."
+    },
+    {
+      "exampleId": "EX-SVE-018",
+      "articleId": "IT-SVE-06",
+      "claimIds": [
+        "CLM-SVE-018"
+      ],
+      "italian": "Il ragazzo che ho visto (relativpronomen); Bianco come la neve (jämförelse); Quando ero piccolo (tid: som liten).",
+      "swedish": "Pojken som jag såg; Vit som snö; Som liten (när jag var liten).",
+      "context": "Svenskt 'som' i skilda funktioner.",
+      "analysis": "Relativt 'som' kräver che/cui, komparativt 'som' kräver come, och temporalt 'som' kräver quando."
+    }
+  ]
+}

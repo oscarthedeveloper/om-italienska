@@ -1,0 +1,352 @@
+{
+  "exercises": [
+    {
+      "exerciseId": "EXC-SVE-001",
+      "articleId": "IT-SVE-01",
+      "claimIds": [
+        "CLM-SVE-001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Undvik onödigt formellt subjekt i italienska.",
+      "prompt": "Hur översätts bäst den svenska meningen 'Det regnar och det är kallt idag' till naturlig italienska?",
+      "options": [
+        {
+          "text": "Piove e fa freddo oggi.",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan är ett pro-drop-språk och använder inga formella pronomen vid väderuttryck."
+        },
+        {
+          "text": "Esso piove ed esso è freddo oggi.",
+          "correct": false,
+          "feedback": "Felaktigt. 'Esso' används aldrig om väder eller som formellt subjekt."
+        },
+        {
+          "text": "C'è pioggia e c'è freddo oggi.",
+          "correct": false,
+          "feedback": "Ovanligt och styltigt i jämförelse med standardverben piovere och fare freddo."
+        }
+      ],
+      "solution": "Piove e fa freddo oggi.",
+      "explanation": "Väderverb är opersonliga och kräver varken subjekt eller formellt 'det'."
+    },
+    {
+      "exerciseId": "EXC-SVE-002",
+      "articleId": "IT-SVE-01",
+      "claimIds": [
+        "CLM-SVE-002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Korrigerande av felaktig V2-inversion.",
+      "prompt": "En svensk inlärare skriver: *'Ieri sera abbiamo noi visto un film'. Vad är felet och hur rättas det?",
+      "options": [
+        {
+          "text": "Inläraren har överfört svensk V2-ordföljd (igår såg vi). Rätt form är: 'Ieri sera abbiamo visto un film' (eller med fokuserat subjekt: 'Ieri sera abbiamo visto un film noi').",
+          "correct": true,
+          "feedback": "Korrekt! I italienskan placeras inte subjektspronomenet mellan hjälpverbet och huvudverbet."
+        },
+        {
+          "text": "Verbet måste stå i futurum.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Man måste alltid sätta 'noi' allra först: 'Noi ieri sera...'",
+          "correct": false,
+          "feedback": "Felaktigt. Tidsadverbialet kan stå först utan att tvinga fram subjektsinversion."
+        }
+      ],
+      "solution": "Inläraren har överfört svensk V2-ordföljd (igår såg vi). Rätt form är: 'Ieri sera abbiamo visto un film'.",
+      "explanation": "Svensk V2-inversion (Tidsadverbial + Finit verb + Subjekt) existerar inte i italienskan."
+    },
+    {
+      "exerciseId": "EXC-SVE-003",
+      "articleId": "IT-SVE-02",
+      "claimIds": [
+        "CLM-SVE-004"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera korrekt bestämdhet i italiensk nominalfras.",
+      "prompt": "Hur översätts 'det nya huset' till italienska?",
+      "options": [
+        {
+          "text": "la nuova casa (eller: la casa nuova)",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan har endast en bestämd artikel (la) framför nominalfrasen."
+        },
+        {
+          "text": "la nuova la casa",
+          "correct": false,
+          "feedback": "Felaktigt. Dubbel artikel förekommer inte i italienskan."
+        },
+        {
+          "text": "quella nuova casa la",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "la nuova casa (eller: la casa nuova)",
+      "explanation": "Svensk dubbel bestämdhet (fristående artikel + slutartikel) motsvaras av en enda artikel i italienskan."
+    },
+    {
+      "exerciseId": "EXC-SVE-004",
+      "articleId": "IT-SVE-02",
+      "claimIds": [
+        "CLM-SVE-006"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Konstruktion vid kroppsdelar.",
+      "prompt": "Hur översätts 'Jag har brutit armen / min arm' mest idiomatiskt till italienska?",
+      "options": [
+        {
+          "text": "Mi sono rotto il braccio.",
+          "correct": true,
+          "feedback": "Korrekt! Reflexiv klitika (mi) och bestämd artikel (il braccio)."
+        },
+        {
+          "text": "Ho rotto il mio braccio.",
+          "correct": false,
+          "feedback": "Styltigt och oidiomatiskt. Possessiv används sällan vid egna kroppsdelar."
+        },
+        {
+          "text": "Ho rotto me il braccio.",
+          "correct": false,
+          "feedback": "Agrammatiskt."
+        }
+      ],
+      "solution": "Mi sono rotto il braccio.",
+      "explanation": "Kroppsdelar hanteras med reflexiv/dativ klitika och bestämd artikel, inte med possessivt pronomen."
+    },
+    {
+      "exerciseId": "EXC-SVE-005",
+      "articleId": "IT-SVE-03",
+      "claimIds": [
+        "CLM-SVE-007"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Översätt pronomenet 'det' baserat på italienskt genus.",
+      "prompt": "Du pekar på ett bord (il tavolo, mask.) och säger på svenska: 'Jag vill köpa det'. Hur blir det på italienska?",
+      "options": [
+        {
+          "text": "Lo voglio comprare. / Voglio comprarlo.",
+          "correct": true,
+          "feedback": "Korrekt! Eftersom tavolo är maskulint i italienskan måste pronomenet vara 'lo', inte feminint."
+        },
+        {
+          "text": "La voglio comprare.",
+          "correct": false,
+          "feedback": "Felaktigt. 'La' refererar till feminina substantiv (som la sedia)."
+        },
+        {
+          "text": "Voglio comprare esso.",
+          "correct": false,
+          "feedback": "Felaktigt. 'Esso' är föråldrat och används inte som obetonat ackusativobjekt."
+        }
+      ],
+      "solution": "Lo voglio comprare. / Voglio comprarlo.",
+      "explanation": "Italienskt genus styrs av det italienska ordets grammatiska genus (tavolo = maskulinum -> lo)."
+    },
+    {
+      "exerciseId": "EXC-SVE-006",
+      "articleId": "IT-SVE-03",
+      "claimIds": [
+        "CLM-SVE-009"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kongruens vid sammansatt perfekt particip.",
+      "prompt": "Hur översätts 'Flickorna har kommit' till italienska?",
+      "options": [
+        {
+          "text": "Le ragazze sono arrivate.",
+          "correct": true,
+          "feedback": "Korrekt! Verbet arrivare tar essere, och participet måste kongruera i femininum pluralis (-e)."
+        },
+        {
+          "text": "Le ragazze hanno arrivato.",
+          "correct": false,
+          "feedback": "Felaktigt. Arrivare är inaccusativt och tar essere, inte avere."
+        },
+        {
+          "text": "Le ragazze sono arrivati.",
+          "correct": false,
+          "feedback": "Felaktigt. -i är maskulinum pluralis; flickorna kräver feminint -e."
+        }
+      ],
+      "solution": "Le ragazze sono arrivate.",
+      "explanation": "Med hjälpverbet essere kongruerar participet alltid i genus och numerus med subjektet."
+    },
+    {
+      "exerciseId": "EXC-SVE-007",
+      "articleId": "IT-SVE-04",
+      "claimIds": [
+        "CLM-SVE-010"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt dåtidsaspekt (imperfetto vs passato prossimo).",
+      "prompt": "Hur översätts 'När jag var barn bodde jag i Rom' till italienska?",
+      "options": [
+        {
+          "text": "Quando ero bambino, abitavo a Roma.",
+          "correct": true,
+          "feedback": "Korrekt! Båda handlingarna är ofullbordade bakgrundstillstånd i det förflutna och kräver imperfetto."
+        },
+        {
+          "text": "Quando sono stato bambino, ho abitato a Roma.",
+          "correct": false,
+          "feedback": "Felaktigt. Passato prossimo uttrycker avgränsade punktuella händelser och låter onaturligt här."
+        },
+        {
+          "text": "Quando fui bambino, abitai a Roma.",
+          "correct": false,
+          "feedback": "Felaktigt. Passato remoto används inte för kontinuerliga barndomstillstånd i vardagligt tal."
+        }
+      ],
+      "solution": "Quando ero bambino, abitavo a Roma.",
+      "explanation": "Vanor, beskrivningar och utsträckta tillstånd i det förflutna uttrycks med imperfetto i italienskan."
+    },
+    {
+      "exerciseId": "EXC-SVE-008",
+      "articleId": "IT-SVE-04",
+      "claimIds": [
+        "CLM-SVE-011"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå skillnaden mellan sapevo och ho saputo.",
+      "prompt": "Vad är skillnaden i betydelse mellan 'Sapevo la notizia' och 'Ieri ho saputo la notizia'?",
+      "options": [
+        {
+          "text": "'Sapevo' betyder 'jag visste (redan)', medan 'ho saputo' betyder 'jag fick veta (vid en specifik tidpunkt)'.",
+          "correct": true,
+          "feedback": "Korrekt! Passato prossimo ger verbet sapere en inchoativ betydelse ('få veta / upptäcka')."
+        },
+        {
+          "text": "Det finns ingen betydelseskillnad, de är helt synonyma.",
+          "correct": false,
+          "feedback": "Felaktigt. Aspektskillnaden ändrar verbets semantik."
+        },
+        {
+          "text": "'Ho saputo' betyder att man har glömt nyheten.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "'Sapevo' betyder 'jag visste (redan)', medan 'ho saputo' betyder 'jag fick veta (vid en specifik tidpunkt)'.",
+      "explanation": "Tillståndsverb som sapere får en punktuell, inchoativ tolkning i perfektiva tempus."
+    },
+    {
+      "exerciseId": "EXC-SVE-009",
+      "articleId": "IT-SVE-05",
+      "claimIds": [
+        "CLM-SVE-013"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Översätt svenskt 'ska' beroende på avsikt eller plikt.",
+      "prompt": "Hur översätts 'Jag ska plugga ikväll (det är min skyldighet/måste)' bäst till italienska?",
+      "options": [
+        {
+          "text": "Stasera devo studiare.",
+          "correct": true,
+          "feedback": "Korrekt! När 'ska' uttrycker en plikt eller ett måste används verbet dovere."
+        },
+        {
+          "text": "Stasera studierò.",
+          "correct": false,
+          "feedback": "Futurum uttrycker framtida faktum eller antagande, men saknar pliktnyansen i 'måste plugga'."
+        },
+        {
+          "text": "Stasera andrò a studiare.",
+          "correct": false,
+          "feedback": "Möjligt men mindre idiomatiskt för att uttrycka nödvändighet."
+        }
+      ],
+      "solution": "Stasera devo studiare.",
+      "explanation": "Svenskans mångtydiga 'ska' översätts med dovere när det rör sig om en förpliktelse."
+    },
+    {
+      "exerciseId": "EXC-SVE-010",
+      "articleId": "IT-SVE-05",
+      "claimIds": [
+        "CLM-SVE-014"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera 'framtid i dåtid'.",
+      "prompt": "Hur översätts 'Han lovade att han skulle komma' till italienska?",
+      "options": [
+        {
+          "text": "Ha promesso che sarebbe venuto (condizionale passato).",
+          "correct": true,
+          "feedback": "Korrekt! Framtid i dåtid uttrycks obligatoriskt med konditionalis preteritum i italienskan."
+        },
+        {
+          "text": "Ha promesso che verrebbe (condizionale presente).",
+          "correct": false,
+          "feedback": "Felaktigt. Konditionalis presens kan inte uttrycka framtid i förfluten tid."
+        },
+        {
+          "text": "Ha promesso che verrà (futuro semplice).",
+          "correct": false,
+          "feedback": "Felaktigt. Bryter mot consecutio temporum när huvudsatsen står i dåtid."
+        }
+      ],
+      "solution": "Ha promesso che sarebbe venuto (condizionale passato).",
+      "explanation": "Italienskan använder obligatoriskt condizionale composto/passato för att uttrycka 'skulle' i framtid sedd från dåtiden."
+    },
+    {
+      "exerciseId": "EXC-SVE-011",
+      "articleId": "IT-SVE-06",
+      "claimIds": [
+        "CLM-SVE-016"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt motsvarighet till svenskt 'att'.",
+      "prompt": "Vilken preposition motsvarar 'att' i frasen 'Jag försöker att förstå'?",
+      "options": [
+        {
+          "text": "di (Cerco di capire)",
+          "correct": true,
+          "feedback": "Korrekt! Verbet cercare styr prepositionen di framför infinitiv."
+        },
+        {
+          "text": "a (Cerco a capire)",
+          "correct": false,
+          "feedback": "Felaktigt. Cercare styr di, inte a."
+        },
+        {
+          "text": "che (Cerco che capire)",
+          "correct": false,
+          "feedback": "Agrammatiskt. Che används före finita satser, aldrig direkt före infinitiv."
+        }
+      ],
+      "solution": "di (Cerco di capire)",
+      "explanation": "Svenskt 'att' motsvaras framför infinitiv av italienska styrningsprepositioner (di eller a) beroende på huvudverbet."
+    },
+    {
+      "exerciseId": "EXC-SVE-012",
+      "articleId": "IT-SVE-06",
+      "claimIds": [
+        "CLM-SVE-018"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj på de olika funktionerna hos 'som'.",
+      "prompt": "Hur översätts ordet 'som' i meningen 'Hunden som springer i trädgården är min'?",
+      "options": [
+        {
+          "text": "che (Il cane che corre nel giardino è mio)",
+          "correct": true,
+          "feedback": "Korrekt! Relativpronomen som subjekt översätts med oböjliga 'che'."
+        },
+        {
+          "text": "come (Il cane come corre...)",
+          "correct": false,
+          "feedback": "Felaktigt. Come är ett jämförelseadverb ('vit som snö'), inte ett relativpronomen."
+        },
+        {
+          "text": "quale (Il cane quale corre...)",
+          "correct": false,
+          "feedback": "Felaktigt. Kräver artikel (il quale) och är onaturligt stelt i enkla restriktiva satser."
+        }
+      ],
+      "solution": "che (Il cane che corre nel giardino è mio)",
+      "explanation": "Svenskt relativt 'som' i subjekts- eller objektsroll översätts alltid med 'che' i italienskan."
+    }
+  ]
+}
