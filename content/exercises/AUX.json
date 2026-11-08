@@ -4,13 +4,23 @@
     {
       "exerciseId": "IT-AUX-08-Q001",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C001"],
+      "claimIds": [
+        "IT-AUX-08-C001"
+      ],
       "type": "fill-in-blank",
       "instruction": "Böj verbet 'vedere' i dåtid med hänsyn till ackusativklitiken: 'Hai visto Giulia?'",
       "prompt": "— Hai visto Giulia? — Sì, l'ho ______ ieri sera.",
       "options": [
-        { "text": "vista", "correct": true, "feedback": "Korrekt! Giulia är femininum singular, så klitiken 'la' (här eliderad till l') kräver obligatorisk kongruens: 'vista'." },
-        { "text": "visto", "correct": false, "feedback": "Fel. Framför 3:e personens direkta objektklitiker är kongruens obligatorisk i italienska; *l'ho visto kan bara syfta på en man." }
+        {
+          "text": "vista",
+          "correct": true,
+          "feedback": "Korrekt! Giulia är femininum singular, så klitiken 'la' (här eliderad till l') kräver obligatorisk kongruens: 'vista'."
+        },
+        {
+          "text": "visto",
+          "correct": false,
+          "feedback": "Fel. Framför 3:e personens direkta objektklitiker är kongruens obligatorisk i italienska; *l'ho visto kan bara syfta på en man."
+        }
       ],
       "solution": "vista",
       "explanation": "När verbet föregås av direkt objektklitik i 3:e person (lo/la/li/le) måste dåtidsparticipet kongruera: 'l'ho vista'."
@@ -18,14 +28,28 @@
     {
       "exerciseId": "IT-AUX-08-Q002",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C001"],
+      "claimIds": [
+        "IT-AUX-08-C001"
+      ],
       "type": "multiple-choice",
       "instruction": "Välj rätt participform för maskulinum plural.",
       "prompt": "Questi libri? Li ho ______ tutti l'anno scorso.",
       "options": [
-        { "text": "letti", "correct": true, "feedback": "Korrekt! 'Li' är maskulin plural, vilket kräver ändelsen '-i': 'letti'." },
-        { "text": "letto", "correct": false, "feedback": "Fel. 'Li' tillåter inte neutral form på '-o'." },
-        { "text": "lette", "correct": false, "feedback": "Fel genus. 'Libro' är maskulint." }
+        {
+          "text": "letti",
+          "correct": true,
+          "feedback": "Korrekt! 'Li' är maskulin plural, vilket kräver ändelsen '-i': 'letti'."
+        },
+        {
+          "text": "letto",
+          "correct": false,
+          "feedback": "Fel. 'Li' tillåter inte neutral form på '-o'."
+        },
+        {
+          "text": "lette",
+          "correct": false,
+          "feedback": "Fel genus. 'Libro' är maskulint."
+        }
       ],
       "solution": "letti",
       "explanation": "Ackusativklitiken 'li' tvingar fram maskulin pluralis på participet: 'li ho letti'."
@@ -33,14 +57,28 @@
     {
       "exerciseId": "IT-AUX-08-Q003",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C003"],
+      "claimIds": [
+        "IT-AUX-08-C003"
+      ],
       "type": "error-analysis",
       "instruction": "Identifiera felet i meningen: 'Ho visto Maria e le ho telefonata.'",
       "prompt": "Vad är felet i meningen ovan?",
       "options": [
-        { "text": "'telefonata' är felaktigt böjd i femininum; eftersom 'le' är ett indirekt dativobjekt ('a lei') måste participet sluta på -o: 'le ho telefonato'.", "correct": true, "feedback": "Korrekt! Dativklitiker styr aldrig kongruens på participet." },
-        { "text": "'le' borde bytas ut mot 'la'.", "correct": false, "feedback": "Fel. 'Telefonare' tar dativobjekt ('telefonare a qualcuno'), så 'le' är rätt pronomen." },
-        { "text": "'visto' borde vara 'vista'.", "correct": false, "feedback": "Fel. När objektet Maria står efter verbet sker ingen kongruens: 'Ho visto Maria'." }
+        {
+          "text": "'telefonata' är felaktigt böjd i femininum; eftersom 'le' är ett indirekt dativobjekt ('a lei') måste participet sluta på -o: 'le ho telefonato'.",
+          "correct": true,
+          "feedback": "Korrekt! Dativklitiker styr aldrig kongruens på participet."
+        },
+        {
+          "text": "'le' borde bytas ut mot 'la'.",
+          "correct": false,
+          "feedback": "Fel. 'Telefonare' tar dativobjekt ('telefonare a qualcuno'), så 'le' är rätt pronomen."
+        },
+        {
+          "text": "'visto' borde vara 'vista'.",
+          "correct": false,
+          "feedback": "Fel. När objektet Maria står efter verbet sker ingen kongruens: 'Ho visto Maria'."
+        }
       ],
       "solution": "'telefonata' är felaktigt böjd; det ska vara 'le ho telefonato'.",
       "explanation": "Indirekta objekt (dativ) blockerar participkongruens. Det heter alltid 'le ho parlato', 'le ho telefonato', 'le ho risposto'."
@@ -48,17 +86,439 @@
     {
       "exerciseId": "IT-AUX-08-Q004",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C002"],
+      "claimIds": [
+        "IT-AUX-08-C002"
+      ],
       "type": "multiple-choice",
       "instruction": "Hur bedömer modern italiensk norm meningen: 'I nostri amici ci hanno chiamato ieri'?",
       "prompt": "Är formen 'chiamato' godkänd med 'ci' (oss)?",
       "options": [
-        { "text": "Ja, fullt godkänd. Med 1:a och 2:a person (mi, ti, ci, vi) är kongruens fakultativ; både 'ci hanno chiamato' och 'ci hanno chiamati' är korrekta.", "correct": true, "feedback": "Korrekt! Enligt Accademia della Crusca och Serianni är kongruens vid mi/ti/ci/vi valfri i modern standard." },
-        { "text": "Nej, det är ett allvarligt grammatiskt fel; det måste alltid heta 'ci hanno chiamati'.", "correct": false, "feedback": "Fel. Kongruens är inte strikt tvingande vid 1:a och 2:a person i modernt språkbruk." },
-        { "text": "Nej, 'chiamare' tar hjälpvärdet essere.", "correct": false, "feedback": "Fel. Chiamare böjs med avere i aktiv diates." }
+        {
+          "text": "Ja, fullt godkänd. Med 1:a och 2:a person (mi, ti, ci, vi) är kongruens fakultativ; både 'ci hanno chiamato' och 'ci hanno chiamati' är korrekta.",
+          "correct": true,
+          "feedback": "Korrekt! Enligt Accademia della Crusca och Serianni är kongruens vid mi/ti/ci/vi valfri i modern standard."
+        },
+        {
+          "text": "Nej, det är ett allvarligt grammatiskt fel; det måste alltid heta 'ci hanno chiamati'.",
+          "correct": false,
+          "feedback": "Fel. Kongruens är inte strikt tvingande vid 1:a och 2:a person i modernt språkbruk."
+        },
+        {
+          "text": "Nej, 'chiamare' tar hjälpvärdet essere.",
+          "correct": false,
+          "feedback": "Fel. Chiamare böjs med avere i aktiv diates."
+        }
       ],
       "solution": "Ja, fullt godkänd. Med mi/ti/ci/vi är kongruens fakultativ.",
       "explanation": "Till skillnad från 3:e person (lo/la/li/le) är kongruensen vid 1:a och 2:a persons direkta objektklitiker valfri i modern italienska."
+    },
+    {
+      "exerciseId": "IT-AUX-01-Q001",
+      "articleId": "IT-AUX-01",
+      "claimIds": [
+        "IT-AUX-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hjälpverb vid transitiva verb.",
+      "prompt": "Vilket hjälpverb krävs obligatoriskt i aktiv form för det transitiva verbet 'scrivere' i 'Noi _____ scritto una lunga lettera'?",
+      "options": [
+        {
+          "text": "abbiamo",
+          "correct": true,
+          "feedback": "Korrekt! Alla transitiva verb i aktiv form bildar sammansatta tempus med avere."
+        },
+        {
+          "text": "siamo",
+          "correct": false,
+          "feedback": "Fel. Siamo skulle skapa en ogrammatisk eller passiv konstruktion."
+        },
+        {
+          "text": "ci siamo",
+          "correct": false,
+          "feedback": "Fel. Scrivere är här ett vanligt transitivt verb, inte reflexivt."
+        },
+        {
+          "text": "stiamo",
+          "correct": false,
+          "feedback": "Fel. Stare används för progressiva perifraser, inte sammansatta tempus."
+        }
+      ],
+      "solution": "abbiamo",
+      "explanation": "Transitiva verb i aktiv satsstruktur konstrueras uteslutande med hjälpverbet avere: abbiamo scritto una lettera."
+    },
+    {
+      "exerciseId": "IT-AUX-01-Q002",
+      "articleId": "IT-AUX-01",
+      "claimIds": [
+        "IT-AUX-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Inergativa kontra inackusativa verb.",
+      "prompt": "Vilket hjälpverb väljer verbet 'arrivare' respektive 'camminare' i 3:e person singular passato prossimo?",
+      "options": [
+        {
+          "text": "arrivare tar essere (è arrivato/a), medan camminare tar avere (ha camminato).",
+          "correct": true,
+          "feedback": "Korrekt! Arrivare är inackusativt och camminare är inergativt."
+        },
+        {
+          "text": "båda tar essere.",
+          "correct": false,
+          "feedback": "Fel. Camminare tar avere."
+        },
+        {
+          "text": "båda tar avere.",
+          "correct": false,
+          "feedback": "Fel. Arrivare tar essere."
+        },
+        {
+          "text": "arrivare tar avere och camminare tar essere.",
+          "correct": false,
+          "feedback": "Fel. Det är precis tvärtom."
+        }
+      ],
+      "solution": "arrivare tar essere (è arrivato/a), medan camminare tar avere (ha camminato).",
+      "explanation": "Inackusativa verb (rörelse till mål, tillståndsändring) tar essere, medan inergativa verb (aktivitet utan direkt objekt) tar avere."
+    },
+    {
+      "exerciseId": "IT-AUX-02-Q001",
+      "articleId": "IT-AUX-02",
+      "claimIds": [
+        "IT-AUX-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Syntaktiskt test för inackusativitet: ne-extraktion.",
+      "prompt": "Varför är meningen 'Ne sono arrivati molti' fullt grammatisk medan '*Ne hanno telefonato molti' är ogrammatisk?",
+      "options": [
+        {
+          "text": "Därför att arrivare är ett inackusativt verb vars subjekt har objektsegenskaper och tillåter partitiv ne-extraktion, medan telefonare är inergativt.",
+          "correct": true,
+          "feedback": "Korrekt! Partitivt ne kan enbart extraheras från direkta objekt eller från subjekt till inackusativa verb."
+        },
+        {
+          "text": "Därför att telefonare betyder ringa och är för modernt.",
+          "correct": false,
+          "feedback": "Fel. Detta beror på verbets formella syntaktiska klass."
+        },
+        {
+          "text": "Därför att arrivare alltid måste ha ne.",
+          "correct": false,
+          "feedback": "Fel. Arrivare fungerar utmärkt utan ne."
+        },
+        {
+          "text": "Därför att participet telefonato inte kan kongruera.",
+          "correct": false,
+          "feedback": "Fel. Huvudorsaken är inergativitetens förbud mot ne-extraktion."
+        }
+      ],
+      "solution": "Därför att arrivare är ett inackusativt verb vars subjekt har objektsegenskaper och tillåter partitiv ne-extraktion, medan telefonare är inergativt.",
+      "explanation": "Ne-extraktion från postverbalt subjekt är det kanoniska syntaktiska testet för inackusativa verb (Burzios generalisering)."
+    },
+    {
+      "exerciseId": "IT-AUX-02-Q002",
+      "articleId": "IT-AUX-02",
+      "claimIds": [
+        "IT-AUX-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Attributivt particip vid verbklasser.",
+      "prompt": "Vilken fras är grammatiskt korrekt som attributiv relativförkortning?",
+      "options": [
+        {
+          "text": "I pacchi arrivati stamattina",
+          "correct": true,
+          "feedback": "Korrekt! Inackusativa verb bildar aktiva particip som kan användas attributivt."
+        },
+        {
+          "text": "Gli studenti camminati nel cortile",
+          "correct": false,
+          "feedback": "Fel. Inergativa verb kan inte bilda attributiva particip."
+        },
+        {
+          "text": "I professori parlati durante la lezione",
+          "correct": false,
+          "feedback": "Fel. Parlare är inergativt och kan inte användas så."
+        },
+        {
+          "text": "I bambini pianti per ore",
+          "correct": false,
+          "feedback": "Fel. Piangere tillåter inte denna konstruktion."
+        }
+      ],
+      "solution": "I pacchi arrivati stamattina",
+      "explanation": "Endast transitiva verb (med passiv innebörd) och inackusativa verb (med perfekt/aktiv innebörd) tillåter attributiva particip."
+    },
+    {
+      "exerciseId": "IT-AUX-03-Q001",
+      "articleId": "IT-AUX-03",
+      "claimIds": [
+        "IT-AUX-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Växlande hjälpverb vid rörelseverb.",
+      "prompt": "Vilket hjälpverb väljs i meningen 'Paolo _____ corso subito a casa appena ha saputo la notizia'?",
+      "options": [
+        {
+          "text": "è (è corso)",
+          "correct": true,
+          "feedback": "Korrekt! När correre kombineras med ett mål (a casa) väljer det essere."
+        },
+        {
+          "text": "ha (ha corso)",
+          "correct": false,
+          "feedback": "Fel. När ett specifikt mål eller riktning anges krävs essere."
+        },
+        {
+          "text": "si è (si è corso)",
+          "correct": false,
+          "feedback": "Fel. Verbet är inte reflexivt här."
+        },
+        {
+          "text": "sta (sta corso)",
+          "correct": false,
+          "feedback": "Fel. Stare kan inte bilda sammansatt tempus på detta sätt."
+        }
+      ],
+      "solution": "è (è corso)",
+      "explanation": "Rörelseverb som correre och volare väljer essere när en riktning eller ett mål uttrycks (è corso a casa), men avere när det rör ren tidsutsträckt aktivitet (ha corso per due ore)."
+    },
+    {
+      "exerciseId": "IT-AUX-03-Q002",
+      "articleId": "IT-AUX-03",
+      "claimIds": [
+        "IT-AUX-03-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Transitiv kontra intransitiv växling.",
+      "prompt": "Vilka hjälpverb ska fyllas i: 'Marco _____ salito le scale' kontra 'Marco _____ salito in soffitta'?",
+      "options": [
+        {
+          "text": "ha (transitivt med le scale) och è (intransitivt med in soffitta)",
+          "correct": true,
+          "feedback": "Korrekt! Salire med direkt objekt tar avere; med prepositionsfras tar det essere."
+        },
+        {
+          "text": "è i båda fallen",
+          "correct": false,
+          "feedback": "Fel. Med direkt objekt krävs avere."
+        },
+        {
+          "text": "ha i båda fallen",
+          "correct": false,
+          "feedback": "Fel. Vid intransitiv rörelse krävs essere."
+        },
+        {
+          "text": "è för trapporna och ha för vinden",
+          "correct": false,
+          "feedback": "Fel. Det är tvärtom."
+        }
+      ],
+      "solution": "ha (transitivt med le scale) och è (intransitivt med in soffitta)",
+      "explanation": "När salire, scendere, passare tar ett direkt ackusativobjekt kräver de avere (ha salito le scale). Vid intransitiv rörelse kräver de essere (è salito in soffitta)."
+    },
+    {
+      "exerciseId": "IT-AUX-04-Q001",
+      "articleId": "IT-AUX-04",
+      "claimIds": [
+        "IT-AUX-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Modalverbens hjälpverb.",
+      "prompt": "Vilken form är den mest traditionella och kanoniska för 'Hon var tvungen att gå ut'?",
+      "options": [
+        {
+          "text": "È dovuta uscire.",
+          "correct": true,
+          "feedback": "Korrekt! Uscire kräver essere, varför dovere traditionellt antar essere och kongruerar i femininum (dovuta)."
+        },
+        {
+          "text": "Ha dovuto uscire.",
+          "correct": false,
+          "feedback": "Fullt acceptabelt i modern italienska, men 'è dovuta uscire' är den kanoniska formen."
+        },
+        {
+          "text": "È dovuto uscire.",
+          "correct": false,
+          "feedback": "Fel. Om essere används måste participet kongruera med subjektet (dovuta)."
+        },
+        {
+          "text": "Ha dovuta uscire.",
+          "correct": false,
+          "feedback": "Fel. Med avere kongruerar inte participet med subjektet."
+        }
+      ],
+      "solution": "È dovuta uscire.",
+      "explanation": "Kanoniskt antar modala verb samma hjälpverb som infinitiven (uscire tar essere -> è dovuta uscire)."
+    },
+    {
+      "exerciseId": "IT-AUX-04-Q002",
+      "articleId": "IT-AUX-04",
+      "claimIds": [
+        "IT-AUX-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Klitisk klättring vid modala verb.",
+      "prompt": "Vilken konstruktion är obligatorisk när klitikan 'ci' klättrar före potere i satsen med andare: 'Non _____ potuto andare'?",
+      "options": [
+        {
+          "text": "ci sono (Non ci sono potuto andare)",
+          "correct": true,
+          "feedback": "Korrekt! Vid klitisk klättring tvingar andare obligatoriskt fram essere."
+        },
+        {
+          "text": "ci ho (Non ci ho potuto andare)",
+          "correct": false,
+          "feedback": "Fel. När klitikan klättrar avvisas avere i standardnormen."
+        },
+        {
+          "text": "ci siamo (med singularis)",
+          "correct": false,
+          "feedback": "Fel verbform."
+        },
+        {
+          "text": "ci ha (med 1:a person)",
+          "correct": false,
+          "feedback": "Fel personböjning."
+        }
+      ],
+      "solution": "ci sono (Non ci sono potuto andare)",
+      "explanation": "Klitisk klättring låser hjälpverbet till infinitivens krav: andare kräver essere, alltså 'ci sono potuto andare' (jämför enklis: 'ho potuto andarci')."
+    },
+    {
+      "exerciseId": "IT-AUX-05-Q001",
+      "articleId": "IT-AUX-05",
+      "claimIds": [
+        "IT-AUX-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hjälpverb vid reflexiva verb.",
+      "prompt": "Vilket hjälpverb krävs i 'Noi ci _____ incontrati ieri in centro'?",
+      "options": [
+        {
+          "text": "siamo (ci siamo incontrati)",
+          "correct": true,
+          "feedback": "Korrekt! Reciproka och reflexiva verb böjs alltid med essere."
+        },
+        {
+          "text": "abbiamo (ci abbiamo incontrati)",
+          "correct": false,
+          "feedback": "Fel. Reflexiva verb kan aldrig ta avere."
+        },
+        {
+          "text": "hanno (ci hanno incontrati)",
+          "correct": false,
+          "feedback": "Fel. Fel person och fel hjälpverb."
+        },
+        {
+          "text": "stiamo",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "siamo (ci siamo incontrati)",
+      "explanation": "Samtliga reflexiva konstruktioner i italienskan kräver obligatoriskt hjälpverbet essere i sammansatta tempus."
+    },
+    {
+      "exerciseId": "IT-AUX-05-Q002",
+      "articleId": "IT-AUX-05",
+      "claimIds": [
+        "IT-AUX-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Pronominala verb med inneboende klitika.",
+      "prompt": "Hur lyder passatoperfekt i 3:e person singular maskulinum av verbet 'accorgersi' (märka, inse)?",
+      "options": [
+        {
+          "text": "Si è accorto.",
+          "correct": true,
+          "feedback": "Korrekt! Accorgersi är ett pronominalt verb som kräver essere (si è accorto)."
+        },
+        {
+          "text": "Ha accorto.",
+          "correct": false,
+          "feedback": "Fel. Klitikan och essere saknas."
+        },
+        {
+          "text": "Si ha accorto.",
+          "correct": false,
+          "feedback": "Fel. Reflexiva/pronominala verb tar aldrig avere."
+        },
+        {
+          "text": "È accorto.",
+          "correct": false,
+          "feedback": "Fel. Den pronominala partikeln si måste vara med."
+        }
+      ],
+      "solution": "Si è accorto.",
+      "explanation": "Pronominala verb med inneboende klitika (accorgersi, pentirsi, vergognarsi) böjs alltid med essere: si è accorto."
+    },
+    {
+      "exerciseId": "IT-AUX-06-Q001",
+      "articleId": "IT-AUX-06",
+      "claimIds": [
+        "IT-AUX-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Participkongruens med essere.",
+      "prompt": "Vilken form av participet är korrekt i 'Le mie sorelle sono _____ a Roma ieri sera' (arrivare)?",
+      "options": [
+        {
+          "text": "arrivate",
+          "correct": true,
+          "feedback": "Korrekt! Med essere kongruerar participet obligatoriskt i genus och numerus med subjektet (feminin plural -> arrivate)."
+        },
+        {
+          "text": "arrivato",
+          "correct": false,
+          "feedback": "Fel. Arrivato är maskulin singular."
+        },
+        {
+          "text": "arrivati",
+          "correct": false,
+          "feedback": "Fel. Arrivati är maskulin plural."
+        },
+        {
+          "text": "arrivata",
+          "correct": false,
+          "feedback": "Fel. Arrivata är feminin singular."
+        }
+      ],
+      "solution": "arrivate",
+      "explanation": "Perfektparticip som bildas med essere kongruerar obligatoriskt med subjektet i genus och numerus (le mie sorelle fem. plur. -> arrivate)."
+    },
+    {
+      "exerciseId": "IT-AUX-06-Q002",
+      "articleId": "IT-AUX-06",
+      "claimIds": [
+        "IT-AUX-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Participkongruens vid blandade genus.",
+      "prompt": "Hur kongruerar participet vid ett samordnat subjekt av maskulinum och femininum: 'Marco e Chiara sono _____ insieme' (uscire)?",
+      "options": [
+        {
+          "text": "usciti (maskulin pluralis har företräde vid blandat genus)",
+          "correct": true,
+          "feedback": "Korrekt! Maskulin pluralis omfattar grupper med blandat kön."
+        },
+        {
+          "text": "uscite (feminin plural)",
+          "correct": false,
+          "feedback": "Fel. Uscite används enbart om samtliga referenter är feminina."
+        },
+        {
+          "text": "uscito (maskulin singular)",
+          "correct": false,
+          "feedback": "Fel. Subjektet är i plural."
+        },
+        {
+          "text": "uscita (feminin singular)",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "usciti (maskulin pluralis har företräde vid blandat genus)",
+      "explanation": "När subjektet består av personer av olika grammatiska genus kongruerar participet med essere i maskulin pluralis: sono usciti."
     }
   ]
 }

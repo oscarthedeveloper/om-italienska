@@ -4,7 +4,9 @@
     {
       "exampleId": "IT-AUX-08-EX001",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C001"],
+      "claimIds": [
+        "IT-AUX-08-C001"
+      ],
       "italian": "Hai visto Chiara stamattina? — Sì, l'ho vista al bar.",
       "swedish": "Såg du Chiara i morse? — Ja, jag såg henne på kaféet.",
       "analysis": "l'ho vista: klitiken la elideras till l' framför ho; participet vista böjs obligatoriskt i femininum singular (-a) i kongruens med Chiara.",
@@ -12,12 +14,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-AUX-08-EX002",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C001"],
+      "claimIds": [
+        "IT-AUX-08-C001"
+      ],
       "italian": "I documenti importanti? Li ho stampati e messi sulla scrivania.",
       "swedish": "De viktiga dokumenten? Jag har skrivit ut dem och lagt dem på skrivbordet.",
       "analysis": "li ho stampati e messi: ackusativklitiken li (mask. pl.) styr obligatorisk maskulin pluralkongruens (-i) på båda participen stampati och messi.",
@@ -25,12 +33,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-AUX-08-EX003",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C001"],
+      "claimIds": [
+        "IT-AUX-08-C001"
+      ],
       "italian": "Le chiavi dell'ufficio? Le ho cercate dappertutto.",
       "swedish": "Kontorsnycklarna? Jag har letat efter dem överallt.",
       "analysis": "le ho cercate: ackusativklitiken le (fem. pl.) styr obligatorisk kongruens på cercate (-e).",
@@ -38,12 +52,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-AUX-08-EX004",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C002"],
+      "claimIds": [
+        "IT-AUX-08-C002"
+      ],
       "italian": "Paolo ci ha visti ieri in centro. / Paolo ci ha visto ieri in centro.",
       "swedish": "Paolo såg oss igår i centrum.",
       "analysis": "ci ha visti (kongruens i mask. pl.) eller ci ha visto (oföränderlig neutral form): båda är fullt accepterade i modern italienska.",
@@ -51,12 +71,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-AUX-08-EX005",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C002"],
+      "claimIds": [
+        "IT-AUX-08-C002"
+      ],
       "italian": "Maria, tuo fratello ti ha chiamata? / ...ti ha chiamato?",
       "swedish": "Maria, ringde (ropade) din bror på dig?",
       "analysis": "ti ha chiamata (kongruens med kvinnlig samtalspartner) eller ti ha chiamato (oförändrad form): båda godkända.",
@@ -64,12 +90,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-AUX-08-EX006",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C003"],
+      "claimIds": [
+        "IT-AUX-08-C003"
+      ],
       "italian": "Ho incontrato Maria e le ho parlato del nostro progetto.",
       "swedish": "Jag träffade Maria och talade med henne (åt henne) om vårt projekt.",
       "analysis": "le ho parlato: 'le' är indirekt dativklitik ('a lei'); participet förblir i neutralt maskulinum singular (-o); *le ho parlata är ogrammatiskt.",
@@ -77,12 +109,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-AUX-08-EX007",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C003"],
+      "claimIds": [
+        "IT-AUX-08-C003"
+      ],
       "italian": "Ho visto i miei colleghi e gli ho spiegato la situazione.",
       "swedish": "Jag såg mina kollegor och förklarade situationen för dem.",
       "analysis": "gli ho spiegato: 'gli' är dativ; participet spiegato slutar på -o oavsett att colleghi är plural.",
@@ -90,12 +128,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-AUX-08-EX008",
       "articleId": "IT-AUX-08",
-      "claimIds": ["IT-AUX-08-C003"],
+      "claimIds": [
+        "IT-AUX-08-C003"
+      ],
       "italian": "Ci ha telefonato ieri sera per darci la notizia.",
       "swedish": "Hon/han ringde (till) oss igår kväll för att ge oss nyheten.",
       "analysis": "ci ha telefonato: telefonare styr indirekt objekt (telefonare a qualcuno); därför ingen kongruens (*ci ha telefonati är fel).",
@@ -103,7 +147,353 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-01-EX001",
+      "articleId": "IT-AUX-01",
+      "claimIds": [
+        "IT-AUX-01-C001"
+      ],
+      "italian": "Gli archeologi hanno scoperto un antico mosaico romano durante gli scavi.",
+      "swedish": "Arkeologerna upptäckte en antik romersk mosaik under utgrävningarna.",
+      "analysis": "hanno scoperto (avere + particip av det transitiva verbet scoprire).",
+      "context": "Transitivt verb med direkt ackusativobjekt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-01-EX002",
+      "articleId": "IT-AUX-01",
+      "claimIds": [
+        "IT-AUX-01-C002"
+      ],
+      "italian": "Marta ha camminato a lungo nel parco, poi è tornata a casa prima di sera.",
+      "swedish": "Marta promenerade länge i parken, sedan återvände hon hem före kvällen.",
+      "analysis": "ha camminato (inergativt med avere); è tornata (inackusativt med essere och kongruens på -a).",
+      "context": "Minimal kontrast mellan inergativt och inackusativt intransitivt verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-01-EX003",
+      "articleId": "IT-AUX-01",
+      "claimIds": [
+        "IT-AUX-01-C003"
+      ],
+      "italian": "Stamattina mi sono svegliato presto e mi sono preparato con cura.",
+      "swedish": "I morse vaknade jag tidigt och gjorde i ordning mig med omsorg.",
+      "analysis": "mi sono svegliato; mi sono preparato (reflexiva verb böjs alltid med essere).",
+      "context": "Reflexiv verbmorfologi i passatoperfekt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-AUSILIARI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-02-EX001",
+      "articleId": "IT-AUX-02",
+      "claimIds": [
+        "IT-AUX-02-C001"
+      ],
+      "italian": "Alla stazione ne sono arrivati tre di treni in ritardo.",
+      "swedish": "Till stationen anlände tre försenade tåg.",
+      "analysis": "ne sono arrivati tre (inackusativt verb arrivano med essere tillåter partitiv ne-extraktion från postverbalt subjekt).",
+      "context": "Inackusativitet och partitiv ne-extraktion.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-02-EX002",
+      "articleId": "IT-AUX-02",
+      "claimIds": [
+        "IT-AUX-02-C002"
+      ],
+      "italian": "Molti colleghi hanno telefonato per congratularsi del successo.",
+      "swedish": "Många kollegor ringde för att gratulera till framgången.",
+      "analysis": "hanno telefonato (inergativt verb med avere; *ne hanno telefonato molti är omöjligt).",
+      "context": "Inergativt verb med agentivt subjekt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-02-EX003",
+      "articleId": "IT-AUX-02",
+      "claimIds": [
+        "IT-AUX-02-C003"
+      ],
+      "italian": "Gli ospiti arrivati da Milano hanno subito preso posto in sala.",
+      "swedish": "Gästerna som anlänt från Milano intog genast sina platser i salen.",
+      "analysis": "Gli ospiti arrivati (inackusativt particip som fungerar som attributiv relativförkortning med aktiv innebörd).",
+      "context": "Attributivt particip vid inackusativa verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-03-EX001",
+      "articleId": "IT-AUX-03",
+      "claimIds": [
+        "IT-AUX-03-C001"
+      ],
+      "italian": "Marco ha corso per un'ora intera, poi è corso all'ospedale per un'emergenza.",
+      "swedish": "Marco sprang i en hel timme, sedan skyndade han till sjukhuset för ett nödfall.",
+      "analysis": "ha corso (process utan mål: avere); è corso all'ospedale (målstyrd rörelse: essere).",
+      "context": "Växlande hjälpverb vid rörelseverb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-03-EX002",
+      "articleId": "IT-AUX-03",
+      "claimIds": [
+        "IT-AUX-03-C002"
+      ],
+      "italian": "Ieri è piovuto a dirotto, ma oggi il cielo si è completamente schiarito.",
+      "swedish": "Igår ösregnade det, men idag har himlen klarnat upp helt och hållet.",
+      "analysis": "è piovuto (eller ha piovuto; båda varianterna är fullt standardenliga vid meteorologiska verb).",
+      "context": "Väderverb med dubbelt hjälpverb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-03-EX003",
+      "articleId": "IT-AUX-03",
+      "claimIds": [
+        "IT-AUX-03-C003"
+      ],
+      "italian": "Luca ha salito le scale di corsa ed è salito sul tetto dell'edificio.",
+      "swedish": "Luca sprang uppför trapporna och klev upp på byggnadens tak.",
+      "analysis": "ha salito le scale (transitivt med objekt le scale: avere); è salito sul tetto (intransitivt med preposition sul tetto: essere).",
+      "context": "Transitiv vs intransitiv användning av salire.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-04-EX001",
+      "articleId": "IT-AUX-04",
+      "claimIds": [
+        "IT-AUX-04-C001"
+      ],
+      "italian": "Anna è dovuta partire all'improvviso per motivi di lavoro.",
+      "swedish": "Anna var tvungen att resa plötsligt av arbetsskäl.",
+      "analysis": "è dovuta partire (partire styr essere, varvid modalverbet dovere antar essere och kongruerar på -a).",
+      "context": "Modalverb med inackusativ infinitiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-04-EX002",
+      "articleId": "IT-AUX-04",
+      "claimIds": [
+        "IT-AUX-04-C002"
+      ],
+      "italian": "Maria ha voluto venire a piedi nonostante la pioggia battente.",
+      "swedish": "Maria ville komma till fots trots det strilande regnet.",
+      "analysis": "ha voluto venire (avere vid modalverb med essere-infinitiv i modern standard utan klitisk klättring).",
+      "context": "Fakultativt avere vid modalverb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-AUSILIARI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-04-EX003",
+      "articleId": "IT-AUX-04",
+      "claimIds": [
+        "IT-AUX-04-C003"
+      ],
+      "italian": "Non ci sono potuto andare per mancanza di tempo.",
+      "swedish": "Jag kunde inte gå dit på grund av tidsbrist.",
+      "analysis": "ci sono potuto andare (klitikan ci klättrar före potere, vilket tvingar fram essere från andare).",
+      "context": "Klitisk klättring och tvingande hjälpverberbjudande vid modala verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-05-EX001",
+      "articleId": "IT-AUX-05",
+      "claimIds": [
+        "IT-AUX-05-C001"
+      ],
+      "italian": "I due presidenti si sono stretti la mano davanti ai giornalisti.",
+      "swedish": "De två presidenterna skakade hand framför journalisterna.",
+      "analysis": "si sono stretti (reciprokt reflexivt verb med essere och maskulin plural participkongruens).",
+      "context": "Reciprokt reflexivt verb med essere.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-05-EX002",
+      "articleId": "IT-AUX-05",
+      "claimIds": [
+        "IT-AUX-05-C002"
+      ],
+      "italian": "Tutti gli imputati si sono pentiti delle loro azioni criminose.",
+      "swedish": "Samtliga åtalade ångrade sina brottsliga handlingar.",
+      "analysis": "si sono pentiti (inneboende pronominalt verb pentirsi bildar sammansatta tempus med essere).",
+      "context": "Inneboende pronominalt verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-05-EX003",
+      "articleId": "IT-AUX-05",
+      "claimIds": [
+        "IT-AUX-05-C003"
+      ],
+      "italian": "Elena si è lavata le mani con acqua e sapone disinfettante.",
+      "swedish": "Elena tvättade händerna med vatten och desinficerande tvål.",
+      "analysis": "si è lavata (subjektkongruens lavata med Elena i indirekt reflexiv konstruktion med objekt le mani).",
+      "context": "Indirekt reflexivitet (riflessivo apparente).",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-ACCORDO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-06-EX001",
+      "articleId": "IT-AUX-06",
+      "claimIds": [
+        "IT-AUX-06-C001"
+      ],
+      "italian": "Le studentesse sono arrivate puntuali all'esame universitario.",
+      "swedish": "De kvinnliga studenterna anlände i tid till universitetstentamen.",
+      "analysis": "sono arrivate (feminin pluralkongruens arrivate i perfektparticipet med hjälpverbet essere).",
+      "context": "Obligatorisk participkongruens med subjekt vid essere.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-06-EX002",
+      "articleId": "IT-AUX-06",
+      "claimIds": [
+        "IT-AUX-06-C002"
+      ],
+      "italian": "Pietro, Laura e Francesca sono usciti insieme dopo il lavoro.",
+      "swedish": "Pietro, Laura och Francesca gick ut tillsammans efter arbetet.",
+      "analysis": "sono usciti (maskulint blandat genus vid samordnat subjekt bestående av man och kvinnor).",
+      "context": "Kongruens vid blandat genus.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-AUX-06-EX003",
+      "articleId": "IT-AUX-06",
+      "claimIds": [
+        "IT-AUX-06-C003"
+      ],
+      "italian": "Le nuove leggi finanziarie sono state approvate dal parlamento.",
+      "swedish": "De nya finanslagarna godkändes av parlamentet.",
+      "analysis": "sono state approvate (feminin pluralkongruens på båda participen state och approvate med le nuove leggi).",
+      "context": "Passivkonstruktion med essere.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

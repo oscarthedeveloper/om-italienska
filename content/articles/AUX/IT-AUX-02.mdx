@@ -1,0 +1,170 @@
+---
+id: "IT-AUX-02"
+title: "Inackusativa och inergativa verb"
+slug: "inackusativa-och-inergativa-verb"
+module: "AUX"
+wave: 2
+prerequisites: ["IT-AUX-01", "IT-VRB-01"]
+crossReferences: ["IT-CLI-07", "IT-VAL-02", "IT-AGR-01", "IT-SYN-03"]
+metadata:
+  standardReferences:
+    - { sourceId: "SRC-GGIC", locator: "Vol II, s. 45-52" }
+    - { sourceId: "SRC-TRECCANI-INACCUSATIVI", locator: "ipotesi inaccusativa" }
+    - { sourceId: "SRC-SALVI-VANELLI-2004", locator: "s. 58-61" }
+    - { sourceId: "SRC-SERIANNI-1989", locator: "XI.32" }
+  claims:
+    - IT-AUX-02-C001
+    - IT-AUX-02-C002
+    - IT-AUX-02-C003
+  examples:
+    - IT-AUX-02-EX001
+    - IT-AUX-02-EX002
+    - IT-AUX-02-EX003
+  exercises:
+    - IT-AUX-02-Q001
+    - IT-AUX-02-Q002
+  review:
+    linguistic: "internal-review"
+    reviewer: "AI-Assistant"
+    date: "2026-11-08"
+---
+
+# Inackusativa och inergativa verb (L'ipotesi inaccusativa e la sintassi verbale)
+
+Uppdelningen av intransitiva verb i **inackusativa** (*verbi inaccusativi*) och **inergativa** (*verbi inergativi*) utgör en av de mest betydelsefulla upptäckterna i modern italiensk lingvistik (först formulerad av David Perlmutter 1978 och utvecklad för italienskan av Luigi Burzio 1986). Teorin visar att intransitiva verb inte är en enhetlig klass: medan inergativa verb har ett genuint agentivt subjekt (*Mario ha lavorato*), har inackusativa verb ett subjekt som i den underliggande syntaxen beter sig som ett direkt objekt (*Mario è arrivato*). Denna artikel redogör för den inackusativa hypotesen, dess diagnostiska tester (*ne*-extraktion och attributiva particip), samt dess avgörande betydelse för hjälpverbsvalet *essere* kontra *avere*.
+
+## 1. Situation: Varför intransitiva verb beter sig olika
+
+Traditionell grammatik definierade intransitiva verb negativt som "verb som inte tar direkt ackusativobjekt". Men denna definition kan inte förklara varför två till synes likartade intransitiva verb uppför sig diametralt motsatt i italienskans syntax:
+- *telefonare* (ringa) $\rightarrow$ *ha telefonato* (avere)
+- *arrivare* (anlända) $\rightarrow$ *è arrivato* (essere)
+
+Ännu mer påfallande blir skillnaden när man tillämpar syntaktiska tester som partitiv *ne*-extraktion:
+- *Di studenti, **ne sono arrivati** molti.* (Grammatiskt och helt naturligt).
+- *Di studenti, \***ne hanno telefonato** molti.* (Strikt ogrammatiskt i standardnormen).
+
+Den inackusativa hypotesen avslöjar att subjektet till *arrivare* ursprungligen genereras i verbets interna objektsposition, precis som objektet till ett transitivt verb, medan subjektet till *telefonare* genereras som en extern agent.
+
+## 2. Kärnregel
+
+1. **Den inackusativa hypotesen (Burzios generalisering):**
+   - **Inackusativa verb (*essere*):** Subjektet är ett *underliggande direkt objekt* (ett tema/patient) som flyttas till subjektsplats. Eftersom verbet saknar förmåga att tilldela ackusativkasus kallas det *in-ackusativt*.
+     - Typiska verb: *arrivare, partire, entrare, uscire, cadere, morire, nascere, sparire, restare*.
+   - **Inergativa verb (*avere*):** Subjektet är en *underliggande agent* som utför handlingen eller processen.
+     - Typiska verb: *lavorare, camminare, viaggiare, dormire, telefonare, nuotare, abbaiare*.
+2. **Diagnostiskt test 1: Partitiv *ne*-extraktion:**  
+   Partitivt *ne* kan **endast** extraheras från ett direkt objekt eller från ett postverbalt subjekt till ett inackusativt verb:
+   $$\text{Transitivt objekt:}\quad \text{Ho comprato tre libri}\longrightarrow \mathbf{Ne\ ho\ comprati\ tre.}$$
+   $$\text{Inackusativt subjekt:}\quad \text{Sono arrivati tre treni}\longrightarrow \mathbf{Ne\ sono\ arrivati\ tre.}$$
+   $$\text{Inergativt subjekt:}\quad \text{Hanno parlato tre professori}\longrightarrow *\mathbf{Ne\ hanno\ parlato\ tre.}$$
+3. **Diagnostiskt test 2: Attributivt perfektparticip:**  
+   Endast transitiva verb och inackusativa verb tillåter att perfektparticipet används attributivt eller i absolut konstruktion med aktiv innebörd:
+   - Inackusativt: $\mathbf{I\ treni\ arrivati\ in\ ritardo}$ (de tåg som har anlänt).
+   - Inergativt: *\mathbf{Gli\ uomini\ camminati} (strikt ogrammatiskt).
+4. **Hjälpverbskorrelation:**  
+   - Inackusativa verb väljer alltid **essere** med obligatorisk subjektkongruens.
+   - Inergativa verb väljer alltid **avere** med oföränderligt particip på *-o*.
+
+## 3. Analyserat grundexempel
+
+Vi analyserar en mening som illustrerar det inackusativa partitivtestet:
+
+$$\mathbf{Alla\ stazione\ ne\ sono\ arrivati\ tre\ di\ treni\ in\ ritardo.}$$
+
+```
+[Alla stazione]      Lokativt prepositionsadverbial
+[ne]                 Partitivt klitiskt pronomen (extraherat ur det postverbala subjektet)
+[sono arrivati]      Finit inackusativt predikat (essere + maskulin plural ar-rivati)
+[tre]                Kvarvarande numerisk kvantifikator
+[di treni in ritardo] Högerdislokerat förtydligande ledelement
+```
+
+Att klitikan *ne* kan stå i *ne sono arrivati tre* bevisar entydigt att *treni* har objektsegenskaper: nominalledet är genererat i samma strukturella position som ett direkt ackusativobjekt. Detta test fungerar aldrig vid inergativa verb (*\*Ne hanno dormito tre*).
+
+## 4. Morfologiska och syntaktiska varianter
+
+### Diagnostisk jämförelsematris
+
+| Diagnostiskt kriterium | Inackusativa verb (*arrivare, cadere*) | Inergativa verb (*camminare, telefonare*) |
+| :--- | :--- | :--- |
+| **Hjälpverb** | **essere** (*è caduto*) | **avere** (*ha camminato*) |
+| **Participkongruens** | **Obligatorisk** (*è caduta, sono caduti*) | **Ingen** (*ha camminato, hanno camminato*) |
+| ***Ne*-extraktion från postverbalt subjekt** | **Möjlig** (*Ne sono caduti molti*) | **Omöjlig** (*\*Ne hanno camminato molti*) |
+| **Attributivt particip** | **Möjligt** (*le foglie cadute*) | **Omöjligt** (*\*i bambini pianti*) |
+| **Absolut participkonstruktion** | **Möjlig** (*Arrivata Maria, iniziammo*) | **Omöjlig** (*\*Telefonato Gianni, uscimmo*) |
+| **Semantisk roll hos subjektet** | Tema, Patient (genomgår förändring) | Agent (handlande aktör) |
+
+### Semantiska undergrupper bland inackusativa verb
+
+Inackusativa verb delas vanligen in i följande betydelsefält:
+1. **Rörelseverb med mål eller riktning:** *andare, venire, arrivare, partire, entrare, uscire, tornare, salire, scendere*.
+2. **Tillståndsändring:** *nascere, morire, crescere, invecchiare, guarire, impallidire, appassire*.
+3. **Befintlighet och varaktighet:** *essere, stare, rimanere, restare*.
+4. **Händelse och tillfällighet:** *accadere, succedere, capitare, avvenire*.
+5. **Krav och relation:** *bastare, servire, mancare, piacere, dispiacere*.
+
+## 5. Grammatiska kontraster och minimala par
+
+Följande exempel tydliggör de syntaktiska kontrasterna i handling:
+
+- ***Ne*-extraktion vid identiska nominalled:**  
+  *Molti studenti sono arrivati.* $\rightarrow$ ***Ne** sono arrivati molti.* (Inackusativt: fullt grammatiskt).  
+  *Molti studenti hanno protestato.* $\rightarrow$ *\***Ne** hanno protestato molti.* (Inergativt: ogrammatiskt i standarden).
+- **Attributivt particip i nominalfras:**  
+  *I soldati **arrived** alla frontiera.* $\rightarrow$ *I soldati **arrivati** alla frontiera.* (Inackusativt: godkänt).  
+  *I soldati **lottarono** alla frontiera.* $\rightarrow$ *\*I soldati **lottati** alla frontiera.* (Inergativt: omöjligt).
+- **Subjektets position och intonation:**  
+  *È arrivato Marco.* (Kanonisk och naturlig ordföljd vid inackusativa verb: predikat före subjekt).  
+  *Marco ha telefonato.* (Kanonisk ordföljd vid inergativa verb: subjekt före predikat).
+
+## 6. Konstruktionsmönster och formellt register
+
+I formell sakprosa, historieskrivning och journalistik utnyttjas inackusativa verbs attributiva particip i mycket hög utsträckning för att skapa kompakta och eleganta bisatsförkortningar:
+- *I fondi **stanziati** dal governo e le risorse **pervenute** dall'Unione Europea...* (*stanziati* är passivt transitivt particip; *pervenute* är inackusativt aktivt particip).
+- *Una volta **conclusa** la conferenza e **partiti** gli ospiti...* (Absoluta particip).
+
+I talspråklig regional italienska (särskilt i norra Italien) kan man ibland höra *ne*-extraktion även vid vissa inergativa verb, men detta betraktas i all standardgrammatik och utbildningssammanhang som ett brott mot den litterära och grammatiska normen.
+
+## 7. Vanliga fel och pedagogiska fallgropar
+
+1. **Förväxling av hjälpverb baserat på yttre likheter:**  
+   - *Fel:* \**Ho arrivato*, \**Ho partito*.  
+   - *Korrekt:* **Sono arrivato**, **Sono partito**.
+2. **Försök till *ne*-extraktion vid inergativa verb:**  
+   - *Fel:* \**Ne hanno parlato molti professori.* (i betydelsen: "Många av dem talade").  
+   - *Korrekt:* **Molti professori ne hanno parlato** (där *ne* betyder *om det*), eller för personer: **Molti di loro hanno parlato**.
+3. **Utebliven kongruens vid inackusativa verb:**  
+   - *Fel:* \**Le delegazioni sono arrivato.*  
+   - *Korrekt:* **Le delegazioni sono arrivate.**
+4. **Felaktigt attributivt particip av inergativt verb:**  
+   - *Fel:* \**L'atleta corso ieri.*  
+   - *Korrekt:* **L'atleta che ha corso ieri.**
+
+## 8. Svensk kontrast
+
+Svenskan saknar den inackusativa syntaxens morfologiska konsekvenser i sammansatta tempus: både "komma" och "arbeta" bildar perfekt med "ha" ("han har kommit", "han har arbetat").
+
+Däremot har svenskan bevarat spår av inackusativitet i sina participformer:
+- Inackusativt: "en nyss **anländ** gäst", "en **vissnad** blomma" (fungerar utmärkt på svenska!).
+- Inergativt: *\*"en **arbetad** man"*, *\*"en **sovd** flicka"* (lika omöjligt på svenska som på italienska!).
+
+Detta visar att distinktionen mellan inackusativa och inergativa verb är en djup typologisk egenskap som finns latent även i germanska språk, men som i italienskan dessutom styr **hjälpverbsvalet (*essere* vs *avere*)** och **klitisk *ne*-extraktion**.
+
+## 9. Praktiska övningar
+
+Testa dina insikter i inackusativitet och inergativitet:
+- Genomför uppgift `IT-AUX-02-Q001` för att pröva det syntaktiska *ne*-testet.
+- Genomför uppgift `IT-AUX-02-Q002` för att kontrollera attributiva particip vid verbklasser.
+
+## 10. Sammanfattning och källor
+
+- Inackusativa verb har ett underliggande objektsubjekt (tema/patient) och tar alltid *essere* (*sono arrivato*).
+- Inergativa verb har ett sant agentivt subjekt och tar alltid *avere* (*ho lavorato*).
+- Partitivt *ne* kan extraheras från subjektet till inackusativa verb (*ne sono arrivati tre*), men aldrig inergativa verb.
+- Inackusativa verb tillåter attributiva particip med aktiv betydelse (*i treni arrivati*), vilket inergativa verb förbjuder.
+
+Källor:
+- **GGIC (Renzi, Salvi & Cardinaletti)**: *Grande grammatica italiana di consultazione*, Vol. II, s. 45–52.
+- **Treccani (Enciclopedia dell'Italiano)**: *Inaccusativi, verbi* (av Michela Cennamo, 2010).
+- **Salvi & Vanelli (2004)**: *Nuova grammatica italiana*, s. 58–61.
+- **Serianni (1989)**: *Grammatica italiana*, kap. XI (*Il verbo*), § 32.

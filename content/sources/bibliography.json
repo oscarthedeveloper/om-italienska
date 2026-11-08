@@ -977,6 +977,42 @@
         "IT-NUM-07",
         "IT-NUM-08"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-AUSILIARI",
+      "type": "encyclopedia-entry",
+      "title": "Ausiliari, verbi",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Luca Serianni",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/verbi-ausiliari_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-08",
+      "relevantTo": [
+        "IT-AUX-01",
+        "IT-AUX-03",
+        "IT-AUX-04",
+        "IT-AUX-05",
+        "IT-AUX-06"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-INACCUSATIVI",
+      "type": "encyclopedia-entry",
+      "title": "Inaccusativi, verbi",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Michela Cennamo",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/verbi-inaccusativi_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-08",
+      "relevantTo": [
+        "IT-AUX-02",
+        "IT-AUX-03",
+        "IT-AUX-06"
+      ]
     }
   ]
 }

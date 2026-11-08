@@ -5,47 +5,792 @@
       "claimId": "IT-AUX-08-C001",
       "articleId": "IT-AUX-08",
       "statement": "I sammansatta tempus med hjälpverbet avere är participkongruens i genus och numerus strikt OBLIGATORISK när verbet föregås av tredje personens direkta objektklitiker (lo, la, li, le) eller partitiva 'ne' (t.ex. 'l'ho vista', 'li ho comprati').",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "particip med lo/la/li/le/ne" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "particip med lo/la/li/le/ne"
+      },
       "evidence": [
-        { "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO", "locator": "Raffaella Setti (2004)", "relation": "supports" },
-        { "sourceId": "SRC-TRECCANI-ACCORDO", "locator": "Avsnitt 2.1 (Clitici di 3a persona)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.18-20", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "9.5.1", "relation": "supports" }
+        {
+          "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+          "locator": "Raffaella Setti (2004)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ACCORDO",
+          "locator": "Avsnitt 2.1 (Clitici di 3a persona)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.18-20",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "9.5.1",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-AUX-08-EX001", "IT-AUX-08-EX002", "IT-AUX-08-EX003"],
+      "examples": [
+        "IT-AUX-08-EX001",
+        "IT-AUX-08-EX002",
+        "IT-AUX-08-EX003"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-AUX-08-C002",
       "articleId": "IT-AUX-08",
       "statement": "När verbet föregås av första eller andra personens direkta objektklitiker (mi, ti, ci, vi) är participkongruens FAKULTATIV i modern standard: både kongruens ('ci ha visti/e') och oförändrad neutral form på -o ('ci ha visto') är grammatiskt accepterade.",
-      "scope": { "period": "modern", "register": ["standard", "formellt vs neostandard"], "region": ["standardnorm"], "construction": "particip med mi/ti/ci/vi direkta" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formellt vs neostandard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "particip med mi/ti/ci/vi direkta"
+      },
       "evidence": [
-        { "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO", "locator": "Sektion om 1a och 2a person", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.21", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "9.5.2", "relation": "supports" }
+        {
+          "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+          "locator": "Sektion om 1a och 2a person",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.21",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "9.5.2",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-AUX-08-EX004", "IT-AUX-08-EX005"],
+      "examples": [
+        "IT-AUX-08-EX004",
+        "IT-AUX-08-EX005"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-AUX-08-C003",
       "articleId": "IT-AUX-08",
       "statement": "Participkongruens är STRIKT BLOCKERAD vid indirekta dativklitiker (mi, ti, gli, le, ci, vi med betydelsen 'åt/för någon'); participet måste förbli i oföränderlig maskulin singularform på -o (t.ex. 'Le ho parlato', aldrig *'Le ho parlata').",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "particip med dativklitiker" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "particip med dativklitiker"
+      },
       "evidence": [
-        { "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO", "locator": "Sektion om pronomi indiretti", "relation": "supports" },
-        { "sourceId": "SRC-TRECCANI-ACCORDO", "locator": "Avsnitt 2.3", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.22", "relation": "supports" }
+        {
+          "sourceId": "SRC-CRUSCA-ACCORDO-PARTICIPIO",
+          "locator": "Sektion om pronomi indiretti",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ACCORDO",
+          "locator": "Avsnitt 2.3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.22",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-AUX-08-EX006", "IT-AUX-08-EX007", "IT-AUX-08-EX008"],
+      "examples": [
+        "IT-AUX-08-EX006",
+        "IT-AUX-08-EX007",
+        "IT-AUX-08-EX008"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-AUX-01-C001",
+      "articleId": "IT-AUX-01",
+      "statement": "Alla transitiva verb i aktiv form väljer obligatoriskt avere som hjälpverb i sammansatta tempus (Ho letto il libro, Abbiamo scritto una lettera).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "hjälpverb vid transitiva verb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.18",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-AUSILIARI",
+          "locator": "transitivi",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-01-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-01-C002",
+      "articleId": "IT-AUX-01",
+      "statement": "Intransitiva verb delas upp i inergativa verb som tar avere (ho camminato, ho dormito) och inackusativa verb som tar essere (sono arrivato, sono caduto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "hjälpverb vid intransitiva verb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.19-21",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 55-58",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-01-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-01-C003",
+      "articleId": "IT-AUX-01",
+      "statement": "Alla reflexiva och pronominala verb väljer obligatoriskt hjälpverbet essere i sammansatta tempus (Mi sono alzato, Si sono salutati, Ci siamo accorti).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "essere vid reflexiva och pronominala verb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.24",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-AUSILIARI",
+          "locator": "riflessivi",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-01-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-02-C001",
+      "articleId": "IT-AUX-02",
+      "statement": "Inackusativa verb har ett underliggande objekt som ytsubjekt, böjs med essere och tillåter partitiv ne-extraktion från postverbalt subjekt (Ne sono arrivati molti).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "inackusativitet och ne-extraktion"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, s. 45-48",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-INACCUSATIVI",
+          "locator": "ne-partitivo",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-02-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-02-C002",
+      "articleId": "IT-AUX-02",
+      "statement": "Inergativa verb har ett genuint agentivt subjekt, böjs med avere och förbjuder partitiv ne-extraktion (*Ne hanno lavorato molti är ogrammatiskt i standarden).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "inergativitet och förbud mot ne-extraktion"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 58-60",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-INACCUSATIVI",
+          "locator": "inergativi",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-02-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-02-C003",
+      "articleId": "IT-AUX-02",
+      "statement": "Perfektparticipet hos inackusativa verb kan fungera som attribut eller absolut participkonstruktion med aktiv innebörd (I treni arrivati in ritardo), vilket är omöjligt för inergativa verb (*Gli uomini camminati).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "attributivt particip vid inackusativa verb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.32",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, s. 52",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-02-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-03-C001",
+      "articleId": "IT-AUX-03",
+      "statement": "Rörelseverb som correre, volare, saltare väljer avere när handlingen saknar specifik riktning eller mål (Ho corso per due ore), men väljer essere när ett mål anges (Sono corso a casa).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "rörelseverb med växlande hjälpverb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.22",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-AUSILIARI",
+          "locator": "verbi di moto",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-03-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-03-C002",
+      "articleId": "IT-AUX-03",
+      "statement": "Väderverb (piovere, nevicare, grandinare) tillåter i modern italienska både essere och avere med i stort sett likvärdig betydelse (È piovuto / Ha piovuto tutto il giorno).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "väderverb med dubbelt hjälpverb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.23",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 142",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-03-C003",
+      "articleId": "IT-AUX-03",
+      "statement": "Verb med transitiv och intransitiv dubbelfunktion (salire, scendere, passare, cambiare, cominciare, finire) väljer avere vid transitivt direkt objekt och essere vid intransitiv användning (Ha salito le scale vs È salito al primo piano).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "transitiv/intransitiv växling av hjälpverb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.20",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 57",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-03-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-04-C001",
+      "articleId": "IT-AUX-04",
+      "statement": "Modala hjälpverb (potere, dovere, volere) följda av infinitiv antar kanoniskt samma hjälpverb som huvudverbet i infinitiv styr (Ha dovuto mangiare con avere; È dovuto partire con essere).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "modalverbens hjälpverb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.26",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-AUSILIARI",
+          "locator": "modali",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-04-EX001"
+      ],
+      "exceptions": [
+        "Vid essere-verb tillåts även avere i modern italienska om ingen klitisk klättring sker (Ha dovuto partire)."
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-04-C002",
+      "articleId": "IT-AUX-04",
+      "statement": "När infinitiven är ett verb som kräver essere är även avere grammatiskt acceptabelt vid det modala verbet (Ha voluto venire vid sidan av È voluto venire).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "neo-standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "avere vid modala verb med essere-infinitiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.26-27",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-04-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-04-C003",
+      "articleId": "IT-AUX-04",
+      "statement": "Om ett klitiskt pronomen klättrar före det modala verbet bestäms hjälpverbet strikt av infinitiven: vid essere-infinitiv krävs då obligatoriskt essere (Ci è dovuto andare, aldrig *Ci ha dovuto andare).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "klitisk klättring och hjälpverb vid modalverb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.28",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, s. 490",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-04-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-05-C001",
+      "articleId": "IT-AUX-05",
+      "statement": "Samtliga reflexiva verbtyper (direkta, indirekta och reciproka) kräver obligatoriskt hjälpverbet essere i sammansatta tempus (Ci siamo guardati, Si sono parlati).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "hjälpverbet essere vid reflexiva verb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.24",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 62",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-05-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-05-C002",
+      "articleId": "IT-AUX-05",
+      "statement": "Pronominala verb med inneboende klitika (verbi pronominali intransitivi som pentirsi, vergognarsi, arrendersi, accorgersi) bildar alltid sammansatta tempus med essere (Si è pentito, Ci siamo accorti).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "hjälpverb vid inneboende pronominala verb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.25",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-05-C003",
+      "articleId": "IT-AUX-05",
+      "statement": "Vid indirekt reflexivitet (riflessivo apparente) med uttryckt direkt objekt förblir hjälpverbet alltid essere, medan participet normalt kongruerar med subjektet eller fakultativt med det direkta objektet (Maria si è lavata le mani / si è lavate le mani).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "indirekt reflexivitet och participkongruens"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.34",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ACCORDO",
+          "locator": "riflessivi apparenti",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-05-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-06-C001",
+      "articleId": "IT-AUX-06",
+      "statement": "I sammansatta tempus med hjälpverbet essere kongruerar perfektparticipet obligatoriskt i genus och numerus med satsens subjekt (Paolo è partito, Maria è partita, I ragazzi sono partiti, Le ragazze sono partite).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "participkongruens med essere"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.30",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ACCORDO",
+          "locator": "ausiliare essere",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-06-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-06-C002",
+      "articleId": "IT-AUX-06",
+      "statement": "När subjektet består av en samordning av olika grammatiska genus kongruerar participet obligatoriskt i maskulinum pluralis (Paolo e Maria sono arrivati).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "participkongruens vid blandade genus"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.31",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-06-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AUX-06-C003",
+      "articleId": "IT-AUX-06",
+      "statement": "Vid passivkonstruktioner med essere kongruerar participet obligatoriskt i genus och numerus med det grammatiska subjektet i alla tempus (La proposta è stata approvata, I decreti sono stati firmati).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "participkongruens i passiv med essere"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.33",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 144",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-AUX-06-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }
