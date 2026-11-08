@@ -398,6 +398,239 @@
       ],
       "solution": "lavorato (maskulinum singular, eftersom verbet normalt tar avere).",
       "explanation": "Verb som normalt har avere antar maskulinum singular (-o) i dåtidsparticipet vid si impersonale."
+    },
+    {
+      "exerciseId": "IT-SI-07-Q001",
+      "articleId": "IT-SI-07",
+      "claimIds": [
+        "IT-SI-07-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Hur uttrycks det reflexiva verbet 'alzarsi' korrekt i opersonlig form ('man stiger upp')?",
+      "options": [
+        {
+          "text": "Ci si alza (genom fonologisk dissimilation si + si -> ci si).",
+          "correct": true,
+          "feedback": "Korrekt! Sekvensen *si si är förbjuden och ersätts obligatoriskt av ci si."
+        },
+        {
+          "text": "Si si alza.",
+          "correct": false,
+          "feedback": "Felaktigt, *si si är strikt agrammatiskt i italienskan."
+        },
+        {
+          "text": "Si alza se stesso.",
+          "correct": false,
+          "feedback": "Detta är inte den naturliga opersonliga konstruktionen."
+        }
+      ],
+      "solution": "Ci si alza (genom fonologisk dissimilation si + si -> ci si).",
+      "explanation": "Den fonologiska dissimilationsregeln föreskriver obligatoriskt 'ci si' framför reflexiva och pronominala verb i opersonlig form."
+    },
+    {
+      "exerciseId": "IT-SI-07-Q002",
+      "articleId": "IT-SI-07",
+      "claimIds": [
+        "IT-SI-07-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad händer med formen av klitikan 'si' när den kombineras med partitivpronomenet 'ne'?",
+      "options": [
+        {
+          "text": "Si förändras till se framför ne (se ne parla).",
+          "correct": true,
+          "feedback": "Korrekt! Si antar formen se framför ne, lo, la, li, le."
+        },
+        {
+          "text": "Si placeras efter ne (ne si parla).",
+          "correct": false,
+          "feedback": "Ordföljden är alltid si/se före ne."
+        },
+        {
+          "text": "Si faller bort helt (ne parla).",
+          "correct": false,
+          "feedback": "Båda klitikerna måste finnas kvar för att bevara betydelsen."
+        }
+      ],
+      "solution": "Si förändras till se framför ne (se ne parla).",
+      "explanation": "Framför partitivt ne vokalväxlar si regelbundet till se: 'se ne parla'."
+    },
+    {
+      "exerciseId": "IT-SI-08-Q001",
+      "articleId": "IT-SI-08",
+      "claimIds": [
+        "IT-SI-08-C001",
+        "IT-SI-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilken böjning av dåtidsparticipet är korrekt i meningen 'Ieri si sono ______ (vendere) molte automobili' vid si passivante?",
+      "options": [
+        {
+          "text": "vendute (femininum plural, i överensstämmelse med automobili).",
+          "correct": true,
+          "feedback": "Korrekt! Vid si passivante är automobili subjekt och styr participet till femininum plural."
+        },
+        {
+          "text": "venduto (maskulinum singular).",
+          "correct": false,
+          "feedback": "Singularform är agrammatisk när subjektet är pluralt vid si passivante."
+        },
+        {
+          "text": "venduti (maskulinum plural).",
+          "correct": false,
+          "feedback": "Automobili är femininum och kräver ändelsen -e."
+        }
+      ],
+      "solution": "vendute (femininum plural, i överensstämmelse med automobili).",
+      "explanation": "Vid si passivante kräver hjälpverbet essere full genus- och numeruskongruens med det nominella subjektet."
+    },
+    {
+      "exerciseId": "IT-SI-08-Q002",
+      "articleId": "IT-SI-08",
+      "claimIds": [
+        "IT-SI-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Hur böjs dåtidsparticipet för rörelseverbet 'andare' i opersonligt si: 'Ieri si è ______ (andare) al cinema'?",
+      "options": [
+        {
+          "text": "andati (maskulinum plural, eftersom andare ordinarie tar essere).",
+          "correct": true,
+          "feedback": "Korrekt! Verb som i sig tar essere antar maskulinum plural (-i) i opersonlig sammansatt tid."
+        },
+        {
+          "text": "andato (maskulinum singular).",
+          "correct": false,
+          "feedback": "Endast verb som i vanliga fall tar avere förblir i maskulinum singular (-o)."
+        },
+        {
+          "text": "andata (femininum singular).",
+          "correct": false,
+          "feedback": "Femininum singular används inte som opersonlig standardform."
+        }
+      ],
+      "solution": "andati (maskulinum plural, eftersom andare ordinarie tar essere).",
+      "explanation": "Verb som naturligt bildar dåtid med essere antar maskulinum pluralis (-i) vid si impersonale."
+    },
+    {
+      "exerciseId": "IT-SI-09-Q001",
+      "articleId": "IT-SI-09",
+      "claimIds": [
+        "IT-SI-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilken preposition introducerar agenten (den handlande personen) i en italiensk passiv sats med essere?",
+      "options": [
+        {
+          "text": "da (t.ex. 'Il libro è letto da Marco').",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen da (eller dess artiklade former) markerar agenten i passivum."
+        },
+        {
+          "text": "per (t.ex. 'Il libro è letto per Marco').",
+          "correct": false,
+          "feedback": "Per markerar mottagare eller orsak, inte passiv agent."
+        },
+        {
+          "text": "di (t.ex. 'Il libro è letto di Marco').",
+          "correct": false,
+          "feedback": "Di markerar upphovsman/ägare, inte passiv agent."
+        }
+      ],
+      "solution": "da (t.ex. 'Il libro è letto da Marco').",
+      "explanation": "Den handlande agenten i en passiv sats introduceras alltid av prepositionen 'da'."
+    },
+    {
+      "exerciseId": "IT-SI-09-Q002",
+      "articleId": "IT-SI-09",
+      "claimIds": [
+        "IT-SI-09-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Varför är meningen 'La porta è aperta' potentiellt tvetydig i italienskan?",
+      "options": [
+        {
+          "text": "Den kan tolkas både som en pågående händelse ('dörren öppnas just nu') och som ett tillstånd ('dörren är öppen').",
+          "correct": true,
+          "feedback": "Korrekt! Presens av essere + particip kan vara antingen dynamiskt eventiv eller stativ."
+        },
+        {
+          "text": "Den kan betyda att dörren stängs.",
+          "correct": false,
+          "feedback": "Aperta betyder öppen/öppnad."
+        },
+        {
+          "text": "Det är en dialektal konstruktion utan fast grammatisk regel.",
+          "correct": false,
+          "feedback": "Detta är ett generellt strukturellt drag i standardspråket."
+        }
+      ],
+      "solution": "Den kan tolkas både som en pågående händelse ('dörren öppnas just nu') och som ett tillstånd ('dörren är öppen').",
+      "explanation": "Passiv med essere i enkla tider uppvisar ofta tvetydighet mellan händelsepassiv och tillståndspassiv."
+    },
+    {
+      "exerciseId": "IT-SI-10-Q001",
+      "articleId": "IT-SI-10",
+      "claimIds": [
+        "IT-SI-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilken temporal restriktion gäller för dynamisk händelsepassiv med hjälpverbet 'venire'?",
+      "options": [
+        {
+          "text": "Det kan uteslutande användas i enkla tempus (presens, imperfetto, futuro, remoto), aldrig i sammansatta tider.",
+          "correct": true,
+          "feedback": "Korrekt! Konstruktioner som *sono venuti venduti är strikt agrammatiska i italienskan."
+        },
+        {
+          "text": "Det kan bara användas i imperfekt konjunktiv.",
+          "correct": false,
+          "feedback": "Venire kan användas i alla enkla finita och infinita modi."
+        },
+        {
+          "text": "Det kan användas i alla tempus utan begränsning.",
+          "correct": false,
+          "feedback": "I sammansatta tider måste essere användas istället."
+        }
+      ],
+      "solution": "Det kan uteslutande användas i enkla tempus (presens, imperfetto, futuro, remoto), aldrig i sammansatta tider.",
+      "explanation": "Passivum med 'venire' är morfologiskt begränsat till enkla tempusformer."
+    },
+    {
+      "exerciseId": "IT-SI-10-Q002",
+      "articleId": "IT-SI-10",
+      "claimIds": [
+        "IT-SI-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad innebär meningen 'Queste istruzioni vanno lette con attenzione' med hjälpverbet 'andare'?",
+      "options": [
+        {
+          "text": "En modal nödvändighet: instruktionerna MÅSTE / BÖR läsas med uppmärksamhet.",
+          "correct": true,
+          "feedback": "Korrekt! Andare + particip i enkla tempus uttrycker deontisk plikt/nödvändighet (devono essere lette)."
+        },
+        {
+          "text": "Att instruktionerna rör sig fysiskt bortåt.",
+          "correct": false,
+          "feedback": "Verbet andare har förlorat sin rörelsebetydelse och grammatikaliserats till modalpassiv."
+        },
+        {
+          "text": "Att instruktionerna inte får läsas under några omständigheter.",
+          "correct": false,
+          "feedback": "Konstruktionen uttrycker positiv plikt, inte förbud."
+        }
+      ],
+      "solution": "En modal nödvändighet: instruktionerna MÅSTE / BÖR läsas med uppmärksamhet.",
+      "explanation": "Andare fungerar i enkla tider som ett modalt passivhjälpverb synonymt med 'dovere essere'."
     }
   ]
 }

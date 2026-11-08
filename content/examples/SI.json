@@ -234,6 +234,102 @@
       "swedish": "Igår kväll arbetade man sent för att slutföra rapporten innan man åkte.",
       "context": "Sammansatt tempus med si impersonale av verb med avere: participet förblir i maskulinum singular (-o).",
       "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-07-EX001",
+      "articleId": "IT-SI-07",
+      "italian": "La mattina presto ci si sveglia sempre con molta fatica.",
+      "swedish": "Tidigt på morgonen vaknar man alltid med stor möda.",
+      "context": "Fonologisk dissimilation: reflexivt svegliarsi blir ci si sveglia i opersonlig form.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-07-EX002",
+      "articleId": "IT-SI-07",
+      "italian": "A quel famoso ristorante in collina ci si va solo in automobile.",
+      "swedish": "Till den där berömda restaurangen på kullen åker man bara med bil.",
+      "context": "Kombination av lokativklitikan ci (dit) och opersonligt si (man).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-07-EX003",
+      "articleId": "IT-SI-07",
+      "italian": "Di questo argomento delicato se ne discute ormai da diversi mesi.",
+      "swedish": "Om detta känsliga ämne diskuterar man nu sedan flera månader.",
+      "context": "Klitikföljd med partitivt ne: si förvandlas till se framför ne (se ne discute).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SI-08-EX001",
+      "articleId": "IT-SI-08",
+      "italian": "Ieri durante la fiera dell'antiquariato si sono venduti molti quadri preziosi.",
+      "swedish": "Igår under antikmässan såldes många värdefulla tavlor.",
+      "context": "Si passivante i sammansatt tid: essere + participkongruens med pluraltemat (quadri -> venduti).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-08-EX002",
+      "articleId": "IT-SI-08",
+      "italian": "Ieri sera al ristorante si è mangiato molto bene e si è speso poco.",
+      "swedish": "Igår kväll på restaurangen åt man mycket gott och spenderade lite.",
+      "context": "Si impersonale av verb med avere: participet behåller maskulinum singular (-o).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-08-EX003",
+      "articleId": "IT-SI-08",
+      "italian": "Dopo tre ore di viaggio in treno si è arrivati finalmente a Venezia.",
+      "swedish": "Efter tre timmars tågresa kom man slutligen fram till Venedig.",
+      "context": "Si impersonale av verb med essere: participet antar maskulinum plural (-i: arrivati).",
+      "sourceId": "SRC-CINQUE-1988"
+    },
+    {
+      "exampleId": "IT-SI-09-EX001",
+      "articleId": "IT-SI-09",
+      "italian": "Questo romanzo capolavoro è stato scritto da Alessandro Manzoni nell'Ottocento.",
+      "swedish": "Denna mästerverksroman skrevs av Alessandro Manzoni på 1800-talet.",
+      "context": "Kanonisk passiv med essere i sammansatt tid och explicit agentled med da.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-09-EX002",
+      "articleId": "IT-SI-09",
+      "italian": "Tutte le lettere ufficiali sono firmate personalmente dal direttore generale.",
+      "swedish": "Alla officiella brev undertecknas personligen av generaldirektören.",
+      "context": "Passiv i presens med feminin pluralkongruens (lettere -> firmate).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-09-EX003",
+      "articleId": "IT-SI-09",
+      "italian": "La porta del museo era chiusa per lavori di restauro durante tutto il mese.",
+      "swedish": "Museidörren var stängd för restaureringsarbeten under hela månaden.",
+      "context": "Stativ/resulterande tolkning av passiv med essere i imperfetto.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SI-10-EX001",
+      "articleId": "IT-SI-10",
+      "italian": "I biglietti per la finale vengono venduti esclusivamente online sul sito ufficiale.",
+      "swedish": "Biljetterna till finalen säljs uteslutande online på den officiella webbplatsen.",
+      "context": "Dynamisk händelsepassiv med venire i presens (vengono venduti).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-10-EX002",
+      "articleId": "IT-SI-10",
+      "italian": "Questo documento riservato va letto con molta attenzione prima della firma.",
+      "swedish": "Detta konfidentiella dokument måste läsas med stor uppmärksamhet före undertecknandet.",
+      "context": "Modal passiv med andare som uttrycker nödvändighet (va letto = deve essere letto).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-10-EX003",
+      "articleId": "IT-SI-10",
+      "italian": "Molti antichi manoscritti sono andati perduti durante l'inondazione della biblioteca.",
+      "swedish": "Många antika handskrifter gick förlorade under översvämningen av biblioteket.",
+      "context": "Icke-modal passiv med andare i sammansatt tid vid förlustverb (sono andati perduti).",
+      "sourceId": "SRC-GGIC"
     }
   ]
 }

@@ -269,6 +269,114 @@
       "sourceId": "SRC-SALVI-VANELLI-2004",
       "chapterOrSection": "Cap. 3, s. 105–115",
       "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-07-C001",
+      "articleId": "IT-SI-07",
+      "moduleId": "SI",
+      "statement": "När ett reflexivt, reciprokt eller pronominalt verb används i en opersonlig konstruktion med si uppstår en fonologisk dissimilation där det första reflexiva si obligatoriskt ersätts av ci (ci si lava, ci si alza, ci si pente), för att undvika den otillåtna sekvensen *si si.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §43–48",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-07-C002",
+      "articleId": "IT-SI-07",
+      "moduleId": "SI",
+      "statement": "När opersonligt si kombineras med lokativt eller instrumentalt ci gäller samma ordningsföljd (ci si va, ci si trova bene), men här är ci ett semantiskt platsadverbial och inte ett dissimilerat reflexivpronomen.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 116–122",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-07-C003",
+      "articleId": "IT-SI-07",
+      "moduleId": "SI",
+      "statement": "Vid kombination med partitivt ne placeras si före ne och antar den modifierade formen se (se ne parla, se ne comprano tre); däremot kan inte si passivante kombineras med 3:e personens direkta objektackusativklitiker (*se lo vende är uteslutet i passiv bemärkelse).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, s. 163–175",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-08-C001",
+      "articleId": "IT-SI-08",
+      "moduleId": "SI",
+      "statement": "Samtliga konstruktioner med si (reflexivt, reciprokt, pronominalt, antikausativt, passivante och impersonale) kräver undantagslöst hjälpverbet essere i sammansatta tempus.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §49–56",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-08-C002",
+      "articleId": "IT-SI-08",
+      "moduleId": "SI",
+      "statement": "I reflexiva, reciproka, pronominala, antikausativa och passiverande (si passivante) konstruktioner kongruerar dåtidsparticipet obligatoriskt i genus och numerus med satsens subjekt (Lucia si è lavata, Si sono vendute molte case, La porta si è aperta).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 123–130",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-08-C003",
+      "articleId": "IT-SI-08",
+      "moduleId": "SI",
+      "statement": "I rent opersonliga konstruktioner (si impersonale) styrs participets numerus av grundverbets ordinarie valens: intransitiva verb som normalt tar avere antar maskulinum singular (si è dormito, si è lavorato), medan verb som normalt tar essere antar maskulinum plural (si è arrivati, si è partiti).",
+      "sourceId": "SRC-CINQUE-1988",
+      "chapterOrSection": "Cap. 4, s. 79–95",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-09-C001",
+      "articleId": "IT-SI-09",
+      "moduleId": "SI",
+      "statement": "Kanonisk passiv diates bildas analytiskt med hjälpverbet essere följt av huvudverbets participio passato, vilket obligatoriskt kongruerar i genus och numerus med det grammatiska subjektet (Il libro è letto / I libri sono letti).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §57–65",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-09-C002",
+      "articleId": "IT-SI-09",
+      "moduleId": "SI",
+      "statement": "Den handlande agenten (agente) uttrycks som en frivillig prepositionsfras introducerad av prepositionen da (L'articolo è stato scritto da un noto giornalista).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. II, s. 176–188",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-09-C003",
+      "articleId": "IT-SI-09",
+      "moduleId": "SI",
+      "statement": "Passiv med essere i enkla presens- och imperfektformer uppvisar ofta semantisk tvetydighet mellan en pågående dynamisk process (valore eventivo/dinamico) och ett avslutat resulterande tillstånd (valore stativo/risultativo): La porta è aperta kan betyda 'dörren öppnas' eller 'dörren är öppen'.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 131–138",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-10-C001",
+      "articleId": "IT-SI-10",
+      "moduleId": "SI",
+      "statement": "Passiv med hjälpverbet venire ersätter essere för att otvetydigt uttrycka en pågående dynamisk handling/händelse (eventiv passiv) och kan uteslutande användas i enkla tempus (I pacchi vengono consegnati ogni mattina, men ALDRIG *sono venuti consegnati).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §66–72",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-10-C002",
+      "articleId": "IT-SI-10",
+      "moduleId": "SI",
+      "statement": "Passiv med hjälpverbet andare uttrycker i enkla tempus en modal innebörd av deontisk plikt eller nödvändighet motsvarande dovere essere (Queste regole vanno rispettate = devono essere rispettate).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 139–146",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-10-C003",
+      "articleId": "IT-SI-10",
+      "moduleId": "SI",
+      "statement": "Med en begränsad grupp verb som uttrycker förstörelse eller förlust (perdere, distruggere, sprecare, smarrire) kan andare i alla tempus (inklusive sammansatta) anta en icke-modal passiv betydelse som betecknar ofrivillig tillintetgörelse (Il dipinto è andato distrutto nell'incendio).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, s. 189–200",
+      "verificationStatus": "verified"
     }
   ]
 }
