@@ -4,7 +4,9 @@
     {
       "exampleId": "IT-TAM-09-EX001",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C001"],
+      "claimIds": [
+        "IT-TAM-09-C001"
+      ],
       "italian": "Ieri ho studiato per tre ore e poi sono andato a letto.",
       "swedish": "Igår pluggade jag i tre timmar och sedan gick jag och lade mig.",
       "analysis": "ho studiato ... sono andato: perfektiv aspekt; händelserna är tidsavgränsade ('per tre ore') och bildar en kronologisk sekvens.",
@@ -12,12 +14,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-BERTINETTO-1986",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-TAM-09-EX002",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C001"],
+      "claimIds": [
+        "IT-TAM-09-C001"
+      ],
       "italian": "Mentre studiavo, Paolo è entrato nella stanza.",
       "swedish": "Medan jag satt och pluggade kom Paolo in i rummet.",
       "analysis": "studiavo (imperfetto, pågående bakgrundshandling) vs è entrato (passato prossimo, punktuell perfektiv händelse som bryter in).",
@@ -25,12 +33,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-TAM-09-EX003",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C002"],
+      "claimIds": [
+        "IT-TAM-09-C002"
+      ],
       "italian": "Da bambino andavo sempre in vacanza in Toscana.",
       "swedish": "Som barn åkte jag alltid på semester till Toscana.",
       "analysis": "andavo: habituell imperfektivitet (imperfetto d'abitudine); upprepad vana i dåtiden utan specifik slutgräns.",
@@ -38,12 +52,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-BERTINETTO-1986",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-TAM-09-EX004",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C002"],
+      "claimIds": [
+        "IT-TAM-09-C002"
+      ],
       "italian": "La città era silenziosa e pioveva forte.",
       "swedish": "Staden var tyst och det regnade kraftigt.",
       "analysis": "era ... pioveva: kontinuerlig och deskriptiv imperfektivitet; beskrivning av scen och väderförhållanden.",
@@ -51,12 +71,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-ASPETTO",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-TAM-09-EX005",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C002"],
+      "claimIds": [
+        "IT-TAM-09-C002"
+      ],
       "italian": "Ieri alle cinque leggevo un libro interessante.",
       "swedish": "Igår klockan fem satt jag och läste en intressant bok.",
       "analysis": "leggevo: progressiv imperfektivitet vid en exakt tidpunkt i dåtiden; handlingen pågick före och efter klockan fem.",
@@ -64,12 +90,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-TAM-09-EX006",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C003"],
+      "claimIds": [
+        "IT-TAM-09-C003"
+      ],
       "italian": "Sapevo già tutta la verità sulla faccenda.",
       "swedish": "Jag visste/kände redan till hela sanningen om affären.",
       "analysis": "sapevo: imperfetto av sapere betecknar ett pågående mentalt tillstånd ('jag hade kunskapen').",
@@ -77,12 +109,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-BERTINETTO-1986",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-TAM-09-EX007",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C003"],
+      "claimIds": [
+        "IT-TAM-09-C003"
+      ],
       "italian": "Ieri ho saputo che Marco si sposa.",
       "swedish": "Igår fick jag veta / fick jag reda på att Marco ska gifta sig.",
       "analysis": "ho saputo: passato prossimo av sapere betecknar ett ingressivt/punktuellt ögonblick ('ögonblicket då kunskapen förvärvades').",
@@ -90,12 +128,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-BERTINETTO-1986",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-TAM-09-EX008",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C003"],
+      "claimIds": [
+        "IT-TAM-09-C003"
+      ],
       "italian": "Conoscevo bene quella città perché ci avevo abitato.",
       "swedish": "Jag kände den staden väl eftersom jag hade bott där.",
       "analysis": "conoscevo: tillstånd ('hade bekantskap med').",
@@ -103,12 +147,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-TAM-09-EX009",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C003"],
+      "claimIds": [
+        "IT-TAM-09-C003"
+      ],
       "italian": "Ho conosciuto mia moglie a una conferenza a Firenze.",
       "swedish": "Jag lärde känna / träffade min fru på en konferens i Florens.",
       "analysis": "ho conosciuto: punktuell handling ('mötte för första gången').",
@@ -116,12 +166,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-TAM-09-EX010",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C003"],
+      "claimIds": [
+        "IT-TAM-09-C003"
+      ],
       "italian": "Volevo parlarti ieri sera, ma non ho voluto disturbarti.",
       "swedish": "Jag ville tala med dig igår kväll (önskan), men jag ville inte / lät bli att störa dig (aktivt beslut).",
       "analysis": "volevo (mental önskan utan fullbordan) vs non ho voluto disturbarti (genomfört beslut i handling).",
@@ -129,7 +185,353 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-01-EX001",
+      "articleId": "IT-TAM-01",
+      "claimIds": [
+        "IT-TAM-01-C001"
+      ],
+      "italian": "La Terra gira intorno al Sole compiendo un'orbita completa ogni anno.",
+      "swedish": "Jorden snurrar runt solen och fullbordar ett helt varv varje år.",
+      "analysis": "gira (gnomiskt presens: universell astronomisk sanning oberoende av talögonblicket).",
+      "context": "Gnomiskt presens för universell sanning.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-01-EX002",
+      "articleId": "IT-TAM-01",
+      "claimIds": [
+        "IT-TAM-01-C002"
+      ],
+      "italian": "Nel 1492 Cristoforo Colombo sbarca sulle coste del continente americano.",
+      "swedish": "År 1492 stiger Christofer Columbus i land på den amerikanska kontinentens kuster.",
+      "analysis": "sbarca (historiskt presens: förfluten historisk händelse dramatiseras i presens).",
+      "context": "Historiskt presens i narrativ text.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-01-EX003",
+      "articleId": "IT-TAM-01",
+      "claimIds": [
+        "IT-TAM-01-C003"
+      ],
+      "italian": "Domani mattina prendo il primo treno per Firenze e torno giovedì sera.",
+      "swedish": "I morgon bitti tar jag första tåget till Florens och kommer tillbaka på torsdag kväll.",
+      "analysis": "prendo, torno (presens med framtida tidsreferens, stödd av adverbialet domani mattina).",
+      "context": "Presens pro futuro i vardaglig planering.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-02-EX001",
+      "articleId": "IT-TAM-02",
+      "claimIds": [
+        "IT-TAM-02-C001"
+      ],
+      "italian": "Ho perso le chiavi di casa e adesso non posso entrare.",
+      "swedish": "Jag har tappat bort hemnycklarna och nu kan jag inte komma in.",
+      "analysis": "Ho perso (passato prossimo med direkt konsekvens och relevans i talögonblicket: är utelåst nu).",
+      "context": "Nutidsrelevans vid passato prossimo.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-02-EX002",
+      "articleId": "IT-TAM-02",
+      "claimIds": [
+        "IT-TAM-02-C002"
+      ],
+      "italian": "I Romani hanno costruito acquedotti che funzionano ancora oggi.",
+      "swedish": "Romarna byggde akvedukter som fungerar än idag.",
+      "analysis": "hanno costruito (passato prossimo använt om avlägsen forntid i modernt språkbruk).",
+      "context": "Expansion av passato prossimo i talad och modern italienska.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERRUTO-1987",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-02-EX003",
+      "articleId": "IT-TAM-02",
+      "claimIds": [
+        "IT-TAM-02-C003"
+      ],
+      "italian": "Stamattina ho già risposto a venti lettere di lavoro.",
+      "swedish": "I morse har jag redan svarat på tjugo arbetsbrev.",
+      "analysis": "ho risposto (tidsramen stamattina rymmer talögonblicket eller ligger i omedelbar anslutning; partikeln già).",
+      "context": "Kanoniskt tidsadverbial vid passato prossimo.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-03-EX001",
+      "articleId": "IT-TAM-03",
+      "claimIds": [
+        "IT-TAM-03-C001"
+      ],
+      "italian": "Mentre Paolo preparava la cena, la pioggia batteva forte sui vetri.",
+      "swedish": "Medan Paolo lagade kvällsmaten piskade regnet hårt mot rutorna.",
+      "analysis": "preparava, batteva (imperfetto: två samtidiga pågående förlopp som bildar deskriptiv bakgrund).",
+      "context": "Imperfektiv bakgrundsbeskrivning.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-03-EX002",
+      "articleId": "IT-TAM-03",
+      "claimIds": [
+        "IT-TAM-03-C002"
+      ],
+      "italian": "Da ragazzi trascorrevamo tutte le estati in un paesino di montagna.",
+      "swedish": "När vi var unga tillbringade vi alla somrar i en liten bergsby.",
+      "analysis": "trascorrevamo (habituell sedvänja upprepad varje sommar under en livsperiod).",
+      "context": "Habituellt imperfetto för vanor.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-03-EX003",
+      "articleId": "IT-TAM-03",
+      "claimIds": [
+        "IT-TAM-03-C003"
+      ],
+      "italian": "Buongiorno, volevo sapere se avevate ancora camere libere per stasera.",
+      "swedish": "God dag, jag ville höra om ni fortfarande hade lediga rum för i kväll.",
+      "analysis": "volevo, avevate (artigt modalt imperfetto som dämpar förfrågan i stället för vorrei).",
+      "context": "Modalt artighetsimperfetto i hotellreception.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-04-EX001",
+      "articleId": "IT-TAM-04",
+      "claimIds": [
+        "IT-TAM-04-C001"
+      ],
+      "italian": "Dante Alighieri morì a Ravenna nell'anno milletrecentoventuno.",
+      "swedish": "Dante Alighieri dog i Ravenna år 1321.",
+      "analysis": "morì (passato remoto: historiskt avslutad händelse utan nutidsrelevans).",
+      "context": "Historisk biografisk dåtid.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-04-EX002",
+      "articleId": "IT-TAM-04",
+      "claimIds": [
+        "IT-TAM-04-C002"
+      ],
+      "italian": "Renzo si alzò, prese il cappello e uscì senza voltarsi indietro.",
+      "swedish": "Renzo reste sig, tog sin hatt och gick ut utan att vända sig om.",
+      "analysis": "si alzò, prese, uscì (sekvens av perfektiviserade handlingar i skönlitterärt narrativ).",
+      "context": "Narrativt framåtdrivande passato remoto (Manzoni).",
+      "category": "canonical",
+      "register": "litterärt",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-04-EX003",
+      "articleId": "IT-TAM-04",
+      "claimIds": [
+        "IT-TAM-04-C003"
+      ],
+      "italian": "Stamattina mi alzai presto e andai subito al mercato.",
+      "swedish": "I morse gick jag upp tidigt och gick genast till marknaden (syditalienskt språkbruk).",
+      "analysis": "mi alzai, andai (regional syditaliensk användning av passato remoto för händelser tidigare samma dag).",
+      "context": "Regional diatopisk variation i Syditalien.",
+      "category": "canonical",
+      "register": "regionalt",
+      "source": "SRC-BERRUTO-1987",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-05-EX001",
+      "articleId": "IT-TAM-05",
+      "claimIds": [
+        "IT-TAM-05-C001"
+      ],
+      "italian": "Quando Marco è arrivato alla stazione, il treno era già partito da dieci minuti.",
+      "swedish": "När Marco kom fram till stationen hade tåget redan avgått för tio minuter sedan.",
+      "analysis": "era già partito (trapassato prossimo: händelse fullbordad före den dåtida referenspunkten è arrivato).",
+      "context": "Kanonisk förtidighet i förfluten tid.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-05-EX002",
+      "articleId": "IT-TAM-05",
+      "claimIds": [
+        "IT-TAM-05-C002"
+      ],
+      "italian": "Non poteva pagare il conto perché aveva dimenticato il portafoglio a casa.",
+      "swedish": "Han kunde inte betala räkningen eftersom han hade glömt plånboken hemma.",
+      "analysis": "aveva dimenticato (förklarande orsak i trapassato prossimo till tillståndet non poteva).",
+      "context": "Orsakande dåtidsbakgrund.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-05-EX003",
+      "articleId": "IT-TAM-05",
+      "claimIds": [
+        "IT-TAM-05-C003"
+      ],
+      "italian": "Avevo comprato una bellissima moto, ma poi l'ho venduta l'anno scorso.",
+      "swedish": "Jag hade köpt en fantastisk motorcykel, men sedan sålde jag den förra året.",
+      "analysis": "Avevo comprato (självständig huvudsats: markerar ett tillstånd som inte längre gäller vid talögonblicket).",
+      "context": "Trapassato prossimo med upphörd verkan.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-BERTINETTO-1986",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-06-EX001",
+      "articleId": "IT-TAM-06",
+      "claimIds": [
+        "IT-TAM-06-C001"
+      ],
+      "italian": "Non appena ebbe finito di parlare, la folla esplose in un fragoroso applauso.",
+      "swedish": "Så snart han hade slutat tala utbröt folkmassan i dånande bifall.",
+      "analysis": "ebbe finito (trapassato remoto: omedelbar förtidighet i relation till huvudsatsens passato remoto esplose).",
+      "context": "Kanoniskt litterärt trapassato remoto.",
+      "category": "canonical",
+      "register": "litterärt",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-06-EX002",
+      "articleId": "IT-TAM-06",
+      "claimIds": [
+        "IT-TAM-06-C002"
+      ],
+      "italian": "Dopo che fu partito per la Francia, non ricevemmo più alcuna notizia di lui.",
+      "swedish": "Efter att han hade rest till Frankrike fick vi inte längre några nyheter om honom.",
+      "analysis": "fu partito (trapassato remoto i temporal bisats inledd med dopo che).",
+      "context": "Temporal bisats med dopo che.",
+      "category": "canonical",
+      "register": "litterärt",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-TAM-06-EX003",
+      "articleId": "IT-TAM-06",
+      "claimIds": [
+        "IT-TAM-06-C003"
+      ],
+      "italian": "Appena fu scesa la notte, i cospiratori si riunirono nel vecchio casale.",
+      "swedish": "Knappt hade natten fallit förrän konspiratörerna samlades i den gamla bondgården.",
+      "analysis": "fu scesa (skönlitterär narrativ stil, strikt begränsad till skriven litterär prosa).",
+      "context": "Litterär stilistisk registerbundenhet.",
+      "category": "canonical",
+      "register": "litterärt",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

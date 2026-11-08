@@ -5,48 +5,800 @@
       "claimId": "IT-TAM-09-C001",
       "articleId": "IT-TAM-09",
       "statement": "Motsättningen mellan passato prossimo/remoto och imperfetto är i första hand aspektuell: perfektiv aspekt betraktar situationen globalt som en avgränsad och avslutad händelse ('utifrån'), medan imperfektiv aspekt betraktar den i dess förlopp utan fokus på början eller slut ('inifrån').",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "aspektuell opposition i dåtid" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "aspektuell opposition i dåtid"
+      },
       "evidence": [
-        { "sourceId": "SRC-BERTINETTO-1986", "locator": "Kapitel 2 (L'aspetto verbale)", "relation": "supports" },
-        { "sourceId": "SRC-TRECCANI-ASPETTO", "locator": "Avsnitt 1 (Definizione e distinzioni aspettuali)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.37-45", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "10.2", "relation": "supports" }
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "Kapitel 2 (L'aspetto verbale)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ASPETTO",
+          "locator": "Avsnitt 1 (Definizione e distinzioni aspettuali)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.37-45",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "10.2",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-TAM-09-EX001", "IT-TAM-09-EX002"],
+      "examples": [
+        "IT-TAM-09-EX001",
+        "IT-TAM-09-EX002"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-TAM-09-C002",
       "articleId": "IT-TAM-09",
       "statement": "Imperfetto täcker tre centrala imperfektiva funktioner: progressivitet (pågående handling i referenspunkten), habitualitet (upprepade vanor) och kontinuerlig bakgrundsbeskrivning (tillstånd, miljö, känslor).",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "imperfettos funktioner" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "imperfettos funktioner"
+      },
       "evidence": [
-        { "sourceId": "SRC-BERTINETTO-1986", "locator": "Kapitel 3 (I valori dell'imperfetto)", "relation": "supports" },
-        { "sourceId": "SRC-TRECCANI-ASPETTO", "locator": "Avsnitt 2 (Imperfettivo: progressivo, abituale, continuo)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.40-42", "relation": "supports" }
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "Kapitel 3 (I valori dell'imperfetto)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ASPETTO",
+          "locator": "Avsnitt 2 (Imperfettivo: progressivo, abituale, continuo)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.40-42",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-TAM-09-EX003", "IT-TAM-09-EX004", "IT-TAM-09-EX005"],
+      "examples": [
+        "IT-TAM-09-EX003",
+        "IT-TAM-09-EX004",
+        "IT-TAM-09-EX005"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-TAM-09-C003",
       "articleId": "IT-TAM-09",
       "statement": "Aspektvalet förändrar den semantiska tolkningen av samma lexikala verb: statiska verb som sapere, conoscere och modala verb som volere, dovere skiftar betydelse från kontinuerligt tillstånd i imperfetto till punktuell/ingressiv förändring eller genomförd handling i passato prossimo.",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "minimala par statiska och modala verb" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "minimala par statiska och modala verb"
+      },
       "evidence": [
-        { "sourceId": "SRC-BERTINETTO-1986", "locator": "Kapitel 4 (Verbi stativi e modali)", "relation": "supports" },
-        { "sourceId": "SRC-TRECCANI-ASPETTO", "locator": "Avsnitt 3 (Azione e statività)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.44", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "10.2.3", "relation": "supports" }
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "Kapitel 4 (Verbi stativi e modali)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-ASPETTO",
+          "locator": "Avsnitt 3 (Azione e statività)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.44",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "10.2.3",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-TAM-09-EX006", "IT-TAM-09-EX007", "IT-TAM-09-EX008", "IT-TAM-09-EX009", "IT-TAM-09-EX010"],
+      "examples": [
+        "IT-TAM-09-EX006",
+        "IT-TAM-09-EX007",
+        "IT-TAM-09-EX008",
+        "IT-TAM-09-EX009",
+        "IT-TAM-09-EX010"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-TAM-01-C001",
+      "articleId": "IT-TAM-01",
+      "statement": "Indikativ presens uttrycker deiktiskt en handling som sammanfaller med talögonblicket (presente puntuale), samt universella och tidlösa sanningar (presente gnomico).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "presente deittico e gnomico"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 331-340",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.46",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-01-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-01-C002",
+      "articleId": "IT-TAM-01",
+      "statement": "Presens används i berättande framställning för att återge förflutna händelser med dramatisk livfullhet (presente storico).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "litterärt",
+          "journalistik"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "presente storico"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.47",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-TEMPO",
+          "locator": "presente storico",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-01-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-01-C003",
+      "articleId": "IT-TAM-01",
+      "statement": "I modern standarditalienska används presens frekvent med framtida tidsreferens (presente pro futuro) när händelsen är planerad och åtföljs av tidsadverbial (Domani parto per Milano).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "talspråk"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "presente pro futuro"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 345-350",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 150",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-01-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-02-C001",
+      "articleId": "IT-TAM-02",
+      "statement": "Passato prossimo uttrycker en avslutad perfektiv händelse i det förflutna som bibehåller psykologisk eller materiell relevans i talögonblicket.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "passato prossimo relevans"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 385-395",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.48",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-02-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-02-C002",
+      "articleId": "IT-TAM-02",
+      "statement": "I talad neo-standard och i norra/mellersta Italien har passato prossimo brett ut sig på bekostnad av passato remoto, och används regelbundet även för kronologiskt avlägsna händelser.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "neo-standard"
+        ],
+        "region": [
+          "norditalienska",
+          "mellanitalienska"
+        ],
+        "construction": "expansion av passato prossimo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERRUTO-1987",
+          "locator": "s. 65",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.49",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-02-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-02-C003",
+      "articleId": "IT-TAM-02",
+      "statement": "Passato prossimo kombineras kanoniskt med temporala adverbial som inkluderar talögonblicket eller markerar oavslutade tidsramar (stamattina, questo mese, finora, già).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "tidsadverbial vid passato prossimo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 402",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-02-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-03-C001",
+      "articleId": "IT-TAM-03",
+      "statement": "Imperfetto betecknar oavslutade, pågående skeenden i det förflutna utan fokus på början eller slut (imperfektiv aspekt), och fungerar som deskriptiv bakgrund i narrativ text.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "imperfetto descrittivo/continuo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 355-365",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.50",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-03-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-03-C002",
+      "articleId": "IT-TAM-03",
+      "statement": "Imperfetto uttrycker habituella sedvänjor och upprepade iterativa förlopp i det förflutna (Da bambino andavo sempre al mare).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "imperfetto abituale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 368-372",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 88",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-03-C003",
+      "articleId": "IT-TAM-03",
+      "statement": "Imperfetto uppvisar omfattande modala användningar: artighetsimperfetto (volevo un caffè), lek-/fantasidimfetto (io facevo il ladro) och hypotetiskt imperfetto i talspråkets irreala villkorssatser (se venivi, ci divertivamo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "talspråk"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "imperfetto modale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.52",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-TEMPO",
+          "locator": "imperfetto modale",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-03-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-04-C001",
+      "articleId": "IT-TAM-04",
+      "statement": "Passato remoto uttrycker en perfektiv, historiskt avgränsad händelse i det förflutna utan direkt psykologisk eller materiell förankring i talögonblicket.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "litterärt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "passato remoto definitorio"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 415-425",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.53",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-04-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-04-C002",
+      "articleId": "IT-TAM-04",
+      "statement": "I skönlitteratur och historieskrivning utgör passato remoto det primära tempuset som driver handlingen framåt från punkt till punkt.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "litterärt",
+          "sakprosa"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "passato remoto narrativo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 92",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, s. 120",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-04-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-04-C003",
+      "articleId": "IT-TAM-04",
+      "statement": "Passato remoto uppvisar stark geografisk variation: det är högfrekvent i syditaliensk talspråksvardag även för nyss inträffade händelser, medan det i norra Italien är praktiskt taget reserverat för skriftspråket.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "regionalt",
+          "talspråk"
+        ],
+        "region": [
+          "syditalienska",
+          "norditalienska"
+        ],
+        "construction": "diatopisk variation passato remoto"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.54",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-BERRUTO-1987",
+          "locator": "s. 70",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-04-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-05-C001",
+      "articleId": "IT-TAM-05",
+      "statement": "Trapassato prossimo uttrycker förtidighet (anteriorità) i förfluten tid i förhållande till en annan dåtida referenspunkt (Quando arrivò, avevo già mangiato).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "trapassato prossimo anteriorità"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 445-455",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.55",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-05-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-05-C002",
+      "articleId": "IT-TAM-05",
+      "statement": "Trapassato prossimo används i narrativa texter för att ange bakomliggande förutsättningar och orsaker till handlingar som står i passato prossimo, passato remoto eller imperfetto.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "trapassato causale/descrittivo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 95",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-05-C003",
+      "articleId": "IT-TAM-05",
+      "statement": "I självständiga huvudsatser kan trapassato prossimo markera att en händelses resultat har upphört eller reverserats innan talögonblicket (Avevo comprato una moto, ma poi l'ho venduta).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "trapassato con effetto cessato"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 458",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-05-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-06-C001",
+      "articleId": "IT-TAM-06",
+      "statement": "Trapassato remoto bildas analytiskt med passato remoto av essere/avere + perfektparticip (ebbe finito, fu partito) och uttrycker omedelbar förtidighet i förhållande till en huvudsats i passato remoto.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "litterärt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "trapassato remoto litterärt"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.56",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-BERTINETTO-1986",
+          "locator": "s. 462-468",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-06-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-06-C002",
+      "articleId": "IT-TAM-06",
+      "statement": "Trapassato remoto uppträder uteslutande i temporala bisatser inledda av bindeord som appena, non appena, dopo che, quando, finché.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "litterärt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "temporala bisatser med trapassato remoto"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 96",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 154",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-06-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-TAM-06-C003",
+      "articleId": "IT-TAM-06",
+      "statement": "Trapassato remoto är strikt begränsat till litterär och formell skrift och används aldrig i nutida spontant talspråk eller modern journalistik.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "litterärt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "registerbegränsning trapassato remoto"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.56",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-TAM-06-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

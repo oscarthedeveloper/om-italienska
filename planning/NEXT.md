@@ -4,51 +4,42 @@ Detta dokument anger den exakta återupptagningspunkten för nästa session/etap
 
 ---
 
-## 1. Aktuell etapp: Fas 4, Batch 24 avslutad (Hela Modul AUX 100 % klar: IT-AUX-01 t.o.m. IT-AUX-12!)
+## 1. Aktuell etapp: Fas 4, Batch 25 avslutad (Modul TAM Del 1: IT-TAM-01 t.o.m. IT-TAM-06 klara!)
 
-Samtliga 12 artiklar i **Modul AUX (Hjälpverb och perifraser)** är nu fullständigt författade och validerade:
-- `IT-AUX-01` (Essere eller avere: principerna; transitiva verb tar avere; intransitiva delas; reflexiva och pronominala tar essere)
-- `IT-AUX-02` (Inackusativa och inergativa verb: Burzios generalisering; partitiv ne-extraktion; attributivt particip)
-- `IT-AUX-03` (Växlande hjälpverb: telicitet vid correre/volare; dubbelt hjälpverb vid piovere/nevicare; transitiv/intransitiv växling vid salire/cambiare/finire)
-- `IT-AUX-04` (Modalverbens hjälpverb: modal attraktion; klitisk klättring tvingar fram essere vid inackusativa verb)
-- `IT-AUX-05` (Reflexiva och pronominala hjälpverb: direkta, indirekta, reciproka och intrinsiska verb tar alltid essere; participkongruens med subjekt eller objekt)
-- `IT-AUX-06` (Particip med essere: obligatorisk subjektkongruens -o/-a/-i/-e; maskulin plural vid blandade genus; passiva kedjor)
-- `IT-AUX-07` (Particip med avere och direkt objekt: kanonisk invariabilitet på -o vid postverbalt objekt; arkaiserande litterär kongruens; fakultativitet vid relativt che)
-- `IT-AUX-08` (Particip med objektklitiker: obligatorisk kongruens med lo/la/li/le och partitivt ne; fakultativitet vid mi/ti/ci/vi — *pilot*)
-- `IT-AUX-09` (Particip i passiv och resultativ: essere för process och tillstånd; venire uteslutande för dynamisk process i enkla tempus; andare för nödvändighet eller förlust)
-- `IT-AUX-10` (Kongruens i opersonliga konstruktioner: si impersonale med essere; maskulin plural -i vid inackusativa verb; ci si vid reflexiver)
-- `IT-AUX-11` (Infinitivkedjor och kongruens: kausativt fare/lasciare + infinitiv; perceptionsverb; dativtilldelning av agent vid transitiv infinitiv)
-- `IT-AUX-12` (Beslutsmatris för hjälpverb och kongruens: hierarkisk femsstegsalgoritm; fullständig kongruensmatris och diagnostik)
+Sex artiklar om italienskans nutids- och dåtidstempus i **Modul TAM (Tempus, aspekt och aktionsart)** är nu fullständigt författade och validerade:
+- `IT-TAM-01` (Presente: deiktisk nutid, habituell nutid, presente storico, presente pro futuro, presente gnomico)
+- `IT-TAM-02` (Passato prossimo: perfektiv dåtid med psykologisk/materiell nutidsrelevans, neo-standardens expansion, adverbialkoppling)
+- `IT-TAM-03` (Imperfetto: imperfektivitet, narrativ bakgrund vs. förgrund, vanor, modala tillämpningar: cortesia, ludico, ipotetico, onirico)
+- `IT-TAM-04` (Passato remoto: historisk aorist utan nutidsanknytning, skönlitterärt bärande tempus, geografisk variation mellan nord och syd)
+- `IT-TAM-05` (Trapassato prossimo: förtidighet i förfluten tid i relation till en referenspunkt, kausal och narrativ bakgrund, upphävt resultat)
+- `IT-TAM-06` (Trapassato remoto: omedelbar förtidighet i litterär stil bunden till tidsbisatser med huvudsats i passato remoto)
 
-Tolv hela moduler är därmed **100 % klara**: **MET (10/10)**, **FON (14/14)**, **ORT (12/12)**, **NOM (12/12)**, **ART (12/12)**, **VRB (16/16)**, **ADJ (12/12)**, **DET (12/12)**, **PRO (12/12)**, **CLI (16/16)**, **NUM (8/8)** och **AUX (12/12)**.  
-Totalt är **153 artiklar** (**38,6 %** av hela referensgrammatiken) producerade och validerade med **0 fel och 0 varningar**.  
-Databasen innehåller **393 claims**, **488 språkexempel**, **292 övningar** och **62 källor**.
+Tillsammans med pilotartikeln `IT-TAM-09` (*Perfektivitet och imperfektivitet*) är **7 av 18 artiklar i Modul TAM** nu klara.  
+Totalt är **159 artiklar** (**40,2 %** av hela referensgrammatiken) producerade och validerade med **0 fel och 0 varningar**.  
+Databasen innehåller **411 claims**, **506 språkexempel**, **304 övningar** och **63 källor**.
 
 ---
 
-## 2. Exakt nästa uppgift: Fas 4, Batch 25 (Modul TAM Del 1: IT-TAM-01 t.o.m. IT-TAM-06 — Nutid och dåtid)
+## 2. Exakt nästa uppgift: Fas 4, Batch 26 (Modul TAM Del 2: IT-TAM-07, 08, 10, 11, 12 — Framtid, aktionsart och aspektuella perifraser)
 
-Modul TAM (Tempus, aspekt och aktionsart) omfattar 18 artiklar, varav 1 redan är pilot (`IT-TAM-09`: *Perfektivitet och imperfektivitet*).  
-I Batch 25 produceras de sex grundläggande tempusartiklarna:
+I Batch 26 produceras fem artiklar (`IT-TAM-09` är redan klar sedan Fas 2):
 
-1. **`IT-TAM-01` (Presente):**
-   - *Täckning:* Deiktisk nutid; historiskt presens (*presente storico*); framtida presens (*presente pro futuro*); tidlösa sanningar och gnoma satser.
-2. **`IT-TAM-02` (Passato prossimo):**
-   - *Täckning:* Psykologisk och materiell relevans för nutiden; avgränsad förflutenhet; aspektuell perfektivitet; kontrast mot passato remoto.
-3. **`IT-TAM-03` (Imperfetto):**
-   - *Täckning:* Aspektuell imperfektivitet; bakgrundsbeskrivning och pågående handling; habituellt och iterativt bruk; modala användningar (hypotetiskt, artigt, dröm/lek).
-4. **`IT-TAM-04` (Passato remoto):**
-   - *Täckning:* Historisk och narrativ dåtid utan psykologisk förankring i nutiden; skönlitteraturens bärande tempus; geografisk variation (södra kontra norra Italien).
-5. **`IT-TAM-05` (Trapassato prossimo):**
-   - *Täckning:* Förtidighet i förfluten tid i förhållande till en annan dåtidshändelse (*avevo mangiato quando arrivò*); relation till passato prossimo och imperfetto.
-6. **`IT-TAM-06` (Trapassato remoto):**
-   - *Täckning:* Omedelbar förtidighet i skönlitterär narrativ stil efter tidsbindeord (*appena ebbe finito, dopo che fu partito*); strikt bundenhet till huvudsats i passato remoto.
+1. **`IT-TAM-07` (Futuro semplice):**
+   - *Täckning:* Temporalt futurum; epistemisk framtid (gissning, antagande: *Avrà trent'anni*); deontisk framtid (påbud: *Non ruberai*); konsessiv framtid (*Sarà anche intelligente, ma...*).
+2. **`IT-TAM-08` (Futuro anteriore):**
+   - *Täckning:* Förtidighet i framtiden (*Quando avrò finito, ti chiamerò*); epistemisk dåtidsförmodan (*A quest'ora sarà già arrivato*).
+3. **`IT-TAM-10` (Aktionsart och telicitet):**
+   - *Täckning:* Vendlers verbklasser (states, activities, accomplishments, achievements); semantiska tester med tidsadverbial (*in un'ora* vs. *per un'ora*); durativitet och telicitet.
+4. **`IT-TAM-11` (Progressiv perifras: stare + gerundio):**
+   - *Täckning:* Fokaliserat skeende *in fieri*; restriktioner med stativa och punktuella verb; kompatibilitet med tempus (*sta leggendo, stava leggendo, starà leggendo*); kontrast mot engelska *be + -ing*.
+5. **`IT-TAM-12` (Aspektuella perifraser: stare per, iniziare a, finire di, continuare a):**
+   - *Täckning:* Inkoativa perifraser (*stare per + inf*, *accingersi a*); ingressiva perifraser (*cominciare/iniziare a*); kontinuativa perifraser (*continuare a, seguitare a*); terminativa perifraser (*finire di, smettere di, cessare di*).
 
 ---
 
-## 3. Handlingsplan för Batch 25
-1. Bygg claims, examples och exercises för IT-TAM-01 t.o.m. IT-TAM-06 i `content/claims/TAM.json`, `content/examples/TAM.json` och `content/exercises/TAM.json`.
-2. Författa MDX-filerna för `IT-TAM-01.mdx` t.o.m. `IT-TAM-06.mdx` enligt tiopunktskontraktet.
+## 3. Handlingsplan för Batch 26
+1. Skapa claims, examples och exercises för IT-TAM-07, IT-TAM-08, IT-TAM-10, IT-TAM-11, IT-TAM-12 i `content/claims/TAM.json`, `content/examples/TAM.json` och `content/exercises/TAM.json`.
+2. Författa MDX-filerna för de 5 artiklarna enligt tiopunktskontraktet.
 3. Uppdatera status till `drafted` och intern review i `content/registry/articles.json`.
-4. Kör validering (`node scripts/validate-content.js`) — målsättning: 159 artiklar, 0 fel, 0 varningar.
+4. Kör validering (`node scripts/validate-content.js`) — målsättning: 164 artiklar, 0 fel, 0 varningar.
 5. Uppdatera `STATUS.md` och `NEXT.md`, samt committa till git.

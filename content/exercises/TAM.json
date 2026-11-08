@@ -4,13 +4,24 @@
     {
       "exerciseId": "IT-TAM-09-Q001",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C001", "IT-TAM-09-C002"],
+      "claimIds": [
+        "IT-TAM-09-C001",
+        "IT-TAM-09-C002"
+      ],
       "type": "multiple-choice",
       "instruction": "Välj rätt verbform utifrån den aspektuella rollen i satsen: pågående bakgrund kontra punktuell händelse.",
       "prompt": "Mentre noi ______ la cena, improvvisamente è andata via la luce.",
       "options": [
-        { "text": "preparavamo", "correct": true, "feedback": "Korrekt! Matlagningen utgör en pågående bakgrundshandling i imperfetto ('preparavamo') när ljuset plötsligt slocknar." },
-        { "text": "abbiamo preparato", "correct": false, "feedback": "Fel. 'Abbiamo preparato' är perfektivt och betecknar en avslutad helhet, vilket strider mot bindeordet 'mentre' (medan)." }
+        {
+          "text": "preparavamo",
+          "correct": true,
+          "feedback": "Korrekt! Matlagningen utgör en pågående bakgrundshandling i imperfetto ('preparavamo') när ljuset plötsligt slocknar."
+        },
+        {
+          "text": "abbiamo preparato",
+          "correct": false,
+          "feedback": "Fel. 'Abbiamo preparato' är perfektivt och betecknar en avslutad helhet, vilket strider mot bindeordet 'mentre' (medan)."
+        }
       ],
       "solution": "preparavamo",
       "explanation": "Vid tidsbisatser med 'mentre' (medan) används imperfetto för att uttrycka den pågående process under vilken en punktuell händelse inträffar."
@@ -18,13 +29,23 @@
     {
       "exerciseId": "IT-TAM-09-Q002",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C003"],
+      "claimIds": [
+        "IT-TAM-09-C003"
+      ],
       "type": "multiple-choice",
       "instruction": "Vilken betydelse har verbet 'sapere' i meningen: 'Ieri ho saputo la verità'?",
       "prompt": "Vad betyder 'ho saputo' i den här kontexten?",
       "options": [
-        { "text": "Jag fick veta / fick reda på (punkten då kunskapen mottogs).", "correct": true, "feedback": "Korrekt! I passato prossimo får 'sapere' en ingressiv/punktuell betydelse ('fick reda på')." },
-        { "text": "Jag visste sedan länge (pågående tillstånd).", "correct": false, "feedback": "Fel. Den betydelsen uttrycks med imperfetto: 'Sapevo la verità'." }
+        {
+          "text": "Jag fick veta / fick reda på (punkten då kunskapen mottogs).",
+          "correct": true,
+          "feedback": "Korrekt! I passato prossimo får 'sapere' en ingressiv/punktuell betydelse ('fick reda på')."
+        },
+        {
+          "text": "Jag visste sedan länge (pågående tillstånd).",
+          "correct": false,
+          "feedback": "Fel. Den betydelsen uttrycks med imperfetto: 'Sapevo la verità'."
+        }
       ],
       "solution": "Jag fick veta / fick reda på.",
       "explanation": "Perfektiv aspekt på statiska verb fokuserar på övergången till tillståndet: 'ho saputo' = fick veta, 'ho conosciuto' = lärde känna."
@@ -32,13 +53,23 @@
     {
       "exerciseId": "IT-TAM-09-Q003",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C001"],
+      "claimIds": [
+        "IT-TAM-09-C001"
+      ],
       "type": "fill-in-blank",
       "instruction": "Välj rätt form av 'studiare' för en tidsavgränsad handling: 'Ieri ho studiato / studiavo per tre ore'.",
       "prompt": "Ieri ______ per tre ore senza interruzioni.",
       "options": [
-        { "text": "ho studiato", "correct": true, "feedback": "Korrekt! Tidsbestämningen 'per tre ore' sätter en tydlig avgränsning kring handlingen, vilket kräver perfektiv aspekt (passato prossimo)." },
-        { "text": "studiavo", "correct": false, "feedback": "Fel. Adverbial med 'per + tidsrymd' kräver perfektiv form när perioden är avslutad." }
+        {
+          "text": "ho studiato",
+          "correct": true,
+          "feedback": "Korrekt! Tidsbestämningen 'per tre ore' sätter en tydlig avgränsning kring handlingen, vilket kräver perfektiv aspekt (passato prossimo)."
+        },
+        {
+          "text": "studiavo",
+          "correct": false,
+          "feedback": "Fel. Adverbial med 'per + tidsrymd' kräver perfektiv form när perioden är avslutad."
+        }
       ],
       "solution": "ho studiato",
       "explanation": "När en handling har en uttrycklig tidsbegränsning ('per tre ore', 'da lunedì a venerdì') används passato prossimo, inte imperfetto."
@@ -46,16 +77,434 @@
     {
       "exerciseId": "IT-TAM-09-Q004",
       "articleId": "IT-TAM-09",
-      "claimIds": ["IT-TAM-09-C003"],
+      "claimIds": [
+        "IT-TAM-09-C003"
+      ],
       "type": "multiple-choice",
       "instruction": "Vilken nyansskillnad råder mellan 'Dovevo partire' och 'Ho dovuto partire'?",
       "prompt": "I vilken av meningarna vet vi med säkerhet att personen faktiskt reste iväg?",
       "options": [
-        { "text": "I 'Ho dovuto partire': passato prossimo uttrycker att nödvändigheten ledde till en fullbordad handling.", "correct": true, "feedback": "Korrekt! 'Ho dovuto' innebär att handlingen de facto genomfördes." },
-        { "text": "I 'Dovevo partire': imperfetto uttrycker att handlingen med säkerhet genomfördes.", "correct": false, "feedback": "Fel. 'Dovevo partire' uttrycker enbart förpliktelsen/planen ('jag skulle resa'), och lämnar öppet om det verkligen blev av." }
+        {
+          "text": "I 'Ho dovuto partire': passato prossimo uttrycker att nödvändigheten ledde till en fullbordad handling.",
+          "correct": true,
+          "feedback": "Korrekt! 'Ho dovuto' innebär att handlingen de facto genomfördes."
+        },
+        {
+          "text": "I 'Dovevo partire': imperfetto uttrycker att handlingen med säkerhet genomfördes.",
+          "correct": false,
+          "feedback": "Fel. 'Dovevo partire' uttrycker enbart förpliktelsen/planen ('jag skulle resa'), och lämnar öppet om det verkligen blev av."
+        }
       ],
       "solution": "I 'Ho dovuto partire'.",
       "explanation": "Modala verb i passato prossimo ('ho dovuto', 'ho voluto') signalerar att handlingen fullbordades i verkligheten, medan imperfetto ('dovevo', 'volevo') enbart beskriver förutsättningen eller önskan."
+    },
+    {
+      "exerciseId": "IT-TAM-01-Q001",
+      "articleId": "IT-TAM-01",
+      "claimIds": [
+        "IT-TAM-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Presensfunktioner: Gnomiskt presens.",
+      "prompt": "Vilken typ av presensanvändning representeras av meningen 'Il fumo danneggia gravemente la salute'?",
+      "options": [
+        {
+          "text": "Gnomiskt presens (presente gnomico) för tidlösa allmängiltiga sanningar.",
+          "correct": true,
+          "feedback": "Korrekt! Det uttalar en universell sanning oberoende av ett specifikt talögonblick."
+        },
+        {
+          "text": "Historiskt presens.",
+          "correct": false,
+          "feedback": "Fel. Detta beskriver inte en förfluten händelse."
+        },
+        {
+          "text": "Presens pro futuro.",
+          "correct": false,
+          "feedback": "Fel. Det handlar inte om en framtida plan."
+        },
+        {
+          "text": "Progressivt presens.",
+          "correct": false,
+          "feedback": "Fel. Det är ett generellt konstaterande."
+        }
+      ],
+      "solution": "Gnomiskt presens (presente gnomico) för tidlösa allmängiltiga sanningar.",
+      "explanation": "Presente gnomico används i ordspråk, vetenskapliga fakta och lagar för att ange att påståendet alltid gäller."
+    },
+    {
+      "exerciseId": "IT-TAM-01-Q002",
+      "articleId": "IT-TAM-01",
+      "claimIds": [
+        "IT-TAM-01-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Presens pro futuro.",
+      "prompt": "I vilket sammanhang är användningen av 'Domani vado a Roma' fullt naturlig på italienska?",
+      "options": [
+        {
+          "text": "I vardagligt tal och modern standard när en framtida handling är bestämd och tidsangiven.",
+          "correct": true,
+          "feedback": "Korrekt! Presens pro futuro är mycket utbrett i modern italienska med tidsadverbial som domani."
+        },
+        {
+          "text": "Enbart i arkaiserande poesi.",
+          "correct": false,
+          "feedback": "Fel. Det är ett mycket vanligt talspråksdrag."
+        },
+        {
+          "text": "Det är strikt ogrammatiskt; man måste alltid använda andrò.",
+          "correct": false,
+          "feedback": "Fel. Presens med framtidsbetydelse är fullt erkänt i standardgrammatiken."
+        },
+        {
+          "text": "Endast om verbet är reflexivt.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "I vardagligt tal och modern standard när en framtida handling är bestämd och tidsangiven.",
+      "explanation": "I talat språk och ledig skrift ersätter presens mycket ofta futurum när händelsen är nära förestående och planerad."
+    },
+    {
+      "exerciseId": "IT-TAM-02-Q001",
+      "articleId": "IT-TAM-02",
+      "claimIds": [
+        "IT-TAM-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Semantisk kärna hos passato prossimo.",
+      "prompt": "Vad skiljer i grunden passato prossimo ('ho mangiato') från passato remoto ('mangiai') i standardspråket?",
+      "options": [
+        {
+          "text": "Passato prossimo uttrycker en händelse med kvarstående psykologisk, materiell eller logisk relevans i nutiden, medan passato remoto saknar sådan nutidsförankring.",
+          "correct": true,
+          "feedback": "Korrekt! Detta är den fundamentala distinktionen i italiensk aspektteori."
+        },
+        {
+          "text": "Passato prossimo används bara om morgonen.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Passato prossimo är ett imperfektivt tempus.",
+          "correct": false,
+          "feedback": "Fel. Båda är perfektiva dåtidstempus."
+        },
+        {
+          "text": "Passato prossimo kan inte användas med negation.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Passato prossimo uttrycker en händelse med kvarstående psykologisk, materiell eller logisk relevans i nutiden, medan passato remoto saknar sådan nutidsförankring.",
+      "explanation": "Passato prossimo förbinder det förflutna med talögonblicket (psykologisk eller materiell närhet), medan passato remoto placerar händelsen i ett slutet, historiskt förflutet."
+    },
+    {
+      "exerciseId": "IT-TAM-02-Q002",
+      "articleId": "IT-TAM-02",
+      "claimIds": [
+        "IT-TAM-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tidsadverbial vid passato prossimo.",
+      "prompt": "Vilket av följande tidsadverbial kräver typiskt passato prossimo framför passato remoto?",
+      "options": [
+        {
+          "text": "stamattina / oggi (eftersom tidsramen omsluter eller nyss ansluter till nuet)",
+          "correct": true,
+          "feedback": "Korrekt! Tidsadverbial som inkluderar dagen eller talögonblicket fordrar passato prossimo."
+        },
+        {
+          "text": "nel 1492",
+          "correct": false,
+          "feedback": "Detta kräver i traditionell stil passato remoto."
+        },
+        {
+          "text": "due secoli fa",
+          "correct": false,
+          "feedback": "Detta ligger i ett avslutat historiskt förflutet."
+        },
+        {
+          "text": "nell'antichità",
+          "correct": false,
+          "feedback": "Detta fordrar passato remoto."
+        }
+      ],
+      "solution": "stamattina / oggi (eftersom tidsramen omsluter eller nyss ansluter till nuet)",
+      "explanation": "Adverbial som stamattina, oggi, questa settimana och finora pekar på en tidsram som fortfarande berör talarens nu."
+    },
+    {
+      "exerciseId": "IT-TAM-03-Q001",
+      "articleId": "IT-TAM-03",
+      "claimIds": [
+        "IT-TAM-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Aspektuell natur hos imperfetto.",
+      "prompt": "Vilket tempus används i satsen 'Mentre io leggevo, mio fratello guardava la televisione' för att beteckna pågående oavslutade handlingar?",
+      "options": [
+        {
+          "text": "Imperfetto (imperfektiv aspekt: pågående bakgrundsförlopp)",
+          "correct": true,
+          "feedback": "Korrekt! Imperfetto sätter inte ut några yttre tidsgränser utan betraktar handlingen inifrån dess förlopp."
+        },
+        {
+          "text": "Passato prossimo",
+          "correct": false,
+          "feedback": "Fel. Passato prossimo skulle perfektivisera handlingarna som avslutade block."
+        },
+        {
+          "text": "Passato remoto",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Trapassato prossimo",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Imperfetto (imperfektiv aspekt: pågående bakgrundsförlopp)",
+      "explanation": "Imperfetto betecknar handlingar under utveckling utan fokus på begynnelse eller fullbordan (aspektuell imperfektivitet)."
+    },
+    {
+      "exerciseId": "IT-TAM-03-Q002",
+      "articleId": "IT-TAM-03",
+      "claimIds": [
+        "IT-TAM-03-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Modalt imperfetto: artighetsbruk.",
+      "prompt": "Vad är syftet med att använda imperfetto i 'Volevo un chilo di pane' i ett bageri?",
+      "options": [
+        {
+          "text": "Att göra förfrågan artig och dämpad (imperfetto di cortesia), i stället för ett abrupt 'voglio'.",
+          "correct": true,
+          "feedback": "Korrekt! Artighetsimperfetto flyttar viljeakten till ett hypotetiskt då för att undvika befallande ton."
+        },
+        {
+          "text": "Att man inte längre vill ha brödet.",
+          "correct": false,
+          "feedback": "Fel. Man vill absolut ha brödet här och nu!"
+        },
+        {
+          "text": "Att man ville ha brödet igår.",
+          "correct": false,
+          "feedback": "Fel. Begäran är högst aktuell."
+        },
+        {
+          "text": "Det är ett grammatiskt fel av talaren.",
+          "correct": false,
+          "feedback": "Fel. Det är ett helt etablerat pragmatiskt mönster i italienskan."
+        }
+      ],
+      "solution": "Att göra förfrågan artig och dämpad (imperfetto di cortesia), i stället för ett abrupt 'voglio'.",
+      "explanation": "Imperfetto di cortesia används rutinmässigt i butiker och restauranger för att dämpa en direkt begäran."
+    },
+    {
+      "exerciseId": "IT-TAM-04-Q001",
+      "articleId": "IT-TAM-04",
+      "claimIds": [
+        "IT-TAM-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Historisk funktion hos passato remoto.",
+      "prompt": "I vilken typ av text är passato remoto det helt dominerande bärande tempuset i italienskan?",
+      "options": [
+        {
+          "text": "I skönlitterär narrativ prosa (romaner, noveller) och historieskrivning.",
+          "correct": true,
+          "feedback": "Korrekt! Passato remoto driver den litterära berättelsen framåt från händelse till händelse."
+        },
+        {
+          "text": "I vetenskapliga kemirapporter.",
+          "correct": false,
+          "feedback": "Fel. Där används presens eller passiv."
+        },
+        {
+          "text": "I dagligt samtal i Milano.",
+          "correct": false,
+          "feedback": "Fel. I norra Italien används nästan uteslutande passato prossimo i tal."
+        },
+        {
+          "text": "I korta sms-meddelanden.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "I skönlitterär narrativ prosa (romaner, noveller) och historieskrivning.",
+      "explanation": "Passato remoto är det kanoniska narrativa tempuset i italiensk romankonst och historiska verk."
+    },
+    {
+      "exerciseId": "IT-TAM-04-Q002",
+      "articleId": "IT-TAM-04",
+      "claimIds": [
+        "IT-TAM-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Geografisk variation av passato remoto.",
+      "prompt": "I vilken del av Italien kan man helt naturligt höra passato remoto i spontant talspråk om händelser som inträffade i morse ('stamattina andai al mercato')?",
+      "options": [
+        {
+          "text": "I Syditalien och på Sicilien.",
+          "correct": true,
+          "feedback": "Korrekt! Syditalienska dialekter och regional italienska har bevarat passato remoto som levande talspråkstempus."
+        },
+        {
+          "text": "I Lombardiet och Piemonte.",
+          "correct": false,
+          "feedback": "Fel. I norr används passato prossimo för detta."
+        },
+        {
+          "text": "Enbart i Vatikanstaten.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Ingenstans; det är strikt förbjudet i talspråk.",
+          "correct": false,
+          "feedback": "Fel. Det är ett välkänt regionalt drag."
+        }
+      ],
+      "solution": "I Syditalien och på Sicilien.",
+      "explanation": "I södra Italien (särskilt Sicilien, Kalabrien, Kampanien) används passato remoto flitigt även i vardagligt tal för nyligen inträffade händelser."
+    },
+    {
+      "exerciseId": "IT-TAM-05-Q001",
+      "articleId": "IT-TAM-05",
+      "claimIds": [
+        "IT-TAM-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förtidighet vid trapassato prossimo.",
+      "prompt": "Vilken händelse inträffade först i: 'Quando la polizia arrivò sul posto, i ladri erano già fuggiti'?",
+      "options": [
+        {
+          "text": "Tjuvarna flydde (erano fuggiti står i trapassato prossimo och föregår dåtidshändelsen arrivò).",
+          "correct": true,
+          "feedback": "Korrekt! Trapassato prossimo anger att flykten var ett fullbordat faktum innan polisen anlände."
+        },
+        {
+          "text": "Polisen anlände först.",
+          "correct": false,
+          "feedback": "Fel. Då hade tjuvarna inte hunnit fly."
+        },
+        {
+          "text": "Båda händelserna inträffade samtidigt.",
+          "correct": false,
+          "feedback": "Fel. Det vore mentre la polizia arrivava, i ladri fuggivano."
+        },
+        {
+          "text": "Det framgår inte av grammatiken.",
+          "correct": false,
+          "feedback": "Fel. Tempuset anger entydig förtidighet."
+        }
+      ],
+      "solution": "Tjuvarna flydde (erano fuggiti står i trapassato prossimo och föregår dåtidshändelsen arrivò).",
+      "explanation": "Trapassato prossimo uttrycker en händelse som ägt rum före en annan förfluten referenspunkt (anteriorità nel passato)."
+    },
+    {
+      "exerciseId": "IT-TAM-05-Q002",
+      "articleId": "IT-TAM-05",
+      "claimIds": [
+        "IT-TAM-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Självständigt trapassato prossimo med upphörd verkan.",
+      "prompt": "Vad antyder talaren som säger 'Avevo comprato una bellissima casa in campagna' i en självständig huvudsats?",
+      "options": [
+        {
+          "text": "Att talaren en gång köpte huset, men att ägandeförhållandet har upphört innan talögonblicket (t.ex. att huset senare såldes eller förlorades).",
+          "correct": true,
+          "feedback": "Korrekt! Trapassato prossimo i självständig sats indikerar ofta att tillståndet inte längre råder i nuet."
+        },
+        {
+          "text": "Att köpet ska ske i morgon.",
+          "correct": false,
+          "feedback": "Fel. Det är ett förflutet tempus."
+        },
+        {
+          "text": "Att talaren fortfarande äger huset med stolthet.",
+          "correct": false,
+          "feedback": "Då skulle man snarare säga 'Ho comprato una bellissima casa'."
+        },
+        {
+          "text": "Att huset aldrig fanns.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Att talaren en gång köpte huset, men att ägandeförhållandet har upphört innan talögonblicket (t.ex. att huset senare såldes eller förlorades).",
+      "explanation": "Självständigt trapassato prossimo markerar att handlingens konsekvenser har brutits eller reverserats (effetto cessato)."
+    },
+    {
+      "exerciseId": "IT-TAM-06-Q001",
+      "articleId": "IT-TAM-06",
+      "claimIds": [
+        "IT-TAM-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bildning och tempusrelation vid trapassato remoto.",
+      "prompt": "Hur bildas trapassato remoto och vilket tempus krävs i huvudsatsen?",
+      "options": [
+        {
+          "text": "Det bildas med passato remoto av essere/avere + perfektparticip, och huvudsatsen måste stå i passato remoto.",
+          "correct": true,
+          "feedback": "Korrekt! Exempel: Non appena ebbe finito, uscì."
+        },
+        {
+          "text": "Det bildas med imperfetto av essere/avere, och huvudsatsen står i presens.",
+          "correct": false,
+          "feedback": "Fel. Det vore trapassato prossimo."
+        },
+        {
+          "text": "Det bildas med presens av essere/avere.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "Det kan kombineras fritt med vilket tempus som helst.",
+          "correct": false,
+          "feedback": "Fel. Trapassato remoto kräver strikt passato remoto i huvudsatsen."
+        }
+      ],
+      "solution": "Det bildas med passato remoto av essere/avere + perfektparticip, och huvudsatsen måste stå i passato remoto.",
+      "explanation": "Trapassato remoto (ebbe fatto, fu uscito) är strikt länkat till ett efterföljande passato remoto i huvudsatsen."
+    },
+    {
+      "exerciseId": "IT-TAM-06-Q002",
+      "articleId": "IT-TAM-06",
+      "claimIds": [
+        "IT-TAM-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Konjunktioner som styr trapassato remoto.",
+      "prompt": "Vilken typ av bisats krävs för att trapassato remoto ska kunna användas?",
+      "options": [
+        {
+          "text": "En temporal bisats inledd med konjunktioner som appena, non appena, dopo che, quando.",
+          "correct": true,
+          "feedback": "Korrekt! Trapassato remoto förekommer uteslutande i tidsbisatser som anger omedelbar förtidighet."
+        },
+        {
+          "text": "En kausal bisats inledd med perché.",
+          "correct": false,
+          "feedback": "Fel. Där används trapassato prossimo."
+        },
+        {
+          "text": "En relativ bisats inledd med che.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "En självständig huvudsats.",
+          "correct": false,
+          "feedback": "Fel. Trapassato remoto kan aldrig stå i en självständig huvudsats."
+        }
+      ],
+      "solution": "En temporal bisats inledd med konjunktioner som appena, non appena, dopo che, quando.",
+      "explanation": "Trapassato remoto är syntaktiskt bundet till temporala bisatser som uttrycker omedelbar fullbordan innan huvudsatsens handling vidtar."
     }
   ]
 }

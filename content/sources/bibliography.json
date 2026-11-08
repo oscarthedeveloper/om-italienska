@@ -1013,6 +1013,30 @@
         "IT-AUX-03",
         "IT-AUX-06"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-TEMPO",
+      "type": "encyclopedia-entry",
+      "title": "Tempo verbale",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Pier Marco Bertinetto",
+      "year": 2011,
+      "url": "https://www.treccani.it/enciclopedia/tempo-verbale_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-08",
+      "relevantTo": [
+        "IT-TAM-01",
+        "IT-TAM-02",
+        "IT-TAM-03",
+        "IT-TAM-04",
+        "IT-TAM-05",
+        "IT-TAM-06",
+        "IT-TAM-07",
+        "IT-TAM-08",
+        "IT-TAM-14",
+        "IT-TAM-15"
+      ]
     }
   ]
 }
