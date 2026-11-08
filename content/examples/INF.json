@@ -337,6 +337,174 @@
       "category": "editorial",
       "register": "formal",
       "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-09-EX001",
+      "articleId": "IT-INF-09",
+      "claimIds": [
+        "IT-INF-09-C001"
+      ],
+      "italian": "Ascoltando attentamente la conferenza, gli studenti hanno preso molti appunti utili.",
+      "swedish": "Medan de lyssnade uppmärksamt på föreläsningen förde studenterna många nyttiga anteckningar.",
+      "analysis": "Ascoltando: gerundio semplice som uttrycker temporal samtidighet med matrisens dåtidsverb hanno preso.",
+      "context": "Gerundio semplice som uttrycker samtidig handling.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-09-EX002",
+      "articleId": "IT-INF-09",
+      "claimIds": [
+        "IT-INF-09-C002"
+      ],
+      "italian": "Ha migliorato notevolmente la sua pronuncia italiana leggendo ad alta voce ogni mattina.",
+      "swedish": "Hon förbättrade sitt italienska uttal avsevärt genom att läsa högt varje morgon.",
+      "analysis": "leggendo ad alta voce: gerundio semplice med instrumental funktion (anger metod och medel).",
+      "context": "Instrumentalt gerundium (genom att läsa).",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-INF-09-EX003",
+      "articleId": "IT-INF-09",
+      "claimIds": [
+        "IT-INF-09-C003"
+      ],
+      "italian": "Pur sapendo la verità sui fatti, Mario ha preferito rimanere in silenzio durante l'interrogatorio.",
+      "swedish": "Trots att han visste sanningen om händelserna föredrog Mario att hålla tyst under förhöret.",
+      "analysis": "Pur sapendo: gerundio med koncessiv partikel pur, behåller strikt subjektkoreferens med Mario.",
+      "context": "Koncessivt gerundium med partikeln pur.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-INF-10-EX001",
+      "articleId": "IT-INF-10",
+      "claimIds": [
+        "IT-INF-10-C001"
+      ],
+      "italian": "Essendo arrivata in anticipo alla stazione, Maria si è fermata al bar a prendere un caffè.",
+      "swedish": "Eftersom Maria hade anlänt tidigt till stationen stannade hon vid baren för att ta en kaffe.",
+      "analysis": "Essendo arrivata: gerundio composto med inackusativt verb (arrivare); participet kongruerar i femininum singular (-a) med Maria.",
+      "context": "Gerundio composto med essere och subjektkongruens.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-INF-10-EX002",
+      "articleId": "IT-INF-10",
+      "claimIds": [
+        "IT-INF-10-C002"
+      ],
+      "italian": "Avendo superato brillantemente tutte le prove d'esame, lo studente ha ottenuto la laurea con lode.",
+      "swedish": "Efter att ha klarat alla examensprov med glans tog studenten examen med beröm godkänt.",
+      "analysis": "Avendo superato: gerundio composto som markerar fullbordad förtidighet och orsak till huvudsatsens framgång.",
+      "context": "Kausalt och temporalt gerundio composto.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-10-EX003",
+      "articleId": "IT-INF-10",
+      "claimIds": [
+        "IT-INF-10-C003"
+      ],
+      "italian": "Avendo lavorato per molte ore senza sosta, i tecnici erano visibilmente esausti.",
+      "swedish": "Efter att ha arbetat i många timmar utan paus var teknikerna synbart utmattade.",
+      "analysis": "Avendo lavorato: unergativt verb lavorare bildar gerundio composto med avendo; participet förblir neutralt på -o.",
+      "context": "Gerundio composto med unergativt verb och avendo.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-INF-11-EX001",
+      "articleId": "IT-INF-11",
+      "claimIds": [
+        "IT-INF-11-C001"
+      ],
+      "italian": "Mentre passeggiavo nel parco, all'improvviso mi è caduto il portafoglio sull'erba.",
+      "swedish": "Medan jag promenerade i parken tappade jag plötsligt plånboken på gräset.",
+      "analysis": "Korrekt omskrivning med mentre + indikativ för att undvika hängande gerundium (*Passeggiando nel parco, mi cadde il portafoglio är fel då subjektet är portafoglio).",
+      "context": "Undvikande av hängande gerundium (gerundio pendente).",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-11-EX002",
+      "articleId": "IT-INF-11",
+      "claimIds": [
+        "IT-INF-11-C002"
+      ],
+      "italian": "Considerando attentamente tutti i fattori in gioco, la decisione presa è senza dubbio la migliore.",
+      "swedish": "Med hänsyn till alla faktorer i spel är det fattade beslutet utan tvekan det bästa.",
+      "analysis": "Considerando tutti i fattori: idiomatiskt och formellt etablerat gerundium med generisk/opersonlig tolkning.",
+      "context": "Godkänt undantag från kravet på delat subjekt vid diskursmarkör.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-INF-11-EX003",
+      "articleId": "IT-INF-11",
+      "claimIds": [
+        "IT-INF-11-C003"
+      ],
+      "italian": "Dopo aver cenato con calma, gli ospiti sono andati in salotto a fare due chiacchiere.",
+      "swedish": "Efter att ha ätit middag i lugn och ro gick gästerna till vardagsrummet för att prata.",
+      "analysis": "Dopo aver cenato: prepositionen dopo styr obligatoriskt infinito passato, aldrig gerundium (*dopo cenando är agrammatiskt).",
+      "context": "Prepositionen dopo + infinitiv vs förbjudet gerundium.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-INF-12-EX001",
+      "articleId": "IT-INF-12",
+      "claimIds": [
+        "IT-INF-12-C001"
+      ],
+      "italian": "Guardandola dritto negli occhi, Marco le ha confessato tutto senza esitare.",
+      "swedish": "Medan han tittade henne rakt i ögonen bekände Marco allt för henne utan att tveka.",
+      "analysis": "Guardandola: direkt enklis av ackusativklitikan la på gerundiet guardando.",
+      "context": "Enklis på gerundium.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-INF-12-EX002",
+      "articleId": "IT-INF-12",
+      "claimIds": [
+        "IT-INF-12-C002"
+      ],
+      "italian": "Dopo essersene andato senza salutare nessuno, Pietro ha spento il cellulare per tutta la sera.",
+      "swedish": "Efter att ha gett sig av utan att hälsa på någon stängde Pietro av mobilen hela kvällen.",
+      "analysis": "essersene andato: det pronominala verbet andarsene fäster dubbla klitika (se + ne) enklitiskt på hjälpverbet essere.",
+      "context": "Enklis på sammansatt infinitiv med pronominalt verb.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-INF-12-EX003",
+      "articleId": "IT-INF-12",
+      "claimIds": [
+        "IT-INF-12-C003"
+      ],
+      "italian": "Ti voglio spiegare la situazione chiaramente oppure Voglio spiegarti la situazione chiaramente.",
+      "swedish": "Jag vill förklara situationen tydligt för dig.",
+      "analysis": "Ti voglio spiegare vs Voglio spiegarti: valfri klitiklättring vid det modala verbet volere.",
+      "context": "Valfri klitiklättring vid modala verb.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
     }
   ]
 }

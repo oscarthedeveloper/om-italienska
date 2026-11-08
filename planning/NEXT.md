@@ -1,19 +1,19 @@
-# Nästa etapp: Batch 43 — Modul INF Del 3 (FINAL: IT-INF-09..12 — Gerundium och klitiker!)
+# Nästa etapp: Batch 44 — Modul SYN Del 1 (IT-SYN-01..04: Satsarkitektur och ordföljd)
 
 ## Mål
-Slutföra **Modul INF (Infinita verbformer: infinitivo, gerundio, participio)** inom **Produktionsvåg 3** genom att författa och validera de sista 4 artiklarna (`IT-INF-09` t.o.m. `IT-INF-12`). Därmed fullbordas projektets 19:e modul till 100 % och Om-Italienska når **253 validerade artiklar (63,9 %)**!
+Inleda **Modul SYN (Satsstruktur och ordföljd)** inom **Produktionsvåg 3** genom att författa och validera de första 4 artiklarna (`IT-SYN-01` t.o.m. `IT-SYN-04`). Därmed når projektet **257 validerade artiklar (64,9 %)**.
 
-## Omfattning i Batch 43
-1. **IT-INF-09: Gerundio semplice** (Morfologi på *-ando / -endo*, temporal relation av samtidighet, adverbiala funktioner: modal/instrumental, kausal, temporal, konditional och koncessiv).
-2. **IT-INF-10: Gerundio composto** (Sammansatt form *avendo/essendo* + participio passato, anterioritet, förklarande och kausala relationer).
-3. **IT-INF-11: Gerundium: begränsningar och felanalys** (Subjektkrav, regeln om delat subjekt, "hängande gerundium" *gerundio pendente/sospeso*, absolut förbud mot prepositioner framför gerundium).
-4. **IT-INF-12: Klitiker och infinita former** (Enklis vid infinitiv, gerundium och particip; klitiklättring *risalita del clitico* vid modala, aspektuella och kausativa perifraser).
+## Omfattning i Batch 44
+1. **IT-SYN-01: Den enkla satsens arkitektur** (Subjekt, predikat, objekt och adverbial; konstituens, dependens och syntaktiska trädstrukturer i italienskan).
+2. **IT-SYN-02: Neutral ordföljd och variation** (SVO som omarkerad grundordföljd; pragmatiskt motiverade avvikelser som VSO, VOS och OVS med prosodiska markörer).
+3. **IT-SYN-03: Preverbalt och postverbalt subjekt** (Verbklassens inverkan: inackusativa verb fordrar ofta postverbalt subjekt *è arrivato il treno*; fokus, presentationella strukturer och definithetseffekter).
+4. **IT-SYN-04: Objektens ordning** (Placering av direkt ackusativobjekt och indirekt dativobjekt; fulla nominalfraser vs. klitiker, principen om växande led / tunga led *legge del peso*).
 
-## Arbetsmoment i Batch 43
-1. Berika `content/claims/INF.json` med 12 atomära claims för `IT-INF-09..12` med verifierbara källreferenser (Salvi & Vanelli, Serianni, GGIC, Cinque).
-2. Berika `content/examples/INF.json` med 12 autentiska språkexempel med glosor och pedagogiska analyser.
-3. Berika `content/exercises/INF.json` med 8 pedagogiska flervalsuppgifter med fullständiga svarsförklaringar och distinkt feedback.
-4. Författa de 4 MDX-artiklarna i `content/articles/INF/` enligt tiopunktskontraktet.
+## Arbetsmoment i Batch 44
+1. Berika `content/claims/SYN.json` med 12 atomära claims för `IT-SYN-01..04` med verifierbara källreferenser (Salvi & Vanelli, Serianni, GGIC, Benincà, Cinque).
+2. Berika `content/examples/SYN.json` med 12 autentiska språkexempel med glosor och syntaktisk analys.
+3. Berika `content/exercises/SYN.json` med 8 pedagogiska flervalsuppgifter med fullständiga svarsförklaringar och distinkt feedback.
+4. Författa de 4 MDX-artiklarna i `content/articles/SYN/` enligt tiopunktskontraktet.
 5. Sätta status till `"drafted"` och uppdatera granskningsmetadata i `content/registry/articles.json`.
-6. Köra valideringsskriptet `scripts/validate-content.js` (Mål: 253 artiklar, 0 fel, 0 varningar).
+6. Köra valideringsskriptet `scripts/validate-content.js` (Mål: 257 artiklar, 0 fel, 0 varningar).
 7. Uppdatera `planning/STATUS.md` och committa till git.

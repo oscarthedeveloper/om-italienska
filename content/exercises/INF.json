@@ -544,6 +544,278 @@
       ],
       "solution": "Före huvudsatsens handling (anterioritet / fullbordad förtidighet).",
       "explanation": "Eftersom participio passato till sin aspektuella natur är perfektivt och resultativt, markerar den absoluta konstruktionen alltid en händelse som har avslutats innan huvudsatsens handling vidtar."
+    },
+    {
+      "exerciseId": "IT-INF-09-Q001",
+      "articleId": "IT-INF-09",
+      "claimIds": [
+        "IT-INF-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket tidsförhållande uttrycker gerundio semplice (t.ex. 'guardando') i relation till huvudsatsens predikat?",
+      "prompt": "I meningen 'Camminando verso casa, ho incontrato Luca', när ägde promenerandet rum?",
+      "options": [
+        {
+          "text": "Samtidigt som mötet ägde rum (samtidighet / contemporaneità).",
+          "correct": true,
+          "feedback": "Korrekt! Gerundio semplice uttrycker alltid en handling som är samtidig med matrisens verb."
+        },
+        {
+          "text": "Innan mötet ägde rum (förtidighet / anteriorità).",
+          "correct": false,
+          "feedback": "Felaktigt. Förtidighet uttrycks med gerundio composto (avendo camminato), inte semplice."
+        },
+        {
+          "text": "Efter det att mötet hade avslutats (eftertidighet).",
+          "correct": false,
+          "feedback": "Felaktigt. Gerundiet kan inte uttrycka eftertidighet."
+        },
+        {
+          "text": "Det beror helt på om verbet slutar på -ando eller -endo.",
+          "correct": false,
+          "feedback": "Felaktigt. Ändelsen beror på konjugationen (-ando för I, -endo för II/III) och påverkar inte tidsaspekten."
+        }
+      ],
+      "solution": "Samtidigt som mötet ägde rum (samtidighet / contemporaneità).",
+      "explanation": "Det enkla gerundiet ('gerundio semplice') uttrycker alltid samtidighet i förhållande till huvudsatsens tidsram, oavsett om huvudsatsen står i presens, imperfekt eller passatoremoto."
+    },
+    {
+      "exerciseId": "IT-INF-09-Q002",
+      "articleId": "IT-INF-09",
+      "claimIds": [
+        "IT-INF-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken funktion har gerundiet i satsen: 'Volendo, potremmo partire già stasera'?",
+      "prompt": "Vad förmedlar 'Volendo' semantiskt i detta sammanhang?",
+      "options": [
+        {
+          "text": "Ett hypotetiskt villkor (konditionalt: 'Om vi vill / om man vill').",
+          "correct": true,
+          "feedback": "Korrekt! Volendo fungerar här som en villkorsbisats (se vogliamo / se si vuole)."
+        },
+        {
+          "text": "Ett renodlat sättsadverbial.",
+          "correct": false,
+          "feedback": "Felaktigt. Det anger inte sättet som vi reser på, utan villkoret för avresan."
+        },
+        {
+          "text": "Ett tidsadverbial som betyder 'efter att ha velat'.",
+          "correct": false,
+          "feedback": "Felaktigt. Det har inget temporalt förtidighetsvärde."
+        },
+        {
+          "text": "Ett passivt instrument.",
+          "correct": false,
+          "feedback": "Felaktigt. Volere är aktivt och uttrycker vilja/önskan."
+        }
+      ],
+      "solution": "Ett hypotetiskt villkor (konditionalt: 'Om vi vill / om man vill').",
+      "explanation": "Gerundiet har stor semantisk flexibilitet och kan uttrycka ett villkor ('konditionalt gerundium'), motsvarande en 'se'-bisats: 'Volendo...' = 'Om vi vill...'."
+    },
+    {
+      "exerciseId": "IT-INF-10-Q001",
+      "articleId": "IT-INF-10",
+      "claimIds": [
+        "IT-INF-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj den grammatiskt korrekta formen av gerundio composto för det inackusativa verbet 'cadere' med ett feminint subjekt i singular ('la ragazza').",
+      "prompt": "______ dalle scale, la ragazza si è fatta male al ginocchio.",
+      "options": [
+        {
+          "text": "Essendo caduta",
+          "correct": true,
+          "feedback": "Korrekt! Cadere är ett inackusativt verb som tar essere; participiet kongruerar i femininum singular (-a) med la ragazza."
+        },
+        {
+          "text": "Avendo caduto",
+          "correct": false,
+          "feedback": "Felaktigt. Cadere tar aldrig avere (*ha caduto är agrammatiskt)."
+        },
+        {
+          "text": "Essendo caduto",
+          "correct": false,
+          "feedback": "Felaktigt. Vid essere måste participet kongruera i genus (-a för la ragazza)."
+        },
+        {
+          "text": "Cadendo",
+          "correct": false,
+          "feedback": "Felaktigt. Cadendo är gerundio semplice (samtidighet), medan skadan inträffade till följd av det fullbordade fallet."
+        }
+      ],
+      "solution": "Essendo caduta",
+      "explanation": "Inackusativa verb bildar gerundio composto med hjälpverbet 'essere' ('essendo') och kräver obligatorisk kongruens i genus och numerus mellan subjektet och participet ('essendo caduta')."
+    },
+    {
+      "exerciseId": "IT-INF-10-Q002",
+      "articleId": "IT-INF-10",
+      "claimIds": [
+        "IT-INF-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken bisats motsvarar meningen 'Avendo perso il treno, siamo arrivati in ritardo' mest exakt?",
+      "prompt": "Hur formuleras samma tanke med en finit bisats?",
+      "options": [
+        {
+          "text": "Poiché avevamo perso il treno, siamo arrivati in ritardo (Kausal bisats med förtidighet).",
+          "correct": true,
+          "feedback": "Korrekt! Avendo perso uttrycker att tåget missades innan ankomsten och utgör orsaken till förseningen."
+        },
+        {
+          "text": "Mentre perdevamo il treno, siamo arrivati in ritardo.",
+          "correct": false,
+          "feedback": "Felaktigt. Medan-satsen anger samtidighet, men tåget missades innan de kom fram."
+        },
+        {
+          "text": "Affinché perdessimo il treno, siamo arrivati in ritardo.",
+          "correct": false,
+          "feedback": "Felaktigt. Affinché anger avsikt/ändamål, vilket vore absurt här."
+        },
+        {
+          "text": "Sebbene perdessimo il treno, siamo arrivati in ritardo.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta vore en koncessiv bisats ('trots att vi missade')."
+        }
+      ],
+      "solution": "Poiché avevamo perso il treno, siamo arrivati in ritardo (Kausal bisats med förtidighet).",
+      "explanation": "Gerundio composto uttrycker fullbordad förtidighet ('anteriorità') och fungerar oftast som en förkortning av en kausal bisats med 'poiché / siccome / dato che'."
+    },
+    {
+      "exerciseId": "IT-INF-11-Q001",
+      "articleId": "IT-INF-11",
+      "claimIds": [
+        "IT-INF-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Varför betraktas meningen '*Uscendo di casa, la pioggia ha bagnato i miei vestiti' som felaktig (hängande gerundium) i standarditalienska?",
+      "prompt": "Vad är det formella grammatiska felet i meningen ovan?",
+      "options": [
+        {
+          "text": "Gerundiets implicita subjekt måste vara identiskt med huvudsatsens subjekt; här blir regnet ('la pioggia') grammatiskt subjekt till att gå ut ('uscendo').",
+          "correct": true,
+          "feedback": "Korrekt! Detta är ett klassiskt 'gerundio pendente': grammatiskt låter det som att regnet gick ut ur huset!"
+        },
+        {
+          "text": "Eftersom uscire inte kan bilda gerundium.",
+          "correct": false,
+          "feedback": "Felaktigt. Uscendo är en helt regelbunden och korrekt form."
+        },
+        {
+          "text": "Eftersom verbet bagnare inte får ta direkt objekt.",
+          "correct": false,
+          "feedback": "Felaktigt. Bagnare är ett vanligt transitivt verb."
+        },
+        {
+          "text": "Eftersom man måste använda konjunktiv efter uscendo.",
+          "correct": false,
+          "feedback": "Felaktigt. Gerundium tar aldrig konjunktiv."
+        }
+      ],
+      "solution": "Gerundiets implicita subjekt måste vara identiskt med huvudsatsens subjekt; här blir regnet ('la pioggia') grammatiskt subjekt till att gå ut ('uscendo').",
+      "explanation": "I italienskan råder ett strikt krav på subjektkoreferens: gerundiets underförstådda subjekt styrs av huvudsatsens grammatiska subjekt. Om huvudsatsens subjekt är 'la pioggia', tolkas regnet som den som utför handlingen 'uscendo', vilket skapar ett felaktigt 'hängande gerundium' ('gerundio pendente')."
+    },
+    {
+      "exerciseId": "IT-INF-11-Q002",
+      "articleId": "IT-INF-11",
+      "claimIds": [
+        "IT-INF-11-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hur uttrycks 'utan att veta' korrekt på standarditalienska?",
+      "prompt": "Vilken form är grammatiskt korrekt efter prepositionen 'senza'?",
+      "options": [
+        {
+          "text": "senza sapere (preposition + infinitiv)",
+          "correct": true,
+          "feedback": "Korrekt! Prepositioner kan aldrig styra gerundium i italienska; de fordrar obligatoriskt infinitiv."
+        },
+        {
+          "text": "senza sapendo (preposition + gerundium)",
+          "correct": false,
+          "feedback": "Felaktigt. *Senza sapendo är ett grovt grammatiskt fel; prepositioner styr aldrig gerundium i italienska."
+        },
+        {
+          "text": "senza saputo",
+          "correct": false,
+          "feedback": "Felaktigt. Senza styr inte fristående particip."
+        },
+        {
+          "text": "senza che sapendo",
+          "correct": false,
+          "feedback": "Felaktigt. Senza che fordrar finit konjunktiv (senza che sapesse)."
+        }
+      ],
+      "solution": "senza sapere (preposition + infinitiv)",
+      "explanation": "I italienskan är det absolut förbjudet att placera prepositioner som 'senza, dopo, per, prima di' framför ett gerundium. Prepositioner styr alltid infinitiv: 'senza sapere', 'dopo aver mangiato'."
+    },
+    {
+      "exerciseId": "IT-INF-12-Q001",
+      "articleId": "IT-INF-12",
+      "claimIds": [
+        "IT-INF-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Var placeras klitiska pronomen i förhållande till ett gerundium?",
+      "prompt": "Vilken form är korrekt för 'medan han förklarade det för mig'?",
+      "options": [
+        {
+          "text": "spiegandomelo (enklitiskt fäst i slutet av gerundiet)",
+          "correct": true,
+          "feedback": "Korrekt! Klitiska pronomen placeras obligatoriskt enklitiskt i slutet av gerundiet: spiegando + mi + lo -> spiegandomelo."
+        },
+        {
+          "text": "me lo spiegando (proklitiskt framför)",
+          "correct": false,
+          "feedback": "Felaktigt. Proklis är agrammatiskt vid gerundium (*me lo spiegando existerar inte)."
+        },
+        {
+          "text": "spiegando a me lo",
+          "correct": false,
+          "feedback": "Felaktigt. Oklitisk sammanblandning."
+        },
+        {
+          "text": "spiegandolomi",
+          "correct": false,
+          "feedback": "Felaktigt. Klitikordningen kräver dativ före ackusativ (me + lo = melo)."
+        }
+      ],
+      "solution": "spiegandomelo (enklitiskt fäst i slutet av gerundiet)",
+      "explanation": "Alla enkla infinita former (infinitiv, gerundium, particip) fordrar obligatorisk enklis: klitikerna fästs i slutet av ordet ('spiegandomelo')."
+    },
+    {
+      "exerciseId": "IT-INF-12-Q002",
+      "articleId": "IT-INF-12",
+      "claimIds": [
+        "IT-INF-12-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken regel gäller för klitikplacering vid kausativperifrasen 'fare + infinitiv' (t.ex. 'jag lät honom gå ut')?",
+      "prompt": "Vilken mening är helt korrekt bildad?",
+      "options": [
+        {
+          "text": "L'ho fatto uscire. (Klitiklättring är obligatorisk till hjälpverbet)",
+          "correct": true,
+          "feedback": "Korrekt! Vid kausativa perifraser med fare är klitiklättring obligatorisk: klitikan måste klättra till det finita verbet fare."
+        },
+        {
+          "text": "Ho fatto uscirlo. (Klitikan fäst på infinitiven)",
+          "correct": false,
+          "feedback": "Felaktigt. *Ho fatto uscirlo är agrammatiskt i modern standarditalienska; perifrasen tillåter inte enklis på infinitiven."
+        },
+        {
+          "text": "Ho lo fatto uscire.",
+          "correct": false,
+          "feedback": "Felaktigt. Pronomenet kan inte kilas in mellan hjälpverbet ho och participet fatto."
+        },
+        {
+          "text": "Både L'ho fatto uscire och Ho fatto uscirlo är helt likvärdiga.",
+          "correct": false,
+          "feedback": "Felaktigt. Likvärdighet gäller vid modala verb (lo posso fare / posso farlo), men INTE vid kausativa verb som fare."
+        }
+      ],
+      "solution": "L'ho fatto uscire. (Klitiklättring är obligatorisk till hjälpverbet)",
+      "explanation": "Till skillnad från modala hjälpverb (där klitiklättring är valfri: 'lo posso fare' eller 'posso farlo'), är klitiklättring OBLIGATORISK vid kausativa perifraser med 'fare' och permissiva med 'lasciare': man måste säga 'L'ho fatto uscire', aldrig '*Ho fatto uscirlo'."
     }
   ]
 }

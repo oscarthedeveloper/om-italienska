@@ -827,6 +827,416 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-INF-09-C001",
+      "articleId": "IT-INF-09",
+      "moduleId": "INF",
+      "statement": "Det enkla gerundiet (gerundio semplice) bildas med suffixen -ando (konjugation I) och -endo (konjugation II och III); formen är oböjlig och uttrycker aspektuell samtidighet (contemporaneità) med huvudsatsens predikat oavsett huvudsatsens tempus.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §115–122",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 299–306",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "gerundio semplice e contemporaneità"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-09-C002",
+      "articleId": "IT-INF-09",
+      "moduleId": "INF",
+      "statement": "Syntaktiskt fungerar gerundio semplice som en mångsidig adverbial bisatsförkortning som kan förmedla modalitet/sätt (Camminava canticchiando), instrumentalitet (Ha imparato leggendo molto), temporal samtidighet (Uscendo ha spento la luce), kausalitet (Essendo malato non venne) eller konditionalitet (Volendo, potremmo partire subito).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, Cap. II, s. 646–660",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §123–130",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "valori avverbiali del gerundio semplice"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-09-C003",
+      "articleId": "IT-INF-09",
+      "moduleId": "INF",
+      "statement": "Subjektet i en gerundiesats är underförstått och normalt strikt kontrollerat av matrisens subjekt (subjektkoreferens); vid samordning med koncessiva pur (pur sapendo) behålls detta kontrollkrav.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 307–312",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "11.8",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "controllo del soggetto nel gerundio"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-10-C001",
+      "articleId": "IT-INF-10",
+      "moduleId": "INF",
+      "statement": "Det sammansatta gerundiet (gerundio composto) bildas med gerundiet av hjälpverben avere (avendo) eller essere (essendo) + participio passato; vid essere kongruerar participiet obligatoriskt i genus och numerus med subjektet (essendo arrivata / essendo partiti).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §131–136",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 313–318",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "formazione del gerundio composto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-10-C002",
+      "articleId": "IT-INF-10",
+      "moduleId": "INF",
+      "statement": "Gerundio composto uttrycker alltid fullbordad förtidighet (anteriorità) i förhållande till matrisverbets handling och etablerar främst orsakssamband (causale) eller tidsrelationer av avslutad förutsättning (Avendo perso il treno, arrivò in ritardo).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 661–672",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §137–141",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "valore di anteriorità del gerundio composto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-10-C003",
+      "articleId": "IT-INF-10",
+      "moduleId": "INF",
+      "statement": "Valet av hjälpverb i gerundio composto följer strikt samma regler som i passato prossimo: transitiva och unergativa verb tar avendo, medan inackusativa, reflexiva och passiva verb obligatoriskt tar essendo.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 319–324",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "11.8",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "scelta dell ausiliare nel gerundio composto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-11-C001",
+      "articleId": "IT-INF-11",
+      "moduleId": "INF",
+      "statement": "Regeln om delat subjekt (coreferenza del soggetto) kräver att gerundiet binds till matrisens grammatiska subjekt; ett brott mot denna princip skapar ett 'hängande gerundium' (gerundio pendente eller gerundio sospeso), vilket bedöms som ett normbrott och fel i standarditalienska (*Camminando per strada, mi cadde il cappello).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §142–148",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 325–332",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standardnorm",
+          "preskriptivt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "gerundio pendente e coreferenza"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-11-C002",
+      "articleId": "IT-INF-11",
+      "moduleId": "INF",
+      "statement": "Det finns etablerade pragmatiska undantag där ett hängande gerundium tolereras: vid opersonliga diskursmarkörer (considerando i fatti, parlando francamente) och vid satser där ett generiskt eller kontextuellt subjekt är självklart.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 673–682",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §149–153",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formellt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "eccezioni ammesse al gerundio pendente"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-11-C003",
+      "articleId": "IT-INF-11",
+      "moduleId": "INF",
+      "statement": "Prepositioner som dopo, senza, per och prima di kan i modern italienska under inga omständigheter styra ett gerundium (*dopo mangiando, *senza sapendo är grovt agrammatiskt); prepositioner styr obligatoriskt infinitiv (dopo aver mangiato, senza sapere).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §154–157",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "11.8",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "divieto assoluto di preposizioni prima del gerundio"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-12-C001",
+      "articleId": "IT-INF-12",
+      "moduleId": "INF",
+      "statement": "Klitiska pronomen placeras obligatoriskt enklitiskt (fästa i ordets slut) vid enkla infinita former: infinitiv (med obligatoriskt bortfall av slut-e: vederlo, parlarne), gerundium (vedendolo, parlandone) och absolut particip (vedutolo, finitola).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §158–164",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 333–340",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "enclisi con forme non finite"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-12-C002",
+      "articleId": "IT-INF-12",
+      "moduleId": "INF",
+      "statement": "Vid sammansatta infinita former (infinito passato och gerundio composto) fästs klitikan normalt på det infinita hjälpverbet (averlo fatto, essendosene andato), vilket bekräftar att hjälpverbet utgör det strukturella huvudet för klitikfästet.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 683–694",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XI, §165–168",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "enclisi sull ausiliare nelle forme composte"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-INF-12-C003",
+      "articleId": "IT-INF-12",
+      "moduleId": "INF",
+      "statement": "Klitiklättring (risalita del clitico) är valfri vid modala verb (dovere, potere, volere), aspektuella perifraser (stare per, cominciare a) och rörelseverb med a (andare a), där klitikan kan stå antingen enklitiskt på infinitiven (voglio vederlo) eller proklitiskt på det finita verbet (lo voglio vedere); vid kausativa och permissiva perifraser med fare och lasciare är klitiklättring obligatorisk (lo faccio entrare, aldrig *faccio entrarlo).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 695–708",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 4, s. 341–350",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "risalita del clitico facoltativa vs obbligatoria"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }
