@@ -525,6 +525,550 @@
       ],
       "solution": "Eftersom ne här fungerar som prepositionsersättare (di qualcosa), och endast partitivt ackusativ-ne styr participkongruens.",
       "explanation": "Participkongruens med ne sker uteslutande när ne fungerar som ett direkt ackusativobjekt av partitiv art (Ne ho comprate tre). När ne ersätter en di-fras förblir participet på -o."
+    },
+    {
+      "exerciseId": "IT-CLI-09-Q001",
+      "articleId": "IT-CLI-09",
+      "claimIds": [
+        "IT-CLI-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Klitikakombinationen ci + ne.",
+      "prompt": "Hur kombineras lokativt ci med partitivt ne i satsen 'C'è del vino? Sì, _____ sono due bottiglie'?",
+      "options": [
+        {
+          "text": "ce ne",
+          "correct": true,
+          "feedback": "Korrekt! Ci förvandlas till ce framför ne."
+        },
+        {
+          "text": "ci ne",
+          "correct": false,
+          "feedback": "Fel. Ci kan inte stå oförändrat direkt före ne."
+        },
+        {
+          "text": "ne ci",
+          "correct": false,
+          "feedback": "Fel. Ne står alltid sist i klustret."
+        },
+        {
+          "text": "se ne",
+          "correct": false,
+          "feedback": "Fel. Se är reflexivt, inte lokativt/existentiellt."
+        }
+      ],
+      "solution": "ce ne",
+      "explanation": "I kombination med ne vokaliseras ci obligatoriskt till ce: ce ne sono due bottiglie."
+    },
+    {
+      "exerciseId": "IT-CLI-09-Q002",
+      "articleId": "IT-CLI-09",
+      "claimIds": [
+        "IT-CLI-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Elision i klustret ce ne.",
+      "prompt": "Vilken form är korrekt i singularis av essensverbet: 'Non _____ più neanche una'?",
+      "options": [
+        {
+          "text": "ce n'è",
+          "correct": true,
+          "feedback": "Korrekt! Före vokalen è elideras ne till n'."
+        },
+        {
+          "text": "ce ne è",
+          "correct": false,
+          "feedback": "Fel. Ne elideras obligatoriskt framför vokalen è i standarden."
+        },
+        {
+          "text": "ci n'è",
+          "correct": false,
+          "feedback": "Fel. Ci måste först bli ce."
+        },
+        {
+          "text": "c'è ne",
+          "correct": false,
+          "feedback": "Fel. Klitikernas ordningsföljd och fusion bryts här."
+        }
+      ],
+      "solution": "ce n'è",
+      "explanation": "Före è sker obligatorisk elision av ne, varvid resultatet skrivs med apostrof: ce n'è."
+    },
+    {
+      "exerciseId": "IT-CLI-10-Q001",
+      "articleId": "IT-CLI-10",
+      "claimIds": [
+        "IT-CLI-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Enstaviga imperativer och enklis.",
+      "prompt": "Hur stavas uppmaningen när da' kombineras enklitiskt med pronomenet mi?",
+      "options": [
+        {
+          "text": "dammi",
+          "correct": true,
+          "feedback": "Korrekt! Begynnelsekonsonanten m dubbleras efter det monostaviga imperativet da'."
+        },
+        {
+          "text": "dami",
+          "correct": false,
+          "feedback": "Fel. Konsonanten måste dubbleras."
+        },
+        {
+          "text": "da'mi",
+          "correct": false,
+          "feedback": "Fel. Apostrofen bortfaller vid enklis och konsonanten dubbleras."
+        },
+        {
+          "text": "damme",
+          "correct": false,
+          "feedback": "Fel. Enkelt pronomen i slutet förblir -i (dammi)."
+        }
+      ],
+      "solution": "dammi",
+      "explanation": "De trunkerade enstaviga imperativen da', fa', va', sta', di' framkallar grafisk dubblering av klitikans konsonant vid enklis (dammi, fammi, vacci, stammi, dillo)."
+    },
+    {
+      "exerciseId": "IT-CLI-10-Q002",
+      "articleId": "IT-CLI-10",
+      "claimIds": [
+        "IT-CLI-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Undantaget gli vid enstaviga imperativ.",
+      "prompt": "Vilken stavning är korrekt för di' + gli?",
+      "options": [
+        {
+          "text": "digli",
+          "correct": true,
+          "feedback": "Korrekt! Gli dubbleras aldrig grafiskt (*diggli förekommer inte)."
+        },
+        {
+          "text": "diggli",
+          "correct": false,
+          "feedback": "Fel. Fonemet /ʎ/ dubbleras inte i skrift med gli."
+        },
+        {
+          "text": "di'gli",
+          "correct": false,
+          "feedback": "Fel. Apostrofen skrivs inte ut vid enklis."
+        },
+        {
+          "text": "dilli",
+          "correct": false,
+          "feedback": "Fel. Li är ackusativ plural, inte dativ ental."
+        }
+      ],
+      "solution": "digli",
+      "explanation": "Pronomenet gli utgör ett strikt ortografiskt undantag och dubbleras aldrig grafiskt efter enstaviga imperativ (dagli, digli)."
+    },
+    {
+      "exerciseId": "IT-CLI-11-Q001",
+      "articleId": "IT-CLI-11",
+      "claimIds": [
+        "IT-CLI-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Betydelse hos pronominala verb.",
+      "prompt": "Vad betyder det idiomatiska verbet 'cavarsela'?",
+      "options": [
+        {
+          "text": "Att klara sig ur en svårighet eller knipa.",
+          "correct": true,
+          "feedback": "Korrekt! Cavarsela betyder att klara sig undan eller reda upp en situation."
+        },
+        {
+          "text": "Att ta av sig en kappa.",
+          "correct": false,
+          "feedback": "Fel. Det vore cavarsi il cappotto."
+        },
+        {
+          "text": "Att gräva ett hål i marken.",
+          "correct": false,
+          "feedback": "Fel. Cavare betyder gräva/dra ut, men cavarsela är helt idiomatiserat."
+        },
+        {
+          "text": "Att ta illa upp.",
+          "correct": false,
+          "feedback": "Fel. Det betyder prendersela."
+        }
+      ],
+      "solution": "Att klara sig ur en svårighet eller knipa.",
+      "explanation": "Cavarsela är ett pronominalt verb med ci/si och la som betyder att klara sig ur en prövning eller bemästra ett problem."
+    },
+    {
+      "exerciseId": "IT-CLI-11-Q002",
+      "articleId": "IT-CLI-11",
+      "claimIds": [
+        "IT-CLI-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Participkongruens vid verbi pronominali con la.",
+      "prompt": "Hur lyder passatoperfekt av cavarsela i 1:a person singular för en manlig talare?",
+      "options": [
+        {
+          "text": "Me la sono cavata",
+          "correct": true,
+          "feedback": "Korrekt! Eftersom verbet innehåller det inbyggda feminina objektet la kongruerar participet obligatoriskt till -a oavsett talarens kön."
+        },
+        {
+          "text": "Me la sono cavato",
+          "correct": false,
+          "feedback": "Fel. Participet kan inte sluta på -o här eftersom la styr feminin kongruens."
+        },
+        {
+          "text": "Me l'ho cavata",
+          "correct": false,
+          "feedback": "Fel. Pronominala verb böjs alltid med essere."
+        },
+        {
+          "text": "Me la ho cavato",
+          "correct": false,
+          "feedback": "Fel. Både hjälpverbet och ändelsen är fel."
+        }
+      ],
+      "solution": "Me la sono cavata",
+      "explanation": "Pronominala verb med 'la' (cavarsela, prendersela) böjs alltid med essere, och participet kongruerar obligatoriskt i femininum singular med det klitiska la."
+    },
+    {
+      "exerciseId": "IT-CLI-12-Q001",
+      "articleId": "IT-CLI-12",
+      "claimIds": [
+        "IT-CLI-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiering av etisk dativ.",
+      "prompt": "Vilken funktion har 'mi' i meningen 'Stasera mi bevo una bella birra fresca'?",
+      "options": [
+        {
+          "text": "Etisk/affektiv dativ som uttrycker subjektets välbehag och personliga engagemang.",
+          "correct": true,
+          "feedback": "Korrekt! Det är inte ett syntaktiskt valensargument utan uttrycker emotionell affekt."
+        },
+        {
+          "text": "Indirekt objekt som anger vem som tar emot ölen.",
+          "correct": false,
+          "feedback": "Fel. Verbet bere tar inte indirekt personobjekt på detta sätt."
+        },
+        {
+          "text": "Reflexivt ackusativobjekt.",
+          "correct": false,
+          "feedback": "Fel. Ackusativobjektet är 'una bella birra fresca'."
+        },
+        {
+          "text": "Passiverande si.",
+          "correct": false,
+          "feedback": "Fel. Klitikan är mi, inte si."
+        }
+      ],
+      "solution": "Etisk/affektiv dativ som uttrycker subjektets välbehag och personliga engagemang.",
+      "explanation": "Etisk dativ lägger till en affektiv dimension av delaktighet eller personlig njutning utan att ingå i verbets grundvalens."
+    },
+    {
+      "exerciseId": "IT-CLI-12-Q002",
+      "articleId": "IT-CLI-12",
+      "claimIds": [
+        "IT-CLI-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Syntaktisk fakultativitet hos etisk dativ.",
+      "prompt": "Vad händer med satsens grammatiska korrekthet om man stryker det etiska pronomenet i 'Mi sono fatto una passeggiata' -> 'Ho fatto una passeggiata'?",
+      "options": [
+        {
+          "text": "Satsen förblir helt grammatisk och dess propositionella grundinnehåll är oförändrat.",
+          "correct": true,
+          "feedback": "Korrekt! Etisk dativ är syntaktiskt fakultativ."
+        },
+        {
+          "text": "Satsen blir ogrammatisk eftersom fare kräver två pronomen.",
+          "correct": false,
+          "feedback": "Fel. Fare är ett vanligt transitivt verb."
+        },
+        {
+          "text": "Satsen byter betydelse till att tvinga någon annan att promenera.",
+          "correct": false,
+          "feedback": "Fel. Det är 'ho fatto fare una passeggiata' som vore kausativt."
+        },
+        {
+          "text": "Satsen måste ha ett annat hjälpverb.",
+          "correct": false,
+          "feedback": "Fel. 'Ho fatto' är den neutrala formen med avere."
+        }
+      ],
+      "solution": "Satsen förblir helt grammatisk och dess propositionella grundinnehåll är oförändrat.",
+      "explanation": "Eftersom etisk dativ inte utgör ett valensbundet argument kan det uteslutas utan förlust av syntaktisk fullständighet."
+    },
+    {
+      "exerciseId": "IT-CLI-13-Q001",
+      "articleId": "IT-CLI-13",
+      "claimIds": [
+        "IT-CLI-13-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vänsterdislokation med direkt objekt.",
+      "prompt": "Vilken mening uppvisar korrekt klitisk återupptagning i standarditalienska vid vänsterdislokation av objektet?",
+      "options": [
+        {
+          "text": "Questa torta, l'ha preparata mia madre.",
+          "correct": true,
+          "feedback": "Korrekt! Det framflyttade ackusativobjektet återtas obligatoriskt med klitikan l'."
+        },
+        {
+          "text": "Questa torta, ha preparata mia madre.",
+          "correct": false,
+          "feedback": "Fel. Utan klitisk återupptagning är vänsterdislokation av objekt oacceptabel i italienska."
+        },
+        {
+          "text": "Questa torta, la madre ha preparato lei.",
+          "correct": false,
+          "feedback": "Fel. Felaktig struktur."
+        },
+        {
+          "text": "Questa torta, ci ha preparato mia madre.",
+          "correct": false,
+          "feedback": "Fel. Ci kan inte återta ett direkt objekt."
+        }
+      ],
+      "solution": "Questa torta, l'ha preparata mia madre.",
+      "explanation": "Vid dislocazione a sinistra av ett direkt ackusativobjekt kräver italienskan obligatoriskt att ett klitiskt pronomen (här l') återupptar ledet i satskärnan."
+    },
+    {
+      "exerciseId": "IT-CLI-13-Q002",
+      "articleId": "IT-CLI-13",
+      "claimIds": [
+        "IT-CLI-13-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Klitisk dubblering i standardnormen.",
+      "prompt": "Varför räknas meningen '*L'ho visto a Roberto' som felaktig i italiensk standardspråksnorm?",
+      "options": [
+        {
+          "text": "Eftersom ren klitisk dubblering av ett kanoniskt postverbalt objekt (samt prepositionsackusativ 'a Roberto') inte tillhör standardspråket.",
+          "correct": true,
+          "feedback": "Korrekt! Detta är ett regionalt syditalienskt mönster som avvisas i standardnormen."
+        },
+        {
+          "text": "Eftersom Roberto är femininum.",
+          "correct": false,
+          "feedback": "Fel. Roberto är maskulint."
+        },
+        {
+          "text": "Eftersom verbet vedere inte kan ta klitiska pronomen.",
+          "correct": false,
+          "feedback": "Fel. Vedere tar mycket gärna klitiska pronomen."
+        },
+        {
+          "text": "Eftersom participet visto inte kongruerar.",
+          "correct": false,
+          "feedback": "Fel. Visto har maskulin singularändelse."
+        }
+      ],
+      "solution": "Eftersom ren klitisk dubblering av ett kanoniskt postverbalt objekt (samt prepositionsackusativ 'a Roberto') inte tillhör standardspråket.",
+      "explanation": "Standarditalienska tillåter inte samtidig närvaro av klitika och fullt nominalt postverbalt objekt utan intonationspaus (dislokation), och prepositionsackusativ avvisas i standarden."
+    },
+    {
+      "exerciseId": "IT-CLI-14-Q001",
+      "articleId": "IT-CLI-14",
+      "claimIds": [
+        "IT-CLI-14-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Negationens placering relativt klitika.",
+      "prompt": "Vilken ordföljd är korrekt vid nekande av 'Me lo dici'?",
+      "options": [
+        {
+          "text": "Non me lo dici.",
+          "correct": true,
+          "feedback": "Korrekt! Negationen non står alltid före de proklitiska pronomina."
+        },
+        {
+          "text": "Me non lo dici.",
+          "correct": false,
+          "feedback": "Fel. Klitikklustret kan inte splittras av negationen."
+        },
+        {
+          "text": "Me lo non dici.",
+          "correct": false,
+          "feedback": "Fel. Non kan inte placeras mellan klitika och finit verb."
+        },
+        {
+          "text": "Non dici me lo.",
+          "correct": false,
+          "feedback": "Fel. Obetonade klitiker kan inte placeras efter ett finit verb i indikativ."
+        }
+      ],
+      "solution": "Non me lo dici.",
+      "explanation": "Negationen non föregår alltid omedelbart proklitiska pronomen och kluster: non + klitika + finit verb."
+    },
+    {
+      "exerciseId": "IT-CLI-14-Q002",
+      "articleId": "IT-CLI-14",
+      "claimIds": [
+        "IT-CLI-14-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Klitikaplats vid nekande imperativ.",
+      "prompt": "Vilka två former är båda korrekta för 'Gör det inte!' i 2:a person singular?",
+      "options": [
+        {
+          "text": "Non farlo! och Non lo fare!",
+          "correct": true,
+          "feedback": "Korrekt! Både enklis på infinitiv och proklis mellan non och infinitiv är fullt korrekta i standarden."
+        },
+        {
+          "text": "Non fai lo! och Non lo fai!",
+          "correct": false,
+          "feedback": "Fel. Negativt imperativ för tu bildas med infinitiv, inte indikativ presens."
+        },
+        {
+          "text": "Non fa'lo! och Non fa' lo!",
+          "correct": false,
+          "feedback": "Fel. Imperativformen fa' används inte vid negation i 2:a person singular."
+        },
+        {
+          "text": "Endast Non farlo! är tillåtet.",
+          "correct": false,
+          "feedback": "Fel. Båda varianterna är fullt erkända standardformer."
+        }
+      ],
+      "solution": "Non farlo! och Non lo fare!",
+      "explanation": "Vid nekande imperativ för tu (non + infinitiv) är ordföljden fri mellan proklis (non lo fare) och enklis med apokope (non farlo)."
+    },
+    {
+      "exerciseId": "IT-CLI-15-Q001",
+      "articleId": "IT-CLI-15",
+      "claimIds": [
+        "IT-CLI-15-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Koordinationsförbud för klitiska pronomen.",
+      "prompt": "Varför är konstruktionen '*Lo e la vedo ogni giorno' ogrammatisk på italienska?",
+      "options": [
+        {
+          "text": "Klitiska pronomen saknar självständigt ordaccent och kan därför inte samordnas med bindeordet 'e'.",
+          "correct": true,
+          "feedback": "Korrekt! Samordning kräver starka toniska former (Vedo lui e lei) eller verbupprepning (Lo vedo e la vedo)."
+        },
+        {
+          "text": "Därför att lo och la har olika genus.",
+          "correct": false,
+          "feedback": "Fel. Även samma genus förbjuder klitisk koordination (*Lo e lo vedo)."
+        },
+        {
+          "text": "Därför att verbet måste stå i pluralis.",
+          "correct": false,
+          "feedback": "Fel. Subjektet är fortfarande 'io'."
+        },
+        {
+          "text": "Därför att e måste bytas ut mot ed.",
+          "correct": false,
+          "feedback": "Fel. Det beror på klitikornas syntaktisk-fonologiska natur."
+        }
+      ],
+      "solution": "Klitiska pronomen saknar självständigt ordaccent och kan därför inte samordnas med bindeordet 'e'.",
+      "explanation": "Klitiker kan inte samordnas med 'e' eller 'o'. Man måste använda betonade former (Vedo lui e lei) eller dubblera verbet."
+    },
+    {
+      "exerciseId": "IT-CLI-15-Q002",
+      "articleId": "IT-CLI-15",
+      "claimIds": [
+        "IT-CLI-15-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Oavbrytbarhet mellan klitika och verb.",
+      "prompt": "Kan ett adverb skjutas in mellan klitikan och det finita verbet i meningen '*Ti sempre penso'?",
+      "options": [
+        {
+          "text": "Nej, klitikan och det finita verbet bildar en oavbrytbar fonologisk och syntaktisk enhet (Ti penso sempre).",
+          "correct": true,
+          "feedback": "Korrekt! Inget lexikalt element får skjutas in mellan proklitika och verb."
+        },
+        {
+          "text": "Ja, i formellt skriftspråk är det tillåtet.",
+          "correct": false,
+          "feedback": "Fel. Det är strikt ogrammatiskt i all modern italienska."
+        },
+        {
+          "text": "Ja, om adverbet betonas kraftigt.",
+          "correct": false,
+          "feedback": "Fel. Det bryter mot klitikans strikta bindning."
+        },
+        {
+          "text": "Endast om ti byts ut mot te.",
+          "correct": false,
+          "feedback": "Fel. Te kan inte stå som proklitiskt objekt."
+        }
+      ],
+      "solution": "Nej, klitikan och det finita verbet bildar en oavbrytbar fonologisk och syntaktisk enhet (Ti penso sempre).",
+      "explanation": "Proklitikan fäster omedelbart till verbets vänstra kant; inga adverb eller parenteser kan kilas in emellan."
+    },
+    {
+      "exerciseId": "IT-CLI-16-Q001",
+      "articleId": "IT-CLI-16",
+      "claimIds": [
+        "IT-CLI-16-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Svensk–italiensk kontrast vid prepositionsadverbial.",
+      "prompt": "Hur översätts bäst svenskans 'Jag tänker ofta på det' till italienska?",
+      "options": [
+        {
+          "text": "Ci penso spesso.",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen a + det motsvaras av anaforiskt klitiskt ci."
+        },
+        {
+          "text": "Penso spesso su questo.",
+          "correct": false,
+          "feedback": "Fel. Svensk interferens: *su questo används inte för att tänka på något."
+        },
+        {
+          "text": "Lo penso spesso.",
+          "correct": false,
+          "feedback": "Fel. Lo används för direkta propositioner ('jag anser det'), inte för 'pensare a qualcosa'."
+        },
+        {
+          "text": "Ne penso spesso.",
+          "correct": false,
+          "feedback": "Fel. Ne motsvarar di qualcosa ('vad tycker du om det?'), inte 'tänka på'."
+        }
+      ],
+      "solution": "Ci penso spesso.",
+      "explanation": "Uttrycket 'pensare a qualcosa' pronominaliseras med klitiskt ci: Ci penso spesso."
+    },
+    {
+      "exerciseId": "IT-CLI-16-Q002",
+      "articleId": "IT-CLI-16",
+      "claimIds": [
+        "IT-CLI-16-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Nollobjekt i svenskan vs obligatoriskt objekt i italienskan.",
+      "prompt": "Varför räcker inte bara '*Non so' som fullgott svar på frågan 'Sai dove abita Mario?' på italienska?",
+      "options": [
+        {
+          "text": "Italienskan kräver ett explicit pronomen (Non lo so) som refererar till den underförstådda bisatsen, till skillnad från svenskans 'Jag vet inte'.",
+          "correct": true,
+          "feedback": "Korrekt! Italienska tillåter normalt inte transitivt noll-objekt vid sapere i sådana kontexter."
+        },
+        {
+          "text": "Eftersom sapere kräver konjunktiv.",
+          "correct": false,
+          "feedback": "Fel. Det handlar om transitivt pronomenbehov."
+        },
+        {
+          "text": "Eftersom non alltid måste följas av ett hjälpverb.",
+          "correct": false,
+          "feedback": "Fel. Non kan stå direkt före alla finita verb."
+        },
+        {
+          "text": "Eftersom frågan handlar om en person.",
+          "correct": false,
+          "feedback": "Fel. Lo refererar till hela faktumet/bisatsen."
+        }
+      ],
+      "solution": "Italienskan kräver ett explicit pronomen (Non lo so) som refererar till den underförstådda bisatsen, till skillnad från svenskans 'Jag vet inte'.",
+      "explanation": "På svenska är det idiomatiskt att utelämna objektet vid 'veta', medan italienska kräver neutralt lo: Non lo so."
     }
   ]
 }

@@ -589,6 +589,462 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "exampleId": "IT-CLI-09-EX001",
+      "articleId": "IT-CLI-09",
+      "claimIds": [
+        "IT-CLI-09-C001"
+      ],
+      "italian": "Non andare in cantina: ce ne sono già troppe di bottiglie quassù.",
+      "swedish": "Gå inte ner i källaren: det finns redan alltför många flaskor här uppe.",
+      "analysis": "ce ne sono (ci förvandlas till ce framför partitivt ne).",
+      "context": "Klusterbildning lokativ/existens ci + ne.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-09-EX002",
+      "articleId": "IT-CLI-09",
+      "claimIds": [
+        "IT-CLI-09-C002"
+      ],
+      "italian": "C'era ancora pane stamattina, ma ora non ce n'è più neanche una briciola.",
+      "swedish": "Det fanns fortfarande bröd i morse, men nu finns det inte ens en smula kvar av det.",
+      "analysis": "ce n'è (obligatorisk elision av ne framför è; singularis).",
+      "context": "Elision vid singularis av essere.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CLITICI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-09-EX003",
+      "articleId": "IT-CLI-09",
+      "claimIds": [
+        "IT-CLI-09-C003"
+      ],
+      "italian": "Per completare il restauro ce ne vorrà di tempo!",
+      "swedish": "För att slutföra restaureringen kommer det verkligen att krävas tid!",
+      "analysis": "ce ne vorrà (verbet volercene i futurum: fast kluster av ce och ne).",
+      "context": "Pronominalt verb volercene.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-10-EX001",
+      "articleId": "IT-CLI-10",
+      "claimIds": [
+        "IT-CLI-10-C001"
+      ],
+      "italian": "Dammelo subito, per favore, e dimmi dove l'hai trovato.",
+      "swedish": "Ge mig det genast, tack, och säg mig var du hittade det.",
+      "analysis": "Dammelo (da' + mi + lo -> mm); dimmi (di' + mi -> mm).",
+      "context": "Konsonantgeminering vid enstaviga imperativ.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-10-EX002",
+      "articleId": "IT-CLI-10",
+      "claimIds": [
+        "IT-CLI-10-C002"
+      ],
+      "italian": "Digli che non possiamo venire stasera.",
+      "swedish": "Säg till honom att vi inte kan komma i kväll.",
+      "analysis": "Digli (di' + gli -> inget dubblerat g, stavningen förblir -gli).",
+      "context": "Undantag för gli vid imperativgeminering.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-RADDOPPIAMENTO",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-10-EX003",
+      "articleId": "IT-CLI-10",
+      "claimIds": [
+        "IT-CLI-10-C003"
+      ],
+      "italian": "Se hai troppe arance, fammene assaggiare una.",
+      "swedish": "Om du har för många apelsiner, låt mig smaka på en av dem.",
+      "analysis": "fammene (fa' + mi + ne -> mm och i -> e).",
+      "context": "Dubbelkluster vid enstavigt imperativ.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-11-EX001",
+      "articleId": "IT-CLI-11",
+      "claimIds": [
+        "IT-CLI-11-C001"
+      ],
+      "italian": "Non prendertela per così poco: capita a tutti di sbagliare.",
+      "swedish": "Ta inte illa upp för så lite: alla råkar göra fel.",
+      "analysis": "prendertela (prendersi + la = ta illa upp; helt idiomatiskt).",
+      "context": "Pronominalt verb prendersela.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CLITICI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-11-EX002",
+      "articleId": "IT-CLI-11",
+      "claimIds": [
+        "IT-CLI-11-C002"
+      ],
+      "italian": "L'esame era difficilissimo, ma alla fine me la sono cavata.",
+      "swedish": "Tentamen var extremt svår, men till slut klarade jag mig.",
+      "analysis": "me la sono cavata (participet cavata i feminin singular kongruerar med inbyggda la).",
+      "context": "Participkongruens vid cavarsela.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-11-EX003",
+      "articleId": "IT-CLI-11",
+      "claimIds": [
+        "IT-CLI-11-C003"
+      ],
+      "italian": "Gli ospiti se ne sono andati verso mezzanotte.",
+      "swedish": "Gästerna gav sig av vid midnatt.",
+      "analysis": "se ne sono andati (andarsene böjs med essere; andati kongruerar med ospiti).",
+      "context": "Subjektkongruens vid andarsene.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-12-EX001",
+      "articleId": "IT-CLI-12",
+      "claimIds": [
+        "IT-CLI-12-C001"
+      ],
+      "italian": "Stasera mi guardo una bella partita in televisione.",
+      "swedish": "I kväll ska jag titta på en bra match på teve (med njutning).",
+      "analysis": "mi guardo (mi är etisk dativ som uttrycker talarens personliga välbehag).",
+      "context": "Etisk dativ för personligt intresse/njutning.",
+      "category": "canonical",
+      "register": "vardagligt",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-12-EX002",
+      "articleId": "IT-CLI-12",
+      "claimIds": [
+        "IT-CLI-12-C002"
+      ],
+      "italian": "Ieri ho letto tutto il saggio senza interruzioni.",
+      "swedish": "Igår läste jag hela essän utan avbrott.",
+      "analysis": "Jämför: 'Ieri mi sono letto tutto il saggio' – propositionellt identiskt, men neutralt utan mi.",
+      "context": "Fakultativitet och neutral variant utan etisk dativ.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-12-EX003",
+      "articleId": "IT-CLI-12",
+      "claimIds": [
+        "IT-CLI-12-C003"
+      ],
+      "italian": "Mi raccomando, non mi fare tardi anche stasera!",
+      "swedish": "Jag ber dig, kom nu inte hem för sent i kväll också (för min skull)!",
+      "analysis": "non mi fare tardi (mi uttrycker talarens omsorg och känslomässiga intresse).",
+      "context": "Affektiv dativ vid uppmaning.",
+      "category": "canonical",
+      "register": "vardagligt",
+      "source": "SRC-TRECCANI-CLITICI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-13-EX001",
+      "articleId": "IT-CLI-13",
+      "claimIds": [
+        "IT-CLI-13-C001"
+      ],
+      "italian": "Quel romanzo, l'ho letto durante le vacanze estive.",
+      "swedish": "Den romanen läste jag under sommarsemestern.",
+      "analysis": "Quel romanzo, l'ho letto (obligatorisk ackusativåterupptagning l' i dislocazione a sinistra).",
+      "context": "Dislocazione a sinistra med direkt objekt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-DISLOCAZIONI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-13-EX002",
+      "articleId": "IT-CLI-13",
+      "claimIds": [
+        "IT-CLI-13-C002"
+      ],
+      "italian": "L'ho già salutata, tua sorella.",
+      "swedish": "Jag har redan hälsat på henne, din syster.",
+      "analysis": "L'ho già salutata, tua sorella (l' föregriper det högerdislokerade temat tua sorella).",
+      "context": "Dislocazione a destra.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-13-EX003",
+      "articleId": "IT-CLI-13",
+      "claimIds": [
+        "IT-CLI-13-C003"
+      ],
+      "italian": "Ho chiamato Marco poco fa.",
+      "swedish": "Jag ringde Marco för en stund sedan.",
+      "analysis": "Standardformen utan dubblering; regional talspråksform vore '*L'ho chiamato a Marco'.",
+      "context": "Ogrammatisk clitic doubling i standarden.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-14-EX001",
+      "articleId": "IT-CLI-14",
+      "claimIds": [
+        "IT-CLI-14-C001"
+      ],
+      "italian": "Non te lo posso rivelare fino a domani.",
+      "swedish": "Jag kan inte avslöja det för dig förrän i morgon.",
+      "analysis": "Non te lo posso (non placeras framför hela klitikkedjan te lo).",
+      "context": "Negation före klitiskt kluster.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-14-EX002",
+      "articleId": "IT-CLI-14",
+      "claimIds": [
+        "IT-CLI-14-C002"
+      ],
+      "italian": "Non farlo adesso, aspetta che arrivi tuo padre.",
+      "swedish": "Gör det inte nu, vänta tills din pappa kommer.",
+      "analysis": "Non farlo (enklis på infinitiv) eller Non lo fare (proklis före infinitiv); båda är fullt standardenliga.",
+      "context": "Klitikaplats vid nekande imperativ.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-14-EX003",
+      "articleId": "IT-CLI-14",
+      "claimIds": [
+        "IT-CLI-14-C003"
+      ],
+      "italian": "Non glielo ha mai confidato nessuno in tutti questi anni.",
+      "swedish": "Ingen har någonsin anförtrott honom/henne det under alla dessa år.",
+      "analysis": "Non glielo ha mai confidato nessuno (klustret glielo stannar direkt intill non före hjälpverbet).",
+      "context": "Negation och multipelt negativa element.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-15-EX001",
+      "articleId": "IT-CLI-15",
+      "claimIds": [
+        "IT-CLI-15-C001"
+      ],
+      "italian": "Vedo lui e lei ogni mattina al bar.",
+      "swedish": "Jag ser honom och henne varje morgon på kaféet.",
+      "analysis": "Vedo lui e lei (starka pronomen krävs vid samordning med e; *lo e la vedo är ogrammatiskt).",
+      "context": "Koordinationsförbud för klitiker.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-15-EX002",
+      "articleId": "IT-CLI-15",
+      "claimIds": [
+        "IT-CLI-15-C002"
+      ],
+      "italian": "— Chi hai incontrato per strada? — Lei.",
+      "swedish": "— Vem träffade du på gatan? — Henne.",
+      "analysis": "Isolerat svar kräver starkt toniskt pronomen Lei (*La är omöjligt eftersom klitiker saknar självständig accent).",
+      "context": "Isoleringsförbud i korta svar.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-15-EX003",
+      "articleId": "IT-CLI-15",
+      "claimIds": [
+        "IT-CLI-15-C003"
+      ],
+      "italian": "Lo incontro spesso in biblioteca.",
+      "swedish": "Jag träffar honom ofta på biblioteket.",
+      "analysis": "Lo incontro spesso (adverbet spesso kan inte kilas in mellan lo och incontro: *Lo spesso incontro).",
+      "context": "Strikt oavbrytbarhet mellan klitika och finit verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-CLITICI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-16-EX001",
+      "articleId": "IT-CLI-16",
+      "claimIds": [
+        "IT-CLI-16-C001"
+      ],
+      "italian": "Conosco bene quel ristorante: ci vado spesso e ne conosco il proprietario.",
+      "swedish": "Jag känner väl till den restaurangen: jag går ofta dit och känner dess ägare.",
+      "analysis": "ci vado (dit = lokativt ci); ne conosco il proprietario (dess = genitiviskt ne).",
+      "context": "Prepositionella adverbial som klitiker i italienska.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-16-EX002",
+      "articleId": "IT-CLI-16",
+      "claimIds": [
+        "IT-CLI-16-C002"
+      ],
+      "italian": "— Sai quando comincia la lezione? — No, non lo so.",
+      "swedish": "— Vet du när lektionen börjar? — Nej, jag vet inte [det].",
+      "analysis": "non lo so (italienskan kräver obligatoriskt objekt lo där svenskan ofta utelämnar det).",
+      "context": "Obligatoriskt neutralt lo vid 'veta'.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-CLI-16-EX003",
+      "articleId": "IT-CLI-16",
+      "claimIds": [
+        "IT-CLI-16-C003"
+      ],
+      "italian": "I due rivali si guardarono a lungo a vicenda senza dire una parola.",
+      "swedish": "De två rivalerna tittade länge på varandra utan att säga ett ord.",
+      "analysis": "si guardarono a vicenda (a vicenda preciserar att si är reciprok och inte ren reflexiv).",
+      "context": "Reciprok tydliggöring.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

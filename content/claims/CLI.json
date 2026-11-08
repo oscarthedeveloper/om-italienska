@@ -890,6 +890,858 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-CLI-09-C001",
+      "articleId": "IT-CLI-09",
+      "statement": "När lokativt eller anaforiskt ci kombineras med ne ändras ci fonologiskt till ce och föregår alltid ne (ce ne).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kluster ce ne"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.57",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CLITICI",
+          "locator": "combinazioni",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-09-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-09-C002",
+      "articleId": "IT-CLI-09",
+      "statement": "Före essensverbet essere i 3:e person singular sker obligatorisk elision av ne i klustret (ce n'è), medan pluralis förblir oeliderat (ce ne sono).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "elision i ce n'è vs ce ne sono"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.58",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CLITICI",
+          "locator": "elisione",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-09-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-09-C003",
+      "articleId": "IT-CLI-09",
+      "statement": "I pronominala verb med ci och ne (t.ex. volercene) behålls sekvensen ce ne intakt i såväl finit proklis (non ce ne vuole molto) som infinit enklis (volercene).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ce ne i pronominala verb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, s. 598",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-09-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-10-C001",
+      "articleId": "IT-CLI-10",
+      "statement": "Enstaviga imperativer i 2:a person singular (da', fa', va', sta', di') framkallar grafisk dubblering av efterföljande enkla klitikas begynnelsekonsonant vid enklis (dammelo, fammi, vacci, stammi a sentire, dillo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "enklitisk konsonantgeminering vid monostavigt imperativ"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.21",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RADDOPPIAMENTO",
+          "locator": "imperativo",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-10-EX001"
+      ],
+      "exceptions": [
+        "Gli dubbleras aldrig grafiskt (dagli, digli, inte *daggli)."
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-10-C002",
+      "articleId": "IT-CLI-10",
+      "statement": "Klitiska pronomenet gli och dess kombinationsformer (glielo, gliene) dubblerar aldrig begynnelsekonsonanten efter enstaviga imperativer i skrift (digli, dagli, diglielo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "undantag för gli vid grafisk geminering"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.21",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 119",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-10-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-10-C003",
+      "articleId": "IT-CLI-10",
+      "statement": "Vid kombinerade klitiker med enstavigt imperativ dubbleras den första klitikans begynnelsekonsonant (dammelo, daccelo, fammene), medan den andra behåller sin normala form.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dubblering i kluster vid imperativ"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.22",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-10-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-11-C001",
+      "articleId": "IT-CLI-11",
+      "statement": "Pronominala verb med två fasta klitiker (verbi pronominali con due clitici som andarsene, cavarsela, prendersela) har lexikaliserad betydelse som skiljer sig radikalt från grundverbet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "verbi pronominali con due clitici"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.72-74",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CLITICI",
+          "locator": "verbi pronominali",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-11-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-11-C002",
+      "articleId": "IT-CLI-11",
+      "statement": "Verb med la (cavarsela, prendersela, passarsela) bildar sammansatta tempus med essere och uppvisar obligatorisk feminin ackusativkongruens på participet (se l'è cavata, ce la siamo presa).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "participkongruens vid verbi a due clitici med la"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.73",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 78",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-11-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-11-C003",
+      "articleId": "IT-CLI-11",
+      "statement": "Verb med se ne (andarsene) böjs med essere och participet kongruerar fullt ut med subjektet (me ne sono andato/andata, se ne sono andati/andate).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "böjning av andarsene"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.74",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-11-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-12-C001",
+      "articleId": "IT-CLI-12",
+      "statement": "Etisk och affektiv dativ (dativo etico / d'affetto) uttrycks med obetonade personliga klitiker (mi, ti, ci, vi) och anger talarens eller lyssnarens emotionella engagemang snarare än ett syntaktiskt argument.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "vardagligt",
+          "talspråk",
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dativo etico"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.46",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CLITICI",
+          "locator": "dativo etico",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-12-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-12-C002",
+      "articleId": "IT-CLI-12",
+      "statement": "Klitiska pronomen med etisk funktion kan avlägsnas ur satsen utan att dess syntaktiska struktur eller propositionella sanningshalt förändras (mi bevo una birra -> bevo una birra).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "fakultativitet vid etisk dativ"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, s. 612",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-12-C003",
+      "articleId": "IT-CLI-12",
+      "statement": "Vid uppmaningar och förmaningar fungerar etiskt mi som en vädjan om personlig hänsyn eller omtanke (non mi fare tardi, mangiami tutto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "vardagligt",
+          "familjärt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "etisk dativ vid imperativ"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.46",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-12-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-13-C001",
+      "articleId": "IT-CLI-13",
+      "statement": "I vänsterdislokation (dislocazione a sinistra) kräver ett framflyttat direkt objekt obligatorisk klitisk återupptagning på standarditalienska (Il giornale, lo compra Mario).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "neo-standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dislocazione a sinistra med direkt objekt"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XIV.54",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-DISLOCAZIONI",
+          "locator": "sinistra",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-13-EX001"
+      ],
+      "exceptions": [
+        "Vid betonat framställt subjekt sker aldrig klitisk återupptagning i standarden."
+      ],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-13-C002",
+      "articleId": "IT-CLI-13",
+      "statement": "Vid högerdislokation (dislocazione a destra) föregriper klitikan det postverbala ledet och markerar det som diskursiv bakgrund/tema (L'ho già comprato, il giornale).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "talspråk"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "dislocazione a destra"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-TRECCANI-DISLOCAZIONI",
+          "locator": "destra",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 198",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-13-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-13-C003",
+      "articleId": "IT-CLI-13",
+      "statement": "Direkt klitisk dubblering av ett kanoniskt postverbalt objekt i oavbruten intonationskontur (*L'ho visto Mario) är ogrammatiskt i standarditalienska men förekommer som regionalt substratdrag.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "regionalt"
+        ],
+        "region": [
+          "syditalienska"
+        ],
+        "construction": "clitic doubling i standard vs dialekt"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.18",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CLITICI",
+          "locator": "raddoppiamento clitico",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-13-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-14-C001",
+      "articleId": "IT-CLI-14",
+      "statement": "Negationspartikeln non föregår alltid proklitiska pronomen och kluster (Non me lo dire, Non glielo abbiamo dato).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "non före proklitiska klitiker"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.19",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CLITICI",
+          "locator": "negazione",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-14-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-14-C002",
+      "articleId": "IT-CLI-14",
+      "statement": "I nekande imperativ i 2:a person singular (non + infinitiv) kan klitikan antingen placeras proklitiskt mellan non och infinitiven (non lo fare) eller enklitiskt på infinitiven med vokalbortfall (non farlo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "negativt imperativ med klitika"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.23",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 120",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-14-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-14-C003",
+      "articleId": "IT-CLI-14",
+      "statement": "I komplexa nekande kedjor med multipla negationselement (mai, nessuno, niente) behåller klitikan sin fasta plats omedelbart efter non (Non glielo ha mai detto nessuno).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "komplex negativ kedja"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, s. 595",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-14-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-15-C001",
+      "articleId": "IT-CLI-15",
+      "statement": "Klitiska pronomen kan aldrig samordnas med konjunktioner (*lo e la vedo är ogrammatiskt; man måste använda starka pronomen: vedo lui e lei, eller upprepa verbet: lo vedo e la vedo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "koordinationsförbud för klitiker"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.14",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CLITICI",
+          "locator": "coordinazione",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-15-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-15-C002",
+      "articleId": "IT-CLI-15",
+      "statement": "Klitiska pronomen kan aldrig bära självständigt satsaccent och kan inte isoleras som ensamt svar på en fråga (*Chi vedi? *La; svar måste vara Lei).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "prosodisk inkompetens och isoleringsförbud"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 73",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, s. 589",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-15-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-15-C003",
+      "articleId": "IT-CLI-15",
+      "statement": "Mellan en proklitisk klitika och dess finita verb kan inga lexikala element (adverb, bisatser eller parenteser) infogas (*Lo spesso vedo är strikt ogrammatiskt).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "strikt intilliggande vid finit verb"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.16",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-15-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-16-C001",
+      "articleId": "IT-CLI-16",
+      "statement": "Svenskans prepositionsadverbial med 'på det, om det, dit, därifrån' motsvaras i italienskan inte av preposition + starkt pronomen (*su questo, *di quello) utan obligatoriskt av klitikerna ci och ne.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kontrastiv pronominalisering"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 122",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.51",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-16-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-16-C002",
+      "articleId": "IT-CLI-16",
+      "statement": "När svenskan utelämnar objekt vid transitiva verb kräver italienskan explicit pronominalt lo, ci eller ne (*Non so vs Non lo so; *Non posso vs Non ci riesco).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "nolloffekt i svensk interferens"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 124",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-16-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-CLI-16-C003",
+      "articleId": "IT-CLI-16",
+      "statement": "Svenskans 'sig' och 'varandra' skiljs i italienskan genom klitiskt si som kan förtydligas reciprokalt med a vicenda / l'un l'altro för att undvika reflexiv tvetydighet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reflexiv-reciprok disambiguering"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.40",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-CLI-16-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

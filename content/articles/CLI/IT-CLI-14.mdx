@@ -1,0 +1,148 @@
+---
+id: "IT-CLI-14"
+title: "Klitiker i negativa och komplexa kedjor"
+slug: "klitiker-i-negativa-och-komplexa-kedjor"
+module: "CLI"
+wave: 2
+prerequisites: ["IT-CLI-01","IT-CLI-02"]
+depth: "Grund till fördjupning"
+status: "drafted"
+claimIds: ["IT-CLI-14-C001","IT-CLI-14-C002","IT-CLI-14-C003"]
+sources: ["SRC-SERIANNI-1989","SRC-TRECCANI-CLITICI","SRC-GGIC","SRC-MAIDEN-2007"]
+review:
+  linguistic: "internal-review"
+  reviewer: "AI-Assistant"
+  date: "2026-11-08"
+---
+
+# Klitiker i negativa och komplexa kedjor
+
+Placeringen av klitiska pronomen styrs av rigorösa distributionsregler i förhållande till verbkärnan. När en sats negeras, eller när negation samverkar med komplexa verbkedjor, infinitiver och negativa polaritetselement (*mai, nessuno, niente*), uppstår specifika strukturella krav. Denna artikel behandlar negationens fasta placering före proklitiska klitiker, positionsvalet vid nekande imperativ, samt arkitekturen hos negativa kedjor med multipla bestämningar.
+
+## 1. Situation: När och varför fenomenet uppstår
+
+När en jakande italiensk sats med proklitiskt pronomen eller kluster:
+$$\text{Me lo dici.}\quad (\text{"Du säger det till mig."})$$
+skall negeras, infogas negationspartikeln *non*. I italiensk morfosyntax kan *non* aldrig placeras mellan klitikan och verbet, och inte heller efter verbet. Negationen föregår obligatoriskt hela det klitiska klustret:
+$$\mathbf{Non\ me\ lo\ dici.}$$
+
+Ytterligare komplexitet uppstår i konstruktioner med nekande imperativ (*non fare*), där klitikan har två konkurrerande positioner, samt i satser med flerfaldig negation (*non me lo dà mai nessuno*), där ordföljden inte får brytas.
+
+## 2. Kärnregel
+
+1. **Preklitisk placering av *non*:** Negationspartikeln *non* föregår alltid proklitiska pronomen och kluster vid finita verb:
+   $$\mathbf{non} + \text{klitika / kluster} + \text{finit verb}$$
+   Konstruktioner som *\*Me non lo dici* eller *\*Me lo non dici* är absolut ogrammatiska.
+2. **Positionsfrihet vid nekande imperativ (2:a person singular):** Negativt imperativ i *tu*-formen bildas med *non* + infinitiv. Här har talaren frihet att välja mellan proklis och enklis:
+   - **Proklis (före infinitiven):** $\mathbf{Non\ lo\ fare!}$
+   - **Enklis (på infinitiven med apokope av -e):** $\mathbf{Non\ farlo!}$
+   Båda konstruktionerna är fullständigt likvärdiga i standardnormen.
+3. **Placering vid negation och modala verbkedjor:** I sammansättningar med hjälpverb (*potere, dovere, volere*) och infinitiv har klitikan samma klättringsmöjligheter som i jakande satser, men *non* står alltid först:
+   - Med klitisk klättring: $\mathbf{Non\ te\ lo\ posso\ dire.}$
+   - Utan klättring (enklis): $\mathbf{Non\ posso\ dirtelo.}$
+4. **Strikthet vid multipla negativa element:** När satsen rymmer negativa polaritetselement som *mai* (aldrig), *nessuno* (ingen), *niente* (inget) eller *affatto* (alls inte), kvarstannar klitikan omedelbart intill *non*:
+   $$\mathbf{Non\ glielo\ ha\ mai\ detto\ nessuno.}$$
+
+## 3. Analyserat grundexempel
+
+Vi analyserar en nekande sats med modalt hjälpverb och klusterklättring:
+
+$$\mathbf{Non\ te\ lo\ posso\ rivelare\ fino\ a\ domani.}$$
+
+```
+[Non]           Satsnegation (öppnar predikatsramen)
+[te]            Dativpronomen i kombinationsform (ti -> te)
+[lo]            Direkt ackusativobjekt
+[posso]         Finit modalt verb (potere, 1:a person singular presens)
+[rivelare]      Huvudverb i infinitiv
+[fino a domani] Temporalt prepositionsadverbial
+```
+
+Klustret *te lo* är placerat i proklis före det modala verbet *posso*. Negationen *non* står initialt och sluter klustret tätt intill verbet. Alternativet med enklis vore *Non posso rivelartelo fino a domani*, vilket har identisk propositionell betydelse.
+
+## 4. Morfologiska och syntaktiska varianter
+
+Positionsmönstren vid negation sammanfattas i nedanstående matris:
+
+| Konstruktionstyp | Standardvariant A (Proklis / Klättring) | Standardvariant B (Enklis) | Ogrammatisk struktur |
+| :--- | :--- | :--- | :--- |
+| **Finit verb (Indikativ)** | *Non lo so.* | — (Enklis förbjuden) | *\*Lo non so / \*So non lo* |
+| **Kombinerat kluster** | *Non glielo diciamo.* | — (Enklis förbjuden) | *\*Glielo non diciamo* |
+| **Nekande imperativ (*tu*)** | *Non lo fare!* | *Non farlo!* | *\*Non fa'lo!* |
+| **Nekande imperativ (*voi*)** | — | *Non fatelo!* | *\*Non lo fate!* (uppfattas som indikativ) |
+| **Modal kedja** | *Non me lo vuoi dare.* | *Non vuoi darmelo.* | *\*Non vuoi me lo dare* |
+| **Gerundium** | — | *Pur non sapendolo...* | *\*Pur non lo sapendo...* |
+
+Notera att vid imperativ plural (*voi*) fästs klitikan normalt enklitiskt (*Non fatelo!*). Placeras klitikan framför verbet (*Non lo fate!*) tolkas satsen primärt som en påståendesats i indikativ ("Ni gör det inte"), även om den i informellt tal ibland används uppmanande.
+
+## 5. Grammatiska kontraster och minimala par
+
+Följande minimala par tydliggör skillnaderna i negativ syntax:
+
+- **Jakande vs nekande imperativ (*tu*):**  
+  Jakande (endast enklis): *Fallo subito!* (Konsonantgeminering).  
+  Nekande (valfri proklis eller enklis): *Non farlo!* eller *Non lo fare!* (Ingen konsonantgeminering).
+- **Proklis vs intern placering i modal kedja:**  
+  *Non **lo devo** chiamare.* (Klitisk klättring, klitikan knuten till *devo*).  
+  *Non devo **chiamarlo**.* (Enklis på infinitiven).  
+  *\*Non devo lo chiamare.* (Strikt ogrammatiskt: klitika kan aldrig stå obunden före en infinitiv efter modalt verb).
+- **Enkel vs multipel negation med klitika:**  
+  *Non **glielo** dico.* ("Jag säger det inte till honom").  
+  *Non **glielo** dico **mai**.* ("Jag säger det aldrig till honom").  
+  *Nessuno **glielo** dice.* (När *nessuno* står före verbet bortfaller *non*, men *glielo* förblir omedelbart framför verbet).
+
+## 6. Konstruktionsmönster och formellt register
+
+I modern litterär och journalistisk italienska är valet mellan *non lo fare* och *non farlo* huvudsakligen rytmiskt och stilistiskt:
+- *Non farlo* uppfattas ofta som mer direkt, syntetiskt och kraftfullt i talad dialog.
+- *Non lo fare* ger en något mjukare rytm och föredras ofta när infinitiven är lång eller fonetiskt tung (*Non lo considerare un errore* snarare än *Non considerarlo un errore*).
+
+I infinitivkonstruktioner med prepositioner (*per, di, a*) är enklis den helt dominerande normen:
+- *Ti prego di **non farlo**.* (Normalt och vårdat).
+- *Ti prego di **non lo fare**.* (Förekommer i vardagligt tal men undviks i formell skrift).
+
+## 7. Vanliga fel och pedagogiska fallgropar
+
+1. **Negation mellan klitika och verb:**  
+   - *Fel:* \**Ti non credo.*  
+   - *Korrekt:* **Non ti credo.** (*Non* måste alltid stå före klitikan).
+2. **Klitika mellan modalt verb och infinitiv:**  
+   - *Fel:* \**Non posso ti aiutare.*  
+   - *Korrekt:* **Non ti posso aiutare** eller **Non posso aiutarti.**
+3. **Felaktig form vid nekande imperativ (*tu*):**  
+   - *Fel:* \**Non mangialo!* (med böjd imperativform *mangia*).  
+   - *Korrekt:* **Non mangiarlo!** eller **Non lo mangiare!** (negativt imperativ i singular kräver alltid infinitiv).
+4. **Felaktig ordföljd vid föranställt negativt subjekt:**  
+   - *Fel:* \**Nessuno non me lo ha detto.* (Dubbel negation med *non* efter preverbalt *nessuno*).  
+   - *Korrekt:* **Nessuno me lo ha detto.** (Står *nessuno* före verbet ska *non* strykas, men klustret *me lo* behåller sin plats).
+
+## 8. Svensk kontrast
+
+På svenska placeras negationen "inte" efter det finita verbet i huvudsats, och pronomen följer oftast efter verbet och negationen:
+- Svenska: "Jag ger det inte till dig." (Subjekt – Verb – Negation – Objekt).
+- Italienska: *Non te lo do.* (Negation – Klitika/Kluster – Verb).
+
+I bisatser kastar svenskan om ordföljden ("...att jag inte ger dig det"), vilket liknar den italienska ordningen *non te lo do*, men på svenska står pronomenet "det" fortfarande efter negationen och subjektet.
+
+Vid nekande uppmaningar skiljer sig strukturerna markant:
+- Svenska: "Gör det inte!" (Verb – Objekt – Negation).
+- Italienska: *Non farlo!* (Negation – Infinitiv+Objekt) eller *Non lo fare!* (Negation – Objekt – Infinitiv).
+
+## 9. Praktiska övningar
+
+Kontrollera dina färdigheter i negativa klitikakedjor:
+- Genomför uppgift `IT-CLI-14-Q001` för att testa ordföljden med negation och kluster.
+- Genomför uppgift `IT-CLI-14-Q002` för att öva de två varianterna vid nekande imperativ.
+
+## 10. Sammanfattning och källor
+
+- Negationspartikeln *non* står alltid omedelbart före proklitiska pronomen och kluster (*non me lo dire*).
+- Vid nekande imperativ i 2:a person singular (*tu*) kan klitikan antingen stå proklitiskt mellan *non* och infinitiven (*non lo fare*) eller enklitiskt sammanskriven med infinitiven (*non farlo*).
+- I modala verbkedjor placeras *non* initialt, varefter klitikan antingen klättrar före hjälpverbet (*non lo posso fare*) eller fästs på infinitiven (*non posso farlo*).
+- När *nessuno* eller *niente* står före verbet bortfaller *non*, men klitikan stannar kvar direkt före verbet (*nessuno lo sa*).
+
+Källor:
+- **Serianni (1989)**: *Grammatica italiana*, kap. VII (§§ 19, 23).
+- **Treccani (Enciclopedia dell'Italiano)**: *Pronomi clitici*, avsnitt om *negazione*.
+- **GGIC (Renzi, Salvi & Cardinaletti)**: *Grande grammatica italiana di consultazione*, Vol. I, s. 595–597.
+- **Maiden & Robustelli (2007)**: *A Reference Grammar of Modern Italian*, s. 120.
