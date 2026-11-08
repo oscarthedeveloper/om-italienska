@@ -581,6 +581,56 @@ html, body { margin: 0; padding: 0; background: #f8f5ed; color: #222220; }
   border-color: var(--oi-red);
 }
 
+/* Utbyggnad D7: Dedikerad mörk läspalett (Designplan §7) & Utskrifts-/PDF-utgåva (Designplan §8) */
+#oi-home-study[data-theme="dark"] {
+  --oi-bg: #141311;
+  --oi-paper: #1e1d1a;
+  --oi-ink: #ece7dd;
+  --oi-muted: #aba498;
+  --oi-red: #f2685c;
+  --oi-rule: #ece7dd33;
+  background: #141311;
+  color: #ece7dd;
+}
+#oi-home-study[data-theme="dark"] .oi-page {
+  background: #1e1d1a;
+  color: #ece7dd;
+}
+#oi-home-study[data-theme="dark"] .oi-book-table th {
+  background: #282622;
+  color: #ece7dd;
+  border-bottom-color: #ece7dd66;
+}
+#oi-home-study[data-theme="dark"] .oi-book-table td {
+  border-bottom-color: #ece7dd22;
+}
+#oi-home-study[data-theme="dark"] .oi-sv-toggle-box,
+#oi-home-study[data-theme="dark"] .oi-book-exercise,
+#oi-home-study[data-theme="dark"] .oi-table-modal {
+  background: #252420;
+  color: #ece7dd;
+  border-color: #ece7dd44;
+}
+#oi-home-study[data-theme="dark"] .oi-pilot-bar button {
+  background: #252420;
+  color: #ece7dd;
+}
+@media print {
+  #oi-home-study .oi-top,
+  #oi-home-study .oi-reader-toolbar,
+  #oi-home-study .oi-controlbar,
+  #oi-home-study .oi-shortcuts,
+  #oi-home-study .oi-pilot-bar,
+  #oi-home-study #oi-toc {
+    display: none !important;
+  }
+  #oi-home-study .oi-book {
+    box-shadow: none !important;
+    max-width: 100% !important;
+    border: 0.5pt solid #000 !important;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -669,12 +719,12 @@ html, body { margin: 0; padding: 0; background: #f8f5ed; color: #222220; }
       </div>
 
       <div class="oi-home-tools">
-        <details><summary>Verbdrillen <span>Verbformer</span></summary><p>Presens · Dåtid · Framtid · Modus</p></details>
-        <details><summary>Konstruktionsdrillen <span>Val och rektion</span></summary><p>Artiklar · Pronomen · Hjälpverb · Prepositioner</p></details>
-        <details><summary>Meningsbygget <span>Syntax</span></summary><p>Ordföljd · Klitiker · Bisatser</p></details>
-        <details><summary>Tabellpusslet <span>Böjning</span></summary><p>Artiklar · Adjektiv · Verb</p></details>
-        <details><summary>Glosdrillen <span>Ord och uttryck</span></summary><p>Tematiska ordlistor · Konstruktioner · Uttryck</p></details>
-        <details><summary>Repetition <span>Öva igen</span></summary><p>Återkom till tidigare övningar.</p></details>
+        <details><summary data-workshop-tool="0">Verbdrillen <span>Verbformer</span></summary><p>Presens · Dåtid · Framtid · Modus — klicka för att ladda verbfrågor ovan.</p></details>
+        <details><summary data-workshop-tool="3">Konstruktionsdrillen <span>Val och rektion</span></summary><p>Artiklar · Pronomen · Hjälpverb · Prepositioner — klicka för att öva hjälpverb och rektion.</p></details>
+        <details><summary data-workshop-tool="4">Meningsbygget <span>Syntax</span></summary><p>Ordföljd · Klitiker · Bisatser — klicka för att öva klitikaplacering och dislokation.</p></details>
+        <details><summary data-workshop-tool="1">Tabellpusslet <span>Böjning</span></summary><p>Artiklar · Adjektiv · Verb — klicka för att öva artikel- och nominalparadigm.</p></details>
+        <details><summary data-workshop-tool="2">Glosdrillen <span>Ord och uttryck</span></summary><p>Tematiska ordlistor · Konstruktioner · Uttryck — klicka för att växla övning.</p></details>
+        <details><summary data-workshop-tool="0">Repetition <span>Öva igen</span></summary><p>Återkom till tidigare övningar ur verkets 778 diagnostiska uppgifter.</p></details>
       </div>
     </section>
 
@@ -727,6 +777,8 @@ html, body { margin: 0; padding: 0; background: #f8f5ed; color: #222220; }
       <button type="button" data-read-mode-btn="flow" aria-pressed="false">Löpande läsning</button>
       <button type="button" id="oi-scale-down" aria-label="Minska textstorlek">A−</button>
       <button type="button" id="oi-scale-up" aria-label="Öka textstorlek">A+</button>
+      <button type="button" id="oi-theme-toggle" aria-pressed="false" aria-label="Växla mörkt läsläge">Mörkt läge ☾</button>
+      <button type="button" id="oi-print-spread" aria-label="Skriv ut eller spara som PDF">Utskrift / PDF ⎙</button>
       <button type="button" id="oi-share-link" aria-label="Kopiera delningslänk till aktuell boksida">Dela länk 🔗</button>
     </div>
   </div>
@@ -1525,6 +1577,12 @@ root.addEventListener('click', e => {
     requestAnimationFrame(() => root.querySelector('#' + jump.dataset.homeScroll)?.scrollIntoView({ block: 'start', behavior: 'instant' }));
     return;
   }
+  const toolSummary = e.target.closest('[data-workshop-tool]');
+  if (toolSummary) {
+    homeState.question = (+toolSummary.dataset.workshopTool) % homeQuestions.length;
+    homeState.answer = null;
+    renderHomeQuestion();
+  }
   const button = e.target.closest('button');
   if (!button) return;
 
@@ -1643,6 +1701,17 @@ root.addEventListener('click', e => {
   if (button.id === 'oi-scale-up') {
     state.microScale = Math.min(1.28, +(state.microScale + 0.06).toFixed(2));
     render();
+    return;
+  }
+  if (button.id === 'oi-theme-toggle') {
+    const isDark = root.dataset.theme === 'dark';
+    root.dataset.theme = isDark ? 'light' : 'dark';
+    button.setAttribute('aria-pressed', String(!isDark));
+    button.textContent = !isDark ? 'Ljust läge ☀' : 'Mörkt läge ☾';
+    return;
+  }
+  if (button.id === 'oi-print-spread') {
+    if (window.print) window.print();
     return;
   }
   if (button.id === 'oi-share-link') {
