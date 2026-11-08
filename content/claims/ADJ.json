@@ -670,6 +670,672 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-ADJ-07-C001",
+      "articleId": "IT-ADJ-07",
+      "statement": "Komparativ av överlägsenhet och underlägsenhet bildas analytiskt med adverben più respektive meno framför adjektivet, medan likhetskomparativ bildas med tanto... quanto eller così... come där första ledet kan utelämnas.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "komparativbildning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.85-95",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-COMPARATIVO",
+          "locator": "Paragrafo 1",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-07-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-07-C002",
+      "articleId": "IT-ADJ-07",
+      "statement": "Jämförelsepartikeln di (ofta artikulerad) introducerar det andra jämförelseledet när detta är ett ensamt substantiv eller pronomen utan preposition (Mario è più alto di me; Roma è più grande di Firenze).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "jämförelsepartikeln di"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.96-102",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-07-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-07-C003",
+      "articleId": "IT-ADJ-07",
+      "statement": "Jämförelsepartikeln che används obligatoriskt vid jämförelse mellan två adjektiv knutna till samma subjekt (più furbo che intelligente), två verb (meglio viaggiare che restare), två prepositionsfraser eller två substantiv i relation till samma verb (beve più vino che acqua).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "jämförelsepartikeln che"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.103-108",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.5",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-07-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-08-C001",
+      "articleId": "IT-ADJ-08",
+      "statement": "Relativ superlativ bildas genom att foga bestämd artikel till komparativen (il più bello, la meno cara) med referensgruppen introducerad av di eller tra/fra.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "relativ superlativ"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.110-118",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-COMPARATIVO",
+          "locator": "Superlativo relativo",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-08-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-08-C002",
+      "articleId": "IT-ADJ-08",
+      "statement": "Absolut superlativ bildas syntetiskt genom suffixet -issimo (-a, -i, -e) som fogas till adjektivets konsonantstam med bevarande av velarljud med h (ricchissimo, larghissimo).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "absolut superlativ på -issimo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.119-128",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-08-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-08-C003",
+      "articleId": "IT-ADJ-08",
+      "statement": "Absolut superlativ kan även bildas med latinska suffix på -errimo (celeberrimo, integerrimo, miserrimo, acerrimo) samt prefixförstärkningar som stra-, arci-, ultra-, sovra-, super-, iper-.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "alternativa absoluta superlativformer"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.129-138",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.6",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-08-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-09-C001",
+      "articleId": "IT-ADJ-09",
+      "statement": "Adjektiven buono, cattivo, grande och piccolo har ärvt organiska syntetiska komparativ- och superlativformer från latin: migliore/ottimo, peggiore/pessimo, maggiore/massimo, minore/minimo.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "organiska komparativ och superlativ"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.140-148",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-COMPARATIVO",
+          "locator": "Forme organiche",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-09-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-09-C002",
+      "articleId": "IT-ADJ-09",
+      "statement": "De organiska formerna skiljer sig semantiskt från de analytiska: maggiore och minore används företrädesvis om ålder och abstrakt betydelse, medan più grande och più piccolo används om konkret fysisk dimension.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "organisk kontra analytisk gradböjning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.145",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.7",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-09-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-09-C003",
+      "articleId": "IT-ADJ-09",
+      "statement": "Adjektiven alto och basso bevarar de latinska komparativ- och superlativrötterna superiore/sommo (supremo) och inferiore/infimo, vilka i modern italienska huvudsakligen fungerar som självständiga lexikala enheter.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "superiore/inferiore och sommo/infimo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.150-155",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-09-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-10-C001",
+      "articleId": "IT-ADJ-10",
+      "statement": "Ett flertal italienska adjektiv har syntaktisk valens och kräver ett prepositionsstyrt komplement (reggenza aggettivale) för att fullborda sin semantiska fras.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "adjektivens valens och komplement"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-10-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-10-C002",
+      "articleId": "IT-ADJ-10",
+      "statement": "Prepositionsvalet styrs lexikalt av adjektivet: di uttrycker innehåll, orsak eller relation (pieno, fiero, contento); a uttrycker riktning, disposition eller ändamål (pronto, adatto, utile); per och in uttrycker skäl respektive kompetensområde (famoso per, esperto in).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "prepositionsval vid adjektiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.160-168",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-10-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-10-C003",
+      "articleId": "IT-ADJ-10",
+      "statement": "Klausala komplement till adjektiv styrs antingen som infinitiv med preposition vid subjektsidentitet (felice di partire) eller som finit bisats med konjunktiv efter che vid subjektsväxling (felice che tu parta).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "klausala komplement till adjektiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XIV.50-55",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-10-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-11-C001",
+      "articleId": "IT-ADJ-11",
+      "statement": "När flera adjektiv modifierar samma substantiv regleras deras relativa ordning av semantisk klass: relationella och klassificerande adjektiv placeras närmast substantivet, medan kvalificerande och värderande adjektiv placeras perifert (una bella macchina sportiva tedesca).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "hierarkisk adjektivordning"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-11-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-11-C002",
+      "articleId": "IT-ADJ-11",
+      "statement": "Adjektiv ur samma semantiska kategori samordnas obligatoriskt med konjunktionen e eller avskiljs med kommatecken i skrift (una stanza grande e luminosa; un uomo onesto, sincero e leale).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "samordning av adjektiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.50-52",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-11-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-11-C003",
+      "articleId": "IT-ADJ-11",
+      "statement": "Kombinationen av ett föranställt och ett efterställt adjektiv (enkel klyvning) skapar en balanserad struktur där det föranställda är emotivt/värderande och det efterställda restriktivt/objektivt (una splendida giornata primaverile).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "delad adjektivposition"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.51",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-11-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-12-C001",
+      "articleId": "IT-ADJ-12",
+      "statement": "Alla italienska adjektiv kan substantiveras genom att tilldelas en bestämd eller obestämd artikel, varvid de övertar positionen som självständigt nominalt huvudord (i ricchi, i giovani, un saggio).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "substantivering av adjektiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.170-178",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.2",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-12-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-12-C002",
+      "articleId": "IT-ADJ-12",
+      "statement": "Konstruktionen med maskulin bestämd artikel i singularis plus adjektiv (il + aggettivo) fungerar som en abstrakt neutral referens som betecknar egenskapens essens eller företeelse (il bello della vita, il difficile è cominciare).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "abstrakt neutral substantivering (il + adj)"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.174",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kap. 3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-12-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-ADJ-12-C003",
+      "articleId": "IT-ADJ-12",
+      "statement": "Vid nominal ellips utelämnas ett i kontexten givet substantiv, varvid adjektivet ensamt realiserar nominalfrasen och kongruerar i genus och numerus med det anaforiskt underförstådda huvudordet (Hai visto le camicie? Preferisco quella rossa).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "nominal ellips"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol II, kap. 2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.8",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-ADJ-12-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

@@ -860,6 +860,23 @@
         "IT-ADJ-04",
         "IT-ADJ-06"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-COMPARATIVO",
+      "type": "encyclopedia-entry",
+      "title": "Comparazione e superlativo",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Luca Serianni",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/comparazione_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-08",
+      "relevantTo": [
+        "IT-ADJ-07",
+        "IT-ADJ-08",
+        "IT-ADJ-09"
+      ]
     }
   ]
 }

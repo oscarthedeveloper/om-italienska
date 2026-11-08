@@ -342,6 +342,350 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "exampleId": "IT-ADJ-07-EX001",
+      "articleId": "IT-ADJ-07",
+      "claimIds": [
+        "IT-ADJ-07-C001",
+        "IT-ADJ-07-C002"
+      ],
+      "italian": "Luca è più alto di Marco, ma è meno veloce di suo fratello.",
+      "swedish": "Luca är längre än Marco, men han är mindre snabb än sin bror.",
+      "analysis": "più alto di Marco / meno veloce di suo fratello. Jämförelsepartikeln di framför egennamn och substantiv.",
+      "context": "Klassisk komparativ med di.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-07-EX002",
+      "articleId": "IT-ADJ-07",
+      "claimIds": [
+        "IT-ADJ-07-C001"
+      ],
+      "italian": "Questa stanza è tanto luminosa quanto accogliente.",
+      "swedish": "Detta rum är lika ljust som det är trivsamt.",
+      "analysis": "tanto... quanto uttrycker likhetskomparativ mellan två egenskaper.",
+      "context": "Likhetskomparativ med korrelat.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-07-EX003",
+      "articleId": "IT-ADJ-07",
+      "claimIds": [
+        "IT-ADJ-07-C003"
+      ],
+      "italian": "Quel ragazzo è più fortunato che bravo, e beve più vino che acqua.",
+      "swedish": "Den där pojken har mer tur än skicklighet, och han dricker mer vin än vatten.",
+      "analysis": "più fortunato che bravo (två adjektiv); più vino che acqua (två substantiv till samma predikat). Che är obligatoriskt.",
+      "context": "Obligatorisk användning av partikeln che.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-08-EX001",
+      "articleId": "IT-ADJ-08",
+      "claimIds": [
+        "IT-ADJ-08-C001"
+      ],
+      "italian": "Roma è la città più affascinante d'Italia e la più antica d'Europa.",
+      "swedish": "Rom är den mest fascinerande staden i Italien och den äldsta i Europa.",
+      "analysis": "la città più affascinante d'Italia. Relativ superlativ med referensgruppen introducerad av d'Italia.",
+      "context": "Relativ superlativ i geografisk kontext.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-08-EX002",
+      "articleId": "IT-ADJ-08",
+      "claimIds": [
+        "IT-ADJ-08-C002"
+      ],
+      "italian": "È una proposta interessantissima avanzata da un uomo ricchissimo.",
+      "swedish": "Det är ett ytterst intressant förslag framlagt av en mycket rik man.",
+      "analysis": "interessantissima och ricchissimo (med inskjutet h framför -issimo) visar absolut superlativ på -issimo.",
+      "context": "Absolut superlativ på -issimo.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-08-EX003",
+      "articleId": "IT-ADJ-08",
+      "claimIds": [
+        "IT-ADJ-08-C003"
+      ],
+      "italian": "Un celeberrimo artista ha inaugurato una mostra straordinaria e un evento arcifamoso.",
+      "swedish": "En mycket berömd konstnär har invigt en extraordinär utställning och ett vida beryktat evenemang.",
+      "analysis": "celeberrimo (-errimo ur latinets celeber); arcifamoso (prefixförstärkning med arci-).",
+      "context": "Latinska superlativer och prefixförstärkning.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-09-EX001",
+      "articleId": "IT-ADJ-09",
+      "claimIds": [
+        "IT-ADJ-09-C001"
+      ],
+      "italian": "Questo vino è migliore di quello, ed è davvero un ottimo prodotto.",
+      "swedish": "Det här vinet är bättre än det där, och det är verkligen en utmärkt produkt.",
+      "analysis": "migliore (organisk komparativ av buono); ottimo (organisk superlativ av buono).",
+      "context": "Organiska former av buono.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-09-EX002",
+      "articleId": "IT-ADJ-09",
+      "claimIds": [
+        "IT-ADJ-09-C002"
+      ],
+      "italian": "Mio fratello maggiore vive in una casa più grande della mia.",
+      "swedish": "Min äldre bror bor i ett hus som är större än mitt.",
+      "analysis": "maggiore om ålder; più grande om fysisk rumsyta. Semantisk differentiering.",
+      "context": "Kontrast mellan organisk och analytisk form hos grande.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-09-EX003",
+      "articleId": "IT-ADJ-09",
+      "claimIds": [
+        "IT-ADJ-09-C003"
+      ],
+      "italian": "La qualità di questo tessuto è di gran lunga superiore alla media.",
+      "swedish": "Kvaliteten på det här tyget är vida överlägsen genomsnittet.",
+      "analysis": "superiore som abstrakt relationsadjektiv knutet till komplement med a (alla media).",
+      "context": "Superiore i abstrakt och formell kontext.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-10-EX001",
+      "articleId": "IT-ADJ-10",
+      "claimIds": [
+        "IT-ADJ-10-C001",
+        "IT-ADJ-10-C002"
+      ],
+      "italian": "Il professore è molto fiero dei suoi studenti e contento del loro lavoro.",
+      "swedish": "Professorn är mycket stolt över sina studenter och nöjd med deras arbete.",
+      "analysis": "fiero di / contento di. Prepositionen di styrs obligatoriskt av båda adjektiven.",
+      "context": "Adjektiv med prepositionskomplement på di.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-10-EX002",
+      "articleId": "IT-ADJ-10",
+      "claimIds": [
+        "IT-ADJ-10-C002"
+      ],
+      "italian": "Questo corso è utile a migliorare la pronuncia ed è adatto a tutti.",
+      "swedish": "Den här kursen är nyttig för att förbättra uttalet och passar för alla.",
+      "analysis": "utile a / adatto a. Prepositionen a introducerar infinitiv eller substantiv.",
+      "context": "Adjektiv med prepositionskomplement på a.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-10-EX003",
+      "articleId": "IT-ADJ-10",
+      "claimIds": [
+        "IT-ADJ-10-C003"
+      ],
+      "italian": "Siamo felici di essere qui, ma siamo sorpresi che Mario non sia ancora arrivato.",
+      "swedish": "Vi är glada över att vara här, men vi är förvånade över att Mario ännu inte har kommit.",
+      "analysis": "felici di essere (infinitiv vid samma subjekt); sorpresi che non sia arrivato (konjunktiv vid subjektsväxling).",
+      "context": "Klausala komplement till adjektiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-11-EX001",
+      "articleId": "IT-ADJ-11",
+      "claimIds": [
+        "IT-ADJ-11-C001"
+      ],
+      "italian": "Ha comprato una bella macchina sportiva tedesca per viaggiare in Europa.",
+      "swedish": "Han köpte en vacker tysk sportbil för att resa i Europa.",
+      "analysis": "bella (föranställt, värderande) + macchina + sportiva (relationellt) + tedesca (nationalitet). Hierarkisk struktur.",
+      "context": "Hierarkisk adjektivordning i nominalfrasen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-11-EX002",
+      "articleId": "IT-ADJ-11",
+      "claimIds": [
+        "IT-ADJ-11-C002"
+      ],
+      "italian": "Abbiamo affittato una casa grande, accogliente e silenziosa in riva al lago.",
+      "swedish": "Vi har hyrt ett stort, trivsamt och tyst hus vid sjöstranden.",
+      "analysis": "grande, accogliente e silenziosa. Samordning med kommatecken och konjunktionen e mellan adjektiv av samma klass.",
+      "context": "Samordning av flera efterställda adjektiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-11-EX003",
+      "articleId": "IT-ADJ-11",
+      "claimIds": [
+        "IT-ADJ-11-C003"
+      ],
+      "italian": "Un lungo dibattito parlamentare ha preceduto il voto finale.",
+      "swedish": "En lång parlamentsdebatt föregick den slutliga omröstningen.",
+      "analysis": "lungo (föranställt, kvalitativt) + dibattito + parlamentare (efterställt, relationellt).",
+      "context": "Delad adjektivposition före och efter huvudordet.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-12-EX001",
+      "articleId": "IT-ADJ-12",
+      "claimIds": [
+        "IT-ADJ-12-C001"
+      ],
+      "italian": "I giovani e gli anziani si sono confrontati pacificamente durante l'assemblea.",
+      "swedish": "De unga och de äldre samtalade fredligt under mötet.",
+      "analysis": "i giovani, gli anziani. Adjektiv substantiverade med bestämd artikel i plural för personreferens.",
+      "context": "Substantivering av adjektiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-12-EX002",
+      "articleId": "IT-ADJ-12",
+      "claimIds": [
+        "IT-ADJ-12-C002"
+      ],
+      "italian": "Il bello di questa città è che unisce la storia antica alla modernità.",
+      "swedish": "Det fina med den här staden är att den förenar den antika historien med moderniteten.",
+      "analysis": "il bello. Maskulin bestämd artikel singular med adjektiv bildar ett abstrakt neutralt begrepp.",
+      "context": "Abstrakt neutral substantivering (il + aggettivo).",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-ADJ-12-EX003",
+      "articleId": "IT-ADJ-12",
+      "claimIds": [
+        "IT-ADJ-12-C003"
+      ],
+      "italian": "Tra tutte queste cravatte, io scelgo quella blu e tu prendi quella nera.",
+      "swedish": "Bland alla dessa slipsar väljer jag den blå och du tar den svarta.",
+      "analysis": "quella blu, quella nera. Nominal ellips där substantivet cravatta utelämnas men styr kongruensen.",
+      "context": "Nominal ellips med anaforisk referens.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

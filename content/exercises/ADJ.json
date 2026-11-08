@@ -349,6 +349,354 @@
       ],
       "solution": "En relation till bas-substantivet 'presidente', motsvarande 'som utfärdas av eller rör presidenten'.",
       "explanation": "Relationella adjektiv ersätter semantiskt en genitivfras eller prepositionsfras med det underliggande substantivet."
+    },
+    {
+      "exerciseId": "IT-ADJ-07-Q001",
+      "articleId": "IT-ADJ-07",
+      "claimIds": [
+        "IT-ADJ-07-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt jämförelsepartikel mellan två egenskaper.",
+      "prompt": "Vilken partikel används obligatoriskt vid jämförelse mellan två adjektiv knutna till samma subjekt: 'Marco è più furbo ___ intelligente'?",
+      "options": [
+        {
+          "text": "che",
+          "correct": true,
+          "feedback": "Korrekt! När två egenskaper hos samma subjekt jämförs krävs alltid che."
+        },
+        {
+          "text": "di",
+          "correct": false,
+          "feedback": "Fel. Di används framför ensamma substantiv eller pronomen, inte mellan två adjektiv."
+        },
+        {
+          "text": "da",
+          "correct": false,
+          "feedback": "Fel. Da är en preposition med betydelsen från/hos, inte en komparativpartikel."
+        }
+      ],
+      "solution": "che",
+      "explanation": "Vid jämförelse mellan två adjektiv, två verb eller två prepositionsfraser är partikeln che obligatorisk."
+    },
+    {
+      "exerciseId": "IT-ADJ-07-Q002",
+      "articleId": "IT-ADJ-07",
+      "claimIds": [
+        "IT-ADJ-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt partikel framför ett personnamn i komparativ.",
+      "prompt": "Vilken jämförelsepartikel krävs i meningen: 'Maria è più alta ___ Lucia'?",
+      "options": [
+        {
+          "text": "di",
+          "correct": true,
+          "feedback": "Korrekt! Framför ett ensamt substantiv eller egennamn utan preposition används di."
+        },
+        {
+          "text": "che",
+          "correct": false,
+          "feedback": "Fel. Che används inte framför enkla personnamn vid subjektjämförelse."
+        },
+        {
+          "text": "come",
+          "correct": false,
+          "feedback": "Fel. Come används vid likhetskomparativ, inte med più."
+        }
+      ],
+      "solution": "di",
+      "explanation": "Jämförelsepartikeln di introducerar det andra ledet när detta utgörs av ett substantiv eller pronomen."
+    },
+    {
+      "exerciseId": "IT-ADJ-08-Q001",
+      "articleId": "IT-ADJ-08",
+      "claimIds": [
+        "IT-ADJ-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera latinsk absolut superlativ.",
+      "prompt": "Hur bildas absolut superlativ av adjektivet 'celebre' i hög italiensk stilnorm?",
+      "options": [
+        {
+          "text": "celeberrimo",
+          "correct": true,
+          "feedback": "Korrekt! Celebre bildar absolut superlativ med det klassiska suffixet -errimo."
+        },
+        {
+          "text": "celebrissimo",
+          "correct": false,
+          "feedback": "Fel. Celebrissimo undviks i standardnormen till förmån för celeberrimo."
+        },
+        {
+          "text": "più celebre",
+          "correct": false,
+          "feedback": "Fel. Detta är komparativ, inte absolut superlativ."
+        }
+      ],
+      "solution": "celeberrimo",
+      "explanation": "Ett fåtal adjektiv på -re (celebre, integro, misero, acre) bildar absolut superlativ på -errimo."
+    },
+    {
+      "exerciseId": "IT-ADJ-08-Q002",
+      "articleId": "IT-ADJ-08",
+      "claimIds": [
+        "IT-ADJ-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm preposition vid relativ superlativ.",
+      "prompt": "Vilken preposition introducerar referensgruppen vid relativ superlativ ('Roma è la città più bella ___ mondo')?",
+      "options": [
+        {
+          "text": "del (di)",
+          "correct": true,
+          "feedback": "Korrekt! Referensgruppen introduceras av di (del mondo) eller tra/fra."
+        },
+        {
+          "text": "in",
+          "correct": false,
+          "feedback": "Fel. På italienska används di, inte in (inte *nel mondo här)."
+        },
+        {
+          "text": "a",
+          "correct": false,
+          "feedback": "Fel. Prepositionen a används inte för referensgrupp."
+        }
+      ],
+      "solution": "del (di)",
+      "explanation": "I italienskan styrs referensgruppen i en relativ superlativ av prepositionen di (eller tra/fra)."
+    },
+    {
+      "exerciseId": "IT-ADJ-09-Q001",
+      "articleId": "IT-ADJ-09",
+      "claimIds": [
+        "IT-ADJ-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt komparativform för ålder.",
+      "prompt": "Vilket uttryck föredras i italiensk standardnorm för att säga 'min äldre bror'?",
+      "options": [
+        {
+          "text": "mio fratello maggiore",
+          "correct": true,
+          "feedback": "Korrekt! Maggiore är den etablerade formen för kronologisk åldershierarki i familjerelationer."
+        },
+        {
+          "text": "mio fratello più grande",
+          "correct": false,
+          "feedback": "Fel. Più grande förekommer i vardagligt talspråk men syftar egentligen på fysisk storlek."
+        },
+        {
+          "text": "mio fratello massimo",
+          "correct": false,
+          "feedback": "Fel. Massimo är superlativ och kan inte användas som komparativ."
+        }
+      ],
+      "solution": "mio fratello maggiore",
+      "explanation": "Maggiore och minore har specialiserats i italienskan för att beteckna ålder i familjesammanhang."
+    },
+    {
+      "exerciseId": "IT-ADJ-09-Q002",
+      "articleId": "IT-ADJ-09",
+      "claimIds": [
+        "IT-ADJ-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan fysisk storlek och abstrakt betydelse.",
+      "prompt": "Hur uttrycker man på idiomatisk italienska att ett hus har större fysisk yta än ett annat?",
+      "options": [
+        {
+          "text": "Questa casa è più grande di quella.",
+          "correct": true,
+          "feedback": "Korrekt! För konkreta fysiska mått och ytor används analytiska più grande."
+        },
+        {
+          "text": "Questa casa è maggiore di quella.",
+          "correct": false,
+          "feedback": "Fel. Maggiore används för abstrakta storheter eller ålder, inte för bostadsytor."
+        },
+        {
+          "text": "Questa casa è massima di quella.",
+          "correct": false,
+          "feedback": "Fel. Massimo är absolut/relativ superlativ."
+        }
+      ],
+      "solution": "Questa casa è più grande di quella.",
+      "explanation": "Konkret fysisk storlek uttrycks med più grande, medan maggiore är förbehållet abstrakt betydelse, rang eller ålder."
+    },
+    {
+      "exerciseId": "IT-ADJ-10-Q001",
+      "articleId": "IT-ADJ-10",
+      "claimIds": [
+        "IT-ADJ-10-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera korrekt prepositionsrektion.",
+      "prompt": "Vilken preposition krävs efter adjektivet 'contento' framför ett komplement: 'Sono contento ___ risultato'?",
+      "options": [
+        {
+          "text": "del (di)",
+          "correct": true,
+          "feedback": "Korrekt! Contento styr alltid prepositionen di (contento di qualcosa)."
+        },
+        {
+          "text": "al (a)",
+          "correct": false,
+          "feedback": "Fel. Contento tar inte prepositionen a."
+        },
+        {
+          "text": "per il (per)",
+          "correct": false,
+          "feedback": "Fel. Per förekommer vardagligt men di är den kanoniska rektionen."
+        }
+      ],
+      "solution": "del (di)",
+      "explanation": "Adjektivet contento tar obligatoriskt prepositionen di för att introducera sitt komplement."
+    },
+    {
+      "exerciseId": "IT-ADJ-10-Q002",
+      "articleId": "IT-ADJ-10",
+      "claimIds": [
+        "IT-ADJ-10-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt modus efter känsloadjektiv vid subjektsväxling.",
+      "prompt": "Vilket modus krävs i bisatsen i meningen: 'Siamo felici che tu (venire) alla festa'?",
+      "options": [
+        {
+          "text": "venga (congiuntivo presente)",
+          "correct": true,
+          "feedback": "Korrekt! Känsloadjektiv som uttrycker subjektets attityd styr obligatoriskt konjunktiv vid subjektsväxling."
+        },
+        {
+          "text": "vieni (indicativo presente)",
+          "correct": false,
+          "feedback": "Fel. Indikativ är felaktigt efter felice che."
+        },
+        {
+          "text": "verrai (futuro semplice)",
+          "correct": false,
+          "feedback": "Fel. Konjunktiv krävs efter känslouttryck."
+        }
+      ],
+      "solution": "venga (congiuntivo presente)",
+      "explanation": "Efter uttryck för känslor och sinnesstämningar (essere felice, contento, triste che) krävs konjunktiv."
+    },
+    {
+      "exerciseId": "IT-ADJ-11-Q001",
+      "articleId": "IT-ADJ-11",
+      "claimIds": [
+        "IT-ADJ-11-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa ordningsföljden för flera efterställda adjektiv.",
+      "prompt": "Vilken ordning är korrekt för att kombinera ett relationellt adjektiv och ett kvalificerande adjektiv efter substantivet?",
+      "options": [
+        {
+          "text": "Substantiv + relationellt adjektiv + kvalificerande adjektiv (t.ex. 'un accordo commerciale vantaggioso').",
+          "correct": true,
+          "feedback": "Korrekt! Relationella adjektiv står alltid närmast substantivet, eftersom de bildar en tät semantisk enhet med det."
+        },
+        {
+          "text": "Substantiv + kvalificerande adjektiv + relationellt adjektiv (t.ex. '*un accordo vantaggioso commerciale').",
+          "correct": false,
+          "feedback": "Fel. Detta bryter mot den italienska syntaktiska hierarkin."
+        },
+        {
+          "text": "Ordningen är helt fri och saknar betydelse.",
+          "correct": false,
+          "feedback": "Fel. Det relationella adjektivet måste stå närmast."
+        }
+      ],
+      "solution": "Substantiv + relationellt adjektiv + kvalificerande adjektiv (t.ex. 'un accordo commerciale vantaggioso').",
+      "explanation": "Relationella adjektiv har snävare skopus och placeras direkt intill substantivet före övriga kvalificerande adjektiv."
+    },
+    {
+      "exerciseId": "IT-ADJ-11-Q002",
+      "articleId": "IT-ADJ-11",
+      "claimIds": [
+        "IT-ADJ-11-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera delad adjektivposition.",
+      "prompt": "Krävs konjunktionen 'e' mellan adjektiven i frasen 'una splendida giornata primaverile'?",
+      "options": [
+        {
+          "text": "Nej, eftersom det ena står före och det andra efter substantivet med olika funktioner.",
+          "correct": true,
+          "feedback": "Korrekt! Föranställt värderande och efterställt relationellt/restriktivt adjektiv förbinds aldrig med e."
+        },
+        {
+          "text": "Ja, det måste heta '*una splendida e giornata primaverile'.",
+          "correct": false,
+          "feedback": "Fel. Konjunktionen kan inte placeras framför substantivet."
+        },
+        {
+          "text": "Ja, det måste finnas ett bindestreck.",
+          "correct": false,
+          "feedback": "Fel. Inget bindestreck används här."
+        }
+      ],
+      "solution": "Nej, eftersom det ena står före och det andra efter substantivet med olika funktioner.",
+      "explanation": "Vid delad position (ett adjektiv före och ett efter substantivet) samordnas de inte med konjunktion."
+    },
+    {
+      "exerciseId": "IT-ADJ-12-Q001",
+      "articleId": "IT-ADJ-12",
+      "claimIds": [
+        "IT-ADJ-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm funktionen hos 'il + aggettivo'.",
+      "prompt": "Vad uttrycker konstruktionen 'il bello' i meningen 'Il bello della musica è che unisce le persone'?",
+      "options": [
+        {
+          "text": "Ett abstrakt neutralt begrepp som betecknar egenskapens essens ('det fina / tjusningen').",
+          "correct": true,
+          "feedback": "Korrekt! Bestämd maskulin artikel med adjektiv bildar abstrakta nominaliseringar."
+        },
+        {
+          "text": "En specifik vacker man.",
+          "correct": false,
+          "feedback": "Fel. I denna kontext är det en abstrakt neutral företeelse."
+        },
+        {
+          "text": "Ett adverb.",
+          "correct": false,
+          "feedback": "Fel. Det fungerar som subjekt i satsen."
+        }
+      ],
+      "solution": "Ett abstrakt neutralt begrepp som betecknar egenskapens essens ('det fina / tjusningen').",
+      "explanation": "Il + adjektiv i singularis fungerar som italienskans motsvarighet till neutral abstrakt substantivering ('det goda', 'det sanna')."
+    },
+    {
+      "exerciseId": "IT-ADJ-12-Q002",
+      "articleId": "IT-ADJ-12",
+      "claimIds": [
+        "IT-ADJ-12-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa kongruens vid nominal ellips.",
+      "prompt": "Hur böjs adjektivet vid nominal ellips i meningen: 'Tra queste due borse, prendo quella più (economico)'?",
+      "options": [
+        {
+          "text": "economica (femininum singular)",
+          "correct": true,
+          "feedback": "Korrekt! Eftersom det underförstådda substantivet är borsa (femininum singular) kongruerar adjektivet till economica."
+        },
+        {
+          "text": "economico (maskulinum singular)",
+          "correct": false,
+          "feedback": "Fel. Kongruensen styrs av det utelämnade feminina substantivet."
+        },
+        {
+          "text": "economici (maskulinum plural)",
+          "correct": false,
+          "feedback": "Fel. Quella är singular."
+        }
+      ],
+      "solution": "economica (femininum singular)",
+      "explanation": "Vid nominal ellips behåller adjektivet full kongruens i genus och numerus med det utelämnade anaforiska substantivet."
     }
   ]
 }
