@@ -344,6 +344,350 @@
       ],
       "solution": "bestämd artikel + cui + substantiv (la cui idea)",
       "explanation": "Italienskan kräver strikt formeln: [bestämd artikel] + cui + [substantiv], t.ex. 'la cui idea', 'il cui valore', 'i cui figli'."
+    },
+    {
+      "exerciseId": "IT-REL-06-Q001",
+      "articleId": "IT-REL-06",
+      "claimIds": [
+        "IT-REL-06-C001",
+        "IT-REL-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj den stilistiskt och normativt mest korrekta formen i formell skrift.",
+      "prompt": "Vilken formulering föredras i vårdad italiensk skriftstandard vid en abstrakt antecedent: «Ci troviamo in una situazione [...] è necessario mantenere la calma»?",
+      "options": [
+        {
+          "text": "in cui (eller: nella quale)",
+          "correct": true,
+          "feedback": "Korrekt! Vid abstrakta och metaforiska antecedenter som situazione föredrar formell standard in cui eller nella quale framför dove."
+        },
+        {
+          "text": "dove (fullt acceptabelt i ledigt språk, men avråds i strikt formell skrift)",
+          "correct": false,
+          "feedback": "Felaktigt. Dove bör i formell stil reserveras för fysiska, spatiala platser."
+        },
+        {
+          "text": "a cui",
+          "correct": false,
+          "feedback": "Felaktigt. Situazione är inte ett dativkomplement här; man befinner sig i en situation (in cui)."
+        },
+        {
+          "text": "di cui",
+          "correct": false,
+          "feedback": "Felaktigt. Di cui uttrycker genitiv eller samtalsämne, inte det abstrakta ramverket."
+        }
+      ],
+      "solution": "in cui (eller: nella quale)",
+      "explanation": "Medan 'dove' är mycket frekvent vid abstrakta antecedenter i talspråk ('la situazione dove...'), kräver vårdad skriftnorm 'in cui' eller 'nella quale'."
+    },
+    {
+      "exerciseId": "IT-REL-06-Q002",
+      "articleId": "IT-REL-06",
+      "claimIds": [
+        "IT-REL-06-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera betydelse och register för det relativa adverbet ove.",
+      "prompt": "Vad innebär det relativa adverbet ove i litterär eller juridisk italienska («...nel luogo ove risiede»)?",
+      "options": [
+        {
+          "text": "Det är en litterär och arkaisk synonym till dove ('där')",
+          "correct": true,
+          "feedback": "Korrekt! Ove är den arkaiska och högtidliga motsvarigheten till dove."
+        },
+        {
+          "text": "Det är en talspråklig förkortning av ovunque",
+          "correct": false,
+          "feedback": "Felaktigt. Ove är inte talspråkligt utan ett höglitterärt och byråkratiskt ord."
+        },
+        {
+          "text": "Det betyder uteslutande 'när' och fungerar som tidsadverbial",
+          "correct": false,
+          "feedback": "Felaktigt. Ove har primärt spatial betydelse ('där') eller konditionell ('ifall')."
+        },
+        {
+          "text": "Det är en dialektal form från södra Italien",
+          "correct": false,
+          "feedback": "Felaktigt. Ove tillhör den klassiska toskanska litteraturskatten och juridiska standarden."
+        }
+      ],
+      "solution": "Det är en litterär och arkaisk synonym till dove ('där')",
+      "explanation": "I klassisk diktning och officiell lagtext förekommer 'ove' som en synonym till 'dove' (där) eller 'qualora' (ifall)."
+    },
+    {
+      "exerciseId": "IT-REL-07-Q001",
+      "articleId": "IT-REL-07",
+      "claimIds": [
+        "IT-REL-07-C001",
+        "IT-REL-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt relativmarkör för fria relativsatser.",
+      "prompt": "Vilket pronomen fullbordar ordspråket korrekt: «[...] dorme non piglia pesci»?",
+      "options": [
+        {
+          "text": "Chi (fria relativsatser med mänsklig referent +umano)",
+          "correct": true,
+          "feedback": "Korrekt! Chi betyder 'den som' och refererar till personer i allmänhet."
+        },
+        {
+          "text": "Che (kan inte inleda en fri relativsats utan antecedent)",
+          "correct": false,
+          "feedback": "Felaktigt. Che kräver en föregående antecedent i standardnormen."
+        },
+        {
+          "text": "Cui",
+          "correct": false,
+          "feedback": "Felaktigt. Cui är ett snedkomplement som inte kan fungera som subjektsinledare i fria relativsatser."
+        },
+        {
+          "text": "Ciò che",
+          "correct": false,
+          "feedback": "Felaktigt. Ciò che refererar till icke-mänskliga abstrakta ting ('det som'), inte personer."
+        }
+      ],
+      "solution": "Chi (fria relativsatser med mänsklig referent +umano)",
+      "explanation": "Det dubbla relativpronomet 'chi' betyder 'colui che / chiunque' och används självständigt utan antecedent för att beteckna personer i singularis."
+    },
+    {
+      "exerciseId": "IT-REL-07-Q002",
+      "articleId": "IT-REL-07",
+      "claimIds": [
+        "IT-REL-07-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt pronomen för icke-mänsklig fri relativ.",
+      "prompt": "Vilken form passar i meningen: «Non ho capito [...] hai detto»?",
+      "options": [
+        {
+          "text": "quello che (eller: ciò che / quel che)",
+          "correct": true,
+          "feedback": "Korrekt! För abstrakta eller sakliga referenter (-umano) används quello che eller ciò che."
+        },
+        {
+          "text": "chi",
+          "correct": false,
+          "feedback": "Felaktigt. Chi kan endast syfta på personer (+umano), inte på vad någon har sagt."
+        },
+        {
+          "text": "cui",
+          "correct": false,
+          "feedback": "Felaktigt. Cui kan inte fungera som direkt ackusativobjekt."
+        },
+        {
+          "text": "il quale",
+          "correct": false,
+          "feedback": "Felaktigt. Il quale kräver en explicit antecedent."
+        }
+      ],
+      "solution": "quello che (eller: ciò che / quel che)",
+      "explanation": "För sakliga eller abstrakta yttranden motsvaras svenskans 'det som' av 'quello che' eller 'ciò che'."
+    },
+    {
+      "exerciseId": "IT-REL-08-Q001",
+      "articleId": "IT-REL-08",
+      "claimIds": [
+        "IT-REL-08-C001",
+        "IT-REL-08-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Avgör verbets modus utifrån antecedentens specificitet.",
+      "prompt": "Vilken form uttrycker att talaren söker en ospecificerad sekreterare med en viss kompetens: «Cerco una segretaria che [...] bene il tedesco»?",
+      "options": [
+        {
+          "text": "parli (congiuntivo presente — ospecificerad/sökt referent)",
+          "correct": true,
+          "feedback": "Korrekt! Konjunktiv markerar att talaren söker vem som helst som uppfyller kriteriet, inte en specifik person."
+        },
+        {
+          "text": "parla (indicativo presente — specifik, känd referent)",
+          "correct": false,
+          "feedback": "Felaktigt. Parla skulle betyda att det handlar om en specifik sekreterare som talaren redan känner till."
+        },
+        {
+          "text": "parlasse (congiuntivo imperfetto)",
+          "correct": false,
+          "feedback": "Felaktigt. Huvudsatsen står i presens (cerco), så enligt consecutio temporum krävs presens konjunktiv."
+        },
+        {
+          "text": "parlerebbe (condizionale presente)",
+          "correct": false,
+          "feedback": "Felaktigt. Konditionalis används inte i denna typ av målsökande relativbisats."
+        }
+      ],
+      "solution": "parli (congiuntivo presente — ospecificerad/sökt referent)",
+      "explanation": "När antecedenten introduceras med obestämd artikel efter sökande eller önskande verb (cercare, volere) styr relativsatsen konjunktiv för att markera att referenten inte är en specifik existerande individ utan en uppsättning önskade egenskaper."
+    },
+    {
+      "exerciseId": "IT-REL-08-Q002",
+      "articleId": "IT-REL-08",
+      "claimIds": [
+        "IT-REL-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm modus efter nekad huvudsats.",
+      "prompt": "Vilken form är grammatiskt korrekt i italiensk standardnorm: «Non conosco nessuno che [...] risolvere questo enigma matematico»?",
+      "options": [
+        {
+          "text": "sappia",
+          "correct": true,
+          "feedback": "Korrekt! Efter nekad antecedent (nessuno) krävs obligatoriskt konjunktiv (sappia)."
+        },
+        {
+          "text": "sa",
+          "correct": false,
+          "feedback": "Felaktigt. Indikativ sa är ett normbrott efter en negerad huvudsats."
+        },
+        {
+          "text": "saprà",
+          "correct": false,
+          "feedback": "Felaktigt. Futurum indikativ ersätter inte konjunktiv här."
+        },
+        {
+          "text": "ha saputo",
+          "correct": false,
+          "feedback": "Felaktigt. Dåtid indikativ passar inte i en generell nutida negation."
+        }
+      ],
+      "solution": "sappia",
+      "explanation": "Efter negerade satser med 'non c'è nessuno che' eller 'non conosco alcuno che' utlöser den icke-existerande referensen konjunktiv."
+    },
+    {
+      "exerciseId": "IT-REL-09-Q001",
+      "articleId": "IT-REL-09",
+      "claimIds": [
+        "IT-REL-09-C001",
+        "IT-REL-09-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera den passiv-modala innebörden hos relativ infinitiv.",
+      "prompt": "Vad innebär uttrycket «Ho ancora molte lettere da scrivere»?",
+      "options": [
+        {
+          "text": "Jag har fortfarande många brev som måste / ska skrivas (nödvändighet/avsikt)",
+          "correct": true,
+          "feedback": "Korrekt! Konstruktionen da + infinitivo uttrycker passiv potentialitet eller nödvändighet."
+        },
+        {
+          "text": "Jag har många brev som redan har skrivits",
+          "correct": false,
+          "feedback": "Felaktigt. Konstruktionen syftar på oavslutade handlingar i framtiden, inte fullbordade fakta."
+        },
+        {
+          "text": "Jag har många brev därför att jag skriver",
+          "correct": false,
+          "feedback": "Felaktigt. Konstruktionen är inte kausal."
+        },
+        {
+          "text": "Jag har många brev utan att skriva dem",
+          "correct": false,
+          "feedback": "Felaktigt. Uttrycket anger inte frånvaro av handling."
+        }
+      ],
+      "solution": "Jag har fortfarande många brev som måste / ska skrivas (nödvändighet/avsikt)",
+      "explanation": "Frasen 'da + infinitiv' motsvarar en finit passiv relativsats med dovere/potere: 'molte lettere che devono essere scritte'."
+    },
+    {
+      "exerciseId": "IT-REL-09-Q002",
+      "articleId": "IT-REL-09",
+      "claimIds": [
+        "IT-REL-09-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt preposition efter ordinaluttryck.",
+      "prompt": "Vilken preposition binder infinitiven i meningen: «È stato il primo [...] arrivare sul luogo dell'incidente»?",
+      "options": [
+        {
+          "text": "ad (a före vokal)",
+          "correct": true,
+          "feedback": "Korrekt! Efter il primo, l'ultimo, il solo används prepositionen a (ad arrivare)."
+        },
+        {
+          "text": "da",
+          "correct": false,
+          "feedback": "Felaktigt. Da arrivare skulle ge en passiv tolkning ('som ska anländas'), vilket är orimligt."
+        },
+        {
+          "text": "di",
+          "correct": false,
+          "feedback": "Felaktigt. Il primo di arrivare är agrammatiskt i italienska."
+        },
+        {
+          "text": "per",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositionen per uttrycker ändamål (finalsats), inte ordningsföljd."
+        }
+      ],
+      "solution": "ad (a före vokal)",
+      "explanation": "Efter konstruktioner med 'il primo', 'il secondo', 'l'ultimo' används obligatoriskt 'a + infinitiv' för att uttrycka den implicita subjektsrelativen."
+    },
+    {
+      "exerciseId": "IT-REL-10-Q001",
+      "articleId": "IT-REL-10",
+      "claimIds": [
+        "IT-REL-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera strukturen i en samordnad relativsats.",
+      "prompt": "I meningen «Questo è l'articolo [che ho scritto ieri] e [che sarà pubblicato domani]», hur förhåller sig bisatserna?",
+      "options": [
+        {
+          "text": "De är två samordnade relativsatser som delar samma antecedent (l'articolo)",
+          "correct": true,
+          "feedback": "Korrekt! Båda satserna modifierar direkt l'articolo och binds samman av den kopulativa konjunktionen e."
+        },
+        {
+          "text": "Den andra relativsatsen är underordnad den första",
+          "correct": false,
+          "feedback": "Felaktigt. De är sidoordnade på samma hierarkiska nivå."
+        },
+        {
+          "text": "Meningen är stilistiskt felaktig eftersom che aldrig får upprepas efter e",
+          "correct": false,
+          "feedback": "Felaktigt. Att upprepa che är tvärtom mycket vanligt och tydligt i vårdad stil."
+        },
+        {
+          "text": "Den andra satsen är en konsekutiv huvudsats",
+          "correct": false,
+          "feedback": "Felaktigt. Det är en fullvärdig relativ bisats."
+        }
+      ],
+      "solution": "De är två samordnade relativsatser som delar samma antecedent (l'articolo)",
+      "explanation": "Två relativsatser kan samordnas med 'e' och modifiera samma nominala korrelat; upprepningen av 'che' garanterar syntaktisk tydlighet."
+    },
+    {
+      "exerciseId": "IT-REL-10-Q002",
+      "articleId": "IT-REL-10",
+      "claimIds": [
+        "IT-REL-10-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Korrigera en substandardsyntax med återupptagande klitika.",
+      "prompt": "Hur formuleras den vardagliga meningen «L'argomento che ne abbiamo parlato ieri» i vårdad italiensk skriftstandard?",
+      "options": [
+        {
+          "text": "L'argomento di cui abbiamo parlato ieri",
+          "correct": true,
+          "feedback": "Korrekt! Den resumptiva klitikan ne tas bort och ersätts av den kanoniska prepositionsfrasen di cui."
+        },
+        {
+          "text": "L'argomento di cui ne abbiamo parlato ieri (med bibehållet ne)",
+          "correct": false,
+          "feedback": "Felaktigt. Att behålla ne tillsammans med di cui skapar en pleonastisk och ogrammatisk dubbelreferens."
+        },
+        {
+          "text": "L'argomento a cui abbiamo parlato ieri",
+          "correct": false,
+          "feedback": "Felaktigt. Verbet parlare styr prepositionen di, inte a, när det gäller samtalsämne."
+        },
+        {
+          "text": "L'argomento che abbiamo parlato ieri di esso",
+          "correct": false,
+          "feedback": "Felaktigt. Denna konstruktion är helt oidiomatisk och felaktig."
+        }
+      ],
+      "solution": "L'argomento di cui abbiamo parlato ieri",
+      "explanation": "I standardnormen ersätts talspråkets 'che... ne' eller 'che... gli' av kanoniskt 'di cui' eller 'a cui' utan återupptagande klitiskt pronomen."
     }
   ]
 }

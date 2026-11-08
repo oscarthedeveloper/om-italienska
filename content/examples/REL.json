@@ -221,6 +221,221 @@
       "category": "editorial",
       "register": "formal",
       "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-REL-06-EX001",
+      "articleId": "IT-REL-06",
+      "claimIds": [
+        "IT-REL-06-C001"
+      ],
+      "italian": "Il paese dove abbiamo trascorso le vacanze estive si trova sulle rive di un lago alpino.",
+      "swedish": "Byn där vi tillbringade sommarsemestern ligger vid stranden av en alpinsjö.",
+      "analysis": "Spatialt relativt adverb dove med fysisk geografisk antecedent il paese.",
+      "context": "Spatialt relativ dove i neutral stil.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-REL-06-EX002",
+      "articleId": "IT-REL-06",
+      "claimIds": [
+        "IT-REL-06-C002"
+      ],
+      "italian": "La conferenza ha affrontato un contesto in cui è difficile formulare previsioni certe.",
+      "swedish": "Konferensen behandlade ett sammanhang i vilket det är svårt att formulera säkra prognoser.",
+      "analysis": "Abstrakt antecedent un contesto konstruerat med in cui i enlighet med formell standardnorm.",
+      "context": "Prepositionellt in cui vid abstrakt antecedent.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-REL-06-EX003",
+      "articleId": "IT-REL-06",
+      "claimIds": [
+        "IT-REL-06-C003"
+      ],
+      "italian": "Hanno raggiunto la vetta della montagna, da dove si poteva ammirare un panorama mozzafiato.",
+      "swedish": "De nådde bergstoppen, varifrån man kunde beundra en hisnande panoramautsikt.",
+      "analysis": "Relativt lokativt adverb da dove som uttrycker betraktelseplats och synvinkel.",
+      "context": "Lokativt adverb da dove för härkomst/utsikt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-REL-07-EX001",
+      "articleId": "IT-REL-07",
+      "claimIds": [
+        "IT-REL-07-C001",
+        "IT-REL-07-C002"
+      ],
+      "italian": "Chi desidera partecipare al seminario deve compilare il modulo online entro venerdì.",
+      "swedish": "Den som önskar delta i seminariet måste fylla i webbformuläret senast fredag.",
+      "analysis": "Fri relativsats inledd med chi (+umano) som fungerar som subjekt i huvudsatsen och bisatsen.",
+      "context": "Fri relativsats med chi.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-REL-07-EX002",
+      "articleId": "IT-REL-07",
+      "claimIds": [
+        "IT-REL-07-C001",
+        "IT-REL-07-C003"
+      ],
+      "italian": "Non posso condividere ciò che hai affermato durante la discussione assembleare.",
+      "swedish": "Jag kan inte hålla med om det som du påstod under föreningsstämmodiskussionen.",
+      "analysis": "Fri relativsats med neutriskt ciò che i direktobjektsfunktion.",
+      "context": "Neutrisk fri relativ ciò che.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-REL-07-EX003",
+      "articleId": "IT-REL-07",
+      "claimIds": [
+        "IT-REL-07-C003"
+      ],
+      "italian": "Faremo tutto quanto è nelle nostre possibilità per risolvere il contenzioso.",
+      "swedish": "Vi kommer att göra allt vad som står i vår makt för att lösa tvisten.",
+      "analysis": "Kvantitativ fri relativ med quanto efter universell determinativ tutto.",
+      "context": "Kvantitativt relativt quanto.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-REL-08-EX001",
+      "articleId": "IT-REL-08",
+      "claimIds": [
+        "IT-REL-08-C001"
+      ],
+      "italian": "Abbiamo assunto un ingegnere che conosce perfettamente il software di simulazione.",
+      "swedish": "Vi har anställt en ingenjör som behärskar simuleringsprogrammet perfekt.",
+      "analysis": "Indikativ conosce i relativsatsen eftersom ingenjören är en reell, redan identifierad person.",
+      "context": "Indikativ i relativsats vid specifik antecedent.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-REL-08-EX002",
+      "articleId": "IT-REL-08",
+      "claimIds": [
+        "IT-REL-08-C002"
+      ],
+      "italian": "L'azienda cerca un candidato che abbia una comprovata esperienza nel commercio estero.",
+      "swedish": "Företaget söker en kandidat som har beprövad erfarenhet av utrikeshandel.",
+      "analysis": "Presens konjunktiv abbia eftersom kandidaten är ospecificerad och eftersökt med önskade egenskaper.",
+      "context": "Konjunktiv i relativsats vid icke-specifik / sökande antecedent.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-REL-08-EX003",
+      "articleId": "IT-REL-08",
+      "claimIds": [
+        "IT-REL-08-C003"
+      ],
+      "italian": "Non c'è nessuno tra i presenti che sia a conoscenza dei dettagli riservati dell'accordo.",
+      "swedish": "Det finns ingen bland de närvarande som känner till avtalets hemliga detaljer.",
+      "analysis": "Konjunktiv sia utlöst av den nekade antecedenten nessuno.",
+      "context": "Konjunktiv i relativsats efter negerad huvudsats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-REL-09-EX001",
+      "articleId": "IT-REL-09",
+      "claimIds": [
+        "IT-REL-09-C001",
+        "IT-REL-09-C002"
+      ],
+      "italian": "Ci sono ancora molti dettagli importanti da chiarire prima di siglare l'intesa.",
+      "swedish": "Det finns fortfarande många viktiga detaljer att klargöra innan avtalet undertecknas.",
+      "analysis": "Implicit relativsats med da + infinitivo (da chiarire) med passiv-modal betydelse av nödvändighet.",
+      "context": "Implicit relativ da + infinitiv med modalt värde.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-REL-09-EX002",
+      "articleId": "IT-REL-09",
+      "claimIds": [
+        "IT-REL-09-C001",
+        "IT-REL-09-C003"
+      ],
+      "italian": "Il capitano è stato l'ultimo ad abbandonare la nave durante l'emergenza.",
+      "swedish": "Kaptenen var den siste att lämna fartyget under nödsituationen.",
+      "analysis": "Implicit relativsats med a + infinitivo (ad abbandonare) styrd av ordinaluttrycket l'ultimo.",
+      "context": "Implicit relativ a + infinitiv efter l'ultimo.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-REL-09-EX003",
+      "articleId": "IT-REL-09",
+      "claimIds": [
+        "IT-REL-09-C001"
+      ],
+      "italian": "Non abbiamo fondi sufficienti a finanziare un progetto di tale portata.",
+      "swedish": "Vi har inte tillräckliga medel för att finansiera ett projekt av en sådan omfattning.",
+      "analysis": "Adjektivmodifierande implicit relativ konstruerad med a + infinitiv.",
+      "context": "Implicit relativfunktion med sufficiente a + infinitiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-REL-10-EX001",
+      "articleId": "IT-REL-10",
+      "claimIds": [
+        "IT-REL-10-C001"
+      ],
+      "italian": "Questo è il saggio che ho letto con grande interesse e che consiglio vivamente a tutti i colleghi.",
+      "swedish": "Detta är essän som jag har läst med stort intresse och som jag varmt rekommenderar till alla kollegor.",
+      "analysis": "Två koordinerade relativsatser med che som delar samma antecedent il saggio.",
+      "context": "Samordnade relativsatser med delat korrelat.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-REL-10-EX002",
+      "articleId": "IT-REL-10",
+      "claimIds": [
+        "IT-REL-10-C001",
+        "IT-REL-10-C002"
+      ],
+      "italian": "Ho parlato con il medico che segue il paziente che è stato ricoverato ieri.",
+      "swedish": "Jag talade med läkaren som behandlar patienten som lades in igår.",
+      "analysis": "Kapslad relativkedja där den andra relativsatsen modifierar il paziente inuti den första relativsatsen.",
+      "context": "Hierarkiskt kapslade relativsatser.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-REL-10-EX003",
+      "articleId": "IT-REL-10",
+      "claimIds": [
+        "IT-REL-10-C003"
+      ],
+      "italian": "La questione di cui tutti conoscono la gravità sarà discussa nella prossima seduta.",
+      "swedish": "Frågan vars allvar alla känner till kommer att diskuteras under nästa sammanträde.",
+      "analysis": "Kanonisk standardkonstruktion med di cui utan ogrammatisk resumptiv klitika (*che tutti ne conoscono).",
+      "context": "Kanonisk standardrelativ utan resumptivt pronomen.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
     }
   ]
 }

@@ -515,6 +515,521 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-REL-06-C001",
+      "articleId": "IT-REL-06",
+      "moduleId": "REL",
+      "statement": "Adverbet dove fungerar som ett oböjligt relativt lokativt adverb med betydelsen 'där / dit' och kan ersätta prepositionsfraserna in cui, a cui eller nel quale när antecedenten uttrycker en fysisk, spatial plats (la casa dove sono nato).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §85–88",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 531–542",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "avverbio relativo di luogo dove con antecedente spaziale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-06-C002",
+      "articleId": "IT-REL-06",
+      "moduleId": "REL",
+      "statement": "I modernt standardspråk och särskilt i informellt bruk utsträcks dove ofta till abstrakta eller metaforiska sammanhang (la situazione dove ci troviamo), men i formell skrift föredras i sådana fall in cui eller nel quale.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §86",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 11, s. 338–341",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "colloquial"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "estensione metaforica di dove e contrasto con in cui"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-06-C003",
+      "articleId": "IT-REL-06",
+      "moduleId": "REL",
+      "statement": "Relativa adverb som donde och da dove uttrycker ursprung eller rörelse från en plats ('varifrån / varav'), medan ove fungerar som en arkaisk eller litterär/juridisk synonym till dove eller som ett villkorligt adverb ('där / ifall').",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §87–88",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RELATIVI",
+          "locator": "Artikeln Relativi, pronomi av P. Cordin",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "formal",
+          "literary",
+          "archaic"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "avverbi relativi donde, da dove, ove"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-07-C001",
+      "articleId": "IT-REL-07",
+      "moduleId": "REL",
+      "statement": "Fria eller huvudlösa relativsatser (relative libere / senza antecedente) saknar en explicit nominal antecedent i huvudsatsen och inleds av dubbla eller pronominella relativmarkörer som chi ('den som / den person som'), quanto ('allt vad / det som') samt sammansatta former som quello che, ciò che, quel che.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §89–98",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 543–558",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "relative libere o senza antecedente"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-07-C002",
+      "articleId": "IT-REL-07",
+      "moduleId": "REL",
+      "statement": "Pronomet chi är semantiskt begränsat till levande mänskliga referenter (+umano), är grammatiskt maskulinum singular och styr alltid verb i tredje person singularis (Chi cerca trova; Non fidarti di chi parla troppo).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §90–93",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 11, s. 342–346",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "relativo doppio chi con tratto +umano e accordo singolare"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-07-C003",
+      "articleId": "IT-REL-07",
+      "moduleId": "REL",
+      "statement": "För icke-mänskliga referenter (-umano) och abstrakta helheter används neutriskt ekvivalenta former som ciò che, quello che eller det kvantitativa quanto (Fai quello che ritieni opportuno; Ti dirò tutto quanto so).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §94–97",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RELATIVI",
+          "locator": "Artikeln Relativi, pronomi av P. Cordin",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "forme neutre del relativo libero ciò che, quello che, quanto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-08-C001",
+      "articleId": "IT-REL-08",
+      "moduleId": "REL",
+      "statement": "Relativsatser konstrueras normalt med indikativ när antecedenten är en specifik, identifierad och existerande referent som beskrivs faktiskt (Cerco l'impiegato che parla svedese = Jag letar efter den specifika tjänstemannen som talar svenska).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §206–212",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 559–575",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "indicativo nelle proposizioni relative a referenza specifica"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-08-C002",
+      "articleId": "IT-REL-08",
+      "moduleId": "REL",
+      "statement": "Relativsatser antar obligatoriskt konjunktiv när antecedenten är ospecifik, hypotetisk eller sökande (valore desiderativo / finale), vilket uttrycker en önskad egenskap hos en ännu oidentifierad referent (Cerco un impiegato che parli svedese = Jag söker vilken tjänsteman som helst som kan tala svenska).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §208",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 11, s. 347–352",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "congiuntivo nelle relative a referenza non specifica o intensionale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-08-C003",
+      "articleId": "IT-REL-08",
+      "moduleId": "REL",
+      "statement": "Konjunktiv fordras regelmässigt i relativsatser som modifierar en nekad antecedent (Non c'è nessuno che sappia la risposta), en frågande huvudsats med tvivel (Conosci qualcuno che possa aiutarmi?) eller efter superlativer och restriktiva uttryck som il primo, l'ultimo, l'unico, il solo när omdömet är subjektivt (È l'unico che abbia capito il problema).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §209–211",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RELATIVI",
+          "locator": "Artikeln Congiuntivo nelle relative av P. Cordin",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "congiuntivo con antecedente negativo, interrogativo o superlativo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-09-C001",
+      "articleId": "IT-REL-09",
+      "moduleId": "REL",
+      "statement": "Implicita relativsatser (relativa infiniter) konstrueras med prepositionen da eller a följd av infinitiv och modifierar ett föregående substantiv med en passiv, modal eller potential betydelse ('som ska / kan / bör göras').",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §213–218",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 576–590",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "proposizioni relative implicite all'infinito con da e a"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-09-C002",
+      "articleId": "IT-REL-09",
+      "moduleId": "REL",
+      "statement": "Konstruktionen da + infinitiv bär typiskt en betydelse av nödvändighet, ändamål eller passiv möjlighet (un problema da risolvere = ett problem som måste lösas; un documento da firmare = ett dokument som ska undertecknas).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §214",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 11, s. 353–356",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "valore passivo-modale di da + infinito"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-09-C003",
+      "articleId": "IT-REL-09",
+      "moduleId": "REL",
+      "statement": "Konstruktionen a + infinitiv används i synnerhet efter ordinaltal och determinativa som il primo, l'ultimo, il solo under subjektskontroll (È stato il primo ad arrivare = Han var den förste som anlände), eller för att uttrycka ett instrumentellt redskap (una macchina da/a scrivere).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §216",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RELATIVI",
+          "locator": "Artikeln Infinito av P. Cordin",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "a + infinito dopo il primo, l'ultimo, il solo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-10-C001",
+      "articleId": "IT-REL-10",
+      "moduleId": "REL",
+      "statement": "Relativsatser kan staplas eller länkas i komplexa hierarkier: antingen genom samordning av två relativsatser under samma antecedent (il libro che ho letto e che mi è piaciuto) eller genom underordning där en relativsats modifierar ett element inuti en överordnad relativsats (il ragazzo che conosce la ragazza che vive a Roma).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §219–224",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 591–605",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "coordinazione e incassamento di proposizioni relative"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-10-C002",
+      "articleId": "IT-REL-10",
+      "moduleId": "REL",
+      "statement": "Relativsatser utgör syntaktiska öar (isole sintattiche / Complex NP Constraint): man kan inte extrahera element ur en relativsats utan att generera agrammatiska strukturer i standardnormen.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §221",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 11, s. 357–362",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "isola della frase relativa e restrizioni di estrazione"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-10-C003",
+      "articleId": "IT-REL-10",
+      "moduleId": "REL",
+      "statement": "I talspråklig syntax (substandard) repareras ofta komplexa relativkedjor genom resumptiva klitiska pronomen (ripresa clitica: l'argomento che ne abbiamo parlato ieri), vilket i vårdad italiensk skriftstandard strikt förbjuds till förmån för kanonisk prepositionsinledning (l'argomento di cui abbiamo parlato ieri).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §67–68",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RELATIVI",
+          "locator": "Artikeln Ripresa clitica av Massimo Palermo",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "colloquial",
+          "substandard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "divieto normativo di ripresa clitica nelle relative standard"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

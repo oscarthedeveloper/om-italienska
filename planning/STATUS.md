@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 53 klar (Modul REL Del 1: IT-REL-01..05 klara — 297 artiklar validerade, 75,0 % NÅTT — TRE FJÄRDEDELAR AV PROJEKTET!)
+Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 54 klar (Modul REL Del 2: IT-REL-06..10 klara — MODUL REL FULLBORDAD TILL 100 %! 302 artiklar validerade, 76,3 % nått!)
 
 ## 1. Övergripande lägesbild
 
@@ -8,9 +8,9 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 53 klar (Modul REL
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 5 (Produktionsvåg 3: Satslära, modalitet och hypotax)** — 97 artiklar över 8 moduler.
-- **Producerade artiklar:** **297 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 87 i Våg 3).
-- **Milstolpe:** Projektet passerar den historiska milstolpen **75,0 %** (297 av 396 artiklar i hela referensgrammatiken — exakt tre fjärdedelar avklarade!).
-- **Fullbordade moduler (100 % klara — 22 av 31 moduler):**
+- **Producerade artiklar:** **302 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 92 i Våg 3).
+- **Milstolpe:** Projektet passerar 300-gränsen och når **76,3 %** (302 av 396 artiklar i hela referensgrammatiken — 23 fullbordade moduler!).
+- **Fullbordade moduler (100 % klara — 23 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
   - **Modul ORT (Ortografi och interpunktion):** 12 av 12 klara (**100 %**)
@@ -34,11 +34,11 @@ Uppdaterad: 8 november 2026 · Etapp: Fas 5 pågår — Batch 53 klar (Modul REL
   - **Modul AGR (Kongruens och nominalfrasens gränsfall):** 10 av 10 klara (**100 %**)
 - **Pågående modul i Våg 3:**
   - **Modul SUB (Bisatser och periodbyggnad):** 10 av 14 artiklar klara (`IT-SUB-01..10`).
-- **Pågående modul i Våg 3:**
-  - **Modul REL (Relativsatser och relativpronomen):** 5 av 10 artiklar klara (`IT-REL-01..05`).
+- **Kommande modul i Våg 3 (SISTA MODULEN I PRODUKTIONSVÅG 3!):**
+  - **Modul HYP (Hypotetiska perioder, frågor och satstyper):** 12 artiklar (`IT-HYP-01..12`).
 - **Kommande etapp i Våg 3:**
-  - **Modul REL Del 2 (FINAL FÖR MODUL REL):** `IT-REL-06..10` (5 artiklar: Dove och relativa adverb; Fria och huvudlösa relativsatser; Modus i relativsats; Relativ infinitiv; Relativkedjor och återupptagning — fullbordar modulen till 10 av 10, 100 %, och tar projektet till 302 artiklar, 76,3 %!).
-- **Valideringsresultat:** **0 fel, 0 varningar** (297 artiklar, 825 claims, 920 exempel, 580 övningar, 70 källor).
+  - **Batch 55: Modul HYP Del 1:** `IT-HYP-01..06` (6 artiklar: Periodi ipotetici: systemet; Reala och öppna villkor; Potentiella villkor; Kontrafaktiska dåtidsvillkor; Blandade villkor; Villkor utanför se-mallen — tar modulen till 6 av 12 och projektet till 308 artiklar, 77,8 %!).
+- **Valideringsresultat:** **0 fel, 0 varningar** (302 artiklar, 840 claims, 935 exempel, 590 övningar, 70 källor).
 
 ## 2. Status per artikelgrupp och fas
 
