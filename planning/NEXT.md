@@ -1,22 +1,23 @@
-# Nästa etapp: Batch 62 — Modul WOR Del 2 (IT-WOR-07..12: Sammansättning, konversion, lånord och frasologi — FINAL FÖR MODUL WOR!)
+# Nästa etapp: Batch 63 — Modul VAR Del 1 (IT-VAR-01..06: Sociolingvistisk variation, dialekter, regional italienska och stilnivåer)
 
 ## Mål
-Fullborda **Modul WOR (Ordbildning: avledning, sammansättning och alterering)** genom att författa och validera de sista 6 artiklarna: `IT-WOR-07` t.o.m. `IT-WOR-12`.
-Modul WOR blir därmed projektets **27:e fullbordade modul (12 av 12 artiklar, 100 %)**, och projektet når **352 validerade artiklar (88,9 %)**.
+Inleda **Modul VAR (Variation, norm och register)** genom att författa och validera de första 6 artiklarna: `IT-VAR-01` t.o.m. `IT-VAR-06`.
+Modul VAR är den fjärde modulen i Produktionsvåg 4 och behandlar italienskans sociolingvistiska arkitektur (Berruto), dialekternas ställning som självständiga romanska språk, regionala drag i uttal och syntax samt sociala och stilistiska register.
+Projektet når efter Batch 63 **358 validerade artiklar (90,4 %)** och kliver över 90 %-milstolpen!
 
-## Omfattning i Batch 62
-1. **IT-WOR-07: Sammansättningar** (*Composizione*: endocentriska och exocentriska sammansättningar, verb+substantiv [*portacenere, lavastoviglie*], substantiv+substantiv [*capostazione*], substantiv+adjektiv [*terrasferma*], bindning och pluralböjning).
-2. **IT-WOR-08: Konversion och substantivering** (*Conversione e sostantivazione*: ordklassbyte utan affix, infinitiver som substantiv [*il dovere, il potere*], particip och adjektiv som substantiv [*il cantante, i giovani*], adverb som substantiv).
-3. **IT-WOR-09: Förkortning och nybildning** (*Accorciamento, sigle e neologia*: akronymer, initialförkortningar [*FIAT, ISTAT, RAI*], avkortningar [*auto, moto, foto, bici*], teleskopord / portmanteau [*apericena, ristobar*]).
-4. **IT-WOR-10: Lånord och integration** (*Prestiti e integrazione*: anpassade och oanpassade lånord [*prestiti adattati e non adattati*], fonologisk och morfologisk anpassning, genus- och pluraltilldelning hos lånord från engelska, franska och spanska).
-5. **IT-WOR-11: Morfologisk allomorfi** (*Allomorfia e suppletivismo*: stamskiften vid avledning, latinska dubbletter [*fiume/fluviale, cavallo/equestre, cuore/cardiaco*], rotallomorfi och historisk fonetik).
-6. **IT-WOR-12: Lexikala konstruktioner och idiom** (*Costruzioni lessicali e fraseologia*: fasta fraser, kollokationer, idiomatiserade syntagmer [*a furia di, a squarciagola, a gambe levate*], icke-kompositionell semantik).
+## Omfattning i Batch 63
+1. **IT-VAR-01: Italienskans varietetslandskap** (*L'architettura dell'italiano contemporaneo*: Berrutos sociolingvistiska modell, standard, neo-standard, regionala och sociala axlar [diatopi, diastrati, diafasi, diamesi]).
+2. **IT-VAR-02: Diatopisk variation och dialekter** (*I dialetti italiani*: dialekterna som självständiga systerspråk till toskanskan/italienskan, dialektkontinuum, La Spezia-Rimini-linjen, Roma-Ancona-linjen, gallo-italiska och italo-romanska dialekter).
+3. **IT-VAR-03: Regional italienska och fonetiska drag** (*L'italiano regionale: tratti fonetici*: nord-, central- och syditalienska drag, gorgia toscana, gorgia/spirantisering, raddoppiamento fonosintattico, sluten/öppen e/o-variation).
+4. **IT-VAR-04: Morfosyntaktiska regionalismer** (*Regionalismi morfosintattici*: geografisk variation i syntax: *passato prossimo* i norr vs *passato remoto* i söder, prepositionellt ackusativ [*accusativo preposizionale: ho visto a Mario*], perifraser med *stare a + infinitiv*, artikel framför egennamn).
+5. **IT-VAR-05: Diastratisk variation och sociala skikt** (*L'italiano popolare e la diastratia*: förenklad syntax, malapropismer, dubbla negationer, analogiska former och utbildningsnivåns inverkan).
+6. **IT-VAR-06: Diafasisk variation och stilnivåer** (*I registri linguistici e la diafasia*: formellt, byråkratiskt, medel, informellt och familiärt register; pragmatiska markörer och lexikala stilval).
 
-## Arbetsmoment i Batch 62
-1. Berika `content/claims/WOR.json` med 18 atomära claims för `IT-WOR-07..12` (totalt 36 claims i WOR).
-2. Berika `content/examples/WOR.json` med 18 autentiska språk- och lexikonexempel (totalt 36 exempel i WOR).
-3. Berika `content/exercises/WOR.json` med 12 pedagogiska flervalsuppgifter (totalt 24 övningar i WOR).
-4. Författa de 6 MDX-artiklarna i `content/articles/WOR/` enligt tiopunktskontraktet.
+## Arbetsmoment i Batch 63
+1. Skapa `content/claims/VAR.json` med 18 atomära claims för `IT-VAR-01..06` baserade på Berruto, D'Achille, Serianni och Sobrero.
+2. Skapa `content/examples/VAR.json` med 18 autentiska språkexempel som belyser sociolingvistiska kontraster.
+3. Skapa `content/exercises/VAR.json` med 12 pedagogiska övningar.
+4. Författa de 6 MDX-artiklarna i `content/articles/VAR/` enligt tiopunktskontraktet.
 5. Sätta status till `"drafted"` och uppdatera review-metadata i `content/registry/articles.json`.
-6. Köra valideraren `scripts/validate-content.js` (Mål: 352 artiklar, 0 fel, 0 varningar).
+6. Köra valideraren `scripts/validate-content.js` (Mål: 358 artiklar, 90,4 %, 0 fel, 0 varningar).
 7. Uppdatera `planning/STATUS.md` och committa till git.

@@ -143,6 +143,150 @@
       "sourceId": "SRC-SALVI-VANELLI-2004",
       "chapter": "Cap. 9",
       "section": "§9.5"
+    },
+    {
+      "claimId": "CLM-WOR-019",
+      "articleId": "IT-WOR-07",
+      "statement": "Sammansättningar indelas i endocentriska där huvudet ingår i ordet och exocentriska där huvudet ligger utanför sammansättningen.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. VI §1"
+    },
+    {
+      "claimId": "CLM-WOR-020",
+      "articleId": "IT-WOR-07",
+      "statement": "Mönstret Verb + Substantiv (cacciavite, lavastoviglie) är exocentriskt, maskulint i singular och normalt invariabelt i plural.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XV",
+      "section": "§66-72"
+    },
+    {
+      "claimId": "CLM-WOR-021",
+      "articleId": "IT-WOR-07",
+      "statement": "Pluralböjning i sammansättningar styrs av huvudets position: endocentriska sammansättningar böjer normalt det vänsterställda huvudet (capistazione).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 9",
+      "section": "§9.6"
+    },
+    {
+      "claimId": "CLM-WOR-022",
+      "articleId": "IT-WOR-08",
+      "statement": "Konversion innebär att ett ord byter ordklass utan att något avledningsaffix fogas till basordet.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. V §6"
+    },
+    {
+      "claimId": "CLM-WOR-023",
+      "articleId": "IT-WOR-08",
+      "statement": "Substantiverade infinitiver förses med bestämd artikel och uppvisar fullständiga nominala egenskaper inklusive pluralböjning (i poteri, i doveri).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XI",
+      "section": "§16-18"
+    },
+    {
+      "claimId": "CLM-WOR-024",
+      "articleId": "IT-WOR-08",
+      "statement": "Particip och adjektiv substantiveras regelbundet för att beteckna aktörer eller abstrakta helheter (il cantante, i poveri).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 9",
+      "section": "§9.7"
+    },
+    {
+      "claimId": "CLM-WOR-025",
+      "articleId": "IT-WOR-09",
+      "statement": "Avkortningar reducerar ord till två stavelser och förblir invariabla i pluralis (le auto, le moto, le foto).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XV",
+      "section": "§75-77"
+    },
+    {
+      "claimId": "CLM-WOR-026",
+      "articleId": "IT-WOR-09",
+      "statement": "Initialförkortningar utläses antingen som vanliga ord (akronymer: FIAT, ISTAT) eller bokstaveras (sigle: CGIL, TG).",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 5",
+      "section": "§5.5"
+    },
+    {
+      "claimId": "CLM-WOR-027",
+      "articleId": "IT-WOR-09",
+      "statement": "Teleskopord bildas genom sammansmältning av två beskurna ord till ett nytt hybridlexem (apericena, cantautore).",
+      "sourceId": "SRC-BERRETTA-1993",
+      "chapter": "Cap. 3",
+      "section": "§3.4"
+    },
+    {
+      "claimId": "CLM-WOR-028",
+      "articleId": "IT-WOR-10",
+      "statement": "Italienskan skiljer mellan fonologiskt/morfologiskt anpassade lånord (bistecca) och oanpassade lånord (film, computer).",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 6",
+      "section": "§6.1"
+    },
+    {
+      "claimId": "CLM-WOR-029",
+      "articleId": "IT-WOR-10",
+      "statement": "Oanpassade lånord med konsonantfinal tilldelas maskulint genus och är strikt invariabla i pluralis (i film, gli sport).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. III",
+      "section": "§112-115"
+    },
+    {
+      "claimId": "CLM-WOR-030",
+      "articleId": "IT-WOR-10",
+      "statement": "Genustilldelning hos moderna lånord styrs ofta av det semantiska hyperonymet eller den italienska översättningen (la privacy av riservatezza).",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 4",
+      "section": "§4.4"
+    },
+    {
+      "claimId": "CLM-WOR-031",
+      "articleId": "IT-WOR-11",
+      "statement": "Morfologisk allomorfi innebär att en rot uppträder i fonologiskt betingade varianter i olika härledningskontexter.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. V §1.3"
+    },
+    {
+      "claimId": "CLM-WOR-032",
+      "articleId": "IT-WOR-11",
+      "statement": "Suppletivism förenar etymologiskt skilda rötter i samma lexikala avledningsparadigm (fiume/fluviale, cavallo/equestre).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 9",
+      "section": "§9.8"
+    },
+    {
+      "claimId": "CLM-WOR-033",
+      "articleId": "IT-WOR-11",
+      "statement": "Lärda dubbletter (allotropi) förenar ett folkligt arvord och ett lärt lånord från samma latinska förlaga (desco vs disco).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. I",
+      "section": "§45-48"
+    },
+    {
+      "claimId": "CLM-WOR-034",
+      "articleId": "IT-WOR-12",
+      "statement": "Polirematiska enheter fungerar syntaktiskt och semantiskt som en odelbar lexikal enhet (ferro da stiro, carta di credito).",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 5",
+      "section": "§5.4"
+    },
+    {
+      "claimId": "CLM-WOR-035",
+      "articleId": "IT-WOR-12",
+      "statement": "Idiomatiska konstruktioner har icke-kompositionell betydelse och blockerar intern syntaktisk modifiering (a squarciagola, piantare in asso).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§195-197"
+    },
+    {
+      "claimId": "CLM-WOR-036",
+      "articleId": "IT-WOR-12",
+      "statement": "Grammatikaliserade prepositionsfraser (locuzioni prepositive) fungerar som komplexa bindeled i syntaxen (a furia di, a causa di).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 7",
+      "section": "§7.4"
     }
   ]
 }

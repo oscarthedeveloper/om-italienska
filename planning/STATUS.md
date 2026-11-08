@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Batch 61 slutförd — **Modul WOR Del 1 klar** (IT-WOR-01..06 validerade — 346 artiklar validerade, 87,4 % totalt!).
+Uppdaterad: 8 november 2026 · Etapp: Batch 62 slutförd — **Modul WOR 100 % slutförd** (IT-WOR-07..12 validerade — 352 artiklar validerade, 88,9 % totalt, 27 fullbordade moduler!).
 
 ## 1. Övergripande lägesbild
 
@@ -8,9 +8,9 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 61 slutförd — **Modul WOR Del 1 k
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 6 (Produktionsvåg 4: Semantik, diskurs, ordbildning, variation och kontrastiv grammatik)** — 62 artiklar över 5 moduler.
-- **Producerade artiklar:** **346 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 + 32 i Våg 4).
-- **Procentuell progress:** Projektet når **87,4 %** (346 av 396 artiklar i hela referensgrammatiken — 26 fullbordade moduler!).
-- **Fullbordade moduler (100 % klara — 26 av 31 moduler):**
+- **Producerade artiklar:** **352 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 + 38 i Våg 4).
+- **Procentuell progress:** Projektet når **88,9 %** (352 av 396 artiklar i hela referensgrammatiken — **27 fullbordade moduler**!).
+- **Fullbordade moduler (100 % klara — 27 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
   - **Modul ORT (Ortografi och interpunktion):** 12 av 12 klara (**100 %**)
@@ -37,11 +37,10 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 61 slutförd — **Modul WOR Del 1 k
   - **Modul HYP (Villkor, frågor och satshandlingar):** 12 av 12 klara (**100 %**)
   - **Modul SEM (Semantik, negation och informationsstruktur):** 14 av 14 klara (**100 %**)
   - **Modul DIS (Diskurs, textbindning och samtalsanalys):** 12 av 12 klara (**100 %**)
-- **Pågående modul i Våg 4:**
-  - **Modul WOR (Ordbildning och lexikal grammatik):** 6 av 12 artiklar klara (`IT-WOR-01..06`).
+  - **Modul WOR (Ordbildning och lexikal grammatik):** 12 av 12 klara (**100 %**)
 - **Kommande etapp i Våg 4:**
-  - **Batch 62: Modul WOR Del 2 (FINAL FÖR MODUL WOR):** `IT-WOR-07..12` (6 artiklar: Sammansättningar; Konversion och substantivering; Förkortning och nybildning; Lånord och integration; Morfologisk allomorfi; Lexikala konstruktioner och idiom — tar projektet till 352 artiklar, 88,9 % och gör Modul WOR till den 27:e fullbordade modulen!).
-- **Valideringsresultat:** **0 fel, 0 varningar** (346 artiklar, 972 claims, 1067 exempel, 678 övningar, 70 källor).
+  - **Batch 63: Modul VAR Del 1:** `IT-VAR-01..06` (6 artiklar: Italienskans varietetslandskap; Diatopisk variation och dialekter; Regional italienska och fonetiska drag; Morfosyntaktiska regionalismer; Diastratisk variation och sociala skikt; Diafasisk variation och stilnivåer).
+- **Valideringsresultat:** **0 fel, 0 varningar** (352 artiklar, 990 claims, 1085 exempel, 690 övningar, 70 källor).
 
 ## 2. Status per artikelgrupp och fas
 
@@ -74,7 +73,7 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 61 slutförd — **Modul WOR Del 1 k
 | **Våg 3: HYP (Villkor, frågor, talhandling)**| IT-HYP-01 t.o.m. IT-HYP-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 4: SEM (Semantik och negation)** | IT-SEM-01 t.o.m. IT-SEM-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
 | **Våg 4: DIS (Diskurs och textbindning)**| IT-DIS-01 t.o.m. IT-DIS-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 4: WOR (Ordbildning)** | IT-WOR-01 t.o.m. IT-WOR-06 (6 av 12)    | 12 | 6 | 6 | 6 | 6 |
+| **Våg 4: WOR (Ordbildning)** | IT-WOR-01 t.o.m. IT-WOR-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 4: VAR (Sociolingvistisk variation)**| IT-VAR-01 t.o.m. IT-VAR-12 (Planerad) | 12 | 0 | 0 | 0 | 0 |
 | **Våg 4: SVE (Svensk-italiensk kontrastiv)**| IT-SVE-01 t.o.m. IT-SVE-12 (Planerad) | 12 | 0 | 0 | 0 | 0 |
 | **Våg 5: HIS (Språkhistoria)** | IT-HIS-01 t.o.m. IT-HIS-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |

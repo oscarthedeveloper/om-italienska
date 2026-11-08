@@ -349,6 +349,355 @@
       ],
       "solution": "spaghetto (pastasort)",
       "explanation": "Falska alterati har stelnat lexikalt och syftar på helt andra begrepp än basordet."
+    },
+    {
+      "exerciseId": "EXC-WOR-013",
+      "articleId": "IT-WOR-07",
+      "claimIds": [
+        "CLM-WOR-019"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan endocentriska och exocentriska sammansättningar.",
+      "prompt": "Varför är 'apribottiglie' (kapsylöppnare) en exocentrisk sammansättning?",
+      "options": [
+        {
+          "text": "Eftersom ordet varken är en öppning eller en flaska, utan ett verktyg vars semantiska huvud ligger utanför orden.",
+          "correct": true,
+          "feedback": "Korrekt! Exocentriska ord (headless compounds) har inget internt grammatiskt huvud som definierar klassen."
+        },
+        {
+          "text": "Eftersom ordet består av två substantiv.",
+          "correct": false,
+          "feedback": "Felaktigt. Ordet består av verbet aprire och substantivet bottiglie."
+        },
+        {
+          "text": "Eftersom det alltid böjs i pluralis på båda leden.",
+          "correct": false,
+          "feedback": "Felaktigt. Det är invariabelt (gli apribottiglie)."
+        }
+      ],
+      "solution": "Eftersom ordet varken är en öppning eller en flaska, utan ett verktyg vars semantiska huvud ligger utanför orden.",
+      "explanation": "I en exocentrisk sammansättning finns det semantiska huvudet utanför sammansättningen."
+    },
+    {
+      "exerciseId": "EXC-WOR-014",
+      "articleId": "IT-WOR-07",
+      "claimIds": [
+        "CLM-WOR-020",
+        "CLM-WOR-021"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt pluralform av capostazione.",
+      "prompt": "Vad är pluralformen av 'il capostazione' (stationschefen)?",
+      "options": [
+        {
+          "text": "i capistazione",
+          "correct": true,
+          "feedback": "Korrekt! Huvudet capo står till vänster och böjs till capi, medan komplementet stazione förblir oförändrat."
+        },
+        {
+          "text": "i capostazioni",
+          "correct": false,
+          "feedback": "Felaktigt. Att böja slutledet när huvudet står först är ett vanligt fel."
+        },
+        {
+          "text": "i capistazioni",
+          "correct": false,
+          "feedback": "Felaktigt. Båda leden böjs normalt inte i denna typ av sammansättning."
+        }
+      ],
+      "solution": "i capistazione",
+      "explanation": "I endocentriska sammansättningar med vänsterställt huvud böjs endast huvudelementet."
+    },
+    {
+      "exerciseId": "EXC-WOR-015",
+      "articleId": "IT-WOR-08",
+      "claimIds": [
+        "CLM-WOR-023"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera nominala egenskaper hos substantiverade infinitiver.",
+      "prompt": "Vilket alternativ visar att infinitiven har övergått till ett fullständigt substantiv?",
+      "options": [
+        {
+          "text": "Förekomsten av pluralböjning med determinativ (t.ex. i doveri dei cittadini).",
+          "correct": true,
+          "feedback": "Korrekt! När infinitiven kan pluralböjas med artikel fungerar den fullt ut som ett substantiv."
+        },
+        {
+          "text": "Att den styr ett direkt klitiskt pronomen (t.ex. vederlo).",
+          "correct": false,
+          "feedback": "Felaktigt. Klitikabindning är ett verbalt drag hos rena infinitiver."
+        },
+        {
+          "text": "Att den negeras med partikeln non (t.ex. non fumare).",
+          "correct": false,
+          "feedback": "Felaktigt. Negation med non är en verbal egenskap."
+        }
+      ],
+      "solution": "Förekomsten av pluralböjning med determinativ (t.ex. i doveri dei cittadini).",
+      "explanation": "Pluralböjning (i poteri, i doveri, i piaceri) är det säkraste beviset på fullständig substantivering."
+    },
+    {
+      "exerciseId": "EXC-WOR-016",
+      "articleId": "IT-WOR-08",
+      "claimIds": [
+        "CLM-WOR-024"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Känn igen konverterat presens particip.",
+      "prompt": "Vilket av följande ord är ett presens particip som genom konversion blivit ett substantiv?",
+      "options": [
+        {
+          "text": "l'insegnante (av verbet insegnare)",
+          "correct": true,
+          "feedback": "Korrekt! Insegnante är presens particip av insegnare som fungerar som yrkesbeteckning."
+        },
+        {
+          "text": "l'insegnamento (undervisning)",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en suffixavledning med -mento."
+        },
+        {
+          "text": "l'insegnatore",
+          "correct": false,
+          "feedback": "Felaktigt. Denna form är obelagd och blockerad av insegnante."
+        }
+      ],
+      "solution": "l'insegnante (av verbet insegnare)",
+      "explanation": "Presens particip på -ante/-ente substantiveras regelbundet till person- och yrkesnamn."
+    },
+    {
+      "exerciseId": "EXC-WOR-017",
+      "articleId": "IT-WOR-09",
+      "claimIds": [
+        "CLM-WOR-025"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt pluralform av avkortade feminina substantiv.",
+      "prompt": "Vad är den korrekta pluralformen av 'la moto'?",
+      "options": [
+        {
+          "text": "le moto",
+          "correct": true,
+          "feedback": "Korrekt! Avkortade substantiv (av motocicletta) är invariabla i pluralis."
+        },
+        {
+          "text": "le moti",
+          "correct": false,
+          "feedback": "Felaktigt. Att ändra slutvokalen till -i är ett felaktigt hyperkorrektionsdrag."
+        },
+        {
+          "text": "le mote",
+          "correct": false,
+          "feedback": "Felaktigt. Ordet slutar på o även i plural."
+        }
+      ],
+      "solution": "le moto",
+      "explanation": "Avkortade ord (foto, moto, auto, bici, cinema) behåller sin form oförändrad i pluralis."
+    },
+    {
+      "exerciseId": "EXC-WOR-018",
+      "articleId": "IT-WOR-09",
+      "claimIds": [
+        "CLM-WOR-027"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera ett teleskopord (parola macedonia).",
+      "prompt": "Vilket av följande ord är ett teleskopord bildat av två sammansmälta ord?",
+      "options": [
+        {
+          "text": "cantautore (av cantante + autore)",
+          "correct": true,
+          "feedback": "Korrekt! Cantautore är ett klassiskt italienskt teleskopord."
+        },
+        {
+          "text": "capostazione (av capo + stazione)",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en vanlig sammansättning utan trunkering."
+        },
+        {
+          "text": "cantante (av cantare)",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en substantiverad participform."
+        }
+      ],
+      "solution": "cantautore (av cantante + autore)",
+      "explanation": "Teleskopord (blend/parole macedonia) skapas genom att beskära och slå samman två lexem."
+    },
+    {
+      "exerciseId": "EXC-WOR-019",
+      "articleId": "IT-WOR-10",
+      "claimIds": [
+        "CLM-WOR-029"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt pluralis av ett konsonantfinalt lånord.",
+      "prompt": "Hur uttrycks 'två datorer' på korrekt standarditalienska?",
+      "options": [
+        {
+          "text": "due computer",
+          "correct": true,
+          "feedback": "Korrekt! Oanpassade lånord på konsonant tar inte engelsk pluraländelse i italienska meningar."
+        },
+        {
+          "text": "due computers",
+          "correct": false,
+          "feedback": "Felaktigt. Att lägga till -s i italiensk text är ett stilistiskt och normativt fel."
+        },
+        {
+          "text": "due computere",
+          "correct": false,
+          "feedback": "Felaktigt. Ordet förblir helt oförändrat."
+        }
+      ],
+      "solution": "due computer",
+      "explanation": "Oanpassade lånord förblir invariabla i pluralis i modern italienska (i film, i bar, i computer)."
+    },
+    {
+      "exerciseId": "EXC-WOR-020",
+      "articleId": "IT-WOR-10",
+      "claimIds": [
+        "CLM-WOR-030"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm genus för ett abstrakt engelskt lånord.",
+      "prompt": "Varför är ordet 'privacy' feminint i italienskan (la privacy)?",
+      "options": [
+        {
+          "text": "Eftersom den italienska semantiska motsvarigheten riservatezza är femininum.",
+          "correct": true,
+          "feedback": "Korrekt! Genus tilldelas ofta i analogi med det italienska synonymets genus."
+        },
+        {
+          "text": "Eftersom alla lånord som slutar på -y automatiskt blir feminina.",
+          "correct": false,
+          "feedback": "Felaktigt. Jfr il derby, il penalty (båda maskulina)."
+        },
+        {
+          "text": "Eftersom det är ett konkret föremål.",
+          "correct": false,
+          "feedback": "Felaktigt. Privacy är ett abstrakt begrepp."
+        }
+      ],
+      "solution": "Eftersom den italienska semantiska motsvarigheten riservatezza är femininum.",
+      "explanation": "Genustilldelning hos lånord styrs ofta av det italienska översättningsekvivalentens grammatiska genus."
+    },
+    {
+      "exerciseId": "EXC-WOR-021",
+      "articleId": "IT-WOR-11",
+      "claimIds": [
+        "CLM-WOR-032"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera ett suppletivt relationsadjektiv.",
+      "prompt": "Vilket adjektiv motsvarar substantivet 'fegato' (lever) i medicinskt fackspråk?",
+      "options": [
+        {
+          "text": "epatico",
+          "correct": true,
+          "feedback": "Korrekt! Epatico härstammar från grekiskans hepar och supplerar det latinska arvordet fegato."
+        },
+        {
+          "text": "fegatoso",
+          "correct": false,
+          "feedback": "Felaktigt. Fegatoso betyder modig/ilsken i arkaisk/regional stil, inte medicinskt lever-."
+        },
+        {
+          "text": "fegatale",
+          "correct": false,
+          "feedback": "Felaktigt. Denna form existerar inte."
+        }
+      ],
+      "solution": "epatico",
+      "explanation": "Suppletivism innebär att ett annat etymologiskt rotmorfem används vid avledning."
+    },
+    {
+      "exerciseId": "EXC-WOR-022",
+      "articleId": "IT-WOR-11",
+      "claimIds": [
+        "CLM-WOR-033"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Känn igen en lärd dubblett (allotropo).",
+      "prompt": "Vad är förhållandet mellan orden 'pieve' (sockenkyrka) och 'plebe' (underklass/pöbel)?",
+      "options": [
+        {
+          "text": "De är allotroper (dubbletter som härstammar från samma latinska ord plebem, den ena folklig, den andra lärd).",
+          "correct": true,
+          "feedback": "Korrekt! Pieve är det folkligt utvecklade arvordet, plebe det senare lärda lånordet."
+        },
+        {
+          "text": "De är antonymer med helt olika historiskt ursprung.",
+          "correct": false,
+          "feedback": "Felaktigt. Båda går tillbaka på samma latinska rot."
+        },
+        {
+          "text": "Pieve är en diminutiv av plebe.",
+          "correct": false,
+          "feedback": "Felaktigt. Pieve är inte en alterering."
+        }
+      ],
+      "solution": "De är allotroper (dubbletter som härstammar från samma latinska ord plebem, den ena folklig, den andra lärd).",
+      "explanation": "Allotropi är förekomsten av två olika italienska ord utvecklade ur samma etymologiska latinska bas."
+    },
+    {
+      "exerciseId": "EXC-WOR-023",
+      "articleId": "IT-WOR-12",
+      "claimIds": [
+        "CLM-WOR-034"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera en polirematisk enhet.",
+      "prompt": "Vilket av följande uttryck är en polirematisk flerordsenhet?",
+      "options": [
+        {
+          "text": "ferro da stiro (strykjärn)",
+          "correct": true,
+          "feedback": "Korrekt! Ferro da stiro fungerar som ett odelbart lexem i ordförrådet."
+        },
+        {
+          "text": "libro molto interessante",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en fri syntaktisk fras."
+        },
+        {
+          "text": "andare velocemente",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är ett vanligt verb med adverb."
+        }
+      ],
+      "solution": "ferro da stiro (strykjärn)",
+      "explanation": "Polirematiska enheter är fasta ordkombinationer som inte tillåter intern syntaktisk modifiering."
+    },
+    {
+      "exerciseId": "EXC-WOR-024",
+      "articleId": "IT-WOR-12",
+      "claimIds": [
+        "CLM-WOR-035"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tolka ett italienskt idiomatiskt uttryck.",
+      "prompt": "Vad betyder det idiomatiska uttrycket 'piantare in asso'?",
+      "options": [
+        {
+          "text": "Att plötsligt överge någon / lämna någon i sticket.",
+          "correct": true,
+          "feedback": "Korrekt! Uttrycket härstammar från Ariadnes övergivande på Naxos (in Nasso -> in asso)."
+        },
+        {
+          "text": "Att plantera ett träd i trädgården.",
+          "correct": false,
+          "feedback": "Felaktigt. Bokstavstolkningen är felaktig."
+        },
+        {
+          "text": "Att vinna ett kortspel med ett ess.",
+          "correct": false,
+          "feedback": "Felaktigt. Det har inget med kortspelsvinst att göra."
+        }
+      ],
+      "solution": "Att plötsligt överge någon / lämna någon i sticket.",
+      "explanation": "Piantare in asso är ett klassiskt italienskt idiom med icke-kompositionell betydelse."
     }
   ]
 }

@@ -197,6 +197,207 @@
       "swedish": "knapp (ej stor tunna); spagetti (ej små snören).",
       "context": "Falska alterati med fullständig lexikalisering.",
       "analysis": "Historiska alterati har stelnat till självständiga lexem i ordförrådet."
+    },
+    {
+      "exampleId": "EX-WOR-019",
+      "articleId": "IT-WOR-07",
+      "claimIds": [
+        "CLM-WOR-019",
+        "CLM-WOR-021"
+      ],
+      "italian": "il capostazione -> i capistazione (endocentrisk sammansättning med vänsterställt huvud).",
+      "swedish": "stationschefen -> stationscheferna.",
+      "context": "Pluralböjning av endocentrisk sammansättning.",
+      "analysis": "Huvudet capo böjs i plural (capi), medan stazione förblir oförändrat."
+    },
+    {
+      "exampleId": "EX-WOR-020",
+      "articleId": "IT-WOR-07",
+      "claimIds": [
+        "CLM-WOR-020"
+      ],
+      "italian": "il cacciavite -> i cacciavite; la lavastoviglie -> le lavastoviglie.",
+      "swedish": "skruvmejseln -> skruvmejslarna; diskmaskinen -> diskmaskinerna.",
+      "context": "Exocentriska sammansättningar av typen Verb + Substantiv.",
+      "analysis": "Sammansättningen betecknar ett verktyg eller en maskin och är invariabel i pluralis."
+    },
+    {
+      "exampleId": "EX-WOR-021",
+      "articleId": "IT-WOR-07",
+      "claimIds": [
+        "CLM-WOR-021"
+      ],
+      "italian": "la cassaforte -> le casseforti; la banconota -> le banconote.",
+      "swedish": "kassaskåpet -> kassaskåpen; sedeln -> sedlarna.",
+      "context": "Substantiv + Adjektiv och Substantiv + Substantiv i plural.",
+      "analysis": "Cassaforte böjer båda leden (casseforti), banconota böjer slutledet (banconote)."
+    },
+    {
+      "exampleId": "EX-WOR-022",
+      "articleId": "IT-WOR-08",
+      "claimIds": [
+        "CLM-WOR-022"
+      ],
+      "italian": "volere (verb) -> il volere (substantiv: vilja).",
+      "swedish": "vilja (verb) -> viljan (substantiv).",
+      "context": "Nollavledning från verb till substantiv.",
+      "analysis": "Infinitiven antar en bestämd artikel och fungerar fullt ut som ett nominalt huvud."
+    },
+    {
+      "exampleId": "EX-WOR-023",
+      "articleId": "IT-WOR-08",
+      "claimIds": [
+        "CLM-WOR-023"
+      ],
+      "italian": "il potere -> i poteri dello Stato; il dovere -> i doveri civici.",
+      "swedish": "makten -> statens makter/befogenheter; plikten -> medborgerliga plikter.",
+      "context": "Substantiverad modal infinitiv med pluralböjning.",
+      "analysis": "Infinitiverna potere och dovere har helt integrerats i substantivens flexionsmönster."
+    },
+    {
+      "exampleId": "EX-WOR-024",
+      "articleId": "IT-WOR-08",
+      "claimIds": [
+        "CLM-WOR-024"
+      ],
+      "italian": "cantare -> il cantante / la cantante; studiare -> lo studente; insegnare -> l'insegnante.",
+      "swedish": "sjunga -> sångaren/sångerskan; studera -> studenten; undervisa -> läraren.",
+      "context": "Substantivering av participia.",
+      "analysis": "Presens particip övergår genom konversion till självständiga aktörsnamn."
+    },
+    {
+      "exampleId": "EX-WOR-025",
+      "articleId": "IT-WOR-09",
+      "claimIds": [
+        "CLM-WOR-025"
+      ],
+      "italian": "la foto -> le foto; la moto -> le moto; la bici -> le bici; il cinema -> i cinema.",
+      "swedish": "fotot -> fotona; motorcykeln -> motorcyklarna; cykeln -> cyklarna; bion -> biograferna.",
+      "context": "Avkortade substantiv med invariabel pluralis.",
+      "analysis": "Avkortningar behåller basordets genus men ändrar inte sin vokal i pluralis."
+    },
+    {
+      "exampleId": "EX-WOR-026",
+      "articleId": "IT-WOR-09",
+      "claimIds": [
+        "CLM-WOR-026"
+      ],
+      "italian": "la FIAT (Fabbrica Italiana Automobili Torino); l'ISTAT; la RAI; il TG.",
+      "swedish": "FIAT; ISTAT; RAI; TV-nyheterna.",
+      "context": "Akronymer och initialförkortningar.",
+      "analysis": "Akronymer utläses som vanliga ord (FIAT), medan bokstavssigle stavas ut (TG = telegiornale)."
+    },
+    {
+      "exampleId": "EX-WOR-027",
+      "articleId": "IT-WOR-09",
+      "claimIds": [
+        "CLM-WOR-027"
+      ],
+      "italian": "aperitivo + cena -> apericena; cantante + autore -> cantautore.",
+      "swedish": "aperitif + middag -> apericena; sångare + författare -> singer-songwriter.",
+      "context": "Teleskopord (parole macedonia).",
+      "analysis": "Två ord smälts samman genom överlappning eller trunkering till ett nytt begrepp."
+    },
+    {
+      "exampleId": "EX-WOR-028",
+      "articleId": "IT-WOR-10",
+      "claimIds": [
+        "CLM-WOR-028",
+        "CLM-WOR-029"
+      ],
+      "italian": "il computer -> i computer; lo sport -> gli sport; il film -> i film.",
+      "swedish": "datorn -> datorerna; sporten -> sporterna; filmen -> filmerna.",
+      "context": "Oanpassade lånord på konsonant.",
+      "analysis": "Italienskan lägger inte till engelskt plural-s (*i computers är felaktigt på standarditalienska)."
+    },
+    {
+      "exampleId": "EX-WOR-029",
+      "articleId": "IT-WOR-10",
+      "claimIds": [
+        "CLM-WOR-028"
+      ],
+      "italian": "bistecca (av engelskans beefsteak); treno (av franskans train).",
+      "swedish": "biffstek (anpassat lånord); tåg.",
+      "context": "Historiskt anpassade lånord.",
+      "analysis": "Orden har anpassats fullständigt till italiensk fonologi och vokalfinal böjning."
+    },
+    {
+      "exampleId": "EX-WOR-030",
+      "articleId": "IT-WOR-10",
+      "claimIds": [
+        "CLM-WOR-030"
+      ],
+      "italian": "la privacy (femininum, jfr riservatezza); la holding (femininum, jfr società).",
+      "swedish": "integritet/privacy; holdingbolag.",
+      "context": "Genustilldelning hos abstrakta lånord.",
+      "analysis": "Femininum tilldelas på grund av det italienska synonymets genus."
+    },
+    {
+      "exampleId": "EX-WOR-031",
+      "articleId": "IT-WOR-11",
+      "claimIds": [
+        "CLM-WOR-031",
+        "CLM-WOR-032"
+      ],
+      "italian": "fiume (substantiv) -> fluviale (adjektiv); cuore -> cardiaco; bocca -> orale.",
+      "swedish": "flod -> fluvial; hjärta -> kardiell/hjärt-; mun -> oral/muntlig.",
+      "context": "Suppletiv avledning med latinsk rot.",
+      "analysis": "Det italienska arvordet suppleras av den klassiska latinska stammen vid adjektivbildning."
+    },
+    {
+      "exampleId": "EX-WOR-032",
+      "articleId": "IT-WOR-11",
+      "claimIds": [
+        "CLM-WOR-032"
+      ],
+      "italian": "cavallo (substantiv) -> equestre / ippico (adjektiv); fegato -> epatico.",
+      "swedish": "häst -> ryttar-/häst- (equestre); lever -> hepatisk.",
+      "context": "Suppletivism från grekiska och latinska rötter.",
+      "analysis": "Adjektiven lånar rötterna equus (latin) eller hippos (grekiska)."
+    },
+    {
+      "exampleId": "EX-WOR-033",
+      "articleId": "IT-WOR-11",
+      "claimIds": [
+        "CLM-WOR-033"
+      ],
+      "italian": "desco (arvord: bord) vs disco (lärt lånord av discum); pieve vs plebe.",
+      "swedish": "arvord och lärt ord från samma latinska rot.",
+      "context": "Lärda dubbletter (allotropi).",
+      "analysis": "Samma latinska ord har gett upphov till två distinkta italienska ord med olika historia."
+    },
+    {
+      "exampleId": "EX-WOR-034",
+      "articleId": "IT-WOR-12",
+      "claimIds": [
+        "CLM-WOR-034"
+      ],
+      "italian": "ferro da stiro; carta di credito; camera da letto; sala da pranzo.",
+      "swedish": "strykjärn; kreditkort; sovrum; matsal.",
+      "context": "Polirematiska flerordsenheter.",
+      "analysis": "Enheterna tillåter inte inskjutna adjektiv (*ferro molto da stiro är agrammatiskt)."
+    },
+    {
+      "exampleId": "EX-WOR-035",
+      "articleId": "IT-WOR-12",
+      "claimIds": [
+        "CLM-WOR-035"
+      ],
+      "italian": "parlare a vanvera (tala strunt); gridare a squarciagola (skrika för full hals); piantare in asso (lämna i sticket).",
+      "swedish": "tala i nattmössan; skrika i högan sky; lämna i sticket.",
+      "context": "Fasta idiomatiska uttryck med icke-kompositionell semantik.",
+      "analysis": "Betydelsen kan inte härledas ur orden vanvera eller asso isolerade."
+    },
+    {
+      "exampleId": "EX-WOR-036",
+      "articleId": "IT-WOR-12",
+      "claimIds": [
+        "CLM-WOR-036"
+      ],
+      "italian": "a furia di insistere; a causa del maltempo; per via delle nuove disposizioni.",
+      "swedish": "genom ihärdigt insisterande; på grund av ovädret; genom de nya reglerna.",
+      "context": "Komplexa prepositionsfraser (locuzioni prepositive).",
+      "analysis": "Fasta flerordskombinationer som fungerar syntaktiskt som enkla prepositioner."
     }
   ]
 }
