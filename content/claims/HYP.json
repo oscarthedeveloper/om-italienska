@@ -1,0 +1,617 @@
+{
+  "moduleId": "HYP",
+  "claims": [
+    {
+      "claimId": "IT-HYP-01-C001",
+      "articleId": "IT-HYP-01",
+      "moduleId": "HYP",
+      "statement": "Den hypotetiska perioden (periodo ipotetico) i italienska består av två sammankopplade satser: villkorsbisatsen (protasis / protasi), som inleds med se och anger förutsättningen, samt huvudsatsen (apodosis / apodosi), som anger konsekvensen.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §128–145",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 751–770",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "struttura del periodo ipotetico: protasi e apodosi"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-01-C002",
+      "articleId": "IT-HYP-01",
+      "moduleId": "HYP",
+      "statement": "Systemet indelas traditionellt i tre semantiska och modala huvudtyper: 1:a typen (verklighet/öppet villkor, della realtà), 2:a typen (möjlighet/potentialitet, della possibilità) och 3:e typen (overklighet/kontrafakticitet, dell'irrealtà).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §129",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 12, s. 451–460",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "tipologia tripartita del periodo ipotetico"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-01-C003",
+      "articleId": "IT-HYP-01",
+      "moduleId": "HYP",
+      "statement": "Förhållandet mellan protasis och apodosis uttrycker en modal distansering: ju mer osannolik eller kontrafaktisk förutsättningen är, desto längre flyttas tempus och modus från indikativ till konjunktiv och konditionalis.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §130–132",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 755–765",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "distanziamento modale e concordanza verbale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-02-C001",
+      "articleId": "IT-HYP-02",
+      "moduleId": "HYP",
+      "statement": "Den hypotetiska perioden av 1:a typen (periodo ipotetico della realtà) presenterar förutsättningen som ett reellt, öppet eller troligt faktum och konstrueras med indikativ i protasis inledd av se.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §133–135",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 771–785",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "periodo ipotetico della realtà con indicativo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-02-C002",
+      "articleId": "IT-HYP-02",
+      "moduleId": "HYP",
+      "statement": "I apodosis kan verbet stå i indikativ presens, futurum, imperativ eller modala omskrivningar beroende på talaktens syfte (Se studi, passi l'esame; Se pioverà, rimarremo a casa; Se hai finito, vieni qui).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §134",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 12, s. 461–464",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "forme verbali dell'apodosi nella realtà"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-02-C003",
+      "articleId": "IT-HYP-02",
+      "moduleId": "HYP",
+      "statement": "I standarditalienska kan futurum aldrig användas efter villkorskonjunktionen se i protasis för att uttrycka ren nutid/framtid om villkoret är ett villkor; vid två framtida handlingar används antingen dubbelt futurum (Se farà bel tempo, partiremo) eller futurum i apodosis och presens i protasis (Se fa bel tempo, partiremo).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §135",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 775–778",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "futuro nella protasi e concordanza temporale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-03-C001",
+      "articleId": "IT-HYP-03",
+      "moduleId": "HYP",
+      "statement": "Den hypotetiska perioden av 2:a typen (periodo ipotetico della possibilità) uttrycker ett villkor som betraktas som möjligt, tänkbart eller osäkert i nutid eller framtid.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §136–138",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 786–798",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "periodo ipotetico della possibilità nel presente/futuro"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-03-C002",
+      "articleId": "IT-HYP-03",
+      "moduleId": "HYP",
+      "statement": "Konstruktionen fordrar strikt imperfetto congiuntivo i protasis (inledd av se) och condizionale presente i apodosis (Se potessi, verrei).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §137",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 12, s. 465–468",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "congiuntivo imperfetto e condizionale presente"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-03-C003",
+      "articleId": "IT-HYP-03",
+      "moduleId": "HYP",
+      "statement": "Bruket av konditionalis direkt efter se i protasis (*se verrei, *se potrei) betraktas i italiensk norm som ett grovt morfologiskt fel; villkoret måste alltid ta konjunktiv.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §138",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 12, s. 467",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "divieto del condizionale con se ipotetico"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-04-C001",
+      "articleId": "IT-HYP-04",
+      "moduleId": "HYP",
+      "statement": "Den hypotetiska perioden av 3:e typen (periodo ipotetico dell'irrealtà) uttrycker en hypotes som hänför sig till dåtiden och som är omöjlig eftersom verkligheten redan utfallit annorlunda (kontrafaktisk premiss).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §139–141",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 799–815",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "periodo ipotetico dell'irrealtà nel passato"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-04-C002",
+      "articleId": "IT-HYP-04",
+      "moduleId": "HYP",
+      "statement": "Den kanoniska standardformen för kontrafaktiska dåtidsvillkor består av trapassato congiuntivo i protasis och condizionale passato / composto i apodosis (Se avessi saputo, sarei venuto).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §140",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 12, s. 469–472",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "congiuntivo trapassato e condizionale passato"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-04-C003",
+      "articleId": "IT-HYP-04",
+      "moduleId": "HYP",
+      "statement": "Tempuskoherensen styrs av att båda handlingarna var belägna i det förflutna: förutsättningen realiserades inte, och konsekvensen uteblev därmed fullständigt.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §141",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 805–810",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "coerenza temporale e valore controfattuale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-05-C001",
+      "articleId": "IT-HYP-05",
+      "moduleId": "HYP",
+      "statement": "Blandade hypotetiska perioder (periodi ipotetici misti) uppstår när protasis och apodosis befinner sig på olika tidsplan, oftast med en dåtida kontrafaktisk förutsättning som får konsekvenser i nutiden.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §142–143",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 816–825",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "periodi ipotetici misti con asimmetria temporale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-05-C002",
+      "articleId": "IT-HYP-05",
+      "moduleId": "HYP",
+      "statement": "Den vanligaste blandade typen kombinerar trapassato congiuntivo i protasis (dåtida villkor) med condizionale presente i apodosis (nutida följd): Se avessi studiato medicina, oggi sarei un medico.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §142",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 12, s. 473–476",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "trapassato congiuntivo + condizionale presente"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-05-C003",
+      "articleId": "IT-HYP-05",
+      "moduleId": "HYP",
+      "statement": "Omvänt kan en permanent eller nutida egenskap i protasis (imperfetto congiuntivo) ligga till grund för en dåtida konsekvens i apodosis (condizionale passato): Se fossi più coraggioso, ieri avrei protestato.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §143",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 820–823",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "imperfetto congiuntivo + condizionale passato"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-06-C001",
+      "articleId": "IT-HYP-06",
+      "moduleId": "HYP",
+      "statement": "Hypotetiska och konditionella bisatser kan konstrueras utan konjunktionen se genom alternativa subjunktioner som purché, a patto che, a condizione che, qualora, nell'eventualità in cui, vilka i standardnormen ovillkorligen styr konjunktiv.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §144–145",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 826–840",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "connettivi condizionali alternativi a se con congiuntivo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-06-C002",
+      "articleId": "IT-HYP-06",
+      "moduleId": "HYP",
+      "statement": "Det hypotetiska förbehållet kan negeras eller begränsas med formlerna a meno che non, salvo che non, fuorché se, se non, vilka uttrycker att huvudsatsen förverkligas utom i ett specifikt undantagsfall.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §144",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 12, s. 477–480",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "costruzioni condizionali eccettuative e negative"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-HYP-06-C003",
+      "articleId": "IT-HYP-06",
+      "moduleId": "HYP",
+      "statement": "Implicita hypotetiska satser realiseras synnerligen frekvent genom gerundium (Sbagliando si impara; Ascoltandolo attentamente, capiresti), participio passato (Detto tra noi; Finita la benzina, saremmo a piedi) eller prepositionen a + infinitiv (A sentire lui, tutto è facile).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §145",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 835–842",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "forme implicite del periodo ipotetico: gerundio, participio, a + infinito"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+---
+id: "IT-HYP-05"
+title: "Blandade villkor"
+slug: "blandade-villkor"
+moduleId: "HYP"
+wave: 3
+level: "B2"
+prerequisites: ["MOD", "SUB"]
+summary: "Syntaktisk och semantisk analys av blandade hypotetiska perioder (periodi ipotetici misti) i italienska: tidsasymmetri mellan protasis och apodosis, dåtida orsak med nutida verkan samt nutida egenskaper med dåtida följdverkningar."
+reviewStatus: "drafted"
+---
+
+## 1. Situation och funktion
+
+I de kanoniska hypotetiska perioderna befinner sig protasis och apodosis på samma tidsplan: Typ 2 hanterar nutid/framtid (*Se avessi... verrei*), medan Typ 3 hanterar sluten dåtid (*Se avessi avuto... sarei venuto*). Verkligheten är emellertid ofta mer sammansatt: en handling som ägde rum eller uteblev i det förflutna kan ha direkta konsekvenser för **nutiden**, eller så kan en permanent egenskap i nuet förklara varför man handlade på ett visst sätt **då**:
+1. *[Se avessi accettato quel lavoro a Londra], [oggi vivrei in Inghilterra].* (Dåtida val ──► Nutida tillstånd).
+2. *[Se conoscessi meglio l'informatica], [ieri non avrei cancellato quel file].* (Permanent egenskap ──► Dåtida misstag).
+3. *[Se non avesse sprecato tutti i suoi soldi], [adesso potrebbe comprare una casa].* (Dåtida slöseri ──► Nutida oförmåga).
+
+Dessa konstruktioner kallas **blandade hypotetiska perioder (*periodi ipotetici misti*)**. De bryter inte mot grammatikens lagar utan är tvärtom det naturliga syntaktiska uttrycket för tidsasymmetriska orsakskedjor.
+
+## 2. Kärnregel och systematik
+
+Blandade perioder i italienska struktureras framför allt kring två huvudmönster (Serianni 1989; Salvi & Vanelli 2004; GGIC Vol. II):
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│             BLANDADE HYPOTETISKA PERIODER: DE TVÅ HUVUDTYPERNA         │
+├────────────────────┬───────────────────────┬───────────────────────────┤
+│ Mönster            │ Protasi (Villkor)     │ Apodosi (Konsekvens)      │
+├────────────────────┼───────────────────────┼───────────────────────────┤
+│ 1. DÅTIDA ORSAK    │ CONGIUNTIVO           │ CONDIZIONALE PRESENTE     │
+│    ──► NUTIDA FÖLJD│ TRAPASSATO (Dåtid)    │ (Nutid / Pågående)        │
+│    (Mycket vanlig) │ (Se avessi studiato..)│ (...oggi sarei medico)    │
+├────────────────────┼───────────────────────┼───────────────────────────┤
+│ 2. NUTIDA EGENSKAP │ CONGIUNTIVO           │ CONDIZIONALE PASSATO      │
+│    ──► DÅTIDSHÄNDELSE│ IMPERFETTO (Nutid)  │ (Fullbordad dåtid)        │
+│    (Mindre vanlig) │ (Se fossi coraggioso.)│ (...ieri avrei parlato)   │
+└────────────────────┴───────────────────────┴───────────────────────────┘
+```
+
+1. **Tidsasymmetri och kausalitet (`IT-HYP-05-C001`):** Blandade perioder uppstår när orsak och verkan inte delar tidsram. Logiken är fullständigt rationell: en förfluten icke-händelse påverkar det nuvarande tillståndet, eller en bestående personlighetsegenskap avgjorde en historisk handling.
+2. **Dåtida villkor med nutida konsekvens (`IT-HYP-05-C002`):** Detta är den överlägset mest frekventa blandade typen:
+   - **Protasis:** *se* + **trapassato congiuntivo** (*avessi fatto, fossi andato*).
+   - **Apodosis:** **condizionale presente** (*sarei, avrei, vivrei, parlerei*).
+   - Signifikanta tidsadverbial: *oggi, adesso, attualmente, ormai* placeras ofta i apodosis för att markera övergången till nutidsplanet:
+     - *Se avessi preso il treno delle otto, **ora sarei già a Milano**.*
+3. **Nutida egenskap med dåtida konsekvens (`IT-HYP-05-C003`):** När protasis beskriver en **permanent karaktärsegenskap, en talang eller ett varaktigt tillstånd** som är sant i nuet:
+   - **Protasis:** *se* + **imperfetto congiuntivo** (*fossi, sapessi, conoscessi*).
+   - **Apodosis:** **condizionale passato** (*avrei fatto, sarei andato*).
+   - Signifikanta tidsadverbial: *ieri, quella volta, in quell'occasione* placeras ofta i apodosis:
+     - *Se non **fossi** così timido, ieri **avrei invitato** Giulia a ballare.* (Jag är blyg i allmänhet [imperfetto congiuntivo], därför bjöd jag inte upp igår [condizionale passato]).
+
+## 3. Analyserat grundexempel
+
+Följande autentiska mening illustrerar hur ett dåtida karriärval kombineras med ett nutida boende i England (`IT-HYP-05-EX001`):
+
+```
+    [Se avessi accettato  quella proposta a Londra], [oggi  vivrei  in Inghilterra].
+              │                                        │       │
+    Trapassato congiuntivo                          Adverb  Condizionale presente
+    (Dåtida val för fem år sedan)                   (nutid) (nutida tillstånd)
+```
+
+- **Protasis:** *Se avessi accettato quella proposta a Londra* – förutsättningen inträffade för flera år sedan i det förflutna. Modus: *trapassato congiuntivo*.
+- **Apodosis:** *oggi vivrei in Inghilterra* – konsekvensen gäller talarens aktuella liv i presens. Modus: *condizionale presente*.
+- **Semantisk tolkning:** Talaren tackade nej till jobbet då (kontrafaktisk dåtid). Som en direkt följd därav bor talaren inte i England idag (kontrafaktisk nutid).
+
+## 4. Formellt mönster och strukturträd
+
+Syntaktiskt uppvisar den blandade perioden en asymmetri mellan två olika temporala operatorer ($T_{past}$ i bisatsen och $T_{pres}$ i matrisen):
+
+```
+                      IP [T: pres] (Apodosis)
+                           │
+             ┌─────────────┴─────────────┐
+             CP [T: past] (Protasis)     IP [T: pres] (Apodosis)
+             │                           │
+      ┌──────┴──────┐              oggi vivrei in Inghilterra
+      C             TP
+     [se]           │
+             avessi accettato...
+```
+
+Den syntaktiska komponenten förenar en perfektaspekt ($AspP$) i CP med ett oavslutat nutidstempus ($TP$) i IP.
+
+## 5. Fördjupning och specialfall
+
+### A. Modala hjälpverb i blandad apodosis
+Mycket ofta uppträder hjälpverben *potere* eller *dovere* i apodosis för att uttrycka en nutida handlingsmöjlighet som omintetgjordes av ett dåtida misstag:
+- *Se non avessi perso il portafoglio, adesso **potrei offrirti** un caffè.*
+- *Se avessimo firmato quel contratto, ora **dovremmo pagare** le penali.*
+
+### B. Kontrast mot ren Typ 3
+Jämför noga skillnaden i betydelse mellan ren Typ 3 och blandat villkor:
+- **Ren Typ 3 (Båda dåtid):** *Se avessi studiato, **avrei passato** l'esame ieri.* (Tentamen ägde rum igår och är avslutad).
+- **Blandat villkor (Dåtid ──► Nutid):** *Se avessi studiato, **oggi sarei** laureato.* (Examen skulle ha varit ett faktum idag).
+
+### C. Negerad premiss med *adesso*
+När en dåtida handling skapar en akut nutida kris används ofta adverbialet *adesso*:
+- *Se mi avessi ascoltato, **adesso** non ci troveremmo in questo vicolo cieco.*
+
+## 6. Kontrastiva exempel
+
+Följande exempel illustrerar permanent egenskap gentemot dåtida handling samt modala hjälpverb (`IT-HYP-05-EX002`, `IT-HYP-05-EX003`):
+
+### Exempel 1: Permanent egenskap parad med dåtida misstag (`IT-HYP-05-EX002`)
+- **Italienska:** *Se conoscessi meglio l'informatica, ieri non avrei cancellato quel file riservato per errore.*
+- **Svenska:** "Om jag vore mer kunnig i datateknik skulle jag inte ha raderat den konfidentiella filen av misstag igår."
+- **Syntaktisk analys:** *Conoscessi* (imperfetto congiuntivo) refererar till talarens generella och bestående IT-kompetens i nutid. *Non avrei cancellato* (condizionale passato) refererar till det specifika misstaget som begicks igår.
+
+### Exempel 2: Dåtida slöseri och nutida köpkraft (`IT-HYP-05-EX003`)
+- **Italienska:** *Se non avesse sprecato tutti i suoi risparmi, adesso potrebbe acquistare un bell'appartamento in centro.*
+- **Svenska:** "Om han inte hade slösat bort alla sina besparingar skulle han kunna köpa en fin lägenhet i centrum nu."
+- **Syntaktisk analys:** Protasis uttrycker den dåtida handlingen (*avesse sprecato* i trapassato congiuntivo). Apodosis innehåller hjälpverbet *potere* i presens konditionalis (*potrebbe*), bundet till tidsadverbet *adesso*.
+
+## 7. Vanliga fallgropar
+
+1. **Mekaniskt bruk av condizionale passato trots nutidsadverb:**
+   - *Felaktigt:* *\*Se avessi studiato medicina, oggi sarei stato un medico.*
+   - *Korrekt:* *Se avessi studiato medicina, **oggi sarei** un medico.*
+   - *Förklaring:* Närvaron av *oggi* eller *adesso* signalerar att konsekvensen är ett nutida tillstånd, vilket kräver condizionale presente (*sarei*), inte passato (*sarei stato*).
+
+2. **Konditionalis i protasis vid blandade satser:**
+   - *Grovt normfel:* *\*Se avrei accettato il lavoro, oggi vivrei a Londra.*
+   - *Korrekt:* *Se **avessi accettato** il lavoro, oggi vivrei a Londra.*
+
+3. **Förväxling av tidsriktning:**
+   - Se upp med om orsaken ligger i det förflutna (*trapassato*) eller om det är en permanent egenskap (*imperfetto*).
+
+## 8. Svensk kontrast och interferens
+
+På svenska fungerar blandade villkor på precis samma sätt rent logiskt:
+- "Om jag hade pluggat medicin, **skulle jag vara läkare idag**." (Dåtid ──► Nutid).
+- "Om jag inte vore så rädd, **skulle jag ha hoppat igår**." (Nutid ──► Dåtid).
+
+Svenska inlärare känner därför väl igen den semantiska logiken. Utmaningen är helt och hållet **morfologisk**:
+- Svenskan byter bara ut "skulle ha varit" mot "skulle vara".
+- I italienskan måste talaren aktivt skifta från sammansatt konditionalis (*sarei stato*) till enkel konditionalis (*sarei*).
+
+## 9. Översikt och tumregler
+
+```
+                 BLANDADE VILLKOR I KORTHET
+ 
+  1. DÅTIDA HANDLING  ──►  NUTIDA RESULTAT:
+     • SE + Congiuntivo Trapassato ──► Condizionale Presente
+       ✓ Se avessi vinto ieri, OGGI SAREI ricco.
+       ✓ Se non fossi partito, ORA SAREI con voi.
+ 
+  2. NUTIDA EGENSKAP  ──►  DÅTIDA HANDLING:
+     • SE + Congiuntivo Imperfetto ──► Condizionale Passato
+       ✓ Se non FOSSI timido, ieri AVREI PARLATO.
+       ✓ Se SAPESSI l'inglese, ieri AVREI TRADOTTO il testo.
+ 
+  SIGNALORD FÖR NUTIDA APODOSIS: oggi, adesso, ora, attualmente.
+```
+
+## 10. Sammanfattning och källor
+
+Blandade hypotetiska perioder (*periodi ipotetici misti*) hanterar villkorsrelationer med tidsasymmetri mellan protasis och apodosis. Det vanligaste mönstret förenar en dåtida kontrafaktisk förutsättning i trapassato congiuntivo med en aktuell nutida konsekvens i condizionale presente (*se avessi studiato... oggi sarei...*). Det omvända mönstret kopplar en permanent egenskap i imperfetto congiuntivo till en specifik förfluten händelse i condizionale passato. Blandade villkor följer strikt samma förbud mot konditionalis efter *se* och berikar språket med logisk precision över tidsgränserna.
+
+### Källhänvisningar
+- **Serianni, Luca (1989):** *Grammatica italiana*, UTET, Torino. Cap. XIV, §142–143 ("Periodi ipotetici misti").
+- **Grande grammatica italiana di consultazione (GGIC) (1991):** Red. Lorenzo Renzi, Giampaolo Salvi, Anna Cardinaletti, Il Mulino, Bologna. Vol. II, s. 816–825 ("L'asincronia temporale nel periodo ipotetico").
+- **Salvi, Giampaolo & Vanelli, Laura (2004):** *Nuova grammatica italiana*, Il Mulino, Bologna. Cap. 12, s. 473–476 ("Periodi ipotetici con discordanza temporale").
+- **Treccani Enciclopedia dell'Italiano (2010):** Artikeln *Ipotetico, periodo* av Patrizia Cordin (treccani.it).

@@ -1,0 +1,418 @@
+{
+  "moduleId": "HYP",
+  "exercises": [
+    {
+      "exerciseId": "IT-HYP-01-Q001",
+      "articleId": "IT-HYP-01",
+      "claimIds": [
+        "IT-HYP-01-C001",
+        "IT-HYP-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera protasis och apodosis samt klassificera periodtypen.",
+      "prompt": "I meningen «Se avessi studiato di più, avresti superato l'esame», vad kallas satsen «avresti superato l'esame» och vilken typ tillhör perioden?",
+      "options": [
+        {
+          "text": "Apodosis (huvudsats); perioden tillhör Typ 3 (dell'irrealtà nel passato)",
+          "correct": true,
+          "feedback": "Korrekt! Apodosis är huvudsatsen som anger konsekvensen, och kombinationen avessimo + avresti tillhör Typ 3 (kontrafaktisk dåtid)."
+        },
+        {
+          "text": "Protasis (bisats); perioden tillhör Typ 2 (della possibilità)",
+          "correct": false,
+          "feedback": "Felaktigt. Protasis är villkorsbisatsen som inleds med se. Dessutom är perioden Typ 3, inte Typ 2."
+        },
+        {
+          "text": "Apodosis; perioden tillhör Typ 1 (della realtà)",
+          "correct": false,
+          "feedback": "Felaktigt. Typ 1 använder indikativ, inte konjunktiv och konditionalis."
+        },
+        {
+          "text": "Protasis; perioden är ett blandat villkor i presens",
+          "correct": false,
+          "feedback": "Felaktigt. Båda satserna refererar till förfluten tid och bildar en regelrätt Typ 3."
+        }
+      ],
+      "solution": "Apodosis (huvudsats); perioden tillhör Typ 3 (dell'irrealtà nel passato)",
+      "explanation": "I en hypotetisk period är 'se'-satsen protasis (villkoret) och huvudsatsen apodosis (konsekvensen). Tempuskombinationen trapassato congiuntivo + condizionale passato markerar Typ 3 (irrealt dåtidsvillkor)."
+    },
+    {
+      "exerciseId": "IT-HYP-01-Q002",
+      "articleId": "IT-HYP-01",
+      "claimIds": [
+        "IT-HYP-01-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå principen om modal distansering.",
+      "prompt": "Vad händer med verbformerna i italienska hypotetiska perioder när talaren går från ett säkert/öppet villkor (Typ 1) till ett overkligt/kontrafaktiskt villkor (Typ 3)?",
+      "options": [
+        {
+          "text": "Verben förflyttas från indikativ till sammansatta former av konjunktiv och konditionalis",
+          "correct": true,
+          "feedback": "Korrekt! Modal distansering innebär att tids- och modussystemet skiftar från verklighetsläget (indikativ) till hypotetiska och kontrafaktiska modus (konjunktiv/konditionalis)."
+        },
+        {
+          "text": "Verben står kvar i indikativ men byter från presens till imperfetto i båda satserna",
+          "correct": false,
+          "feedback": "Felaktigt. Även om imperfetto förekommer i talspråk, är standardnormens mekanism konjunktiv och konditionalis."
+        },
+        {
+          "text": "Konjunktionen se byts ut mot che och verbet sätts i infinitiv",
+          "correct": false,
+          "feedback": "Felaktigt. Se behålls som introduktör i explicita hypotetiska perioder."
+        },
+        {
+          "text": "Apodosis försvinner och ersätts av en utropssats",
+          "correct": false,
+          "feedback": "Felaktigt. En hypotetisk period kräver definitionsmässigt både protasis och apodosis."
+        }
+      ],
+      "solution": "Verben förflyttas från indikativ till sammansatta former av konjunktiv och konditionalis",
+      "explanation": "Systemet bygger på en harmonisk trappa: Typ 1 (indikativ) ──► Typ 2 (imperfetto congiuntivo + condizionale presente) ──► Typ 3 (trapassato congiuntivo + condizionale passato)."
+    },
+    {
+      "exerciseId": "IT-HYP-02-Q001",
+      "articleId": "IT-HYP-02",
+      "claimIds": [
+        "IT-HYP-02-C001",
+        "IT-HYP-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt verbform i en hypotetisk period av Typ 1.",
+      "prompt": "Vilken form fullbordar ett öppet, realt villkor korrekt: «Se domani [...] il sole, andremo al mare»?",
+      "options": [
+        {
+          "text": "c'è (eller: ci sarà)",
+          "correct": true,
+          "feedback": "Korrekt! I Typ 1 används indikativ (presens c'è eller futurum ci sarà)."
+        },
+        {
+          "text": "ci sia (congiuntivo presente)",
+          "correct": false,
+          "feedback": "Felaktigt. Villkorskonjunktionen se styr aldrig presens konjunktiv i hypotetiska perioder."
+        },
+        {
+          "text": "ci sarebbe (condizionale presente)",
+          "correct": false,
+          "feedback": "Felaktigt. Konditionalis kan aldrig stå efter se i protasis."
+        },
+        {
+          "text": "ci fosse (congiuntivo imperfetto)",
+          "correct": false,
+          "feedback": "Felaktigt. Ci fosse skulle göra meningen till Typ 2 och kräva andremmo i apodosis."
+        }
+      ],
+      "solution": "c'è (eller: ci sarà)",
+      "explanation": "I Typ 1 (periodo ipotetico della realtà) står protasis alltid i indikativ (presens eller futurum). Konjunktiv och konditionalis är uteslutna."
+    },
+    {
+      "exerciseId": "IT-HYP-02-Q002",
+      "articleId": "IT-HYP-02",
+      "claimIds": [
+        "IT-HYP-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera ordföljd och futurumregler efter se.",
+      "prompt": "Vilken mening representerar en grammatiskt korrekt skriftlig standardnorm med framtida referens?",
+      "options": [
+        {
+          "text": "Se supererai la prova, otterrai la certificazione ufficiale.",
+          "correct": true,
+          "feedback": "Korrekt! Vid framtida referens i båda satserna tillåter standardnormen dubbelt futurum (supererai... otterrai)."
+        },
+        {
+          "text": "Se supereresti la prova, otterrai la certificazione ufficiale.",
+          "correct": false,
+          "feedback": "Felaktigt. Konditionalis supereresti kan inte kombineras med se."
+        },
+        {
+          "text": "Se superassi la prova, otterrai la certificazione ufficiale.",
+          "correct": false,
+          "feedback": "Felaktigt. Asymmetrisk blandning: superassi (Typ 2) kan inte paras med otterrai (indikativ futurum)."
+        },
+        {
+          "text": "Se superi la prova, otterresti la certificazione ufficiale.",
+          "correct": false,
+          "feedback": "Felaktigt. Indikativ superi kan inte paras med konditionalis otterresti i ett realt villkor."
+        }
+      ],
+      "solution": "Se supererai la prova, otterrai la certificazione ufficiale.",
+      "explanation": "När båda händelserna är framtida tillåter italiensk vårdad stil futurum i båda satserna (*futuro semplice* i protasis och apodosis) eller presens i protasis och futurum i apodosis."
+    },
+    {
+      "exerciseId": "IT-HYP-03-Q001",
+      "articleId": "IT-HYP-03",
+      "claimIds": [
+        "IT-HYP-03-C001",
+        "IT-HYP-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt form i en potentiell period av Typ 2.",
+      "prompt": "Vilket verbpar bildar en korrekt hypotetisk period av Typ 2: «Se io [...] ricco, [...] una villa in riva al mare»?",
+      "options": [
+        {
+          "text": "fossi / comprerei",
+          "correct": true,
+          "feedback": "Korrekt! Typ 2 kräver congiuntivo imperfetto (fossi) i protasis och condizionale presente (comprerei) i apodosis."
+        },
+        {
+          "text": "sarei / comprerei",
+          "correct": false,
+          "feedback": "Felaktigt. Konditionalis sarei direkt efter se är ett allvarligt normbrott."
+        },
+        {
+          "text": "fossi / comprassi",
+          "correct": false,
+          "feedback": "Felaktigt. Apodosis kan inte ha konjunktiv; den måste ha konditionalis."
+        },
+        {
+          "text": "ero / compravo",
+          "correct": false,
+          "feedback": "Felaktigt. Dubbelt imperfetto tillhör informellt talspråk, inte standardnormens Typ 2."
+        }
+      ],
+      "solution": "fossi / comprerei",
+      "explanation": "Formeln för Typ 2 (möjlighet i nutid/framtid) är orubblig: 'se' + congiuntivo imperfetto i protasis, och condizionale presente i apodosis."
+    },
+    {
+      "exerciseId": "IT-HYP-03-Q002",
+      "articleId": "IT-HYP-03",
+      "claimIds": [
+        "IT-HYP-03-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera det förbjudna bruket av konditionalis efter se.",
+      "prompt": "Varför betraktas meningen «Se avrei tempo, verrei» som ett allvarligt grammatiskt fel i italienska?",
+      "options": [
+        {
+          "text": "Konditionalis kan aldrig stå i en villkorssats inledd av hypotetiskt se; normen kräver konjunktiv (avessi)",
+          "correct": true,
+          "feedback": "Korrekt! Konditionalis i protasis (*se avrei*) är ett klassiskt normfel ('errore da matita rossa')."
+        },
+        {
+          "text": "Verbet i apodosis borde stå i futurum",
+          "correct": false,
+          "feedback": "Felaktigt. Problemet ligger i protasis, inte i apodosis."
+        },
+        {
+          "text": "Konjunktionen se måste bytas ut mot purché",
+          "correct": false,
+          "feedback": "Felaktigt. Se är den primära konjunktionen, men den måste styra konjunktiv."
+        },
+        {
+          "text": "Meningen borde ha dubbelt presens indikativ",
+          "correct": false,
+          "feedback": "Felaktigt. Vill man uttrycka Typ 2 är imperfetto congiuntivo korrekt form."
+        }
+      ],
+      "solution": "Konditionalis kan aldrig stå i en villkorssats inledd av hypotetiskt se; normen kräver konjunktiv (avessi)",
+      "explanation": "På italienska uttrycks villkoret (*se*-satsen) med konjunktiv, aldrig med konditionalis. Konditionalis är reserverad för huvudsatsen (apodosis)."
+    },
+    {
+      "exerciseId": "IT-HYP-04-Q001",
+      "articleId": "IT-HYP-04",
+      "claimIds": [
+        "IT-HYP-04-C001",
+        "IT-HYP-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bygg en korrekt kontrafaktisk period av Typ 3 i dåtid.",
+      "prompt": "Vilken verbkombination är korrekt för ett dåtida overkligt villkor: «Se ieri tu mi [...] alla festa, io ci [...] volentieri»?",
+      "options": [
+        {
+          "text": "avessi invitato / sarei andato",
+          "correct": true,
+          "feedback": "Korrekt! Typ 3 i dåtid kräver trapassato congiuntivo (avessi invitato) i protasis och condizionale passato (sarei andato) i apodosis."
+        },
+        {
+          "text": "invitassi / andrei",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är Typ 2 i nutid/framtid, vilket inte passar med tidsadverbet ieri."
+        },
+        {
+          "text": "avresti invitato / sarei andato",
+          "correct": false,
+          "feedback": "Felaktigt. Konditionalis kan inte stå efter se i protasis."
+        },
+        {
+          "text": "avevi invitato / andavo",
+          "correct": false,
+          "feedback": "Felaktigt. Dubbelt indikativ imperfetto är talspråkligt och bryter mot skriftstandarden."
+        }
+      ],
+      "solution": "avessi invitato / sarei andato",
+      "explanation": "När handlingen utspelar sig i dåtiden (ieri) och inte ägde rum kräver standardnormen Typ 3: 'se' + trapassato congiuntivo följt av condizionale composto."
+    },
+    {
+      "exerciseId": "IT-HYP-04-Q002",
+      "articleId": "IT-HYP-04",
+      "claimIds": [
+        "IT-HYP-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera den semantiska sanningshalten i en kontrafaktisk sats.",
+      "prompt": "Vad innebär påståendet «Se avessimo preso l'aereo, saremmo arrivati in tempo» i den verkliga världen?",
+      "options": [
+        {
+          "text": "Vi tog inte flyget, och vi kom inte i tid (båda premisserna är kontrafaktiska)",
+          "correct": true,
+          "feedback": "Korrekt! En kontrafaktisk dåtidsperiod (Typ 3) förutsätter att villkoret inte inträffade och att följden därmed uteblev."
+        },
+        {
+          "text": "Vi tog flyget, men vi kom för sent ändå",
+          "correct": false,
+          "feedback": "Felaktigt. Det skulle kräva en koncessiv sats (Anche se abbiamo preso l'aereo...)."
+        },
+        {
+          "text": "Det är osäkert om vi tog flyget eller inte",
+          "correct": false,
+          "feedback": "Felaktigt. Typ 3 uttalar sig om ett redan fullbordat faktum där utgången är känd."
+        },
+        {
+          "text": "Vi planerar att ta flyget i framtiden",
+          "correct": false,
+          "feedback": "Felaktigt. Sammansatta tempus hänvisar till dåtiden."
+        }
+      ],
+      "solution": "Vi tog inte flyget, och vi kom inte i tid (båda premisserna är kontrafaktiska)",
+      "explanation": "I Typ 3 är satsen definitionsmässigt kontrafaktisk: $P$ var falskt (vi tog inte flyget) och $Q$ förverkligades inte (vi kom inte i tid)."
+    },
+    {
+      "exerciseId": "IT-HYP-05-Q001",
+      "articleId": "IT-HYP-05",
+      "claimIds": [
+        "IT-HYP-05-C001",
+        "IT-HYP-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt form i en blandad hypotetisk period.",
+      "prompt": "Vilken form fullbordar meningen korrekt: «Se da giovane non [...] così tanto, adesso non mi troverei in questa situazione difficile»?",
+      "options": [
+        {
+          "text": "avessi sbagliato (trapassato congiuntivo — dåtida orsak med nutida följd mi troverei)",
+          "correct": true,
+          "feedback": "Korrekt! Orsaken ligger i det förflutna (da giovane), vilket kräver trapassato congiuntivo, medan följden är nutida (adesso mi troverei)."
+        },
+        {
+          "text": "sbagliassi (imperfetto congiuntivo)",
+          "correct": false,
+          "feedback": "Felaktigt. Sbagliassi skulle referera till en pågående handling i nutiden, vilket strider mot da giovane."
+        },
+        {
+          "text": "avrei sbagliato (condizionale passato)",
+          "correct": false,
+          "feedback": "Felaktigt. Konditionalis kan inte stå efter se."
+        },
+        {
+          "text": "ho sbagliato (passato prossimo)",
+          "correct": false,
+          "feedback": "Felaktigt. Indikativ passar inte i en kontrafaktisk period med konditionalis i apodosis."
+        }
+      ],
+      "solution": "avessi sbagliato (trapassato congiuntivo — dåtida orsak med nutida följd mi troverei)",
+      "explanation": "I blandade hypotetiska perioder med dåtida orsak och nutida verkan kombineras trapassato congiuntivo i protasis med condizionale presente i apodosis."
+    },
+    {
+      "exerciseId": "IT-HYP-05-Q002",
+      "articleId": "IT-HYP-05",
+      "claimIds": [
+        "IT-HYP-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera asymmetrisk tidsrelation i blandade villkor.",
+      "prompt": "Vad kännetecknar meningen «Se conoscessi l'inglese, ieri avrei fatto da interprete»?",
+      "options": [
+        {
+          "text": "Protasis anger en nutida/permanent egenskap (conoscessi), medan apodosis anger en dåtida missad handling (avrei fatto)",
+          "correct": true,
+          "feedback": "Korrekt! Kunskapen i engelska är ett permanent tillstånd (congiuntivo imperfetto), medan tolkningen var en specifik händelse igår (condizionale passato)."
+        },
+        {
+          "text": "Meningen är grammatiskt felaktig och måste ha avessi conosciuto",
+          "correct": false,
+          "feedback": "Felaktigt. Det är ett fullt giltigt blandat villkor i italienska."
+        },
+        {
+          "text": "Meningen är en ren Typ 2 som refererar till framtiden",
+          "correct": false,
+          "feedback": "Felaktigt. Ieri avrei fatto refererar entydigt till gårdagen."
+        },
+        {
+          "text": "Meningen är en ren Typ 3 i dåtid",
+          "correct": false,
+          "feedback": "Felaktigt. Då skulle protasis ha haft avessi conosciuto."
+        }
+      ],
+      "solution": "Protasis anger en nutida/permanent egenskap (conoscessi), medan apodosis anger en dåtida missad handling (avrei fatto)",
+      "explanation": "Detta är den omvända blandade typen: en generell eller nutida egenskap (imperfetto congiuntivo) kopplas till en specifik dåtida utebliven konsekvens (condizionale passato)."
+    },
+    {
+      "exerciseId": "IT-HYP-06-Q001",
+      "articleId": "IT-HYP-06",
+      "claimIds": [
+        "IT-HYP-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt modus efter konditionella subjunktioner som purché.",
+      "prompt": "Vilken form krävs efter konjunktionen purché i meningen: «Accetto l'incarico purché mi [...] piena autonomia decisionale»?",
+      "options": [
+        {
+          "text": "sia garantita (congiuntivo presente)",
+          "correct": true,
+          "feedback": "Korrekt! Konditionella konjunktioner som purché, a patto che, a condizione che kräver ovillkorligen konjunktiv."
+        },
+        {
+          "text": "è garantita (indicativo presente)",
+          "correct": false,
+          "feedback": "Felaktigt. Indikativ kan aldrig kombineras med purché i standardnormen."
+        },
+        {
+          "text": "sarà garantita (futuro indicativo)",
+          "correct": false,
+          "feedback": "Felaktigt. Futurum kan inte styras av purché."
+        },
+        {
+          "text": "sarebbe garantita (condizionale)",
+          "correct": false,
+          "feedback": "Felaktigt. Konditionalis används inte efter purché."
+        }
+      ],
+      "solution": "sia garantita (congiuntivo presente)",
+      "explanation": "Konditionella konjunktioner utan 'se' (purché, a patto che, a condizione che, qualora) styr obligatoriskt konjunktiv."
+    },
+    {
+      "exerciseId": "IT-HYP-06-Q002",
+      "articleId": "IT-HYP-06",
+      "claimIds": [
+        "IT-HYP-06-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera den konditionella tolkningen av gerundium.",
+      "prompt": "Vilken finit villkorssats motsvarar meningen «Agendo in questo modo, peggioreresti solo la situazione»?",
+      "options": [
+        {
+          "text": "Se tu agissi in questo modo (Typ 2: potentiellt villkor)",
+          "correct": true,
+          "feedback": "Korrekt! Gerundiet agendo fungerar här som en implicit villkorssats motsvarande se agissi."
+        },
+        {
+          "text": "Poiché agisci in questo modo (kausalsats)",
+          "correct": false,
+          "feedback": "Felaktigt. Apodosis har konditionalis peggioreresti, vilket tvingar fram en hypotetisk tolkning, inte en orsakstolkning."
+        },
+        {
+          "text": "Mentre agivi in questo modo (tidsbisats)",
+          "correct": false,
+          "feedback": "Felaktigt. Gerundiet har här konditionell och inte temporal innebörd."
+        },
+        {
+          "text": "Benché tu agisca in questo modo (koncessivsats)",
+          "correct": false,
+          "feedback": "Felaktigt. Gerundiet uttrycker villkor, inte medgivande."
+        }
+      ],
+      "solution": "Se tu agissi in questo modo (Typ 2: potentiellt villkor)",
+      "explanation": "I kombination med konditionalis i huvudsatsen tolkas gerundiet som en implicit protasis ('om du agerade på detta sätt')."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+---
+id: "IT-HYP-01"
+title: "Periodi ipotetici: systemet"
+slug: "periodi-ipotetici-systemet"
+moduleId: "HYP"
+wave: 3
+level: "B2"
+prerequisites: ["MOD", "SUB"]
+summary: "Strukturell och semantisk översikt över italienskans hypotetiska perioder (periodi ipotetici): samspelet mellan protasis och apodosis, de tre kanoniska klasserna (realtà, possibilità, irrealtà) samt principen om modal distansering."
+reviewStatus: "drafted"
+---
+
+## 1. Situation och funktion
+
+En hypotetisk period (*periodo ipotetico*) är en tvåledad meningsbyggnad som etablerar ett **orsaks- och villkorssamband**: en förutsättning ställs upp, och om denna förutsättning uppfylls inträder en viss konsekvens:
+1. *[Se piove], [prendo l'ombrello].* (Typ 1: Verkligt/öppet villkor – verklighet).
+2. *[Se avessi tempo], [verrei alla tua festa].* (Typ 2: Tänkbart/potentiellt villkor – möjlighet).
+3. *[Se avessimo saputo la verità], [non avremmo firmato quel contratto].* (Typ 3: Kontrafaktiskt villkor – overklighet i dåtid).
+
+Den hypotetiska perioden består alltid av två komplementära satser:
+- **Protasis (*protasi*):** Villkorsbisatsen, som vanligen inleds med konjunktionen *se* ("om") och formulerar hypotesen eller premissen.
+- **Apodosis (*apodosi*):** Huvudsatsen, som uttrycker slutsatsen eller den händelse som är villkorad av protasis.
+
+I italiensk grammatik utgör periodi ipotetici kronan på verket inom satsläran, eftersom systemet förutsätter en fullständig syntaktisk samordning mellan **modus (*indicativo, congiuntivo, condizionale*)** och **tempus (*presente, imperfetto, passato, trapassato*)**.
+
+## 2. Kärnregel och systematik
+
+Det italienska systemet vilar på tre strukturella principer (Serianni 1989; Salvi & Vanelli 2004; GGIC Vol. II):
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│             PERIODI IPOTETICI: DE TRE KANONISKA TYPERNA                │
+├────────────────────┬───────────────────────┬───────────────────────────┤
+│ Typ                │ Protasi (Villkor)     │ Apodosi (Konsekvens)      │
+├────────────────────┼───────────────────────┼───────────────────────────┤
+│ 1:a Typen          │ SE + INDIKATIV        │ INDIKATIV / IMPERATIV     │
+│ (Realtà / Öppet)   │ (Se studi...)         │ (...passi l'esame)        │
+├────────────────────┼───────────────────────┼───────────────────────────┤
+│ 2:a Typen          │ SE + CONGIUNTIVO      │ CONDIZIONALE PRESENTE     │
+│ (Possibilità /     │ IMPERFETTO            │                           │
+│  Potentiellt)      │ (Se studiassi...)     │ (...passeresti l'esame)   │
+├────────────────────┼───────────────────────┼───────────────────────────┤
+│ 3:e Typen          │ SE + CONGIUNTIVO      │ CONDIZIONALE PASSATO      │
+│ (Irrealtà /        │ TRAPASSATO            │                           │
+│  Kontrafaktiskt)   │ (Se avessi studiato..)│ (...avresti passato...)   │
+└────────────────────┴───────────────────────┴───────────────────────────┘
+```
+
+1. **Protasis och apodosis (`IT-HYP-01-C001`):** Protasis är en adverbial bisats som fungerar som villkorligt fundament, medan apodosis är den matris som bär huvudsatsens predikat. Ordföljden är flexibel: protasis kan stå först (*Se piove, non esco*) eller sist (*Non esco se piove*).
+2. **Den tredelade klassificeringen (`IT-HYP-01-C002`):**
+   - **Typ 1 (*della realtà*):** Förutsättningen framställs som ett reellt faktum eller en öppen möjlighet. Moduset är ren indikativ i båda satserna.
+   - **Typ 2 (*della possibilità*):** Förutsättningen betraktas som möjlig eller tänkt i nutid eller framtid. Modus är imperfetto congiuntivo i protasis och condizionale presente i apodosis.
+   - **Typ 3 (*dell'irrealtà*):** Förutsättningen är omöjlig eller kontrafaktisk (oftast belägen i dåtiden). Modus är trapassato congiuntivo i protasis och condizionale passato i apodosis.
+3. **Modal distansering (`IT-HYP-01-C003`):** Övergången mellan de tre typerna är inte godtycklig utan speglar en kontinuerlig glidning längs en **modal sannolikhetsaxel**: ju längre bort från den observerbara verkligheten talaren rör sig, desto djupare förskjuts tempusformerna bakåt i tiden och in i konjunktivens och konditionalisens domäner.
+
+## 3. Analyserat grundexempel
+
+Följande mening illustrerar grundmönstret för en öppen hypotetisk relation i nutid (Typ 1) (`IT-HYP-01-EX001`):
+
+```
+       [Se  piove],              [prendo  l'ombrello  prima di uscire].
+        │      │                    │          │
+    Konjunkt. Verb (protasi)      Verb     Objekt (apodosi)
+             (indicativo)     (indicativo)
+```
+
+- **Protasis:** *Se piove* – villkoret (om det regnar). Modus: indikativ presens.
+- **Apodosis:** *prendo l'ombrello prima di uscire* – följden (tar jag paraplyet). Modus: indikativ presens.
+- **Syntaktisk tolkning:** Talaren gör ingen modal distansering; om regnet faller utlöses handlingen automatiskt som en reell konsekvens.
+
+## 4. Formellt mönster och strukturträd
+
+Syntaktiskt är protasis en villkorlig komplementerfras ($CP_{cond}$) som fungerar som en adnekt till huvudsatsens IP:
+
+```
+                      IP (Apodosis)
+                           │
+             ┌─────────────┴─────────────┐
+             CP (Protasis)               IP (Apodosis)
+             │                           │
+      ┌──────┴──────┐              prendo l'ombrello...
+      C             TP
+     [se]           │
+                  piove
+```
+
+I Typ 2 och Typ 3 bär C-huvudet i protasis ett modalitetsdrag $[+irrealis]$ som tvingar fram konjunktiv och som morfosyntaktiskt matchas av konditionalis i matrisen.
+
+## 5. Fördjupning och specialfall
+
+### A. Ordföljdens informationsstruktur
+- **Protasis först (Standard):** När protasis inleder meningen fungerar den som en **tematisk ram (*frame setter*)** för konsekvensen (*Se hai fame, c'è della frutta sul tavolo*).
+- **Apodosis först:** När huvudsatsen inleder meningen blir villkoret rematiskt och fokuserat (*Prendo l'ombrello se piove*).
+
+### B. Gränszonen mellan Typ 2 och Typ 3 i nutid
+Typ 2 refererar normalt till nutid eller framtid (*Se vincessi alla lotteria...*). Men även en kontrafaktisk nutidssituation uttrycks formellt som Typ 2:
+- *Se fossi un uccello, volerei da te.* (Jag är inte en fågel, alltså irrealt, men eftersom tidsplanet är nutid används imperfetto congiuntivo och condizionale presente).
+
+### C. Paratax och hypotax vid villkor
+I stället för *se* kan en hypotetisk relation uttryckas parataktiskt genom två samordnade satser med imperativ:
+- *Fai un altro passo e chiamo la polizia!* (= *Se fai un altro passo, chiamo la polizia*).
+
+## 6. Kontrastiva exempel
+
+Följande exempel belyser kontrasten mellan möjlighet (Typ 2) och kontrafaktisk dåtid (Typ 3) (`IT-HYP-01-EX002`, `IT-REL-01-EX003` / `IT-HYP-01-EX003`):
+
+### Exempel 1: Potentiellt villkor i nutid — Typ 2 (`IT-HYP-01-EX002`)
+- **Italienska:** *Se avessi tempo, verrei volentieri alla tua festa di compleanno stasera.*
+- **Svenska:** "Om jag hade tid skulle jag gärna komma till din födelsedagsfest ikväll."
+- **Syntaktisk analys:** *Avessi* (imperfetto congiuntivo) ställer upp en tänkbar förutsättning i nutid/framtid (*stasera*). Följden *verrei* står i condizionale presente.
+
+### Exempel 2: Kontrafaktiskt villkor i dåtid — Typ 3 (`IT-HYP-01-EX003`)
+- **Italienska:** *Se avessimo saputo la verità, non avremmo mai firmato quel contratto.*
+- **Svenska:** "Om vi hade vetat sanningen skulle vi aldrig ha skrivit under det avtalet."
+- **Syntaktisk analys:** Förutsättningen inträffade inte i det förflutna (*vi visste inte sanningen*). Både protasis (*avessimo saputo* i trapassato congiuntivo) och apodosis (*non avremmo firmato* i condizionale passato) är fullständigt kontrafaktiska.
+
+## 7. Vanliga fallgropar
+
+1. **Konditionalis efter *se* i protasis:**
+   - *Grovt fel:* *\*Se vorrei, potrei farlo.*
+   - *Korrekt:* *Se **volessi**, potrei farlo.*
+   - *Regel:* *Se* tar aldrig konditionalis i villkorsbisatser.
+
+2. **Presens konjunktiv efter *se*:**
+   - *Felaktigt:* *\*Se tu venga, sono contento.*
+   - *Korrekt (Typ 1):* *Se tu **vieni**, sono contento.*
+   - *Regel:* Hypotetiskt *se* tar aldrig presens konjunktiv (*congiuntivo presente*); det tar antingen indikativ eller imperfetto/trapassato congiuntivo.
+
+3. **Inkoherens mellan protasis och apodosis:**
+   - *Felaktigt:* *\*Se avessi tempo, verrò.*
+   - *Korrekt:* *Se avessi tempo, **verrei**.*
+
+## 8. Svensk kontrast och interferens
+
+Svenska och italienska delar grundmodellen för hypotetiska perioder, men skiljer sig dramatiskt i morfologisk kodning:
+1. **Hjälpverbet "skulle":** På svenska markeras konditionalis i apodosis med "skulle" ("Om jag hade tid, **skulle jag komma**"). I italienskan finns inget sådant hjälpverb; i stället böjs huvudverbet i syntetisk **konditionalis**: *verrei*.
+2. **Konditionalis i bisatsen på svenska:** I talspråklig svenska hör man ibland "Om jag *skulle ha* tid...". Om en inlärare direktöversätter detta till italienska med konditionalis (*\*Se avrei tempo*) uppstår ett grovt grammatiskt fel.
+
+## 9. Översikt och tumregler
+
+```
+             PERIODI IPOTETICI: KÄRNTABELL
+ 
+  1. TYP 1 (REALITÀ - VERKLIGHET):
+     • SE + Indikativ ──► Indikativ / Imperativ:
+       ✓ Se piove, resto a casa.
+       ✓ Se hai tempo, aiutami!
+ 
+  2. TYP 2 (POSSIBILITÀ - MÖJLIGHET / POTENTIALITET):
+     • SE + Congiuntivo Imperfetto ──► Condizionale Presente:
+       ✓ Se POTESSI, VORREI viaggiare.
+ 
+  3. TYP 3 (IRREALTÀ - KONTRAFAKTISK DÅTID):
+     • SE + Congiuntivo Trapassato ──► Condizionale Passato:
+       ✓ Se AVESSI SAPUTO, NON SAREI PARTITO.
+ 
+  GULLREGEL: ALDRIG KONDITIONALIS EFTER SE!
+```
+
+## 10. Sammanfattning och källor
+
+Den hypotetiska perioden (*periodo ipotetico*) organiseras kring villkorsbisatsen (*protasis*) och huvudsatsen (*apodosis*). Systemet är tripartit: Typ 1 uttrycker reella förhållanden med indikativ; Typ 2 uttrycker möjlighet i nutid/framtid genom imperfetto congiuntivo parad med condizionale presente; Typ 3 uttrycker kontrafaktiska händelser i det förflutna genom trapassato congiuntivo parad med condizionale passato. Graden av modal distansering styr konsekvent valet av tempus och modus.
+
+### Källhänvisningar
+- **Serianni, Luca (1989):** *Grammatica italiana*, UTET, Torino. Cap. XIV, §128–145 ("Il periodo ipotetico").
+- **Grande grammatica italiana di consultazione (GGIC) (1991):** Red. Lorenzo Renzi, Giampaolo Salvi, Anna Cardinaletti, Il Mulino, Bologna. Vol. II, s. 751–770 ("La frase ipotetica").
+- **Salvi, Giampaolo & Vanelli, Laura (2004):** *Nuova grammatica italiana*, Il Mulino, Bologna. Cap. 12, s. 451–460 ("Il periodo ipotetico: protasi e apodosi").
+- **Treccani Enciclopedia dell'Italiano (2010):** Artikeln *Ipotetico, periodo* av Patrizia Cordin (treccani.it).

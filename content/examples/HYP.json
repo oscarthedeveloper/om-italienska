@@ -1,0 +1,270 @@
+{
+  "moduleId": "HYP",
+  "examples": [
+    {
+      "exampleId": "IT-HYP-01-EX001",
+      "articleId": "IT-HYP-01",
+      "claimIds": [
+        "IT-HYP-01-C001",
+        "IT-HYP-01-C002"
+      ],
+      "italian": "Se piove, prendo l'ombrello prima di uscire di casa.",
+      "swedish": "Om det regnar tar jag paraplyet innan jag går hemifrån.",
+      "analysis": "Typ 1 (realt villkor): indikativ presens piove i protasis och prendo i apodosis.",
+      "context": "Typ 1 realt öppet villkor.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-01-EX002",
+      "articleId": "IT-HYP-01",
+      "claimIds": [
+        "IT-HYP-01-C001",
+        "IT-HYP-01-C002",
+        "IT-HYP-01-C003"
+      ],
+      "italian": "Se avessi tempo, verrei volentieri alla tua festa di compleanno stasera.",
+      "swedish": "Om jag hade tid skulle jag gärna komma till din födelsedagsfest ikväll.",
+      "analysis": "Typ 2 (potentiellt villkor): congiuntivo imperfetto avessi i protasis + condizionale presente verrei i apodosis.",
+      "context": "Typ 2 potentiellt villkor i nutid.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-01-EX003",
+      "articleId": "IT-HYP-01",
+      "claimIds": [
+        "IT-HYP-01-C001",
+        "IT-HYP-01-C002",
+        "IT-HYP-01-C003"
+      ],
+      "italian": "Se avessimo saputo la verità, non avremmo mai firmato quel contratto.",
+      "swedish": "Om vi hade vetat sanningen skulle vi aldrig ha skrivit under det avtalet.",
+      "analysis": "Typ 3 (kontrafaktiskt dåtidsvillkor): congiuntivo trapassato avessimo saputo + condizionale passato non avremmo firmato.",
+      "context": "Typ 3 kontrafaktiskt dåtidsvillkor.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-HYP-02-EX001",
+      "articleId": "IT-HYP-02",
+      "claimIds": [
+        "IT-HYP-02-C001",
+        "IT-HYP-02-C002"
+      ],
+      "italian": "Se il treno arriva in orario, riusciremo a prendere la coincidenza per Firenze.",
+      "swedish": "Om tåget kommer i tid hinner vi med anslutningen till Florens.",
+      "analysis": "Realt villkor med indikativ presens arriva i protasis och futurum riusciremo i apodosis.",
+      "context": "Realt öppet villkor med futurumkonsekvens.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-02-EX002",
+      "articleId": "IT-HYP-02",
+      "claimIds": [
+        "IT-HYP-02-C001",
+        "IT-HYP-02-C002"
+      ],
+      "italian": "Se hai bisogno di qualsiasi chiarimento, chiamami senza esitare sul cellulare.",
+      "swedish": "Om du behöver något förtydligande, ring mig på mobilen utan att tveka.",
+      "analysis": "Realt villkor med indikativ hai bisogno i protasis och imperativ chiamami i apodosis.",
+      "context": "Realt villkor med imperativ i huvudsatsen.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-02-EX003",
+      "articleId": "IT-HYP-02",
+      "claimIds": [
+        "IT-HYP-02-C003"
+      ],
+      "italian": "Se le vendite aumenteranno nel prossimo trimestre, assumeremo nuovo personale specializzato.",
+      "swedish": "Om försäljningen ökar under nästa kvartal kommer vi att anställa ny specialiserad personal.",
+      "analysis": "Dubbelt futurum i skriftlig standardnorm: aumenteranno i protasis och assumeremo i apodosis.",
+      "context": "Dubbelt futurum i formell standardnorm.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-HYP-03-EX001",
+      "articleId": "IT-HYP-03",
+      "claimIds": [
+        "IT-HYP-03-C001",
+        "IT-HYP-03-C002"
+      ],
+      "italian": "Se avessi abbastanza tempo libero, mi iscriverei a un corso di pittura contemporanea.",
+      "swedish": "Om jag hade tillräckligt med fritid skulle jag anmäla mig till en kurs i samtida måleri.",
+      "analysis": "Typ 2 potentiellt villkor: imperfetto congiuntivo avessi i protasis och condizionale presente mi iscriverei i apodosis.",
+      "context": "Potentiellt villkor med congiuntivo imperfetto och condizionale.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-03-EX002",
+      "articleId": "IT-HYP-03",
+      "claimIds": [
+        "IT-HYP-03-C001",
+        "IT-HYP-03-C002"
+      ],
+      "italian": "Se vincessimo la gara d'appalto, potremmo espandere le nostre attività commerciali all'estero.",
+      "swedish": "Om vi vann upphandlingen skulle vi kunna expandera vår affärsverksamhet utomlands.",
+      "analysis": "Typ 2: congiuntivo vincessimo och konditionalis potremmo.",
+      "context": "Potentiellt villkor i affärskontext.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-03-EX003",
+      "articleId": "IT-HYP-03",
+      "claimIds": [
+        "IT-HYP-03-C003"
+      ],
+      "italian": "Se tu mi dicessi la verità per una volta, potrei aiutarti a trovare una soluzione idonea.",
+      "swedish": "Om du sade mig sanningen för en gångs skull skulle jag kunna hjälpa dig att hitta en lämplig lösning.",
+      "analysis": "Regelrätt congiuntivo dicessi (inte konditionalis *diresti) i protasis inledd av se.",
+      "context": "Korrekt congiuntivo imperfetto i protasis mot felaktig konditionalis.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-HYP-04-EX001",
+      "articleId": "IT-HYP-04",
+      "claimIds": [
+        "IT-HYP-04-C001",
+        "IT-HYP-04-C002"
+      ],
+      "italian": "Se avessimo controllato le previsioni meteorologiche, non saremmo partiti per l'escursione in montagna.",
+      "swedish": "Om vi hade kontrollerat väderprognosen skulle vi inte ha gett oss iväg på fjällvandringen.",
+      "analysis": "Typ 3 dåtidsirrealt: trapassato congiuntivo avessimo controllato + condizionale passato non saremmo partiti.",
+      "context": "Kontrafaktiskt dåtidsvillkor Typ 3.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-04-EX002",
+      "articleId": "IT-HYP-04",
+      "claimIds": [
+        "IT-HYP-04-C001",
+        "IT-HYP-04-C002"
+      ],
+      "italian": "Se mi avessi avvisato in anticipo, ti sarei venuto a prendere volentieri alla stazione ferroviaria.",
+      "swedish": "Om du hade underrättat mig i förväg skulle jag gärna ha kommit och hämtat dig vid järnvägsstationen.",
+      "analysis": "Typ 3: trapassato congiuntivo avessi avvisato + condizionale passato sarei venuto.",
+      "context": "Kontrafaktiskt villkor mellan privatpersoner.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-04-EX003",
+      "articleId": "IT-HYP-04",
+      "claimIds": [
+        "IT-HYP-04-C003"
+      ],
+      "italian": "Se l'intervento chirurgico fosse stato eseguito tempestivamente, il paziente sarebbe guarito molto prima.",
+      "swedish": "Om det kirurgiska ingreppet hade utförts i tid skulle patienten ha tillfrisknat mycket snabbare.",
+      "analysis": "Passiv trapassato congiuntivo fosse stato eseguito + condizionale passato sarebbe guarito.",
+      "context": "Typ 3 med passiv form i medicinskt sammanhang.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-HYP-05-EX001",
+      "articleId": "IT-HYP-05",
+      "claimIds": [
+        "IT-HYP-05-C001",
+        "IT-HYP-05-C002"
+      ],
+      "italian": "Se avessi accettato quella proposta di lavoro a Londra cinque anni fa, oggi vivrei in Inghilterra.",
+      "swedish": "Om jag hade tackat ja till det där jobberbjudandet i London för fem år sedan skulle jag bo i England idag.",
+      "analysis": "Blandad period: dåtida premiss i trapassato congiuntivo (avessi accettato) + nutida konsekvens i condizionale presente (vivrei).",
+      "context": "Blandad hypotetisk period: dåtida orsak ──► nutida följd.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-05-EX002",
+      "articleId": "IT-HYP-05",
+      "claimIds": [
+        "IT-HYP-05-C001",
+        "IT-HYP-05-C003"
+      ],
+      "italian": "Se conoscessi meglio l'informatica, ieri non avrei cancellato quel file riservato per errore.",
+      "swedish": "Om jag vore mer kunnig i datateknik skulle jag inte ha raderat den konfidentiella filen av misstag igår.",
+      "analysis": "Blandad period: permanent egenskap i imperfetto congiuntivo (conoscessi) + dåtida misstag i condizionale passato (non avrei cancellato).",
+      "context": "Blandad period: nutida egenskap ──► dåtida handling.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-05-EX003",
+      "articleId": "IT-HYP-05",
+      "claimIds": [
+        "IT-HYP-05-C002"
+      ],
+      "italian": "Se non avesse sprecato tutti i suoi risparmi, adesso potrebbe acquistare un bell'appartamento in centro.",
+      "swedish": "Om han inte hade slösat bort alla sina besparingar skulle han kunna köpa en fin lägenhet i centrum nu.",
+      "analysis": "Blandad period: dåtid (avesse sprecato) och nutida förmåga med condizionale presente (potrebbe).",
+      "context": "Blandad period med modalt hjälpverb i apodosis.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-HYP-06-EX001",
+      "articleId": "IT-HYP-06",
+      "claimIds": [
+        "IT-HYP-06-C001"
+      ],
+      "italian": "Ti presterò volentieri l'automobile purché tu guidi con la massima prudenza nel traffico.",
+      "swedish": "Jag lånar gärna ut bilen till dig under förutsättning att du kör med största försiktighet i trafiken.",
+      "analysis": "Alternativ konditionell subjunktion purché följd av presens konjunktiv guidi.",
+      "context": "Konditionell sats med purché + congiuntivo.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-HYP-06-EX002",
+      "articleId": "IT-HYP-06",
+      "claimIds": [
+        "IT-HYP-06-C001"
+      ],
+      "italian": "Qualora si verificassero ritardi ingiustificati nella consegna, la ditta applicherà le penali contrattuali.",
+      "swedish": "Om orättfärdiga förseningar i leveransen skulle uppstå kommer företaget att tillämpa de kontraktsenliga vitena.",
+      "analysis": "Formell konditionell subjunktion qualora följd av imperfetto congiuntivo verificassero.",
+      "context": "Konditionell subjunktion qualora i kontraktstext.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-HYP-06-EX003",
+      "articleId": "IT-HYP-06",
+      "claimIds": [
+        "IT-HYP-06-C003"
+      ],
+      "italian": "Ascoltando con attenzione i suoi consigli, eviteresti di commettere gravi errori di valutazione.",
+      "swedish": "Om du lyssnade uppmärksamt på hans råd skulle du undvika att begå allvarliga bedömningsmisstag.",
+      "analysis": "Implicit konditionell sats realiserad med gerundium (ascoltando = se tu ascoltassi).",
+      "context": "Implicit konditionell sats med gerundium.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    }
+  ]
+}
