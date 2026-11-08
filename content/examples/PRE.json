@@ -1,0 +1,193 @@
+{
+  "examples": [
+    {
+      "exampleId": "IT-PRE-01-EX001",
+      "articleId": "IT-PRE-01",
+      "moduleId": "PRE",
+      "italian": "I ragazzi sono andati al cinema con i loro compagni di classe.",
+      "swedish": "Ungdomarna har gått på bio med sina klasskamrater.",
+      "context": "Prepositioner i funktion: al (a + il, artikulerad riktning), con (sällskap), di (relation/specifikation).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-01-EX002",
+      "articleId": "IT-PRE-01",
+      "moduleId": "PRE",
+      "italian": "Il gatto dorme tranquillamente sul divano nel salotto.",
+      "swedish": "Katten sover lugnt på soffan i vardagsrummet.",
+      "context": "Obligatorisk kontraktion med artikel: sul (su + il) och nel (in + il).",
+      "sourceId": "SRC-TRECCANI-PREPOSIZIONI-ARTICOLATE"
+    },
+    {
+      "exampleId": "IT-PRE-01-EX003",
+      "articleId": "IT-PRE-01",
+      "moduleId": "PRE",
+      "italian": "Hanno discusso a lungo per risolvere il problema tecnico.",
+      "swedish": "De diskuterade länge för att lösa det tekniska problemet.",
+      "context": "Preposition per som introducerar en infinitiv ändamålssats.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-PRE-02-EX001",
+      "articleId": "IT-PRE-02",
+      "moduleId": "PRE",
+      "italian": "Questa splendida scultura è fatta di marmo bianco di Carrara.",
+      "swedish": "Denna fantastiska skulptur är gjord av vit Carraramarmor.",
+      "context": "Prepositionen di för material (di marmo) och ursprung (di Carrara).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-02-EX002",
+      "articleId": "IT-PRE-02",
+      "moduleId": "PRE",
+      "italian": "Mio fratello minore è molto più alto di me.",
+      "swedish": "Min lillebror är mycket längre än jag.",
+      "context": "Prepositionen di som jämförelsemarkör före pronomen i komparativ.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-PRE-02-EX003",
+      "articleId": "IT-PRE-02",
+      "moduleId": "PRE",
+      "italian": "Vorrei comprare del pane fresco e delle mele mature al mercato.",
+      "swedish": "Jag skulle vilja köpa lite färskt bröd och några mogna äpplen på marknaden.",
+      "context": "Partitiv användning av artikulerat di: del pane (oräkneligt), delle mele (plural obestämd).",
+      "sourceId": "SRC-TRECCANI-PARTITIVO"
+    },
+    {
+      "exampleId": "IT-PRE-03-EX001",
+      "articleId": "IT-PRE-03",
+      "moduleId": "PRE",
+      "italian": "Domani mattina partiamo per andare a Firenze a visitare i musei.",
+      "swedish": "I morgon bitti reser vi för att åka till Florens och besöka museerna.",
+      "context": "Prepositionen a för stadsnamn (a Firenze) och ändamål före infinitiv (a visitare).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-03-EX002",
+      "articleId": "IT-PRE-03",
+      "moduleId": "PRE",
+      "italian": "Ho telefonato a Francesca per comunicarle la data dell'esame.",
+      "swedish": "Jag ringde till Francesca för att meddela henne datumet för tentamen.",
+      "context": "Indirekt objekt med a (a Francesca) vid verbet telefonare.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-PRE-03-EX003",
+      "articleId": "IT-PRE-03",
+      "moduleId": "PRE",
+      "italian": "La conferenza accademica comincerà ad aprile nella sede centrale.",
+      "swedish": "Den akademiska konferensen börjar i april på huvudkontoret.",
+      "context": "Eufoniskt d (ad aprile) framför vokal a.",
+      "sourceId": "SRC-TRECCANI-PREPOSIZIONI"
+    },
+    {
+      "exampleId": "IT-PRE-04-EX001",
+      "articleId": "IT-PRE-04",
+      "moduleId": "PRE",
+      "italian": "Oggi pomeriggio devo andare dal dentista per un controllo di routine.",
+      "swedish": "I eftermiddag måste jag gå till tandläkaren för en rutinkontroll.",
+      "context": "Prepositionen da med yrkesutövare: dal dentista anger destination till mottagningen.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-PRE-04-EX002",
+      "articleId": "IT-PRE-04",
+      "moduleId": "PRE",
+      "italian": "Viviamo e lavoriamo a Milano da più di cinque anni.",
+      "swedish": "Vi bor och arbetar i Milano sedan mer än fem år.",
+      "context": "Presens + da uttrycker varaktighet från dåtid in i nuet.",
+      "sourceId": "SRC-MAIDEN-2007"
+    },
+    {
+      "exampleId": "IT-PRE-04-EX003",
+      "articleId": "IT-PRE-04",
+      "moduleId": "PRE",
+      "italian": "Il celebre quadro è stato dipinto da Leonardo da Vinci.",
+      "swedish": "Den berömda målningen målades av Leonardo da Vinci.",
+      "context": "Agentpreposition vid passiv: da Leonardo.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-05-EX001",
+      "articleId": "IT-PRE-05",
+      "moduleId": "PRE",
+      "italian": "Molti turisti stranieri trascorrono le vacanze estive in Toscana.",
+      "swedish": "Många utländska turister tillbringar sommarsemestern i Toscana.",
+      "context": "Prepositionen in vid namn på regioner (in Toscana) och länder.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-05-EX002",
+      "articleId": "IT-PRE-05",
+      "moduleId": "PRE",
+      "italian": "Preferisco viaggiare in treno piuttosto che guidare in macchina.",
+      "swedish": "Jag föredrar att resa med tåg framför att köra bil.",
+      "context": "Transportmedel i allmän bemärkelse utan artikel med in: in treno, in macchina.",
+      "sourceId": "SRC-TRECCANI-PREPOSIZIONI"
+    },
+    {
+      "exampleId": "IT-PRE-05-EX003",
+      "articleId": "IT-PRE-05",
+      "moduleId": "PRE",
+      "italian": "Lo studente è riuscito a finire tutta la traduzione in un'ora.",
+      "swedish": "Studenten lyckades avsluta hela översättningen på en timme.",
+      "context": "Telisk tidsrymd: in un'ora anger den tid som krävdes för att slutföra uppgiften.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-PRE-06-EX001",
+      "articleId": "IT-PRE-06",
+      "moduleId": "PRE",
+      "italian": "Ho preparato questo esame difficile con grande impegno e dedizione.",
+      "swedish": "Jag förberedde detta svåra prov med stort engagemang och hängivenhet.",
+      "context": "Con för sätt och modal inställning.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-06-EX002",
+      "articleId": "IT-PRE-06",
+      "moduleId": "PRE",
+      "italian": "Abbiamo comprato un saggio molto interessante sull'arte moderna.",
+      "swedish": "Vi köpte en mycket intressant essä om modern konst.",
+      "context": "Su med artikel (sull') för ämnesangivelse.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-06-EX003",
+      "articleId": "IT-PRE-06",
+      "moduleId": "PRE",
+      "italian": "Il treno regionale per Bologna arriverà tra pochi minuti.",
+      "swedish": "Regionaltåget till Bologna ankommer om några minuter.",
+      "context": "Tra för framtida tidsintervall; per för destination.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-PRE-07-EX001",
+      "articleId": "IT-PRE-07",
+      "moduleId": "PRE",
+      "italian": "Oggi sono a Roma per lavoro, ma domani vado a Napoli per un convegno.",
+      "swedish": "I dag är jag i Rom i jobbet, men i morgon åker jag till Neapel på en konferens.",
+      "context": "Samma preposition a används för både befintlighet (sono a Roma) och rörelse (vado a Napoli).",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-PRE-07-EX002",
+      "articleId": "IT-PRE-07",
+      "moduleId": "PRE",
+      "italian": "I ragazzi amano passeggiare per le strade illuminate del centro.",
+      "swedish": "Ungdomarna älskar att promenera längs centrumets upplysta gator.",
+      "context": "Moto per luogo: per anger rörelse genom eller längs ett område.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-PRE-07-EX003",
+      "articleId": "IT-PRE-07",
+      "moduleId": "PRE",
+      "italian": "La macchina è parcheggiata davanti al palazzo municipale.",
+      "swedish": "Bilen är parkerad framför stadshuset.",
+      "context": "Oegentlig preposition / lokutivt adverb davanti kombinerat med dativiskt al.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    }
+  ]
+}

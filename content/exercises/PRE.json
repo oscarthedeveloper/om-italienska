@@ -1,0 +1,480 @@
+{
+  "exercises": [
+    {
+      "exerciseId": "IT-PRE-01-Q001",
+      "articleId": "IT-PRE-01",
+      "claimIds": [
+        "IT-PRE-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Obligatorisk kontraktion till artikulerad preposition.",
+      "prompt": "Vilken form är grammatiskt korrekt i modern skriven standarditalienska: 'Il gatto è salito ___ tavolo' (su + il)?",
+      "options": [
+        {
+          "text": "sul",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen su smälter obligatoriskt samman med il till sul."
+        },
+        {
+          "text": "su il",
+          "correct": false,
+          "feedback": "Fel. Särskrivning av su + il är arkaiskt eller agrammatiskt i modern standard."
+        },
+        {
+          "text": "su'l",
+          "correct": false,
+          "feedback": "Fel. Denna apostroferade form är föråldrad och poetisk."
+        },
+        {
+          "text": "in il",
+          "correct": false,
+          "feedback": "Fel. Förutom fel preposition smälter in + il samman till nel."
+        }
+      ],
+      "solution": "sul",
+      "explanation": "Prepositionerna di, a, da, in, su smälter obligatoriskt samman med bestämd artikel till artikulerade prepositioner (del, al, dal, nel, sul)."
+    },
+    {
+      "exerciseId": "IT-PRE-01-Q002",
+      "articleId": "IT-PRE-01",
+      "claimIds": [
+        "IT-PRE-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositioner som inte kontraheras.",
+      "prompt": "Vilken av följande prepositioner bildar ALDRIG sammandragen artikulerad form med bestämd artikel?",
+      "options": [
+        {
+          "text": "tra / fra",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionerna tra och fra står alltid åtskilda från artikeln (tra i ragazzi, fra le case)."
+        },
+        {
+          "text": "da",
+          "correct": false,
+          "feedback": "Fel. Da smälter samman (dal, dallo, dalla, etc.)."
+        },
+        {
+          "text": "in",
+          "correct": false,
+          "feedback": "Fel. In smälter samman (nel, nello, nella, etc.)."
+        },
+        {
+          "text": "su",
+          "correct": false,
+          "feedback": "Fel. Su smälter samman (sul, sullo, sulla, etc.)."
+        }
+      ],
+      "solution": "tra / fra",
+      "explanation": "Prepositionerna tra och fra smälter aldrig samman med efterföljande bestämd artikel."
+    },
+    {
+      "exerciseId": "IT-PRE-02-Q001",
+      "articleId": "IT-PRE-02",
+      "claimIds": [
+        "IT-PRE-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Ursprung med verbet essere.",
+      "prompt": "Vilken preposition används för att ange ursprungsstad med verbet essere: 'Io sono ___ Roma'?",
+      "options": [
+        {
+          "text": "di (Sono di Roma)",
+          "correct": true,
+          "feedback": "Korrekt! För att ange hemstad/ursprung med essere används di utan artikel (Sono di Roma)."
+        },
+        {
+          "text": "da (Sono da Roma)",
+          "correct": false,
+          "feedback": "Fel. Da anger rörelse från eller tidsperiod, inte härkomst med essere."
+        },
+        {
+          "text": "a (Sono a Roma)",
+          "correct": false,
+          "feedback": "Fel. Sono a Roma betyder 'jag befinner mig i Rom just nu', inte 'jag kommer från Rom'."
+        },
+        {
+          "text": "in (Sono in Roma)",
+          "correct": false,
+          "feedback": "Fel. In används inte med stadsnamn."
+        }
+      ],
+      "solution": "di (Sono di Roma)",
+      "explanation": "Härkomst och ursprungsstad uttrycks med 'essere di + stad' (t.ex. Sono di Milano/Roma)."
+    },
+    {
+      "exerciseId": "IT-PRE-02-Q002",
+      "articleId": "IT-PRE-02",
+      "claimIds": [
+        "IT-PRE-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Jämförelseled vid komparativ.",
+      "prompt": "Välj rätt preposition i jämförelsen: 'Marta è più diligente ___ suo fratello'.",
+      "options": [
+        {
+          "text": "di (di suo fratello)",
+          "correct": true,
+          "feedback": "Korrekt! Framför en nominalfras eller ett pronomen introduceras det andra jämförelseledet av di."
+        },
+        {
+          "text": "che",
+          "correct": false,
+          "feedback": "Fel. Che används främst vid jämförelse mellan två adjektiv, två verb eller prepositionella fraser."
+        },
+        {
+          "text": "da",
+          "correct": false,
+          "feedback": "Fel. Da används aldrig i komparativa satser."
+        },
+        {
+          "text": "a",
+          "correct": false,
+          "feedback": "Fel. A anger inte jämförelse här."
+        }
+      ],
+      "solution": "di (di suo fratello)",
+      "explanation": "När det andra jämförelseledet är ett substantiv eller pronomen används di (t.ex. più alto di me, più diligente di suo fratello)."
+    },
+    {
+      "exerciseId": "IT-PRE-03-Q001",
+      "articleId": "IT-PRE-03",
+      "claimIds": [
+        "IT-PRE-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionsval vid städer och öar.",
+      "prompt": "Vilken preposition används i meningen: 'Quest'estate trascorreremo una settimana ___ Capri'?",
+      "options": [
+        {
+          "text": "a (a Capri)",
+          "correct": true,
+          "feedback": "Korrekt! Små öar och städer tar prepositionen a."
+        },
+        {
+          "text": "in (in Capri)",
+          "correct": false,
+          "feedback": "Fel. In används vid stora öar (in Sicilia, in Sardegna) och länder, inte små öar som Capri."
+        },
+        {
+          "text": "da",
+          "correct": false,
+          "feedback": "Fel. Da anger utgångspunkt eller person."
+        },
+        {
+          "text": "su",
+          "correct": false,
+          "feedback": "Fel. Su används inte som normal riktningspreposition här."
+        }
+      ],
+      "solution": "a (a Capri)",
+      "explanation": "Städer och små öar tar prepositionen a (a Roma, a Capri), medan stora öar tar in (in Sicilia, in Sardegna)."
+    },
+    {
+      "exerciseId": "IT-PRE-03-Q002",
+      "articleId": "IT-PRE-03",
+      "claimIds": [
+        "IT-PRE-03-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bruk av eufoniskt d (d eufonica).",
+      "prompt": "I vilket av följande fall är användningen av 'ad' stilistiskt mest motiverad i modern standarditalienska?",
+      "options": [
+        {
+          "text": "Ad esempio (vokalidentitet a - a)",
+          "correct": true,
+          "feedback": "Korrekt! Modern språkvård rekommenderar eufoniskt d endast när det efterföljande ordet börjar på samma vokal (ad + a...)."
+        },
+        {
+          "text": "Ad ogni costo (a framför o)",
+          "correct": false,
+          "feedback": "Fel. Framför andra vokaler än a avråds ad i modern norm (a ogni costo föredras)."
+        },
+        {
+          "text": "Ad un tratto (a framför u)",
+          "correct": false,
+          "feedback": "Fel. Även om det förekommer historiskt, föredras a un tratto i modern standard."
+        },
+        {
+          "text": "Ad Roma (framför konsonant)",
+          "correct": false,
+          "feedback": "Fel. Framför konsonant är d eufonica helt uteslutet."
+        }
+      ],
+      "solution": "Ad esempio (vokalidentitet a - a)",
+      "explanation": "I modern standarditalienska begränsas 'ad' till fall med vokalidentitet, framför allt 'ad esempio', 'ad altri', 'ad aprire'."
+    },
+    {
+      "exerciseId": "IT-PRE-04-Q001",
+      "articleId": "IT-PRE-04",
+      "claimIds": [
+        "IT-PRE-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Rörelse och befintlighet hos personer.",
+      "prompt": "Hur uttrycker man på italienska 'I kväll ska jag gå hem till Marco'?",
+      "options": [
+        {
+          "text": "Stasera vado da Marco",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen da används för rörelse eller befintlighet hos personer."
+        },
+        {
+          "text": "Stasera vado a Marco",
+          "correct": false,
+          "feedback": "Fel. A Marco betyder att man ger eller säger något till Marco, inte att man besöker honom."
+        },
+        {
+          "text": "Stasera vado in Marco",
+          "correct": false,
+          "feedback": "Fel. In är helt uteslutet vid personnamn."
+        },
+        {
+          "text": "Stasera vado da casa di Marco",
+          "correct": false,
+          "feedback": "Fel. Onödigt pleonastiskt och oidiomatiskt uttryck."
+        }
+      ],
+      "solution": "Stasera vado da Marco",
+      "explanation": "Prepositionen da uttrycker befintlighet eller destination hos personer (vado da Marco, sono da mia madre)."
+    },
+    {
+      "exerciseId": "IT-PRE-04-Q002",
+      "articleId": "IT-PRE-04",
+      "claimIds": [
+        "IT-PRE-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tidsuttryck med da.",
+      "prompt": "Vad betyder meningen 'Studio l'italiano da due anni'?",
+      "options": [
+        {
+          "text": "Jag har studerat italienska i två år (och studerar fortfarande)",
+          "correct": true,
+          "feedback": "Korrekt! Presens + da anger en handling som började för två år sedan och fortgår i nuet."
+        },
+        {
+          "text": "Jag ska studera italienska om två år",
+          "correct": false,
+          "feedback": "Fel. Om två år uttrycks med tra/fra due anni."
+        },
+        {
+          "text": "Jag studerade italienska under två år (men har slutat nu)",
+          "correct": false,
+          "feedback": "Fel. En avslutad period uttrycks med passato prossimo + per due anni."
+        },
+        {
+          "text": "Jag studerar italienska på två timmar",
+          "correct": false,
+          "feedback": "Fel. Tidsåtgång uttrycks med in."
+        }
+      ],
+      "solution": "Jag har studerat italienska i två år (och studerar fortfarande)",
+      "explanation": "Verbet i presens tillsammans med 'da' markerar en process som påbörjades i det förflutna och fortsätter i nutid."
+    },
+    {
+      "exerciseId": "IT-PRE-05-Q001",
+      "articleId": "IT-PRE-05",
+      "claimIds": [
+        "IT-PRE-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Geografiska namn och prepositioner.",
+      "prompt": "Vilken preposition fyller bäst i luckan: 'L'anno prossimo andremo in vacanza ___ Spagna e visiteremo molte città'?",
+      "options": [
+        {
+          "text": "in (in Spagna)",
+          "correct": true,
+          "feedback": "Korrekt! Namn på länder tar normalt prepositionen in utan artikel (in Spagna, in Italia, in Francia)."
+        },
+        {
+          "text": "a (a Spagna)",
+          "correct": false,
+          "feedback": "Fel. A används för städer, inte länder."
+        },
+        {
+          "text": "nella (nella Spagna)",
+          "correct": false,
+          "feedback": "Fel. Artikel används normalt inte vid länder efter in såvida landet inte modifieras av ett adjektiv."
+        },
+        {
+          "text": "da",
+          "correct": false,
+          "feedback": "Fel. Da anger ursprung eller rörelse från landet."
+        }
+      ],
+      "solution": "in (in Spagna)",
+      "explanation": "Länder och regioner tar i standardfallet prepositionen in utan artikel: in Spagna, in Germania, in Toscana."
+    },
+    {
+      "exerciseId": "IT-PRE-05-Q002",
+      "articleId": "IT-PRE-05",
+      "claimIds": [
+        "IT-PRE-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tidsrelation med in.",
+      "prompt": "Vad är skillnaden i betydelse mellan 'Ho letto il libro in due ore' och 'Ho letto il libro per due ore'?",
+      "options": [
+        {
+          "text": "'In due ore' innebär att det tog två timmar att läsa ut hela boken (teliskt), medan 'per due ore' enbart anger tidslängden som ägnades åt läsning",
+          "correct": true,
+          "feedback": "Korrekt! In anger den tidsrymd som krävdes för att fullborda handlingen; per anger varaktighet."
+        },
+        {
+          "text": "Det finns ingen betydelseskillnad, de är synonyma",
+          "correct": false,
+          "feedback": "Fel. Den aspektuella skillnaden mellan telisk tidsrymd och varaktighet är grundläggande."
+        },
+        {
+          "text": "'Per due ore' betyder att boken lästes för två timmar sedan",
+          "correct": false,
+          "feedback": "Fel. För två timmar sedan heter due ore fa."
+        },
+        {
+          "text": "'In due ore' är agrammatiskt i italienska",
+          "correct": false,
+          "feedback": "Fel. Konstruktionen är helt standardmässig."
+        }
+      ],
+      "solution": "'In due ore' innebär att det tog två timmar att läsa ut hela boken (teliskt), medan 'per due ore' enbart anger tidslängden som ägnades åt läsning",
+      "explanation": "'In' uttrycker avslutad tidsrymd inom vilken handlingen slutförs, medan 'per' uttrycker ren processvaraktighet."
+    },
+    {
+      "exerciseId": "IT-PRE-06-Q001",
+      "articleId": "IT-PRE-06",
+      "claimIds": [
+        "IT-PRE-06-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Val mellan tra och fra.",
+      "prompt": "Varför föredrar man på italienska 'fra tre giorni' framför 'tra tre giorni'?",
+      "options": [
+        {
+          "text": "Av eufoniska skäl för att undvika den obekväma allitterationen mellan tr- och tr- (tra tre)",
+          "correct": true,
+          "feedback": "Korrekt! Tra och fra är semantiskt identiska och valet styrs av fonetisk smidighet för att undvika upprepade konsonantkluster."
+        },
+        {
+          "text": "Därför att tra endast kan användas i rumslig betydelse",
+          "correct": false,
+          "feedback": "Fel. Både tra och fra fungerar i både rum och tid."
+        },
+        {
+          "text": "Därför att fra kräver konjunktiv",
+          "correct": false,
+          "feedback": "Fel. Prepositioner styr nominalfraser, inte verbalt modus."
+        },
+        {
+          "text": "Därför att tra är arkaiskt och inte längre används",
+          "correct": false,
+          "feedback": "Fel. Tra är fullt levande och mycket frekvent."
+        }
+      ],
+      "solution": "Av eufoniska skäl för att undvika den obekväma allitterationen mellan tr- och tr- (tra tre)",
+      "explanation": "Tra och fra är semantiska tvillingar; stilistisk norm påbjuder att välja den form som undviker allitteration (t.ex. fra tre, tra fratelli)."
+    },
+    {
+      "exerciseId": "IT-PRE-06-Q002",
+      "articleId": "IT-PRE-06",
+      "claimIds": [
+        "IT-PRE-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionen su för approximation.",
+      "prompt": "Vad betyder uttrycket 'un signore sulla cinquantina'?",
+      "options": [
+        {
+          "text": "En herre i femtioårsåldern (ungefär 50 år gammal)",
+          "correct": true,
+          "feedback": "Korrekt! Su + bestämd artikel används för att ange ungefärlig ålder, klockslag eller mått."
+        },
+        {
+          "text": "En herre som äger 50 olika saker",
+          "correct": false,
+          "feedback": "Fel. Konstruktionen har ingenting med ägande att göra."
+        },
+        {
+          "text": "En herre som väger 50 kilo",
+          "correct": false,
+          "feedback": "Fel. Uttrycket avser specifikt åldern."
+        },
+        {
+          "text": "En herre på plats nummer 50 i en kö",
+          "correct": false,
+          "feedback": "Fel. Den ordinarie betydelsen är åldersapproximation."
+        }
+      ],
+      "solution": "En herre i femtioårsåldern (ungefär 50 år gammal)",
+      "explanation": "Konstruktionen 'su + bestämd artikel + tal' uttrycker approximation av ålder eller tidpunkt (t.ex. sulla cinquantina, sulle tre del pomeriggio)."
+    },
+    {
+      "exerciseId": "IT-PRE-07-Q001",
+      "articleId": "IT-PRE-07",
+      "claimIds": [
+        "IT-PRE-07-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Befintlighet och rörelse i italienska.",
+      "prompt": "Hur skiljer italienska normalt mellan 'Jag är i Rom' och 'Jag åker till Rom' i fråga om prepositionsval?",
+      "options": [
+        {
+          "text": "Samma preposition (a) används i båda fallen: 'Sono a Roma' och 'Vado a Roma'",
+          "correct": true,
+          "feedback": "Korrekt! Italienska skiljer inte mellan befintlighet och riktning genom prepositionsval vid städer; verbet (essere vs andare) klargör om rörelse föreligger."
+        },
+        {
+          "text": "Man måste använda 'in' för befintlighet och 'a' för rörelse",
+          "correct": false,
+          "feedback": "Fel. In Roma är agrammatiskt."
+        },
+        {
+          "text": "Man måste använda 'ad' för befintlighet och 'a' för rörelse",
+          "correct": false,
+          "feedback": "Fel. Ad styrs enbart av vokal, inte av rörelse/befintlighet."
+        },
+        {
+          "text": "Italienska har en särskild ackusativändelse för riktning",
+          "correct": false,
+          "feedback": "Fel. Italienska saknar nominal böjning för lokativa kasus."
+        }
+      ],
+      "solution": "Samma preposition (a) används i båda fallen: 'Sono a Roma' och 'Vado a Roma'",
+      "explanation": "Italienska saknar separat prepositionsdifferentiering för statisk befintlighet (stato) vs. dynamisk rörelse till plats (moto a luogo); samma preposition selekteras baserat på målets typ."
+    },
+    {
+      "exerciseId": "IT-PRE-07-Q002",
+      "articleId": "IT-PRE-07",
+      "claimIds": [
+        "IT-PRE-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Rörelse genom eller längs en plats.",
+      "prompt": "Vilken preposition kodar 'moto per luogo' i meningen 'Abbiamo passeggiato ___ il centro storico'?",
+      "options": [
+        {
+          "text": "per (per il centro storico)",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen per uttrycker rörelse genom, runt i eller längs ett område."
+        },
+        {
+          "text": "a",
+          "correct": false,
+          "feedback": "Fel. A anger destination eller befintlighet, inte passage genom området."
+        },
+        {
+          "text": "da",
+          "correct": false,
+          "feedback": "Fel. Da anger utgångspunkt eller ursprung."
+        },
+        {
+          "text": "su",
+          "correct": false,
+          "feedback": "Fel. Su betecknar placering på en yta."
+        }
+      ],
+      "solution": "per (per il centro storico)",
+      "explanation": "Rörelse genom eller kring ett rumsligt område (moto per luogo) uttrycks med prepositionen per."
+    }
+  ]
+}

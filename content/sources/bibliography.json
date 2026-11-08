@@ -1101,6 +1101,27 @@
       "isbn": "978-8817018043",
       "accessStatus": "consultation-available",
       "notes": "Kanoniskt italienskt ordboksverk baserat på valensgrammatisk modell för verbens argumentstrukturer."
+    },
+    {
+      "sourceId": "SRC-TRECCANI-PREPOSIZIONI",
+      "type": "encyclopedia-entry",
+      "title": "Preposizioni",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Luca Serianni",
+      "year": 2011,
+      "url": "https://www.treccani.it/enciclopedia/preposizioni_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-08",
+      "relevantTo": [
+        "IT-PRE-01",
+        "IT-PRE-02",
+        "IT-PRE-03",
+        "IT-PRE-04",
+        "IT-PRE-05",
+        "IT-PRE-06",
+        "IT-PRE-07"
+      ]
     }
   ]
 }

@@ -1,0 +1,193 @@
+{
+  "claims": [
+    {
+      "claimId": "IT-PRE-01-C001",
+      "articleId": "IT-PRE-01",
+      "moduleId": "PRE",
+      "statement": "Italienska enkla prepositioner (preposizioni semplici: di, a, da, in, con, su, per, tra, fra) bildar slutna ordklasser som introducerar prepositionsfraser och tilldelar semantiska och syntaktiska funktioner till sitt komplement.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §1–9",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-01-C002",
+      "articleId": "IT-PRE-01",
+      "moduleId": "PRE",
+      "statement": "Prepositionerna di, a, da, in och su smälter obligatoriskt samman med bestämd artikel till artikulerade prepositioner (preposizioni articolate), medan con och per normalt skrivs särskilt i modern standarditalienska och tra/fra aldrig kontraheras.",
+      "sourceId": "SRC-TRECCANI-PREPOSIZIONI-ARTICOLATE",
+      "chapterOrSection": "Voce enciclopedica 'Preposizioni articolate'",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-01-C003",
+      "articleId": "IT-PRE-01",
+      "moduleId": "PRE",
+      "statement": "Syntaktiskt fungerar prepositionsfrasen antingen som subkategoriserat kärnargument (styrd av verb, substantiv eller adjektiv) eller som fritt adverbial (modifierare av hela predikatet eller satsen).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. I, s. 45–60",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-02-C001",
+      "articleId": "IT-PRE-02",
+      "moduleId": "PRE",
+      "statement": "Prepositionen di uttrycker specifikation och relation i vid bemärkelse: ägande (il libro di Marco), ursprung med essere (sono di Roma), material (un tavolo di legno) och ämne (un corso di storia).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §10–19",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-02-C002",
+      "articleId": "IT-PRE-02",
+      "moduleId": "PRE",
+      "statement": "Di introducerar jämförelseledet i komparativa satser när jämförelsen görs mellan två nominalfraser eller pronomen (Marco è più alto di Paolo).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 7 'I sintagmi preposizionali', s. 165–172",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-02-C003",
+      "articleId": "IT-PRE-02",
+      "moduleId": "PRE",
+      "statement": "Artikulerat di (del, dello, della, dei, degli, delle) fungerar partitivt som obestämd kvantifikator för oräkneliga substantiv i singularis och obestämd pluralis för räknebara substantiv.",
+      "sourceId": "SRC-TRECCANI-PARTITIVO",
+      "chapterOrSection": "Voce enciclopedica 'Partitivo'",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-03-C001",
+      "articleId": "IT-PRE-03",
+      "moduleId": "PRE",
+      "statement": "Prepositionen a anger destination och befintlighet vid namn på städer och små öar (a Roma, a Capri) samt specifika institutioner och byggnader (a scuola, a teatro, a casa).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §20–29",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-03-C002",
+      "articleId": "IT-PRE-03",
+      "moduleId": "PRE",
+      "statement": "Prepositionen a introducerar det indirekta objektet (dativ/mottagare) vid ditransitiva och dativa verb (Ho dato il libro a Maria; Telefona a suo padre).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. II, s. 110–125",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-03-C003",
+      "articleId": "IT-PRE-03",
+      "moduleId": "PRE",
+      "statement": "Prepositionen a tar eufoniskt d (ad) framför allt när det efterföljande ordet börjar på vokalen a (ad esempio, ad altri), medan användning framför andra vokaler i modern standarditalienska är starkt begränsad.",
+      "sourceId": "SRC-TRECCANI-PREPOSIZIONI",
+      "chapterOrSection": "Voce enciclopedica 'Preposizioni', d eufonica",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-04-C001",
+      "articleId": "IT-PRE-04",
+      "moduleId": "PRE",
+      "statement": "Prepositionen da markerar spatial eller temporal utgångspunkt (partire da Milano, dall'inizio alla fine) samt passivagent vid passiverade verbformer (scritto da Umberto Eco).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §30–38",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-04-C002",
+      "articleId": "IT-PRE-04",
+      "moduleId": "PRE",
+      "statement": "När da föregår en person eller ett yrkesnamn betecknar det befintlighet eller rörelse till personens bostad eller verksamhetslokal (vado da Marco, sono dal medico).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 7, s. 173–178",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-04-C003",
+      "articleId": "IT-PRE-04",
+      "moduleId": "PRE",
+      "statement": "I tidsuttryck med presens anger da en handling som inleddes i det förflutna och fortfarande pågår i nuet (vivo a Roma da tre anni = jag har bott i Rom i tre år).",
+      "sourceId": "SRC-MAIDEN-2007",
+      "chapterOrSection": "Cap. 14 'Prepositions', s. 385–392",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-05-C001",
+      "articleId": "IT-PRE-05",
+      "moduleId": "PRE",
+      "statement": "Prepositionen in anger befintlighet och rörelse till större geografiska enheter såsom länder, regioner och kontinenter (in Italia, in Toscana, in Europa) samt gator med gatubeteckning (in via Roma).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §39–47",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-05-C002",
+      "articleId": "IT-PRE-05",
+      "moduleId": "PRE",
+      "statement": "In används utan artikel för transportmedel i allmän betydelse (in treno, in aereo, in macchina, in bicicletta), men kräver artikulerad form när transportmedlet specificeras eller modifieras (sul treno delle otto).",
+      "sourceId": "SRC-TRECCANI-PREPOSIZIONI",
+      "chapterOrSection": "Voce 'Preposizioni', in e mezzi di trasporto",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-05-C003",
+      "articleId": "IT-PRE-05",
+      "moduleId": "PRE",
+      "statement": "In anger den tidsrymd inom vilken en handling fullbordas (in un'ora = på en timme, telisk tidsrymd), till skillnad från tidslängd med per eller utgångspunkt med da.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, s. 240–252",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-06-C001",
+      "articleId": "IT-PRE-06",
+      "moduleId": "PRE",
+      "statement": "Prepositionen con uttrycker ackompanjemang och sällskap (con gli amici), instrument och verktyg (scrivere con la penna) samt sätt och attityd (con molta cura).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §48–52",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-06-C002",
+      "articleId": "IT-PRE-06",
+      "moduleId": "PRE",
+      "statement": "Prepositionen su markerar kontakt med yta (sul tavolo), ämne för avhandling eller diskussion (un libro sulla storia) samt approximation vid ålder och klockslag (sulla cinquantina, sulle tre).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §53–56",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-06-C003",
+      "articleId": "IT-PRE-06",
+      "moduleId": "PRE",
+      "statement": "Prepositionerna tra och fra är semantiskt fullständigt utbytbara och markerar intervall, position mellan två punkter eller urval bland flera, där valet mellan dem styrs av eufoniska skäl för att undvika allitteration.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 7, s. 182–186",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-07-C001",
+      "articleId": "IT-PRE-07",
+      "moduleId": "PRE",
+      "statement": "Italienska skiljer inte morfologiskt mellan befintlighet (stato in luogo) och riktning (moto a luogo) genom prepositionsval: både a och in används för både befintlighet och rörelse beroende på platsens nominala typ.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. III, s. 215–235",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-07-C002",
+      "articleId": "IT-PRE-07",
+      "moduleId": "PRE",
+      "statement": "Rörelse genom eller längs en plats (moto per luogo) kodas syntaktiskt med prepositionen per (camminare per la strada, passare per il parco) eller det komplexa uttrycket attraverso.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §66–75",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-PRE-07-C003",
+      "articleId": "IT-PRE-07",
+      "moduleId": "PRE",
+      "statement": "Topologiska relationer med rumsliga adverb och oegentliga prepositioner (sopra, sotto, dentro, fuori, davanti, dietro) kan antingen konstrueras direkt med substantiv eller förstärkas med prepositionerna a eller di.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 7, s. 188–194",
+      "verificationStatus": "verified"
+    }
+  ]
+}
