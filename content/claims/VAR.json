@@ -1,0 +1,148 @@
+{
+  "claims": [
+    {
+      "claimId": "CLM-VAR-001",
+      "articleId": "IT-VAR-01",
+      "statement": "Italienskans sociolingvistiska rymd modelleras av Berruto genom korsande axlar för diatopi, diastrati, diafasi och diamesi.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 1",
+      "section": "§1.2"
+    },
+    {
+      "claimId": "CLM-VAR-002",
+      "articleId": "IT-VAR-01",
+      "statement": "Neo-standard (italiano dell'uso medio) har integrerat tidigare substandardsdrag till en allmänt accepterad talspråklig och skriftlig norm.",
+      "sourceId": "SRC-SABATINI-1987",
+      "chapter": "Cap. 1",
+      "section": "§1.1"
+    },
+    {
+      "claimId": "CLM-VAR-003",
+      "articleId": "IT-VAR-01",
+      "statement": "Italienska dialekter är inte förvrängda varianter av italienskan utan självständiga romanska systerspråk utvecklade direkt ur latin.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 1",
+      "section": "§1.3"
+    },
+    {
+      "claimId": "CLM-VAR-004",
+      "articleId": "IT-VAR-02",
+      "statement": "Italienskans regionala fonetik skiljer sig tydligt mellan norr, toskanskt centrum och söder längs historiska isoglosser.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 4",
+      "section": "§4.1"
+    },
+    {
+      "claimId": "CLM-VAR-005",
+      "articleId": "IT-VAR-02",
+      "statement": "Den toskanska gorgian spirantiserar intervokaliska klusiler (/k, t, p/ -> [h, θ, ɸ]) men ingår inte i neutral standardfonetik.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. I",
+      "section": "§88-92"
+    },
+    {
+      "claimId": "CLM-VAR-006",
+      "articleId": "IT-VAR-02",
+      "statement": "Raddoppiamento fonosintattico styrs historiskt av trunkerade ord och monosyllaber och realiseras mest konsekvent i central- och syditalienska.",
+      "sourceId": "SRC-TRECCANI-RADDOPPIAMENTO",
+      "chapter": "Enciclopedia dell'Italiano",
+      "section": "§1"
+    },
+    {
+      "claimId": "CLM-VAR-007",
+      "articleId": "IT-VAR-03",
+      "statement": "Fördelningen mellan passato prossimo och passato remoto uppvisar en skarp nord-sydlig klyfta i regional italienska.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 2",
+      "section": "§2.3"
+    },
+    {
+      "claimId": "CLM-VAR-008",
+      "articleId": "IT-VAR-03",
+      "statement": "Prepositionellt ackusativ (accusativo preposizionale med a) förekommer i central- och syditaliensk regional morfosyntax för animata objekt.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 5",
+      "section": "§5.3"
+    },
+    {
+      "claimId": "CLM-VAR-009",
+      "articleId": "IT-VAR-03",
+      "statement": "Bruket av bestämd artikel framför personnamn är ett utpräglat norditalienskt regionalt syntaktiskt drag.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. III",
+      "section": "§34-36"
+    },
+    {
+      "claimId": "CLM-VAR-010",
+      "articleId": "IT-VAR-04",
+      "statement": "Talspråket utmärks av lägre planeringsgrad vilket gynnar topikaliseringar som vänster- och högerdislokation.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 3",
+      "section": "§3.2"
+    },
+    {
+      "claimId": "CLM-VAR-011",
+      "articleId": "IT-VAR-04",
+      "statement": "Che polivalente fungerar i talad italienska som en allmän underordnare som avlastar komplex relativ- och kausalsyntax.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 5",
+      "section": "§5.2"
+    },
+    {
+      "claimId": "CLM-VAR-012",
+      "articleId": "IT-VAR-04",
+      "statement": "Presentativt c'è (c'è presentativo) delar upp informationen i två satser för att underlätta kognitiv informationsbearbetning.",
+      "sourceId": "SRC-SABATINI-1987",
+      "chapter": "Cap. 2",
+      "section": "§2.1"
+    },
+    {
+      "claimId": "CLM-VAR-013",
+      "articleId": "IT-VAR-05",
+      "statement": "Det diafasiska registret avgör valet av tilltalspronomen mellan informellt tu och formellt Lei.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. VII",
+      "section": "§55-60"
+    },
+    {
+      "claimId": "CLM-VAR-014",
+      "articleId": "IT-VAR-05",
+      "statement": "I informell stil ersätts kontrafaktiska konditionala perioder ofta av modalt imperfekt i indikativ (imperfetto ipotetico).",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 2",
+      "section": "§2.4"
+    },
+    {
+      "claimId": "CLM-VAR-015",
+      "articleId": "IT-VAR-05",
+      "statement": "Formellt register utmärks av hög nominaliseringsgrad, passivkonstruktioner och syntaktisk subordination.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 7",
+      "section": "§7.2"
+    },
+    {
+      "claimId": "CLM-VAR-016",
+      "articleId": "IT-VAR-06",
+      "statement": "Italienskan i Schweiz utgör en fullvärdig nationell varietet med officiell federal status i Ticino och Grigioni.",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 1",
+      "section": "§1.4"
+    },
+    {
+      "claimId": "CLM-VAR-017",
+      "articleId": "IT-VAR-06",
+      "statement": "Schweizeritalienska skiljer sig lexikalt och administrativt genom helvetismer (elvetismi) influerade av tysk och fransk kontakt.",
+      "sourceId": "SRC-BERRUTO-1987",
+      "chapter": "Cap. 4",
+      "section": "§4.5"
+    },
+    {
+      "claimId": "CLM-VAR-018",
+      "articleId": "IT-VAR-06",
+      "statement": "Morfosyntaktiska kontaktfenomen i schweizisk italienska omfattar specifika prepositionsval och syntaktiska kalkeringar från tyska.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XV",
+      "section": "§85-88"
+    }
+  ]
+}

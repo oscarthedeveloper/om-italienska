@@ -1,0 +1,202 @@
+{
+  "examples": [
+    {
+      "exampleId": "EX-VAR-001",
+      "articleId": "IT-VAR-01",
+      "claimIds": [
+        "CLM-VAR-001"
+      ],
+      "italian": "Un parlante colto di Milano usa l'italiano regionale colto settentrionale in contesti formali.",
+      "swedish": "En bildad talare från Milano använder bildad norditaliensk regional italienska i formella sammanhang.",
+      "context": "Sociolingvistisk arkitektur enligt Berruto.",
+      "analysis": "Yttrandet placeras i skärningspunkten mellan diatopi (nord), diastrati (hög utbildning) och diafasi (formellt)."
+    },
+    {
+      "exampleId": "EX-VAR-002",
+      "articleId": "IT-VAR-01",
+      "claimIds": [
+        "CLM-VAR-002"
+      ],
+      "italian": "Lui ci ha detto che non gli importava niente (invece del letterario 'Egli ci disse... a lui non caleva').",
+      "swedish": "Han sade till oss att han inte brydde sig (istället för litterärt 'Egli ci disse...').",
+      "context": "Neo-standard / Italiano dell'uso medio (Sabatini).",
+      "analysis": "Subjektspronomenet 'lui', perifrasen med 'ci' och indikativ representerar den accepterade nystandarden."
+    },
+    {
+      "exampleId": "EX-VAR-003",
+      "articleId": "IT-VAR-01",
+      "claimIds": [
+        "CLM-VAR-003"
+      ],
+      "italian": "Napoletano: 'Vide a chillo'; Veneziano: 'Varda quelo'; Italiano: 'Guarda quello'.",
+      "swedish": "Neapolitanska: 'Vide a chillo'; Venetianska: 'Varda quelo'; Italienska: 'Guarda quello'.",
+      "context": "Dialekter som autonoma romanska språk.",
+      "analysis": "De italienska dialekterna har separata grammatiska system utvecklade oberoende ur latin."
+    },
+    {
+      "exampleId": "EX-VAR-004",
+      "articleId": "IT-VAR-02",
+      "claimIds": [
+        "CLM-VAR-004"
+      ],
+      "italian": "Settentrionale: ['kaza] con s sonora; Meridionale: ['ka:sa] con s sorda e raddoppiamento sintattico.",
+      "swedish": "Norditalienska: ['kaza] med tonande s; Syditalienska: ['ka:sa] med tonlöst s och syntaktisk dubblering.",
+      "context": "Regional fonetisk klyfta mellan norr och söder.",
+      "analysis": "Intervokaliskt /s/ är tonande i norr men tonlöst i söder."
+    },
+    {
+      "exampleId": "EX-VAR-005",
+      "articleId": "IT-VAR-02",
+      "claimIds": [
+        "CLM-VAR-005"
+      ],
+      "italian": "Fiorentino: 'la [h]asa' invece di standard 'la [k]asa'; 'i' [θ]opo' invece di 'il [t]opo'.",
+      "swedish": "Florentinska: 'la [h]asa' istället för 'la [k]asa'; 'i' [θ]opo' istället för 'il [t]opo'.",
+      "context": "Gorgia toscana (spirantisering).",
+      "analysis": "Tonsvaga tonlösa ocklusiver spirantiseras i toskanskt talspråk i intervokalisk position."
+    },
+    {
+      "exampleId": "EX-VAR-006",
+      "articleId": "IT-VAR-02",
+      "claimIds": [
+        "CLM-VAR-006"
+      ],
+      "italian": "Centro-sud: 'a [kk]asa', 'tre [kk]ani'; Nord (spesso assente): 'a [k]asa', 'tre [k]ani'.",
+      "swedish": "Central/syd: 'a [kk]asa', 'tre [kk]ani'; Norr (ofta utebliven): 'a [k]asa', 'tre [k]ani'.",
+      "context": "Raddoppiamento fonosintattico och geografisk spridning.",
+      "analysis": "Syntaktisk geminering efter starka monosyllaber är spontan i centrum/syd men försvagad i norr."
+    },
+    {
+      "exampleId": "EX-VAR-007",
+      "articleId": "IT-VAR-03",
+      "claimIds": [
+        "CLM-VAR-007"
+      ],
+      "italian": "Nord: 'Dante ha scritto la Commedia nel Trecento'; Sud: 'Poco fa arrivò mio cugino'.",
+      "swedish": "Norr: 'Dante ha scritto la Commedia nel Trecento'; Söder: 'Poco fa arrivò mio cugino'.",
+      "context": "Regional tempusfördelning (passato prossimo vs passato remoto).",
+      "analysis": "Norr undviker passato remoto även för historisk tid; söder använder passato remoto även för nyligen skedda handlingar."
+    },
+    {
+      "exampleId": "EX-VAR-008",
+      "articleId": "IT-VAR-03",
+      "claimIds": [
+        "CLM-VAR-008"
+      ],
+      "italian": "Meridionale: 'Hai chiamato a Mario?'; Standard: 'Hai chiamato Mario?'.",
+      "swedish": "Syditalienska: 'Har du ringt Mario?'; Standard: 'Har du ringt Mario?'.",
+      "context": "Prepositionellt ackusativ (accusativo preposizionale).",
+      "analysis": "Prepositionen 'a' markerar animata direkta objekt i regional syditalienska."
+    },
+    {
+      "exampleId": "EX-VAR-009",
+      "articleId": "IT-VAR-03",
+      "claimIds": [
+        "CLM-VAR-009"
+      ],
+      "italian": "Settentrionale: 'Ho visto la Giulia e il Marco'; Standard: 'Ho visto Giulia e Marco'.",
+      "swedish": "Norditalienska: 'Jag såg Giulia och Marco'; Standard: 'Jag såg Giulia och Marco'.",
+      "context": "Bestämd artikel framför personnamn i norr.",
+      "analysis": "Norditaliensk regional syntax tillåter artikel framför förnamn (särskilt feminina, men även maskulina)."
+    },
+    {
+      "exampleId": "EX-VAR-010",
+      "articleId": "IT-VAR-04",
+      "claimIds": [
+        "CLM-VAR-010"
+      ],
+      "italian": "Parlato: 'Il pane, lo compro io più tardi'; Scritto formale: 'Comprerò io il pane più tardi'.",
+      "swedish": "Talspråk: 'Brödet, det köper jag senare'; Skriftspråk: 'Jag köper brödet senare'.",
+      "context": "Vänsterdislokation i spontant talspråk.",
+      "analysis": "Topikalisering med klitiskt återupptagande (lo) underlättar realtidsplanering i talspråk."
+    },
+    {
+      "exampleId": "EX-VAR-011",
+      "articleId": "IT-VAR-04",
+      "claimIds": [
+        "CLM-VAR-011"
+      ],
+      "italian": "Parlato informale: 'Vieni che ti spiego'; 'Il giorno che ci siamo visti'.",
+      "swedish": "Vardagligt tal: 'Kom så förklarar jag'; 'Dagen då vi sågs'.",
+      "context": "Che polivalente som generell fogeord.",
+      "analysis": "'Che' ersätter specialiserade bindeled ('affinché', 'in cui') i snabbt talspråk."
+    },
+    {
+      "exampleId": "EX-VAR-012",
+      "articleId": "IT-VAR-04",
+      "claimIds": [
+        "CLM-VAR-012"
+      ],
+      "italian": "Parlato: 'C'è un signore che vuole parlarti'; Neutro: 'Un signore vorrebbe parlarti'.",
+      "swedish": "Talspråk: 'Det är en herre som vill tala med dig'; Neutralt: 'En herre vill tala med dig'.",
+      "context": "C'è presentativo.",
+      "analysis": "Bryter upp en ny referent och predikationen i två kognitivt lättare satser."
+    },
+    {
+      "exampleId": "EX-VAR-013",
+      "articleId": "IT-VAR-05",
+      "claimIds": [
+        "CLM-VAR-013"
+      ],
+      "italian": "Informale: 'Mi passi il sale, per favore?'; Formale: 'Mi passerebbe il sale, per cortesia? Mi scusi, Lei...'.",
+      "swedish": "Informellt: 'Skickar du saltet tack?'; Formellt: 'Skulle Ni kunna skicka saltet? Ursäkta, Ni...'.",
+      "context": "Diafasisk nivå och tilltal (tu vs Lei).",
+      "analysis": "Valet mellan tu och Lei avgörs av den sociala distansen och formalitetsgraden."
+    },
+    {
+      "exampleId": "EX-VAR-014",
+      "articleId": "IT-VAR-05",
+      "claimIds": [
+        "CLM-VAR-014"
+      ],
+      "italian": "Informale: 'Se lo sapevo, non venivo'; Formale: 'Se lo avessi saputo, non sarei venuto'.",
+      "swedish": "Informellt: 'Om jag visste det hade jag inte kommit'; Formellt: 'Hade jag vetat det, hade jag inte kommit'.",
+      "context": "Imperfetto ipotetico i informellt register.",
+      "analysis": "Indikativ imperfekt ersätter konjunktiv pluskvamperfekt och konditionalis preteritum i vardagsspråk."
+    },
+    {
+      "exampleId": "EX-VAR-015",
+      "articleId": "IT-VAR-05",
+      "claimIds": [
+        "CLM-VAR-015"
+      ],
+      "italian": "Formale: 'Si procederà all'evacuazione dei locali'; Informale: 'Dobbiamo uscire tutti dalle stanze'.",
+      "swedish": "Formellt: 'Utrymning av lokalerna kommer att verkställas'; Informellt: 'Vi måste alla gå ut ur rummen'.",
+      "context": "Nominalstil och opersonlighet i formell förvaltningssvenska och italienska.",
+      "analysis": "Substantivering (evacuazione) och reflexivt passiv ersätter personliga modala verb."
+    },
+    {
+      "exampleId": "EX-VAR-016",
+      "articleId": "IT-VAR-06",
+      "claimIds": [
+        "CLM-VAR-016"
+      ],
+      "italian": "In Svizzera: 'Il Consiglio di Stato del Canton Ticino ha approvato la risoluzione'.",
+      "swedish": "I Schweiz: 'Kantonsregeringen i Ticino har godkänt resolutionen'.",
+      "context": "Officiell italienska som federalt författningsspråk i Schweiz.",
+      "analysis": "Italienska är likaberättigat konfederativt språk i Bern, Bellinzona och Chur."
+    },
+    {
+      "exampleId": "EX-VAR-017",
+      "articleId": "IT-VAR-06",
+      "claimIds": [
+        "CLM-VAR-017"
+      ],
+      "italian": "Svizzero: 'Questo prodotto è in azione' (sv. 'på erbjudande/rea'); Standard Italia: 'in promozione / in offerta'.",
+      "swedish": "Schweizisk italienska: 'Denna vara är i aktion'; Standarditalienska: 'i promotion / på erbjudande'.",
+      "context": "Elvetismo av tysk förebild (Aktion).",
+      "analysis": "Ordet 'azione' har fått en specialiserad merkantil betydelse genom kontakt med schweizertyska."
+    },
+    {
+      "exampleId": "EX-VAR-018",
+      "articleId": "IT-VAR-06",
+      "claimIds": [
+        "CLM-VAR-018"
+      ],
+      "italian": "Svizzero: 'Cercare una riservazione per quattro' (kalk från ty. Reservation / fr. réservation); Italia: 'prenotazione'.",
+      "swedish": "Schweizisk italienska: 'Söka en reservation för fyra'; Standard: 'prenotazione'.",
+      "context": "Syntaktiskt och lexikalt kontaktfenomen i schweizisk italienska.",
+      "analysis": "'Riservazione' används systematiskt i Ticino där Italien har 'prenotazione'."
+    }
+  ]
+}

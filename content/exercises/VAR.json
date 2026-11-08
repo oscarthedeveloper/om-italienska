@@ -1,0 +1,352 @@
+{
+  "exercises": [
+    {
+      "exerciseId": "EXC-VAR-001",
+      "articleId": "IT-VAR-01",
+      "claimIds": [
+        "CLM-VAR-001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera variationsdimensionerna i italiensk sociolingvistik.",
+      "prompt": "Vilken dimension hos Gaetano Berruto beskriver språklig variation beroende på geografiskt ursprung?",
+      "options": [
+        {
+          "text": "Diatopi (variazione diatopica)",
+          "correct": true,
+          "feedback": "Korrekt! Diatopi avser geografisk och regional variation."
+        },
+        {
+          "text": "Diastrati (variazione diastratica)",
+          "correct": false,
+          "feedback": "Felaktigt. Diastrati avser social klass och utbildningsnivå."
+        },
+        {
+          "text": "Diafasi (variazione diafasica)",
+          "correct": false,
+          "feedback": "Felaktigt. Diafasi avser situation och stilnivå/register."
+        }
+      ],
+      "solution": "Diatopi (variazione diatopica)",
+      "explanation": "Diatopi beskriver hur språket skiljer sig från plats till plats över det italienska territoriet."
+    },
+    {
+      "exerciseId": "EXC-VAR-002",
+      "articleId": "IT-VAR-01",
+      "claimIds": [
+        "CLM-VAR-003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå förhållandet mellan italienska och dess dialekter.",
+      "prompt": "Vad är den lingvistiska relationen mellan de italienska dialekterna (som napolitanska eller venetianska) och italienska?",
+      "options": [
+        {
+          "text": "De är autonoma romanska systerspråk utvecklade parallellt ur latin, inte regionala fel av florentinsk italienska.",
+          "correct": true,
+          "feedback": "Korrekt! Dialekterna är separata romanska språk med egen grammatik."
+        },
+        {
+          "text": "De är sentida korrumperade varianter av 1300-talsflorentinskan.",
+          "correct": false,
+          "feedback": "Felaktigt. De har utvecklats direkt ur vulgärlatin oberoende av toskanskan."
+        },
+        {
+          "text": "De är enbart talspråkliga sociolekter som saknar syntaktisk struktur.",
+          "correct": false,
+          "feedback": "Felaktigt. De har fullständiga och rigorösa grammatiska system."
+        }
+      ],
+      "solution": "De är autonoma romanska systerspråk utvecklade parallellt ur latin, inte regionala fel av florentinsk italienska.",
+      "explanation": "De italienska dialekterna kallas dialekter av sociopolitiska skäl, men är i strikt jämförande lingvistik självständiga romanska språk."
+    },
+    {
+      "exerciseId": "EXC-VAR-003",
+      "articleId": "IT-VAR-02",
+      "claimIds": [
+        "CLM-VAR-005"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera fonetiska regionalismer.",
+      "prompt": "Vad innebär fenomenet 'gorgia toscana'?",
+      "options": [
+        {
+          "text": "Spirantisering av tonlösa klusiler (/k, t, p/) mellan vokaler (t.ex. [la 'ha:sa] för 'la casa').",
+          "correct": true,
+          "feedback": "Korrekt! Intervokaliska klusiler försvagas till frikativor i Toskana."
+        },
+        {
+          "text": "Konsekvent bortfall av slutvokaler i flerstaviga ord.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta kallas trunkering eller apokope."
+        },
+        {
+          "text": "Dubblering av initial konsonant efter betonad slutvokal.",
+          "correct": false,
+          "feedback": "Felaktigt. Det är raddoppiamento fonosintattico."
+        }
+      ],
+      "solution": "Spirantisering av tonlösa klusiler (/k, t, p/) mellan vokaler (t.ex. [la 'ha:sa] för 'la casa').",
+      "explanation": "Den toskanska gorgian är en karakteristisk spirantiseringsprocess som ger [h] istället för [k] i intervokalisk ställning."
+    },
+    {
+      "exerciseId": "EXC-VAR-004",
+      "articleId": "IT-VAR-02",
+      "claimIds": [
+        "CLM-VAR-006"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera raddoppiamento fonosintattico.",
+      "prompt": "I vilken del av Italien är raddoppiamento fonosintattico ett spontant och produktivt fonologiskt drag?",
+      "options": [
+        {
+          "text": "I centrala och södra Italien (inklusive Rom och Neapel).",
+          "correct": true,
+          "feedback": "Korrekt! I centrum och söder är syntaktisk geminering ett levande fonologiskt drag."
+        },
+        {
+          "text": "Enbart i Piemonte och Lombardiet.",
+          "correct": false,
+          "feedback": "Felaktigt. I norra Italien saknas raddoppiamento traditionellt."
+        },
+        {
+          "text": "Enbart i tyskspråkiga Sydtyrolen.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "I centrala och södra Italien (inklusive Rom och Neapel).",
+      "explanation": "Central- och syditalienska har historiskt bevarat och förstärkt raddoppiamento fonosintattico efter monosyllaber och oxitoner."
+    },
+    {
+      "exerciseId": "EXC-VAR-005",
+      "articleId": "IT-VAR-03",
+      "claimIds": [
+        "CLM-VAR-007"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj på regionala tempusmönster.",
+      "prompt": "Vilken regional tendens råder beträffande dåtidsformer i norra respektive södra Italien?",
+      "options": [
+        {
+          "text": "I norr dominerar passato prossimo nästan helt, medan passato remoto lever starkt i söder även för näraliggande dåtid.",
+          "correct": true,
+          "feedback": "Korrekt! Denna aspektuella/tidsliga fördelning är en av italienskans mest kända isoglosser."
+        },
+        {
+          "text": "I söder används enbart imperfetto för alla dåtidshandlingar.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "I norr används passato remoto för alla vardagliga samtal.",
+          "correct": false,
+          "feedback": "Felaktigt. Tvärtom undviks passato remoto i nordligt talspråk."
+        }
+      ],
+      "solution": "I norr dominerar passato prossimo nästan helt, medan passato remoto lever starkt i söder även för näraliggande dåtid.",
+      "explanation": "Passato prossimo tränger ut passato remoto i norditalienskt talspråk, medan södern behåller ett levande bruk av passato remoto."
+    },
+    {
+      "exerciseId": "EXC-VAR-006",
+      "articleId": "IT-VAR-03",
+      "claimIds": [
+        "CLM-VAR-008"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera accusativo preposizionale.",
+      "prompt": "Vilken av följande meningar representerar ett syditalienskt prepositionellt ackusativ?",
+      "options": [
+        {
+          "text": "Ho incontrato a Giovanni per strada.",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen 'a' framför det direkta objektet 'Giovanni' är typisk för sydlig morfosyntax."
+        },
+        {
+          "text": "Ho incontrato Giovanni per strada.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är standardkonstruktionen utan preposition."
+        },
+        {
+          "text": "A Giovanni piace la musica.",
+          "correct": false,
+          "feedback": "Felaktigt. Här är 'a Giovanni' ett reguljärt indirekt objekt styrt av piacere."
+        }
+      ],
+      "solution": "Ho incontrato a Giovanni per strada.",
+      "explanation": "Accusativo preposizionale sätter 'a' framför bestämda mänskliga direkta objekt i södra Italiens regionala varieteter."
+    },
+    {
+      "exerciseId": "EXC-VAR-007",
+      "articleId": "IT-VAR-04",
+      "claimIds": [
+        "CLM-VAR-010"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera talat kontra skrivet språk.",
+      "prompt": "Vad kallas konstruktionen 'A Maria non le ho detto niente' som är vanlig i talad italienska?",
+      "options": [
+        {
+          "text": "Vänsterdislokation med klitisk resumptering (dislocazione a sinistra con ripresa clitica).",
+          "correct": true,
+          "feedback": "Korrekt! Topikalisering till vänster följt av ett återupptagande klitiskt pronomen (le)."
+        },
+        {
+          "text": "Subjekt-verb-inversion.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Kluven sats (frase scissa).",
+          "correct": false,
+          "feedback": "Felaktigt. En kluven sats har formen 'È Maria che...'"
+        }
+      ],
+      "solution": "Vänsterdislokation med klitisk resumptering (dislocazione a sinistra con ripresa clitica).",
+      "explanation": "Vänsterdislokation lyfter fram samtalsämnet först och knyter det syntaktiskt med en klitika."
+    },
+    {
+      "exerciseId": "EXC-VAR-008",
+      "articleId": "IT-VAR-04",
+      "claimIds": [
+        "CLM-VAR-011"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Känna igen che polivalente.",
+      "prompt": "Vilket yttrande uppvisar ett typiskt 'che polivalente' i talspråklig italienska?",
+      "options": [
+        {
+          "text": "Vieni qui che ti racconto una cosa.",
+          "correct": true,
+          "feedback": "Korrekt! Här betyder 'che' 'så att / för att' och fungerar som allmän underordnare."
+        },
+        {
+          "text": "Il libro che ho letto era avvincente.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är ett standardmässigt restriktivt relativt pronomen i ackusativ."
+        },
+        {
+          "text": "Penso che tu abbia ragione.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en standardsatssammanfogande underordnad konjunktion."
+        }
+      ],
+      "solution": "Vieni qui che ti racconto una cosa.",
+      "explanation": "'Che polivalente' används i talspråk för att ersätta finfördelade bindeled för avsikt, orsak eller tid."
+    },
+    {
+      "exerciseId": "EXC-VAR-009",
+      "articleId": "IT-VAR-05",
+      "claimIds": [
+        "CLM-VAR-014"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj på register och hypotetisk period.",
+      "prompt": "Hur realiseras en kontrafaktisk villkorssats ('Se lo avessi saputo, sarei venuto') typiskt i informellt vardagsspråk?",
+      "options": [
+        {
+          "text": "Se lo sapevo, venivo (imperfetto ipotetico i båda satserna).",
+          "correct": true,
+          "feedback": "Korrekt! Indikativ imperfekt ersätter konjunktiv och konditionalis i informell stil."
+        },
+        {
+          "text": "Se lo so, vengo (presens i båda satserna).",
+          "correct": false,
+          "feedback": "Felaktigt. Detta uttrycker realis i nutid/framtid."
+        },
+        {
+          "text": "Se lo sapessi, verrei (konjunktiv imperfekt och konditionalis presens).",
+          "correct": false,
+          "feedback": "Felaktigt. Detta uttrycker en potentiell/irrealis nutidshändelse."
+        }
+      ],
+      "solution": "Se lo sapevo, venivo (imperfetto ipotetico i båda satserna).",
+      "explanation": "Modalt imperfekt (imperfetto ipotetico) är standard i vardagligt informellt talspråk för att uttrycka kontrafakticitet."
+    },
+    {
+      "exerciseId": "EXC-VAR-010",
+      "articleId": "IT-VAR-05",
+      "claimIds": [
+        "CLM-VAR-015"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kännetecken för formellt och administrativt register.",
+      "prompt": "Vilket drag utmärker starkt det formella och byråkratiska italienska registret?",
+      "options": [
+        {
+          "text": "Hög frekvens av nominaliseringar och passiv-/opersonliga konstruktioner.",
+          "correct": true,
+          "feedback": "Korrekt! Formell stil föredrar substantiv framför finita verb och döljer gärna det personliga subjektet."
+        },
+        {
+          "text": "Hög frekvens av expressiva diminutiver och pejorativer.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är typiskt för affektivt familjeregister."
+        },
+        {
+          "text": "Total avsaknad av bisatser och underordning.",
+          "correct": false,
+          "feedback": "Felaktigt. Tvärtom är periodbygget komplext och hypotaktiskt."
+        }
+      ],
+      "solution": "Hög frekvens av nominaliseringar och passiv-/opersonliga konstruktioner.",
+      "explanation": "Nominalstil och opersonlighet ger det formella och juridiska språket dess karakteristiska auktoritet och objektivitet."
+    },
+    {
+      "exerciseId": "EXC-VAR-011",
+      "articleId": "IT-VAR-06",
+      "claimIds": [
+        "CLM-VAR-016"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå italienskans ställning i Schweiz.",
+      "prompt": "Vad är den officiella lingvistiska statusen för italienska språket i Schweiz?",
+      "options": [
+        {
+          "text": "Det är ett fullvärdigt nationellt och officiellt federalt språk i Schweiz, med officiell status i kantonerna Ticino och Grigioni.",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan har grundlagsfäst officiell ställning som konfederativt språk."
+        },
+        {
+          "text": "Det är endast erkänt som ett oskyddat minoritetsspråk utan officiell användning i lagtext.",
+          "correct": false,
+          "feedback": "Felaktigt. Alla federala schweiziska lagar publiceras samtidigt på italienska."
+        },
+        {
+          "text": "Det räknas juridiskt som en utländsk dialekt tillhörande republiken Italien.",
+          "correct": false,
+          "feedback": "Felaktigt. Schweizeritalienska är en självständig nationell standardvarietet."
+        }
+      ],
+      "solution": "Det är ett fullvärdigt nationellt och officiellt federalt språk i Schweiz, med officiell status i kantonerna Ticino och Grigioni.",
+      "explanation": "Schweiz är officiellt fyrspråkigt och italienskan har full paritet på federal nivå med tyska och franska."
+    },
+    {
+      "exerciseId": "EXC-VAR-012",
+      "articleId": "IT-VAR-06",
+      "claimIds": [
+        "CLM-VAR-017"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera helvetismer (elvetismi).",
+      "prompt": "Vad menas i schweizisk italienska när en affär annonserar att varor är 'in azione'?",
+      "options": [
+        {
+          "text": "Varorna säljs till kampanjpris / på rea (från tyskans Aktion).",
+          "correct": true,
+          "feedback": "Korrekt! 'In azione' är en klassisk helvetism för det som i Italien kallas 'in promozione' eller 'in offerta'."
+        },
+        {
+          "text": "Varorna används i en filminspelning.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        },
+        {
+          "text": "Varorna kan enbart köpas med aktier som betalningsmedel.",
+          "correct": false,
+          "feedback": "Felaktigt."
+        }
+      ],
+      "solution": "Varorna säljs till kampanjpris / på rea (från tyskans Aktion).",
+      "explanation": "'Azione' i kommersiell mening är ett kalklån från schweizertyska Aktion (erbjudande/rabatt)."
+    }
+  ]
+}

@@ -1,23 +1,22 @@
-# Nästa etapp: Batch 63 — Modul VAR Del 1 (IT-VAR-01..06: Sociolingvistisk variation, dialekter, regional italienska och stilnivåer)
+# Nästa etapp: Batch 64 — Modul VAR Del 2 (IT-VAR-07..12: Diaspora, inkluderande språk, digital kommunikation, fackspråk, normförändring och evidens — FINAL FÖR MODUL VAR!)
 
 ## Mål
-Inleda **Modul VAR (Variation, norm och register)** genom att författa och validera de första 6 artiklarna: `IT-VAR-01` t.o.m. `IT-VAR-06`.
-Modul VAR är den fjärde modulen i Produktionsvåg 4 och behandlar italienskans sociolingvistiska arkitektur (Berruto), dialekternas ställning som självständiga romanska språk, regionala drag i uttal och syntax samt sociala och stilistiska register.
-Projektet når efter Batch 63 **358 validerade artiklar (90,4 %)** och kliver över 90 %-milstolpen!
+Fullborda **Modul VAR (Variation, norm och register)** genom att författa och validera de sista 6 artiklarna: `IT-VAR-07` t.o.m. `IT-VAR-12`.
+Modul VAR blir därmed projektets **28:e fullbordade modul (12 av 12 artiklar, 100 %)**, och projektet når **364 validerade artiklar (91,9 %)**.
 
-## Omfattning i Batch 63
-1. **IT-VAR-01: Italienskans varietetslandskap** (*L'architettura dell'italiano contemporaneo*: Berrutos sociolingvistiska modell, standard, neo-standard, regionala och sociala axlar [diatopi, diastrati, diafasi, diamesi]).
-2. **IT-VAR-02: Diatopisk variation och dialekter** (*I dialetti italiani*: dialekterna som självständiga systerspråk till toskanskan/italienskan, dialektkontinuum, La Spezia-Rimini-linjen, Roma-Ancona-linjen, gallo-italiska och italo-romanska dialekter).
-3. **IT-VAR-03: Regional italienska och fonetiska drag** (*L'italiano regionale: tratti fonetici*: nord-, central- och syditalienska drag, gorgia toscana, gorgia/spirantisering, raddoppiamento fonosintattico, sluten/öppen e/o-variation).
-4. **IT-VAR-04: Morfosyntaktiska regionalismer** (*Regionalismi morfosintattici*: geografisk variation i syntax: *passato prossimo* i norr vs *passato remoto* i söder, prepositionellt ackusativ [*accusativo preposizionale: ho visto a Mario*], perifraser med *stare a + infinitiv*, artikel framför egennamn).
-5. **IT-VAR-05: Diastratisk variation och sociala skikt** (*L'italiano popolare e la diastratia*: förenklad syntax, malapropismer, dubbla negationer, analogiska former och utbildningsnivåns inverkan).
-6. **IT-VAR-06: Diafasisk variation och stilnivåer** (*I registri linguistici e la diafasia*: formellt, byråkratiskt, medel, informellt och familiärt register; pragmatiska markörer och lexikala stilval).
+## Omfattning i Batch 64
+1. **IT-VAR-07: Andra geografiska och sociala bruk** (*Italiano all'estero, diaspora e socioletti*: italienskan i utvandringen, kontaktspråk i Amerika och Australien, generationsväxlingar och subkulturella sociolekter).
+2. **IT-VAR-08: Inkluderande språk och könsreferens** (*Linguaggio inclusivo e genere grammaticale*: feminina yrkestitlar [*sindaca, ministra, avvocata*], debatten kring schwa [ə] och asterisker, övergripande maskulinum vs inkluderande omskrivningar).
+3. **IT-VAR-09: Digital kommunikation** (*L'italiano digitato e la CMC*: nätchatt, SMS, snabbmeddelanden, interpunktion, emojis, förkortningar och framväxten av skriftlikt talspråk [*parlato-scritto*]).
+4. **IT-VAR-10: Akademisk och administrativ grammatik** (*Lingua accademica e burocratica*: extrem nominalisering, passiva och opersonliga strukturer, *burocratese* och initiativ för förenklat förvaltningsspråk [*semplificazione del linguaggio amministrativo*]).
+5. **IT-VAR-11: Normförändring och tveksamhetsfall** (*Mutamento della norma e dubbi linguistici*: Accademia della Cruscas roll, tveksamma genus, pleonasmer som vinner acceptans och normförskjutningar i modern tid).
+6. **IT-VAR-12: Variationens evidensregister** (*Registro delle evidenze di variazione*: korpuslingvistik, CORIS, LIP, KiParla, dokumentation av frekvens, texttyp och geografiska belägg för variation).
 
-## Arbetsmoment i Batch 63
-1. Skapa `content/claims/VAR.json` med 18 atomära claims för `IT-VAR-01..06` baserade på Berruto, D'Achille, Serianni och Sobrero.
-2. Skapa `content/examples/VAR.json` med 18 autentiska språkexempel som belyser sociolingvistiska kontraster.
-3. Skapa `content/exercises/VAR.json` med 12 pedagogiska övningar.
+## Arbetsmoment i Batch 64
+1. Berika `content/claims/VAR.json` med 18 atomära claims för `IT-VAR-07..12` (totalt 36 claims i VAR, 1026 i projektet).
+2. Berika `content/examples/VAR.json` med 18 autentiska språk- och korpusexempel (totalt 36 exempel i VAR, 1121 i projektet).
+3. Berika `content/exercises/VAR.json` med 12 pedagogiska övningar (totalt 24 övningar i VAR, 714 i projektet).
 4. Författa de 6 MDX-artiklarna i `content/articles/VAR/` enligt tiopunktskontraktet.
 5. Sätta status till `"drafted"` och uppdatera review-metadata i `content/registry/articles.json`.
-6. Köra valideraren `scripts/validate-content.js` (Mål: 358 artiklar, 90,4 %, 0 fel, 0 varningar).
+6. Köra valideraren `scripts/validate-content.js` (Mål: 364 artiklar, 91,9 %, 0 fel, 0 varningar).
 7. Uppdatera `planning/STATUS.md` och committa till git.
