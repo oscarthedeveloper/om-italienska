@@ -4,7 +4,9 @@
     {
       "exampleId": "IT-VAL-10-EX001",
       "articleId": "IT-VAL-10",
-      "claimIds": ["IT-VAL-10-C001"],
+      "claimIds": [
+        "IT-VAL-10-C001"
+      ],
       "italian": "Ho fatto ridere i bambini con una battuta spiritosa.",
       "swedish": "Jag fick barnen att skratta med ett kvickt skämt.",
       "analysis": "ridere är intransitivt; agenten 'i bambini' realiseras som direkt ackusativobjekt.",
@@ -12,12 +14,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CAUSATIVE",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-VAL-10-EX002",
       "articleId": "IT-VAL-10",
-      "claimIds": ["IT-VAL-10-C001"],
+      "claimIds": [
+        "IT-VAL-10-C001"
+      ],
       "italian": "Maria era stanca e l'ho fatta riposare.",
       "swedish": "Maria var trött och jag lät henne vila.",
       "analysis": "l'ho fatta riposare: ackusativklitiken la (l') representerar agenten till intransitiva riposare; participet fatta kongruerar i femininum.",
@@ -25,12 +33,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-VAL-10-EX003",
       "articleId": "IT-VAL-10",
-      "claimIds": ["IT-VAL-10-C001"],
+      "claimIds": [
+        "IT-VAL-10-C001"
+      ],
       "italian": "Faccio leggere questo articolo agli studenti.",
       "swedish": "Jag låter studenterna läsa den här artikeln.",
       "analysis": "leggere är transitivt (direkt objekt = questo articolo); agenten 'agli studenti' realiseras som indirekt dativobjekt med prepositionen 'a'.",
@@ -38,12 +52,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CAUSATIVE",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-VAL-10-EX004",
       "articleId": "IT-VAL-10",
-      "claimIds": ["IT-VAL-10-C002"],
+      "claimIds": [
+        "IT-VAL-10-C002"
+      ],
       "italian": "Ho fatto riparare il rubinetto dall'idraulico.",
       "swedish": "Jag lät rörmokaren reparera kranen / Jag fick kranen reparerad av rörmokaren.",
       "analysis": "dall'idraulico: agenten introduceras med 'da' i passivliknande funktion.",
@@ -51,12 +71,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-VAL-10-EX005",
       "articleId": "IT-VAL-10",
-      "claimIds": ["IT-VAL-10-C002"],
+      "claimIds": [
+        "IT-VAL-10-C002"
+      ],
       "italian": "Il professore ha fatto consegnare il premio a Marco da Giovanni.",
       "swedish": "Professorn lät Giovanni överlämna priset till Marco.",
       "analysis": "a Marco (mottagare/dativ) vs da Giovanni (agent); 'da' eliminerar tvetydighet när två argument annars skulle haft prepositionen 'a'.",
@@ -64,12 +90,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-GGIC",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-VAL-10-EX006",
       "articleId": "IT-VAL-10",
-      "claimIds": ["IT-VAL-10-C003"],
+      "claimIds": [
+        "IT-VAL-10-C003"
+      ],
       "italian": "Se Marco vuole quel libro, glielo faccio avere domani.",
       "swedish": "Om Marco vill ha den där boken, ser jag till att han får den (låter jag honom få den) imorgon.",
       "analysis": "glielo faccio avere: klitikklustret glielo (dativ gli + ackusativ lo) klättrar obligatoriskt före hjälpverbet faccio.",
@@ -77,12 +109,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-VAL-10-EX007",
       "articleId": "IT-VAL-10",
-      "claimIds": ["IT-VAL-10-C003"],
+      "claimIds": [
+        "IT-VAL-10-C003"
+      ],
       "italian": "Quel film era molto triste: mi ha fatto piangere.",
       "swedish": "Den där filmen var väldigt sorglig: den fick mig att gråta.",
       "analysis": "mi ha fatto piangere: ackusativklitiken mi klättrar före det finita verbet ha fatto.",
@@ -90,7 +128,360 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-CAUSATIVE",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-01-EX001",
+      "articleId": "IT-VAL-01",
+      "claimIds": [
+        "IT-VAL-01-C001",
+        "IT-VAL-01-C002"
+      ],
+      "italian": "Marco [agente] ha consegnato le chiavi [tema] al portiere [meta] ieri sera [circostanziale].",
+      "swedish": "Marco överlämnade nycklarna till portvakten igår kväll.",
+      "analysis": "Consegnare är ett trivalent verb med tre kärnargument (agente, tema, meta); ieri sera är ett icke-obligatoriskt tidsadverbial.",
+      "context": "Kärnargument kontra omständighetsadverbial.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-01-EX002",
+      "articleId": "IT-VAL-01",
+      "claimIds": [
+        "IT-VAL-01-C001"
+      ],
+      "italian": "Piove a dirotto da tre ore su tutta la città.",
+      "swedish": "Det ösregnar sedan tre timmar över hela staden.",
+      "analysis": "Piovere är nollvalent (zerovalente) och kräver inget syntaktiskt argument.",
+      "context": "Nollvalenta meteorologiska verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-01-EX003",
+      "articleId": "IT-VAL-01",
+      "claimIds": [
+        "IT-VAL-01-C003"
+      ],
+      "italian": "A Maria piace la musica classica più di ogni altra cosa.",
+      "swedish": "Maria gillar klassisk musik mer än något annat.",
+      "analysis": "Piacere tilldelar esperiente till dativkomplementet (a Maria) och stimolo till det syntaktiska subjektet (la musica classica).",
+      "context": "Icke-kanonisk tematisk mappning vid psykologiska verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-02-EX001",
+      "articleId": "IT-VAL-02",
+      "claimIds": [
+        "IT-VAL-02-C001"
+      ],
+      "italian": "Paolo ha letto il giornale con grande attenzione durante la colazione.",
+      "swedish": "Paolo läste tidningen med stor uppmärksamhet under frukosten.",
+      "analysis": "Leggere är transitivt och tilldelar direkt ackusativkasus utan preposition till il giornale.",
+      "context": "Kanoniskt transitivt verb med direkt ackusativobjekt.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-02-EX002",
+      "articleId": "IT-VAL-02",
+      "claimIds": [
+        "IT-VAL-02-C002"
+      ],
+      "italian": "Mio fratello legge moltissimo e scrive per passione.",
+      "swedish": "Min bror läser väldigt mycket och skriver av passion.",
+      "analysis": "Leggere och scrivere används absolut utan uttryckt ackusativobjekt (fakultativ transitivitet).",
+      "context": "Absolut intransitivt bruk av transitiva verb.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-02-EX003",
+      "articleId": "IT-VAL-02",
+      "claimIds": [
+        "IT-VAL-02-C003"
+      ],
+      "italian": "Hanno vissuto una vita serena e ricca di grandi soddisfazioni.",
+      "swedish": "De levde ett fridfullt liv fyllt av stor tillfredsställelse.",
+      "analysis": "Vivere (intransitivt verb) tar det kognata ackusativobjektet una vita serena.",
+      "context": "Kognat objekt (oggetto interno).",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-03-EX001",
+      "articleId": "IT-VAL-03",
+      "claimIds": [
+        "IT-VAL-03-C001"
+      ],
+      "italian": "Il nonno ha regalato un orologio antico a suo nipote per la laurea.",
+      "swedish": "Farfadern gav ett antikt armbandsur till sitt barnbarn till examen.",
+      "analysis": "Regalare styr två objekt: direkt ackusativobjekt (un orologio) och indirekt dativobjekt med a (a suo nipote).",
+      "context": "Ditransitiv konstruktion med a.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-03-EX002",
+      "articleId": "IT-VAL-03",
+      "claimIds": [
+        "IT-VAL-03-C002"
+      ],
+      "italian": "Paolo le ha inviato una cartolina illustrata da Roma.",
+      "swedish": "Paolo skickade ett vykort till henne från Rom.",
+      "analysis": "Le är dativklitika i 3:e person singular femininum ('till henne').",
+      "context": "Dativpronominalisering med le.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-03-EX003",
+      "articleId": "IT-VAL-03",
+      "claimIds": [
+        "IT-VAL-03-C003"
+      ],
+      "italian": "Il libro a Marco? Gliel'ho già restituito ieri pomeriggio.",
+      "swedish": "Boken till Marco? Jag har redan lämnat tillbaka den till honom igår eftermiddag.",
+      "analysis": "Gliel'ho restituito (kombinerat kluster glie- + l' med allomorf på -e-).",
+      "context": "Kombinerat klitiskt kluster vid ditransitivitet.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-04-EX001",
+      "articleId": "IT-VAL-04",
+      "claimIds": [
+        "IT-VAL-04-C001",
+        "IT-VAL-04-C002"
+      ],
+      "italian": "Non riesco ancora ad abituarmi a questo freddo pungente dell'inverno.",
+      "swedish": "Jag lyckas fortfarande inte vänja mig vid den här bitande vinterkylan.",
+      "analysis": "Abituarsi styr obligatoriskt prepositionen a (abituarsi a qualcosa).",
+      "context": "Verbrektion med a.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-04-EX002",
+      "articleId": "IT-VAL-04",
+      "claimIds": [
+        "IT-VAL-04-C001",
+        "IT-VAL-04-C003"
+      ],
+      "italian": "Tutti dubitavano della sincerità delle sue parole dopo quell'episodio.",
+      "swedish": "Alla tvivlade på uppriktigheten i hans ord efter den episoden.",
+      "analysis": "Dubitare styr obligatoriskt prepositionen di (dubitare di qualcosa/qualcuno).",
+      "context": "Verbrektion med di.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-04-EX003",
+      "articleId": "IT-VAL-04",
+      "claimIds": [
+        "IT-VAL-04-C003"
+      ],
+      "italian": "Ha deciso di partire all'alba senza avvisare nessuno dei suoi amici.",
+      "swedish": "Hon beslöt sig för att ge sig av i gryningen utan att underrätta någon av sina vänner.",
+      "analysis": "Decidere styr prepositionen di framför infinitiv (decidere di fare qualcosa).",
+      "context": "Infinitivrektion med di.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-05-EX001",
+      "articleId": "IT-VAL-05",
+      "claimIds": [
+        "IT-VAL-05-C001",
+        "IT-VAL-05-C002"
+      ],
+      "italian": "Il successo economico del progetto dipende interamente dall'impegno comune.",
+      "swedish": "Projektets ekonomiska framgång beror helt på det gemensamma engagemanget.",
+      "analysis": "Dipendere styr obligatoriskt prepositionen da för kausalt ursprung (dipendere da qualcosa).",
+      "context": "Verbrektion med da.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-05-EX002",
+      "articleId": "IT-VAL-05",
+      "claimIds": [
+        "IT-VAL-05-C001",
+        "IT-VAL-05-C003"
+      ],
+      "italian": "Nei momenti di reale bisogno puoi sempre contare sui veri amici.",
+      "swedish": "I stunder av verkligt behov kan du alltid lita på sanna vänner.",
+      "analysis": "Contare styr su i betydelsen 'lita på / förlita sig på' (contare su qualcuno).",
+      "context": "Verbrektion med su.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-05-EX003",
+      "articleId": "IT-VAL-05",
+      "claimIds": [
+        "IT-VAL-05-C003"
+      ],
+      "italian": "Il nostro lavoro consiste nella catalogazione sistematica dei manoscritti.",
+      "swedish": "Vårt arbete består i systematisk katalogisering av handskrifterna.",
+      "analysis": "Consistere styr prepositionen in för innehållsdefinition (consistere in qualcosa).",
+      "context": "Verbrektion med in.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-06-EX001",
+      "articleId": "IT-VAL-06",
+      "claimIds": [
+        "IT-VAL-06-C001",
+        "IT-VAL-06-C002"
+      ],
+      "italian": "Penso spesso alle nostre vacanze [a = riflettere] vs. Che cosa pensi di lui? [di = opinione].",
+      "swedish": "Jag tänker ofta på våra semestrar vs. Vad tycker/tänker du om honom?",
+      "analysis": "Pensare skiftar betydelse från mental inriktning (a) till värderande omdöme (di).",
+      "context": "Rektionsväxling med pensare.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-06-EX002",
+      "articleId": "IT-VAL-06",
+      "claimIds": [
+        "IT-VAL-06-C001",
+        "IT-VAL-06-C003"
+      ],
+      "italian": "Ha mancato di rispetto a tutti [brista i] vs. Mi mancano tanto i miei amici [känna saknad].",
+      "swedish": "Han brast i respekt mot alla vs. Jag saknar mina vänner så mycket.",
+      "analysis": "Mancare växlar mellan personligt subjekt med di ('brista') och dativkonstruktion ('saknas').",
+      "context": "Rektions- och argumentväxling med mancare.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-VAL-06-EX003",
+      "articleId": "IT-VAL-06",
+      "claimIds": [
+        "IT-VAL-06-C001"
+      ],
+      "italian": "I soldati servono la patria [transitivt = betjäna] vs. Questo coltello serve a tagliare il pane [a = ändamål].",
+      "swedish": "Soldaterna tjänar fosterlandet vs. Den här kniven tjänar till att skära brödet.",
+      "analysis": "Servire växlar mellan transitiv betjäning och ändamålskonstruktion med a.",
+      "context": "Rektionsväxling med servire.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

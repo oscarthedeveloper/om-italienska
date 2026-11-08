@@ -5,46 +5,798 @@
       "claimId": "IT-VAL-10-C001",
       "articleId": "IT-VAL-10",
       "statement": "I kausativkonstruktionen 'fare + infinitiv' styrs agentens grammatiska form av infinitivens valens: om infinitiven är intransitiv realiseras agenten som direkt objekt (ackusativ: 'faccio entrare Maria' -> 'la faccio entrare'), medan om infinitiven är transitiv och har ett direkt objekt realiseras agenten som indirekt objekt (dativ med 'a': 'faccio riparare la macchina al meccanico' -> 'gli faccio riparare la macchina').",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "kausativ fare + infinitiv argumentstruktur" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kausativ fare + infinitiv argumentstruktur"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-CAUSATIVE", "locator": "Avsnitt 1 (Struttura argomentale della causativa)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.82-85", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "12.3", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-CAUSATIVE",
+          "locator": "Avsnitt 1 (Struttura argomentale della causativa)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.82-85",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "12.3",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-VAL-10-EX001", "IT-VAL-10-EX002", "IT-VAL-10-EX003"],
+      "examples": [
+        "IT-VAL-10-EX001",
+        "IT-VAL-10-EX002",
+        "IT-VAL-10-EX003"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-VAL-10-C002",
       "articleId": "IT-VAL-10",
       "statement": "När infinitiven i en kausativkonstruktion har både direkt och indirekt objekt kan agenten introduceras med prepositionen 'da' istället för 'a' för att undvika strukturell tvetydighet (t.ex. 'ho fatto consegnare il pacco a Marco da Paolo' = Paolo levererade paketet till Marco).",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "agent med da i kausativa" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "agent med da i kausativa"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-CAUSATIVE", "locator": "Avsnitt 2 (Agenti con a vs da)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.86", "relation": "supports" },
-        { "sourceId": "SRC-GGIC", "locator": "Vol 2, Kap. Kausativ", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-CAUSATIVE",
+          "locator": "Avsnitt 2 (Agenti con a vs da)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.86",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol 2, Kap. Kausativ",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-VAL-10-EX004", "IT-VAL-10-EX005"],
+      "examples": [
+        "IT-VAL-10-EX004",
+        "IT-VAL-10-EX005"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-VAL-10-C003",
       "articleId": "IT-VAL-10",
       "statement": "Klitikpronomina som hör till infinitiven måste obligatoriskt klättra (clitic climbing) och placeras före det finita verbet 'fare', och kan kombineras i kluster (t.ex. 'gliela faccio riparare' = jag låter honom reparera den; '*faccio riparargliela' är blockerat i standardstrukturen).",
-      "scope": { "period": "modern", "register": ["standard"], "region": ["standardnorm"], "construction": "klitikklättring vid fare + infinitiv" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "klitikklättring vid fare + infinitiv"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-CAUSATIVE", "locator": "Avsnitt 3 (Risalita del clitico)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "XI.87", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "12.3.3", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-CAUSATIVE",
+          "locator": "Avsnitt 3 (Risalita del clitico)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.87",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "12.3.3",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-VAL-10-EX006", "IT-VAL-10-EX007"],
+      "examples": [
+        "IT-VAL-10-EX006",
+        "IT-VAL-10-EX007"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-VAL-01-C001",
+      "articleId": "IT-VAL-01",
+      "statement": "Verbets argumentstruktur (struttura argomentale) specificerar antalet obligatoriska aktanter (valens från nollvalent till tetravalent) och deras tematiska roller (agente, tema, esperiente, meta).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "valenza e ruoli tematici"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 25-45",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 15-50",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-01-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-01-C002",
+      "articleId": "IT-VAL-01",
+      "statement": "Kärnargument (argomenti nucleari) krävs syntaktiskt av verbets lexikaliska betydelse och skiljer sig principiellt från icke-obligatoriska omständighetsadverbial (circostanziali).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "argomenti vs circostanziali"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 30-35",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IX.1-10",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-01-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-01-C003",
+      "articleId": "IT-VAL-01",
+      "statement": "Tematiska roller projiceras till syntaktiska positioner via en hierarki där agenten kanoniskt realiseras som subjekt, temat som direkt objekt, och mottagaren som indirekt objekt.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "gerarchia tematica e mappatura"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 38-42",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 240-245",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-01-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-02-C001",
+      "articleId": "IT-VAL-02",
+      "statement": "Transitiva verb tilldelar direkt ackusativkasus utan preposition till sitt andra argument, medan intransitiva verb inte kan ta direkt ackusativobjekt.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "transitività e accusativo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.15-18",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 55-60",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-02-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-02-C002",
+      "articleId": "IT-VAL-02",
+      "statement": "Många transitiva verb uppvisar fakultativ transitivitet (transitivitetsväxling), där det direkta objektet kan utelämnas utan att meningen blir ogrammatisk (absolut användning).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "uso assoluto transitivi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.16",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 40-48",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-02-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-02-C003",
+      "articleId": "IT-VAL-02",
+      "statement": "Vissa intransitiva verb kan ta ett kognat ackusativobjekt (oggetto interno) när nominalfrasen delar samma etymologiska rot eller semantiska fält som verbet.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "literary"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "oggetto interno"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.17",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 248",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-02-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-03-C001",
+      "articleId": "IT-VAL-03",
+      "statement": "Ditransitiva verb (trivalenta verb) kräver ett subjekt (agente), ett direkt ackusativobjekt (tema) och ett indirekt dativobjekt introducerat av prepositionen a.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ditransitivi e dativo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 62-68",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IX.35-42",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-03-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-03-C002",
+      "articleId": "IT-VAL-03",
+      "statement": "Det indirekta dativobjektet pronominaliseras med klitiska dativpronomen (mi, ti, gli, le, ci, vi, loro) utan preposition.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "clitici dativi"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.22-25",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 118-122",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-03-C003",
+      "articleId": "IT-VAL-03",
+      "statement": "Vid kombinerad pronominalisering av direkt ackusativobjekt och indirekt dativobjekt bildas ett klitiskt kluster där dativklitikan antar allomorfen på -e (glielo, me la).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "cluster clitici glielo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "VII.28",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 70-75",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-03-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-04-C001",
+      "articleId": "IT-VAL-04",
+      "statement": "Prepositionerna a och di är de två centrala rektionsprepositionerna i italienskan för att binda verb till obligatoriska oblika nominalargument och infinitivkomplement.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reggenza verbale a e di"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.30-36",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 80-92",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-04-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-04-C002",
+      "articleId": "IT-VAL-04",
+      "statement": "Prepositionen a styr kanoniskt riktning, orientering, anpassning samt inkoativa infinitiver (abituarsi a, rinunciare a, mirare a, iniziare a).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reggenza a"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.32",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 255-260",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-04-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-04-C003",
+      "articleId": "IT-VAL-04",
+      "statement": "Prepositionen di styr kanoniskt ursprung, tema, privation samt kognitiva och terminativa infinitiver (dubitare di, fidarsi di, ricordarsi di, finire di).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reggenza di"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.34",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 261-265",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-04-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-05-C001",
+      "articleId": "IT-VAL-05",
+      "statement": "Italienska verb kan styra oblika argument med prepositionerna da, su, con, per, in som en integrerad del av sin lexikaliska valens.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reggenza altre preposizioni"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.37-44",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 95-108",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-05-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-05-C002",
+      "articleId": "IT-VAL-05",
+      "statement": "Prepositionen da introducerar obligatoriska oblika argument för ursprung, separation eller kausalt beroende (dipendere da, difendersi da, provenire da).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reggenza da"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.38",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 85-95",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-05-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-05-C003",
+      "articleId": "IT-VAL-05",
+      "statement": "Prepositionerna su, con, per, in specificerar relationer som kognitivt stöd (contare su), instrument/samverkan (collaborare con), syfte (lottare per) och innehåll (consistere in).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reggenza su con per in"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.40-43",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 100-105",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-06-C001",
+      "articleId": "IT-VAL-06",
+      "statement": "Rektionsväxling (alternanza di reggenza) innebär att samma verbrot skiftar lexikalisk betydelse eller argumentkonfiguration beroende på vilken preposition den styr.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "alternanza di reggenza e significato"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.45-47",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "s. 110-118",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-06-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-06-C002",
+      "articleId": "IT-VAL-06",
+      "statement": "Verbet pensare betyder 'reflektera över / rikta tanken mot' med prepositionen a, men 'ha en åsikt / fälla ett omdöme om' med prepositionen di.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "pensare a vs pensare di"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.46",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "s. 263",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-06-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-VAL-06-C003",
+      "articleId": "IT-VAL-06",
+      "statement": "Verbet mancare växlar mellan personligt subjekt med di ('brista i': mancare di rispetto) och dativkonstruktion med omvänd argumentstruktur ('saknas för någon': mi manchi).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "mancare di vs mancare a"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "XI.47",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 105-112",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-VAL-06-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

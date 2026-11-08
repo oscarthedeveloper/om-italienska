@@ -1,0 +1,183 @@
+---
+id: "IT-VAL-01"
+title: "Argumentstruktur och semantiska roller"
+slug: "argumentstruktur-och-semantiska-roller"
+module: "VAL"
+wave: 2
+prerequisites: ["IT-NOM-01", "IT-VRB-01", "IT-MET-03"]
+crossReferences: ["IT-VAL-02", "IT-VAL-03", "IT-SYN-01", "IT-SYN-02"]
+metadata:
+  standardReferences:
+    - { sourceId: "SRC-SALVI-VANELLI-2004", locator: "s. 25-45" }
+    - { sourceId: "SRC-GGIC", locator: "Vol. II, s. 15-50" }
+    - { sourceId: "SRC-SERIANNI-1989", locator: "IX.1-10" }
+    - { sourceId: "SRC-MAIDEN-2007", locator: "s. 240-245" }
+  claims:
+    - IT-VAL-01-C001
+    - IT-VAL-01-C002
+    - IT-VAL-01-C003
+  examples:
+    - IT-VAL-01-EX001
+    - IT-VAL-01-EX002
+    - IT-VAL-01-EX003
+  exercises:
+    - IT-VAL-01-Q001
+    - IT-VAL-01-Q002
+  review:
+    linguistic: "internal-review"
+    reviewer: "AI-Assistant"
+    date: "2026-11-08"
+---
+
+# Argumentstruktur och semantiska roller (Struttura argomentale e ruoli tematici)
+
+Satsens arkitektur i italienskan organiseras kring verbet som dess syntaktiska och semantiska centrum. Begreppet **valens** (*valenza*, ursprungligen myntat av Lucien Tesnière efter kemins valensbegrepp) beskriver verbets förmåga att binda ett bestämt antal obligatoriska aktanter eller **kärnargument** (*argomenti nucleari*). Varje sådant argument tilldelas en specifik **tematisk eller semantisk roll** (*ruolo tematico / theta-role*), såsom Agent, Tema/Patient, Erfarare eller Mottagare. Denna artikel analyserar hur italienska verb klassificeras från nollvalenta till tetravalenta, hur kärnargument skiljer sig från fria omständighetsadverbial, samt principerna för tematisk rolltilldelning och syntaktisk hierarki.
+
+## 1. Situation: Kärnan och periferin i en italiensk sats
+
+Betrakta följande fullständiga mening:
+- *Ieri sera Marco **ha consegnato** le chiavi al portiere nell'atrio con grande solennità.* (Igår kväll överlämnade Marco nycklarna till portvakten i vestibulen med stor högtidlighet.)
+
+Om vi successivt skalar bort delar av meningen, upptäcker vi en fundamental syntaktisk asymmetri:
+- Vi kan stryka *ieri sera* (tidsangivelse) $\rightarrow$ meningen är fortfarande fullt grammatisk.
+- Vi kan stryka *nell'atrio* (platsangivelse) $\rightarrow$ fortfarande grammatisk.
+- Vi kan stryka *con grande solennità* (sättsangivelse) $\rightarrow$ fortfarande grammatisk.
+- Men om vi försöker stryka *le chiavi* (\**Marco ha consegnato al portiere*) eller *al portiere* (\**Marco ha consegnato le chiavi*), kollapsar satsen!
+
+Verbet *consegnare* kräver obligatoriskt tre aktanter: någon som lämnar över (*Marco* = Agent), något som lämnas över (*le chiavi* = Tema), och någon som tar emot (*al portiere* = Mottagare/Meta). Dessa tre är satsens **kärnargument**, medan tids-, rums- och sättsfraserna är **fria omständighetsadverbial** (*circostanziali / elementi extranucleari*).
+
+## 2. Kärnregel
+
+1. **Valensklasser i italienskan:**  
+   - **Nollvalenta verb (*verbi zerovalenti*):** Kräver noll argument. Typiskt meteorologiska verb:
+     $$\mathbf{Piove},\quad \mathbf{Nevica},\quad \mathbf{Tuona}$$
+   - **Monovalenta verb (*verbi monovalenti*):** Kräver 1 argument (subjektet):
+     $$\text{Marco }\mathbf{cammina},\quad \text{Il vaso }\mathbf{cade},\quad \text{Lucia }\mathbf{dorme}$$
+   - **Bivalenta verb (*verbi bivalenti*):** Kräver 2 argument (subjekt + direkt objekt eller oblikt prepositionsargument):
+     $$\text{Marco }\mathbf{legge}\text{ un libro},\quad \text{Paolo }\mathbf{abita}\text{ a Roma},\quad \text{Questo }\mathbf{dipende}\text{ da te}$$
+   - **Trivalenta verb (*verbi trivalenti / ditransitivi*):** Kräver 3 argument (subjekt + direkt objekt + dativ/prepositionalt komplement):
+     $$\text{Gianni }\mathbf{dà}\text{ una mela a Maria},\quad \text{Luigi }\mathbf{mette}\text{ il libro sul tavolo}$$
+   - **Tetravalenta verb (*verbi tetravalenti*):** Kräver 4 argument (subjekt + direkt objekt + ursprung + destination):
+     $$\text{La ditta }\mathbf{trasferisce}\text{ la sede da Milano a Roma}$$
+2. **Kärnargument kontra omständighetsadverbial:**  
+   - **Kärnargument (*Argomenti*):** Grammatiskt och lexikalt obligatoriska; bestäms av verbets semantiska representation.
+   - **Omständighetsadverbial (*Circostanziali*):** Valfria modifikatorer som preciserar tid, plats, instrument eller orsak utan att styras av verbets valensram.
+3. **Tematisk rollhierarki (*Gerarchia tematica*):**  
+   Roller mappas mot syntaktiska funktioner enligt en fast universell ordning:
+   $$\text{Agente} > \text{Esperiente} > \text{Tema/Paziente} > \text{Meta/Beneficiario} > \text{Strumento/Locativo}$$
+   *Agenten blir kanoniskt subjekt; temat blir direkt objekt; mottagaren blir dativobjekt.*
+
+## 3. Analyserat grundexempel
+
+Vi analyserar argumentstrukturen hos ett ditransitivt kärnpredikat:
+
+$$\mathbf{Marco\ [agente]\ ha\ consegnato\ le\ chiavi\ [tema]\ al\ portiere\ [meta]\ ieri\ sera\ [circostanziale].}$$
+
+```
+[Marco]                  Subjekt (Kärnargument 1: Agente -> Den medvetne handlaren)
+[ha consegnato]          Finit verbfras (Trivalent predikat)
+[le chiavi]              Direkt objekt (Kärnargument 2: Tema -> Föremålet som förflyttas)
+[al portiere]            Indirekt objekt med a (Kärnargument 3: Meta/Recipiente -> Slutdestination)
+[ieri sera]              Omständighetsadverbial (Extranukleärt led -> Fri tidsmodifikator)
+```
+
+Stryker vi något av kärnargumenten uppstår ett syntaktiskt tomrum som gör meningen ofullständig i standardspråket. Omständighetsadverbialet *ieri sera* kan däremot tas bort utan att verbets valensrelationer rubbas.
+
+## 4. Morfologiska och syntaktiska varianter
+
+### De centrala tematiska rollerna i italienskan
+
+| Tematisk roll (*Ruolo tematico*) | Definition och semantisk funktion | Typiskt syntaktiskt uttryck | Exempel |
+| :--- | :--- | :--- | :--- |
+| **Agente (Agent)** | Den animata entitet som avsiktligt initierar och kontrollerar handlingen. | Subjekt (nominativ) | ***Paolo** ha aperto la porta.* |
+| **Paziente (Patient)** | Den entitet som undergår en fysisk förändring genom handlingen. | Direkt objekt (ackusativ) / Passivt subjekt | *Il vento ha spezzato **il ramo**.* |
+| **Tema (Tema)** | Den entitet som berörs av handlingen eller förflyttas utan att förändras. | Direkt objekt / Subjekt | *Marco ha spedito **la lettera**.* |
+| **Esperiente (Erfarare)** | Den tänkande eller kännande varelse som upplever ett psykologiskt tillstånd. | Subjekt eller Dativkomplement | ***Maria** teme il buio.* / ***A Maria** piace il mare.* |
+| **Beneficiario (Mottagare)** | Den entitet till vars fördel eller nackdel en handling utförs. | Prepositionalfras med *a* / Dativklitika | *Ho comprato un regalo **a Lucia**.* |
+| **Meta / Destinazione** | Rums- eller målinriktad slutpunkt för en förflyttning. | Prepositionalfras (*a, in, su*) | *Il treno viaggia **verso Milano**.* |
+| **Sorgente / Origine** | Startpunkt eller ursprung för en förflyttning eller process. | Prepositionalfras med *da* | *Il fiume sorge **dalle Alpi**.* |
+| **Strumento (Instrument)** | Det medel eller redskap som används för att genomföra handlingen. | Prepositionalfras med *con* | *Ha tagliato la corda **con le forbici**.* |
+
+### Icke-kanonisk mappning: Psykologiska verb
+
+Vissa verbklasser uppvisar en icke-kanonisk fördelning mellan tematiska roller och syntaktiska positioner. Särskilt tydligt är detta vid de så kallade psykologiska verben (*verbi psicologici* som *piacere, mancare, importare, dispiacere*):
+- *A me [esperiente/dativ] piace questo quadro [stimolo/subjekt].*
+Här tilldelas subjektspositionen inte till erfararen utan till det yttre stimulit (*questo quadro*), medan personen som upplever känslan styrs i dativ (*a me*).
+
+## 5. Historisk utveckling och diakroni
+
+Valensteorin utvecklades under 1950-talet av den franske lingvisten Lucien Tesnière (*Éléments de syntaxe structurale*, 1959). Tesnière visade att en sats inte primärt består av en platt kedja av ord, utan av ett verb som fungerar som en atomkärna med ett specifikt antal "krokar" (valenser) i vilka aktanter hängs upp.
+
+I italiensk lingvistik anammades och förfinades valensteorin av ledande grammatiker som Lorenzo Renzi, Giampaolo Salvi och Francesco Sabatini. Sabatini utvecklade den så kallade *Modello valenziale dell'italiano*, vilket idag utgör den officiella pedagogiska modellen för grammatikundervisning i italienska skolor och universitet. Sabatinis modell visualiserar satser som koncentriska cirklar: en kärna (*nucleo*), omgiven av komplement (*circostanziali*) och fria textuella tillägg (*espansioni*).
+
+## 6. Register och stilistiska skillnader
+
+Argumentstrukturens realisering påverkas av textens register och stilnivå:
+- **Talspråk och implicitering:**  
+  I informellt samtal utelämnas ofta kända argument (*argomenti sottintesi*), särskilt när kontexten gör dem självklara (*Hai comprato il pane? – Sì, ho comprato*).
+- **Formell sakprosa och juridik:**  
+  I vetenskaplig och juridisk text realiseras alla argument explicit för att undvika mångtydighet (*Il locatore cede l'immobile al conduttore a titolo oneroso*).
+- **Akademisk kondensering:**  
+  Transitiva verb nominaliseras ofta (*La consegna delle chiavi al portiere da parte di Marco*), varvid verbets argumentstruktur transformeras till genitiv- och prepositionsattribut i en nominalfras.
+
+## 7. Vanliga fallgropar och felanalyser
+
+- **Förväxling mellan obligatoriskt rumsargument och fri rumsangivelse:**  
+  *Vissa rörelse- och placeringsverb KRÄVER rumsargument*:
+  - *Mettere:* \*Marco ha messo il libro. (Ogrammatiskt utan rumsangivelse: *sul tavolo*).
+  - *Abitare:* \*Mio zio abita. (Ogrammatiskt utan rumsangivelse: *a Roma*).
+  - *Leggere:* *Marco legge un libro a Roma.* (*A Roma* är ett fritt omständighetsadverbial som kan strykas).
+- **Missförstånd av subjekt vid nollvalenta verb:**  
+  *Eftersom svenska kräver ett formellt "det" (det regnar), frestas inlärare att lägga till ett pronomen i italienskan*:
+  - *Fel:* \*Esso piove / \*Lui piove.
+  - *Rätt:* **Piove.** (Italienskan är ett strikt pro-drop-språk där nollvalenta verb inte har något subjekt alls).
+- **Felaktig tolkning av psykologiska verb:**  
+  *Inlärare antar ofta att personen i dativ är grammatiskt subjekt*:
+  - *Fel:* \*A me piaccio questo quadro.
+  - *Rätt:* **A me piace questo quadro.** (*Questo quadro* styr verbet i 3:e person singular).
+
+## 8. Svensk kontrast och pedagogisk analys
+
+Svenskan och italienskan delar i hög grad samma grundläggande argumentstrukturer, men två viktiga skillnader kräver uppmärksamhet:
+
+| Fenomen | Italienska | Svenska | Syntaktisk kontrast |
+| :--- | :--- | :--- | :--- |
+| **Nollvalenta verb** | *Nevica.* | "Det snöar." | Svenskan kräver ett formellt platshållarsubjekt ("det"); italienskan har inget subjekt. |
+| **Kärnargumentens position** | *Ho dato a Marco il libro.* / *Ho dato il libro a Marco.* | "Jag gav Marco boken." | Svenskan tillåter dubbla objekt utan preposition ("gav Marco boken"); italienskan kräver obligatoriskt prepositionen *a* för mottagaren. |
+| **Psykologiska verb** | *Mi piace la musica.* | "Jag gillar musik." | Svenskan har erfararen som subjekt; italienskan har stimulit som subjekt och erfararen i dativ. |
+
+Den viktigaste pedagogiska insikten för svensktalande är att italienskan **aldrig tillåter två prepositionslösa nominalfraser efter verbet** (konstruktioner som svenskans "ge någon något" måste på italienska alltid heta *dare qualcosa a qualcuno*).
+
+## 9. Övningar och tillämpning
+
+### Övning 1: Kärnargument kontra omständighetsadverbial
+I meningen "Marco ha messo le chiavi sul tavolo ieri sera", vilken fras är ett omständighetsadverbial (*circostanziale*) och INTE ett kärnargument?
+- **A)** ieri sera (tidsadverbialet är icke-obligatoriskt för mettere).
+- **B)** le chiavi.
+- **C)** sul tavolo.
+- **D)** Marco.
+
+*Lösning:* **A**. Verbet *mettere* är ett trivalent predikat som obligatoriskt kräver subjekt (*Marco*), ackusativobjekt (*le chiavi*) och rumsargument (*sul tavolo*). Tidsfrasen *ieri sera* är en fri omständighetsbestämning.
+
+### Övning 2: Tematiska roller vid ditransitiva verb
+Vilken tematisk roll har "a suo nipote" i satsen "Il nonno ha regalato un orologio a suo nipote"?
+- **A)** Beneficiario / Recipiente (mottagare av gåvan).
+- **B)** Agente (den som utför gåvan).
+- **C)** Tema (föremålet som ges).
+- **D)** Strumento.
+
+*Lösning:* **A**. Dativkomplementet introducerat av *a* representerar mottagaren/recipienten i överlåtelsekonstruktionen.
+
+## 10. Sammanfattning och källor
+
+Argumentstruktur och valens utgör satsens grammatiska skelett:
+- Verbet bestämmer antalet obligatoriska aktanter (valens: 0 till 4 argument).
+- Kärnargument skiljer sig från omständighetsadverbial genom att de är semantiskt och syntaktiskt oundgängliga.
+- Tematiska roller (*agente, tema, esperiente, beneficiario, meta*) projiceras mot syntaktiska positioner via fasta hierarkier.
+- Nollvalenta verb saknar subjekt helt; ditransitiva verb kräver obligatoriskt prepositionen *a* för mottagaren.
+
+### Standardreferenser
+- **Salvi & Vanelli (2004):** *Nuova grammatica italiana*, s. 25–45 (Valens, argumentstruktur och tematiska roller).
+- **Renzi, Salvi & Cardinaletti (GGIC):** *Grande grammatica italiana di consultazione*, Vol. II, s. 15–50 (Verbets valensklasser).
+- **Serianni (1989):** *Grammatica italiana*, IX.1–10 (Satsens kärnelement och komplement).
+- **Maiden & Robustelli (2007):** *A Reference Grammar of Modern Italian*, s. 240–245 (Predikat och argumentroller).

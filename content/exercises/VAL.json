@@ -4,13 +4,23 @@
     {
       "exerciseId": "IT-VAL-10-Q001",
       "articleId": "IT-VAL-10",
-      "claimIds": ["IT-VAL-10-C001"],
+      "claimIds": [
+        "IT-VAL-10-C001"
+      ],
       "type": "multiple-choice",
       "instruction": "Ersätt agenten 'il bambino' med ett klitiskt pronomen i kausativsatsen: 'Faccio dormire il bambino.'",
       "prompt": "Faccio dormire il bambino. -> ______ faccio dormire.",
       "options": [
-        { "text": "Lo", "correct": true, "feedback": "Korrekt! Eftersom 'dormire' är ett intransitivt verb realiseras agenten som direkt ackusativobjekt: 'Lo faccio dormire'." },
-        { "text": "Gli", "correct": false, "feedback": "Fel. 'Gli' är dativ; dativ används endast som agent när infinitiven redan har ett eget direkt ackusativobjekt." }
+        {
+          "text": "Lo",
+          "correct": true,
+          "feedback": "Korrekt! Eftersom 'dormire' är ett intransitivt verb realiseras agenten som direkt ackusativobjekt: 'Lo faccio dormire'."
+        },
+        {
+          "text": "Gli",
+          "correct": false,
+          "feedback": "Fel. 'Gli' är dativ; dativ används endast som agent när infinitiven redan har ett eget direkt ackusativobjekt."
+        }
       ],
       "solution": "Lo",
       "explanation": "Vid intransitiva infinitiver i kausativkonstruktion blir agenten ackusativobjekt ('lo/la/li/le'): 'Lo faccio dormire'."
@@ -18,13 +28,23 @@
     {
       "exerciseId": "IT-VAL-10-Q002",
       "articleId": "IT-VAL-10",
-      "claimIds": ["IT-VAL-10-C001"],
+      "claimIds": [
+        "IT-VAL-10-C001"
+      ],
       "type": "multiple-choice",
       "instruction": "Ersätt agenten 'a Marco' med ett klitiskt pronomen: 'Faccio leggere il testo a Marco.'",
       "prompt": "Faccio leggere il testo a Marco. -> ______ faccio leggere il testo.",
       "options": [
-        { "text": "Gli", "correct": true, "feedback": "Korrekt! Eftersom 'leggere' har det direkta objektet 'il testo' realiseras agenten Marco som indirekt dativobjekt: 'Gli faccio leggere il testo'." },
-        { "text": "Lo", "correct": false, "feedback": "Fel. Ackusativplatsen är redan upptagen av 'il testo'; Marco måste vara dativ ('gli')." }
+        {
+          "text": "Gli",
+          "correct": true,
+          "feedback": "Korrekt! Eftersom 'leggere' har det direkta objektet 'il testo' realiseras agenten Marco som indirekt dativobjekt: 'Gli faccio leggere il testo'."
+        },
+        {
+          "text": "Lo",
+          "correct": false,
+          "feedback": "Fel. Ackusativplatsen är redan upptagen av 'il testo'; Marco måste vara dativ ('gli')."
+        }
       ],
       "solution": "Gli",
       "explanation": "När infinitiven är transitiv med eget ackusativobjekt blir agenten dativ ('a qualcuno' -> 'gli/le'): 'Gli faccio leggere il testo'."
@@ -32,13 +52,23 @@
     {
       "exerciseId": "IT-VAL-10-Q003",
       "articleId": "IT-VAL-10",
-      "claimIds": ["IT-VAL-10-C003"],
+      "claimIds": [
+        "IT-VAL-10-C003"
+      ],
       "type": "error-analysis",
       "instruction": "Identifiera felet i placeringen av pronomen i meningen nedan.",
       "prompt": "Meningen lyder: '*Faccio ripararlo al meccanico.' Hur måste klitiken placeras i standardkausativ?",
       "options": [
-        { "text": "Klitiken måste klättra framför 'fare': 'Lo faccio riparare al meccanico'.", "correct": true, "feedback": "Korrekt! I italiensk kausativ med fare är klitikklättring strikt obligatorisk." },
-        { "text": "Klitiken ska ersättas av 'ne'.", "correct": false, "feedback": "Fel. 'Lo' är rätt pronomen men felplacerat." }
+        {
+          "text": "Klitiken måste klättra framför 'fare': 'Lo faccio riparare al meccanico'.",
+          "correct": true,
+          "feedback": "Korrekt! I italiensk kausativ med fare är klitikklättring strikt obligatorisk."
+        },
+        {
+          "text": "Klitiken ska ersättas av 'ne'.",
+          "correct": false,
+          "feedback": "Fel. 'Lo' är rätt pronomen men felplacerat."
+        }
       ],
       "solution": "Klitiken måste klättra före fare: 'Lo faccio riparare al meccanico'.",
       "explanation": "I kausativa konstruktioner med 'fare' bildar verben en syntaktisk enhet där klitiker obligatoriskt fäster före det finita verbet 'fare'."
@@ -46,16 +76,435 @@
     {
       "exerciseId": "IT-VAL-10-Q004",
       "articleId": "IT-VAL-10",
-      "claimIds": ["IT-VAL-10-C002"],
+      "claimIds": [
+        "IT-VAL-10-C002"
+      ],
       "type": "multiple-choice",
       "instruction": "Varför används 'da' istället för 'a' i meningen: 'Il giudice ha fatto restituire la refurtiva alla vittima dal ladro'?",
       "prompt": "Vilken är funktionen hos prepositionen 'da' här?",
       "options": [
-        { "text": "Att förhindra förväxling: eftersom infinitiven 'restituire' redan har ett dativobjekt ('alla vittima'), introduceras agenten ('il ladro') med 'da'.", "correct": true, "feedback": "Korrekt! Utan 'da' skulle det bli två på varandra följande led med 'a' ('alla vittima al ladro'), vilket skapar total tvetydighet." },
-        { "text": "'da' är obligatoriskt vid alla verb som börjar på r.", "correct": false, "feedback": "Felaktigt och orimligt påstående." }
+        {
+          "text": "Att förhindra förväxling: eftersom infinitiven 'restituire' redan har ett dativobjekt ('alla vittima'), introduceras agenten ('il ladro') med 'da'.",
+          "correct": true,
+          "feedback": "Korrekt! Utan 'da' skulle det bli två på varandra följande led med 'a' ('alla vittima al ladro'), vilket skapar total tvetydighet."
+        },
+        {
+          "text": "'da' är obligatoriskt vid alla verb som börjar på r.",
+          "correct": false,
+          "feedback": "Felaktigt och orimligt påstående."
+        }
       ],
       "solution": "För att förhindra tvetydighet gentemot infinitivens eget dativobjekt.",
       "explanation": "Prepositionen 'da' används för agenten när infinitiven själv styr ett dativled med 'a', vilket skapar klarhet kring vem som gör vad."
+    },
+    {
+      "exerciseId": "IT-VAL-01-Q001",
+      "articleId": "IT-VAL-01",
+      "claimIds": [
+        "IT-VAL-01-C001",
+        "IT-VAL-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kärnargument kontra omständighetsadverbial.",
+      "prompt": "I meningen 'Marco ha messo le chiavi sul tavolo ieri sera', vilken fras är ett omständighetsadverbial (circostanziale) och INTE ett kärnargument?",
+      "options": [
+        {
+          "text": "ieri sera (tidsadverbialet är icke-obligatoriskt för mettere)",
+          "correct": true,
+          "feedback": "Korrekt! Mettere är ett trivalent verb som kräver subjekt (Marco), direkt objekt (le chiavi) och rumsargument (sul tavolo). Ieri sera är fritt omständighetsadverbial."
+        },
+        {
+          "text": "le chiavi",
+          "correct": false,
+          "feedback": "Fel. Detta är det obligatoriska direkta ackusativobjektet."
+        },
+        {
+          "text": "sul tavolo",
+          "correct": false,
+          "feedback": "Fel. Mettere kräver obligatoriskt en rumsdestination (*Marco ha messo le chiavi är ofullständigt)."
+        },
+        {
+          "text": "Marco",
+          "correct": false,
+          "feedback": "Fel. Marco är det obligatoriska subjektsargumentet."
+        }
+      ],
+      "solution": "ieri sera (tidsadverbialet är icke-obligatoriskt för mettere)",
+      "explanation": "Verbet mettere är trivalent och kräver subjekt, objekt och rumsangivelse. Tidsangivelsen 'ieri sera' är ett syntaktiskt icke-obligatoriskt okoliceställningselement."
+    },
+    {
+      "exerciseId": "IT-VAL-01-Q002",
+      "articleId": "IT-VAL-01",
+      "claimIds": [
+        "IT-VAL-01-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tematiska roller vid ditransitiva verb.",
+      "prompt": "Vilken tematisk roll har 'a suo nipote' i satsen 'Il nonno ha regalato un orologio a suo nipote'?",
+      "options": [
+        {
+          "text": "Beneficiario / Recipiente (mottagare av gåvan)",
+          "correct": true,
+          "feedback": "Korrekt! Dativkomplementet representerar mottagaren av handlingen."
+        },
+        {
+          "text": "Agente (den som utför gåvan)",
+          "correct": false,
+          "feedback": "Fel. Agente är il nonno."
+        },
+        {
+          "text": "Tema (föremålet som ges)",
+          "correct": false,
+          "feedback": "Fel. Tema är un orologio."
+        },
+        {
+          "text": "Strumento",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Beneficiario / Recipiente (mottagare av gåvan)",
+      "explanation": "I ditransitiva överlåtelseverb är subjektet agent, direktobjektet tema, och dativobjektet recipient/mottagare."
+    },
+    {
+      "exerciseId": "IT-VAL-02-Q001",
+      "articleId": "IT-VAL-02",
+      "claimIds": [
+        "IT-VAL-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Transitivitetskriterium i italienskan.",
+      "prompt": "Vad kännetecknar ett transitivt verb i italiensk grundsyntax?",
+      "options": [
+        {
+          "text": "Det kan tilldela direkt ackusativkasus utan preposition till sitt objekt och kan omformas till passiv.",
+          "correct": true,
+          "feedback": "Korrekt! Detta är transitivitetens syntaktiska definition i italienskan."
+        },
+        {
+          "text": "Det måste alltid ta prepositionen 'a'.",
+          "correct": false,
+          "feedback": "Fel. Prepositionen 'a' introducerar indirekta objekt."
+        },
+        {
+          "text": "Det tar alltid 'essere' som hjälpverb i dåtid.",
+          "correct": false,
+          "feedback": "Fel. Transitiva verb tar 'avere'."
+        },
+        {
+          "text": "Det kan inte ha ett mänskligt subjekt.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "Det kan tilldela direkt ackusativkasus utan preposition till sitt objekt och kan omformas till passiv.",
+      "explanation": "Transitiva verb tar direkt objekt utan preposition och medger passivering där det direkta objektet upphöjs till subjekt."
+    },
+    {
+      "exerciseId": "IT-VAL-02-Q002",
+      "articleId": "IT-VAL-02",
+      "claimIds": [
+        "IT-VAL-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kognat objekt (oggetto interno).",
+      "prompt": "I vilket av följande exempel används ett kognat ackusativobjekt (oggetto interno) med ett intransitivt verb?",
+      "options": [
+        {
+          "text": "Hanno vissuto una vita meravigliosa.",
+          "correct": true,
+          "feedback": "Korrekt! Verbet 'vivere' tar här sitt kognata objekt 'una vita'."
+        },
+        {
+          "text": "Hanno mangiato una mela matura.",
+          "correct": false,
+          "feedback": "Fel. Mangiare är ett vanligt transitivt verb."
+        },
+        {
+          "text": "Hanno parlato con il professore.",
+          "correct": false,
+          "feedback": "Fel. Con il professore är ett prepositionskomplement."
+        },
+        {
+          "text": "Hanno dormito per otto ore.",
+          "correct": false,
+          "feedback": "Fel. Per otto ore är ett tidsadverbial."
+        }
+      ],
+      "solution": "Hanno vissuto una vita meravigliosa.",
+      "explanation": "Ett kognat objekt (oggetto interno) är en nominalfras som delar verbets egen rot eller semantik (vivere una vita, dormire sonni tranquilli)."
+    },
+    {
+      "exerciseId": "IT-VAL-03-Q001",
+      "articleId": "IT-VAL-03",
+      "claimIds": [
+        "IT-VAL-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Ditransitiva verb och preposition.",
+      "prompt": "Vilken preposition introducerar kanoniskt det indirekta argumentet vid ditransitiva verb som 'dare', 'inviare', 'restituire'?",
+      "options": [
+        {
+          "text": "a (dare qualcosa A qualcuno)",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen 'a' markerar dativ och recipient i italienskan."
+        },
+        {
+          "text": "di",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "da",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "su",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "a (dare qualcosa A qualcuno)",
+      "explanation": "Det indirekta objektet vid ditransitiva verb introduceras obligatoriskt av prepositionen 'a'."
+    },
+    {
+      "exerciseId": "IT-VAL-03-Q002",
+      "articleId": "IT-VAL-03",
+      "claimIds": [
+        "IT-VAL-03-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Klitiska kluster vid ditransitivitet.",
+      "prompt": "Hur pronominaliseras 'Ho dato il libro [lo] a Maria [le]' i en sammansatt sats med klitiskt kluster?",
+      "options": [
+        {
+          "text": "Gliel'ho dato. (glie- + lo -> gliel'ho dato)",
+          "correct": true,
+          "feedback": "Korrekt! Dativklitikan (le/gli) smälter samman till glie- och förenas med ackusativklitikan lo."
+        },
+        {
+          "text": "Le l'ho dato.",
+          "correct": false,
+          "feedback": "Fel. Klitikan antar formen glie-."
+        },
+        {
+          "text": "Lo le ho dato.",
+          "correct": false,
+          "feedback": "Fel. Dativ måste stå före ackusativ."
+        },
+        {
+          "text": "Ho datoglielo.",
+          "correct": false,
+          "feedback": "Fel. Finit verb kräver proklitisk placering."
+        }
+      ],
+      "solution": "Gliel'ho dato. (glie- + lo -> gliel'ho dato)",
+      "explanation": "Vid klusterbildning av dativ (gli/le) och ackusativ (lo/la/li/le) bildas formen glielo/gliela/glieli/gliele med proklitisk placering."
+    },
+    {
+      "exerciseId": "IT-VAL-04-Q001",
+      "articleId": "IT-VAL-04",
+      "claimIds": [
+        "IT-VAL-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionsrektion vid abituarsi.",
+      "prompt": "Vilken preposition styr verbet 'abituarsi' framför sitt komplement: 'Devi abituarti ___ svegliarti presto'?",
+      "options": [
+        {
+          "text": "a (abituarsi A fare qualcosa)",
+          "correct": true,
+          "feedback": "Korrekt! Abituarsi styr prepositionen 'a'."
+        },
+        {
+          "text": "di",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "da",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "per",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "a (abituarsi A fare qualcosa)",
+      "explanation": "Verbet abituarsi kräver obligatoriskt prepositionen 'a' för sitt komplement."
+    },
+    {
+      "exerciseId": "IT-VAL-04-Q002",
+      "articleId": "IT-VAL-04",
+      "claimIds": [
+        "IT-VAL-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionsrektion vid dubitare.",
+      "prompt": "Vilken preposition styr verbet 'dubitare' framför sitt komplement: 'Tutti dubitano ___ sue intenzioni'?",
+      "options": [
+        {
+          "text": "delle (prepositionen di)",
+          "correct": true,
+          "feedback": "Korrekt! Dubitare styr obligatoriskt 'di' (dubitare di qualcosa/qualcuno)."
+        },
+        {
+          "text": "alle (prepositionen a)",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "dalle (prepositionen da)",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "sulle (prepositionen su)",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "delle (prepositionen di)",
+      "explanation": "Verbet dubitare konstrueras obligatoriskt med prepositionen 'di'."
+    },
+    {
+      "exerciseId": "IT-VAL-05-Q001",
+      "articleId": "IT-VAL-05",
+      "claimIds": [
+        "IT-VAL-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionsrektion vid dipendere.",
+      "prompt": "Vilken preposition styr verbet 'dipendere' för sitt obligatoriska komplement: 'Tutto dipende ___ te'?",
+      "options": [
+        {
+          "text": "da (dipendere DA qualcuno)",
+          "correct": true,
+          "feedback": "Korrekt! Dipendere kräver prepositionen 'da'."
+        },
+        {
+          "text": "a",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "di",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "su",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "da (dipendere DA qualcuno)",
+      "explanation": "Kausalt beroende och ursprung med verbet dipendere styrs av prepositionen 'da'."
+    },
+    {
+      "exerciseId": "IT-VAL-05-Q002",
+      "articleId": "IT-VAL-05",
+      "claimIds": [
+        "IT-VAL-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Prepositionsrektion vid contare.",
+      "prompt": "I betydelsen 'lita på / förlita sig på någon', vilken preposition styr verbet 'contare': 'Posso contare ___ te'?",
+      "options": [
+        {
+          "text": "su (contare SU qualcuno)",
+          "correct": true,
+          "feedback": "Korrekt! Contare su betyder att lita på någon."
+        },
+        {
+          "text": "a",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "di",
+          "correct": false,
+          "feedback": "Fel. Contare di + infinitiv betyder att avse att göra något."
+        },
+        {
+          "text": "da",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "su (contare SU qualcuno)",
+      "explanation": "Konstruktionen 'contare su' har den lexikaliserade betydelsen att förlita sig på någon eller något."
+    },
+    {
+      "exerciseId": "IT-VAL-06-Q001",
+      "articleId": "IT-VAL-06",
+      "claimIds": [
+        "IT-VAL-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Rektionsväxling med pensare.",
+      "prompt": "Vad är skillnaden i betydelse mellan 'Penso a Marco' och 'Che cosa pensi di Marco'?",
+      "options": [
+        {
+          "text": "'Penso a Marco' betyder att rikta tanken mot honom; 'pensi di Marco' betyder att ha en åsikt eller ett värderande omdöme om honom.",
+          "correct": true,
+          "feedback": "Korrekt! Detta är en fundamental italiensk rektionsväxling."
+        },
+        {
+          "text": "Det finns ingen skillnad; a och di är helt utbytbara.",
+          "correct": false,
+          "feedback": "Fel. De förmedlar olika semantik."
+        },
+        {
+          "text": "'Penso di Marco' betyder att Marco tänker på mig.",
+          "correct": false,
+          "feedback": "Fel."
+        },
+        {
+          "text": "'Penso a Marco' är ogrammatiskt i modern italienska.",
+          "correct": false,
+          "feedback": "Fel."
+        }
+      ],
+      "solution": "'Penso a Marco' betyder att rikta tanken mot honom; 'pensi di Marco' betyder att ha en åsikt eller ett värderande omdöme om honom.",
+      "explanation": "Prepositionen 'a' anger mental inriktning och eftertanke, medan 'di' uttrycker utvärdering och omdöme."
+    },
+    {
+      "exerciseId": "IT-VAL-06-Q002",
+      "articleId": "IT-VAL-06",
+      "claimIds": [
+        "IT-VAL-06-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Rektionsväxling med mancare.",
+      "prompt": "I meningen 'Mi mancano i miei amici', vilket led fungerar som grammatiskt subjekt?",
+      "options": [
+        {
+          "text": "i miei amici (det är vännerna som saknas för mig i dativ 'mi')",
+          "correct": true,
+          "feedback": "Korrekt! Verbet mancare i denna betydelse har omvänd argumentstruktur där det saknade föremålet är subjekt och den som upplever saknaden är dativkomplement."
+        },
+        {
+          "text": "io (underförstått subjekt)",
+          "correct": false,
+          "feedback": "Fel. 'Mi' är ett klitiskt dativobjekt."
+        },
+        {
+          "text": "mancano",
+          "correct": false,
+          "feedback": "Fel. Detta är verbet."
+        },
+        {
+          "text": "Satsen saknar subjekt.",
+          "correct": false,
+          "feedback": "Fel. Subjektet är pluralt 'i miei amici', vilket styr verbets böjning mancano."
+        }
+      ],
+      "solution": "i miei amici (det är vännerna som saknas för mig i dativ 'mi')",
+      "explanation": "I den affektiva konstruktionen 'mi manchi / mi mancano' är den saknade parten syntaktiskt subjekt, medan 'mi' är dativobjekt."
     }
   ]
 }
