@@ -1,0 +1,167 @@
+---
+id: "IT-REL-01"
+title: "Restriktiva och appositiva relativsatser"
+slug: "restriktiva-och-appositiva-relativsatser"
+moduleId: "REL"
+wave: 3
+level: "B2"
+prerequisites: ["PRO", "SUB"]
+summary: "Syntaktisk, semantisk och prosodisk analys av distinktionen mellan restriktiva (avgränsande) och appositiva (förklarande) relativsatser i italienska: referens, presupposition, kommatering och restriktioner vid egennamn."
+reviewStatus: "drafted"
+---
+
+## 1. Situation och funktion
+
+En relativsats (*proposizione relativa*) är en bisats som modifierar ett nominalt element i huvudsatsen – dess **korrelat** eller **antecedent** (*antecedente*). I italiensk syntax indelas relativsatser i två funktionellt väsensskilda huvudklasser:
+1. *I candidati [che hanno superato la prova scritta] sono ammessi all'orale.* (Restriktiv relativsats – nödvändig för att identifiera referenten).
+2. *Il presidente, [che è appena rientrato dal viaggio], firmerà il decreto.* (Appositiv relativsats – tilläggsinformation om en redan identifierad referent).
+
+Den semantiska distinktionen är fundamental:
+- **Restriktiva (bestämmande/avgränsande) satser (*relative restrittive / determinative / limitative*):** Inskränker antecedentens referensomfång till en delmängd. Utan relativsatsen förändras huvudsatsens sanningshalt helt.
+- **Appositiva (utredande/förklarande) satser (*relative appositive / esplicative / descrittive*):** Tillför en parentetisk kommentar eller bakgrundsupplysning om en antecedent vars identitet redan är fullt känd. Den kan strykas utan att huvudsatsens referens bryter samman.
+
+## 2. Kärnregel och systematik
+
+Italiensk syntax skiljer restriktiva och appositiva satser genom tre avgörande grammatiska parametrar (Serianni 1989; Salvi & Vanelli 2004; GGIC Vol. I):
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│           RESTRIKTIVA VS APPOSITIVA RELATIVSATSER I ITALIENSKA         │
+├────────────────────┬───────────────────────┬───────────────────────────┤
+│ Egenskap           │ Restriktiv relativ    │ Appositiv relativ         │
+├────────────────────┼───────────────────────┼───────────────────────────┤
+│ Semantisk roll     │ Inskränker mängden    │ Tillför kommentar/fakta   │
+│                    │ (nödvändig referens)  │ (fakultativ parentes)     │
+├────────────────────┼───────────────────────┼───────────────────────────┤
+│ Prosodi & Komma    │ INGET KOMMA           │ OBLIGATORISKT KOMMA       │
+│                    │ (en intonationsbåge)  │ (paus före och efter)     │
+├────────────────────┼───────────────────────┼───────────────────────────┤
+│ Antecedenttyper    │ Allmänna substantiv   │ Egennamn, unika ting,     │
+│                    │ indefinita pronomen   │ personliga pronomen       │
+├────────────────────┼───────────────────────┼───────────────────────────┤
+│ Relativpronomen    │ che, cui, il quale    │ che, cui, IL QUALE        │
+│                    │ (il quale ovanligt)   │ (il quale mycket frekvent)│
+└────────────────────┴───────────────────────┴───────────────────────────┘
+```
+
+1. **Semantisk och referentiell funktion (`IT-REL-01-C001`):** En restriktiv sats filtrerar universum av tänkbara referenter (*I libri che ho letto mi sono piaciuti* = endast de böcker jag läst, inte alla böcker). En appositiv sats förutsätter att referenten redan är entydigt utpekad (*I libri, che ho comprato ieri, sono sul tavolo* = alla böckerna är på bordet, och som en bisak nämns att jag köpte dem igår).
+2. **Interpunktion och prosodisk gränsdragning (`IT-REL-01-C002`):** I italiensk skriftnorm markeras skillnaden med absolut stringens:
+   - *Gli operai che scioperano non ricevono lo stipendio.* (Endast de strejkande arbetarna – restriktiv, inget komma).
+   - *Gli operai, che scioperano, non ricevono lo stipendio.* (Samtliga arbetare strejkar och ingen får lön – appositiv, kommatecken obligatoriska).
+3. **Restriktioner på antecedenten (`IT-REL-01-C003`):** Substantiv och uttryck som refererar till en absolut unik entitet (egennamn som *Dante, Roma*, unika referenter som *il sole*, samt personliga pronomen som *io, tu*) kan i normalfallet **endast ta appositiva relativsatser**:
+   - *Roma, che è la capitale d'Italia, attira milioni di turisti.* (Korrekt apposition).
+   - *\*Roma che è la capitale d'Italia attira turisti.* (Agrammatiskt som restriktiv sats, eftersom det inte finns flera Rom att välja mellan).
+
+## 3. Analyserat grundexempel
+
+Följande autentiska mening illustrerar en restriktiv relativsats där avsaknaden av kommatecken är avgörande för den juridiska tolkningen (`IT-REL-01-EX001`):
+
+```
+       I candidati [che hanno superato la prova scritta] sono ammessi all'orale.
+           │               │
+       Antecedent     Relativsats (restriktiv)
+       (subjekt)      [INGET KOMMA]
+```
+
+- **Antecedent:** *I candidati* (kandidaterna). Utan relativsatsen skulle huvudsatsen betyda att *alla* kandidater är antagna till intervjun.
+- **Relativpronomen:** *che* – fungerar som grammatiskt subjekt för *hanno superato*.
+- **Semantisk avgränsning:** Relativsatsen skär ut en delmängd ur den totala gruppen. De som inte klarade skriften är uteslutna.
+- **Interpunktion:** Det är strikt förbjudet att sätta ett kommatecken mellan *candidati* och *che*, eftersom kommat skulle förvandla regeln till en apposition och därmed felaktigt släppa fram alla kandidater till den muntliga prövningen.
+
+## 4. Formellt mönster och strukturträd
+
+I generativ syntax analyseras restriktiva och appositiva relativsatser på olika strukturella nivåer inom nominalfrasen (DP/NP):
+
+```
+     Restriktiv (NP-adjunkt)                 Appositiv (DP-adjunkt)
+              DP                                      DP
+            ┌──┴──┐                                ┌──┴──┐
+            D     NP                              DP     CP (Appositiv)
+          [i]   ┌──┴──┐                          ┌─┴─┐   │
+                NP    CP (Restriktiv)            D   NP  che è appena rientrato...
+             [cand.]  │                        [il] [pres.]
+                   che hanno superato...
+```
+
+Den restriktiva satsen kombineras med nominalkärnan ($NP$) *före* determineraren ($D$) fixerar referensen, medan den appositiva satsen fästs vid en redan fullständig determinerarfras ($DP$).
+
+## 5. Fördjupning och specialfall
+
+### A. Valet av relativpronomen i appositiva satser
+Medan *che* dominerar i restriktiva satser, är det böjliga pronomet **il quale / la quale / i quali / le quali** mycket vanligt och stilistiskt uppskattat i appositiva satser:
+- *Ho incontrato il direttore, **il quale** mi è parso molto disponibile.*
+I restriktiva satser med subjektsfunktion undviks däremot *il quale* i neutralt nutida språk (*L'uomo che viene*, inte *\*L'uomo il quale viene*).
+
+### B. Relativsatser som modifierar en hel sats (*relativo frasale*)
+En appositiv relativsats kan ha en hel föregående sats som antecedent. I så fall används den substantiverade konstruktionen **il che** ("vilket"):
+- *I treni erano in sciopero, **il che** ci ha costretto a prendere l'auto.*
+- *Ha superato l'esame a pieni voti, **cosa che** ha reso felici i genitori.*
+
+### C. Restriktiva satser vid indefinita determinativa
+När antecedenten styrs av ord som *tutti, nessuno, chiunque, alcuno*, är relativsatsen definitionsmässigt restriktiv:
+- *Tutti coloro che intendono partecipare devono iscriversi.*
+- *Non c'è nessuno che possa sostituirlo.*
+
+## 6. Kontrastiva exempel
+
+Följande exempel belyser skillnaden i interpunktion och semantik (`IT-REL-01-EX002`, `IT-REL-01-EX003`):
+
+### Exempel 1: Appositiv sats med unik referent (`IT-REL-01-EX002`)
+- **Italienska:** *Il presidente della repubblica, che è appena rientrato dal viaggio all'estero, firmerà il decreto.*
+- **Svenska:** "Republikens president, som nyss har återvänt från utlandsresan, kommer att underteckna dekretet."
+- **Syntaktisk analys:** Antecedenten *il presidente della repubblica* är en unik befattningshavare. Relativsatsen kan inte avgränsa vilken president som avses, utan tillför en tidsbunden tilläggsupplysning. Kommatecknen är obligatoriska.
+
+### Exempel 2: Egennamn som antecedent (`IT-REL-01-EX003`)
+- **Italienska:** *Roma, che fu la culla dell'impero antico, attira milioni di visitatori ogni anno.*
+- **Svenska:** "Rom, som var det antika rikets vagga, lockar miljontals besökare varje år."
+- **Syntaktisk analys:** Egennamnet *Roma* har full referens. Den appositiva satsen fungerar som en historisk parentes avgränsad av kommatecken.
+
+## 7. Vanliga fallgropar
+
+1. **Felaktigt kommatecken i restriktiv sats (Kommafel):**
+   - *Felaktigt:* *\*Gli studenti, che non hanno il biglietto, non possono entrare.*
+   - *Korrekt:* *Gli studenti **che non hanno il biglietto** non possono entrare.*
+   - *Förklaring:* Om man sätter kommatecken betyder meningen att *inga* studenter har biljett och att *ingen* får komma in.
+
+2. **Uteblivna kommatecken vid appositioner:**
+   - *Felaktigt:* *\*Mio padre che vive a Roma compie settant'anni.* (om talaren bara har en far!).
+   - *Korrekt:* *Mio padre**, che vive a Roma,** compie settant'anni.*
+
+3. **Restriktiv sats vid personligt pronomen:**
+   - *Felaktigt:* *\*Io che ho fame mangio una mela.* (utan komma).
+   - *Korrekt:* *Io**, che ho fame,** mangio una mela.*
+
+## 8. Svensk kontrast och interferens
+
+På svenska finns samma teoretiska skillnad mellan bestämmande och inskjutna relativsatser, men svensk interpunktion är historiskt sett mycket mer tillåtande och inkonsekvent:
+1. **Svenskt kommabruk:** På svenska sätter många skribenter sällan komma runt förklarande bisatser ("Min bror som bor i Rom fyller år"), vilket gör att svensktalande tenderar att glömma de obligatoriska kommatecknen i italienska appositiva satser (*Mio fratello, che vive a Roma...*).
+2. **Kommateringens juridiska kraft:** I italienska kan en felplacerad kommatering i ett avtal eller lagtext fullständigt förändra den juridiska tolkningen (delmängd vs helhet).
+
+## 9. Översikt och tumregler
+
+```
+          RESTRIKTIV ELLER APPOSITIV? ENKEL BESLUTSGUIDE
+ 
+  1. KAN RELATIVSATSEN STRYKAS UTAN ATT MENINGEN BLIR MENINGSLÖS?
+     • JA ──► Den är APPOSITIV (Tilläggsinformation).
+              Kräver OBLIGATORISKA KOMMATECKEN:
+              ✓ Mia madre, CHE È INSEGNANTE, ama leggere.
+     • NEJ ──► Den är RESTRIKTIV (Avgörande definition).
+               FÖRBJUDET MED KOMMA:
+               ✓ La ragazza CHE PARLA CON MARCO è mia sorella.
+ 
+  2. ÄR ANTECEDENTEN ETT EGENNAMN ELLER PERSONLIGT PRONOMEN?
+     • ALLTID APPOSITIV:
+       ✓ Garibaldi, CHE SBARCÒ A MARSALA, unificò l'Italia.
+       ✓ Tu, CHE SEI IL PIÙ ESPERTO, devi intervenire.
+```
+
+## 10. Sammanfattning och källor
+
+Relativsatser organiseras i två funktionella klasser: restriktiva och appositiva. Restriktiva satser är oumbärliga för att bestämma och begränsa antecedentens referensomfång och binds fonetiskt och grafiskt till korrelatet helt utan kommatecken. Appositiva satser tillför en parentetisk förklaring till en redan fixerad referent (t.ex. unika entiteter och egennamn) och avgränsas obligatoriskt av kommatecken och prosodiska pauser. Medan *che* dominerar i restriktiva satser, är det böjliga paradigmet *il quale* mycket produktivt i appositiva konstruktioner.
+
+### Källhänvisningar
+- **Serianni, Luca (1989):** *Grammatica italiana*, UTET, Torino. Cap. XIV, §11–15, §198–205 ("Le proposizioni relative restrittive ed esplicative").
+- **Grande grammatica italiana di consultazione (GGIC) (1988):** Red. Lorenzo Renzi, Giampaolo Salvi, Anna Cardinaletti, Il Mulino, Bologna. Vol. I, s. 465–480 ("Le frasi relative").
+- **Salvi, Giampaolo & Vanelli, Laura (2004):** *Nuova grammatica italiana*, Il Mulino, Bologna. Cap. 11, s. 315–322 ("La frase complessa: le relative").
+- **Treccani Enciclopedia dell'Italiano (2010):** Artikeln *Relativi, pronomi* av Patrizia Cordin (treccani.it).

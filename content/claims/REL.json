@@ -1,0 +1,520 @@
+{
+  "moduleId": "REL",
+  "claims": [
+    {
+      "claimId": "IT-REL-01-C001",
+      "articleId": "IT-REL-01",
+      "moduleId": "REL",
+      "statement": "Relativsatser delas syntaktiskt och semantiskt in i restriktiva (bestämmande/avgränsande) satser, som inskränker antecedentens extension och är nödvändiga för referensen, samt appositiva (utredande/förklarande) satser, som ger tilläggsinformation om en redan fullständigt identifierad antecedent.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §11–15, §198–205",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 465–480",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "frasi relative restrittive ed appositive"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-01-C002",
+      "articleId": "IT-REL-01",
+      "moduleId": "REL",
+      "statement": "I skrift och tal skiljs appositiva relativsatser strikt från restriktiva genom prosodi och interpunktion: appositiva satser avgränsas obligatoriskt av kommatecken och pauser, medan restriktiva relativsatser ansluts direkt till korrelatet utan föregående komma (Gli studenti che hanno studiato hanno superato l'esame vs Gli studenti, che hanno studiato, hanno superato l'esame).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §12",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 11, s. 315–322",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "interpunzione e prosodia delle relative"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-01-C003",
+      "articleId": "IT-REL-01",
+      "moduleId": "REL",
+      "statement": "Egennamn, unika referenter och personliga pronomen godtar normalt endast appositiva relativsatser, eftersom deras referens redan är maximalt fixerad och inte kan restrikteras (Roma, che è la capitale d'Italia, ha una storia millenaria).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §14",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RELATIVI",
+          "locator": "Artikeln Relativi, pronomi av P. Cordin",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "restrizioni sull'antecedente nelle relative restrittive"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-02-C001",
+      "articleId": "IT-REL-02",
+      "moduleId": "REL",
+      "statement": "Pronomet che är det primära, oböjliga (invariabla) relativpronomet i italienska och används uteslutande för att återta ett direkt syntaktiskt argument i bisatsen: subjektet (il ragazzo che parla) eller det direkta objektet (il libro che leggo).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §57–63",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 481–492",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "pronome relativo che soggetto e oggetto diretto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-02-C002",
+      "articleId": "IT-REL-02",
+      "moduleId": "REL",
+      "statement": "Che kan inte styras av en preposition i skriven standardnorm; prepositionsstyrda sneda komplement kräver cui eller preposition + articolo + quale (la persona con cui parlo, inte la persona con che parlo).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §59",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 11, s. 323–326",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "incompatibilità di che relativo con preposizioni"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-02-C003",
+      "articleId": "IT-REL-02",
+      "moduleId": "REL",
+      "statement": "I talspråklig och substandardsyntax förekommer s.k. che polivalente där che används för tids-, rums- eller indirekta komplement (ofta med ett återupptagande klitiskt pronomen), vilket i standarditalienska ersätts av in cui, a cui eller temporala/lokala adverb (il giorno che ti ho visto ──► standard: il giorno in cui ti ho visto).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §64–68",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RELATIVI",
+          "locator": "Artikeln Che polivalente av P. D'Achille",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "colloquial",
+          "substandard",
+          "standard-contrast"
+        ],
+        "region": [
+          "pan-italiano"
+        ],
+        "construction": "che polivalente e strategie di ripresa clitica"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-03-C001",
+      "articleId": "IT-REL-03",
+      "moduleId": "REL",
+      "statement": "Pronomet cui är ett oböjligt relativpronomen reserverat för indirekta och prepositionsstyrda komplement (complementi indiretti), och föregås obligatoriskt av en lämplig preposition som dikteras av bisatsverbets valens (di cui, a cui, da cui, in cui, con cui, per cui, su cui).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §69–75",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 493–505",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "pronome relativo cui con preposizione"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-03-C002",
+      "articleId": "IT-REL-03",
+      "moduleId": "REL",
+      "statement": "I dativfunktion (indirekt objekt) kan cui i vårdad och litterär stil användas asyndetiskt utan prepositionen a (la persona cui ho affidato l'incarico = la persona a cui ho affidato l'incarico).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §71",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 11, s. 326–328",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formal"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "cui dativo senza preposizione a"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-03-C003",
+      "articleId": "IT-REL-03",
+      "moduleId": "REL",
+      "statement": "Cui kan inte fungera som subjekt eller direkt ackusativobjekt och kan inte ta bestämd artikel ensamt (*il cui è venuto), utan artikel före cui reserveras uteslutande för den possessiva konstruktionen.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §70",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RELATIVI",
+          "locator": "Artikeln Relativi, pronomi av P. Cordin",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "restrizioni sintattiche su cui non possessivo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-04-C001",
+      "articleId": "IT-REL-04",
+      "moduleId": "REL",
+      "statement": "Relativpronomet quale böjs i genus och numerus tillsammans med den obligatoriska bestämda artikeln (il quale, la quale, i quali, le quali) och kan ersätta che och cui i både appositiva och prepositionsstyrda sammanhang.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §76–84",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 506–520",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formal"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "paradigma di il quale flesso per genere e numero"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-04-C002",
+      "articleId": "IT-REL-04",
+      "moduleId": "REL",
+      "statement": "I prepositionsstyrda sammanhang sammansmälter artikeln med prepositionen till preposizioni articolate (del quale, alla quale, nei quali, con i quali, sui quali), vilket skapar en entydig morfologisk markering av antecedentens genus och numerus.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §78",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 11, s. 329–333",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "preposizioni articolate con quale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-04-C003",
+      "articleId": "IT-REL-04",
+      "moduleId": "REL",
+      "statement": "Il quale-paradigmet fungerar som ett kraftfullt verktyg för syntaktisk disambiguering när meningen innehåller två möjliga antecedenter av olika genus eller numerus (Ho incontrato il fratello di Maria, la quale mi ha salutato vs il quale mi ha salutato); däremot undviks det som subjekt eller objekt i enkla restriktiva satser i modernt neutralt talspråk till förmån för che.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §80–82",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RELATIVI",
+          "locator": "Artikeln Relativi, pronomi av P. Cordin",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formal"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "disambiguazione anaforica con il quale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-05-C001",
+      "articleId": "IT-REL-05",
+      "moduleId": "REL",
+      "statement": "Det possessiva relativet bildas genom formeln bestämd artikel + cui + substantiv (il cui, la cui, i cui, le cui), vilket uttrycker en ägande-, tillhörighets- eller genitivrelation ('vars').",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §72–74",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 521–530",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "relativo possessivo articolo + cui + nome"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-05-C002",
+      "articleId": "IT-REL-05",
+      "moduleId": "REL",
+      "statement": "Den bestämda artikeln före cui kongruerar obligatoriskt i genus och numerus med det ägda substantivet (il posseduto), INTE med antecedenten/ägaren (il possessore): un autore [la cui opera] è famosa; un'autrice [il cui libro] è famoso.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §73",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 11, s. 334–337",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo dell'articolo con il posseduto nel relativo possessivo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-REL-05-C003",
+      "articleId": "IT-REL-05",
+      "moduleId": "REL",
+      "statement": "Ordföljden i den possessiva frasen är strikt bunden: artikeln placeras direkt före cui, och substantivet följer omedelbart efter cui (il cui valore, aldrig *cui il valore eller *il valore di cui i samma syntaktiska position, även om il cui valore och il valore del quale är stilistiska ekvivalenter).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. VII, §74",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-RELATIVI",
+          "locator": "Artikeln Relativi, pronomi av P. Cordin",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ordine lineare articolo + cui + nome"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}

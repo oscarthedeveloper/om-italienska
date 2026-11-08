@@ -1,0 +1,226 @@
+{
+  "moduleId": "REL",
+  "examples": [
+    {
+      "exampleId": "IT-REL-01-EX001",
+      "articleId": "IT-REL-01",
+      "claimIds": [
+        "IT-REL-01-C001",
+        "IT-REL-01-C002"
+      ],
+      "italian": "I candidati che hanno superato la prova scritta sono ammessi al colloquio orale.",
+      "swedish": "De kandidater som klarade det skriftliga provet är antagna till den muntliga intervjun.",
+      "analysis": "Restriktiv relativsats utan kommatecken som avgränsar referensen till en delmängd av kandidaterna.",
+      "context": "Restriktiv relativsats med restriktiv referens.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-REL-01-EX002",
+      "articleId": "IT-REL-01",
+      "claimIds": [
+        "IT-REL-01-C001",
+        "IT-REL-01-C002"
+      ],
+      "italian": "Il presidente della repubblica, che è appena rientrato dal viaggio all'estero, firmerà il decreto.",
+      "swedish": "Republikens president, som nyss har återvänt från utlandsresan, kommer att underteckna dekretet.",
+      "analysis": "Appositiv relativsats med obligatoriska kommatecken som ger parentetisk tilläggsinformation om en unik referent.",
+      "context": "Appositiv relativsats med unikt subjekt.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-REL-01-EX003",
+      "articleId": "IT-REL-01",
+      "claimIds": [
+        "IT-REL-01-C001",
+        "IT-REL-01-C003"
+      ],
+      "italian": "Roma, che fu la culla dell'impero antico, attira milioni di visitatori ogni anno.",
+      "swedish": "Rom, som var det antika rikets vagga, lockar miljontals besökare varje år.",
+      "analysis": "Appositiv relativsats till ett egennamn (Roma), vilket utesluter en restriktiv tolkning.",
+      "context": "Appositiv relativsats till toponym / egennamn.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-RELATIVI"
+    },
+    {
+      "exampleId": "IT-REL-02-EX001",
+      "articleId": "IT-REL-02",
+      "claimIds": [
+        "IT-REL-02-C001"
+      ],
+      "italian": "Lo studente che ha vinto la prestigiosa borsa di studio terrà una prolusione accademica.",
+      "swedish": "Studenten som vann det prestigefyllda stipendiet kommer att hålla en akademisk installationsföreläsning.",
+      "analysis": "Relativpronomet che fungerar som grammatiskt subjekt i bisatsen med ha vinto som predikat.",
+      "context": "Subjektsrelativ med che.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-REL-02-EX002",
+      "articleId": "IT-REL-02",
+      "claimIds": [
+        "IT-REL-02-C001"
+      ],
+      "italian": "I documenti che hai inviato ieri contengono tutte le informazioni contabili necessarie.",
+      "swedish": "Dokumenten som du skickade igår innehåller alla nödvändiga bokföringsuppgifter.",
+      "analysis": "Relativpronomet che fungerar som direkt ackusativobjekt till hai inviato.",
+      "context": "Direktobjektsrelativ med che.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-REL-02-EX003",
+      "articleId": "IT-REL-02",
+      "claimIds": [
+        "IT-REL-02-C002",
+        "IT-REL-02-C003"
+      ],
+      "italian": "Nel giorno in cui abbiamo formalizzato l'accordo, pioveva incessantemente su tutta la regione.",
+      "swedish": "Den dag då vi formaliserade avtalet regnade det oavbrutet över hela regionen.",
+      "analysis": "Standardrelativ med prepositionellt in cui i stället för talspråkligt che polivalente (il giorno che).",
+      "context": "Prepositionsstyrd temporal relativ i standardnorm.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-REL-03-EX001",
+      "articleId": "IT-REL-03",
+      "claimIds": [
+        "IT-REL-03-C001"
+      ],
+      "italian": "L'argomento di cui abbiamo discusso durante la riunione richiede ulteriori accertamenti tecnici.",
+      "swedish": "Ämnet som vi diskuterade under mötet kräver ytterligare tekniska kontroller.",
+      "analysis": "Prepositionsstyrt relativ med di cui styrt av valensen hos discutere di.",
+      "context": "Prepositionsstyrd relativsats med di cui.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-REL-03-EX002",
+      "articleId": "IT-REL-03",
+      "claimIds": [
+        "IT-REL-03-C001",
+        "IT-REL-03-C002"
+      ],
+      "italian": "La collega cui ho affidato il coordinamento del progetto possiede una solida esperienza direttiva.",
+      "swedish": "Kollegan som jag anförtrodde projektkoordineringen åt besitter en solid ledarskapserfarenhet.",
+      "analysis": "Asyndetiskt cui i dativfunktion (indirekt objekt) utan prepositionen a.",
+      "context": "Asyndetisk dativ cui i formell stil.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-REL-03-EX003",
+      "articleId": "IT-REL-03",
+      "claimIds": [
+        "IT-REL-03-C001",
+        "IT-REL-03-C003"
+      ],
+      "italian": "La città in cui siamo cresciuti ha subito profonde trasformazioni urbanistiche negli ultimi decenni.",
+      "swedish": "Staden där vi växte upp har genomgått djupgående stadsomvandlingar under de senaste decennierna.",
+      "analysis": "Lokativt relativ in cui styrt av crescere in.",
+      "context": "Lokativ relativ med in cui.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-REL-04-EX001",
+      "articleId": "IT-REL-04",
+      "claimIds": [
+        "IT-REL-04-C001",
+        "IT-REL-04-C003"
+      ],
+      "italian": "Ho parlato a lungo con il direttore dell'azienda, il quale mi ha confermato lo stanziamento dei fondi.",
+      "swedish": "Jag talade länge med företagets direktör, vilken bekräftade tilldelningen av medlen för mig.",
+      "analysis": "Appositiv relativsats med il quale som entydigt återknyter till maskulinum singular il direttore.",
+      "context": "Appositiv relativsats med il quale.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-REL-04-EX002",
+      "articleId": "IT-REL-04",
+      "claimIds": [
+        "IT-REL-04-C001",
+        "IT-REL-04-C002"
+      ],
+      "italian": "Le direttive europee alle quali dobbiamo adeguarci prevedono severe sanzioni per gli inadempienti.",
+      "swedish": "De europeiska direktiv som vi måste anpassa oss till föreskriver stränga sanktioner för dem som inte följer reglerna.",
+      "analysis": "Prepositionsstyrt alle quali (femininum plural) i kongruens med le direttive.",
+      "context": "Preposizione articolata alle quali.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-REL-04-EX003",
+      "articleId": "IT-REL-04",
+      "claimIds": [
+        "IT-REL-04-C003"
+      ],
+      "italian": "Abbiamo incontrato il fratello di Laura, la quale si è appena trasferita a Milano per lavoro.",
+      "swedish": "Vi träffade Lauras bror, som [Laura] just har flyttat till Milano på grund av arbete.",
+      "analysis": "Morfologisk disambiguering: la quale pekar otvetydigt på Laura och utesluter il fratello som subjekt i bisatsen.",
+      "context": "Disambiguering genom grammatiskt genus hos la quale.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-TRECCANI-RELATIVI"
+    },
+    {
+      "exampleId": "IT-REL-05-EX001",
+      "articleId": "IT-REL-05",
+      "claimIds": [
+        "IT-REL-05-C001",
+        "IT-REL-05-C002"
+      ],
+      "italian": "Abbiamo premiato il ricercatore le cui scoperte hanno rivoluzionato la biologia molecolare.",
+      "swedish": "Vi prisbelönade forskaren vars upptäckter har revolutionerat molekylärbiologin.",
+      "analysis": "Artikel le kongruerar i femininum plural med scoperte (det ägda), medan antecedenten är maskulinum singular il ricercatore.",
+      "context": "Possessiv relativ le cui med kongruens med posseduto.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-REL-05-EX002",
+      "articleId": "IT-REL-05",
+      "claimIds": [
+        "IT-REL-05-C001",
+        "IT-REL-05-C002"
+      ],
+      "italian": "La professoressa il cui saggio ha ottenuto ampi consensi terrà una lezione inaugurale lunedì.",
+      "swedish": "Professorn vars essä har rönt bred uppskattning kommer att hålla en installationsföreläsning på måndag.",
+      "analysis": "Artikel il kongruerar i maskulinum singular med saggio, medan antecedenten är femininum la professoressa.",
+      "context": "Possessiv relativ il cui med korsande genus.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-REL-05-EX003",
+      "articleId": "IT-REL-05",
+      "claimIds": [
+        "IT-REL-05-C001",
+        "IT-REL-05-C003"
+      ],
+      "italian": "I proprietari i cui terreni sono stati espropriati hanno presentato un ricorso al tribunale amministrativo.",
+      "swedish": "Ägarna vars marker har exproprierats har lämnat in ett överklagande till förvaltningsdomstolen.",
+      "analysis": "Artikel i kongruerar i maskulinum plural med terreni; strikt ordföljd artikel + cui + substantiv.",
+      "context": "Possessiv relativ i pluralis med administrativ kontext.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-GGIC"
+    }
+  ]
+}

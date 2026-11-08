@@ -1,0 +1,349 @@
+{
+  "moduleId": "REL",
+  "exercises": [
+    {
+      "exerciseId": "IT-REL-01-Q001",
+      "articleId": "IT-REL-01",
+      "claimIds": [
+        "IT-REL-01-C001",
+        "IT-REL-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Avgör skillnaden i betydelse utifrån interpunktionen.",
+      "prompt": "Vad innebär meningen «Gli operai, che hanno completato il turno, possono andare a casa» jämfört med samma mening utan kommatecken?",
+      "options": [
+        {
+          "text": "Samtliga arbetare har slutfört sitt skift och alla får gå hem (appositiv förklaring)",
+          "correct": true,
+          "feedback": "Korrekt! Kommatecknen gör satsen appositiv, vilket innebär att den gäller hela gruppen av arbetare."
+        },
+        {
+          "text": "Endast de arbetare som har slutfört sitt skift får gå hem, medan övriga måste stanna (restriktiv avgränsning)",
+          "correct": false,
+          "feedback": "Felaktigt. Denna betydelse kräver en restriktiv relativsats UTAN kommatecken: Gli operai che hanno completato..."
+        },
+        {
+          "text": "Meningen är grammatiskt felaktig eftersom relativsatser aldrig får omges av kommatecken",
+          "correct": false,
+          "feedback": "Felaktigt. Appositiva relativsatser måste obligatoriskt omges av kommatecken."
+        },
+        {
+          "text": "Satsen uttrycker ett hypotetiskt villkor och kräver konjunktiv",
+          "correct": false,
+          "feedback": "Felaktigt. Det är en indikativ appositiv sats som anger ett konstaterat faktum."
+        }
+      ],
+      "solution": "Samtliga arbetare har slutfört sitt skift och alla får gå hem (appositiv förklaring)",
+      "explanation": "Kommatecknen signalerar en appositiv (esplicativa) relativsats som tillför information om hela antecedenten. Utan kommatecken vore den restriktiv och skulle dela upp arbetarna i två grupper."
+    },
+    {
+      "exerciseId": "IT-REL-01-Q002",
+      "articleId": "IT-REL-01",
+      "claimIds": [
+        "IT-REL-01-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt interpunktion och relativkonstruktion vid egennamn.",
+      "prompt": "Vilken mening är grammatiskt och ortografiskt korrekt i italiensk standardnorm?",
+      "options": [
+        {
+          "text": "Dante, che scrisse la Divina Commedia, nacque a Firenze nel 1265.",
+          "correct": true,
+          "feedback": "Korrekt! Egennamn som Dante har redan en unik referens och kan endast ta appositiva relativsatser omgivna av kommatecken."
+        },
+        {
+          "text": "Dante che scrisse la Divina Commedia nacque a Firenze nel 1265.",
+          "correct": false,
+          "feedback": "Felaktigt. Utan kommatecken tolkas satsen som restriktiv, vilket är semantiskt orimligt då Dante är en unik person."
+        },
+        {
+          "text": "Dante il quale che scrisse la Divina Commedia nacque a Firenze nel 1265.",
+          "correct": false,
+          "feedback": "Felaktigt. Kombinationen il quale che är ett grovt grammatiskt fel."
+        },
+        {
+          "text": "Dante di cui scrisse la Divina Commedia nacque a Firenze nel 1265.",
+          "correct": false,
+          "feedback": "Felaktigt. Di cui kan inte fungera som subjekt för verbet scrisse."
+        }
+      ],
+      "solution": "Dante, che scrisse la Divina Commedia, nacque a Firenze nel 1265.",
+      "explanation": "Eftersom ett egennamn (Dante) redan refererar till en unik individ kan relativsatsen inte avgränsa referensen (restriktiv); den kan enbart vara appositiv och måste därmed avgränsas med kommatecken."
+    },
+    {
+      "exerciseId": "IT-REL-02-Q001",
+      "articleId": "IT-REL-02",
+      "claimIds": [
+        "IT-REL-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera den syntaktiska rollen hos relativpronomet che.",
+      "prompt": "Vilken syntaktisk funktion har che i meningen: «La lettera che hai ricevuto stamattina è molto importante»?",
+      "options": [
+        {
+          "text": "Direkt objekt till hai ricevuto",
+          "correct": true,
+          "feedback": "Korrekt! Du (subjekt) har mottagit brevet (direkt objekt)."
+        },
+        {
+          "text": "Grammatiskt subjekt till hai ricevuto",
+          "correct": false,
+          "feedback": "Felaktigt. Subjektet till hai ricevuto är ett underförstått tu (du)."
+        },
+        {
+          "text": "Indirekt objekt (dativ)",
+          "correct": false,
+          "feedback": "Felaktigt. Che kan inte fungera som indirekt objekt; det skulle kräva a cui."
+        },
+        {
+          "text": "Prepositionskomplement",
+          "correct": false,
+          "feedback": "Felaktigt. Che styrs inte av någon preposition här."
+        }
+      ],
+      "solution": "Direkt objekt till hai ricevuto",
+      "explanation": "I bisatsen är 'tu' det underförstådda subjektet, 'hai ricevuto' predikatet, och relativpronomet 'che' (som refererar till la lettera) fungerar som direkt objekt."
+    },
+    {
+      "exerciseId": "IT-REL-02-Q002",
+      "articleId": "IT-REL-02",
+      "claimIds": [
+        "IT-REL-02-C002",
+        "IT-REL-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj den korrekta formen enligt skriven standardnorm.",
+      "prompt": "Hur uttrycks meningen «Det var den dagen (då) vi träffades» i vårdad italiensk skriftstandard?",
+      "options": [
+        {
+          "text": "Era il giorno in cui ci siamo incontrati (eller: nel quale ci siamo incontrati)",
+          "correct": true,
+          "feedback": "Korrekt! I skriven standard används prepositionellt relativ in cui eller nel quale vid tidsuttryck."
+        },
+        {
+          "text": "Era il giorno che ci siamo incontrati (vardagligt che polivalente)",
+          "correct": false,
+          "feedback": "Felaktigt. Che utan preposition för tidssammanhang är ett talspråkligt che polivalente som undviks i vårdad text."
+        },
+        {
+          "text": "Era il giorno a che ci siamo incontrati",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositionen a kan inte kombineras med relativpronomet che."
+        },
+        {
+          "text": "Era il giorno cui ci siamo incontrati",
+          "correct": false,
+          "feedback": "Felaktigt. Cui kräver prepositionen in i tidsfunktion."
+        }
+      ],
+      "solution": "Era il giorno in cui ci siamo incontrati (eller: nel quale ci siamo incontrati)",
+      "explanation": "I standardnormen kräver temporala och indirekta komplement preposition med 'in cui' eller 'nel quale'. Att enbart använda 'che' (che polivalente) hör till talspråket."
+    },
+    {
+      "exerciseId": "IT-REL-03-Q001",
+      "articleId": "IT-REL-03",
+      "claimIds": [
+        "IT-REL-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt preposition baserat på verbets valens.",
+      "prompt": "Vilken form fyller luckan korrekt: «Il progetto [...] abbiamo dedicato tanti mesi di lavoro è finalmente concluso» (verbet är dedicare qualcosa a qualcuno/qualcosa)?",
+      "options": [
+        {
+          "text": "a cui",
+          "correct": true,
+          "feedback": "Korrekt! Verbet dedicare styr prepositionen a (dedicare a qualcosa)."
+        },
+        {
+          "text": "di cui",
+          "correct": false,
+          "feedback": "Felaktigt. Di cui skulle styras av verb som parlare di eller trattare di."
+        },
+        {
+          "text": "per cui",
+          "correct": false,
+          "feedback": "Felaktigt. Dedicare per är inte ett idiomatiskt valensmönster här."
+        },
+        {
+          "text": "in cui",
+          "correct": false,
+          "feedback": "Felaktigt. In cui anger rumslig eller tidsmässig belägenhet."
+        }
+      ],
+      "solution": "a cui",
+      "explanation": "Eftersom konstruktionen är 'dedicare qualcosa A qualcosa' (ägna något åt något) kräver relativet prepositionen 'a': il progetto a cui abbiamo dedicato..."
+    },
+    {
+      "exerciseId": "IT-REL-03-Q002",
+      "articleId": "IT-REL-03",
+      "claimIds": [
+        "IT-REL-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera korrekt användning av asyndetiskt cui.",
+      "prompt": "I vilket av följande fall kan prepositionen a utelämnas före cui i vårdad stil?",
+      "options": [
+        {
+          "text": "När cui fyller funktionen som indirekt objekt (dativ): La persona (a) cui ho scritto",
+          "correct": true,
+          "feedback": "Korrekt! I dativfunktion kan prepositionen a utelämnas före cui i litterär och formell stil."
+        },
+        {
+          "text": "När cui fungerar som direkt objekt: Il libro cui ho letto",
+          "correct": false,
+          "feedback": "Felaktigt. Cui kan aldrig fungera som direkt ackusativobjekt; där krävs che."
+        },
+        {
+          "text": "När cui anger ursprung eller härkomst: Il paese cui provengo",
+          "correct": false,
+          "feedback": "Felaktigt. Härkomst kräver obligatoriskt prepositionen da (da cui)."
+        },
+        {
+          "text": "När cui fungerar som subjekt: L'uomo cui parlava",
+          "correct": false,
+          "feedback": "Felaktigt. Cui kan aldrig fungera som subjekt."
+        }
+      ],
+      "solution": "När cui fyller funktionen som indirekt objekt (dativ): La persona (a) cui ho scritto",
+      "explanation": "Enligt traditionell italiensk norm kan prepositionen 'a' utelämnas före 'cui' uteslutande när det fungerar som dativkomplement (indirekt objekt)."
+    },
+    {
+      "exerciseId": "IT-REL-04-Q001",
+      "articleId": "IT-REL-04",
+      "claimIds": [
+        "IT-REL-04-C001",
+        "IT-REL-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt relativpronomen för att undvika syftningsfel (disambiguering).",
+      "prompt": "I meningen «Ho parlato con la madre dello sposo, [...] era visibilmente commossa», vilket pronomen klargör otvetydigt att det var modern som var rörd?",
+      "options": [
+        {
+          "text": "la quale",
+          "correct": true,
+          "feedback": "Korrekt! La quale kongruerar i femininum singular med la madre och utesluter lo sposo."
+        },
+        {
+          "text": "il quale",
+          "correct": false,
+          "feedback": "Felaktigt. Il quale skulle referera till brudgummen (lo sposo)."
+        },
+        {
+          "text": "che",
+          "correct": false,
+          "feedback": "Felaktigt. Che är invariabelt och skapar tvetydighet om vem som var rörd (modern eller brudgummen)."
+        },
+        {
+          "text": "cui",
+          "correct": false,
+          "feedback": "Felaktigt. Cui kan inte fungera som subjekt i en relativsats."
+        }
+      ],
+      "solution": "la quale",
+      "explanation": "När det finns två möjliga antecedenter av olika genus (la madre och lo sposo) löser 'la quale' flertydigheten genom att dess feminina genus entydigt pekar på 'la madre'."
+    },
+    {
+      "exerciseId": "IT-REL-04-Q002",
+      "articleId": "IT-REL-04",
+      "claimIds": [
+        "IT-REL-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt preposizione articolata.",
+      "prompt": "Vilken form fullbordar meningen korrekt: «Le conferenze [...] abbiamo assistito erano di altissimo livello» (assistere a qualcosa)?",
+      "options": [
+        {
+          "text": "alle quali (eller: a cui)",
+          "correct": true,
+          "feedback": "Korrekt! Le conferenze är femininum plural, vilket i sammansmältning med a ger alle quali."
+        },
+        {
+          "text": "ai quali",
+          "correct": false,
+          "feedback": "Felaktigt. Ai quali är maskulinum plural."
+        },
+        {
+          "text": "delle quali",
+          "correct": false,
+          "feedback": "Felaktigt. Assistere styr prepositionen a, inte di."
+        },
+        {
+          "text": "nelle quali",
+          "correct": false,
+          "feedback": "Felaktigt. Assistere tar inte prepositionen in här."
+        }
+      ],
+      "solution": "alle quali (eller: a cui)",
+      "explanation": "Verbet assistere styr dativprepositionen 'a'. Med antecedenten 'le conferenze' (f.pl.) bildas 'alle quali' (eller det invariabla 'a cui')."
+    },
+    {
+      "exerciseId": "IT-REL-05-Q001",
+      "articleId": "IT-REL-05",
+      "claimIds": [
+        "IT-REL-05-C001",
+        "IT-REL-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt artikel i den possessiva relativkonstruktionen.",
+      "prompt": "Vilken artikel passar i meningen: «È un autore [...] romanzi sono stati tradotti in venti lingue»?",
+      "options": [
+        {
+          "text": "i cui (eftersom romanzi är maskulinum plural)",
+          "correct": true,
+          "feedback": "Korrekt! Artikeln kongruerar med det ägda substantivet (romanzi = maskulinum plural)."
+        },
+        {
+          "text": "il cui (i kongruens med un autore)",
+          "correct": false,
+          "feedback": "Felaktigt. Artikeln kongruerar med det ägda substantivet (romanzi), inte med författaren."
+        },
+        {
+          "text": "le cui",
+          "correct": false,
+          "feedback": "Felaktigt. Romanzi är inte femininum."
+        },
+        {
+          "text": "cui i",
+          "correct": false,
+          "feedback": "Felaktigt. Ordföljden är felaktig; artikeln måste stå FÖRE cui."
+        }
+      ],
+      "solution": "i cui (eftersom romanzi är maskulinum plural)",
+      "explanation": "I possessiva relativsatser kongruerar den bestämda artikeln alltid med det substantiv som ägs (il posseduto), här 'romanzi' (m.pl.), vilket ger 'i cui romanzi'."
+    },
+    {
+      "exerciseId": "IT-REL-05-Q002",
+      "articleId": "IT-REL-05",
+      "claimIds": [
+        "IT-REL-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera den korrekta ordföljden i possessiva relativfraser.",
+      "prompt": "Vilken ordföljd är obligatorisk för det italienska possessiva relativet (motsvarande svenskans 'vars idé')?",
+      "options": [
+        {
+          "text": "bestämd artikel + cui + substantiv (la cui idea)",
+          "correct": true,
+          "feedback": "Korrekt! Denna ordföljd är fast och orubblig i italiensk syntax."
+        },
+        {
+          "text": "cui + bestämd artikel + substantiv (cui l'idea)",
+          "correct": false,
+          "feedback": "Felaktigt. Artikeln kan aldrig placeras efter cui."
+        },
+        {
+          "text": "substantiv + di cui (idea di cui)",
+          "correct": false,
+          "feedback": "Felaktigt. Denna ordföljd bildar inte en possessiv fras i prenominal position."
+        },
+        {
+          "text": "cui + substantiv utan artikel (cui idea)",
+          "correct": false,
+          "feedback": "Felaktigt. Den bestämda artikeln är obligatorisk i italienska."
+        }
+      ],
+      "solution": "bestämd artikel + cui + substantiv (la cui idea)",
+      "explanation": "Italienskan kräver strikt formeln: [bestämd artikel] + cui + [substantiv], t.ex. 'la cui idea', 'il cui valore', 'i cui figli'."
+    }
+  ]
+}
