@@ -1,0 +1,20 @@
+{
+  "catalogArticles": 396,
+  "nonPilotArticles": 384,
+  "catalogExercisesNonNull": 0,
+  "sourceExercises": 778,
+  "sourceExercisesWithItems": 0,
+  "catalogClaimSourcesBlank": 693,
+  "catalogClaims": 1119,
+  "sourceClaims": 1122,
+  "emptyContrast": 46,
+  "catalogTables": 315,
+  "spreads": 1247,
+  "articleSpreadCounts": {
+    "3": 396
+  },
+  "passedOverflowFlags": 1247,
+  "htmlBytes": 2330075,
+  "actualPilotRenderedArticles": 13,
+  "actualReducedRendererArticles": 383
+}

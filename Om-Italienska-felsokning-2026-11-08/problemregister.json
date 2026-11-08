@@ -1,0 +1,302 @@
+[
+  {
+    "id": "F01",
+    "priority": "P0",
+    "title": "Bokvyn visar inte hela artiklarna",
+    "source": "scripts/build-site.js:96–193,1199–1330",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Den kompakta utgåvemodellen utelämnar blocks. renderEditionSpread bygger huvudsakligen från claims, exempel och requiredCoverage. MET-01:s faktiska inledning, förklaringar och flera sektioner ersätts av registertext. 383 artiklar ligger utanför de 13 artiklar som kan återanvända pilotrenderaren (12 registrerade piloter samt REF-08).",
+    "action": "Låt publiceringen läsa ett fullständigt semantiskt dokumentträd för varje artikel. Generera alla läslägen från samma block och samma ordning. Registerbeskrivningen får endast beskriva artikeln i navigationen.",
+    "acceptance": "Varje publicerbart text-, list-, tabell-, exempel-, övnings- och källblock i samtliga 396 artiklar har en identifierad plats i den läsbara utgåvan. Jämför ID:n och normaliserad text mellan källträd, sidmanifest och DOM; inga odeklarerade bortfall."
+  },
+  {
+    "id": "F02",
+    "priority": "P0",
+    "title": "Övningsschemat passar inte renderaren",
+    "source": "scripts/build-site.js:139–148,1039–1061",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Källövningar använder exerciseId, prompt, options med text/correct/feedback, solution och explanation. Byggaren kräver rawEx.items[0] och ex.id. Av 778 källuppgifter har ingen items; alla 396 katalogposter har exercise:null.",
+    "action": "Inför en validerad adapter för det verkliga övningsschemat och typseparata renderare. Publicera samtliga uppgifter, inklusive flera uppgifter per artikel och återkoppling per alternativ. Avlägsna reservsvaren Alternativ B/C.",
+    "acceptance": "Samtliga 778 uppgifts-ID:n redovisas med publicerad position eller uttrycklig, motiverad exkludering. Prova varje befintlig uppgiftstyp; rätt och fel svar ger rätt återkoppling, även med tangentbord."
+  },
+  {
+    "id": "F03",
+    "priority": "P0",
+    "title": "Källbelägg tappas i exporten",
+    "source": "scripts/build-site.js:129–133; scripts/build-edition-pagination.js:382–389,440–445",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Claims använder evidence[].sourceId och locator. Byggarna söker sourceId/sources samt c.id i stället för claimId. 693 av 1 119 katalogclaims har tom source. Flera referenser och marginalankare blir därför ofullständiga.",
+    "action": "Normalisera claimId och hela evidence-listan med locator och relation. Rendera läsbara bibliografiska hänvisningar och fungerande ankare. Bevara flera belägg per påstående.",
+    "acceptance": "Inga oavsiktligt tomma källfält eller brutna claim-ankare. Varje påstående går att följa till exakt belägg och bibliografisk post. Ett ID i sig räknas inte som verifierat faktastöd."
+  },
+  {
+    "id": "F04",
+    "priority": "P0",
+    "title": "Katalogen begränsar innehåll utan fortsättning",
+    "source": "scripts/build-site.js:115–148,1027",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Högst tre claims och tre exempel exporteras, bara första tabellen väljs och endast första kontraststycket används. Pilotens renderBlockHtml begränsar varje block till sex stycken och väljer första övningen/första item. Katalogen har 1 119 claims mot 1 122 i källdata och 315 artiklar med en exporterad tabell; detta är inte en fullständig tabellutgåva.",
+    "action": "Ta bort begränsningar som påverkar publicerat innehåll. Sammandrag får vara separata indexfält; fortsättningssidor ska bära allt fullständigt innehåll.",
+    "acceptance": "Regression med fyra claims, fyra exempel, åtta stycken, två tabeller och flera övningar: allt ska kunna läsas. Ingen slice får användas som tyst sättningslösning."
+  },
+  {
+    "id": "F05",
+    "priority": "P0",
+    "title": "Kvalitetsresultat skrivs som konstanter",
+    "source": "scripts/build-edition-pagination.js:191,391,447,503,520–521,584; scripts/validate-design.js",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Alla 1 247 uppslag får checks.overflow=\"passed\" vid datagenerering. overflowPages och unmotivatedBlankPages sätts till 0. Validatorn läser uppgifterna och testar antal/markörer; den mäter inte verklig satsyta eller innehållsöverföring.",
+    "action": "Byt till not-run tills verklig kontroll har körts. Separera schemavalidering, innehållstäckning, geometri, interaktion och visuell granskning. Spara mätvärden och testmiljö per resultat.",
+    "acceptance": "En avsiktligt för lång tes, saknad övning och borttaget textblock måste ge röd kontroll. Inga passed-resultat utan spårbart testunderlag."
+  },
+  {
+    "id": "F06",
+    "priority": "P0",
+    "title": "Utgivningsstatus är missvisande",
+    "source": "planning/STATUS.md:3; planning/RELEASE-1.0.md",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Projektet anges som 100 % slutfört, källverifierat och läsbarhetsgranskat trots ovanstående. Både validate-content.js och validate-design.js kördes i denna granskning och gav exit 0, 0 fel och 0 varningar.",
+    "action": "Återöppna D4–D6 och märk utgåvan som arbetsversion med kända blockerare. Bevara äldre rapporter som historik, men ge aktuell status företräde.",
+    "acceptance": "Status redovisar separat vad som har författats, exporterats, visats, faktagranskats och testats. Godkänd struktur får inte beskrivas som godkänd grammatik eller layout."
+  },
+  {
+    "id": "F07",
+    "priority": "P1",
+    "title": "En hel regel sätts som överstor tes",
+    "source": "scripts/build-site.js:1228–1231; src/design/reference-styles.css:33–34",
+    "status": "Bekräftat i användarbild och kod",
+    "evidence": "Den första claim-texten sätts automatiskt som L07-tes. MET-01 innehåller en lång sociolingvistisk regel. CSS använder 3.22cqw, max-width:24cqw och en 44cqw hög centrerad ruta. Texten kan sticka ut ovanför och nedanför den avsedda rutan. Detta syns i användarens tredje bild.",
+    "action": "Skapa ett separat redaktionellt fält för kort tes. Välj L03/L05 när resonemanget är långt. Kontrollera faktisk texthöjd; ändra mall eller använd fortsättning vid överfull sida.",
+    "acceptance": "MET-01 vid normal och maximal textskala ligger inom sidan utan kollision med etiketter eller navigation. Långa teser ger uttryckligt mallbyte eller granskningsfel, aldrig krympt mikroskrift."
+  },
+  {
+    "id": "F08",
+    "priority": "P1",
+    "title": "Enkelsidan halverar den relativa textskalan",
+    "source": "scripts/build-site.js:248–254; src/design/reference-styles.css:16",
+    "status": "Bekräftat visuellt och i kod",
+    "evidence": "Single begränsar boken till 560 px men behåller uppslagets .91cqw och tredelade grid. En cqw motsvarar nu 1 % av enkelsidans bredd. Brödtexten blir ungefär 5 px före microScale, som högst ungefär 6,5 px. Detta är en CSS-beräkning, inte en uppmätt computed style. Mikroskrift bekräftas visuellt i den körande Chrome-vyn.",
+    "action": "Ge enkelsidan egen skalkontext och läsbar textstorlek. Om en sida inte kan rymma tre läsbara spalter ska noter omflödas. Att visa en sida får inte i sig halvera textstorleken.",
+    "acceptance": "Enkelsida på bred skärm ger bekväm läsning utan webbläsarzoom. Föreslagen basnivå 16–18 CSS-px för löptext; slutligt typsnitt och radlängd provsätts. Boköverblick med mindre text märks som överblick."
+  },
+  {
+    "id": "F09",
+    "priority": "P1",
+    "title": "Breda uppslag saknar gemensam storleksgräns",
+    "source": "src/design/reference-styles.css:5; scripts/build-site.js:219–221",
+    "status": "Bekräftat visuellt och i kod",
+    "evidence": "Verktygsfältet har max-width:1040px, medan uppslaget fyller nästan hela fönsterbredden. På 2560-bilden blir uppslaget flera skärmhöjder stort. Navigationen undertill hamnar långt bort.",
+    "action": "Inför en gemensam bokscen med maxbredd och höjdanpassad överblick. Knyt verktygsfält, uppslag och innehållsingång till samma yta. Låt läsläge ha egen naturlig höjd när det behövs.",
+    "acceptance": "På 1440×900, 1920×1080 och 2560×1320 ska överblicken visa hela uppslaget och innehållsingången. Läsläget får omflöda utan att gömma text."
+  },
+  {
+    "id": "F10",
+    "priority": "P1",
+    "title": "Tabell och brödtext använder olika enhetssystem",
+    "source": "scripts/build-site.js:385–405; src/design/reference-styles.css:16",
+    "status": "Bekräftat visuellt och i kod",
+    "evidence": "Tabelltext har 7.8px medan brödtext har .91cqw. På bred skärm växer brödtexten men tabellen förblir liten. På enkelsida krymper brödtexten. Detta skapar den extrema skillnaden i bild 2.",
+    "action": "Använd gemensamma typografiska roller och skala inom respektive visningsläge. Breda tabeller får full satsbredd, egen sida eller uppdelning med upprepad tabellrubrik.",
+    "acceptance": "NOM-02-tabellen kan läsas i vanlig bokvy. Tabellförstoring är ett komplement. Testa tabellceller och rubriker tillsammans med brödtext vid alla skalor."
+  },
+  {
+    "id": "F11",
+    "priority": "P1",
+    "title": "Textförstoringen har för liten effekt och inget sättningsskydd",
+    "source": "scripts/build-site.js:1642–1650",
+    "status": "Bekräftat i kod/data",
+    "evidence": "microScale begränsas till 0.88–1.28 och ökar i steg om .06. Det kompenserar inte för enkelsidans mikroskrift. Fasta tesrutor och flera fasta px-roller följer inte en sammanhängande omlayout. Tre A+-klick i körande vy gav ingen tydlig läsbarhetsförbättring; utgångsvärdet kunde redan ligga vid taket, så reglaget bedöms inte som bevisat verkningslöst.",
+    "action": "Definiera ett verkligt läsläge med tillräcklig basgrad, tydlig skala, återställning och markerade gränser. Ändrad textgrad måste utlösa omflöde eller ombrytning.",
+    "acceptance": "Vid minst 200 % textförstoring och webbläsarzoom försvinner inget innehåll och ingen kontroll överlappar. Ange aktuellt förstoringstillstånd för användaren."
+  },
+  {
+    "id": "F12",
+    "priority": "P1",
+    "title": "Alla artiklar får exakt tre uppslag",
+    "source": "scripts/build-edition-pagination.js:231–232,304; scripts/validate-design.js",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Alla 396 artiklar har tre uppslag och samma mönster L07+L05, L05+L05, L06+L05. Validatorn kräver exakt tre. Ingen verklig textbudget eller redaktionell bedömning avgör sidantalet.",
+    "action": "Låt blockmängd, läsordning, tabeller och nothöjd styra sidantal. Lägg till ett redaktionellt sidmanus med mallval, motiv, fortsättning och granskningsstatus.",
+    "acceptance": "En kort metodartikel och en lång klitikartikel får olika sidantal när stoffet kräver det. Validatorn kontrollerar täckning och geometri, aldrig samma antal sidor för alla."
+  },
+  {
+    "id": "F13",
+    "priority": "P1",
+    "title": "Tomrum beror på innehållsbortfall och malltvång",
+    "source": "scripts/build-site.js:1253–1274; scripts/build-edition-pagination.js:304",
+    "status": "Bekräftat visuellt och i kod",
+    "evidence": "MET-01:s andra uppslag innehåller en generell rad till vänster och en filhänvisning till höger. NOM-02:s tabell fyller bara en liten del av sidan. De tomma ytorna bär ingen tydlig redaktionell funktion.",
+    "action": "Återställ full text före kosmetisk justering. Gör tätare eller enklare sats när det faktiska stoffet är kort; återanvänd luftiga tesportaler endast när de har en funktion.",
+    "acceptance": "Varje nästan tom sida har ett dokumenterat redaktionellt motiv. Layoutgranskaren bedömer faktisk innehållstäthet; ett enda tecken på sidan räknas inte som godkänt innehåll."
+  },
+  {
+    "id": "F14",
+    "priority": "P1",
+    "title": "Generiska demonstrationsnoter visas som ämnesinnehåll",
+    "source": "scripts/build-site.js:965–966,1274,1327",
+    "status": "Bekräftat visuellt och i kod",
+    "evidence": "glossB och synthB återanvänds i utgåvan. Definitionerna Form/Funktion/Betydelse och texten Samma ord, nytt sammanhang är samma demonstrationsmaterial oavsett artikel och förklarar inte NOM-02:s genusregler.",
+    "action": "Knyt varje not och syntes till artikelblock och ankare. Rendera inga reservnoter när ämnesnot saknas. Låt en enklare mall vara tillåten.",
+    "acceptance": "NOM-02:s marginaler behandlar just genus, kongruens, undantag och bruk. Sökning efter formstudiens reservtexter ger inga träffar i publicerade artiklar."
+  },
+  {
+    "id": "F15",
+    "priority": "P1",
+    "title": "Interna sökvägar ersätter undervisning",
+    "source": "scripts/build-site.js:1263,1272",
+    "status": "Bekräftat visuellt och i kod",
+    "evidence": "content/pagination/books/G02.json och content/articles/NOM/IT-NOM-02.mdx visas i huvudspalten. Texten förklarar lagring i projektet i stället för särskilda regler och variation.",
+    "action": "Ta bort utvecklingsinformation från läsflödet. Om redaktionell spårning behövs ska den ligga i ett separat granskningsläge.",
+    "acceptance": "Publicerad boktext innehåller inga interna byggsökvägar, arbetsfasnamn eller tekniska reservmeddelanden."
+  },
+  {
+    "id": "F16",
+    "priority": "P1",
+    "title": "Pilotens sidnummer kan ersätta bokens folion",
+    "source": "scripts/build-site.js:1205–1209",
+    "status": "Bekräftat i kod/data",
+    "evidence": "renderEditionSpread återanvänder renderPilotSpread direkt. Den renderaren använder pilotens folion, medan kontrollfält och delningsmodell hämtar utgåvans folion.",
+    "action": "Skilj innehållsblock från positionskontext. Skicka utgåvans pageId, folio och boktitel även när samma pilotblock återanvänds.",
+    "acceptance": "För samtliga 13 artiklar med pilotrendering ska tryckt sidfot, sidhopp, innehållslista, URL och återöppning ange samma utgåvesida."
+  },
+  {
+    "id": "F17",
+    "priority": "P1",
+    "title": "Boköversikter återanvänder formstudiens innehåll",
+    "source": "scripts/build-site.js:1212–1224,1330–1343",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Book-map och book-walk går till layoutRef med formstudiens generiska grammatikbegrepp och läsanvisningar. Modulintroduktioner använder magazine-funktionen med demonstrationens texturval. Saknad artikel ger också annotationA/B.",
+    "action": "Bygg verkliga bok- och modulintroduktioner från publicerbara data. Vid saknad artikel: visa ett begripligt fel och stoppa utgivningskontrollen, aldrig exempeltext som om den vore rätt innehåll.",
+    "acceptance": "G01, V01 och R01 har ämnesspecifika översikter. En avsiktligt borttagen artikel får tydlig felstatus och kan inte ge godkänd utgåva."
+  },
+  {
+    "id": "F18",
+    "priority": "P1",
+    "title": "Markdown/MDX hanteras med förenklade reguljära uttryck",
+    "source": "scripts/build-edition-pagination.js:40–139; scripts/build-site.js:822–827,1027–1033",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Tabeller plockas ur styckeflödet och återges efter styckena. Listor och MDX-komponenter saknar ett gemensamt semantiskt syntaxträd. formatInlineMd hanterar bara delar av inline-markup och märker generell kursiv som italienska.",
+    "action": "Inför en AST-baserad Markdown/MDX-kedja med godkända komponenter. Bevara listnivåer, citat, länkar, språkattribut och ordningen text–tabell–text.",
+    "acceptance": "Referensdokument med nästlade listor, escaped pipes, komponentexempel och flera tabeller får samma innehållsordning i alla läslägen. Svensk kursiv får inte lang=it."
+  },
+  {
+    "id": "F19",
+    "priority": "P1",
+    "title": "Ofullständig svensk kontrast och källavdelning",
+    "source": "scripts/build-site.js:119–121,1322–1327",
+    "status": "Bekräftat i kod/data",
+    "evidence": "46 katalogartiklar har tom sec8Text och ersätts av en generell mening. MET-01:s kontrast är en tabell i källan och blir inte den avsedda läsbara kontrastsektionen. §9–10-rubriken följs i normalrenderaren av övningen om sådan finns, men ingen fullständig källsektion.",
+    "action": "Rendera hela kontrast-, tränings- och källblocken i originalets ordning. Hantera både tabeller och stycken i kontrastavsnitt.",
+    "acceptance": "MET-01 visar samtliga rader i svensk kontrast samt sin sammanfattning och källista. Inga sektioner får bara en rubrik eller allmän ersättningstext."
+  },
+  {
+    "id": "F20",
+    "priority": "P2",
+    "title": "Smal marginal och utslutning ger dåliga ordmellanrum",
+    "source": "src/design/reference-styles.css:15–19; scripts/build-site.js:1272",
+    "status": "Bekräftat visuellt och i kod",
+    "evidence": "Fulljusterad text i smala spalter och långa kodord skapar stora gluggar. Citatet användningsvillkor bryts mekaniskt över flera rader. I enkelsidan ser rubriken ut som utspärrade ord.",
+    "action": "Använd vänsterställd text i smala läslägen och UI. Begränsa avstavning till relevant löptext, ge marginaler rimlig minbredd och undvik långa kodsträngar i boken.",
+    "acceptance": "Rubriker och marginaler saknar onaturliga ordgluggar och godtyckliga ordfragment vid alla provbredder."
+  },
+  {
+    "id": "F21",
+    "priority": "P2",
+    "title": "Läsflödet är fyllt med utvecklarkontroller",
+    "source": "scripts/build-site.js:717–780",
+    "status": "Bekräftat visuellt och i kod",
+    "evidence": "L01–L07-knappar, D4-piloter, utgåveetapper och intern spreadcaption visas permanent. De försvagar användarens önskade diskreta innehållsingång under boken.",
+    "action": "Behåll Föregående, Innehåll, sidnummer och Nästa. Flytta mallbibliotek, pilotgenvägar och diagnostik till ett uttryckligt redaktionsläge.",
+    "acceptance": "Normal läsvy har inga etappnamn eller mallkoder. Läsaren kan nå alla kapitel och sidor direkt utan att behöva förstå projektets implementation."
+  },
+  {
+    "id": "F22",
+    "priority": "P2",
+    "title": "Portalens innehållslista kapas till åtta",
+    "source": "scripts/build-site.js:990–992",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Portalens entries.slice(0,8) utelämnar senare kapitel utan att portalrenderaren visar en fortsättningslänk. Den fullständiga listan kan finnas i innehållspanelen men portalens egen förteckning är ofullständig.",
+    "action": "Ange tydlig fortsättning eller dela portalens innehållslista över flera sidor. Alla kapitel ska nås från den lokala förteckningen.",
+    "acceptance": "En modul med fler än åtta artiklar visar alla eller en tydlig länk till resterande artiklar."
+  },
+  {
+    "id": "F23",
+    "priority": "P1",
+    "title": "Tabellpanelen saknar modal fokusmodell",
+    "source": "scripts/build-site.js:732,1392–1408,1947–1954",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Panelen är en div med aria-label. Ingen dialogroll/aria-modal, fokusflytt, fokusfälla eller återställning till öppningsknappen finns i renderFocusedTableDrawer. Escape stöds, men det räcker inte som modal åtkomstmodell.",
+    "action": "Använd native dialog eller fullständig dialogmodell med namngivning, initialfokus, bakgrundsinerthet, Escape och fokusåterställning. Bevara fokuserad kontroll när tabellpanelen uppdateras.",
+    "acceptance": "Hela tabellflödet fungerar med tangentbord och skärmläsare. Tab kan inte fly till bakgrunden när panelen är modal."
+  },
+  {
+    "id": "F24",
+    "priority": "P2",
+    "title": "Globala piltangenter kan bläddra i fel sammanhang",
+    "source": "scripts/build-site.js:1940–1973",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Nyckelhanteraren undantar bara INPUT och TEXTAREA. Den kontrollerar inte öppnad tabellpanel, modifierartangenter eller alla interaktiva/redigerbara mål innan den klickar Föregående/Nästa.",
+    "action": "Avgränsa sidbläddring till bokkontexten. Undanta dialoger, select, contenteditable och widgetar som äger piltangenterna; respektera defaultPrevented och modifierare.",
+    "acceptance": "Pilar inom tabellpanelen eller annan widget ändrar inte bakomliggande boksida. Escape stänger översta lagret först."
+  },
+  {
+    "id": "F25",
+    "priority": "P2",
+    "title": "Hash-tillstånd är inte fullständigt validerat",
+    "source": "scripts/build-site.js:1894–1938",
+    "status": "Bekräftat i kod/data",
+    "evidence": "view och readMode läses direkt utan enumvalidering. Folio kräver inte heltal, och edition i URL används inte för att välja faktisk utgåva. Felaktiga länkar kan ge ett odefinierat eller missvisande läsläge.",
+    "action": "Inför ett validerat URL-schema med godkända lägen, bok/utgåverelation och heltalsfolio. Hantera okända värden med synligt meddelande och säker standard.",
+    "acceptance": "Prova okänd bok/utgåva, decimal/negativt folio och okänt läsläge. Länken ska öppna rätt läsposition eller förklara felet utan dolt tillståndsbyte."
+  },
+  {
+    "id": "F26",
+    "priority": "P2",
+    "title": "Hela gränssnittet byggs om vid små ändringar",
+    "source": "scripts/build-site.js:1410–1443,1503",
+    "status": "Bekräftat i kod/data",
+    "evidence": "render bygger om bokhylla, tabellpanel och aktuellt uppslag samt sparar läsposition även när en liten visningsinställning ändras. innerHTML byter ut interaktiva barn och kan tappa fokus och lokalt tillstånd. HTML-dokumentet är 2 330 075 byte före transportkomprimering.",
+    "action": "Dela rendering i vyer och uppdatera bara det förändrade området. Ladda bokdata per volym. Bevara fokus och svarstillstånd med beständiga komponentidentiteter.",
+    "acceptance": "Ett övningssvar lämnar fokus på svarskontrollen och läspositionen kvar. Bokdata och lång innehållslista renderas efter behov; mät först innan ytterligare prestandaoptimering."
+  },
+  {
+    "id": "F27",
+    "priority": "P2",
+    "title": "Utskrift saknar egen bokpaginering",
+    "source": "scripts/build-site.js:552–566,1659–1660",
+    "status": "Bekräftad begränsning i kod; faktisk utskrift ej provad",
+    "evidence": "Utskrift anropar window.print och döljer vissa kontroller. Någon sammanhållen @page-, brytnings- eller exportmodell finns inte i dessa regler. Gränssnittet lovar PDF utan belägg för korrekt helboksexport.",
+    "action": "Bestäm om funktionen avser aktuell sida/uppslag eller hela boken och namnge den därefter. Inför separat trycksättning med kontrollerad pappersstorlek och sidbrytning.",
+    "acceptance": "Exportera ett valt uppslag och ett längre prov till PDF; granska samtliga sidor för skärning, sidfot, tabeller och korrekt folio."
+  },
+  {
+    "id": "F28",
+    "priority": "P1",
+    "title": "Faktagranskning måste återöppnas separat",
+    "source": "content/articles/NOM/IT-NOM-02.mdx; content/articles/MET/IT-MET-01.mdx; site/data/catalog.json",
+    "status": "Tabellavvikelse och källdrift bekräftade; normpåståendets saklighet återstår att pröva",
+    "evidence": "I den visade tabellen ligger collega under ändelsetyp -e trots att ordet slutar på -a. Texten om feminina yrkestitlar uttrycker ett mycket generellt föreskriver/avråds-påstående som behöver preciserat källstöd. MET-01:s tryckta exempel skiljer sig från MDX-exemplet (nulla respektive alcunché). Detta visar också innehållsdrift mellan olika datakällor.",
+    "action": "Genomför en separat italienskspråklig sakkontroll av regler, tabellklassificering, översättningar och norm-/bruksetiketter. Använd primärkällans exakta avsnitt och dokumentera osäkerhet och variantvillkor.",
+    "acceptance": "Varje korrigerad regel och paradigmtabell har granskningsspår och stöd för just formuleringen. Denna UI-revision får inte ersätta faktagranskningen."
+  },
+  {
+    "id": "F29",
+    "priority": "P1",
+    "title": "Tidigare designplan är för svag som produktionskontrakt",
+    "source": "Om-Italienska-designpaket/Sattningsspecifikation.md; Designplan.md",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Det tidigare underlaget angav mycket små referensgrader vid 1040 px och separerade överblick från läsning principiellt, men gav inte tillräckligt bindande gränser för enkelsida, ultrabred scen och automatisk mallreserv. Att följa siffrorna räcker inte för läsbarhet. Detta är en brist även i det designunderlag jag tog fram.",
+    "action": "Komplettera planen med separata skalor för uppslagsöverblick, enkelsida och omflöde, gränser för läsbarhet, tesbudget, tabellregler och mätbara provfall. Behåll referensernas komposition, men låt den fysiska skärmytan styra läsläget.",
+    "acceptance": "Samma provstoff ska granskas sida vid sida med referensbilden vid en angiven storlek och i faktiskt läsläge. Ingen layout får godkännas enbart för att tokenvärdena matchar."
+  },
+  {
+    "id": "F30",
+    "priority": "P1",
+    "title": "Flera utgåvor av data saknar verifierad sammanhållning",
+    "source": "scripts/build-site.js:35–46,178–193; content/pagination/books; site/data/books",
+    "status": "Bekräftat i kod/data",
+    "evidence": "Fullständiga bokmanifest kopieras till site/data/books, men läsvyn använder en annan inbäddad kompakt modell. Pilot och utgåva har dessutom olika foliering. Att en fullständig JSON-fil ligger på disk bevisar därför inte att den används eller är tillgänglig för läsaren.",
+    "action": "Inför en kanonisk publiceringsmodell och ett byggmanifest med innehållshash. Testa hela kedjan artikel → block → bok → DOM → länk/återupptagning.",
+    "acceptance": "Varje bokvisning rapporterar samma buildId och editionId som datafilerna. En källändring måste kunna följas till en verifierad ändring i den publicerade texten."
+  }
+]

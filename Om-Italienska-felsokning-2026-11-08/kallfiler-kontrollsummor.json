@@ -1,0 +1,46 @@
+[
+  {
+    "file": "scripts/build-site.js",
+    "sha256": "c89a3b56267c4341a84a2e7e42321f87bbe611edce4a9163a6da8be5c5e6ac3f"
+  },
+  {
+    "file": "scripts/build-edition-pagination.js",
+    "sha256": "9d3a4ebc6c910952b8ae167a58a2daef470bd1529767ca99dc77957d969e6e4e"
+  },
+  {
+    "file": "scripts/build-pilot-pagination.js",
+    "sha256": "374e4cc3e6f6111f296a27d46c26dd226bb7888567ad5bf9f4cfa4212ec28e9b"
+  },
+  {
+    "file": "scripts/validate-content.js",
+    "sha256": "6ace55765b7b3006456ee348dcd7ebb5fe4416e00f716885a94f1903e8dd9da9"
+  },
+  {
+    "file": "scripts/validate-design.js",
+    "sha256": "baa3e8be745508fb853d211b00d105b9ec222a458ba521fa2ef464c716e691c4"
+  },
+  {
+    "file": "src/design/reference-styles.css",
+    "sha256": "3f65e11415352bd20501fe012294202192286b5173294f6f22afe109d4c62e82"
+  },
+  {
+    "file": "site/index.html",
+    "sha256": "29b217c4b32cf1ececfa4c6d58edec2725d86db2ac230f55996e6feb1d06daa2"
+  },
+  {
+    "file": "site/data/catalog.json",
+    "sha256": "98839ba05090ae80d82dfdbeabe160fca48c55ef7bf49841d09053d23a53b715"
+  },
+  {
+    "file": "content/pagination/edition-manifest.json",
+    "sha256": "21e2361dfae6a57f83675dd0441cb2079c970b983a20b8475b0f3e132529f1c3"
+  },
+  {
+    "file": "planning/STATUS.md",
+    "sha256": "6e05869155b2eb574ae8a6e09ea068d7290f48a4e4adad9c48386efa70336cc0"
+  },
+  {
+    "file": "planning/RELEASE-1.0.md",
+    "sha256": "4b8b29c1078337988eb1b03ac3b357d72771cefb4b09ec192fcdbdb03f9782e3"
+  }
+]

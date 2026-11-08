@@ -1,29 +1,48 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: **PROJEKTET 100 % SLUTFÖRT — UTGÅVA 1.0 LÅST OCH VALIDERAD!** (Innehållsproduktion Fas 0–7: 396/396 artiklar klara · Designproduktion Etapp D0–D6: 14 volymer, 1 247 bokuppslag, 2 494 boksidor, Startsida v1.2, Bokhylla, Öppen bok och Samlad revision godkända med 0 fel och 0 varningar).
+Uppdaterad: 8 november 2026 · Etapp: **ARBETSVERSION MED BLOCKERANDE KÄNDA FEL (`F01–F30`) — ÅTGÄRDSPLAN `A0–A7` PÅGÅR**
+*(Tidigare rapport före granskningen den 8 november 2026 är arkiverad i [planning/history/RELEASE-1.0-pre-audit-2026-11-08.md](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/planning/history/RELEASE-1.0-pre-audit-2026-11-08.md)).*
 
-## 1. Övergripande lägesbild
+## 1. Övergripande lägesbild och återöppnade etapper
 
 - **Arbetsyta:** `/Users/oscarpagerup/Desktop/Git Repo/Om-Italienska`
-- **Utgåva:** `OM-ITALIENSKA-EDITION-1.0` ([planning/RELEASE-1.0.md](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/planning/RELEASE-1.0.md))
-- **Innehållsproduktion (Fas 0–7):** **100,0 % KLAR** — Samtliga **396 artiklar** över **31 moduler** i 5 produktionsvågor är färdigställda, källverifierade och validerade (**1 122 claims, 1 217 exempel, 778 övningar, 73 källor**).
-- **Designproduktion (Designplan 1.2 · Etapper D0–D6):** **100,0 % KLAR**
-  - **D0 · Lås referensläsningen:** **100 % KLAR** — De 7 referensbilderna (`01-l01.jpg`–`07-l07.jpg`) är SHA-256-verifierade i `content/registry/layouts.json`. De 31 modulerna och 396 artiklarna är mappade till **14 volymer** (`G01–G11`, `V01`, `H01`, `R01`) + planerad serie `Italiensk kultur` i `content/registry/books.json`.
-  - **D1 · Bokobjekt och navigation:** **100 % KLAR** — Läsvyn med det öppna bokuppslaget, tre läslägen (**Uppslag**, **En sida**, **Löpande läsning**), samt den permanenta kompakta innehållsförteckningen under boken.
-  - **D2 · Layoutbibliotek (L01–L07):** **100 % KLAR** — Provsättning och implementation av alla sju layoutprinciper (`L01–L07`) enligt `Sattningsspecifikation.md` v1.1 och `content/registry/typography.json` (1040 px skala, 15/52/27%-grid).
-  - **D3 · Startsida v1.2 och Bokhylla:** **100 % KLAR** — Den färgstarka, interaktiva startsidan v1.2 (4 huvudingångar, responsiv bokbläddring 4/2/1 omslag utan timer, öppningsbar titelförteckning, interaktiv språkfråga, lärstigsval och temalänkar) samt Bokhyllan med samtliga 14 volymer.
-  - **D4 · Verklig pilot:** **100 % KLAR** — De 12 pilotartiklarna + `IT-REF-08` (6 moderna textgenrer i `L06`) satta i 42 bokuppslag / 84 boksidor i `content/pagination/pilot-manifest.json` med boktypografiska bredtabeller och 0 faktabortfall.
-  - **D5 · Slutligt sidmanus:** **100 % KLAR** — Samtliga 14 volymer, 31 moduler och 396 artiklar paginerade i `content/pagination/edition-manifest.json` och `content/pagination/books/*.json` (**1 247 bokuppslag / 2 494 numrerade boksidor**, 477 tabeller, 0 omotiverade tomsidor, 0 överfulla sidor).
-  - **D6 · Samlad revision:** **100 % KLAR** — Samlad läsbarhets-, navigations- (kanoniska URL-delningslänkar `#oi-share-link`, `hashchange`-historik, `localStorage`-återupptagning, tangentbordsbläddring `ArrowLeft`/`ArrowRight`/`Escape`), tillgänglighets-, språk- och innehållskontroll samt utgivningsrapport [planning/RELEASE-1.0.md](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/planning/RELEASE-1.0.md).
+- **Granskningsbaslinje (fryst i `A0`):** Git-commit `eff8ef333b57d098e5bdbb98e18a9f5000b78b24` ([content/audit/baseline-2026-11-08.json](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/audit/baseline-2026-11-08.json), [content/audit/problemregister.json](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/audit/problemregister.json), [content/audit/reproduction-cases.json](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/audit/reproduction-cases.json)).
+- **Källinnehåll på disk (Fas 0–7):** **396 MDX-artiklar** över **31 moduler** (**3 961 sektioner, 477 tabeller, 1 122 claims, 1 217 exempel, 778 övningar, 73 källor**). Källtexterna finns på disk, men faktagranskning av tabellklassificering, exempelavvikelser och normformuleringar (`F28`) är **återöppnad**.
+- **Designproduktion (Designplan 1.2 · Etapper D0–D6):**
+  - **D0 · Lås referensläsningen:** **KLAR** — De 7 referensbilderna (`01-l01.jpg`–`07-l07.jpg`) är SHA-256-verifierade i `content/registry/layouts.json`; de 31 modulerna är mappade till 14 volymer i `content/registry/books.json`.
+  - **D1 · Bokobjekt och navigation:** **DELVIS KLAR / REVIDERAS I `A3` & `A5`** — Grundläggande bokvy och innehållsförteckning finns, men visningskontrakten för `Uppslagsöverblick`, `En sida` och `Löpande läsning` samt tangentbords-/dialogsemantik har blockerande fel (`F08–F11`, `F20–F27`).
+  - **D2 · Layoutbibliotek (`L01–L07`):** **DELVIS KLAR / REVIDERAS I `A3`** — Referenskompositionerna finns, men typografiska skalor, tabellskalor och L07-tesbudget måste revideras (`F07–F10`, `F29`).
+  - **D3 · Startsida v1.2 och Bokhylla:** **KLAR MED UPPFÖLJNING I `A7`** — Startsidan och bokhyllan finns på plats; verktygslänkar och uppgiftsantal verifieras mot faktisk publicering i `A7`.
+  - **D4 · Verklig pilot:** **ÅTERÖPPNAD (`REOPENED`)** — Pilotmanifestet hade självangivna `"passed"`-flaggor utan verklig DOM-geometrikontroll (`F05`) och krockade med utgåvans folion (`F16`). Ersätts i `A4` och `A6`.
+  - **D5 · Slutligt sidmanus:** **ÅTERÖPPNAD (`REOPENED`)** — De 383 icke-pilotartiklarna i `site/index.html` visades via en reducerad katalogvy som tappade författad artikeltext, tabeller, källor och samtliga 778 övningar (`F01–F04`, `F12–F19`, `F30`). Ersätts i `A1`, `A2` och `A4`.
+  - **D6 · Samlad revision:** **ÅTERÖPPNAD (`REOPENED`)** — Utgåvan får inte beskrivas som färdig eller godkänd förrän samtliga villkor i `A0–A7` är uppfyllda och bevisade.
 
-## 2. Slutstatus för Designplan 1.2 (Etapper D0–D6)
+---
 
-| Designetapp | Omfattning | Status | Validering |
+## 2. Separerade kvalitetsdimensioner (Etapp A0 & A1)
+
+Inga genererade kvalitetskonstanter får rapportera `"passed"` för kontroller som ännu inte har körts mot faktisk renderad DOM eller granskats manuellt:
+
+| Kvalitetsdimension | Kodnyckel | Aktuell status | Vad kontrollen faktiskt verifierar |
 | :--- | :--- | :--- | :--- |
-| **D0 · Lås referensläsningen** | `Designplan.md`, `books.json` (14 volymer), `layouts.json` (7 SHA-256-referenser, dublett 5/6 dokumenterad), `DECISIONS.md` | **100 % KLAR** | `validate-design.js` (0 fel) |
-| **D1 · Bokobjekt och navigation** | Öppen bok, 3 läslägen (`spread`, `single`, `flow`), permanent innehållsförteckning undertill, sidhopp & kapitelsökning | **100 % KLAR** | `validate-design.js` (0 fel) |
-| **D2 · Layoutbibliotek** | Provsättning av `L01–L07` enligt `Sattningsspecifikation.md` v1.1 och `typography.json` (1040 px skala, 15/52/27%-grid) | **100 % KLAR** | `validate-design.js` (0 fel) |
-| **D3 · Startsida v1.2 & Bokhylla** | Interaktiv innehållsöversikt, bokbläddring (14 volymer), titelförteckning, Verkstaden, Lärstigen, Anteckningar & Bokhyllan | **100 % KLAR** | `validate-design.js` (0 fel) |
-| **D4 · Verklig pilot** | De 12 pilotartiklarna + `IT-REF-08` (6 moderna textgenrer i `L06`) satta i 42 bokuppslag / 84 boksidor (folio `024–107`) | **100 % KLAR** | `validate-design.js` (0 fel) |
-| **D5 · Slutligt sidmanus** | Komplett redaktionell paginering (`L01–L07`) för alla 14 böcker och 396 artiklar (**1 247 uppslag / 2 494 sidor**) | **100 % KLAR** | `validate-design.js` (0 fel) |
-| **D6 · Samlad revision** | Delningslänkar, läspositionsminne, tangentbordsstyrning, tillgänglighet och utgivningsrapport `RELEASE-1.0.md` | **100 % KLAR** | `validate-design.js` (0 fel) |
+| **1. Schemavalidering & adaptrar** | `schema` | **`passed` (A1)** | Kanoniskt dokumentträd (`content/canonical/document-tree.json`) och normaliserade adaptrar för 396 artiklar, 1 122 claims (4 schemavarianter, 0 tomma källor), 1 217 exempel och 778 övningar (4 uppgiftstyper). |
+| **2. Innehållstäckning (Källträd ↔ Modell)** | `contentCoverage` | **`canonical-model-verified` (A1) · DOM-koppling väntar i `A2`** | 100 % av alla 3 961 sektioner, 477 tabeller, 1 122 claims, 1 217 exempel och 778 övningar finns med beständiga block-ID:n och `contentHash` i det kanoniska dokumentträdet; läsvyn kopplas till hela trädet i `A2`. |
+| **3. Layout- och satsgeometri i DOM** | `layoutGeometry` | **`not-run` (byggs i `A3–A4`, körs i `A6–A7`)** | Faktisk uppmätning i headless Chrome av `scrollHeight`, `clientHeight`, `getBoundingClientRect()`, fontstorlek och överlapp efter fontladdning (inkl. rött prov med avsiktligt överflöde). |
+| **4. Interaktion, fokus & åtkomlighet** | `interaction` | **`not-run` (repareras i `A5`, körs i `A6–A7`)** | Tabellmodal (`role="dialog"`, fokusfälla, `Escape`), tangentbordsnavigering, URL-delning/återläsning, bibehållet fokus vid övningssvar och PDF-/utskriftsprov. |
+| **5. Visuell referens- och läsbarhetsgranskning** | `visualReview` | **`not-run` (körs i `A6–A7`)** | Sida-vid-sida-granskning av `REPRO-01..04`, de 12 pilotartiklarna (`A6`) och alla unika mallkombinationer över 320–2560 px vid normal och förstorad skala. |
+| **6. Italienskspråklig sakkontroll** | `linguisticReview` | **`reopened` (pågår i `A1` & `A7`)** | Sakgranskning av tabellklassificering (`IT-NOM-02` `collega`), normpåståenden, samt exempeldrift mellan MDX och JSON (`IT-MET-01` `alcunché` vs `nulla`). |
+
+---
+
+## 3. Åtgärdsplanens etapper (`A0–A7`)
+
+| Etapp | Mål | Fynd som adresseras | Status |
+| :--- | :--- | :--- | :--- |
+| **`A0` · Frys jämförelseunderlaget och rätta status** | Registrera Git-commit, kontrollsummor, baslinjemätdata och skärmbilder för `REPRO-01..04`; återöppna `D4–D6`; ersätt självangivna `"passed"` med `"not-run"`. | `F05–F06`, `F30` | **KLAR** |
+| **`A1` · En publiceringsmodell och explicita schemaadaptrar** | Kanoniskt dokumentträd (`content/canonical/`), MDX-parser i källordning med komponentkontroll, normaliserade claims/exempel/övningar och schemavalidering före/efter export. | `F01–F04`, `F18–F19`, `F30` | **KLAR** |
+| **`A2` · Koppla alla läsvyer till hela innehållet** | Ersätt den reducerade vägen i `renderEditionSpread`; rendera hela dokumentträdet utan platshållarnoter (`glossB`/`synthB`) eller interna filsökvägar. | `F01`, `F14–F19`, `F22` | **NÄSTA STEG** |
+| **`A3` · Revidera skalan med referenstrogen komposition** | Tre uttryckliga visningskontrakt (`Uppslagsöverblick`, `En sida`, `Löpande läsning`), sammanhållen tabell-/brödtextskala och redaktionell budget för `L07`. | `F07–F11`, `F20`, `F29` | **NÄSTA STEG** |
+| **`A4` · Gör om sidmanuset efter faktisk text** | Slopa kravet på exakt 3 uppslag (2 494 sidor); paginera efter verklig uppmätt textmängd och verifiera med riktig DOM-geometrikontroll. | `F05`, `F07`, `F12–F13`, `F16` | **PLANERAD** |
+| **`A5` · Förenkla läsflödet och reparera åtkomligheten** | Ren läsarkontrollrad, tillgänglig tabellmodal, säkra kortkommandon, URL-validering, inkrementell DOM-uppdatering och definierad utskrift. | `F21–F27` | **PLANERAD** |
+| **`A6` · Riktad pilot före massproduktion** | Regressionsmatris (12 piloter + `IT-MET-01`, `IT-NOM-02`, `IT-REF-08`, syntetiskt långt dokument, korrupt datafall) vid 320–2560 px. | Samtliga `F01–F27`, `F29–F30` | **PLANERAD** |
+| **`A7` · Kvalitetssäkra hela utgåvan och språkstoffet** | Fullskanning över samtliga 14 volymer, separat italienskspråklig sakkontroll (`F28`), slutlig felredovisning och ny utgivningsrapport. | `F06`, `F28`, `F30` | **PLANERAD** |

@@ -168,11 +168,13 @@ if (!fs.existsSync(editionManifestPath)) {
   if (ed.totalArticles !== 396) {
     error(`Expected 396 articles in edition-manifest.json, found ${ed.totalArticles}`);
   }
-  if (ed.totalSpreads !== 1247 || ed.totalPages !== 2494) {
-    error(`Expected 1247 spreads and 2494 pages in edition-manifest.json, found spreads=${ed.totalSpreads}, pages=${ed.totalPages}`);
+  // Etapp A0/A4: Slopa de gamla mekaniska kraven på exakt 1247 uppslag / 2494 sidor och 3 uppslag per artikel.
+  // Kontrollera att ej körda geometriska/visuella kontroller redovisas som "not-run" (aldrig falskt "passed")
+  if (ed.unmotivatedBlankPages === 0 || ed.overflowPages === 0) {
+    warn(`Edition manifest rapporterar 0 tomsidor/överflöde utan faktisk DOM-geometrikontroll; ska vara 'not-run' tills A4/A6 körts.`);
   }
-  if (ed.unmotivatedBlankPages !== 0 || ed.overflowPages !== 0) {
-    error(`Edition manifest has unmotivatedBlankPages=${ed.unmotivatedBlankPages} or overflowPages=${ed.overflowPages}`);
+  if (!ed.qualityStatus || ed.qualityStatus.layoutGeometry !== "not-run") {
+    warn(`Edition manifest saknar ärlig qualityStatus.layoutGeometry = 'not-run' före A4/A6.`);
   }
 
   const articleSpreadCounts = new Map();
@@ -189,18 +191,16 @@ if (!fs.existsSync(editionManifestPath)) {
         if (sp.articleSpreadIndex) {
           articleSpreadCounts.set(sp.articleId, (articleSpreadCounts.get(sp.articleId) || 0) + 1);
         }
+        if (sp.checks && sp.checks.overflow === "passed") {
+          error(`Spread ${sp.spreadId} still has hardcoded self-reported checks.overflow = 'passed' without DOM measurement.`);
+        }
       }
     }
   }
   if (articleSpreadCounts.size !== 396) {
     error(`Expected 396 paginated articles across the 14 book manifests, found ${articleSpreadCounts.size}`);
   }
-  for (const [artId, count] of articleSpreadCounts.entries()) {
-    if (count !== 3) {
-      error(`Expected 3 spreads (6 pages) for article ${artId} in edition manifest, found ${count}`);
-    }
-  }
-  console.log(`✅ D5 · Slutligt sidmanus validerat: 14 bokmanifest, ${ed.totalSpreads} uppslag (${ed.totalPages} boksidor), 396/396 artiklar (${ed.totalSectionsPreserved} sektioner, ${ed.totalTablesPreserved} tabeller), 0 omotiverade tomsidor, 0 överfulla sidor.`);
+  console.log(`✅ D5 · Sidmanusstatus validerad: 14 bokmanifest, ${ed.totalSpreads} uppslag (${ed.totalPages} boksidor), 396/396 artiklar, layoutGeometry='${ed.qualityStatus?.layoutGeometry || "not-run"}'.`);
 }
 
 // 6. Etapp D6: Samlad revision — Webbapplikation, delningslänkar, tillgänglighet, tangentbordsstyrning och språkattribut
@@ -263,7 +263,7 @@ if (!fs.existsSync(siteHtmlPath) || !fs.existsSync(catalogPath) || !fs.existsSyn
       error(`JavaScript syntax error in site/index.html: ${err.message}`);
     }
   }
-  console.log("✅ D6 · Samlad revision validerad: Delningslänkar (#book+edition+folio+article), localStorage-återupptagning, tangentbordsbläddring (ArrowLeft/Right/Escape), språkmarkering (sv/it), ARIA och prefers-reduced-motion.");
+  console.log("✅ D6 · Grundläggande applikationsstruktur validerad (delningslänkar, localStorage, tangentbordsstyrning, språkmarkering; full interaktions- och geometrikontroll körs i A4–A7).");
 }
 
 console.log("\n=================================");
@@ -272,6 +272,6 @@ if (errors.length > 0) {
   errors.forEach(e => console.error("  - ERROR:", e));
   process.exit(1);
 } else {
-  console.log(`🎉 Samlad design- och utgivningsvalidering LYCKADES! 0 fel, ${warnings.length} varningar.`);
-  console.log("📊 Samtliga etapper D0–D6 verifierade: 14 volymer, 31 moduler, 396 artiklar, 7 layoutprinciper (L01–L07), Startsida v1.2, Bokhylla, Pilot D4 och Slutligt sidmanus D5 (1 247 uppslag / 2 494 boksidor).");
+  console.log(`🎉 Struktur- och registervalidering LYCKADES! 0 fel, ${warnings.length} varningar.`);
+  console.log("📊 Status: D0–D3 struktur verifierad · D4–D6 återöppnade under åtgärdsplan A0–A7 (layoutGeometry='not-run', interaction='not-run', visualReview='not-run', linguisticReview='reopened').");
 }

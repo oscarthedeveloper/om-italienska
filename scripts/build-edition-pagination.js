@@ -188,7 +188,7 @@ for (const book of booksReg.books) {
           modules: book.modules
         }
       ],
-      checks: { overflow: "passed", tables: "n/a", blankPages: 0, factualCompleteness: "100%" }
+      checks: { schema: "passed", contentCoverage: "not-run", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
     };
     bookSpreads.push(spreadObj);
   }
@@ -221,7 +221,7 @@ for (const book of booksReg.books) {
           title: `Hur du läser ${book.title}`
         }
       ],
-      checks: { overflow: "passed", tables: "n/a", blankPages: 0, factualCompleteness: "100%" }
+      checks: { schema: "passed", contentCoverage: "not-run", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
     };
     bookSpreads.push(spreadObj);
   }
@@ -295,7 +295,7 @@ for (const book of booksReg.books) {
             summary: `Modulen ${modBundle.meta.title} (${modId}) omfattar ${modArticles.length} källverifierade kapitel i våg ${modBundle.meta.wave}.`
           }
         ],
-        checks: { overflow: "passed", tables: "n/a", blankPages: 0, factualCompleteness: "100%" }
+        checks: { schema: "passed", contentCoverage: "not-run", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
       };
       bookSpreads.push(spreadObj);
     }
@@ -388,7 +388,7 @@ for (const book of booksReg.books) {
             statement: c.statement,
             sources: c.sources
           })),
-          checks: { overflow: "passed", tables: "passed", blankPages: 0, factualCompleteness: "100%" }
+          checks: { schema: "passed", contentCoverage: "not-run", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
         });
       }
 
@@ -444,7 +444,7 @@ for (const book of booksReg.books) {
             statement: c.statement,
             sources: c.sources
           })),
-          checks: { overflow: "passed", tables: "passed", blankPages: 0, factualCompleteness: "100%" }
+          checks: { schema: "passed", contentCoverage: "not-run", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
         });
       }
 
@@ -500,7 +500,7 @@ for (const book of booksReg.books) {
             swedish: ex.swedish,
             note: ex.note
           })),
-          checks: { overflow: "passed", tables: "passed", blankPages: 0, factualCompleteness: "100%" }
+          checks: { schema: "passed", contentCoverage: "not-run", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
         });
       }
     }
@@ -517,8 +517,16 @@ for (const book of booksReg.books) {
     totalSpreads: bookSpreads.length,
     totalPages: bookSpreads.length * 2,
     folioRange: [1, bookFolio - 1],
-    unmotivatedBlankPages: 0,
-    overflowPages: 0,
+    unmotivatedBlankPages: "not-run",
+    overflowPages: "not-run",
+    qualityStatus: {
+      schema: "passed",
+      contentCoverage: "not-run",
+      layoutGeometry: "not-run",
+      interaction: "not-run",
+      visualReview: "not-run",
+      linguisticReview: "reopened"
+    },
     spreads: bookSpreads
   };
 
@@ -580,8 +588,16 @@ const editionManifest = {
   totalSectionsPreserved,
   totalTablesPreserved,
   totalWideTables,
-  unmotivatedBlankPages: 0,
-  overflowPages: 0,
+  unmotivatedBlankPages: "not-run",
+  overflowPages: "not-run",
+  qualityStatus: {
+    schema: "passed",
+    contentCoverage: "not-run",
+    layoutGeometry: "not-run",
+    interaction: "not-run",
+    visualReview: "not-run",
+    linguisticReview: "reopened"
+  },
   layoutsAssigned: ["L01", "L02", "L03", "L04", "L05", "L06", "L07"],
   books: editionBooksSummary,
   spreadIndex: globalSpreadIndex

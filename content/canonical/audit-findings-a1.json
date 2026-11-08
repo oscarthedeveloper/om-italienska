@@ -1,0 +1,96 @@
+{
+  "buildId": "OI-CANONICAL-A1-7aaf5c54fe0d",
+  "stage": "A1",
+  "generatedAt": "2026-11-08T20:44:03.315Z",
+  "summary": "Spårbar redovisning av schemaadaptrar, grafemkonverteringar, exempelavvikelser och sakkontrollflaggor identifierade i A1.",
+  "claimAdapterSummary": {
+    "totalClaimsNormalized": 1122,
+    "blankSourcesRemaining": 0,
+    "variants": {
+      "variantA_evidenceArray": 696,
+      "variantB_chapterOrSection": 180,
+      "variantC_chapterAndSection": 246
+    }
+  },
+  "exerciseAdapterSummary": {
+    "totalExercisesNormalized": 778,
+    "droppedExercises": 0,
+    "syntheticDistractorsAdded": 0,
+    "types": {
+      "multiple-choice": 758,
+      "fill-in-blank": 8,
+      "error-analysis": 11,
+      "transformation": 1
+    }
+  },
+  "graphemeConversions": [
+    {
+      "contextLabel": "IT-FON-06-S01-P05",
+      "rawTag": "<s>"
+    },
+    {
+      "contextLabel": "IT-FON-06-S01-P05",
+      "rawTag": "<s>"
+    },
+    {
+      "contextLabel": "IT-FON-06-S01-P05",
+      "rawTag": "<z>"
+    }
+  ],
+  "sourceAliasMigrations": [
+    {
+      "context": "claim:IT-MOD-02-C002",
+      "from": "SRC-MAIDEN-ROBUSTELLI-2007",
+      "to": "SRC-MAIDEN-2007"
+    },
+    {
+      "context": "example:IT-MOD-02-EX002",
+      "from": "SRC-MAIDEN-ROBUSTELLI-2007",
+      "to": "SRC-MAIDEN-2007"
+    },
+    {
+      "context": "article:IT-VRB-05",
+      "from": "SRC-MAIDEN-ROBUSTELLI-2007",
+      "to": "SRC-MAIDEN-2007"
+    },
+    {
+      "context": "article:IT-VRB-06",
+      "from": "SRC-MAIDEN-ROBUSTELLI-2007",
+      "to": "SRC-MAIDEN-2007"
+    },
+    {
+      "context": "article:IT-VRB-07",
+      "from": "SRC-MAIDEN-ROBUSTELLI-2007",
+      "to": "SRC-MAIDEN-2007"
+    }
+  ],
+  "exampleDriftFindings": [
+    {
+      "articleId": "IT-MET-01",
+      "exampleId": "IT-MET-01-EX001",
+      "authoredMdx": "Egli non disse alcunché (Standard letterario) vs Lui non ha detto niente (Neostandard comune).",
+      "structuredJson": "Egli non disse nulla (standard letterario) vs Lui non ha detto niente (neostandard parlato).",
+      "resolution": "MDX Sektion 3 använder \"Egli non disse alcunché\" och analyserar uttryckligen \"alcunché\" i den sociolingvistiska analysen; JSON-posten IT-MET-01-EX001 hade \"nulla\". Den författade MDX-lydelsen är vald som kanonisk."
+    }
+  ],
+  "linguisticAuditFlags": [
+    {
+      "articleId": "IT-MET-01",
+      "findingId": "F28",
+      "status": "reopened-for-linguistic-review",
+      "items": [
+        "Exempelavvikelse mellan MDX Sektion 3 (\"Egli non disse alcunché\") och JSON IT-MET-01-EX001 (\"Egli non disse nulla\") identifierad och låst till MDX-lydelsen som kanonisk i A1.",
+        "Generaliseringen i Sektion 1 (\"när alla italienare säger lui\") bör nyanseras efter Berruto (1987) och D'Achille (2010) i A7."
+      ]
+    },
+    {
+      "articleId": "IT-NOM-02",
+      "findingId": "F28",
+      "status": "reopened-for-linguistic-review",
+      "items": [
+        "Tabellen i Sektion 5 listar \"il/la collega\" under ändelsetyp \"-e (övriga)\" trots att singularformen slutar på \"-a\" (nomi maschili/comuni in -a).",
+        "Normpåståendet i Sektion 2 punkt 3 och IT-NOM-02-C003 om feminina yrkestitlar behöver preciseras mot Serianni (1989, Kap. III §31–55), Sabatini (1987) och Robustelli/Crusca (2013)."
+      ]
+    }
+  ]
+}

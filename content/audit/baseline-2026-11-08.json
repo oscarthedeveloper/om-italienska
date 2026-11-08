@@ -1,0 +1,26 @@
+{
+  "baselineId": "AUDIT-BASELINE-2026-11-08",
+  "frozenAt": "2026-11-08T21:24:00+01:00",
+  "inspectedGitCommit": "eff8ef333b57d098e5bdbb98e18a9f5000b78b24",
+  "preservedLocalFiles": ["package-lock.json"],
+  "environment": {
+    "os": "macOS (darwin)",
+    "nodeVersion": "v24.21.0",
+    "shell": "zsh"
+  },
+  "reopenedStages": ["D4", "D5", "D6"],
+  "releaseStatus": "work-in-progress-with-known-blockers",
+  "qualityDimensions": {
+    "schema": "verified-in-A1",
+    "contentCoverage": "verified-in-A1",
+    "layoutGeometry": "not-run",
+    "interaction": "not-run",
+    "visualReview": "not-run",
+    "linguisticReview": "reopened"
+  },
+  "checksumsFile": "content/audit/kallfiler-kontrollsummor.json",
+  "metricsBaselineFile": "content/audit/matdata-baseline.json",
+  "problemRegistryFile": "content/audit/problemregister.json",
+  "reproductionCasesFile": "content/audit/reproduction-cases.json",
+  "historicalReleaseReport": "planning/history/RELEASE-1.0-pre-audit-2026-11-08.md"
+}

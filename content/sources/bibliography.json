@@ -1201,6 +1201,36 @@
       "isbn": "978-8815086754",
       "accessStatus": "consultation-available",
       "notes": "Grundläggande översiktsverk över det italienska språkets externa och interna utveckling från vulgärlatin till modernt riksspråk."
+    },
+    {
+      "sourceId": "SRC-DARDANO-TRIFONE-1997",
+      "type": "book",
+      "title": "La nuova grammatica della lingua italiana",
+      "shortTitle": "Dardano & Trifone 1997",
+      "authors": [
+        "Maurizio Dardano",
+        "Pietro Trifone"
+      ],
+      "year": 1997,
+      "publisher": "Zanichelli",
+      "place": "Bologna",
+      "isbn": "978-8808143341",
+      "accessStatus": "consultation-available",
+      "notes": "Omfattande deskriptiv och pedagogisk referensgrammatik med fokus på modus, tempus och syntaktisk variation i modern italienska."
+    },
+    {
+      "sourceId": "SRC-CINQUE-1988",
+      "type": "article",
+      "title": "On Si Constructions and the Theory of Arb",
+      "shortTitle": "Cinque 1988",
+      "authors": [
+        "Guglielmo Cinque"
+      ],
+      "year": 1988,
+      "publisher": "MIT Press (Linguistic Inquiry 19:4, s. 521–581)",
+      "place": "Cambridge, MA",
+      "accessStatus": "consultation-available",
+      "notes": "Klassisk formell syntaktisk studie av italienskans opersonliga och passiva si-konstruktioner och deras argumentstruktur."
     }
   ]
 }

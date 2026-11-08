@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schemaId": "OM-ITALIENSKA-CANONICAL-SCHEMA-2.0",
+  "version": "2.0.0",
+  "stage": "A1 · En publiceringsmodell och explicita schemaadaptrar",
+  "updatedAt": "2026-11-08T21:36:00+01:00",
+  "description": "Kanonisk schemaspecifikation för Om-Italienska. Skiljer strikt på författad artikeltext (originKind='authored'), strukturerade belägg/övningar/påståenden (originKind='structured') och redaktionella sammanfattningar/index (originKind='editorial-summary'). Förbjuder trunkering (.slice) och tysta reservtexter i läsvyn.",
+  "controlledComponentRegistry": {
+    "allowedBlockComponents": [
+      {
+        "tag": "div",
+        "className": "example-box",
+        "requiredAttributes": ["className"],
+        "optionalAttributes": ["lang"],
+        "allowedChildren": ["p.it-text", "p.sv-text", "div.analysis"],
+        "mappedBlockType": "example-box"
+      }
+    ],
+    "allowedInlineTags": ["strong", "em", "sub", "br"],
+    "graphemeNotationRule": "Vinkelparenteser för ortografiska grafem i FON/ORT (t.ex. <z>, <s>, <c, g>) konverteras deterministiskt till <code class=\"oi-grapheme\">&lt;...&gt;</code>. Alla andra okända HTML/JSX-taggar ger omedelbart valideringsfel."
+  },
+  "blockTypes": {
+    "paragraph": {
+      "idPattern": "^IT-[A-Z]{2,4}-\\d{2}-S\\d{2}-P\\d{2}$",
+      "requiredFields": ["articleId", "sectionId", "blockId", "type", "language", "originKind", "sourceNode", "contentHash", "markdown", "html", "text"]
+    },
+    "heading": {
+      "idPattern": "^IT-[A-Z]{2,4}-\\d{2}-S\\d{2}-H\\d{2}$",
+      "requiredFields": ["articleId", "sectionId", "blockId", "type", "language", "originKind", "sourceNode", "contentHash", "level", "title", "html"]
+    },
+    "blockquote": {
+      "idPattern": "^IT-[A-Z]{2,4}-\\d{2}-S\\d{2}-Q\\d{2}$",
+      "requiredFields": ["articleId", "sectionId", "blockId", "type", "language", "originKind", "sourceNode", "contentHash", "markdown", "html", "text"]
+    },
+    "list": {
+      "idPattern": "^IT-[A-Z]{2,4}-\\d{2}-S\\d{2}-L\\d{2}$",
+      "requiredFields": ["articleId", "sectionId", "blockId", "type", "language", "originKind", "sourceNode", "contentHash", "ordered", "items", "html"]
+    },
+    "table": {
+      "idPattern": "^IT-[A-Z]{2,4}-\\d{2}-S\\d{2}-T\\d{2}$",
+      "requiredFields": ["articleId", "sectionId", "blockId", "type", "language", "originKind", "sourceNode", "contentHash", "headers", "rows", "columnCount", "rowCount", "isWide"]
+    },
+    "code": {
+      "idPattern": "^IT-[A-Z]{2,4}-\\d{2}-S\\d{2}-C\\d{2}$",
+      "requiredFields": ["articleId", "sectionId", "blockId", "type", "language", "originKind", "sourceNode", "contentHash", "codeLanguage", "code"]
+    },
+    "math-display": {
+      "idPattern": "^IT-[A-Z]{2,4}-\\d{2}-S\\d{2}-M\\d{2}$",
+      "requiredFields": ["articleId", "sectionId", "blockId", "type", "language", "originKind", "sourceNode", "contentHash", "expression", "text", "html"]
+    },
+    "example-box": {
+      "idPattern": "^IT-[A-Z]{2,4}-\\d{2}-S\\d{2}-X\\d{2}$",
+      "requiredFields": ["articleId", "sectionId", "blockId", "type", "language", "originKind", "sourceNode", "contentHash", "italian", "swedish", "analysisItems", "html"]
+    }
+  },
+  "structuredAdapters": {
+    "claim": {
+      "idPattern": "^IT-[A-Z]{2,4}-\\d{2}-C\\d{3}$",
+      "supportedInputVariants": [
+        "Variant A: { claimId, articleId, statement, scope, exceptions, status, evidence: [{ sourceId, locator, relation }] }",
+        "Variant B: { claimId, articleId, moduleId, statement, sourceId, chapterOrSection, verificationStatus }",
+        "Variant C: { claimId, articleId, statement, sourceId, chapter, section }"
+      ],
+      "normalizedContract": {
+        "claimId": "string",
+        "articleId": "string",
+        "moduleId": "string",
+        "originKind": "structured",
+        "statement": "string",
+        "scope": "string|null",
+        "exceptions": "string[]",
+        "status": "string",
+        "evidence": [
+          {
+            "sourceId": "string (måste finnas i content/sources/bibliography.json)",
+            "locator": "string",
+            "relation": "supports",
+            "citation": "string (fullständig bibliografisk referens + locator)"
+          }
+        ],
+        "contentHash": "string (sha256)"
+      }
+    },
+    "example": {
+      "idPattern": "^IT-[A-Z]{2,4}-\\d{2}-EX\\d{3}$",
+      "normalizedContract": {
+        "exampleId": "string",
+        "articleId": "string",
+        "moduleId": "string",
+        "originKind": "structured",
+        "claimIds": "string[]",
+        "italian": "string",
+        "swedish": "string",
+        "analysis": "string",
+        "context": "string",
+        "register": "string",
+        "sourceId": "string|null",
+        "contentHash": "string (sha256)"
+      }
+    },
+    "exercise": {
+      "idPattern": "^IT-[A-Z]{2,4}-\\d{2}-E\\d{3}$",
+      "supportedTypes": ["multiple-choice", "error-analysis", "fill-in-blank", "transformation"],
+      "normalizedContract": {
+        "exerciseId": "string",
+        "articleId": "string",
+        "moduleId": "string",
+        "originKind": "structured",
+        "claimIds": "string[]",
+        "type": "multiple-choice|error-analysis|fill-in-blank|transformation",
+        "instruction": "string",
+        "prompt": "string",
+        "options": [
+          {
+            "optionId": "string",
+            "text": "string",
+            "correct": "boolean",
+            "feedback": "string"
+          }
+        ],
+        "solution": "string",
+        "explanation": "string",
+        "contentHash": "string (sha256)"
+      }
+    }
+  },
+  "idMigrationPolicy": {
+    "articleIds": "Bevaras oförändrade (IT-<MOD>-<NN>).",
+    "sectionIds": "Kanoniskt beständiga: <articleId>-S01 .. <articleId>-S10.",
+    "blockIds": "Kanoniskt beständiga per sektion och blocktyp i källordning: <sectionId>-<TYPE_CODE><NN> (P=paragraph, H=heading, Q=blockquote, L=list, T=table, C=code, M=math-display, X=example-box). Bakåtkompatibel mappning från äldre sektionsblock (<articleId>-B001..B010) dokumenteras i legacyBlockMap.",
+    "claimIds": "Samtliga 1 122 claimId bevaras utan trunkering.",
+    "exampleIds": "Samtliga 1 217 exampleId bevaras utan trunkering.",
+    "exerciseIds": "Samtliga 778 exerciseId bevaras utan trunkering."
+  }
+}

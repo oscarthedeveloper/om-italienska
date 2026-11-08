@@ -2,7 +2,7 @@
   "manifestId": "OM-ITALIENSKA-PILOT-D4-1.0",
   "stage": "D4 · Verklig pilot",
   "version": "1.2.0",
-  "generatedAt": "2026-11-08T18:19:47.633Z",
+  "generatedAt": "2026-11-08T20:44:25.428Z",
   "pilotArticleIds": [
     "IT-FON-04",
     "IT-ORT-06",
@@ -141,12 +141,12 @@
         "flowMode": "ordered-node-list-1-to-8"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "n/a",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -217,12 +217,12 @@
         "flowMode": "sequential-steps-1-to-5"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "n/a",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -268,12 +268,12 @@
         "flowMode": "linear-section-header"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "n/a",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -388,12 +388,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -581,12 +581,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -1201,12 +1201,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -1321,12 +1321,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -1477,12 +1477,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -2106,12 +2106,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -2224,12 +2224,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -2455,12 +2455,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -3040,12 +3040,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -3161,12 +3161,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -3357,12 +3357,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -3984,12 +3984,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -4103,12 +4103,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -4289,12 +4289,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -4761,12 +4761,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -4875,12 +4875,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -5063,12 +5063,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -5480,12 +5480,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -5599,12 +5599,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -5797,12 +5797,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -6348,12 +6348,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -6466,12 +6466,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -6649,12 +6649,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -7230,12 +7230,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -7348,12 +7348,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -7554,12 +7554,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -8065,12 +8065,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -8184,12 +8184,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -8341,12 +8341,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -8847,12 +8847,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -8965,12 +8965,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -9121,12 +9121,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -9631,12 +9631,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -9750,12 +9750,12 @@
         "flowMode": "sections-1-to-3-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -9961,12 +9961,12 @@
         "flowMode": "sections-4-to-7-with-expandable-table"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -10484,12 +10484,12 @@
         "flowMode": "examples-then-sections-8-to-10"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -10669,12 +10669,12 @@
         "flowMode": "interleaved-italian-swedish-analysis"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -10830,12 +10830,12 @@
         "flowMode": "sequential-genre-blocks"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     },
     {
@@ -11158,12 +11158,12 @@
         "flowMode": "sections-4-to-10-continuous"
       },
       "checks": {
-        "overflow": "passed",
-        "tables": "passed",
-        "links": "passed",
-        "langTags": "passed",
-        "accessibility": "passed",
-        "factualCompleteness": "100%"
+        "schema": "passed",
+        "contentCoverage": "partial-pilot",
+        "layoutGeometry": "not-run",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
       }
     }
   ]

@@ -4,13 +4,15 @@
   "description": "Om-Italienska — en självständigt författad digital vetenskaplig och pedagogisk referensgrammatik på svenska i ett digitalt bibliotek av levande böcker.",
   "private": true,
   "scripts": {
+    "build:canonical": "node scripts/build-canonical-model.js",
     "build:pilot": "node scripts/build-pilot-pagination.js",
     "build:edition": "node scripts/build-edition-pagination.js",
     "build:site": "node scripts/build-site.js",
-    "build": "node scripts/build-pilot-pagination.js && node scripts/build-edition-pagination.js && node scripts/build-site.js",
+    "build": "node scripts/build-canonical-model.js && node scripts/build-pilot-pagination.js && node scripts/build-edition-pagination.js && node scripts/build-site.js",
     "validate:content": "node scripts/validate-content.js",
+    "validate:canonical": "node scripts/validate-canonical.js",
     "validate:design": "node scripts/validate-design.js",
-    "validate": "node scripts/validate-content.js && node scripts/validate-design.js",
+    "validate": "node scripts/validate-content.js && node scripts/validate-canonical.js && node scripts/validate-design.js",
     "test": "npm run validate"
   },
   "keywords": [

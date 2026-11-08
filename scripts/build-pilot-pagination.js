@@ -243,7 +243,7 @@ function nextFolioPair() {
     ],
     marginalLinks: [],
     reflowRules: { singlePageMode: "split-nodes-with-context-header", flowMode: "ordered-node-list-1-to-8" },
-    checks: { overflow: "passed", tables: "n/a", links: "passed", langTags: "passed", accessibility: "passed", factualCompleteness: "100%" }
+    checks: { schema: "passed", contentCoverage: "partial-pilot", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
   });
 
   const [fLeft2, fRight2] = nextFolioPair();
@@ -278,7 +278,7 @@ function nextFolioPair() {
     ],
     marginalLinks: [],
     reflowRules: { singlePageMode: "steps-1-3-left-4-5-right", flowMode: "sequential-steps-1-to-5" },
-    checks: { overflow: "passed", tables: "n/a", links: "passed", langTags: "passed", accessibility: "passed", factualCompleteness: "100%" }
+    checks: { schema: "passed", contentCoverage: "partial-pilot", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
   });
 
   const [fLeft3, fRight3] = nextFolioPair();
@@ -308,7 +308,7 @@ function nextFolioPair() {
     ],
     marginalLinks: [],
     reflowRules: { singlePageMode: "portal-then-essay", flowMode: "linear-section-header" },
-    checks: { overflow: "passed", tables: "n/a", links: "passed", langTags: "passed", accessibility: "passed", factualCompleteness: "100%" }
+    checks: { schema: "passed", contentCoverage: "partial-pilot", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
   });
 }
 
@@ -416,7 +416,7 @@ for (const artId of PILOT_ARTICLE_IDS) {
       sources: c.sources
     })),
     reflowRules: { singlePageMode: "thesis-first-then-rule", flowMode: "sections-1-to-3-continuous" },
-    checks: { overflow: "passed", tables: "passed", links: "passed", langTags: "passed", accessibility: "passed", factualCompleteness: "100%" }
+    checks: { schema: "passed", contentCoverage: "partial-pilot", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
   });
 
   // --- UPPSLAG 2 (Sektion 4–7, Layout L05 med boktypografiska tabeller) ---
@@ -502,7 +502,7 @@ for (const artId of PILOT_ARTICLE_IDS) {
       sources: c.sources
     })),
     reflowRules: { singlePageMode: "page-by-page-with-scrollable-wide-table", flowMode: "sections-4-to-7-with-expandable-table" },
-    checks: { overflow: "passed", tables: "passed", links: "passed", langTags: "passed", accessibility: "passed", factualCompleteness: "100%" }
+    checks: { schema: "passed", contentCoverage: "partial-pilot", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
   });
 
   // --- UPPSLAG 3 (Vänster: L06 Analyserade italienska exempel; Höger: L05 Sektion 8–10 Svensk kontrast, Övning & Källor) ---
@@ -586,7 +586,7 @@ for (const artId of PILOT_ARTICLE_IDS) {
       note: ex.note
     })),
     reflowRules: { singlePageMode: "l06-left-then-l05-right", flowMode: "examples-then-sections-8-to-10" },
-    checks: { overflow: "passed", tables: "passed", links: "passed", langTags: "passed", accessibility: "passed", factualCompleteness: "100%" }
+    checks: { schema: "passed", contentCoverage: "partial-pilot", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
   });
 }
 
@@ -697,7 +697,7 @@ for (const artId of PILOT_ARTICLE_IDS) {
     ],
     marginalLinks: [],
     reflowRules: { singlePageMode: "text-1-left-text-2-right", flowMode: "interleaved-italian-swedish-analysis" },
-    checks: { overflow: "passed", tables: "passed", links: "passed", langTags: "passed", accessibility: "passed", factualCompleteness: "100%" }
+    checks: { schema: "passed", contentCoverage: "partial-pilot", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
   });
 
   // Uppslag C2: L06 — Text 3 (Journalistik), Text 4 (Förvaltning), Text 5 (Instruktion) & Text 6 (Akademisk essä)
@@ -788,7 +788,7 @@ for (const artId of PILOT_ARTICLE_IDS) {
     ],
     marginalLinks: [],
     reflowRules: { singlePageMode: "page-by-page", flowMode: "sequential-genre-blocks" },
-    checks: { overflow: "passed", tables: "passed", links: "passed", langTags: "passed", accessibility: "passed", factualCompleteness: "100%" }
+    checks: { schema: "passed", contentCoverage: "partial-pilot", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
   });
 
   // Uppslag C3: L05 — Sektion 4–10 av IT-REF-08 (Genretabell, Fördjupning, Kontrastiva exempel, Fallgropar, Svensk kontrast & Källor)
@@ -895,7 +895,7 @@ for (const artId of PILOT_ARTICLE_IDS) {
       sources: c.sources
     })),
     reflowRules: { singlePageMode: "table-left-contrast-right", flowMode: "sections-4-to-10-continuous" },
-    checks: { overflow: "passed", tables: "passed", links: "passed", langTags: "passed", accessibility: "passed", factualCompleteness: "100%" }
+    checks: { schema: "passed", contentCoverage: "partial-pilot", layoutGeometry: "not-run", interaction: "not-run", visualReview: "not-run", linguisticReview: "reopened" }
   });
 }
 
