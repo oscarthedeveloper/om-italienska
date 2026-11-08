@@ -1,0 +1,412 @@
+{
+  "exercises": [
+    {
+      "exerciseId": "IT-ADV-01-Q001",
+      "articleId": "IT-ADV-01",
+      "claimIds": [
+        "IT-ADV-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Adverbets modifieringsfunktion.",
+      "prompt": "I meningen 'Questo esercizio è straordinariamente difficile', vilket ord modifieras av adverbet 'straordinariamente'?",
+      "options": [
+        {
+          "text": "Adjektivet difficile (gradmodifiering)",
+          "correct": true,
+          "feedback": "Korrekt! Adverbet modifierar här direkt adjektivet difficile för att förstärka dess intensitet."
+        },
+        {
+          "text": "Substantivet esercizio",
+          "correct": false,
+          "feedback": "Fel. Substantiv modifieras av adjektiv, inte adverb."
+        },
+        {
+          "text": "Kopulan è",
+          "correct": false,
+          "feedback": "Fel. Adverbet är knutet till predikatsadjektivet difficile."
+        },
+        {
+          "text": "Hela satsen som satsadverbial",
+          "correct": false,
+          "feedback": "Fel. Straordinariamente är här ett rent gradadverb till adjektivet."
+        }
+      ],
+      "solution": "Adjektivet difficile (gradmodifiering)",
+      "explanation": "Ett adverb kan modifiera ett verb, ett adjektiv, ett annat adverb eller en hel sats; här intensifierar det adjektivet 'difficile'."
+    },
+    {
+      "exerciseId": "IT-ADV-01-Q002",
+      "articleId": "IT-ADV-01",
+      "claimIds": [
+        "IT-ADV-01-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Adverbiella lokutioner.",
+      "prompt": "Vilket av följande uttryck klassificeras som en adverbiell lokution (locuzione avverbiale)?",
+      "options": [
+        {
+          "text": "a poco a poco (så småningom / steg för steg)",
+          "correct": true,
+          "feedback": "Korrekt! A poco a poco är en flerordsförbindelse som fungerar syntaktiskt som ett enhetligt adverb."
+        },
+        {
+          "text": "facilmente",
+          "correct": false,
+          "feedback": "Fel. Facilmente är ett enkelt avlett adverb på -mente."
+        },
+        {
+          "text": "spesso",
+          "correct": false,
+          "feedback": "Fel. Spesso är ett primitivt adverb."
+        },
+        {
+          "text": "almeno",
+          "correct": false,
+          "feedback": "Fel. Almeno är ett sammansatt adverb (univerberat)."
+        }
+      ],
+      "solution": "a poco a poco (så småningom / steg för steg)",
+      "explanation": "Fasta flerordskombinationer som fungerar som adverb kallas adverbiella lokutioner (t.ex. a poco a poco, d'un tratto, per caso)."
+    },
+    {
+      "exerciseId": "IT-ADV-02-Q001",
+      "articleId": "IT-ADV-02",
+      "claimIds": [
+        "IT-ADV-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Apokope vid bildning av -mente.",
+      "prompt": "Vilken är den korrekta adverbformen av adjektivet 'regolare'?",
+      "options": [
+        {
+          "text": "regolarmente (med trunkering av -e)",
+          "correct": true,
+          "feedback": "Korrekt! Adjektiv på -le och -re med föregående vokal förlorar slutvokalen -e framför -mente."
+        },
+        {
+          "text": "regolaremente",
+          "correct": false,
+          "feedback": "Fel. Formen utan apokope är agrammatisk."
+        },
+        {
+          "text": "regolaramente",
+          "correct": false,
+          "feedback": "Fel. Regolare är ett tvåändelseadjektiv på -e, inte -o/-a."
+        },
+        {
+          "text": "regolamente",
+          "correct": false,
+          "feedback": "Fel. Stammen får inte förvanskas."
+        }
+      ],
+      "solution": "regolarmente (med trunkering av -e)",
+      "explanation": "Adjektiv på -le och -re som föregås av en vokal trunkeras obligatoriskt före -mente: regolare -> regolarmente, facile -> facilmente."
+    },
+    {
+      "exerciseId": "IT-ADV-02-Q002",
+      "articleId": "IT-ADV-02",
+      "claimIds": [
+        "IT-ADV-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Semantiska restriktioner för -mente.",
+      "prompt": "Varför kan inte adjektivet 'italiano' i betydelsen 'av italiensk nationalitet' bilda adverbet '*italianamente' i standardprosa?",
+      "options": [
+        {
+          "text": "Därför att relationsadjektiv och etniska adjektiv inte uttrycker gradbara eller sättsrelaterade egenskaper som kan modifiera en verbhandling",
+          "correct": true,
+          "feedback": "Korrekt! Relationsadjektiv klassificerar referenter snarare än att beskriva hur en handling utförs."
+        },
+        {
+          "text": "Därför att italienska förbjuder adverb med fler än fyra stavelser",
+          "correct": false,
+          "feedback": "Fel. Det finns många långa adverb (t.ex. particolarissimamente)."
+        },
+        {
+          "text": "Därför att ändelsen -mente endast kan fästas på verb",
+          "correct": false,
+          "feedback": "Fel. -mente fästs uteslutande på adjektiv."
+        },
+        {
+          "text": "Därför att ord som slutar på -ano saknar femininform",
+          "correct": false,
+          "feedback": "Fel. Femininformen är italiana."
+        }
+      ],
+      "solution": "Därför att relationsadjektiv och etniska adjektiv inte uttrycker gradbara eller sättsrelaterade egenskaper som kan modifiera en verbhandling",
+      "explanation": "Relationsadjektiv (aggettivi di relazione som italiano, chimico, marittimo) bildar inte sättsadverb på -mente."
+    },
+    {
+      "exerciseId": "IT-ADV-03-Q001",
+      "articleId": "IT-ADV-03",
+      "claimIds": [
+        "IT-ADV-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Invariabilitet hos adverbiella adjektiv.",
+      "prompt": "Vilken form är grammatiskt korrekt i meningen: 'Le ragazze correvano ___ per non perdere il treno'?",
+      "options": [
+        {
+          "text": "forte (oböjd maskulin singularis)",
+          "correct": true,
+          "feedback": "Korrekt! Adverbiella adjektiv är helt oböjliga och står i maskulinum singular oavsett subjektets genus och numerus."
+        },
+        {
+          "text": "forti (pluralis)",
+          "correct": false,
+          "feedback": "Fel. Adverbiella adjektiv böjs inte."
+        },
+        {
+          "text": "forta",
+          "correct": false,
+          "feedback": "Fel. Forta existerar inte på italienska."
+        },
+        {
+          "text": "fortemente obligatoriskt",
+          "correct": false,
+          "feedback": "Fel. Correre forte är en etablerad och idiomatisk kollokation."
+        }
+      ],
+      "solution": "forte (oböjd maskulin singularis)",
+      "explanation": "Adverbiella adjektiv är invariabla i maskulin singularform (correre forte, parlare chiaro)."
+    },
+    {
+      "exerciseId": "IT-ADV-03-Q002",
+      "articleId": "IT-ADV-03",
+      "claimIds": [
+        "IT-ADV-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Idiomatiska adverbiella kollokationer.",
+      "prompt": "Vad betyder det idiomatiska uttrycket 'lavorare sodo'?",
+      "options": [
+        {
+          "text": "Arbeta hårt och ihärdigt",
+          "correct": true,
+          "feedback": "Korrekt! Lavorare sodo betyder att arbeta hårt (där sodo fungerar som adverbiellt adjektiv)."
+        },
+        {
+          "text": "Arbeta långsamt",
+          "correct": false,
+          "feedback": "Fel. Sodo betyder hårt/fast."
+        },
+        {
+          "text": "Arbeta utan lön",
+          "correct": false,
+          "feedback": "Fel. Betydelsen är knuten till ansträngning."
+        },
+        {
+          "text": "Koka ägg hårt",
+          "correct": false,
+          "feedback": "Fel. Uovo sodo är ett hårdkokt ägg, men med verbet lavorare avses hårt arbete."
+        }
+      ],
+      "solution": "Arbeta hårt och ihärdigt",
+      "explanation": "'Lavorare sodo' är en fast italiensk kollokation med adverbiellt adjektiv som betyder att arbeta hårt."
+    },
+    {
+      "exerciseId": "IT-ADV-04-Q001",
+      "articleId": "IT-ADV-04",
+      "claimIds": [
+        "IT-ADV-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Placering i sammansatta tempus.",
+      "prompt": "Var placeras adverbet 'già' mest naturligt i meningen: 'Ho ___ finito ___ il mio lavoro'?",
+      "options": [
+        {
+          "text": "Ho già finito il mio lavoro (mellan hjälpverb och particip)",
+          "correct": true,
+          "feedback": "Korrekt! Aspektuella adverb som già, mai, sempre, appena placeras standardmässigt mellan hjälpverb och particip."
+        },
+        {
+          "text": "Ho finito già il mio lavoro",
+          "correct": false,
+          "feedback": "Fel. Placering efter participet är markerad eller ovanlig i standardnorm."
+        },
+        {
+          "text": "Già ho finito il mio lavoro",
+          "correct": false,
+          "feedback": "Fel. Placering före hjälpverbet ger en ovanlig emfas."
+        },
+        {
+          "text": "Ho finito il mio lavoro già",
+          "correct": false,
+          "feedback": "Fel. Final placering används inte för neutralt già."
+        }
+      ],
+      "solution": "Ho già finito il mio lavoro (mellan hjälpverb och particip)",
+      "explanation": "I sammansatta tempus står adverb som già, mai, sempre och appena regelmässigt mellan auxiliaren och participet."
+    },
+    {
+      "exerciseId": "IT-ADV-04-Q002",
+      "articleId": "IT-ADV-04",
+      "claimIds": [
+        "IT-ADV-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Satsadverbialens syntaktiska ställning.",
+      "prompt": "Vilken typ av adverb är 'purtroppo' i meningen 'Purtroppo, non possiamo venire alla tua festa'?",
+      "options": [
+        {
+          "text": "Satsadverb (avverbio frasale) som uttrycker talarens bedömning av hela propositionen",
+          "correct": true,
+          "feedback": "Korrekt! Purtroppo modifierar inte verbet venire utan uttrycker talarens attityd till hela satsen."
+        },
+        {
+          "text": "Sättsadverb som beskriver hur man inte kan komma",
+          "correct": false,
+          "feedback": "Fel. Purtroppo är inte ett sättsadverb."
+        },
+        {
+          "text": "Gradadverb som modifierar negation",
+          "correct": false,
+          "feedback": "Fel. Purtroppo anger inte mängd eller grad."
+        },
+        {
+          "text": "Rumsadverb",
+          "correct": false,
+          "feedback": "Fel. Det har ingen rumslig betydelse."
+        }
+      ],
+      "solution": "Satsadverb (avverbio frasale) som uttrycker talarens bedömning av hela propositionen",
+      "explanation": "Satsadverb (avverbi frasali / di giudizio) modifierar hela satsens sanningshalt eller uttrycker talarens värdering."
+    },
+    {
+      "exerciseId": "IT-ADV-05-Q001",
+      "articleId": "IT-ADV-05",
+      "claimIds": [
+        "IT-ADV-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Betydelse hos ormai.",
+      "prompt": "Vad uttrycker tidsadverbet 'ormai' i meningen 'Ormai abbiamo perso il treno'?",
+      "options": [
+        {
+          "text": "Att ett irreversibelt eller slutgiltigt läge har inträtt (vid det här laget / nu är det så)",
+          "correct": true,
+          "feedback": "Korrekt! Ormai markerar att situationen har nått ett faktiskt och oåterkalleligt stadium."
+        },
+        {
+          "text": "Att handlingen kommer att ske om fem minuter",
+          "correct": false,
+          "feedback": "Fel. Framtid uttrycks inte med ormai."
+        },
+        {
+          "text": "Att handlingen sker mycket ofta",
+          "correct": false,
+          "feedback": "Fel. Frekvens uttrycks med spesso."
+        },
+        {
+          "text": "Att handlingen aldrig har inträffat",
+          "correct": false,
+          "feedback": "Fel. Det uttrycks med mai."
+        }
+      ],
+      "solution": "Att ett irreversibelt eller slutgiltigt läge har inträtt (vid det här laget / nu är det så)",
+      "explanation": "'Ormai' (eller oramai) signalerar att en situation eller tidsgräns har passerats definitivt."
+    },
+    {
+      "exerciseId": "IT-ADV-05-Q002",
+      "articleId": "IT-ADV-05",
+      "claimIds": [
+        "IT-ADV-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Betydelsen hos mai i frågor.",
+      "prompt": "Vad betyder meningen 'Hai mai letto Dante'?",
+      "options": [
+        {
+          "text": "Har du någonsin läst Dante?",
+          "correct": true,
+          "feedback": "Korrekt! I jakande frågor betyder mai 'någonsin' (till skillnad från i nekande satser där non... mai betyder 'aldrig')."
+        },
+        {
+          "text": "Varför läser du aldrig Dante?",
+          "correct": false,
+          "feedback": "Fel. Det saknas negation (non) i meningen."
+        },
+        {
+          "text": "Har du redan läst Dante?",
+          "correct": false,
+          "feedback": "Fel. Redan heter già."
+        },
+        {
+          "text": "När läste du Dante?",
+          "correct": false,
+          "feedback": "Fel. När heter quando."
+        }
+      ],
+      "solution": "Har du någonsin läst Dante?",
+      "explanation": "I frågor och jakande hypoteser betyder 'mai' någonsin; med negation (non... mai) betyder det aldrig."
+    },
+    {
+      "exerciseId": "IT-ADV-06-Q001",
+      "articleId": "IT-ADV-06",
+      "claimIds": [
+        "IT-ADV-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Nyansskillnad mellan qui och qua.",
+      "prompt": "Vilken är den allmänt accepterade stilistiska och semantiska skillnaden mellan 'qui' och 'qua'?",
+      "options": [
+        {
+          "text": "'Qui' anger en mer exakt och punktuell plats, medan 'qua' anger ett mer diffust eller approximativt område",
+          "correct": true,
+          "feedback": "Korrekt! Båda betecknar närhet till talaren, men qui är mer preciserat medan qua är mer expansivt/diffust."
+        },
+        {
+          "text": "'Qui' används bara för personer och 'qua' för saker",
+          "correct": false,
+          "feedback": "Fel. Båda är rena rumsadverb."
+        },
+        {
+          "text": "'Qua' är strikt förbjudet i skriftspråk",
+          "correct": false,
+          "feedback": "Fel. Qua är fullt etablerat i både tal och skrift."
+        },
+        {
+          "text": "'Qui' betyder där och 'qua' betyder här",
+          "correct": false,
+          "feedback": "Fel. Båda uttrycker närhet (här)."
+        }
+      ],
+      "solution": "'Qui' anger en mer exakt och punktuell plats, medan 'qua' anger ett mer diffust eller approximativt område",
+      "explanation": "I italiensk deiktisk analys betraktas 'qui' som punktuellt och 'qua' som mer arealt/approximativt."
+    },
+    {
+      "exerciseId": "IT-ADV-06-Q002",
+      "articleId": "IT-ADV-06",
+      "claimIds": [
+        "IT-ADV-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Sammansatta rumsadverb.",
+      "prompt": "Hur bildas det sammansatta rumsadverbet som betyder 'där uppe' på italienska?",
+      "options": [
+        {
+          "text": "lassù (là + su med konsonantfördubbling)",
+          "correct": true,
+          "feedback": "Korrekt! Là + su bildar lassù med raddoppiamento sintattico."
+        },
+        {
+          "text": "quassù",
+          "correct": false,
+          "feedback": "Fel. Quassù betyder 'här uppe' (qua + su)."
+        },
+        {
+          "text": "laggiù",
+          "correct": false,
+          "feedback": "Fel. Laggiù betyder 'där nere' (là + giù)."
+        },
+        {
+          "text": "sottolà",
+          "correct": false,
+          "feedback": "Fel. Denna form existerar inte."
+        }
+      ],
+      "solution": "lassù (là + su med konsonantfördubbling)",
+      "explanation": "'Là + su' univerberas till 'lassù' med fonologisk fördubbling av s och accent på slutvokalen."
+    }
+  ]
+}

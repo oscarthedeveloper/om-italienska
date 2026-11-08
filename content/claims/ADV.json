@@ -1,0 +1,166 @@
+{
+  "claims": [
+    {
+      "claimId": "IT-ADV-01-C001",
+      "articleId": "IT-ADV-01",
+      "moduleId": "ADV",
+      "statement": "Italienska adverb (avverbi) bildar en invariabel ordklass som modifierar verb (corre velocemente), adjektiv (molto bello), andra adverb (troppo tardi) eller en hel propositionell sats (fortunatamente siamo arrivati).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §1–10",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-01-C002",
+      "articleId": "IT-ADV-01",
+      "moduleId": "ADV",
+      "statement": "Adverben indelas semantiskt i sättsadverb (modo), tidsadverb (tempo), rumsadverb (luogo), gradadverb (quantità), sats- och modaladverb (giudizio/frasali) samt interrogativa och fokuserande partiklar.",
+      "sourceId": "SRC-TRECCANI-AVVERBIO",
+      "chapterOrSection": "Voce enciclopedica 'Avverbio'",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-01-C003",
+      "articleId": "IT-ADV-01",
+      "moduleId": "ADV",
+      "statement": "Morfologiskt indelas adverb i enkla/primitiva (bene, male, già, mai), härledda (adjektiv + -mente, substantiv + -oni), sammansatta (almeno, dappertutto) och flerordiga adverbiella uttryck (locuzioni avverbiali: a poco a poco, d'un tratto).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. V, s. 430–445",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-02-C001",
+      "articleId": "IT-ADV-02",
+      "moduleId": "ADV",
+      "statement": "Adverb på -mente bildas produktivt från adjektivets femininform i singularis (chiaro -> chiaramente; rapido -> rapidamente) eller från tvåändelseadjektiv på -e (forte -> fortemente; veloce -> velocemente).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §11–18",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-02-C002",
+      "articleId": "IT-ADV-02",
+      "moduleId": "ADV",
+      "statement": "Adjektiv som slutar på -le eller -re med föregående vokal genomgår obligatorisk apokope (trunkering av slutsilbans -e) före suffixet -mente (facile -> facilmente; fedele -> fedelmente; regolare -> regolarmente).",
+      "sourceId": "SRC-TRECCANI-AVVERBIO",
+      "chapterOrSection": "Voce 'Avverbio', formazione in -mente",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-02-C003",
+      "articleId": "IT-ADV-02",
+      "moduleId": "ADV",
+      "statement": "Relationsadjektiv (aggettivi relazionali som chimico, italiano, statale) och rena färgadjektiv (rosso, verde) bildar i regel inte adverb på -mente på grund av semantiska restriktioner mot modal modifiering.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 8 'Gli avverbi', s. 205–212",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-03-C001",
+      "articleId": "IT-ADV-03",
+      "moduleId": "ADV",
+      "statement": "Italienska tillåter frekvent användning av adjektiv i oböjd maskulin singularform som rena adverb (aggettivi avverbiali) i fasta verbala kollokationer (parlare chiaro, correre forte, costare caro, lavorare sodo).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §19–24",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-03-C002",
+      "articleId": "IT-ADV-03",
+      "moduleId": "ADV",
+      "statement": "Adverbiella adjektiv är syntaktiskt helt invariabla och kongruerar varken i genus eller numerus med satsens subjekt eller objekt (Le ragazze parlano piano; Queste scarpe costano caro).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 8, s. 213–216",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-03-C003",
+      "articleId": "IT-ADV-03",
+      "moduleId": "ADV",
+      "statement": "Adverbiella adjektiv uppfattas stilistiskt som mer idiomatiska, expressiva och direkta i tal och ledig skrift än motsvarande härledda adverb på -mente (parlare chiaro föredras framför parlare chiaramente i spontant tal).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. V, s. 450–458",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-04-C001",
+      "articleId": "IT-ADV-04",
+      "moduleId": "ADV",
+      "statement": "I sammansatta tempus placeras specifika högfrekventa tids- och aspektadverb (già, mai, sempre, più, appena) obligatoriskt eller företrädesvis mellan hjälpverbet och perfektparticipet (ho già mangiato, non ho mai visto).",
+      "sourceId": "SRC-CINQUE-1999",
+      "chapterOrSection": "Cap. 1 'The positions of adverbs in the IP', s. 11–32",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-04-C002",
+      "articleId": "IT-ADV-04",
+      "moduleId": "ADV",
+      "statement": "Sättsadverb placeras standardmässigt direkt efter det finita huvudverbet i enkla tempus (Maria corre velocemente) eller efter participet i sammansatta tempus (Maria ha corso velocemente).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §55–65",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-04-C003",
+      "articleId": "IT-ADV-04",
+      "moduleId": "ADV",
+      "statement": "Satsadverb (avverbi frasali som probabilmente, purtroppo, fortunatamente) besitter flexibel placering och kan inta satsens absoluta initiala eller finala periferi, ofta avgränsade med intonationspaus och kommatecken.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, Cap. V, s. 460–475",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-05-C001",
+      "articleId": "IT-ADV-05",
+      "moduleId": "ADV",
+      "statement": "Aspektuella tidsadverb kodar fasförändringar: già markerar att handlingen fullbordats tidigare än väntat, ancora markerar fortgående kontinuitet, och appena markerar omedelbar temporal närhet.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §25–35",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-05-C002",
+      "articleId": "IT-ADV-05",
+      "moduleId": "ADV",
+      "statement": "Tidsadverbet ormai (eller oramai) signalerar en irreversibel eller definitiv förändring i tillstånd vid en given referenstidpunkt (ormai è troppo tardi per cambiare programma).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 8, s. 218–222",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-05-C003",
+      "articleId": "IT-ADV-05",
+      "moduleId": "ADV",
+      "statement": "Adverbet mai fungerar i nekande satser tillsammans med non som negation (non... mai = aldrig), men i jakande eller interrogativa satser betyder mai 'någonsin' (Sei mai stato a Roma?).",
+      "sourceId": "SRC-TRECCANI-AVVERBIO",
+      "chapterOrSection": "Voce 'Avverbi di tempo', uso di mai",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-06-C001",
+      "articleId": "IT-ADV-06",
+      "moduleId": "ADV",
+      "statement": "Italienska har ett tvåledat deiktiskt rumssystem för närhet (qui/qua = nära talaren) och distans (lì/là = avlägset från talaren), där qui/lì anger mer precisa och punktuella platser och qua/là mer diffusa områden.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. IX, §36–45",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-06-C002",
+      "articleId": "IT-ADV-06",
+      "moduleId": "ADV",
+      "statement": "Rumsadverb kan bilda sammansatta förstärkningar med vertikala adverb (lassù = là su; laggiù = là giù; quassù = qua su; quaggiù = qua giù) för att specificera både horisontellt och vertikalt avstånd.",
+      "sourceId": "SRC-TRECCANI-AVVERBIO",
+      "chapterOrSection": "Voce 'Avverbi di luogo'",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-ADV-06-C003",
+      "articleId": "IT-ADV-06",
+      "moduleId": "ADV",
+      "statement": "Rumsadverb ersätts pronominellt i satsen av den lokativa klitikan ci, vilken syntaktiskt övertar referensen till platsen eller riktningen (Vieni a casa? - Sì, ci vengo subito).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. II, s. 440–450",
+      "verificationStatus": "verified"
+    }
+  ]
+}

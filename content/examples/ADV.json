@@ -1,0 +1,166 @@
+{
+  "examples": [
+    {
+      "exampleId": "IT-ADV-01-EX001",
+      "articleId": "IT-ADV-01",
+      "moduleId": "ADV",
+      "italian": "Marco parla correntemente l'italiano e legge molto volentieri la poesia.",
+      "swedish": "Marco talar flytande italienska och läser mycket gärna poesi.",
+      "context": "Sättsadverb correntemente och modiferande gradadverb molto före volentieri.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-01-EX002",
+      "articleId": "IT-ADV-01",
+      "moduleId": "ADV",
+      "italian": "Fortunatamente, siamo riusciti a prendere l'ultimo treno della sera.",
+      "swedish": "Lyckligtvis lyckades vi hinna med kvällens sista tåg.",
+      "context": "Satsadverb fortunatamente som modifierar hela propositionen.",
+      "sourceId": "SRC-TRECCANI-AVVERBIO"
+    },
+    {
+      "exampleId": "IT-ADV-01-EX003",
+      "articleId": "IT-ADV-01",
+      "moduleId": "ADV",
+      "italian": "Gli operai hanno completato il restauro a poco a poco durante l'inverno.",
+      "swedish": "Arbetarna slutförde renoveringen så småningom under vintern.",
+      "context": "Flerordsförbindelse (locuzione avverbiale) a poco a poco.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-ADV-02-EX001",
+      "articleId": "IT-ADV-02",
+      "moduleId": "ADV",
+      "italian": "Ha spiegato chiaramente tutte le regole grammaticali più complesse.",
+      "swedish": "Hon förklarade tydligt alla de mest komplexa grammatiska reglerna.",
+      "context": "Adverb på -mente bildat från femininum chiara + mente.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-02-EX002",
+      "articleId": "IT-ADV-02",
+      "moduleId": "ADV",
+      "italian": "Gli studenti hanno superato facilmente l'esame di linguistica generale.",
+      "swedish": "Studenterna klarade lätt tentamen i allmän lingvistik.",
+      "context": "Apokope vid adjektiv på -le: facile -> facilmente.",
+      "sourceId": "SRC-TRECCANI-AVVERBIO"
+    },
+    {
+      "exampleId": "IT-ADV-02-EX003",
+      "articleId": "IT-ADV-02",
+      "moduleId": "ADV",
+      "italian": "Il professore ha parlato onestamente e sinceramente con tutti noi.",
+      "swedish": "Professorn talade ärligt och uppriktigt med oss alla.",
+      "context": "Samordning av två adverb på -mente i modernt standardspråk.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-ADV-03-EX001",
+      "articleId": "IT-ADV-03",
+      "moduleId": "ADV",
+      "italian": "Per favore, parlate chiaro e dite tutta la verità senza esitazioni.",
+      "swedish": "Var snälla och tala tydligt och säg hela sanningen utan tvekan.",
+      "context": "Adverbiellt adjektiv chiaro i fast kollokation parlare chiaro.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-03-EX002",
+      "articleId": "IT-ADV-03",
+      "moduleId": "ADV",
+      "italian": "Le ragazze correvano forte per non perdere la coincidenza del treno.",
+      "swedish": "Flickorna sprang fort för att inte missa tåganslutningen.",
+      "context": "Adverbiellt adjektiv forte förblir oböjt trots pluralt feminint subjekt.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-ADV-03-EX003",
+      "articleId": "IT-ADV-03",
+      "moduleId": "ADV",
+      "italian": "Questi errori di valutazione sono costati molto caro a tutta l'azienda.",
+      "swedish": "Dessa felbedömningar har stått hela företaget mycket dyrt.",
+      "context": "Adverbiellt adjektiv caro med verbet costare.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-ADV-04-EX001",
+      "articleId": "IT-ADV-04",
+      "moduleId": "ADV",
+      "italian": "Abbiamo già completato la prima parte del nostro programma di lavoro.",
+      "swedish": "Vi har redan slutfört den första delen av vårt arbetsprogram.",
+      "context": "Adverbet già placeras mellan hjälpverbet abbiamo och participet completato.",
+      "sourceId": "SRC-CINQUE-1999"
+    },
+    {
+      "exampleId": "IT-ADV-04-EX002",
+      "articleId": "IT-ADV-04",
+      "moduleId": "ADV",
+      "italian": "Non ho mai visitato la splendida città di Venezia in primavera.",
+      "swedish": "Jag har aldrig besökt den fantastiska staden Venedig om våren.",
+      "context": "Adverbet mai placeras mellan ho och visitato.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-04-EX003",
+      "articleId": "IT-ADV-04",
+      "moduleId": "ADV",
+      "italian": "Probabilmente, domani ci sarà una decisione definitiva del consiglio.",
+      "swedish": "Förmodligen kommer det ett slutgiltigt beslut från styrelsen i morgon.",
+      "context": "Satsadverb probabilmente i initial position i periferin.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-ADV-05-EX001",
+      "articleId": "IT-ADV-05",
+      "moduleId": "ADV",
+      "italian": "Non ho ancora ricevuto la risposta ufficiale che stavo aspettando.",
+      "swedish": "Jag har ännu inte fått det officiella svar som jag väntade på.",
+      "context": "Ancora i nekande sats uttrycker ännu inte fullbordad handling.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-05-EX002",
+      "articleId": "IT-ADV-05",
+      "moduleId": "ADV",
+      "italian": "Ormai è troppo tardi per annullare la prenotazione dell'albergo.",
+      "swedish": "Vid det här laget är det redan för sent att avboka hotellbokningen.",
+      "context": "Ormai signalerar irreversibelt inträtt läge.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-ADV-05-EX003",
+      "articleId": "IT-ADV-05",
+      "moduleId": "ADV",
+      "italian": "Sei mai andato a sciare sulle Dolomiti d'inverno?",
+      "swedish": "Har du någonsin åkt skidor i Dolomiterna på vintern?",
+      "context": "Mai i jakande fråga betyder någonsin.",
+      "sourceId": "SRC-TRECCANI-AVVERBIO"
+    },
+    {
+      "exampleId": "IT-ADV-06-EX001",
+      "articleId": "IT-ADV-06",
+      "moduleId": "ADV",
+      "italian": "Vieni qui subito e siediti qua vicino a me.",
+      "swedish": "Kom hit genast och sätt dig här nära mig.",
+      "context": "Deiktiska rumsadverb qui och qua för närhet till talaren.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-ADV-06-EX002",
+      "articleId": "IT-ADV-06",
+      "moduleId": "ADV",
+      "italian": "Guarda quel bellissimo castello antico lassù sulla collina.",
+      "swedish": "Titta på det där vackra gamla slottet där uppe på kullen.",
+      "context": "Sammansatt orienteringsadverb lassù (là + su).",
+      "sourceId": "SRC-TRECCANI-AVVERBIO"
+    },
+    {
+      "exampleId": "IT-ADV-06-EX003",
+      "articleId": "IT-ADV-06",
+      "moduleId": "ADV",
+      "italian": "Ti piace andare a Roma? - Sì, ci vado ogni volta che posso.",
+      "swedish": "Gillar du att åka till Rom? - Ja, jag åker dit varje gång jag kan.",
+      "context": "Pronominalisering av rumsadverbial med klitiska ci.",
+      "sourceId": "SRC-GGIC"
+    }
+  ]
+}
