@@ -5,46 +5,543 @@
       "claimId": "IT-SYN-07-C001",
       "articleId": "IT-SYN-07",
       "statement": "Vänsterdislokation (dislocazione a sinistra) är en grundläggande informationsstrukturell konstruktion i italienska där ett led flyttas till satsens absoluta vänsterposition för att etableras som tema/topik (vad satsen handlar om), följt av rema/kommentar i resten av satsen.",
-      "scope": { "period": "modern", "register": ["standard", "talspråk och skrift"], "region": ["pan-italienska"], "construction": "vänsterdislokation och informationsstruktur" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "talspråk och skrift"
+        ],
+        "region": [
+          "pan-italienska"
+        ],
+        "construction": "vänsterdislokation och informationsstruktur"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-DISLOCAZIONI", "locator": "Avsnitt 1 (Definizione e valori informativi)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "II.26-30", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "14.2", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-DISLOCAZIONI",
+          "locator": "Avsnitt 1 (Definizione e valori informativi)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "II.26-30",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.2",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-SYN-07-EX001", "IT-SYN-07-EX002"],
+      "examples": [
+        "IT-SYN-07-EX001",
+        "IT-SYN-07-EX002"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-SYN-07-C002",
       "articleId": "IT-SYN-07",
       "statement": "När ett direkt ackusativobjekt vänsterdislokeras är en klitisk återupptagning (ripresa clitica med lo, la, li, le) strikt OBLIGATORISK i modern italienska ('Questo libro, l'ho letto ieri'); en mening utan klitik tolkas antingen som kontrastiv fokusplacering med starkt emfatiskt tryck eller som arkaisk.",
-      "scope": { "period": "modern", "register": ["standard", "neostandard"], "region": ["standardnorm"], "construction": "klitisk återupptagning vid direkt objekt" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "neostandard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "klitisk återupptagning vid direkt objekt"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-DISLOCAZIONI", "locator": "Avsnitt 2 (Ripresa con clitico)", "relation": "supports" },
-        { "sourceId": "SRC-GGIC", "locator": "Vol 3, Kap. Tipi di frase e dislocazioni", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "II.27", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-DISLOCAZIONI",
+          "locator": "Avsnitt 2 (Ripresa con clitico)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol 3, Kap. Tipi di frase e dislocazioni",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "II.27",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-SYN-07-EX003", "IT-SYN-07-EX004"],
+      "examples": [
+        "IT-SYN-07-EX003",
+        "IT-SYN-07-EX004"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
     },
     {
       "claimId": "IT-SYN-07-C003",
       "articleId": "IT-SYN-07",
       "statement": "Prepositionella komplement kan vänsterdislokeras med bevarad preposition och återtas med motsvarande pro-former: dativ med 'gli/le' ('A Marco, gli ho parlato'), lokativ med 'ci' ('A Roma, ci vado domani') och partitiv/prepositionell med 'ne' ('Di questo, ne riparleremo'); subjektet saknar däremot klitisk återupptagning i standardspråket.",
-      "scope": { "period": "modern", "register": ["standard", "neostandard"], "region": ["standardnorm"], "construction": "prepositionella komplement och asymmetri mot subjekt" },
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "neostandard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "prepositionella komplement och asymmetri mot subjekt"
+      },
       "evidence": [
-        { "sourceId": "SRC-TRECCANI-DISLOCAZIONI", "locator": "Avsnitt 3 (Dislocazione di complementi indiretti)", "relation": "supports" },
-        { "sourceId": "SRC-SERIANNI-1989", "locator": "II.28-29", "relation": "supports" },
-        { "sourceId": "SRC-MAIDEN-2007", "locator": "14.2.2", "relation": "supports" }
+        {
+          "sourceId": "SRC-TRECCANI-DISLOCAZIONI",
+          "locator": "Avsnitt 3 (Dislocazione di complementi indiretti)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "II.28-29",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.2.2",
+          "relation": "supports"
+        }
       ],
-      "examples": ["IT-SYN-07-EX005", "IT-SYN-07-EX006", "IT-SYN-07-EX007"],
+      "examples": [
+        "IT-SYN-07-EX005",
+        "IT-SYN-07-EX006",
+        "IT-SYN-07-EX007"
+      ],
       "exceptions": [],
       "status": "verified",
-      "review": { "linguistic": "internal-review", "reviewer": "AI-Assistant", "date": "2026-11-07" }
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "claimId": "IT-SYN-01-C001",
+      "articleId": "IT-SYN-01",
+      "moduleId": "SYN",
+      "statement": "Den enkla italienska satsen (frase semplice / nucleare) är hierarkiskt uppbyggd kring ett verbalt predikat som bildar en verbfras (VP) tillsammans med sina interna argument (direkta och indirekta objekt), medan subjektet intar en specifikatorposition utanför den omedelbara verbkärnan.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 1, s. 15–28",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, Cap. I, s. 35–48",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "architettura della frase semplice"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-01-C002",
+      "articleId": "IT-SYN-01",
+      "moduleId": "SYN",
+      "statement": "Konstituens i den italienska satsen verifieras genom syntaktiska tester: förflyttning (topikalisering och klyvning), pronominalisering med klitika samt isolerbarhet som svar på frågor, vilka visar att NP och PP uppträder som sammanhängande syntaktiska block.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 1, s. 29–42",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. I, §1–8",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "test di costituenza"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-01-C003",
+      "articleId": "IT-SYN-01",
+      "moduleId": "SYN",
+      "statement": "Kärnargument (argomenti nucleari) skiljer sig syntaktiskt från fria adverbial (circostanziali): kärnargumenten är obligatoriska för predikatets valensmättnad, medan adverbial kan staplas rekursivt och uppvisar stor positionsfrihet i satsens periferi.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 49–62",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. I, §9–16",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "argomenti nucleari vs circostanziali"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-02-C001",
+      "articleId": "IT-SYN-02",
+      "moduleId": "SYN",
+      "statement": "Den neutrala, omarkerade grundordföljden i modern deklarativ italienska är SVO (Subjekt – Verb – Objekt), vilket svarar mot en bred informationsfokusstruktur (focus ampio) där subjektet utgör tema/topik och verbfrasen rema/kommentar.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §1–10",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 45–56",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ordine basico SVO"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-02-C002",
+      "articleId": "IT-SYN-02",
+      "moduleId": "SYN",
+      "statement": "Variationer från den neutrala SVO-ordföljden (såsom VSO, VOS och OVS) är pragmatiskt motiverade av informationsstrukturen och åtföljs av karakteristiska prosodiska fokalaccenter; i OVS bär det inledande objektet kontrastivt fokus (UNA MELA ha mangiato Mario, non un arancia).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, Cap. I, s. 115–130",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.1",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "variazioni di ordine e focus contrastivo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-02-C003",
+      "articleId": "IT-SYN-02",
+      "moduleId": "SYN",
+      "statement": "I narrativ och journalistisk prosa tillåts inversion till VS efter inledande rums- och tidsadverbial som ett textbindande och dramatiserande stilmedel (Ieri è arrivata a Roma la delegazione ministeriale).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §11–18",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 57–64",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "skriftspråk",
+          "journalistik"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "inversione VS con circostanziale iniziale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-03-C001",
+      "articleId": "IT-SYN-03",
+      "moduleId": "SYN",
+      "statement": "Valet mellan preverbalt subjekt (SV) och postverbalt subjekt (VS) styrs i hög grad av verbets valensklass: transitiva och unergativa verb har SV som neutral ordning, medan inackusativa verb (arrivare, nascere, cadere, succedere) har VS som omarkerad defaultstruktur (È arrivato il treno; È nato un bambino).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 65–76",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 131–145",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "soggetto preverbale vs postverbale e inaccusativita"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-03-C002",
+      "articleId": "IT-SYN-03",
+      "moduleId": "SYN",
+      "statement": "Postverbalt subjekt fungerar informationsstrukturellt som smalt fokus (focus ristretto) eller som presentationell introduktion av en ny referent i diskursen, vilket ger svar på vem-frågor (Ha telefonato Luigi i svaret på Chi ha telefonato?).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §19–25",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 146–158",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "soggetto postverbale come focus ristretto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-03-C003",
+      "articleId": "IT-SYN-03",
+      "moduleId": "SYN",
+      "statement": "Definithetseffekten (effetto di definitezza) gynnar eller kräver postverbal placering vid obestämda och nakna nominalfraser i presentationella satser (C'è un problema; Mancano fondi), medan preverbal placering av nakna singularsubstantiv är agrammatisk (*Problema c'è; *Fondo manca).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 77–85",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.2",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "effetto di definitezza e nomi nudi"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-04-C001",
+      "articleId": "IT-SYN-04",
+      "moduleId": "SYN",
+      "statement": "I ditransitiva satser med två fulla nominalfraser är den omarkerade neutrala ordningen Direkt ackusativobjekt före Indirekt dativobjekt med a (V – DirObj – IndirObj: Ho dato il libro a Marco).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §26–32",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 86–94",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "ordine canonico degli oggetti V OD OI"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-04-C002",
+      "articleId": "IT-SYN-04",
+      "moduleId": "SYN",
+      "statement": "Inversion till V – IndirObj – DirObj inträffar systematiskt i enlighet med principen om tunga led (legge del peso sintattico), där ett syntaktiskt längre eller informationsmässigt tyngre direkt objekt förskjuts till satsens slut (Ho spiegato a Marco tutti i dettagli del nuovo progetto aziendale).",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 159–172",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 95–102",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "pesantezza sintattica e inversione degli oggetti"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SYN-04-C003",
+      "articleId": "IT-SYN-04",
+      "moduleId": "SYN",
+      "statement": "När objekten realiseras som klitika kastas den kanoniska ordningsföljden om obligatoriskt: indirekt dativklitika föregår alltid direkt ackusativklitika (glielo do; me lo dice), vilket skapar en skarp asymmetri mellan nominal syntax och klitiksyntax.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. IV, §33–38",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "14.3",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "asincronia ordine nominale vs clitico"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

@@ -4,7 +4,9 @@
     {
       "exampleId": "IT-SYN-07-EX001",
       "articleId": "IT-SYN-07",
-      "claimIds": ["IT-SYN-07-C001"],
+      "claimIds": [
+        "IT-SYN-07-C001"
+      ],
       "italian": "Il caffè, lo prendo senza zucchero.",
       "swedish": "Kaffet, det dricker (tar) jag utan socker.",
       "analysis": "Il caffè (dislokerat tema till vänster), lo (klitisk ackusativåterupptagning), prendo senza zucchero (rema).",
@@ -12,12 +14,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-DISLOCAZIONI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-SYN-07-EX002",
       "articleId": "IT-SYN-07",
-      "claimIds": ["IT-SYN-07-C001"],
+      "claimIds": [
+        "IT-SYN-07-C001"
+      ],
       "italian": "A casa, ci torno solo per il fine settimana.",
       "swedish": "Hem (till huset), dit återvänder jag bara till helgen.",
       "analysis": "A casa (dislokerat lokativt komplement), ci (klitisk lokativ pro-form).",
@@ -25,12 +33,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-SYN-07-EX003",
       "articleId": "IT-SYN-07",
-      "claimIds": ["IT-SYN-07-C002"],
+      "claimIds": [
+        "IT-SYN-07-C002"
+      ],
       "italian": "Queste lettere, le ho spedite stamattina presto.",
       "swedish": "Dessa brev, dem postade jag tidigt i morse.",
       "analysis": "le ho spedite: ackusativklitiken le är obligatorisk för att återuppta queste lettere; participet spedite kongruerar i feminin plural.",
@@ -38,12 +52,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-DISLOCAZIONI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-SYN-07-EX004",
       "articleId": "IT-SYN-07",
-      "claimIds": ["IT-SYN-07-C002"],
+      "claimIds": [
+        "IT-SYN-07-C002"
+      ],
       "italian": "IL PANE ho comprato, non i biscotti!",
       "swedish": "BRÖD köpte jag, inte kex!",
       "analysis": "Ingen klitik återupptar il pane; meningen är inte en vänsterdislokation utan en kontrastiv fokalisation med starkt tryck på IL PANE.",
@@ -51,12 +71,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-GGIC",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-SYN-07-EX005",
       "articleId": "IT-SYN-07",
-      "claimIds": ["IT-SYN-07-C003"],
+      "claimIds": [
+        "IT-SYN-07-C003"
+      ],
       "italian": "A Marco, gli ho già spiegato tutto ieri sera.",
       "swedish": "För Marco (till Marco), för honom förklarade jag redan allting igår kväll.",
       "analysis": "A Marco ... gli: dativåterupptagning med gli; fullt etablerat i samtida italienska som tematisk markör.",
@@ -64,12 +90,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-SYN-07-EX006",
       "articleId": "IT-SYN-07",
-      "claimIds": ["IT-SYN-07-C003"],
+      "claimIds": [
+        "IT-SYN-07-C003"
+      ],
       "italian": "Di questo argomento, ne parleremo diffusamente alla prossima riunione.",
       "swedish": "Om detta ämne, om det ska vi tala ingående vid nästa möte.",
       "analysis": "Di questo argomento ... ne: prepositionskomplement inlett med di återtas med klitiken ne.",
@@ -77,12 +109,18 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-MAIDEN-2007",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
     },
     {
       "exampleId": "IT-SYN-07-EX007",
       "articleId": "IT-SYN-07",
-      "claimIds": ["IT-SYN-07-C003"],
+      "claimIds": [
+        "IT-SYN-07-C003"
+      ],
       "italian": "Mio padre, è arrivato ieri con il treno delle cinque.",
       "swedish": "Min far, han kom igår med femtåget.",
       "analysis": "Subjektet Mio padre dislokeras till vänster med intonatorisk paus, men utan subjektsklitik (standardspråket saknar subjektsklitiker).",
@@ -90,7 +128,179 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-TRECCANI-DISLOCAZIONI",
-      "review": { "status": "reviewed", "reviewer": "internal-model", "date": "2026-11-07" }
+      "review": {
+        "status": "reviewed",
+        "reviewer": "internal-model",
+        "date": "2026-11-07"
+      }
+    },
+    {
+      "exampleId": "IT-SYN-01-EX001",
+      "articleId": "IT-SYN-01",
+      "claimIds": [
+        "IT-SYN-01-C001"
+      ],
+      "italian": "Il professore di linguistica ha spiegato la teoria della sintassi agli studenti.",
+      "swedish": "Språkvetenskapsprofessorn förklarade syntaxteorin för studenterna.",
+      "analysis": "Il professore di linguistica: subjekt-NP; ha spiegato: finit predikat; la teoria della sintassi: direkt objekt; agli studenti: indirekt objekt.",
+      "context": "Klassisk flerledssats med kärnargument och fullständig hierarki.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-01-EX002",
+      "articleId": "IT-SYN-01",
+      "claimIds": [
+        "IT-SYN-01-C002"
+      ],
+      "italian": "È stato proprio a Marco che il direttore ha consegnato le chiavi dell'ufficio.",
+      "swedish": "Det var just till Marco som direktören lämnade över kontorsnycklarna.",
+      "analysis": "Klyvningstest (frase scissa) bevisar att prepositionsfrasen a Marco fungerar som ett självständigt syntaktiskt konstituent.",
+      "context": "Konstituenstest via klyvningssats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-01-EX003",
+      "articleId": "IT-SYN-01",
+      "claimIds": [
+        "IT-SYN-01-C003"
+      ],
+      "italian": "L'anno scorso i nostri cugini hanno ristrutturato la casa in campagna con grande cura.",
+      "swedish": "Förra året renoverade våra kusiner huset på landet med stor omsorg.",
+      "analysis": "L'anno scorso (temporal) och con grande cura (modal) är perifera fria adverbial som kan flyttas utan att satsens grammatikalitet påverkas.",
+      "context": "Fria adverbials positionsfrihet i periferin.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-02-EX001",
+      "articleId": "IT-SYN-02",
+      "claimIds": [
+        "IT-SYN-02-C001"
+      ],
+      "italian": "I ricercatori hanno pubblicato i risultati dello studio su una prestigiosa rivista scientifica.",
+      "swedish": "Forskarna publicerade studiens resultat i en prestigefylld vetenskaplig tidskrift.",
+      "analysis": "Kanonisk SVO-ordföljd med bred fokus (focus ampio): Subjekt (I ricercatori) + Verb (hanno pubblicato) + Objekt (i risultati).",
+      "context": "Neutral kanonisk SVO-ordföljd.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-02-EX002",
+      "articleId": "IT-SYN-02",
+      "claimIds": [
+        "IT-SYN-02-C002"
+      ],
+      "italian": "IL CAFFÈ ha ordinato Marco al bancone, non un cappuccino!",
+      "swedish": "KAFFE beställde Marco i baren, inte en cappuccino!",
+      "analysis": "OVS med inledande kontrastivt fokus på IL CAFFÈ; kräver kraftig fokalaccent och utesluter klitisk återupptagning.",
+      "context": "Kontrastivt fokus i OVS-ordföljd.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-02-EX003",
+      "articleId": "IT-SYN-02",
+      "claimIds": [
+        "IT-SYN-02-C003"
+      ],
+      "italian": "Stamattina è arrivata inaspettatamente la risposta tanto attesa dal ministero.",
+      "swedish": "I morse anlände oväntat det efterlängtade svaret från departementet.",
+      "analysis": "Stilistisk inversion (VS) efter inledande tidsadverbial stamattina i journalistisk prosa.",
+      "context": "Stilistisk subjektinversion i skriven prosa.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-03-EX001",
+      "articleId": "IT-SYN-03",
+      "claimIds": [
+        "IT-SYN-03-C001"
+      ],
+      "italian": "All'improvviso è caduto un vaso di fiori dal terzo piano del palazzo.",
+      "swedish": "Plötsligt föll en blomkruka ner från byggnadens tredje våning.",
+      "analysis": "Cadere är inackusativt: subjektet un vaso di fiori står naturligt postverbalt som neutral basordföljd.",
+      "context": "Omarkerat postverbalt subjekt vid inackusativt verb.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-03-EX002",
+      "articleId": "IT-SYN-03",
+      "claimIds": [
+        "IT-SYN-03-C002"
+      ],
+      "italian": "Chi ha pagato il conto? — Ha pagato Giovanni con la carta di credito.",
+      "swedish": "Vem betalade notan? — Giovanni betalade med kreditkort.",
+      "analysis": "Postverbalt subjekt Giovanni fungerar som smalt identifikatoriskt fokus som svar på frågeordet chi.",
+      "context": "Postverbalt subjekt som svar på vem-fråga.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-03-EX003",
+      "articleId": "IT-SYN-03",
+      "claimIds": [
+        "IT-SYN-03-C003"
+      ],
+      "italian": "In questo ufficio mancano fondi per completare il progetto entro i termini.",
+      "swedish": "På det här kontoret saknas medel för att slutföra projektet inom tidsfristen.",
+      "analysis": "Mancano fondi: det nakna substantivet fondi måste stå postverbalt; *Fondi mancano är agrammatiskt i neutral italienska.",
+      "context": "Definithetseffekt och postverbalt naket substantiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SYN-04-EX001",
+      "articleId": "IT-SYN-04",
+      "claimIds": [
+        "IT-SYN-04-C001"
+      ],
+      "italian": "Lo studente ha restituito il libro preso in prestito alla bibliotecaria.",
+      "swedish": "Studenten lämnade tillbaka den lånade boken till bibliotekarien.",
+      "analysis": "Kanonisk neutral ordning: Verb (ha restituito) + Direkt ackusativobjekt (il libro) + Indirekt dativobjekt (alla bibliotecaria).",
+      "context": "Kanonisk neutral ordning DirObj före IndirObj.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SYN-04-EX002",
+      "articleId": "IT-SYN-04",
+      "claimIds": [
+        "IT-SYN-04-C002"
+      ],
+      "italian": "Il professore ha spiegato agli studenti tutti i passaggi matematici necessari per risolvere il problema.",
+      "swedish": "Professorn förklarade för studenterna alla de matematiska steg som krävdes för att lösa problemet.",
+      "analysis": "Objektinversion (V - IndirObj - DirObj) motiverad av principen om tunga led: det direkta objektet är mycket långt och förskjuts till slutet.",
+      "context": "Objektinversion vid tungt ackusativled.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SYN-04-EX003",
+      "articleId": "IT-SYN-04",
+      "claimIds": [
+        "IT-SYN-04-C003"
+      ],
+      "italian": "Non preoccuparti per quel documento riservato: glielo spedirò prima di mezzogiorno.",
+      "swedish": "Oroa dig inte för det konfidentiella dokumentet: jag skickar det till honom före tolv.",
+      "analysis": "Klitikkomplexet glielo: dativ (glie-) föregår obligatoriskt ackusativ (-lo), rakt motsatt den kanoniska nominala ordningen.",
+      "context": "Asymmetri mellan nominal ordning och klitikordning.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
     }
   ]
 }

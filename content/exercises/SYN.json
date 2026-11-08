@@ -4,14 +4,28 @@
     {
       "exerciseId": "IT-SYN-07-Q001",
       "articleId": "IT-SYN-07",
-      "claimIds": ["IT-SYN-07-C002"],
+      "claimIds": [
+        "IT-SYN-07-C002"
+      ],
       "type": "fill-in-blank",
       "instruction": "Fyll i den obligatoriska klitiska återupptagningen vid vänsterdislokation: 'La pizza, ______ mangio stasera.'",
       "prompt": "La pizza, ______ mangio volentieri stasera.",
       "options": [
-        { "text": "la", "correct": true, "feedback": "Korrekt! När det direkta objektet 'la pizza' dislokeras till vänster är ackusativklitiken 'la' obligatorisk." },
-        { "text": "le", "correct": false, "feedback": "Fel genus/numerus. 'Pizza' är femininum singularis." },
-        { "text": "lo", "correct": false, "feedback": "Fel genus. 'Pizza' är feminint." }
+        {
+          "text": "la",
+          "correct": true,
+          "feedback": "Korrekt! När det direkta objektet 'la pizza' dislokeras till vänster är ackusativklitiken 'la' obligatorisk."
+        },
+        {
+          "text": "le",
+          "correct": false,
+          "feedback": "Fel genus/numerus. 'Pizza' är femininum singularis."
+        },
+        {
+          "text": "lo",
+          "correct": false,
+          "feedback": "Fel genus. 'Pizza' är feminint."
+        }
       ],
       "solution": "la",
       "explanation": "I modern italienska kräver vänsterdislokerade direkta objekt en återupptagande klitik: 'La pizza, la mangio'."
@@ -19,13 +33,23 @@
     {
       "exerciseId": "IT-SYN-07-Q002",
       "articleId": "IT-SYN-07",
-      "claimIds": ["IT-SYN-07-C002"],
+      "claimIds": [
+        "IT-SYN-07-C002"
+      ],
       "type": "multiple-choice",
       "instruction": "Vad är den pragmatiska skillnaden mellan 'Il pane, l'ho comprato' och 'IL PANE ho comprato (senza clitico)'?",
       "prompt": "Hur skiljer sig meningen med klitik från meningen utan klitik?",
       "options": [
-        { "text": "Meningen med klitik ('l'ho comprato') är en neutral vänsterdislokation där 'il pane' är samtalsämne (tema); meningen utan klitik ('IL PANE ho comprato') är en kontrastiv fokusplacering som betonar brödet i motsats till något annat.", "correct": true, "feedback": "Korrekt! Klitiken skiljer topikalisation från kontrastiv fokalisation." },
-        { "text": "Meningen utan klitik är ett allvarligt grammatiskt fel i alla sammanhang.", "correct": false, "feedback": "Fel. Konstruktionen utan klitik är möjlig som kontrastivt fokus med stark emfas ('Bröd köpte jag, inte mjölk!')." }
+        {
+          "text": "Meningen med klitik ('l'ho comprato') är en neutral vänsterdislokation där 'il pane' är samtalsämne (tema); meningen utan klitik ('IL PANE ho comprato') är en kontrastiv fokusplacering som betonar brödet i motsats till något annat.",
+          "correct": true,
+          "feedback": "Korrekt! Klitiken skiljer topikalisation från kontrastiv fokalisation."
+        },
+        {
+          "text": "Meningen utan klitik är ett allvarligt grammatiskt fel i alla sammanhang.",
+          "correct": false,
+          "feedback": "Fel. Konstruktionen utan klitik är möjlig som kontrastivt fokus med stark emfas ('Bröd köpte jag, inte mjölk!')."
+        }
       ],
       "solution": "Vänsterdislokation (tema) kontra kontrastiv fokusplacering (rema).",
       "explanation": "Klitikåterupptagningen markerar att det inledande ledet är givet tema (vad vi talar om), medan avsaknad av klitik med stark accent markerar nytt kontrastivt fokus."
@@ -33,14 +57,28 @@
     {
       "exerciseId": "IT-SYN-07-Q003",
       "articleId": "IT-SYN-07",
-      "claimIds": ["IT-SYN-07-C003"],
+      "claimIds": [
+        "IT-SYN-07-C003"
+      ],
       "type": "multiple-choice",
       "instruction": "Vilket klitiskt pronomen återtar ett lokativt komplement som flyttats till vänster?",
       "prompt": "A Napoli, ______ vado spesso durante le vacanze.",
       "options": [
-        { "text": "ci", "correct": true, "feedback": "Korrekt! Lokativa prepositionsfraser ('a Napoli') återtas med klitiken 'ci'." },
-        { "text": "ne", "correct": false, "feedback": "Fel. 'Ne' används för ursprung ('därifrån') eller genitiv/partitiv, inte destination ('dit')." },
-        { "text": "la", "correct": false, "feedback": "Fel. 'La' är ett direkt ackusativpronomen." }
+        {
+          "text": "ci",
+          "correct": true,
+          "feedback": "Korrekt! Lokativa prepositionsfraser ('a Napoli') återtas med klitiken 'ci'."
+        },
+        {
+          "text": "ne",
+          "correct": false,
+          "feedback": "Fel. 'Ne' används för ursprung ('därifrån') eller genitiv/partitiv, inte destination ('dit')."
+        },
+        {
+          "text": "la",
+          "correct": false,
+          "feedback": "Fel. 'La' är ett direkt ackusativpronomen."
+        }
       ],
       "solution": "ci",
       "explanation": "Platskomplement med 'a' dislokeras med lokativt 'ci': 'A Napoli, ci vado spesso'."
@@ -48,16 +86,298 @@
     {
       "exerciseId": "IT-SYN-07-Q004",
       "articleId": "IT-SYN-07",
-      "claimIds": ["IT-SYN-07-C003"],
+      "claimIds": [
+        "IT-SYN-07-C003"
+      ],
       "type": "error-analysis",
       "instruction": "Identifiera felet i följande påstående om subjektsdislokation.",
       "prompt": "Ett påstående lyder: 'När subjektet dislokeras till vänster i standarditalienska återtas det med subjektsklitiken *il eller *lo.' Varför är detta fel?",
       "options": [
-        { "text": "Standarditalienskan saknar helt subjektsklitiker; subjektet dislokeras enbart med intonationspaus och utan pronomen ('Marco, è arrivato ieri').", "correct": true, "feedback": "Korrekt! Italienska är ett pro-drop-språk utan subjektsklitiker i standardvarieteten." },
-        { "text": "Subjektsklitiken heter alltid 'lui', aldrig 'il'.", "correct": false, "feedback": "'Lui' är ett starkt toniskt pronomen, inte en klitik." }
+        {
+          "text": "Standarditalienskan saknar helt subjektsklitiker; subjektet dislokeras enbart med intonationspaus och utan pronomen ('Marco, è arrivato ieri').",
+          "correct": true,
+          "feedback": "Korrekt! Italienska är ett pro-drop-språk utan subjektsklitiker i standardvarieteten."
+        },
+        {
+          "text": "Subjektsklitiken heter alltid 'lui', aldrig 'il'.",
+          "correct": false,
+          "feedback": "'Lui' är ett starkt toniskt pronomen, inte en klitik."
+        }
       ],
       "solution": "Standarditalienska har inga subjektsklitiker.",
       "explanation": "Till skillnad från norditalienska dialekter (där subjektsklitiker finns) har standarditalienska ingen klitisk återupptagning för grammatiskt subjekt."
+    },
+    {
+      "exerciseId": "IT-SYN-01-Q001",
+      "articleId": "IT-SYN-01",
+      "claimIds": [
+        "IT-SYN-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken del av satsen utgör kärnargument (argomenti nucleari) som predikatet binder syntaktiskt?",
+      "prompt": "I meningen 'La madre ha regalato un orologio a suo figlio ieri sera', vilka led är kärnargument?",
+      "options": [
+        {
+          "text": "La madre (subjekt), un orologio (direkt objekt) och a suo figlio (indirekt objekt).",
+          "correct": true,
+          "feedback": "Korrekt! Regalare är ett treställigt (ditransitivt) verb som binder subjekt, direkt ackusativobjekt och indirekt dativobjekt. Tidsadverbialet ieri sera är ett perifert fritt adverbial."
+        },
+        {
+          "text": "Endast La madre och ha regalato.",
+          "correct": false,
+          "feedback": "Felaktigt. Verbet regalare kräver både ett föremål som skänks och en mottagare för att vara valensmättat."
+        },
+        {
+          "text": "Alla led inklusive ieri sera.",
+          "correct": false,
+          "feedback": "Felaktigt. Ieri sera är ett fritt tidsadverbial (circostanziale), inte ett kärnargument."
+        },
+        {
+          "text": "Endast prepositionsfrasen a suo figlio.",
+          "correct": false,
+          "feedback": "Felaktigt. Subjektet och det direkta objektet är också kärnargument."
+        }
+      ],
+      "solution": "La madre (subjekt), un orologio (direkt objekt) och a suo figlio (indirekt objekt).",
+      "explanation": "Verbet 'regalare' har valensen 3: det kräver ett subjekt (den som ger), ett direkt ackusativobjekt (det som ges) och ett indirekt dativobjekt med 'a' (mottagaren). Fria tids- och rumsadverbial som 'ieri sera' är inte kärnargument utan perifera tillägg."
+    },
+    {
+      "exerciseId": "IT-SYN-01-Q002",
+      "articleId": "IT-SYN-01",
+      "claimIds": [
+        "IT-SYN-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilket syntaktiskt test bevisar att 'alla ragazza' fungerar som ett sammanhängande konstituent i satsen?",
+      "prompt": "Hur kan konstituens bäst verifieras för 'alla ragazza' i meningen 'Ho dato il libro alla ragazza'?",
+      "options": [
+        {
+          "text": "Genom pronominalisering med dativklitika ('Le ho dato il libro') eller klyvning ('È alla ragazza che ho dato il libro').",
+          "correct": true,
+          "feedback": "Korrekt! Pronominalisering med ett enskilt klitiskt pronomen (le) och klyvning i en frase scissa bevisar att frasen rör sig och behandlas som ett odelbart konstituent."
+        },
+        {
+          "text": "Genom att ta bort prepositionen a.",
+          "correct": false,
+          "feedback": "Felaktigt. Att ta bort a skapar en agrammatisk sats (*Ho dato il libro la ragazza)."
+        },
+        {
+          "text": "Genom att böja verbet i konjunktiv.",
+          "correct": false,
+          "feedback": "Felaktigt. Modusbyte testar inte konstituens."
+        },
+        {
+          "text": "Genom att sätta satsen i futurum.",
+          "correct": false,
+          "feedback": "Felaktigt. Tempusbyte påverkar inte frasstrukturen."
+        }
+      ],
+      "solution": "Genom pronominalisering med dativklitika ('Le ho dato il libro') eller klyvning ('È alla ragazza che ho dato il libro').",
+      "explanation": "Konstituenstester i lingvistiken bygger på att syntaktiska operationer (såsom ersättning med pronomen, förflyttning eller klyvning) opererar på hela fraser som enheter, inte på isolerade ord."
+    },
+    {
+      "exerciseId": "IT-SYN-02-Q001",
+      "articleId": "IT-SYN-02",
+      "claimIds": [
+        "IT-SYN-02-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken är den kanoniska och neutrala grundordföljden i en deklarativ italiensk huvudsats?",
+      "prompt": "Vilken grundordföljd representerar satsens omarkerade neutrala mönster med bred fokus?",
+      "options": [
+        {
+          "text": "SVO (Subjekt – Verb – Objekt)",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan är ett typologiskt SVO-språk i sin neutrala och omarkerade grundstruktur."
+        },
+        {
+          "text": "SOV (Subjekt – Objekt – Verb)",
+          "correct": false,
+          "feedback": "Felaktigt. SOV är den latinska grundordföljden, men italienskan har övergått till SVO."
+        },
+        {
+          "text": "VSO (Verb – Subjekt – Objekt)",
+          "correct": false,
+          "feedback": "Felaktigt. VSO förekommer pragmatiskt eller vid inackusativa verb, men är inte det generella neutrala mönstret för deklarativa satser."
+        },
+        {
+          "text": "OVS (Objekt – Verb – Subjekt)",
+          "correct": false,
+          "feedback": "Felaktigt. OVS är en starkt markerad fokaliserad struktur."
+        }
+      ],
+      "solution": "SVO (Subjekt – Verb – Objekt)",
+      "explanation": "Modern italienska klassificeras som ett SVO-språk. I en neutral informationsstruktur (svar på 'Vad hände?') står subjektet först som tema, följt av det finita verbet och dess objekt som rema."
+    },
+    {
+      "exerciseId": "IT-SYN-02-Q002",
+      "articleId": "IT-SYN-02",
+      "claimIds": [
+        "IT-SYN-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad krävs prosodiskt och pragmatiskt när ett direkt objekt placeras först i satsen utan klitika (OVS, t.ex. 'IL PANE ho comprato, non i biscotti!')?",
+      "prompt": "Vad kännetecknar strukturen OVS utan klitisk återupptagning?",
+      "options": [
+        {
+          "text": "Objektet bär starkt kontrastivt fokus (fokusaccent) och avvisar klitisk återupptagning.",
+          "correct": true,
+          "feedback": "Korrekt! I kontrastiv topikalisering/fokalisering framställs objektet med stark emfatiskt tryckaccent och får absolut inte dubbleras med klitika (*IL PANE l'ho comprato är fel här)."
+        },
+        {
+          "text": "Det är en vänsterdislokation som kräver klitika.",
+          "correct": false,
+          "feedback": "Felaktigt. Vänsterdislokation kräver klitika (Il pane l'ho comprato), men här har vi ren kontrastiv fokalisering utan klitika."
+        },
+        {
+          "text": "Det är en passiv konstruktion.",
+          "correct": false,
+          "feedback": "Felaktigt. Verbet står i aktiv form (ho comprato)."
+        },
+        {
+          "text": "Det är talspråkligt slang som inte accepteras i grammatiken.",
+          "correct": false,
+          "feedback": "Felaktigt. Kontrastiv fokalisering är en väletablerad standardstruktur i italiensk grammatik."
+        }
+      ],
+      "solution": "Objektet bär starkt kontrastivt fokus (fokusaccent) och avvisar klitisk återupptagning.",
+      "explanation": "Strukturen OVS utan klitika representerar 'focalizzazione contrastiva / anteposizione focale': det framflyttade ledet bär huvudsatsens högsta intonationstopp och rättar ett missförstånd eller utesluter alternativ ('IL PANE, non i biscotti')."
+    },
+    {
+      "exerciseId": "IT-SYN-03-Q001",
+      "articleId": "IT-SYN-03",
+      "claimIds": [
+        "IT-SYN-03-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken ordföljd är mest neutral och naturlig i italienskan vid inackusativa verb som 'arrivare', 'nascere' och 'succedere'?",
+      "prompt": "Vilken mening representerar den omarkerade basordföljden för verbet 'arrivare'?",
+      "options": [
+        {
+          "text": "È arrivato il treno. (Postverbalt subjekt: VS)",
+          "correct": true,
+          "feedback": "Korrekt! Inackusativa verb har postverbalt subjekt som neutral standardordning i presentationell kontext."
+        },
+        {
+          "text": "Il treno arrivato è. (SOV)",
+          "correct": false,
+          "feedback": "Felaktigt. Denna ordföljd är agrammatisk."
+        },
+        {
+          "text": "Arrivato è il treno.",
+          "correct": false,
+          "feedback": "Felaktigt. Extremt arkaisk eller poetisk struktur."
+        },
+        {
+          "text": "Il treno ha arrivato.",
+          "correct": false,
+          "feedback": "Felaktigt. Arrivare böjs med essere, inte avere."
+        }
+      ],
+      "solution": "È arrivato il treno. (Postverbalt subjekt: VS)",
+      "explanation": "Inackusativa verb har ett underliggande tema som subjekt. I presentationella sammanhang där en ny händelse eller ankomst annonseras placeras subjektet som standard efter verbet (VS: 'È arrivato il treno', 'È nata una bambina')."
+    },
+    {
+      "exerciseId": "IT-SYN-03-Q002",
+      "articleId": "IT-SYN-03",
+      "claimIds": [
+        "IT-SYN-03-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vad stipulerar definithetseffekten gällande nakna substantiv i singular (substantiv utan artikel)?",
+      "prompt": "Vilken mening är grammatiskt OACCEPTABEL på italienska på grund av placeringen av ett naket substantiv?",
+      "options": [
+        {
+          "text": "*Acqua manca in questo villaggio.",
+          "correct": true,
+          "feedback": "Korrekt! Nakna substantiv kan inte stå i preverbal subjektsställning (*Acqua manca); de måste stå postverbalt: 'Manca acqua in questo villaggio'."
+        },
+        {
+          "text": "Manca acqua in questo villaggio.",
+          "correct": false,
+          "feedback": "Felaktigt. Denna mening är helt grammatisk; postverbal placering av naket substantiv är standard."
+        },
+        {
+          "text": "L'acqua manca in questo villaggio.",
+          "correct": false,
+          "feedback": "Felaktigt. Med bestämd artikel är preverbal placering helt korrekt."
+        },
+        {
+          "text": "In questo villaggio c'è acqua.",
+          "correct": false,
+          "feedback": "Felaktigt. Helt korrekt presentationell sats med c'è."
+        }
+      ],
+      "solution": "*Acqua manca in questo villaggio.",
+      "explanation": "I italienskan råder en strikt restriktion: nakna nominalfraser (substantiv utan determinativ) kan inte stå i preverbal subjektsställning (*Acqua manca). De måste antingen förses med artikel ('L'acqua manca') eller placeras postverbalt ('Manca acqua')."
+    },
+    {
+      "exerciseId": "IT-SYN-04-Q001",
+      "articleId": "IT-SYN-04",
+      "claimIds": [
+        "IT-SYN-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Vilken är den neutrala och omarkerade ordningen mellan direkt och indirekt objekt när båda är fulla nominalfraser?",
+      "prompt": "Vilken ordning är neutral och kanonisk i italienskan?",
+      "options": [
+        {
+          "text": "Verb – Direkt objekt – Indirekt objekt (V – DirObj – IndirObj: 'Ho dato la chiave a Luca')",
+          "correct": true,
+          "feedback": "Korrekt! Det direkta ackusativobjektet föregår kanoniskt det indirekta prepositionsledet med a."
+        },
+        {
+          "text": "Verb – Indirekt objekt – Direkt objekt som allmängiltig basregel",
+          "correct": false,
+          "feedback": "Felaktigt. V – IndirObj – DirObj är en inverterad struktur som kräver pragmatisk eller längdmässig motivering."
+        },
+        {
+          "text": "Indirekt objekt – Verb – Direkt objekt",
+          "correct": false,
+          "feedback": "Felaktigt. Detta vore en dislokerad eller topikalisad ordning."
+        },
+        {
+          "text": "Objekten måste alltid stå före verbet.",
+          "correct": false,
+          "feedback": "Felaktigt. Fulla nominala objekt står efter verbet."
+        }
+      ],
+      "solution": "Verb – Direkt objekt – Indirekt objekt (V – DirObj – IndirObj: 'Ho dato la chiave a Luca')",
+      "explanation": "I den kanoniska italienska syntaxen placeras det direkta objektet omedelbart intill verbet som dess närmaste komplement, följt av det indirekta objektet ('dare qualcosa a qualcuno')."
+    },
+    {
+      "exerciseId": "IT-SYN-04-Q002",
+      "articleId": "IT-SYN-04",
+      "claimIds": [
+        "IT-SYN-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Varför väljer en talare ordningen 'V – Indirekt objekt – Direkt objekt' i meningen: 'Ho dato a Marco tutti i libri di linguistica che avevo comprato l'anno scorso'?",
+      "prompt": "Vad motiverar att dativobjektet 'a Marco' placeras före ackusativobjektet här?",
+      "options": [
+        {
+          "text": "Principen om tunga led (legge del carico): det direkta objektet är mycket långt och komplext och förskjuts därför till slutet.",
+          "correct": true,
+          "feedback": "Korrekt! När det direkta objektet är syntaktiskt tungt (lång fras med bisats) flyttas det till satsens slut för att bevara balansen."
+        },
+        {
+          "text": "Eftersom Marco är viktigare än böckerna.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är inte en lingvistisk förklaringsmodell."
+        },
+        {
+          "text": "Eftersom dare är ett modalt verb.",
+          "correct": false,
+          "feedback": "Felaktigt. Dare är ett ditransitivt verb, inte ett modalt hjälpverb."
+        },
+        {
+          "text": "Eftersom italienskan förbjuder att böcker står sist i en mening.",
+          "correct": false,
+          "feedback": "Felaktigt. Helt grundlöst."
+        }
+      ],
+      "solution": "Principen om tunga led (legge del carico): det direkta objektet är mycket långt och komplext och förskjuts därför till slutet.",
+      "explanation": "Enligt principen om tunga led ('legge del carico' eller 'end-weight') förskjuts syntaktiskt tunga, modifierade led till satsens slut, vilket gör ordningen 'V + IndirObj + DirObj' helt naturlig när ackusativobjektet har flera bestämningar."
     }
   ]
 }
