@@ -511,6 +511,517 @@
         "reviewer": "AI-Assistant",
         "date": "2026-11-08"
       }
+    },
+    {
+      "claimId": "IT-AGR-06-C001",
+      "articleId": "IT-AGR-06",
+      "moduleId": "AGR",
+      "statement": "Apposition (apposizione) är ett substantiv eller en nominalfras som läggs till ett annat substantiv för att precisera eller karakterisera det, och indelas i restriktiv apposition (integrerad utan skiljetecken: il fiume Tevere, lo scrittore Calvino) och icke-restriktiv apposition (parentetisk med kommatecken: Calvino, celebre scrittore del Novecento).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. III, §65–75",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 216–230",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "apposizione restrittiva e non restrittiva"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-06-C002",
+      "articleId": "IT-AGR-06",
+      "moduleId": "AGR",
+      "statement": "Vid apposition bevarar appositionssubstantivet sitt eget lexikala genus och numerus oberoende av huvudordet (Maria, modello di rettitudine; Questo quadro, capolavoro assoluto), och predikatet kongruerar uteslutande med huvudsatsens subjekt, inte med den inskjutna appositionen.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §106–112",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 203–212",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo con apposizione a genere fisso"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-06-C003",
+      "articleId": "IT-AGR-06",
+      "moduleId": "AGR",
+      "statement": "När en apposition föregår ett personnamn styr titeln eller yrkesbeteckningen artikelbruket (l'avvocato Rossi, il dottor Bianchi, la professoressa Moretti), och vid direkt tilltal bortfaller artikeln obligatoriskt (Buongiorno, professore).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. III, §76–84",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PROPRI",
+          "locator": "Sez. 2 (I nomi propri e i titoli)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "titoli appositivi e articolo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-07-C001",
+      "articleId": "IT-AGR-07",
+      "moduleId": "AGR",
+      "statement": "Konstruktioner med mått-, mängd- och behållarsubstantiv (un chilo di mele, un bicchiere d'acqua, un gruppo di turisti) uppvisar en dual syntaktisk struktur där måttordet antingen fungerar som syntaktiskt huvud eller som en semantisk pseudopartitiv kvantifikator.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 336–350",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 213–225",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "sintagmi di misura e contenitore"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-07-C002",
+      "articleId": "IT-AGR-07",
+      "moduleId": "AGR",
+      "statement": "Vid behållar- och måttfraser styrs finitverbets kongruens av fokus: vid fysisk behållare i singularis styr kärnordet singularis (È caduta una bottiglia di vino), medan pseudopartitiva mängdfraser med pluralt innehållssubstantiv tillåter eller föredrar pluralis (Un gruppo di turisti hanno visitato il museo).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §55–62",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-QUANTIFICATORI",
+          "locator": "Sez. 3 (I quantificatori nominali e l'accordo)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo con sintagmi di quantità e contenitore"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-07-C003",
+      "articleId": "IT-AGR-07",
+      "moduleId": "AGR",
+      "statement": "När en behållarfras modifieras av ett adjektiv beror kongruensen på räckvidden: adjektivet kan kongruera med behållaren (una bottiglia di vino rotta) eller med innehållet (una bottiglia di vino rosso).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §63–70",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 351–360",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "accordo dell'aggettivo con contenitore o contenuto"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-08-C001",
+      "articleId": "IT-AGR-08",
+      "moduleId": "AGR",
+      "statement": "Italienskans nominalfras (DP/NP) är hierarkiskt strukturerad i funktionella lager med strikt ordningsföljd för determinerande element: Kvantifikator (tutti) > Bestämd artikel/Demonstrativum > Räkneord/Possessiv > Förställt adjektiv > Huvudsubstantiv > Efterställt adjektiv > Prepositionskomplement > Relativsats.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 45–70",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 115–140",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "architettura gerarchica del sintagma nominale"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-08-C002",
+      "articleId": "IT-AGR-08",
+      "moduleId": "AGR",
+      "statement": "Till skillnad från germanska språk fordrar italienskan samförekomst av bestämd artikel och possessivt determinativ (i miei amici, ej *miei amici), med undantag för singulära släktskapsord utan modifierande attribut (mio padre, men il mio caro padre).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. III, §25–40",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
+          "locator": "Scheda di consulenza sull'articolo con i possessivi e nomi di parentela",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "articolo con possessivo e nomi di parentela"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-08-C003",
+      "articleId": "IT-AGR-08",
+      "moduleId": "AGR",
+      "statement": "Placeringen av modifierande adjektiv i nominalfrasen styrs av en universell hierarki (Cinque 2004), där restriktiva, relationella och klassificerande adjektiv obligatoriskt står efter substantivet (una riforma economica, ej *un'economica riforma), medan deskriptiva och modala adjektiv kan stå före (un grande problema).",
+      "evidence": [
+        {
+          "sourceId": "SRC-CINQUE-2004",
+          "locator": "Issues in Adverbial and Adjectival Syntax, Kap. 2",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §113–125",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "gerarchia dei modificatori aggettivali"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-09-C001",
+      "articleId": "IT-AGR-09",
+      "moduleId": "AGR",
+      "statement": "Personnamn (antroponymi) uppträder i italiensk standard utan artikel (Mario, Laura), men kräver obligatoriskt bestämd artikel när de föregås av en titel eller yrkesbeteckning i 3:e person (il professor Rossi, la dottoressa Bianchi), vilken bortfaller i direkt tilltal (vokativ).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. III, §41–55",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-PROPRI",
+          "locator": "Sez. 1–2 (Nomi propri e titoli)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "nomi propri e titoli con articolo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-09-C002",
+      "articleId": "IT-AGR-09",
+      "moduleId": "AGR",
+      "statement": "Toponymer (ortnamn och geografiska namn) följer en strikt polariserad artikeldistribution: städer står normalt utan artikel (Roma, Milano), medan länder, regioner, öar, floder och berg kräver bestämd artikel (l'Italia, la Toscana, il Po, il Monte Bianco), med undantag för prepositionen in vid länder och regioner (in Italia, in Toscana).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. III, §56–64",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 71–85",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "toponimi e articolo determinativo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-09-C003",
+      "articleId": "IT-AGR-09",
+      "moduleId": "AGR",
+      "statement": "När ett personnamn eller ett stadsnamn modifieras av ett restriktivt eller deskriptivt adjektiv eller en restriktiv relativsats, fordrar det obligatoriskt bestämd artikel (la Roma antica, il povero Mario che non sapeva nulla).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. III, §60–64",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 141–155",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "nomi propri modificati con articolo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-10-C001",
+      "articleId": "IT-AGR-10",
+      "moduleId": "AGR",
+      "statement": "Kongruenskonflikter mellan grammatiskt genus och referentens genus vid professionstitlar som historiskt varit maskulina (ministro, sindaco, avvocato) löses i modern standardnorm genom morfologisk femininisering (la ministra, la sindaca, l'avvocata) i enlighet med Sabatini (1987) och Accademia della Crusca.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SABATINI-1987",
+          "locator": "Il sessismo nella lingua italiana, s. 25–40",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-CRUSCA-FEMMINILE-PROFESSIONI",
+          "locator": "Guida sull'uso del genere nei titoli professionali",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formellt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "femminile professionale e accordo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-10-C002",
+      "articleId": "IT-AGR-10",
+      "moduleId": "AGR",
+      "statement": "Vid substantiv med inherent fast grammatiskt genus som refererar till en person av motsatt kön (la guardia, la sentinella, la spia) behåller lokala attribut strikt grammatiskt femininum (una guardia giurata esperta), medan anaforiska pronomen och distanta predikat i talspråk tenderar mot semantiskt genus.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. V, §126–135",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. I, s. 300–312",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "nomi a genere fisso e accordo ibrido"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-AGR-10-C003",
+      "articleId": "IT-AGR-10",
+      "moduleId": "AGR",
+      "statement": "Icke-kodifierade grafiska och fonetiska könsneutralitetsmarkörer (såsom schwa ə, asterisk *, snedstreck /) saknar normativ acceptans i italiensk standardskrift och officiell sakprosa och avråds av Accademia della Crusca, varvid maskulinum pluralis förblir den universellt inkluderande omarkerade formen.",
+      "evidence": [
+        {
+          "sourceId": "SRC-CRUSCA-FEMMINILE-PROFESSIONI",
+          "locator": "Parere dell'Accademia della Crusca sullo schwa e simboli non alfabetici (2021/2023)",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-GENERE",
+          "locator": "Sez. 3 (Genere e sessismo linguistico)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "marche di genere non binarie e norma linguistica"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
     }
   ]
 }

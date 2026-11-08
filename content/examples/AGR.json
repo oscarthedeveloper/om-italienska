@@ -210,6 +210,216 @@
       "category": "editorial",
       "register": "standard",
       "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-06-EX001",
+      "articleId": "IT-AGR-06",
+      "claimIds": [
+        "IT-AGR-06-C001"
+      ],
+      "italian": "Il fiume Tevere attraversa la città di Roma da nord a sud.",
+      "swedish": "Floden Tibern rinner genom staden Rom från norr till söder.",
+      "analysis": "Restriktiv apposition Tevere fogad direkt till substantivet fiume utan kommatecken.",
+      "context": "Restriktiv apposition.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-06-EX002",
+      "articleId": "IT-AGR-06",
+      "claimIds": [
+        "IT-AGR-06-C002"
+      ],
+      "italian": "La professoressa Rossi, direttrice del dipartimento, ha presieduto la cerimonia accademica.",
+      "swedish": "Professor Rossi, prefekt vid institutionen, ledde den akademiska ceremonin.",
+      "analysis": "Icke-restriktiv parentetisk apposition direttrice del dipartimento; predikatet ha presieduto kongruerar med subjektet la professoressa.",
+      "context": "Icke-restriktiv apposition med kommatecken.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-AGR-06-EX003",
+      "articleId": "IT-AGR-06",
+      "claimIds": [
+        "IT-AGR-06-C002"
+      ],
+      "italian": "Il nonno, modello ineguagliabile di saggezza, ha sempre incoraggiato i nostri studi.",
+      "swedish": "Farfadern, en ojämförlig förebild i visdom, uppmuntrade alltid våra studier.",
+      "analysis": "Appositionen modello (f.sg/m.sg substantiv) behåller sitt eget genus och påverkar inte predikatet ha incoraggiato.",
+      "context": "Apposition med inherent genus.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-AGR-07-EX001",
+      "articleId": "IT-AGR-07",
+      "claimIds": [
+        "IT-AGR-07-C002"
+      ],
+      "italian": "Sul tavolo della cucina è caduta una bottiglia di olio d'oliva.",
+      "swedish": "På köksbordet föll en flaska olivolja omkull.",
+      "analysis": "Fysisk behållare bottiglia (f.sg) fungerar som syntaktiskt huvud och styr verbet è caduta i singularis.",
+      "context": "Fysisk behållare som styr singularpredikat.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-07-EX002",
+      "articleId": "IT-AGR-07",
+      "claimIds": [
+        "IT-AGR-07-C002"
+      ],
+      "italian": "Un gruppo di studenti hanno chiesto un colloquio urgente con il rettore.",
+      "swedish": "En grupp studenter begärde ett brådskande samtal med rektorn.",
+      "analysis": "Pseudopartitiv mängdkonstruktion un gruppo di studenti styr pluralis hanno chiesto ad sensum.",
+      "context": "Pseudopartitiv mängdfras med pluralt predikat.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-AGR-07-EX003",
+      "articleId": "IT-AGR-07",
+      "claimIds": [
+        "IT-AGR-07-C003"
+      ],
+      "italian": "Abbiamo ordinato due piatti di spaghetti caldi e una caraffa di acqua fresca.",
+      "swedish": "Vi beställde två tallrikar varm spagetti och en karaff kallt vatten.",
+      "analysis": "Adjektiven caldi och fresca kongruerar i genus och numerus med innehållssubstantiven spaghetti (m.pl) och acqua (f.sg).",
+      "context": "Adjektivkongruens med innehåll snarare än behållare.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-AGR-08-EX001",
+      "articleId": "IT-AGR-08",
+      "claimIds": [
+        "IT-AGR-08-C001"
+      ],
+      "italian": "Tutti i miei tre cari amici hanno partecipato con gioia alla cerimonia.",
+      "swedish": "Alla mina tre kära vänner deltog med glädje i ceremonin.",
+      "analysis": "Fullständig hierarki i nominalfrasens lager: kvantifikator (tutti) + artikel (i) + possessiv (miei) + räkneord (tre) + adjektiv (cari) + substantiv (amici).",
+      "context": "Fullständig lagerserie i DP.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-AGR-08-EX002",
+      "articleId": "IT-AGR-08",
+      "claimIds": [
+        "IT-AGR-08-C002"
+      ],
+      "italian": "Mio fratello vive a Berlino, ma il mio fratello minore abita ancora a Roma.",
+      "swedish": "Min bror bor i Berlin, men min yngre bror bor fortfarande i Rom.",
+      "analysis": "Possessiv vid släktskapsord: utan artikel när det är ensamt (mio fratello), men med bestämd artikel vid adjektivisk modifiering (il mio fratello minore).",
+      "context": "Artikelbruk vid släktskapsord med possessiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-08-EX003",
+      "articleId": "IT-AGR-08",
+      "claimIds": [
+        "IT-AGR-08-C003"
+      ],
+      "italian": "Il parlamento ha approvato una nuova riforma costituzionale di grande rilievo.",
+      "swedish": "Parlamentet antog en ny författningsreform av stor betydelse.",
+      "analysis": "Adjektivhierarki: deskriptivt förställt nuova, relationellt klassificerande efterställt costituzionale.",
+      "context": "Förställt kontra efterställt adjektiv i NP.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-CINQUE-2004"
+    },
+    {
+      "exampleId": "IT-AGR-09-EX001",
+      "articleId": "IT-AGR-09",
+      "claimIds": [
+        "IT-AGR-09-C001"
+      ],
+      "italian": "Il professor Manetti terrà una conferenza magistrale su Dante lunedì mattina.",
+      "swedish": "Professor Manetti kommer att hålla en gästföreläsning om Dante på måndag morgon.",
+      "analysis": "Yrkestitel i 3:e person tar obligatoriskt bestämd artikel: il professor Manetti.",
+      "context": "Artikel vid yrkestitel i 3:e person.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-09-EX002",
+      "articleId": "IT-AGR-09",
+      "claimIds": [
+        "IT-AGR-09-C002"
+      ],
+      "italian": "Siamo partiti da Roma per trascorrere le vacanze estive nella splendida Sardegna.",
+      "swedish": "Vi reste från Rom för att tillbringa sommarsemestern på det fantastiska Sardinien.",
+      "analysis": "Stadsnamnet Roma står utan artikel; regionen/ön Sardegna tar obligatorisk bestämd artikel och sammandragen preposition nella.",
+      "context": "Artikeldistribution vid stads- kontra regionnamn.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-AGR-09-EX003",
+      "articleId": "IT-AGR-09",
+      "claimIds": [
+        "IT-AGR-09-C003"
+      ],
+      "italian": "La Venezia rinascimentale attirava artisti e banchieri da tutta l'Europa.",
+      "swedish": "Det renässanstida Venedig lockade konstnärer och bankirer från hela Europa.",
+      "analysis": "Stadsnamnet Venezia modifieras av adjektivet rinascimentale och tar därför obligatoriskt bestämd artikel la.",
+      "context": "Modifierat stadsnamn med obligatorisk artikel.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-10-EX001",
+      "articleId": "IT-AGR-10",
+      "claimIds": [
+        "IT-AGR-10-C001"
+      ],
+      "italian": "La sindaca ha inaugurato la nuova sede dell'archivio storico comunale.",
+      "swedish": "Borgmästaren (kvinnlig) invigde det kommunala historiska arkivets nya lokaler.",
+      "analysis": "Normerad feminin yrkestitel la sindaca med feminin kongruens i enlighet med Sabatini och Crusca.",
+      "context": "Feminin professionstitel i standardnormen.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-CRUSCA-FEMMINILE-PROFESSIONI"
+    },
+    {
+      "exampleId": "IT-AGR-10-EX002",
+      "articleId": "IT-AGR-10",
+      "claimIds": [
+        "IT-AGR-10-C002"
+      ],
+      "italian": "La sentinella era rimasta ferma al suo posto, ma era esausto per il freddo pungente.",
+      "swedish": "Vakten hade stått kvar på sin post, men han var utmattad av den bitande kylan.",
+      "analysis": "Hybridkongruens: grammatiskt femininum i värdsatsen (la sentinella era rimasta), men semantiskt maskulinum (esausto) vid personlig referens i distanserat predikativ.",
+      "context": "Hybridkongruens vid inherent grammatiskt genus.",
+      "category": "editorial",
+      "register": "informal",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-AGR-10-EX003",
+      "articleId": "IT-AGR-10",
+      "claimIds": [
+        "IT-AGR-10-C003"
+      ],
+      "italian": "Tutti i partecipanti sono invitati a registrarsi prima dell'inizio della sessione plenaria.",
+      "swedish": "Alla deltagare uppmanas att registrera sig före plenarsessionens början.",
+      "analysis": "Inkluderande maskulinum pluralis tutti i partecipanti som vedertagen och kodifierad form i officiell standarditalienska.",
+      "context": "Universellt inkluderande maskulinum pluralis.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-CRUSCA-FEMMINILE-PROFESSIONI"
     }
   ]
 }

@@ -340,6 +340,346 @@
       ],
       "solution": "grande (kongruerar i singular med det omedelbart följande substantivet 'affetto')",
       "explanation": "När ett adjektiv föregår samordnade substantiv kongruerar det i normal standardprosa med det närmaste substantivet: 'grande affetto e stima'."
+    },
+    {
+      "exerciseId": "IT-AGR-06-Q001",
+      "articleId": "IT-AGR-06",
+      "claimIds": [
+        "IT-AGR-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm interpunktionen vid restriktiv kontra icke-restriktiv apposition.",
+      "prompt": "I vilken av följande meningar är appositionen restriktiv och ska skrivas UTAN kommatecken?",
+      "options": [
+        {
+          "text": "Lo scrittore Italo Calvino nacque a Cuba nel 1923.",
+          "correct": true,
+          "feedback": "Korrekt! När titeln eller yrket fungerar som restriktiv apposition sätts inga kommatecken ut: lo scrittore Italo Calvino."
+        },
+        {
+          "text": "Italo Calvino celebre scrittore del Novecento nacque a Cuba.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en icke-restriktiv beskrivande apposition och kräver kommatecken (, celebre scrittore del Novecento,)."
+        },
+        {
+          "text": "Il fiume, Tevere, attraversa Roma.",
+          "correct": false,
+          "feedback": "Felaktigt. Il fiume Tevere är en restriktiv apposition och ska inte ha kommatecken."
+        },
+        {
+          "text": "Mio fratello, Marco ha telefonato.",
+          "correct": false,
+          "feedback": "Felaktigt. Kommatecken kan inte sättas mellan artikel+substantiv och namn om det är restriktivt."
+        }
+      ],
+      "solution": "Lo scrittore Italo Calvino nacque a Cuba nel 1923.",
+      "explanation": "Restriktiva appositioner (såsom 'lo scrittore Calvino' eller 'il fiume Tevere') är syntaktiskt integrerade och avgränsas aldrig med kommatecken."
+    },
+    {
+      "exerciseId": "IT-AGR-06-Q002",
+      "articleId": "IT-AGR-06",
+      "claimIds": [
+        "IT-AGR-06-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt verbform när en apposition med annat numerus skjuts in.",
+      "prompt": "Hur böjs verbet i: 'Il presidente, accompagnato dai suoi fedeli consiglieri, ______ all'assemblea'?",
+      "options": [
+        {
+          "text": "ha parlato (singularis, styrs av huvudsubjektet 'il presidente')",
+          "correct": true,
+          "feedback": "Korrekt! En inskjuten apposition eller participfras ändrar inte satsens grammatiska subjekt, som förblir il presidente i singularis."
+        },
+        {
+          "text": "hanno parlato (pluralis)",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är ett attraktionsfel till consiglieri inuti inskottet."
+        },
+        {
+          "text": "hanno parlate (femininum pluralis)",
+          "correct": false,
+          "feedback": "Felaktigt. Både numerus och participändelse blir felaktiga."
+        },
+        {
+          "text": "avendo parlato (gerundium)",
+          "correct": false,
+          "feedback": "Felaktigt. Huvudsatsen kräver ett finit verb."
+        }
+      ],
+      "solution": "ha parlato (singularis, styrs av huvudsubjektet 'il presidente')",
+      "explanation": "Predikatet kongruerar uteslutande med huvudsatsens grammatiska subjekt (il presidente i singularis). Inskjutna parentetiska appositioner påverkar inte kongruensen."
+    },
+    {
+      "exerciseId": "IT-AGR-07-Q001",
+      "articleId": "IT-AGR-07",
+      "claimIds": [
+        "IT-AGR-07-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm adjektivkongruensen vid behållare kontra innehåll.",
+      "prompt": "I meningen 'Ho comprato due bottiglie di vino ______ per la cena', vilken form ska väljas om vinet är vitt?",
+      "options": [
+        {
+          "text": "bianco (maskulinum singularis, kongruerar med innehållet 'vino')",
+          "correct": true,
+          "feedback": "Korrekt! Det är vinet som är vitt, inte flaskorna. Adjektivet kongruerar med vino (m.sg)."
+        },
+        {
+          "text": "bianche (femininum pluralis, kongruerar med 'bottiglie')",
+          "correct": false,
+          "feedback": "Felaktigt. Bianche skulle betyda att själva glasflaskorna är vita."
+        },
+        {
+          "text": "bianchi (maskulinum pluralis)",
+          "correct": false,
+          "feedback": "Felaktigt. Vino står i singularis."
+        },
+        {
+          "text": "bianca (femininum singularis)",
+          "correct": false,
+          "feedback": "Felaktigt. Inget av substantiven är femininum singularis."
+        }
+      ],
+      "solution": "bianco (maskulinum singularis, kongruerar med innehållet 'vino')",
+      "explanation": "Adjektivets räckvidd och kongruens styrs av semantiken: eftersom färgen avser drycken sätts adjektivet i maskulinum singularis ('vino bianco')."
+    },
+    {
+      "exerciseId": "IT-AGR-07-Q002",
+      "articleId": "IT-AGR-07",
+      "claimIds": [
+        "IT-AGR-07-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt verbkongruens vid mått- och mängdfraser.",
+      "prompt": "Hur böjs predikatet bäst i: 'Un chilo di fragole fresche ______ cinque euro al mercato'?",
+      "options": [
+        {
+          "text": "costa (singularis, kongruerar med 'un chilo' som prismått)",
+          "correct": true,
+          "feedback": "Korrekt! När frasen betecknar en exakt avmätt mängd som har ett pris fungerar måttordet un chilo som syntaktiskt huvud och styr singularis (costa)."
+        },
+        {
+          "text": "costano (pluralis)",
+          "correct": false,
+          "feedback": "Felaktigt. Vid pris och vikt är singularis costa den överlägset mest etablerade normen."
+        },
+        {
+          "text": "costavano state (agrammatisk passiv)",
+          "correct": false,
+          "feedback": "Felaktigt. Costare är intransitivt i denna bemärkelse."
+        },
+        {
+          "text": "costi (konjunktiv)",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är ett faktapåstående i indikativ."
+        }
+      ],
+      "solution": "costa (singularis, kongruerar med 'un chilo' som prismått)",
+      "explanation": "Vid mått- och viktenheter som anger en kommersiell enhet styr måttsubstantivet i singularis finitverbet: 'un chilo di fragole costa cinque euro'."
+    },
+    {
+      "exerciseId": "IT-AGR-08-Q001",
+      "articleId": "IT-AGR-08",
+      "claimIds": [
+        "IT-AGR-08-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera den korrekta ordningsföljden för elementen i nominalfrasen.",
+      "prompt": "Vilken följd av bestämningar framför substantivet 'amici' är korrekt?",
+      "options": [
+        {
+          "text": "Tutti i miei cari amici (Kvantifikator > Artikel > Possessiv > Adjektiv)",
+          "correct": true,
+          "feedback": "Korrekt! Detta följer den strikta universella lagringen i italienskans nominalfras."
+        },
+        {
+          "text": "I tutti miei cari amici",
+          "correct": false,
+          "feedback": "Felaktigt. Tutti måste föregå den bestämda artikeln."
+        },
+        {
+          "text": "Miei tutti i cari amici",
+          "correct": false,
+          "feedback": "Felaktigt. Possessiven kan inte föregå kvantifikatorn tutti."
+        },
+        {
+          "text": "Tutti cari i miei amici",
+          "correct": false,
+          "feedback": "Felaktigt. Adjektivet cari kan inte placeras före artikeln och possessiven."
+        }
+      ],
+      "solution": "Tutti i miei cari amici (Kvantifikator > Artikel > Possessiv > Adjektiv)",
+      "explanation": "I italienskans nominalfras är ordningen strikt: kvantifikatorn 'tutti' står ytterst, följt av bestämd artikel, possessivt determinativ och deskriptivt adjektiv."
+    },
+    {
+      "exerciseId": "IT-AGR-08-Q002",
+      "articleId": "IT-AGR-08",
+      "claimIds": [
+        "IT-AGR-08-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Placera relationella och klassificerande adjektiv rätt.",
+      "prompt": "Varför heter det 'una crisi economica' och inte '*un'economica crisi'?",
+      "options": [
+        {
+          "text": "Eftersom relationella och klassificerande adjektiv obligatoriskt måste placeras efter substantivet i italienskan.",
+          "correct": true,
+          "feedback": "Korrekt! Adjektiv som härleds ur substantiv och anger kategori/sektor (economico, politico, solare) måste alltid stå efter sitt huvudord."
+        },
+        {
+          "text": "Eftersom economica slutar på en vokal.",
+          "correct": false,
+          "feedback": "Felaktigt. Vokaländelsen har inget med positionen att göra."
+        },
+        {
+          "text": "Eftersom kriser alltid är feminina substantiv.",
+          "correct": false,
+          "feedback": "Felaktigt. Substantivets genus påverkar inte placeringen."
+        },
+        {
+          "text": "Det är en godtycklig stilfråga och båda är lika vanliga.",
+          "correct": false,
+          "feedback": "Felaktigt. Placeringen före substantivet är agrammatisk för relationella adjektiv."
+        }
+      ],
+      "solution": "Eftersom relationella och klassificerande adjektiv obligatoriskt måste placeras efter substantivet i italienskan.",
+      "explanation": "Relationella adjektiv (som definierar en specifik underkategori, t.ex. 'crisi economica' = ekonomisk kris) är bundna till postsubstantivisk position."
+    },
+    {
+      "exerciseId": "IT-AGR-09-Q001",
+      "articleId": "IT-AGR-09",
+      "claimIds": [
+        "IT-AGR-09-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt artikelbruk vid yrkestitlar i 3:e person kontra tilltal.",
+      "prompt": "Hur tilltalar man professor Rossi direkt när man möter honom i korridoren?",
+      "options": [
+        {
+          "text": "«Buongiorno, professor Rossi!» (utan artikel i tilltal/vokativ)",
+          "correct": true,
+          "feedback": "Korrekt! I direkt tilltal (vokativ) bortfaller den bestämda artikeln framför titeln: Buongiorno, professore / professor Rossi."
+        },
+        {
+          "text": "«Buongiorno, il professor Rossi!» (med artikel)",
+          "correct": false,
+          "feedback": "Felaktigt. Artikel får aldrig användas i direkt tilltal."
+        },
+        {
+          "text": "«Buongiorno, professore Rossi!» (utan apokope)",
+          "correct": false,
+          "feedback": "Felaktigt. Professore apokoperas normalt till professor framför efternamn på konsonant."
+        },
+        {
+          "text": "«Buongiorno, la professore Rossi!»",
+          "correct": false,
+          "feedback": "Felaktigt. Både artikel och genus blir fel."
+        }
+      ],
+      "solution": "«Buongiorno, professor Rossi!» (utan artikel i tilltal/vokativ)",
+      "explanation": "Medan yrkestitlar i 3:e person kräver bestämd artikel ('Il professor Rossi terrà la lezione'), förlorar de obligatoriskt artikeln i direkt tilltal ('Buongiorno, professor Rossi!')."
+    },
+    {
+      "exerciseId": "IT-AGR-09-Q002",
+      "articleId": "IT-AGR-09",
+      "claimIds": [
+        "IT-AGR-09-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm artikelbruket vid modifierade stadsnamn.",
+      "prompt": "Varför heter det 'Visiteremo Roma' men 'Visiteremo ______ Roma barocca'?",
+      "options": [
+        {
+          "text": "la (obligatorisk bestämd artikel eftersom stadsnamnet modifieras av ett adjektiv)",
+          "correct": true,
+          "feedback": "Korrekt! När ett stadsnamn specificeras eller modifieras av ett adjektiv krävs obligatoriskt bestämd artikel: la Roma barocca."
+        },
+        {
+          "text": "una (alltid obestämd artikel vid historiska epoker)",
+          "correct": false,
+          "feedback": "Felaktigt. Bestämd artikel la är den vedertagna formen vid epokbestämning."
+        },
+        {
+          "text": "utan artikel (stadsnamn tar aldrig artikel under några omständigheter)",
+          "correct": false,
+          "feedback": "Felaktigt. Modifiering utlöser obligatorisk artikel."
+        },
+        {
+          "text": "il (maskulin artikel)",
+          "correct": false,
+          "feedback": "Felaktigt. Roma är feminint."
+        }
+      ],
+      "solution": "la (obligatorisk bestämd artikel eftersom stadsnamnet modifieras av ett adjektiv)",
+      "explanation": "Stadsnamn saknar normalt artikel, men så snart de förses med ett inskränkande eller beskrivande attribut tillkommer obligatorisk bestämd artikel: 'la Roma barocca'."
+    },
+    {
+      "exerciseId": "IT-AGR-10-Q001",
+      "articleId": "IT-AGR-10",
+      "claimIds": [
+        "IT-AGR-10-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa gällande norm för feminina yrkesbeteckningar.",
+      "prompt": "Vilken form rekommenderas av Accademia della Crusca för en kvinnlig borgmästare i dagens italienska?",
+      "options": [
+        {
+          "text": "la sindaca (morfologisk femininisering med -a)",
+          "correct": true,
+          "feedback": "Korrekt! Accademia della Crusca förespråkar konsekvent de regelbundna feminina formerna: la sindaca, la ministra, l'avvocata."
+        },
+        {
+          "text": "il sindaco donna (analytisk omskrivning)",
+          "correct": false,
+          "feedback": "Felaktigt. Omskrivningar med donna betraktas som förlegade och onödiga."
+        },
+        {
+          "text": "la sindaco (feminin artikel med maskulint substantiv)",
+          "correct": false,
+          "feedback": "Felaktigt. Detta var en övergångsform men avråds till förmån för la sindaca."
+        },
+        {
+          "text": "la sindachessa (pejorativt suffix)",
+          "correct": false,
+          "feedback": "Felaktigt. Suffixet -essa har ofta en lätt ironisk eller historisk klang av 'borgmästarens hustru'."
+        }
+      ],
+      "solution": "la sindaca (morfologisk femininisering med -a)",
+      "explanation": "Accademia della Crusca och moderna språkvårdsriktlinjer kodifierar regelbunden femininisering med ändelsen -a för traditionellt maskulina ämbeten: 'la sindaca', 'la ministra'."
+    },
+    {
+      "exerciseId": "IT-AGR-10-Q002",
+      "articleId": "IT-AGR-10",
+      "claimIds": [
+        "IT-AGR-10-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bedöm normative status för icke-alfabetiska tecken i standardskrift.",
+      "prompt": "Vad är Accademia della Cruscas officiella ståndpunkt gällande användningen av schwa (ə) eller asterisk (*) för könsneutralitet i italiensk sakprosa?",
+      "options": [
+        {
+          "text": "De avråds bestämt i officiell text och lagstiftning, eftersom de bryter mot italienskans fonologiska och morfologiska system; maskulinum pluralis förblir den omarkerade formen.",
+          "correct": true,
+          "feedback": "Korrekt! Crusca framhåller att icke-alfabetiska tecken inte fungerar i talad italienska och inte hör hemma i standardiserad sakprosa."
+        },
+        {
+          "text": "De är obligatoriska enligt de senaste lagändringarna.",
+          "correct": false,
+          "feedback": "Felaktigt. De har ingen officiell laglig status."
+        },
+        {
+          "text": "De rekommenderas endast för feminina substantiv.",
+          "correct": false,
+          "feedback": "Felaktigt. Schwa föreslås av förespråkare som neutral form, men avvisas av språkvården."
+        },
+        {
+          "text": "De ersätter alla pluraländelser i akademiska avhandlingar.",
+          "correct": false,
+          "feedback": "Felaktigt. De accepteras inte i etablerad akademisk standard."
+        }
+      ],
+      "solution": "De avråds bestämt i officiell text och lagstiftning, eftersom de bryter mot italienskans fonologiska och morfologiska system; maskulinum pluralis förblir den omarkerade formen.",
+      "explanation": "Italienska språkvårdsmyndigheter (Crusca, Treccani) avvisar användning av schwa och asterisker i skriven standardnorm och bekräftar att maskulinum pluralis fungerar inkluderande som omarkerat genus."
     }
   ]
 }
