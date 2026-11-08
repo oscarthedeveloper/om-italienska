@@ -631,6 +631,238 @@
       ],
       "solution": "En modal nödvändighet: instruktionerna MÅSTE / BÖR läsas med uppmärksamhet.",
       "explanation": "Andare fungerar i enkla tider som ett modalt passivhjälpverb synonymt med 'dovere essere'."
+    },
+    {
+      "exerciseId": "IT-SI-11-Q001",
+      "articleId": "IT-SI-11",
+      "claimIds": [
+        "IT-SI-11-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilket av följande tester bevisar att ett particip fungerar som ett rent ADJEKTIV och inte som en verbal passiv?",
+      "options": [
+        {
+          "text": "Det kan modifieras med gradadverb som 'molto' (t.ex. 'molto preoccupato').",
+          "correct": true,
+          "feedback": "Korrekt! Rena verb kan inte modifieras av molto (*molto scritto), medan adjektiv kan det."
+        },
+        {
+          "text": "Det tar en agentfras med prepositionen da.",
+          "correct": false,
+          "feedback": "Agentfraser med da tillhör verbala passiver, inte adjektiv."
+        },
+        {
+          "text": "Det kan bara användas i futurum.",
+          "correct": false,
+          "feedback": "Tempus har ingen särskiljande funktion här."
+        }
+      ],
+      "solution": "Det kan modifieras med gradadverb som 'molto' (t.ex. 'molto preoccupato').",
+      "explanation": "Gradadverb som 'molto', 'troppo', 'assai' fungerar som säkra diagnostiska markörer för adjektivisk status."
+    },
+    {
+      "exerciseId": "IT-SI-11-Q002",
+      "articleId": "IT-SI-11",
+      "claimIds": [
+        "IT-SI-11-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad kännetecknar en verbal passiv sats till skillnad från en stativ resultativ sats?",
+      "options": [
+        {
+          "text": "Den uttrycker en dynamisk handling som ägde rum vid en specifik tidpunkt och kan ta ett agentled.",
+          "correct": true,
+          "feedback": "Korrekt! Verbal passiv beskriver en händelse/process utförd av en agent vid en viss tidpunkt."
+        },
+        {
+          "text": "Den beskriver alltid ett permanent och oföränderligt tillstånd.",
+          "correct": false,
+          "feedback": "Detta gäller stativa/adjektiviska satser."
+        },
+        {
+          "text": "Den kan inte böjas i förfluten tid.",
+          "correct": false,
+          "feedback": "Verbal passiv kan böjas i alla tempus."
+        }
+      ],
+      "solution": "Den uttrycker en dynamisk handling som ägde rum vid en specifik tidpunkt och kan ta ett agentled.",
+      "explanation": "Verbala passiver fokuserar på själva handlingen och tillåter tidsadverbial samt agentfraser."
+    },
+    {
+      "exerciseId": "IT-SI-12-Q001",
+      "articleId": "IT-SI-12",
+      "claimIds": [
+        "IT-SI-12-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad uttrycks pragmatiskt med en sats som 'Dicono che il prezzo della benzina aumenterà'?",
+      "options": [
+        {
+          "text": "Opersonlig referens via 3:e person plural ('man säger / det sägs') utan specificerad agent.",
+          "correct": true,
+          "feedback": "Korrekt! 3:e person plural utan subjekt motsvarar opersonligt 'man' eller 'det sägs'."
+        },
+        {
+          "text": "En specifik namngiven grupp som talaren känner väl.",
+          "correct": false,
+          "feedback": "Agenten är medvetet ospecificerad."
+        },
+        {
+          "text": "En befallning riktad till lyssnarna.",
+          "correct": false,
+          "feedback": "Det är ett påstående, inte en uppmaning."
+        }
+      ],
+      "solution": "Opersonlig referens via 3:e person plural ('man säger / det sägs') utan specificerad agent.",
+      "explanation": "3pl utan uttryckt subjekt är en klassisk opersonlig strategi i italienskan."
+    },
+    {
+      "exerciseId": "IT-SI-12-Q002",
+      "articleId": "IT-SI-12",
+      "claimIds": [
+        "IT-SI-12-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad är 'tu generico' (generiskt du) i italienskt talspråk?",
+      "options": [
+        {
+          "text": "Att använda 2:a person singular för att formulera generella sanningar som gäller vem som helst ('man').",
+          "correct": true,
+          "feedback": "Korrekt! Precis som i svenskan ('när man/du reser...') används tu för allmänna erfarenheter."
+        },
+        {
+          "text": "Att alltid tilltala okända personer med informellt tu.",
+          "correct": false,
+          "feedback": "Detta rör artighetsregler, inte generisk referens."
+        },
+        {
+          "text": "Ett grammatiskt fel som inte tolereras av infödda talare.",
+          "correct": false,
+          "feedback": "Tu generico är en fullt etablerad resurs i informell neostandard."
+        }
+      ],
+      "solution": "Att använda 2:a person singular för att formulera generella sanningar som gäller vem som helst ('man').",
+      "explanation": "Generiskt tu engagerar lyssnaren genom att generalisera en upplevelse till 2:a person."
+    },
+    {
+      "exerciseId": "IT-SI-13-Q001",
+      "articleId": "IT-SI-13",
+      "claimIds": [
+        "IT-SI-13-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Hur realiseras det underliggande subjektet för ett transitivt verb i en kausativ perifras med 'fare' (t.ex. 'fare riparare la macchina')?",
+      "options": [
+        {
+          "text": "Som ett dativobjekt introducerat av prepositionen 'a' (t.ex. 'faccio riparare la macchina al meccanico').",
+          "correct": true,
+          "feedback": "Korrekt! Vid transitiva verb omvandlas agenten till dativ med a."
+        },
+        {
+          "text": "Som ett agentled med prepositionen da.",
+          "correct": false,
+          "feedback": "Da används vid passiv, vid transitiv kausativ med fare är ledet dativ med a."
+        },
+        {
+          "text": "Som grammatiskt subjekt.",
+          "correct": false,
+          "feedback": "Subjektet är orsakaren (causatore)."
+        }
+      ],
+      "solution": "Som ett dativobjekt introducerat av prepositionen 'a' (t.ex. 'faccio riparare la macchina al meccanico').",
+      "explanation": "Transitiva verb i kausativkonstruktion med fare styr agenten till dativ med 'a'."
+    },
+    {
+      "exerciseId": "IT-SI-13-Q002",
+      "articleId": "IT-SI-13",
+      "claimIds": [
+        "IT-SI-13-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vad kännetecknar ett 'labilt verb' som 'aumentare' eller 'guarire'?",
+      "options": [
+        {
+          "text": "Det kan uppträda både transitivt med objekt och intransitivt utan formförändring.",
+          "correct": true,
+          "feedback": "Korrekt! T.ex. 'i prezzi aumentano' (intransitivt) vs. 'il governo aumenta i prezzi' (transitivt)."
+        },
+        {
+          "text": "Det kan aldrig böjas i dåtid.",
+          "correct": false,
+          "feedback": "Verbet böjs i alla tider."
+        },
+        {
+          "text": "Det kräver alltid två klitiska pronomen.",
+          "correct": false,
+          "feedback": "Labil diates har ingen obligatorisk klitika."
+        }
+      ],
+      "solution": "Det kan uppträda både transitivt med objekt och intransitivt utan formförändring.",
+      "explanation": "Labila verb växlar mellan transitiv och intransitiv användning utan morfologiskt tillägg."
+    },
+    {
+      "exerciseId": "IT-SI-14-Q001",
+      "articleId": "IT-SI-14",
+      "claimIds": [
+        "IT-SI-14-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Vilket syntaktiskt test avgör snabbast om en konstruktion är 'si passivante' snarare än 'si impersonale'?",
+      "options": [
+        {
+          "text": "Om verbet kongruerar i plural med ett nominellt led i 3:e person (t.ex. 'si vendono case').",
+          "correct": true,
+          "feedback": "Korrekt! Pluralkongruens avslöjar direkt si passivante; si impersonale kan aldrig ha pluralt verb."
+        },
+        {
+          "text": "Om verbet är ett rörelseverb.",
+          "correct": false,
+          "feedback": "Rörelseverb bildar inte si passivante."
+        },
+        {
+          "text": "Om verbet står i imperfekt.",
+          "correct": false,
+          "feedback": "Båda konstruktioner kan stå i alla tempus."
+        }
+      ],
+      "solution": "Om verbet kongruerar i plural med ett nominellt led i 3:e person (t.ex. 'si vendono case').",
+      "explanation": "Pluralkongruensen vid transitiva verb är det definitiva kännetecknet för si passivante."
+    },
+    {
+      "exerciseId": "IT-SI-14-Q002",
+      "articleId": "IT-SI-14",
+      "claimIds": [
+        "IT-SI-14-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj det korrekta alternativet för att fullborda eller analysera meningen.",
+      "prompt": "Hur skiljer man diagnostiskt ett antikausativt si (t.ex. 'la porta si è aperta') från ett passivt si?",
+      "options": [
+        {
+          "text": "Antikausativt si tillåter 'da sola' (av sig själv) men blockerar ett mänskligt agentled (*da Marco).",
+          "correct": true,
+          "feedback": "Korrekt! Passivt si tillåter/förutsätter en extern agent, medan antikausativt si strikt avvisar agentled."
+        },
+        {
+          "text": "Antikausativt si kräver hjälpverbet avere.",
+          "correct": false,
+          "feedback": "Båda tar alltid essere."
+        },
+        {
+          "text": "Antikausativt si kan bara användas om människor.",
+          "correct": false,
+          "feedback": "Tvärtom används antikausativt si främst om livlösa föremål och naturkrafter."
+        }
+      ],
+      "solution": "Antikausativt si tillåter 'da sola' (av sig själv) men blockerar ett mänskligt agentled (*da Marco).",
+      "explanation": "Blockeringen av agentled med da och kompatibiliteten med 'da solo/a' är antikausativens huvudtest."
     }
   ]
 }

@@ -377,6 +377,114 @@
       "sourceId": "SRC-GGIC",
       "chapterOrSection": "Vol. I, s. 189–200",
       "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-11-C001",
+      "articleId": "IT-SI-11",
+      "moduleId": "SI",
+      "statement": "Ett dåtidsparticip i predikativ ställning med essere kan fungera antingen som en verbal passiv (händelsepassiv) eller som ett lexikaliserat adjektiv (adjektiviskt/resultativt particip: participio aggettivale).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §60–65",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-11-C002",
+      "articleId": "IT-SI-11",
+      "moduleId": "SI",
+      "statement": "Diagnostiska tester för att identifiera adjektivisk status omfattar: kompatibilitet med gradadverb (molto, assai, troppo preoccupato), prefixnegation med in- (ininterrotto, inaspettato), samt substitution med synonyma adjektiv.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. II, s. 201–212",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-11-C003",
+      "articleId": "IT-SI-11",
+      "moduleId": "SI",
+      "statement": "Verbal passiv status bevisas diagnostiskt genom möjligheten att tillfoga ett tidsadverbial för specifik tidpunkt (alle tre, ieri) och en explicit agentfras med da (L'edificio è stato evacuato alle tre dalla polizia).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 147–154",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-12-C001",
+      "articleId": "IT-SI-12",
+      "moduleId": "SI",
+      "statement": "Vid sidan av si impersonale realiseras opersonlighet och generisk referens i italienskan genom 3:e person plural utan explicit subjekt (bussano alla porta, dicono che...), vilket fokuserar på en obestämd extern agentgrupp.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §73–78",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-12-C002",
+      "articleId": "IT-SI-12",
+      "moduleId": "SI",
+      "statement": "Det generiska tilltals-tu (tu generico / impersonale) används mycket frekvent i informellt talspråk för att formulera allmänmänskliga sanningar eller personliga erfarenheter med direkt involvering av lyssnaren (Quando viaggi molto, impari a cavartela).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 155–162",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-12-C003",
+      "articleId": "IT-SI-12",
+      "moduleId": "SI",
+      "statement": "Det indefinita pronomenet uno fungerar som en generisk personlig markör med singular kongruens (Se uno vuole vincere, deve allenarsi), medan kollektiva nominalfraser (la gente) erbjuder ytterligare opersonliga omskrivningar.",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997",
+      "chapterOrSection": "Cap. 6, s. 325–332",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-13-C001",
+      "articleId": "IT-SI-13",
+      "moduleId": "SI",
+      "statement": "Diatessystemet i italienskan organiserar förhållandet mellan verbets semantiska roller (Agent, Patient, Experiens) och dess syntaktiska funktioner (Subjekt, Objekt), där passivisering, reflexivering och antikausativisering representerar systematiska processer av valensreduktion.",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, Cap. II, s. 213–228",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-13-C002",
+      "articleId": "IT-SI-13",
+      "moduleId": "SI",
+      "statement": "Valensökning uppnås genom kausativa perifraser med fare + infinitivo och permissiva med lasciare + infinitivo, där en ny extern orsakare introduceras som subjekt och det ursprungliga subjektet degraderas till ackusativ- eller dativobjekt med a (Il professore fa leggere il testo agli studenti).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 163–172",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-13-C003",
+      "articleId": "IT-SI-13",
+      "moduleId": "SI",
+      "statement": "Semantisk diatesväxling utan formell valensförändring förekommer hos labila verb (verbi a transitività facoltativa och inaccusativi semplici som aumentare, affondare, guarire), vilka kan uppträda både transitivt och intransitivt (I prezzi aumentano vs. Il governo aumenta le tasse).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §79–86",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-14-C001",
+      "articleId": "IT-SI-14",
+      "moduleId": "SI",
+      "statement": "Identifiering av klitikan si kräver en systematisk lingvistisk analys av sex distinkta funktioner: direkt reflexivt, indirekt reflexivt/reciprokt, lexikalt pronominalt, antikausativt/medel, si passivante samt si impersonale.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapterOrSection": "Cap. 3, s. 173–182",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-14-C002",
+      "articleId": "IT-SI-14",
+      "moduleId": "SI",
+      "statement": "Den mest kritiska diagnostiska skiljelinjen går mellan si passivante (transitivt verb med uttryckligt nominellt argument som styr person- och numeruskongruens: si vendono case) och si impersonale (intransitivt verb med obligatorisk 3sg: si dorme).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapterOrSection": "Cap. VII, §87–95",
+      "verificationStatus": "verified"
+    },
+    {
+      "claimId": "IT-SI-14-C003",
+      "articleId": "IT-SI-14",
+      "moduleId": "SI",
+      "statement": "Diagnostiska syntaktiska tester för att särskilja si-typer inkluderar: agenttest med da (passiv vs. antikausativ), koreferenstest med se stesso (reflexiv vs. pronominal), pluralkrav (reciprok), samt kongruens i sammansatta tider (si è mangiato vs. si sono mangiate).",
+      "sourceId": "SRC-GGIC",
+      "chapterOrSection": "Vol. I, s. 229–240",
+      "verificationStatus": "verified"
     }
   ]
 }

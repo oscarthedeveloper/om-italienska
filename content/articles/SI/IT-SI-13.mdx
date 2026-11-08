@@ -1,0 +1,194 @@
+---
+id: "IT-SI-13"
+title: "Diatesväxling och valens"
+slug: "diatesvaxling-och-valens"
+moduleId: "SI"
+wave: 3
+level: "B2"
+prerequisites: ["AUX", "VAL"]
+summary: "Syntaktisk och semantisk analys av diatesväxling och valensförändringar i italienskan: valensreduktion (passivisering, reflexivering, antikausativisering), valensökning (kausativa och permissiva perifraser med fare och lasciare + infinitivo) samt labila inackusativa verb."
+reviewStatus: "drafted"
+---
+
+## 1. Situation och funktion
+
+Varje verb i italienskan besitter en **valens** (*valenza*), det vill säga en uppsättning obligatoriska argument eller semantiska roller (såsom *Agent*, *Patient*, *Experiens*) som verbet binder för att bilda en fullständig sats.
+
+**Diates** (*diatesi*) är det grammatiska system som bestämmer hur dessa semantiska roller kartläggs mot syntaktiska funktioner (*Subjekt*, *Direkt objekt*, *Indirekt objekt*). Genom diatesväxling kan talaren flytta fokus i satsen, framhäva en händelse snarare än den som utför den, minska verbets valens eller tvärtom öka den:
+1. **Valensreduktion:**
+   - Aktiv transitiv struktur (tvåvärdig: Subjekt/Agent + Direkt objekt/Patient): *Il cuoco prepara la cena.*
+   - Passivisering (valensreduktion till ettvärdig, Agenten degraderas till valfritt adverbial): *La cena è preparata dal cuoco.*
+   - Antikausativisering / Medial konstruktion (spontant skeende utan agent): *La porta si chiude.*
+2. **Valensökning:**
+   - Införande av en extern orsakare via kausativ perifras (*fare + infinitivo*): *Il padre fa lavare i piatti al figlio.*
+
+Att behärska principerna för italienskans diatesväxling är centralt för att förstå hur kausativa konstruktioner, passiver och reflexiver samverkar inom verbets valensram.
+
+## 2. Kärnregel och systematik
+
+Diatessystemet i italienskan organiserar förhållandet mellan verbets semantiska roller och dess syntaktiska funktioner, där passivisering, reflexivering och antikausativisering representerar systematiska processer av valensreduktion, medan kausativa och permissiva konstruktioner representerar valensökning.
+
+### 1. Valensreduktion (Riduzione di valenza)
+- **Passiv diates (*diatesi passiva*):**
+  Patienten befordras till grammatiskt subjekt. Den semantiska agenten raderas eller realiseras som en prepositionsfras med *da* (*complemento d'agente*):
+  $$V_{trans}(Subj_{Agent}, Obj_{Patient}) \longrightarrow V_{pass}(Subj_{Patient}, [PP_{da\text{-}Agent}])$$
+- **Reflexivisering (*diatesi riflessiva*):**
+  Agenten och patienten är koreferentiella (syftar på samma entitet), varvid objektspositionen mättas av klitikan *si* och verbet syntaktiskt beter sig som ett intransitivt inackusativt verb (tar hjälpverbet *essere*).
+- **Antikausativisering (*alternanza incoativa/anticausativa*):**
+  Det direkta objektet hos ett kausativt verb befordras till subjekt, medan orsakaren/agenten elimineras helt ur händelsestrukturen: *Il vento apre la finestra* $\rightarrow$ *La finestra si apre*.
+
+### 2. Valensökning via kausativa perifraser (Aumento di valenza)
+Valensökning uppnås primärt genom:
+- **Kausativa perifraser (*perifrasi causativa*):** *fare* + infinitivo (orsakande handling).
+- **Permissiva perifraser (*perifrasi permissiva*):** *lasciare* + infinitivo (tillåtande handling).
+
+När en extern orsakare introduceras som grammatiskt subjekt degraderas det ursprungliga grundsubjektet (agens/causato) i hierarkin enligt följande fasta regler:
+1. Om det underordnade verbet är **intransitivt**, blir dess ursprungliga subjekt ett **direkt objekt** (ackusativ):
+   *I ragazzi ridono* $\rightarrow$ *Il film **fa ridere i ragazzi**.*
+2. Om det underordnade verbet är **transitivt med eget objekt**, degraderas dess ursprungliga subjekt till ett **indirekt objekt med *a*** (dativ):
+   *L'allievo legge il testo* $\rightarrow$ *Il professore **fa leggere il testo all'allievo**.*
+
+### 3. Labila verb (Verbi a transitività facoltativa)
+Vissa italienska verb genomgår semantisk diatesväxling **utan formell morfologisk förändring** (inga klitika, inga perifraser). Dessa kallas *labila verb* eller *verbi labili*:
+- *aumentare*: *I prezzi aumentano* (intransitivt/inackusativt) vs. *Il governo aumenta le tasse* (transitivt/kausativt).
+- *affondare*: *La nave affonda* vs. *Il sommergibile affonda la nave*.
+- *guarire*: *Il paziente è guarito* vs. *La cura ha guarito il paziente*.
+
+## 3. Analyserat grundexempel
+
+Vi analyserar en kausativ valensökning med ett transitivt infinitivt verb:
+
+> **L'architetto ha fatto costruire una splendida villa in collina all'impresa edile.**
+> *(Arkitekten lät byggföretaget bygga en fantastisk villa på kullen.)*
+
+### Morfofonologisk och syntaktisk uppdelning:
+```
+┌──────────────┬──────────┬──────────┬────────────────────────┬──────────────────────┐
+│ Led          │ Ord      │ Kategori │ Syntaktisk funktion    │ Semantisk roll       │
+├──────────────┼──────────┼──────────┼────────────────────────┼──────────────────────┤
+│ Orsakare     │ L'archit.│ NP       │ Grammatiskt subjekt    │ Initiator / Causa    │
+│ Kausativverb │ ha fatto │ V (aux)  │ Finitt hjälpverb       │ Kausativoperator     │
+│ Infinitiv    │ costruire│ V (inf)  │ Huvudverb              │ Processhandling      │
+│ Tema         │ una ...  │ NP       │ Direkt ackusativobjekt │ Patient / Resultat   │
+│ Agens        │ all'imp. │ PP (a)   │ Indirekt dativobjekt   │ Agens (den som bygger)│
+└──────────────┴──────────┴──────────┴────────────────────────┴──────────────────────┘
+```
+
+**Syntaktisk kommentar:** Eftersom verbet *costruire* är tvåvärdigt och tar ett eget direkt objekt (*una splendida villa*), kan den ursprungliga byggaren inte realiseras i ackusativ. Den degraderas därför obligatoriskt till dativ med prepositionen *a* (*all'impresa edile*), vilket förhindrar kollision mellan två ackusativled i samma satskärna.
+
+## 4. Formellt mönster och paradigmschema
+
+### Valenshierarki vid *fare / lasciare + infinitiv*
+
+```
+              ┌──────────────────────────────────────────────┐
+              │     GRUNDVERBET UNDER FARE / LASCIARE        │
+              └──────────────────────┬───────────────────────┘
+                                     │
+                 ┌───────────────────┴───────────────────┐
+                 ▼                                       ▼
+      [INTRANSITIVT VERB]                      [TRANSITIVT VERB]
+   Grundsubjekt blir ACKUSATIV              Grundsubjekt blir DATIV (a)
+           (Objekt)                                (Prepositionsled)
+                 │                                       │
+                 ▼                                       ▼
+    "Faccio uscire i bambini"               "Faccio lavare i denti ai bambini"
+    "Li faccio uscire" (Acc)                "Faccio loro lavare i denti"
+                                            eller "Gli faccio lavare i denti"
+```
+
+### Översiktstabell: Diatesväxlingens mekanismer
+
+| Mekanism | Valenseffekt | Ursprunglig Agent | Ursprunglig Patient | Exempel |
+| :--- | :--- | :--- | :--- | :--- |
+| **Aktiv** | Basvalens | Subjekt | Direkt objekt | *Il meccanico ripara l'auto.* |
+| **Passiv (*essere*)** | Reduktion (-1) | Prepositionsled (*da*) / stryks | Subjekt | *L'auto è riparata dal meccanico.* |
+| **Passiv (*venire*)** | Reduktion (-1) | Prepositionsled (*da*) | Subjekt | *L'auto viene riparata.* |
+| **Si passivante** | Reduktion (-1) | Stryks (implicit mänsklig) | Subjekt | *Si riparano le auto.* |
+| **Antikausativ (*si*)** | Reduktion (-1) | Utesluts ur semantiken | Subjekt | *La porta si chiude.* |
+| **Kausativ (*fare*)** | Ökning (+1) | Dativobjekt (*a*) eller ackusativ | Direkt objekt | *Faccio riparare l'auto al meccanico.* |
+| **Permissiv (*lasciare*)**| Ökning (+1) | Dativobjekt (*a*) eller ackusativ | Direkt objekt | *Lascio riparare l'auto al meccanico.* |
+
+## 5. Fördjupning: syntaktiska och semantiska särdrag
+
+### Pronominalisering i kausativa strukturer
+Vid kausativa konstruktioner med *fare* och *lasciare* bildar perifrasen ett s.k. **komplext predikat** (*predicato complesso*). Alla klitiska pronomen klättrar upp och fästs på det finita hjälpverbet:
+- *Ho fatto leggere il libro a Marco.*
+- *L'ho fatto leggere a Marco.* (Ackusativklitika *lo* klättrar till *ho fatto*).
+- *Gli ho fatto leggere il libro.* (Dativklitika *gli* klättrar till *ho fatto*).
+- *Gliel'ho fatto leggere.* (Kombinerad klitika klättrar till *ho fatto*).
+
+Att placera klitikan på infinitiven (\**Ho fatto leggerglielo*) är arkaiskt eller agrammatiskt i modern standarditalienska.
+
+### Valensväxling hos labila verb jämfört med reflexiv form
+Många verb kan uttrycka samma händelseförlopp med eller utan pronominalmarkören *si*:
+- **Labil inackusativ:** *I prezzi aumentano.* (Rent verb utan klitika).
+- **Pronominal antikausativ:** *Il ghiaccio si scioglie.* (Kräver *si* för att avaktivera kausativiteten).
+
+Valet mellan en labil nollmorfologisk diatesväxling (*cambiare, aumentare, affondare, cuocere*) och en morfemmarkerad växling med *si* (*rompere $\rightarrow$ rompersi, aprire $\rightarrow$ aprirsi*) är strikt lexikaliserat och måste kontrolleras i ordbok.
+
+## 6. Kontrastiva exempel och nyanser
+
+### Exempel 1: Permissiv diates med intransitiv infinitiv
+- **Italienska:** *La madre ha lasciato uscire i figli da soli per andare al parco giochi.*
+- **Svenska:** *Modern lät barnen gå ut ensamma för att gå till lekparken.*
+- **Analys:** *Uscire* är intransitivt. Dess agens (*i figli*) blir direkt ackusativobjekt till perifrasen *ha lasciato uscire* (pronominaliserat: *La madre **li** ha lasciati uscire*).
+
+### Exempel 2: Kausativ med labilt verb
+- **Italienska:** *L'inflazione fa aumentare i prezzi dei beni di prima necessità ogni mese.*
+- **Svenska:** *Inflationen får priserna på basvaror att stiga varje månad.*
+- **Analys:** *Aumentare* används här intransitivt under *fare*, varför *i prezzi* intar positionen som ackusativobjekt.
+
+### Exempel 3: Dubbla dativförhållanden och undvikande av tvetydighet
+Om grundverbet redan kräver ett dativargument (t.ex. *telefonare a qcn*, *insegnare qcs a qcn*), kan två argument med *a* uppstå:
+- *Ho fatto scrivere una lettera al direttore all'impiegato.* (Tvetydigt: vem skriver till vem?).
+- För att undvika denna krock ersätts agensledet ofta med en agentfras med *da*:
+  *Ho fatto scrivere una lettera al direttore **dall'impiegato**.*
+
+## 7. Vanliga fallgropar och felanalys
+
+### Felaktig ackusativ när infinitiven redan har ett objekt
+Ett mycket vanligt fel bland inlärare är att behandla grundsubjektet som ackusativ även när verbet har ett direkt objekt:
+- **Felaktigt:** \**Faccio lui leggere il libro.* / \**Lo faccio leggere il libro.*
+- **Korrekt:** *Gli faccio leggere il libro.* (eller: *Faccio leggere il libro a lui*).
+
+### Förväxling av orsakare och utförare
+I passiviserade kausativa perifraser kan relationerna bli komplexa:
+- *Il ladro si è fatto arrestare dalla polizia.* (Tjuven lät sig gripas / ordnade så att polisen grep honom).
+Här är tjuven både orsakare och patient i relation till huvudverbet *arrestare*.
+
+## 8. Svensk kontrast och interferens
+
+Svenskan använder ofta verbet "låta" för både kausativa och permissiva relationer:
+1. "Han lät bygga ett hus." (Kausativt: han gav order om att det skulle byggas = *ha fatto costruire*).
+2. "Han lät barnen stanna uppe." (Permissivt: han tillät det = *ha lasciato restare*).
+
+I italienskan är denna åtskillnad skarp:
+- **fare + infinitivo** innebär ett aktivt initierande eller orsakande.
+- **lasciare + infinitivo** innebär eftergift eller tillåtelse.
+
+Dessutom kräver svenskan sällan dativpreposition: "Jag lät honom läsa boken" (svenskt objektspronomen) motsvaras på italienska av obligatorisk dativ: *Gli feci leggere il libro* (*a lui*).
+
+## 9. Översikt och tumregler
+
+```
+             VALENSFÖRÄNDRING VID FARE + INFINITIV
+ 
+  Grundverbets typ       Exempelsats                 Pronominalisering
+  ───────────────────────────────────────────────────────────────────────
+  Intransitivt           Faccio dormire il bambino   LO faccio dormire
+  (1 argument)           Subj -> Ackusativ (Direkt)
+
+  Transitivt             Faccio mangiare la mela     GLI faccio mangiare
+  (2 argument)           al bambino                  la mela
+                         Subj -> Dativ (Indirekt)
+```
+
+## 10. Sammanfattning och källor
+
+Diatesväxling i italienskan reglerar förhållandet mellan argumentroller och syntaktiska positioner. Valensreduktion sker via passivisering (*essere, venire, si passivante*), reflexivisering och inkoativ/antikausativ konstruktion. Valensökning sker genom kausativa perifraser med *fare + infinitivo* och permissiva med *lasciare + infinitivo*, där ett underordnat transitivt subjektsargument systematiskt degraderas till dativ (*a*). Vissa verb (labila inackusativa) genomgår diatesväxling spontant utan särskild morfologi.
+
+### Källhänvisningar
+- **Grande grammatica italiana di consultazione (GGIC) (1991):** Vol. I, Cap. II, s. 213–228 ("La valenza verbale e le costruzioni causative").
+- **Salvi, Giampaolo & Vanelli, Laura (2004):** *Nuova grammatica italiana*, Cap. 3, s. 163–172 ("Frasi causative con fare e lasciare").
+- **Serianni, Luca (1989):** *Grammatica italiana*, Cap. VII, §79–86 ("I verbi causativi e i verbi a transitività facoltativa").

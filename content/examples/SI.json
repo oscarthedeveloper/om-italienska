@@ -330,6 +330,102 @@
       "swedish": "Många antika handskrifter gick förlorade under översvämningen av biblioteket.",
       "context": "Icke-modal passiv med andare i sammansatt tid vid förlustverb (sono andati perduti).",
       "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SI-11-EX001",
+      "articleId": "IT-SI-11",
+      "italian": "I cittadini sono molto preoccupati per le recenti decisioni economiche del governo.",
+      "swedish": "Medborgarna är mycket bekymrade över regeringens senaste ekonomiska beslut.",
+      "context": "Adjektiviskt particip: preoccupati modifieras av gradadverbet molto och betecknar ett psykologiskt tillstånd.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-11-EX002",
+      "articleId": "IT-SI-11",
+      "italian": "Il ponte è stato inaugurato ieri mattina dal sindaco con una solenne cerimonia.",
+      "swedish": "Bron invigdes igår morse av borgmästaren med en högtidlig ceremoni.",
+      "context": "Verbal passiv med tidsadverbial (ieri mattina) och explicit agentfras (dal sindaco).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-11-EX003",
+      "articleId": "IT-SI-11",
+      "italian": "La porta della camera è rimasta chiusa a chiave per tutta la durata del convegno.",
+      "swedish": "Rummets dörr förblev låst under hela konferensen.",
+      "context": "Stativt resultativt particip efter kopulaverbet rimanere.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SI-12-EX001",
+      "articleId": "IT-SI-12",
+      "italian": "Sentite quel rumore all'ingresso? Bussano alla porta con insistenza.",
+      "swedish": "Hör ni det där ljudet vid entrén? Det knackar på dörren med eftertryck.",
+      "context": "Generisk 3:e person plural utan subjekt som uttrycker en obestämd mänsklig agent.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-12-EX002",
+      "articleId": "IT-SI-12",
+      "italian": "In situazioni di grave emergenza non sai mai esattamente come reagire.",
+      "swedish": "I allvarliga nödsituationer vet man / vet du aldrig exakt hur man ska reagera.",
+      "context": "Generiskt tilltals-tu som uttrycker allmänmänsklig erfarenhet i informellt tal.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-12-EX003",
+      "articleId": "IT-SI-12",
+      "italian": "Se uno non prova nemmeno a superare i propri limiti, non vincerà mai nulla.",
+      "swedish": "Om man inte ens försöker överskrida sina egna gränser vinner man aldrig något.",
+      "context": "Indefinit subjektsmarkör med uno följt av verb i 3:e person singular.",
+      "sourceId": "SRC-DARDANO-TRIFONE-1997"
+    },
+    {
+      "exampleId": "IT-SI-13-EX001",
+      "articleId": "IT-SI-13",
+      "italian": "L'architetto ha fatto costruire una splendida villa in collina all'impresa edile.",
+      "swedish": "Arkitekten lät byggföretaget bygga en fantastisk villa på kullen.",
+      "context": "Valensökning via kausativ perifras (fare + infinitivo): agenten introduceras med prepositionen a.",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-13-EX002",
+      "articleId": "IT-SI-13",
+      "italian": "La madre ha lasciato uscire i figli da soli per andare al parco giochi.",
+      "swedish": "Modern lät barnen gå ut ensamma för att gå till lekparken.",
+      "context": "Permissiv perifras med lasciare + infinitiv.",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-13-EX003",
+      "articleId": "IT-SI-13",
+      "italian": "L'inflazione fa aumentare i prezzi dei beni di prima necessità ogni mese.",
+      "swedish": "Inflationen får priserna på basvaror att stiga varje månad.",
+      "context": "Kausativ konstruktion med det labila inackusativa verbet aumentare.",
+      "sourceId": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SI-14-EX001",
+      "articleId": "IT-SI-14",
+      "italian": "In quel negozio si vendono abiti di alta moda a prezzi scontati.",
+      "swedish": "I den butiken säljs haute couture-kläder till rabatterade priser.",
+      "context": "Diagnostik: si passivante (transitivt verb med pluralt tema abiti -> si vendono).",
+      "sourceId": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SI-14-EX002",
+      "articleId": "IT-SI-14",
+      "italian": "Quando si viaggia all'estero, ci si adatta alle usanze locali con rispetto.",
+      "swedish": "När man reser utomlands anpassar man sig till lokala seder med respekt.",
+      "context": "Diagnostik: si impersonale (si viaggia) och dissimilerat pronominalt si (ci si adatta).",
+      "sourceId": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SI-14-EX003",
+      "articleId": "IT-SI-14",
+      "italian": "Ieri sera la luce dello studio si è spenta improvvisamente da sola.",
+      "swedish": "Igår kväll slocknade arbetsrummets lampa plötsligt av sig själv.",
+      "context": "Diagnostik: antikausativ konstruktion bevisad av kollokationen da sola.",
+      "sourceId": "SRC-GGIC"
     }
   ]
 }

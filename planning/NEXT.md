@@ -1,19 +1,19 @@
-# Nästa etapp: Batch 40 — Modul SI Del 3 (FINAL: IT-SI-11..14 OCH 60 %-GRÄNSEN!)
+# Nästa etapp: Batch 41 — Modul INF Del 1 (IT-INF-01..04: Infinitivens syntax och semantik)
 
 ## Mål
-Slutföra **Modul SI (Klitikan si, diates och opersonliga konstruktioner)** inom **Produktionsvåg 3** genom att författa och validera de sista 4 artiklarna (`IT-SI-11` t.o.m. `IT-SI-14`). Därmed fullbordas projektets 18:e modul till 100 % och Om-Italienska passerar den historiska milstolpen **60 % (241 validerade artiklar, 60,9 %)**!
+Inleda **Modul INF (Infinita verbformer: infinitivo, gerundio, participio)** inom **Produktionsvåg 3** genom att författa och validera de första 4 artiklarna (`IT-INF-01` t.o.m. `IT-INF-04`). Därmed når projektet **245 validerade artiklar (61,9 %)**.
 
-## Omfattning i Batch 40
-1. **IT-SI-11: Passiv, resultativ och adjektiviskt particip** (Skiljelinjen mellan verbal passiv och adnominal/predikativ adjektivisk particip; diagnostiska tester med agentfraser *da...*, gradadverb *molto/assai*, samt negation med prefikset *in-*).
-2. **IT-SI-12: Alternativa opersonliga konstruktioner** (Generisk 3:e person plural *dicono che...*; generiskt tilltals-*tu* i talspråk; indefinit subjektspronomen *uno*; kollektiva nominala omskrivningar *la gente*).
-3. **IT-SI-13: Diatesväxling och valens** (Systematisk teori över valensskiften: valensreduktion vid reflexiv/antikausativ/passiv; valensökning vid kausativa perifraser med *fare + infinitiv* och permissiva med *lasciare*; syntaktisk omfördelning av argument).
-4. **IT-SI-14: Samlad si-diagnostik** (Ett heltäckande lingvistiskt beslutsträd och diagnostiskt batteri för att avgöra om ett givet *si* i en autentisk italiensk text är reflexivt, reciprokt, lexikalt pronominalt, antikausativt, passivante eller impersonale).
+## Omfattning i Batch 41
+1. **IT-INF-01: Infinitivens former och funktioner** (Infinito presente vs. passato, nominal och verbal natur, substantiverad infinitiv *l'infinito sostantivato* med bestämd artikel).
+2. **IT-INF-02: Infinitiv med och utan preposition** (Direkt infinitiv utan preposition efter modala/aspektuella verb vs. styrd infinitiv med *di*, *a*, *per*, *da*).
+3. **IT-INF-03: Infinitivens underförstådda subjekt** (Kontrollteori: subjektkontroll *promettere di...*, objektkontroll *ordinare a qcn di...*, godtycklig/generisk kontroll).
+4. **IT-INF-04: Infinitiv kontra finit bisats** (Obligatorisk infinitivreduktion vid subjektskoreferens med viljeverb och åsiktsverb vs. explicit bisats med konjunktiv vid referensskifte).
 
-## Arbetsmoment i Batch 40
-1. Berika `content/claims/SI.json` med 12 atomära claims för `IT-SI-11..14` med verifierbara källreferenser (Salvi & Vanelli, Serianni, GGIC, Cinque).
-2. Berika `content/examples/SI.json` med 12 autentiska språkexempel med glosor och pedagogiska analyser.
-3. Berika `content/exercises/SI.json` med 8 pedagogiska flervalsuppgifter med fullständiga svarsförklaringar och distinkt feedback.
-4. Författa de 4 MDX-artiklarna i `content/articles/SI/` enligt tiopunktskontraktet.
+## Arbetsmoment i Batch 41
+1. Berika `content/claims/INF.json` med 12 atomära claims för `IT-INF-01..04` med verifierbara källreferenser (Salvi & Vanelli, Serianni, GGIC).
+2. Berika `content/examples/INF.json` med 12 autentiska språkexempel med glosor och pedagogiska analyser.
+3. Berika `content/exercises/INF.json` med 8 pedagogiska flervalsuppgifter med fullständiga svarsförklaringar och distinkt feedback.
+4. Författa de 4 MDX-artiklarna i `content/articles/INF/` enligt tiopunktskontraktet.
 5. Sätta status till `"drafted"` och uppdatera granskningsmetadata i `content/registry/articles.json`.
-6. Köra valideringsskriptet `scripts/validate-content.js` (Mål: 241 artiklar, 0 fel, 0 varningar).
+6. Köra valideringsskriptet `scripts/validate-content.js` (Mål: 245 artiklar, 0 fel, 0 varningar).
 7. Uppdatera `planning/STATUS.md` och committa till git.
