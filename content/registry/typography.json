@@ -1,0 +1,201 @@
+{
+  "version": "1.1",
+  "date": "2026-11-08",
+  "purpose": "Reconstruction settings; not verified identification of original fonts or print sizes",
+  "referenceContainerWidthCssPx": 1040,
+  "roles": [
+    {
+      "role": "annotated.body",
+      "family": "Times New Roman",
+      "weight": 400,
+      "sizeCqw": 0.91,
+      "lineHeightRatio": 1.34,
+      "sizeAt1040Px": 9.464,
+      "lineHeightAt1040Px": 12.682
+    },
+    {
+      "role": "annotated.gloss",
+      "family": "Times New Roman",
+      "weight": 400,
+      "sizeCqw": 0.69,
+      "lineHeightRatio": 1.28,
+      "sizeAt1040Px": 7.176,
+      "lineHeightAt1040Px": 9.185
+    },
+    {
+      "role": "annotated.comment",
+      "family": "Helvetica Neue",
+      "weight": 500,
+      "sizeCqw": 0.76,
+      "lineHeightRatio": 1.5,
+      "sizeAt1040Px": 7.904,
+      "lineHeightAt1040Px": 11.856
+    },
+    {
+      "role": "annotated.label",
+      "family": "Helvetica Neue",
+      "weight": 500,
+      "sizeCqw": 0.59,
+      "lineHeightRatio": 1.15,
+      "sizeAt1040Px": 6.136,
+      "lineHeightAt1040Px": 7.056
+    },
+    {
+      "role": "annotated.commentHeading",
+      "family": "Helvetica Neue",
+      "weight": 600,
+      "sizeCqw": 0.5,
+      "lineHeightRatio": 1.4,
+      "sizeAt1040Px": 5.2,
+      "lineHeightAt1040Px": 7.28
+    },
+    {
+      "role": "thesis.display",
+      "family": "Times New Roman",
+      "weight": 700,
+      "sizeCqw": 3.22,
+      "lineHeightRatio": 1.26,
+      "sizeAt1040Px": 33.488,
+      "lineHeightAt1040Px": 42.195
+    },
+    {
+      "role": "magazine.display",
+      "family": "Arial Black",
+      "weight": 900,
+      "sizeCqw": 4.45,
+      "lineHeightRatio": 0.96,
+      "sizeAt1040Px": 46.28,
+      "lineHeightAt1040Px": 44.429
+    },
+    {
+      "role": "magazine.body",
+      "family": "Times New Roman",
+      "weight": 400,
+      "sizeCqw": 1.02,
+      "lineHeightRatio": 1.14,
+      "sizeAt1040Px": 10.608,
+      "lineHeightAt1040Px": 12.093
+    },
+    {
+      "role": "magazine.lead",
+      "family": "Times New Roman",
+      "weight": 400,
+      "sizeCqw": 1.12,
+      "lineHeightRatio": 1.13,
+      "sizeAt1040Px": 11.648,
+      "lineHeightAt1040Px": 13.162
+    },
+    {
+      "role": "portal.display",
+      "family": "Helvetica Neue",
+      "weight": 400,
+      "sizeCqw": 9.05,
+      "lineHeightRatio": 1.04,
+      "sizeAt1040Px": 94.12,
+      "lineHeightAt1040Px": 97.885
+    },
+    {
+      "role": "portal.contents",
+      "family": "Times New Roman",
+      "weight": 400,
+      "sizeCqw": 1.9,
+      "lineHeightRatio": 1.07,
+      "sizeAt1040Px": 19.76,
+      "lineHeightAt1040Px": 21.143
+    },
+    {
+      "role": "walk.display",
+      "family": "Times New Roman",
+      "weight": 700,
+      "sizeCqw": 5.9,
+      "lineHeightRatio": 0.99,
+      "sizeAt1040Px": 61.36,
+      "lineHeightAt1040Px": 60.746
+    },
+    {
+      "role": "walk.body",
+      "family": "Times New Roman",
+      "weight": 400,
+      "sizeCqw": 1,
+      "lineHeightRatio": 1.27,
+      "sizeAt1040Px": 10.4,
+      "lineHeightAt1040Px": 13.208
+    },
+    {
+      "role": "map.display",
+      "family": "DIN Condensed",
+      "weight": 400,
+      "sizeCqw": 3.3,
+      "lineHeightRatio": 1.12,
+      "sizeAt1040Px": 34.32,
+      "lineHeightAt1040Px": 38.438
+    },
+    {
+      "role": "map.nodeHeading",
+      "family": "DIN Condensed",
+      "weight": 400,
+      "sizeCqw": 2.1,
+      "lineHeightRatio": 1.1,
+      "sizeAt1040Px": 21.84,
+      "lineHeightAt1040Px": 24.024
+    },
+    {
+      "role": "map.body",
+      "family": "Helvetica Neue",
+      "weight": 300,
+      "sizeCqw": 0.98,
+      "lineHeightRatio": 1.22,
+      "sizeAt1040Px": 10.192,
+      "lineHeightAt1040Px": 12.434
+    }
+  ],
+  "spreadAspectRatios": {
+    "L01": 1.515,
+    "L02": 1.51,
+    "L03": 1.56,
+    "L04": 1.56,
+    "L05": 1.625,
+    "L06": 1.625,
+    "L07": 1.625
+  },
+  "annotatedGrid": {
+    "glossPercent": 15,
+    "bodyPercent": 52,
+    "commentPercent": 27,
+    "gapsPercent": [
+      3,
+      3
+    ]
+  },
+  "strokesCssPx": {
+    "textHighlight": 0.45,
+    "label": 0.45,
+    "pageFooter": 0.8
+  },
+  "fontFilesEmbedded": false,
+  "review": {
+    "desktopAllSevenFitWithinBookAtTestSize": true,
+    "mobileViewportWidth": 320,
+    "mobileAllSevenRootWidthCssPx": 273,
+    "mobileAllSevenRootScrollWidthCssPx": 273
+  },
+  "homepage": {
+    "version": "1.2",
+    "description": "Interactive contents overview; reference book type settings remain unchanged",
+    "colours": {
+      "coral": "#F45B65",
+      "mustard": "#EDC54B",
+      "sage": "#C4D1BB",
+      "lilac": "#D7CFE4",
+      "blueGrey": "#BBCCD5",
+      "paper": "#F8F5ED"
+    },
+    "visibleCovers": {
+      "wide": 4,
+      "medium": 2,
+      "narrow": 1
+    },
+    "reducedMotion": "respected",
+    "automaticCarousel": false
+  }
+}

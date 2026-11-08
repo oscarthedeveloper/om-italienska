@@ -1,0 +1,95 @@
+{
+  "package": "Om-Italienska-designplanpaket",
+  "version": "1.2",
+  "date": "2026-11-08",
+  "entrypoint": "START-HAR.md",
+  "authoritativeHomepage": "skisser/Startsida.html",
+  "bookLayoutStudy": "skisser/Boklayouter.html",
+  "files": [
+    {
+      "path": "Designplan.md",
+      "bytes": 35286,
+      "sha256": "f5c8a3ca590adf3752dcedea9c573629671308ac96f4f15b8d413ecc499d0c58"
+    },
+    {
+      "path": "Kontrollrapport.md",
+      "bytes": 5608,
+      "sha256": "a2020052aaae51282a788f1d7160d427cdf3e062167738e4d88b6fdd348ffd46"
+    },
+    {
+      "path": "START-HAR.md",
+      "bytes": 3788,
+      "sha256": "04fd86e21342adbfe357f659ab3a2f4f5c055c4b4e4b24cc7a1920cc6a762206"
+    },
+    {
+      "path": "Sattningsspecifikation.md",
+      "bytes": 8478,
+      "sha256": "cf23aff02c3f5f0fa7a1f94fb401b8579553aeb90d1d76e27449be1a06ef40a2"
+    },
+    {
+      "path": "Startsida.md",
+      "bytes": 5705,
+      "sha256": "b45706213fe7c9141dddbb9a10777780c8e2c834a74a95647a298b4994ed7f97"
+    },
+    {
+      "path": "bokindelning.json",
+      "bytes": 3726,
+      "sha256": "b2d213c4910a46fe6441c1dee41bc509d3635bcc445b474b838bd4dfc8b34c13"
+    },
+    {
+      "path": "layoutregister.json",
+      "bytes": 4518,
+      "sha256": "d0acd3495c0a44fd6af23ac34689e30072f76622405c47881167516013f95beb"
+    },
+    {
+      "path": "referenser/01-l01.jpg",
+      "bytes": 91936,
+      "sha256": "085a74f6629b39917e90bbca57447d48cf58ef0e249ddbf91cdfa947a39a9c30"
+    },
+    {
+      "path": "referenser/02-l02.jpg",
+      "bytes": 129472,
+      "sha256": "11d7560fb6c68b3519db878857909c771e0e6d6312b2219180e0ef87b360aa8d"
+    },
+    {
+      "path": "referenser/03-l03.jpg",
+      "bytes": 133341,
+      "sha256": "319f4d2c0a4ba8bfb3322e62c86e9f2f4d22b7627155ff80236414d66db84361"
+    },
+    {
+      "path": "referenser/04-l04.jpg",
+      "bytes": 74056,
+      "sha256": "a7bde05d9c0c377eccd70754723276ff6d695ad88674f582a720380ebdc8ddfc"
+    },
+    {
+      "path": "referenser/05-l05.jpg",
+      "bytes": 152275,
+      "sha256": "79c6328f643300a31210d2dee1212a5db05e59053b655b3b45f777d124155e05"
+    },
+    {
+      "path": "referenser/06-l06.jpg",
+      "bytes": 152275,
+      "sha256": "79c6328f643300a31210d2dee1212a5db05e59053b655b3b45f777d124155e05"
+    },
+    {
+      "path": "referenser/07-l07.jpg",
+      "bytes": 105771,
+      "sha256": "528b48f647411c186f3eebae0cc554a2ebb79caac6b0eea9108d651518108d65"
+    },
+    {
+      "path": "skisser/Boklayouter.html",
+      "bytes": 183176,
+      "sha256": "1b5b64f6d4b34dc1874354ab958df418cce44f11e16d3c9cc4f16228cbc18925"
+    },
+    {
+      "path": "skisser/Startsida.html",
+      "bytes": 230119,
+      "sha256": "e2c695617ce68a41464f51b2b5686828b57289b256f0dd17d5fa735976617eaa"
+    },
+    {
+      "path": "typografi.json",
+      "bytes": 4767,
+      "sha256": "69cdf066944f774bcf7927c0bb91dfdf2a59344499e8a7481e6e51113ae89ece"
+    }
+  ]
+}

@@ -1,21 +1,16 @@
-# Om-Italienska — Slutfört projekt (NEXT.md)
+# Nästa etapp: Designetapp D4 — Verklig pilot i bokform (De 12 pilotartiklarna, längre textprov L06 och breda böjningstabeller)
 
-## Status: Fullbordat (100,0 %)
+## Mål
+Genomföra **Etapp D4 · Verklig pilot** enligt `Designplan.md` avsnitt 9–10:
+> *"Sätt ett urval av de tolv tidigare pilotartiklarna i bokform och lägg till minst ett längre textprov och en bred tabell. Godkännande: Formgivningen klarar verkligt stoff utan faktabortfall."*
 
-Samtliga 396 artiklar över samtliga 31 moduler och 5 produktionsvågor har färdigställts, granskats och validerats med 0 fel och 0 varningar i validatorn `scripts/validate-content.js`.
-
-### Sammanfattning av leveransen
-1. **396 MDX-artiklar:** Fullständigt implementerade enligt det strikta tiopunktskontraktet.
-2. **1 122 Atomära claims:** Strukturerade i JSON och länkade till auktoritativa primärkällor.
-3. **1 217 Granskade språkexempel:** Fullt annoterade med svensk översättning och lingvistisk analys.
-4. **778 Didaktiska övningar:** Med flervalsalternativ, utförlig feedback och facit.
-5. **73 Källor i bibliografin:** Standardverk (GGIC, Serianni, Salvi-Vanelli, Berruto m.fl.) samt korpusdatabaser (CORIS/CODIS, KIParla).
-6. **Arkitektur & Verktyg:** Automatisk validering, registerkontroll och sökbara metadata.
-
----
-
-## Förslag på framtida vidareutveckling (Post-100 %)
-* **Webbgränssnitt / Frontend:** Bygga en Next.js- eller Astro-baserad webbapplikation ovanpå MDX- och JSON-innehållet för interaktiv läsning och självrättande övningar.
-* **Fulltextsökning & Indexering:** Implementera klientsökning (t.ex. Pagefind eller Algolia) baserat på `articles.json`, `claims` och `examples`.
-* **Exportformat:** Generera kompletta PDF-kompendier eller e-böcker (ePub) per modul eller samlat verk.
-* **Ljudfiler & Uttal:** Komplettera fonetikmodulen (`FON`) och uttalsangivelser med inspelade ljudklipp från italienska modersmålstalare.
+## Omfattning i Etapp D4
+1. **Strukturerat sidmanus (`content/pagination/pilot-pages.json`):**
+   - Bryt ned och provsätt de **12 pilotartiklarna** (`IT-FON-04`, `IT-ORT-06`, `IT-NOM-07`, `IT-ART-08`, `IT-CLI-02`, `IT-CLI-07`, `IT-AUX-08`, `IT-TAM-09`, `IT-MOD-07`, `IT-SI-06`, `IT-VAL-10`, `IT-SYN-07`) i äkta boksidor och bokuppslag med beständiga `pageId`, `spreadId`, `layoutId` (`L01–L07`), redaktionellt motiv för layoutvalet och koppling mellan huvudtext, begreppsmarginal (`gloss`), syntesspalt (`synthesis`), exempel och källnoter.
+   - Långa artiklar tilldelas flera sidor/uppslag så att **inget faktainnehåll, villkor eller undantag någonsin stryks eller klipps**.
+2. **Längre sammanhängande italienskt textprov i `L06` (*Den analyserade texten*):**
+   - Provsätt fullständigt analyserade italienska textpassager (med `Begrepp · Italiensk text · Analys`, exempel-ID, morfosyntaktiska ankare `①`–`④` och valbar svensk översättning).
+3. **Breda boktypografiska tabeller i uppslagsform:**
+   - Provsätt den fullständiga klitikmatrisen (`IT-CLI-02`), oregelbundna och dubbla pluralparadigm (`IT-NOM-07`) samt verb-/aspektöversikter (`IT-TAM-09`) som boktypografiska tabeller med lugna linjer, tydliga huvudrader och tillgänglig visning både på bred skärm och i smal mobilvy.
+4. **Uppdatera läsvyn (`scripts/build-site.js` & `site/index.html`) och valideraren (`scripts/validate-design.js`):**
+   - Gör samtliga provsatta pilotsidor direkt bläddringsbara och sökbara med riktiga sidnummer/folion i `site/index.html`, och validera att 0 faktapåståenden saknas och 0 sidor överflödar.

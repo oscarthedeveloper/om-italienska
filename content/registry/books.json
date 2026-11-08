@@ -1,0 +1,885 @@
+{
+  "version": "1.2",
+  "date": "2026-11-08",
+  "status": "d0-d3-locked-editorial-books",
+  "totalBooks": 14,
+  "totalModules": 31,
+  "totalArticles": 396,
+  "books": [
+    {
+      "id": "G01",
+      "title": "Att läsa italienska",
+      "series": "Grammatik",
+      "modules": [
+        "MET",
+        "FON",
+        "ORT"
+      ],
+      "plannedArticles": 36,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Metod, fonetik, uttal, prosodi, ortografi och interpunktion.",
+      "coverTone": "#F45B65",
+      "validatedArticles": 36,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "MET",
+          "moduleTitle": "Läsanvisning, grammatiska begrepp och metod",
+          "articleCount": 10,
+          "articleIds": [
+            "IT-MET-01",
+            "IT-MET-02",
+            "IT-MET-03",
+            "IT-MET-04",
+            "IT-MET-05",
+            "IT-MET-06",
+            "IT-MET-07",
+            "IT-MET-08",
+            "IT-MET-09",
+            "IT-MET-10"
+          ]
+        },
+        {
+          "moduleId": "FON",
+          "moduleTitle": "Fonetik, fonologi och prosodi",
+          "articleCount": 14,
+          "articleIds": [
+            "IT-FON-01",
+            "IT-FON-02",
+            "IT-FON-03",
+            "IT-FON-04",
+            "IT-FON-05",
+            "IT-FON-06",
+            "IT-FON-07",
+            "IT-FON-08",
+            "IT-FON-09",
+            "IT-FON-10",
+            "IT-FON-11",
+            "IT-FON-12",
+            "IT-FON-13",
+            "IT-FON-14"
+          ]
+        },
+        {
+          "moduleId": "ORT",
+          "moduleTitle": "Ortografi och interpunktion",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-ORT-01",
+            "IT-ORT-02",
+            "IT-ORT-03",
+            "IT-ORT-04",
+            "IT-ORT-05",
+            "IT-ORT-06",
+            "IT-ORT-07",
+            "IT-ORT-08",
+            "IT-ORT-09",
+            "IT-ORT-10",
+            "IT-ORT-11",
+            "IT-ORT-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "title": "Ordens former",
+      "series": "Grammatik",
+      "modules": [
+        "NOM",
+        "ART",
+        "ADJ",
+        "DET",
+        "NUM"
+      ],
+      "plannedArticles": 56,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Substantiv, artiklar, adjektiv, determinativ och räkneord.",
+      "coverTone": "#EDC54B",
+      "validatedArticles": 56,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "NOM",
+          "moduleTitle": "Substantiv: genus, numerus och lexikal klass",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-NOM-01",
+            "IT-NOM-02",
+            "IT-NOM-03",
+            "IT-NOM-04",
+            "IT-NOM-05",
+            "IT-NOM-06",
+            "IT-NOM-07",
+            "IT-NOM-08",
+            "IT-NOM-09",
+            "IT-NOM-10",
+            "IT-NOM-11",
+            "IT-NOM-12"
+          ]
+        },
+        {
+          "moduleId": "ART",
+          "moduleTitle": "Artiklar och referens",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-ART-01",
+            "IT-ART-02",
+            "IT-ART-03",
+            "IT-ART-04",
+            "IT-ART-05",
+            "IT-ART-06",
+            "IT-ART-07",
+            "IT-ART-08",
+            "IT-ART-09",
+            "IT-ART-10",
+            "IT-ART-11",
+            "IT-ART-12"
+          ]
+        },
+        {
+          "moduleId": "ADJ",
+          "moduleTitle": "Adjektiv och adjektivfras",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-ADJ-01",
+            "IT-ADJ-02",
+            "IT-ADJ-03",
+            "IT-ADJ-04",
+            "IT-ADJ-05",
+            "IT-ADJ-06",
+            "IT-ADJ-07",
+            "IT-ADJ-08",
+            "IT-ADJ-09",
+            "IT-ADJ-10",
+            "IT-ADJ-11",
+            "IT-ADJ-12"
+          ]
+        },
+        {
+          "moduleId": "DET",
+          "moduleTitle": "Possessiver, demonstrativer och kvantifiering",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-DET-01",
+            "IT-DET-02",
+            "IT-DET-03",
+            "IT-DET-04",
+            "IT-DET-05",
+            "IT-DET-06",
+            "IT-DET-07",
+            "IT-DET-08",
+            "IT-DET-09",
+            "IT-DET-10",
+            "IT-DET-11",
+            "IT-DET-12"
+          ]
+        },
+        {
+          "moduleId": "NUM",
+          "moduleTitle": "Räkneord och mått",
+          "articleCount": 8,
+          "articleIds": [
+            "IT-NUM-01",
+            "IT-NUM-02",
+            "IT-NUM-03",
+            "IT-NUM-04",
+            "IT-NUM-05",
+            "IT-NUM-06",
+            "IT-NUM-07",
+            "IT-NUM-08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "title": "Pronomen och små hänvisningar",
+      "series": "Grammatik",
+      "modules": [
+        "PRO",
+        "CLI"
+      ],
+      "plannedArticles": 28,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Självständiga pronomen, anaforik, klitiska pronomen och kluster.",
+      "coverTone": "#C4D1BB",
+      "validatedArticles": 28,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "PRO",
+          "moduleTitle": "Pronomen och anafor",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-PRO-01",
+            "IT-PRO-02",
+            "IT-PRO-03",
+            "IT-PRO-04",
+            "IT-PRO-05",
+            "IT-PRO-06",
+            "IT-PRO-07",
+            "IT-PRO-08",
+            "IT-PRO-09",
+            "IT-PRO-10",
+            "IT-PRO-11",
+            "IT-PRO-12"
+          ]
+        },
+        {
+          "moduleId": "CLI",
+          "moduleTitle": "Klitiker, ci och ne",
+          "articleCount": 16,
+          "articleIds": [
+            "IT-CLI-01",
+            "IT-CLI-02",
+            "IT-CLI-03",
+            "IT-CLI-04",
+            "IT-CLI-05",
+            "IT-CLI-06",
+            "IT-CLI-07",
+            "IT-CLI-08",
+            "IT-CLI-09",
+            "IT-CLI-10",
+            "IT-CLI-11",
+            "IT-CLI-12",
+            "IT-CLI-13",
+            "IT-CLI-14",
+            "IT-CLI-15",
+            "IT-CLI-16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "title": "Verbens former",
+      "series": "Grammatik",
+      "modules": [
+        "VRB",
+        "AUX"
+      ],
+      "plannedArticles": 28,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Verbmorfologi, fullständiga paradigm, hjälpverb och perifraser.",
+      "coverTone": "#BBCCD5",
+      "validatedArticles": 28,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "VRB",
+          "moduleTitle": "Verbmorfologi och fullständiga paradigm",
+          "articleCount": 16,
+          "articleIds": [
+            "IT-VRB-01",
+            "IT-VRB-02",
+            "IT-VRB-03",
+            "IT-VRB-04",
+            "IT-VRB-05",
+            "IT-VRB-06",
+            "IT-VRB-07",
+            "IT-VRB-08",
+            "IT-VRB-09",
+            "IT-VRB-10",
+            "IT-VRB-11",
+            "IT-VRB-12",
+            "IT-VRB-13",
+            "IT-VRB-14",
+            "IT-VRB-15",
+            "IT-VRB-16"
+          ]
+        },
+        {
+          "moduleId": "AUX",
+          "moduleTitle": "Hjälpverb och participkongruens",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-AUX-01",
+            "IT-AUX-02",
+            "IT-AUX-03",
+            "IT-AUX-04",
+            "IT-AUX-05",
+            "IT-AUX-06",
+            "IT-AUX-07",
+            "IT-AUX-08",
+            "IT-AUX-09",
+            "IT-AUX-10",
+            "IT-AUX-11",
+            "IT-AUX-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G05",
+      "title": "Tid, aspekt och modus",
+      "series": "Grammatik",
+      "modules": [
+        "TAM",
+        "MOD"
+      ],
+      "plannedArticles": 34,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Tempus, aspekt, aktionsart, modus, modalitet och imperativ.",
+      "coverTone": "#D7CFE4",
+      "validatedArticles": 34,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "TAM",
+          "moduleTitle": "Tempus, aspekt och tidsrelationer",
+          "articleCount": 18,
+          "articleIds": [
+            "IT-TAM-01",
+            "IT-TAM-02",
+            "IT-TAM-03",
+            "IT-TAM-04",
+            "IT-TAM-05",
+            "IT-TAM-06",
+            "IT-TAM-07",
+            "IT-TAM-08",
+            "IT-TAM-09",
+            "IT-TAM-10",
+            "IT-TAM-11",
+            "IT-TAM-12",
+            "IT-TAM-13",
+            "IT-TAM-14",
+            "IT-TAM-15",
+            "IT-TAM-16",
+            "IT-TAM-17",
+            "IT-TAM-18"
+          ]
+        },
+        {
+          "moduleId": "MOD",
+          "moduleTitle": "Modus, modalitet och imperativ",
+          "articleCount": 16,
+          "articleIds": [
+            "IT-MOD-01",
+            "IT-MOD-02",
+            "IT-MOD-03",
+            "IT-MOD-04",
+            "IT-MOD-05",
+            "IT-MOD-06",
+            "IT-MOD-07",
+            "IT-MOD-08",
+            "IT-MOD-09",
+            "IT-MOD-10",
+            "IT-MOD-11",
+            "IT-MOD-12",
+            "IT-MOD-13",
+            "IT-MOD-14",
+            "IT-MOD-15",
+            "IT-MOD-16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G06",
+      "title": "Verb och konstruktioner",
+      "series": "Grammatik",
+      "modules": [
+        "SI",
+        "VAL",
+        "INF"
+      ],
+      "plannedArticles": 44,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Klitikan si, diates, valens, argumentstruktur och infinita verbformer.",
+      "coverTone": "#F45B65",
+      "validatedArticles": 44,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "SI",
+          "moduleTitle": "Reflexivitet, diates och opersonlighet",
+          "articleCount": 14,
+          "articleIds": [
+            "IT-SI-01",
+            "IT-SI-02",
+            "IT-SI-03",
+            "IT-SI-04",
+            "IT-SI-05",
+            "IT-SI-06",
+            "IT-SI-07",
+            "IT-SI-08",
+            "IT-SI-09",
+            "IT-SI-10",
+            "IT-SI-11",
+            "IT-SI-12",
+            "IT-SI-13",
+            "IT-SI-14"
+          ]
+        },
+        {
+          "moduleId": "VAL",
+          "moduleTitle": "Valens, rektion och komplex predikation",
+          "articleCount": 18,
+          "articleIds": [
+            "IT-VAL-01",
+            "IT-VAL-02",
+            "IT-VAL-03",
+            "IT-VAL-04",
+            "IT-VAL-05",
+            "IT-VAL-06",
+            "IT-VAL-07",
+            "IT-VAL-08",
+            "IT-VAL-09",
+            "IT-VAL-10",
+            "IT-VAL-11",
+            "IT-VAL-12",
+            "IT-VAL-13",
+            "IT-VAL-14",
+            "IT-VAL-15",
+            "IT-VAL-16",
+            "IT-VAL-17",
+            "IT-VAL-18"
+          ]
+        },
+        {
+          "moduleId": "INF",
+          "moduleTitle": "Infinitiv, particip och gerundium",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-INF-01",
+            "IT-INF-02",
+            "IT-INF-03",
+            "IT-INF-04",
+            "IT-INF-05",
+            "IT-INF-06",
+            "IT-INF-07",
+            "IT-INF-08",
+            "IT-INF-09",
+            "IT-INF-10",
+            "IT-INF-11",
+            "IT-INF-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G07",
+      "title": "Prepositioner och adverb",
+      "series": "Grammatik",
+      "modules": [
+        "PRE",
+        "ADV"
+      ],
+      "plannedArticles": 26,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Prepositioner, prepositionsfraser, adverb och adverbial.",
+      "coverTone": "#EDC54B",
+      "validatedArticles": 26,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "PRE",
+          "moduleTitle": "Prepositioner och prepositionsfraser",
+          "articleCount": 14,
+          "articleIds": [
+            "IT-PRE-01",
+            "IT-PRE-02",
+            "IT-PRE-03",
+            "IT-PRE-04",
+            "IT-PRE-05",
+            "IT-PRE-06",
+            "IT-PRE-07",
+            "IT-PRE-08",
+            "IT-PRE-09",
+            "IT-PRE-10",
+            "IT-PRE-11",
+            "IT-PRE-12",
+            "IT-PRE-13",
+            "IT-PRE-14"
+          ]
+        },
+        {
+          "moduleId": "ADV",
+          "moduleTitle": "Adverb och partiklar",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-ADV-01",
+            "IT-ADV-02",
+            "IT-ADV-03",
+            "IT-ADV-04",
+            "IT-ADV-05",
+            "IT-ADV-06",
+            "IT-ADV-07",
+            "IT-ADV-08",
+            "IT-ADV-09",
+            "IT-ADV-10",
+            "IT-ADV-11",
+            "IT-ADV-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G08",
+      "title": "Att bygga en mening",
+      "series": "Grammatik",
+      "modules": [
+        "SYN",
+        "AGR"
+      ],
+      "plannedArticles": 26,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Satsstruktur, grundordföljd, kongruens och nominalfrasens gränsfall.",
+      "coverTone": "#C4D1BB",
+      "validatedArticles": 26,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "SYN",
+          "moduleTitle": "Satsstruktur och ordföljd",
+          "articleCount": 16,
+          "articleIds": [
+            "IT-SYN-01",
+            "IT-SYN-02",
+            "IT-SYN-03",
+            "IT-SYN-04",
+            "IT-SYN-05",
+            "IT-SYN-06",
+            "IT-SYN-07",
+            "IT-SYN-08",
+            "IT-SYN-09",
+            "IT-SYN-10",
+            "IT-SYN-11",
+            "IT-SYN-12",
+            "IT-SYN-13",
+            "IT-SYN-14",
+            "IT-SYN-15",
+            "IT-SYN-16"
+          ]
+        },
+        {
+          "moduleId": "AGR",
+          "moduleTitle": "Kongruens och nominalfrasens gränsfall",
+          "articleCount": 10,
+          "articleIds": [
+            "IT-AGR-01",
+            "IT-AGR-02",
+            "IT-AGR-03",
+            "IT-AGR-04",
+            "IT-AGR-05",
+            "IT-AGR-06",
+            "IT-AGR-07",
+            "IT-AGR-08",
+            "IT-AGR-09",
+            "IT-AGR-10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G09",
+      "title": "Satser som möts",
+      "series": "Grammatik",
+      "modules": [
+        "SUB",
+        "REL",
+        "HYP"
+      ],
+      "plannedArticles": 36,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Bisatser, periodbyggnad, relativsatser, villkor, frågor och satshandlingar.",
+      "coverTone": "#BBCCD5",
+      "validatedArticles": 36,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "SUB",
+          "moduleTitle": "Bisatser och periodbyggnad",
+          "articleCount": 14,
+          "articleIds": [
+            "IT-SUB-01",
+            "IT-SUB-02",
+            "IT-SUB-03",
+            "IT-SUB-04",
+            "IT-SUB-05",
+            "IT-SUB-06",
+            "IT-SUB-07",
+            "IT-SUB-08",
+            "IT-SUB-09",
+            "IT-SUB-10",
+            "IT-SUB-11",
+            "IT-SUB-12",
+            "IT-SUB-13",
+            "IT-SUB-14"
+          ]
+        },
+        {
+          "moduleId": "REL",
+          "moduleTitle": "Relativsatser",
+          "articleCount": 10,
+          "articleIds": [
+            "IT-REL-01",
+            "IT-REL-02",
+            "IT-REL-03",
+            "IT-REL-04",
+            "IT-REL-05",
+            "IT-REL-06",
+            "IT-REL-07",
+            "IT-REL-08",
+            "IT-REL-09",
+            "IT-REL-10"
+          ]
+        },
+        {
+          "moduleId": "HYP",
+          "moduleTitle": "Villkor, frågor och satshandlingar",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-HYP-01",
+            "IT-HYP-02",
+            "IT-HYP-03",
+            "IT-HYP-04",
+            "IT-HYP-05",
+            "IT-HYP-06",
+            "IT-HYP-07",
+            "IT-HYP-08",
+            "IT-HYP-09",
+            "IT-HYP-10",
+            "IT-HYP-11",
+            "IT-HYP-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "title": "Betydelse och samtal",
+      "series": "Grammatik",
+      "modules": [
+        "SEM",
+        "DIS"
+      ],
+      "plannedArticles": 26,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Semantik, negation, informationsstruktur, diskurs och samtalsanalys.",
+      "coverTone": "#D7CFE4",
+      "validatedArticles": 26,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "SEM",
+          "moduleTitle": "Semantik, negation och informationsstruktur",
+          "articleCount": 14,
+          "articleIds": [
+            "IT-SEM-01",
+            "IT-SEM-02",
+            "IT-SEM-03",
+            "IT-SEM-04",
+            "IT-SEM-05",
+            "IT-SEM-06",
+            "IT-SEM-07",
+            "IT-SEM-08",
+            "IT-SEM-09",
+            "IT-SEM-10",
+            "IT-SEM-11",
+            "IT-SEM-12",
+            "IT-SEM-13",
+            "IT-SEM-14"
+          ]
+        },
+        {
+          "moduleId": "DIS",
+          "moduleTitle": "Text, samtal och pragmatik",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-DIS-01",
+            "IT-DIS-02",
+            "IT-DIS-03",
+            "IT-DIS-04",
+            "IT-DIS-05",
+            "IT-DIS-06",
+            "IT-DIS-07",
+            "IT-DIS-08",
+            "IT-DIS-09",
+            "IT-DIS-10",
+            "IT-DIS-11",
+            "IT-DIS-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G11",
+      "title": "Ordbildning och svenska kontraster",
+      "series": "Grammatik",
+      "modules": [
+        "WOR",
+        "SVE"
+      ],
+      "plannedArticles": 24,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Ordbildning, lexikal grammatik och svensk–italiensk kontrast.",
+      "coverTone": "#F45B65",
+      "validatedArticles": 24,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "WOR",
+          "moduleTitle": "Ordbildning och lexikal grammatik",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-WOR-01",
+            "IT-WOR-02",
+            "IT-WOR-03",
+            "IT-WOR-04",
+            "IT-WOR-05",
+            "IT-WOR-06",
+            "IT-WOR-07",
+            "IT-WOR-08",
+            "IT-WOR-09",
+            "IT-WOR-10",
+            "IT-WOR-11",
+            "IT-WOR-12"
+          ]
+        },
+        {
+          "moduleId": "SVE",
+          "moduleTitle": "Svensk–italiensk kontrast och felanalys",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-SVE-01",
+            "IT-SVE-02",
+            "IT-SVE-03",
+            "IT-SVE-04",
+            "IT-SVE-05",
+            "IT-SVE-06",
+            "IT-SVE-07",
+            "IT-SVE-08",
+            "IT-SVE-09",
+            "IT-SVE-10",
+            "IT-SVE-11",
+            "IT-SVE-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "title": "Italiensk språkvariation",
+      "series": "Variation",
+      "modules": [
+        "VAR"
+      ],
+      "plannedArticles": 12,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Regionalt, socialt och situationsbundet språkbruk i dagens Italien.",
+      "coverTone": "#EDC54B",
+      "validatedArticles": 12,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "VAR",
+          "moduleTitle": "Variation, norm och register",
+          "articleCount": 12,
+          "articleIds": [
+            "IT-VAR-01",
+            "IT-VAR-02",
+            "IT-VAR-03",
+            "IT-VAR-04",
+            "IT-VAR-05",
+            "IT-VAR-06",
+            "IT-VAR-07",
+            "IT-VAR-08",
+            "IT-VAR-09",
+            "IT-VAR-10",
+            "IT-VAR-11",
+            "IT-VAR-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H01",
+      "title": "Italienska genom tiden",
+      "series": "Historia",
+      "modules": [
+        "HIS"
+      ],
+      "plannedArticles": 10,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Historisk och litterär läsgrammatik från vulgärlatin till nutid.",
+      "coverTone": "#C4D1BB",
+      "validatedArticles": 10,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "HIS",
+          "moduleTitle": "Historisk och litterär italienska",
+          "articleCount": 10,
+          "articleIds": [
+            "IT-HIS-01",
+            "IT-HIS-02",
+            "IT-HIS-03",
+            "IT-HIS-04",
+            "IT-HIS-05",
+            "IT-HIS-06",
+            "IT-HIS-07",
+            "IT-HIS-08",
+            "IT-HIS-09",
+            "IT-HIS-10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R01",
+      "title": "Register och referens",
+      "series": "Referens",
+      "modules": [
+        "REF"
+      ],
+      "plannedArticles": 10,
+      "status": "proposed",
+      "finalPages": null,
+      "subtitle": "Samlade paradigm, valenslexikon, tveksamhetsfall, beslutsträd och källor.",
+      "coverTone": "#BBCCD5",
+      "validatedArticles": 10,
+      "contentStatus": "content-complete-awaiting-final-pagination",
+      "chapters": [
+        {
+          "moduleId": "REF",
+          "moduleTitle": "Referensverktyg och syntes",
+          "articleCount": 10,
+          "articleIds": [
+            "IT-REF-01",
+            "IT-REF-02",
+            "IT-REF-03",
+            "IT-REF-04",
+            "IT-REF-05",
+            "IT-REF-06",
+            "IT-REF-07",
+            "IT-REF-08",
+            "IT-REF-09",
+            "IT-REF-10"
+          ]
+        }
+      ]
+    }
+  ],
+  "futureSeries": [
+    {
+      "title": "Italiensk kultur",
+      "status": "planned-scope-not-yet-defined",
+      "note": "Ny innehållsserie; ingår inte i de tidigare 396 grammatikartiklarna."
+    }
+  ]
+}

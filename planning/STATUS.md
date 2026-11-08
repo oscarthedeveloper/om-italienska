@@ -1,91 +1,50 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Batch 70 slutförd — **PROJEKTET FULLBORDAT: 396 AV 396 ARTIKLAR VALIDERADE (100,0 %)!** (Samtliga 31 moduler i alla 5 produktionsvågor färdigställda med 0 fel och 0 varningar).
+Uppdaterad: 8 november 2026 · Etapp: **Innehållsproduktion 100 % klar (396/396 artiklar) + Designetapp D0–D3 slutförd!** (`Om-Italienska-designpaket` v1.2 integrerat; bokregister, layoutbibliotek L01–L07, den öppna boken med permanent innehållsförteckning undertill, tre läslägen samt Startsida v1.2 och Bokhylla validerade).
 
 ## 1. Övergripande lägesbild
 
 - **Arbetsyta:** `/Users/oscarpagerup/Desktop/Git Repo/Om-Italienska`
-- **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
-- **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
-- **Aktuell fas:** **Fullbordad referensgrammatika — Samtliga 5 produktionsvågor avslutade**.
-- **Producerade artiklar:** **396 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 + 62 i Våg 4 + 20 i Våg 5).
-- **Procentuell progress:** Projektet når **100,0 %** (396 av 396 artiklar i hela referensgrammatiken — **Samtliga 31 moduler fullbordade!**).
-- **Fullbordade moduler (100 % klara — 31 av 31 moduler):**
-  - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
-  - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
-  - **Modul ORT (Ortografi och interpunktion):** 12 av 12 klara (**100 %**)
-  - **Modul NOM (Substantiv: genus, numerus och lexikal klass):** 12 av 12 klara (**100 %**)
-  - **Modul ART (Artikelsystemet och referens):** 12 av 12 klara (**100 %**)
-  - **Modul VRB (Verbmorfologi och fullständiga paradigm):** 16 av 16 klara (**100 %**)
-  - **Modul ADJ (Adjektivmorfologi och syntax):** 12 av 12 klara (**100 %**)
-  - **Modul DET (Determinativ och kvantifikatorer):** 12 av 12 klara (**100 %**)
-  - **Modul PRO (Pronomen och anafor):** 12 av 12 klara (**100 %**)
-  - **Modul CLI (Klitiska pronomen och kluster):** 16 av 16 klara (**100 %**)
-  - **Modul NUM (Räkneord och numeriska konstruktioner):** 8 av 8 klara (**100 %**)
-  - **Modul AUX (Hjälpverb och perifraser):** 12 av 12 klara (**100 %**)
-  - **Modul TAM (Tempus, aspekt och aktionsart):** 18 av 18 klara (**100 %**)
-  - **Modul VAL (Valens, transitivitet och argumentstruktur):** 18 av 18 klara (**100 %**)
-  - **Modul PRE (Prepositioner och prepositionsfraser):** 14 av 14 klara (**100 %**)
-  - **Modul ADV (Adverb och adverbial):** 12 av 12 klara (**100 %**)
-  - **Modul MOD (Modus, modalitet och imperativ):** 16 av 16 klara (**100 %**)
-  - **Modul SI (Klitikan si, diates och opersonliga konstruktioner):** 14 av 14 klara (**100 %**)
-  - **Modul INF (Infinita verbformer: infinitivo, gerundio, participio):** 12 av 12 klara (**100 %**)
-  - **Modul SYN (Satsstruktur och ordföljd):** 16 av 16 klara (**100 %**)
-  - **Modul AGR (Kongruens och nominalfrasens gränsfall):** 10 av 10 klara (**100 %**)
-  - **Modul SUB (Bisatser och periodbyggnad):** 14 av 14 klara (**100 %**)
-  - **Modul REL (Relativsatser och relativpronomen):** 10 av 10 klara (**100 %**)
-  - **Modul HYP (Villkor, frågor och satshandlingar):** 12 av 12 klara (**100 %**)
-  - **Modul SEM (Semantik, negation och informationsstruktur):** 14 av 14 klara (**100 %**)
-  - **Modul DIS (Diskurs, textbindning och samtalsanalys):** 12 av 12 klara (**100 %**)
-  - **Modul WOR (Ordbildning och lexikal grammatik):** 12 av 12 klara (**100 %**)
-  - **Modul VAR (Variation, norm och register):** 12 av 12 klara (**100 %**)
-  - **Modul SVE (Svensk–italiensk kontrast och felanalys):** 12 av 12 klara (**100 %**)
-  - **Modul HIS (Historisk och litterär italienska):** 10 av 10 klara (**100 %**)
-  - **Modul REF (Referensregister och syntes):** 10 av 10 klara (**100 %**)
-- **Valideringsresultat:** **0 fel, 0 varningar** (396 artiklar, 1122 claims, 1217 exempel, 778 övningar, 73 källor).
+- **Git-status:** Versionskontrollerat, automatisk validering aktiv (`npm run validate`: både `validate-content.js` och `validate-design.js`).
+- **Innehållsproduktion (Fas 0–7):** **100,0 % KLAR** — Samtliga **396 artiklar** över **31 moduler** i 5 produktionsvågor är färdigställda, källverifierade och validerade (1 122 claims, 1 217 exempel, 778 övningar, 73 källor).
+- **Designproduktion (Designplan 1.2 · Etapper D0–D6):**
+  - **D0 · Lås referensläsningen:** **KLAR** — De 7 referensbilderna (`01-l01.jpg`–`07-l07.jpg`) är SHA-256-verifierade i `content/registry/layouts.json` (inklusive dokumentation av att bild 5 och 6 är byteidentiska och ger två innehållsvarianter `L05` och `L06` av samma 15/52/27%-geometri). De 31 modulerna och 396 artiklarna är mappade till **14 volymer** (`G01–G11`, `V01`, `H01`, `R01`) + planerad serie `Italiensk kultur` i `content/registry/books.json`.
+  - **D1 · Bokobjekt och navigation:** **KLAR** — Läsvyn med det öppna bokuppslaget, sidkanter, falsskugga, folio, tre läslägen (**Uppslag**, **En sida**, **Löpande läsning**), samt den permanenta kompakta innehållsförteckningen under boken (viloläge, utvidgad vy över både layoutbiblioteket och bokens verkliga kapitel/artiklar, samt sidhopp och kapitelsökning).
+  - **D2 · Layoutbibliotek (L01–L07):** **KLAR** — Provsättning och implementation av alla sju layoutprinciper (`L01` Förbindelsekartan, `L02` Den numrerade vandringen, `L03` Den strukturerade essän, `L04` Den färgade portalen, `L05` Den kommenterade läsningen, `L06` Den analyserade texten, `L07` Tes och fördjupning) enligt `Sattningsspecifikation.md` v1.1 och `content/registry/typography.json` (1040 px referensskala, `Times New Roman`, `Helvetica Neue`, `Arial Black`, `DIN Condensed`, `Andale Mono`).
+  - **D3 · Startsida v1.2 och Bokhylla:** **KLAR** — Den färgstarka, interaktiva startsidan v1.2 (`#F45B65` korallröd titelzon, 4 huvudingångar **Bokhyllan · Lärstigen · Verkstaden · Anteckningar**, responsiv bokbläddring 4/2/1 omslag utan timer, öppningsbar titelförteckning, interaktiv språkfråga i Verkstaden `#EDC54B`, lärstigsval `#C4D1BB` och temalänkar `#D7CFE4`) samt den kompletta Bokhyllan med samtliga 14 volymer och planerad kulturserie i `site/index.html`.
+  - **D4 · Verklig pilot:** **NÄSTA ETAPP** — Sätta de tolv pilotartiklarna i bokform med verkligt strukturerat sidmanus, längre italienskt textprov (`L06`) och breda böjningstabeller utan faktabortfall.
+  - **D5 · Slutligt sidmanus:** Planerad — Tilldela varje färdig sida i alla 14 volymer (396 artiklar) en layoutprincip (`L01–L07`), definiera uppslag och låsa den första utgåvans kompletta sidmanifest (`content/pagination/`).
+  - **D6 · Samlad revision:** Planerad — Slutgiltig läsbarhets-, navigations-, tillgänglighets-, språk- och innehållskontroll.
 
-## 2. Status per artikelgrupp och fas
+## 2. Status för Designplan 1.2 (Etapper D0–D6)
 
-| Fas / Modulgrupp | Omfattning | Planerat | Utkastat | Källkontrollerat | Språkgranskat (Internt) | Validerat |
-| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| **Piloterna (Fas 2)** | 12 specificerade artiklar | 12 | 12 | 12 | 12 | 12 |
-| **Våg 1: MET (Metod & begrepp)** | IT-MET-01 t.o.m. IT-MET-10 (**100 % KLAR**) | 10 | 10 | 10 | 10 | 10 |
-| **Våg 1: FON (Fonetik & prosodi)** | IT-FON-01 t.o.m. IT-FON-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
-| **Våg 1: ORT (Ortografi)** | IT-ORT-01 t.o.m. IT-ORT-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 1: NOM (Nominalmorfologi)** | IT-NOM-01 t.o.m. IT-NOM-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 1: ART (Artikelsystem)** | IT-ART-01 t.o.m. IT-ART-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 1: VRB (Verbmorfologi)** | IT-VRB-01 t.o.m. IT-VRB-16 (**100 % KLAR**) | 16 | 16 | 16 | 16 | 16 |
-| **Våg 2: ADJ (Adjektiv)** | IT-ADJ-01 t.o.m. IT-ADJ-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 2: DET (Determinativ)** | IT-DET-01 t.o.m. IT-DET-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 2: PRO (Pronomen)** | IT-PRO-01 t.o.m. IT-PRO-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 2: CLI (Klitika pronomen & kluster)** | IT-CLI-01 t.o.m. IT-CLI-16 (**100 % KLAR**) | 16 | 16 | 16 | 16 | 16 |
-| **Våg 2: NUM (Räkneord)** | IT-NUM-01 t.o.m. IT-NUM-08 (**100 % KLAR**) | 8 | 8 | 8 | 8 | 8 |
-| **Våg 2: AUX (Hjälpverb & perifraser)** | IT-AUX-01 t.o.m. IT-AUX-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 2: TAM (Tempus, aspekt, aktionsart)**| IT-TAM-01 t.o.m. IT-TAM-18 (**100 % KLAR**) | 18 | 18 | 18 | 18 | 18 |
-| **Våg 2: VAL (Valens och argumentstruktur)**| IT-VAL-01 t.o.m. IT-VAL-18 (**100 % KLAR**) | 18 | 18 | 18 | 18 | 18 |
-| **Våg 2: PRE (Prepositioner)** | IT-PRE-01 t.o.m. IT-PRE-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
-| **Våg 2: ADV (Adverb och adverbial)** | IT-ADV-01 t.o.m. IT-ADV-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 3: MOD (Modus & modalitet)** | IT-MOD-01 t.o.m. IT-MOD-16 (**100 % KLAR**) | 16 | 16 | 16 | 16 | 16 |
-| **Våg 3: SI (Klitikan si & diates)** | IT-SI-01 t.o.m. IT-SI-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
-| **Våg 3: INF (Infinita verbformer)** | IT-INF-01 t.o.m. IT-INF-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 3: SYN (Satsstruktur & ordföljd)** | IT-SYN-01 t.o.m. IT-SYN-16 (**100 % KLAR**) | 16 | 16 | 16 | 16 | 16 |
-| **Våg 3: AGR (Kongruens och gränsfall)** | IT-AGR-01 t.o.m. IT-AGR-10 (**100 % KLAR**) | 10 | 10 | 10 | 10 | 10 |
-| **Våg 3: SUB (Bisatser & periodbyggnad)**| IT-SUB-01 t.o.m. IT-SUB-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
-| **Våg 3: REL (Relativsatser & pronomen)**| IT-REL-01 t.o.m. IT-REL-10 (**100 % KLAR**) | 10 | 10 | 10 | 10 | 10 |
-| **Våg 3: HYP (Villkor, frågor, talhandling)**| IT-HYP-01 t.o.m. IT-HYP-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 4: SEM (Semantik och negation)** | IT-SEM-01 t.o.m. IT-SEM-14 (**100 % KLAR**) | 14 | 14 | 14 | 14 | 14 |
-| **Våg 4: DIS (Diskurs och textbindning)**| IT-DIS-01 t.o.m. IT-DIS-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 4: WOR (Ordbildning)** | IT-WOR-01 t.o.m. IT-WOR-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 4: VAR (Sociolingvistisk variation)**| IT-VAR-01 t.o.m. IT-VAR-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 4: SVE (Svensk-italiensk kontrastiv)**| IT-SVE-01 t.o.m. IT-SVE-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
-| **Våg 5: HIS (Språkhistoria)** | IT-HIS-01 t.o.m. IT-HIS-10 (**100 % KLAR**) | 10 | 10 | 10 | 10 | 10 |
-| **Våg 5: REF (Referensregister och index)**| IT-REF-01 t.o.m. IT-REF-10 (**100 % KLAR**) | 10 | 10 | 10 | 10 | 10 |
+| Designetapp | Omfattning | Status | Validering |
+| :--- | :--- | :--- | :--- |
+| **D0 · Lås referensläsningen** | `Designplan.md`, `books.json` (14 volymer), `layouts.json` (7 SHA-256-referenser, dublett 5/6 dokumenterad), `DECISIONS.md` (ADR-005..008) | **100 % KLAR** | `validate-design.js` (0 fel) |
+| **D1 · Bokobjekt och navigation** | Öppen bok, 3 läslägen (`spread`, `single`, `flow`), permanent innehållsförteckning undertill, sidhopp & kapitelsökning | **100 % KLAR** | `validate-design.js` (0 fel) |
+| **D2 · Layoutbibliotek** | Provsättning av `L01–L07` enligt `Sattningsspecifikation.md` v1.1 och `typography.json` (1040 px skala, 15/52/27%-grid) | **100 % KLAR** | `validate-design.js` (0 fel) |
+| **D3 · Startsida v1.2 & Bokhylla** | Interaktiv innehållsöversikt, bokbläddring (14 volymer), titelförteckning, Verkstaden, Lärstigen, Anteckningar & Bokhyllan | **100 % KLAR** | `validate-design.js` (0 fel) |
+| **D4 · Verklig pilot** | Provsättning av de 12 pilotartiklarna i bokform + längre italienskt textprov (`L06`) och bred tabell | **Nästa etapp** | Planerad |
+| **D5 · Slutligt sidmanus** | Komplett redaktionell paginering och layouttilldelning (`L01–L07`) för samtliga 14 böcker och 396 artiklar | Planerad | Planerad |
+| **D6 · Samlad revision** | Samlad kvalitets-, tillgänglighets-, responsivitets- och innehållsrevision | Planerad | Planerad |
 
-## 3. Slutsummering av projektets metriska omfång
-- **Antal moduler:** 31 stycken (100 %)
-- **Antal artiklar:** 396 stycken (100 %)
-- **Atomära claims:** 1 122 stycken
-- **Granskade språkexempel:** 1 217 stycken
-- **Pedagogiska övningar:** 778 stycken
-- **Bibliografiska källor:** 73 stycken
-- **Valideringsstatus:** 0 fel, 0 varningar
+## 3. Volymkarta i Bokhyllan (14 volymer · 31 moduler · 396 artiklar)
+
+| Volym | Titel | Serie | Moduler | Validerade artiklar |
+| :--- | :--- | :--- | :--- | ---: |
+| **G01** | Att läsa italienska | Grammatik | `MET`, `FON`, `ORT` | 36 |
+| **G02** | Ordens former | Grammatik | `NOM`, `ART`, `ADJ`, `DET`, `NUM` | 56 |
+| **G03** | Pronomen och små hänvisningar | Grammatik | `PRO`, `CLI` | 28 |
+| **G04** | Verbens former | Grammatik | `VRB`, `AUX` | 28 |
+| **G05** | Tid, aspekt och modus | Grammatik | `TAM`, `MOD` | 34 |
+| **G06** | Verb och konstruktioner | Grammatik | `SI`, `VAL`, `INF` | 44 |
+| **G07** | Prepositioner och adverb | Grammatik | `PRE`, `ADV` | 26 |
+| **G08** | Att bygga en mening | Grammatik | `SYN`, `AGR` | 26 |
+| **G09** | Satser som möts | Grammatik | `SUB`, `REL`, `HYP` | 36 |
+| **G10** | Betydelse och samtal | Grammatik | `SEM`, `DIS` | 26 |
+| **G11** | Ordbildning och svenska kontraster | Grammatik | `WOR`, `SVE` | 24 |
+| **V01** | Italiensk språkvariation | Variation | `VAR` | 12 |
+| **H01** | Italienska genom tiden | Historia | `HIS` | 10 |
+| **R01** | Register och referens | Referens | `REF` | 10 |
+| **K** | Italiensk kultur | Kultur | *Planerad serie (utanför de 396)* | — |
+| **Summa** | **14 färdiga innehållsvolymer** | **Alla 31 moduler** | **Exakt en huvudägare per modul** | **396** |

@@ -56,3 +56,51 @@ Detta dokument registrerar bindande projektbeslut, bakgrund, konsekvenser och er
   3. Raka och typografiska apostrofer normaliseras typografiskt till standardapostrof `'`.
   4. Språklig distinktion raderas **aldrig**: Grav och akut accent, apostrofens grammatiska närvaro (elision vs troncamento) och geminata konsonanter är distinkta och felaktigt utelämnande bedöms som fel med pedagogisk förklaring.
 - **Konsekvenser:** Elever lär sig korrekt skrift utan att frustreras av osynliga citatteckens-skillnader, men utan att tolerera felaktig italiensk ortografi.
+
+
+---
+
+## ADR-005: Bokvärlden och volymindelningen (Designplan 1.2 · Etapp D0)
+- **Datum:** 2026-11-08
+- **Status:** Fastställt
+- **Kontext:** Användaren har tillhandahållit `Om-Italienska-designpaket` (version 1.2) som styr presentationsformen: en färgstark, interaktiv innehållsöversikt på startsidan, en bokhylla och en läsvy som en öppnad bok.
+- **Beslut:**
+  1. De 31 modulerna och 396 färdigställda artiklarna publiceras i en sammanhållen bokserie om **14 volymer**: elva grammatikband (`G01–G11`), ett band för variation (`V01`), ett band för språkhistoria (`H01`) och ett band för register och referens (`R01`), dokumenterat i `content/registry/books.json`.
+  2. Varje modul har exakt en huvudägare bland de 14 volymerna (summa 396 artiklar).
+  3. Serien **Italiensk kultur** (`K`) visas i bokhyllan och titelförteckningen men är tydligt märkt som *Planerad serie* utan påhittade sidantal eller färdigmarkeringar.
+- **Konsekvenser:** Innehållsmodellen och samtliga artikel-, claim-, exempel- och övnings-ID:n bevaras intakta; bok- och sidstrukturen utgör ett separat redaktionellt lager ovanpå innehållsdatabasen.
+
+---
+
+## ADR-006: Layoutbiblioteket L01–L07 och bildreferensernas status (Etapp D0 & D2)
+- **Datum:** 2026-11-08
+- **Status:** Fastställt
+- **Kontext:** Sju bifogade referensbilder (`referenser/01-l01.jpg` t.o.m. `07-l07.jpg`) styr boksidornas komposition och typografi enligt `Sattningsspecifikation.md` v1.1 och `typografi.json`.
+- **Beslut:**
+  1. Alla sju referensbilder registreras med SHA-256 i `content/registry/layouts.json`.
+  2. **Referensbild 5 och 6 är byteidentiska** (`sha256: 79c6328f643300a31210d2dee1212a5db05e59053b655b3b45f777d124155e05`). De representeras ärligt som två innehållsvarianter av samma tredelade grundgeometri (15 % begrepp / 52 % huvudspalt / 27 % syntes med 3 % spaltmellanrum): `L05` (*Den kommenterade läsningen*) och `L06` (*Den analyserade texten*).
+  3. `L01` (*Förbindelsekartan*), `L02` (*Den numrerade vandringen*) och `L07` (*Tes och fördjupning*) är heluppslagskompositioner (`scope: "spread"`), medan `L03` (*Den strukturerade essän*), `L04` (*Den färgade portalen*), `L05` och `L06` är sidkompositioner (`scope: "page"`).
+  4. Typsnittsvalen (`Times New Roman`, `Helvetica Neue`, `Arial Black`, `DIN Condensed`, `Andale Mono`, `Arial Narrow`) och graderna vid 1040 CSS-pixlars satscontainerbredd dokumenteras som medvetna visuella rekonstruktioner (`unverified-visual-reconstruction`), inte som verifierade originalfontfiler.
+- **Konsekvenser:** Alla sju layoutval bevaras med sina distinkta pappers-, färg- och typografiska profiler. Faktainnehåll får aldrig strykas för att tvingas in i en viss mall; långa förklaringar tilldelas fler sidor.
+
+---
+
+## ADR-007: Den öppna boken, permanent innehållsförteckning undertill och tre läslägen (Etapp D1)
+- **Datum:** 2026-11-08
+- **Status:** Fastställt
+- **Kontext:** Läsvyn ska upplevas som ett öppet bokuppslag på bred skärm men aldrig kräva tvångsbläddring eller äventyra läsbarheten på smala skärmar.
+- **Beslut:**
+  1. Under boken ligger alltid en permanent, kompakt ingång till innehållsförteckningen i tre nivåer: viloläge (aktuell del, folio och kapitelrad), utvidgad innehållsförteckning (del → kapitel → avsnitt med klickbara folion) samt sök/sidhopp med validering av sidnummer.
+  2. Läsvyn erbjuder tre läslägen: **Uppslag** (två sidor på bred skärm), **En sida** (ett blad i taget) och **Löpande läsning** (tillgängligt omflöde i en sammanhängande spalt med bibehållna marginalnoter och originalfolioreferens).
+- **Konsekvenser:** Läsaren kan hoppa direkt till varje kapitel, artikel eller sida utan mellanliggande bläddringsanimationer, och innehållet klarar 320 px mobilvy och textförstoring utan horisontellt överflöde.
+
+---
+
+## ADR-008: Startsida version 1.2 — färgstark, interaktiv innehållsöversikt (Etapp D3)
+- **Datum:** 2026-11-08
+- **Status:** Fastställt
+- **Kontext:** Användarens senaste önskemål prioriterar en mer interaktiv, responsiv och färgstark startsida med sparsam, saklig presentation utan säljande introduktioner eller påhittad statistik.
+- **Beslut:**
+  1. Startsidan v1.2 har en korallröd titelzon (`#F45B65`), fyra huvudingångar (**Bokhyllan · Lärstigen · Verkstaden · Anteckningar**), interaktiv bokbläddring (4/2/1 omslag efter fönsterbredd utan automatisk timer) samt öppningsbar titelförteckning.
+  2. **Verkstaden** (`#EDC54B`) har en interaktiv språkfråga med omedelbar saklig textåterkoppling och verktygsöversikt; **Lärstigen** (`#C4D1BB`) låter besökaren välja *Grunder*, *Former* eller *Meningar*; **Anteckningar** (`#D7CFE4`) ger diskreta temalänkar kopplade till de faktiska volymerna.
+- **Konsekvenser:** Startsidan v1.2 ersätter äldre startsidesförslag och förenar direkt interaktion med den sakliga tonen i referensverket.

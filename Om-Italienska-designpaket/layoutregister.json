@@ -1,0 +1,125 @@
+{
+  "version": "1.1",
+  "date": "2026-11-08",
+  "status": "design-proposal-no-final-content-pagination",
+  "layouts": [
+    {
+      "id": "L01",
+      "title": "Förbindelsekartan",
+      "scope": "spread",
+      "principle": "Stor central figur över uppslaget; korta textöar runtom, tydliga förbindelser och mycket luft.",
+      "referenceImage": 1,
+      "sharedGeometryWith": null,
+      "spreadAspectRatio": 1.515
+    },
+    {
+      "id": "L02",
+      "title": "Den numrerade vandringen",
+      "scope": "spread",
+      "principle": "Asymmetriska textöar och stor serifrubrik; numrerad läsväg med tunna, mjuka linjer.",
+      "referenceImage": 2,
+      "sharedGeometryWith": null,
+      "spreadAspectRatio": 1.51
+    },
+    {
+      "id": "L03",
+      "title": "Den strukturerade essän",
+      "scope": "page",
+      "principle": "Tydlig linjerad grid, bred sansrubrik, ingress, huvudtext och separat marginalnotis.",
+      "referenceImage": 3,
+      "sharedGeometryWith": null,
+      "spreadAspectRatio": 1.56
+    },
+    {
+      "id": "L04",
+      "title": "Den färgade portalen",
+      "scope": "page",
+      "principle": "Helfärgad delöppning med stora ord/siffror, mycket luft och lokal innehållslista.",
+      "referenceImage": 4,
+      "sharedGeometryWith": null,
+      "spreadAspectRatio": 1.56
+    },
+    {
+      "id": "L05",
+      "title": "Den kommenterade läsningen",
+      "scope": "page",
+      "principle": "Seriftext i huvudspalt; små begreppsförklaringar i vänstermarginal; röd syntes i högerspalt.",
+      "referenceImage": 5,
+      "sharedGeometryWith": null,
+      "spreadAspectRatio": 1.625
+    },
+    {
+      "id": "L06",
+      "title": "Den analyserade texten",
+      "scope": "page",
+      "principle": "Samma geometri som L05; huvudspalt med numrerade exempel och marginalanknuten grammatisk analys.",
+      "referenceImage": 6,
+      "sharedGeometryWith": "L05",
+      "spreadAspectRatio": 1.625
+    },
+    {
+      "id": "L07",
+      "title": "Tes och fördjupning",
+      "scope": "spread",
+      "principle": "Stor röd seriftes på luftig vänstersida; kommenterad huvudtext med marginaler på högersidan.",
+      "referenceImage": 7,
+      "sharedGeometryWith": null,
+      "spreadAspectRatio": 1.625
+    }
+  ],
+  "references": [
+    {
+      "reference": 1,
+      "file": "referenser/01-l01.jpg",
+      "originalFile": "/Users/oscarpagerup/Downloads/4aebcc64d7c9df8a741db2f179595ffb.jpg",
+      "sha256": "085a74f6629b39917e90bbca57447d48cf58ef0e249ddbf91cdfa947a39a9c30",
+      "layoutId": "L01"
+    },
+    {
+      "reference": 2,
+      "file": "referenser/02-l02.jpg",
+      "originalFile": "/Users/oscarpagerup/Downloads/a1b64cb6c5387bcf35b1275915990ccc.jpg",
+      "sha256": "11d7560fb6c68b3519db878857909c771e0e6d6312b2219180e0ef87b360aa8d",
+      "layoutId": "L02"
+    },
+    {
+      "reference": 3,
+      "file": "referenser/03-l03.jpg",
+      "originalFile": "/Users/oscarpagerup/Downloads/aed9bac6b63e2d5d0cd9eba2a8e2d7e0.jpg",
+      "sha256": "319f4d2c0a4ba8bfb3322e62c86e9f2f4d22b7627155ff80236414d66db84361",
+      "layoutId": "L03"
+    },
+    {
+      "reference": 4,
+      "file": "referenser/04-l04.jpg",
+      "originalFile": "/Users/oscarpagerup/Downloads/b65689b36f0df5253abfe531da4a84b5.jpg",
+      "sha256": "a7bde05d9c0c377eccd70754723276ff6d695ad88674f582a720380ebdc8ddfc",
+      "layoutId": "L04"
+    },
+    {
+      "reference": 5,
+      "file": "referenser/05-l05.jpg",
+      "originalFile": "/Users/oscarpagerup/Downloads/e1ccd0fb13cefa1520ca456bab92e9e4 (1).jpg",
+      "sha256": "79c6328f643300a31210d2dee1212a5db05e59053b655b3b45f777d124155e05",
+      "layoutId": "L05"
+    },
+    {
+      "reference": 6,
+      "file": "referenser/06-l06.jpg",
+      "originalFile": "/Users/oscarpagerup/Downloads/e1ccd0fb13cefa1520ca456bab92e9e4.jpg",
+      "sha256": "79c6328f643300a31210d2dee1212a5db05e59053b655b3b45f777d124155e05",
+      "layoutId": "L06"
+    },
+    {
+      "reference": 7,
+      "file": "referenser/07-l07.jpg",
+      "originalFile": "/Users/oscarpagerup/Downloads/e22a153864e067e894b1c8d36b5c6447.jpg",
+      "sha256": "528b48f647411c186f3eebae0cc554a2ebb79caac6b0eea9108d651518108d65",
+      "layoutId": "L07"
+    }
+  ],
+  "note": "Referensbilder 5 och 6 är byteidentiska. L06 är en användningsvariant av samma grundlayout, inte en påstådd sjunde unik bildkomposition.",
+  "typesettingSpec": "Sattningsspecifikation.md",
+  "typeTokens": "typografi.json",
+  "originalTypefaceIdentification": "unverified-visual-reconstruction"
+}

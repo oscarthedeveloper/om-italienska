@@ -1,0 +1,185 @@
+{
+  "version": "1.0",
+  "date": "2026-11-08",
+  "status": "proposed-editorial-structure",
+  "books": [
+    {
+      "id": "G01",
+      "title": "Att läsa italienska",
+      "series": "Grammatik",
+      "modules": [
+        "MET",
+        "FON",
+        "ORT"
+      ],
+      "plannedArticles": 36,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "G02",
+      "title": "Ordens former",
+      "series": "Grammatik",
+      "modules": [
+        "NOM",
+        "ART",
+        "ADJ",
+        "DET",
+        "NUM"
+      ],
+      "plannedArticles": 56,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "G03",
+      "title": "Pronomen och små hänvisningar",
+      "series": "Grammatik",
+      "modules": [
+        "PRO",
+        "CLI"
+      ],
+      "plannedArticles": 28,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "G04",
+      "title": "Verbens former",
+      "series": "Grammatik",
+      "modules": [
+        "VRB",
+        "AUX"
+      ],
+      "plannedArticles": 28,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "G05",
+      "title": "Tid, aspekt och modus",
+      "series": "Grammatik",
+      "modules": [
+        "TAM",
+        "MOD"
+      ],
+      "plannedArticles": 34,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "G06",
+      "title": "Verb och konstruktioner",
+      "series": "Grammatik",
+      "modules": [
+        "SI",
+        "VAL",
+        "INF"
+      ],
+      "plannedArticles": 44,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "G07",
+      "title": "Prepositioner och adverb",
+      "series": "Grammatik",
+      "modules": [
+        "PRE",
+        "ADV"
+      ],
+      "plannedArticles": 26,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "G08",
+      "title": "Att bygga en mening",
+      "series": "Grammatik",
+      "modules": [
+        "SYN",
+        "AGR"
+      ],
+      "plannedArticles": 26,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "G09",
+      "title": "Satser som möts",
+      "series": "Grammatik",
+      "modules": [
+        "SUB",
+        "REL",
+        "HYP"
+      ],
+      "plannedArticles": 36,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "G10",
+      "title": "Betydelse och samtal",
+      "series": "Grammatik",
+      "modules": [
+        "SEM",
+        "DIS"
+      ],
+      "plannedArticles": 26,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "G11",
+      "title": "Ordbildning och svenska kontraster",
+      "series": "Grammatik",
+      "modules": [
+        "WOR",
+        "SVE"
+      ],
+      "plannedArticles": 24,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "V01",
+      "title": "Italiensk språkvariation",
+      "series": "Variation",
+      "modules": [
+        "VAR"
+      ],
+      "plannedArticles": 12,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "H01",
+      "title": "Italienska genom tiden",
+      "series": "Historia",
+      "modules": [
+        "HIS"
+      ],
+      "plannedArticles": 10,
+      "status": "proposed",
+      "finalPages": null
+    },
+    {
+      "id": "R01",
+      "title": "Register och referens",
+      "series": "Referens",
+      "modules": [
+        "REF"
+      ],
+      "plannedArticles": 10,
+      "status": "proposed",
+      "finalPages": null
+    }
+  ],
+  "futureSeries": [
+    {
+      "title": "Italiensk kultur",
+      "status": "planned-scope-not-yet-defined",
+      "note": "Ny innehållsserie; ingår inte i de tidigare 396 grammatikartiklarna."
+    }
+  ]
+}
