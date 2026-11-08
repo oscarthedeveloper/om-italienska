@@ -1,0 +1,295 @@
+{
+  "exercises": [
+    {
+      "exerciseId": "EXC-REF-001",
+      "articleId": "IT-REF-01",
+      "claimIds": [
+        "CLM-REF-002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Avgör hjälpverbsval för rörelseverb.",
+      "prompt": "Vilket hjälpverb tar verbet 'salire' när det används intransitivt (t.ex. 'salire al primo piano') respektive transitivt (t.ex. 'salire le scale')?",
+      "options": [
+        {
+          "text": "'essere' i intransitiv användning, men 'avere' i transitiv användning",
+          "correct": true,
+          "feedback": "Korrekt! Inackusativa rörelseverb tar essere, men när ett direkt ackusativobjekt tillfogas slår hjälpverbet om till avere."
+        },
+        {
+          "text": "'avere' i båda fallen",
+          "correct": false,
+          "feedback": "Felaktigt. Vid ren intransitiv rörelse kräver salire essere."
+        },
+        {
+          "text": "'essere' i båda fallen",
+          "correct": false,
+          "feedback": "Felaktigt. Med transitivt objekt (ha salito le scale) används avere."
+        }
+      ],
+      "solution": "'essere' i intransitiv användning, men 'avere' i transitiv användning",
+      "explanation": "Verbet salire växlar hjälpverb utifrån om det fungerar inackusativt eller transitivt."
+    },
+    {
+      "exerciseId": "EXC-REF-002",
+      "articleId": "IT-REF-01",
+      "claimIds": [
+        "CLM-REF-003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera egenskaper hos defektiva verb.",
+      "prompt": "Vilken form saknar det defektiva verbet 'solere' i normal standarditalienska?",
+      "options": [
+        {
+          "text": "Passato remoto och futurum (det används nästan bara i presens och imperfekt)",
+          "correct": true,
+          "feedback": "Korrekt! Solere saknar fullständiga böjningsserier i dåtid och framtid."
+        },
+        {
+          "text": "Presens indikativ",
+          "correct": false,
+          "feedback": "Felaktigt. Formerna 'io soglio, tu suoli' är fullt belagda i presens."
+        },
+        {
+          "text": "Infinitiv",
+          "correct": false,
+          "feedback": "Felaktigt. Infinitiven 'solere' är grundformen."
+        }
+      ],
+      "solution": "Passato remoto och futurum (det används nästan bara i presens och imperfekt)",
+      "explanation": "Defektiva verb som solere och vertere uppvisar ofullständiga paradigm."
+    },
+    {
+      "exerciseId": "EXC-REF-003",
+      "articleId": "IT-REF-02",
+      "claimIds": [
+        "CLM-REF-005",
+        "CLM-REF-006"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt preposition för infinitivkomplement.",
+      "prompt": "Vilken preposition krävs efter verbet 'decidere' före en efterföljande infinitiv (t.ex. 'Abbiamo deciso ... partire')?",
+      "options": [
+        {
+          "text": "di ('Abbiamo deciso di partire')",
+          "correct": true,
+          "feedback": "Korrekt! Verbet decidere subkategoriserar för prepositionen di vid infinitiv."
+        },
+        {
+          "text": "a ('Abbiamo deciso a partire')",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositionen a används med verb som imparare, mettersi, abituarsi."
+        },
+        {
+          "text": "Nollpreposition ('Abbiamo deciso partire')",
+          "correct": false,
+          "feedback": "Felaktigt. Nollpreposition används med modala verb samt preferire, desiderare."
+        }
+      ],
+      "solution": "di ('Abbiamo deciso di partire')",
+      "explanation": "Decidere kräver di före infinitiv i standarditalienska."
+    },
+    {
+      "exerciseId": "EXC-REF-004",
+      "articleId": "IT-REF-02",
+      "claimIds": [
+        "CLM-REF-005"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan olika rektionsmönster hos verbet 'pensare'.",
+      "prompt": "Vad är skillnaden i betydelse mellan 'Penso a Marco' och 'Penso di partire'?",
+      "options": [
+        {
+          "text": "'Penso a Marco' betyder 'jag tänker på Marco' (mental riktning), medan 'Penso di partire' betyder 'jag har för avsikt att resa / tror att jag reser' (intention/åsikt)",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen a markerar mentalt objekt, medan di styr ett propositionellt infinitivkomplement."
+        },
+        {
+          "text": "Det är ingen skillnad; a och di är helt utbytbara efter pensare",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositionen avgör verbets semantiska funktion."
+        },
+        {
+          "text": "'Penso a' används bara om föremål, aldrig om personer",
+          "correct": false,
+          "feedback": "Felaktigt. Penso a Marco syftar just på en person."
+        }
+      ],
+      "solution": "'Penso a Marco' betyder 'jag tänker på Marco' (mental riktning), medan 'Penso di partire' betyder 'jag har för avsikt att resa / tror att jag reser' (intention/åsikt)",
+      "explanation": "Pensare a anger vem eller vad man tänker på; pensare di anger intention eller antagande."
+    },
+    {
+      "exerciseId": "EXC-REF-005",
+      "articleId": "IT-REF-03",
+      "claimIds": [
+        "CLM-REF-008"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Kombinera klitiska pronomen i rätt ordning.",
+      "prompt": "Hur kombineras dativpronomenet 'ti' och ackusativpronomenet 'la' framför ett finit verb (t.ex. 'Jag ger den till dig')?",
+      "options": [
+        {
+          "text": "Te la ('Te la do')",
+          "correct": true,
+          "feedback": "Korrekt! I kombinerade kluster ändras -i till -e (ti + la -> te la)."
+        },
+        {
+          "text": "Ti la ('Ti la do')",
+          "correct": false,
+          "feedback": "Felaktigt. Dativklitikan måste förvandlas till te framför la."
+        },
+        {
+          "text": "La ti ('La ti do')",
+          "correct": false,
+          "feedback": "Felaktigt. Dativpronomenet föregår alltid ackusativpronomenet i kluster."
+        }
+      ],
+      "solution": "Te la ('Te la do')",
+      "explanation": "Regeln för kluster stipulerar vokalväxling i -> e och ordningsföljden dativ + ackusativ."
+    },
+    {
+      "exerciseId": "EXC-REF-006",
+      "articleId": "IT-REF-03",
+      "claimIds": [
+        "CLM-REF-009"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Hantera numeruskongruens vid 'si passivante'.",
+      "prompt": "Vilken form är grammatiskt korrekt: 'In Italia si mangia molti spaghetti' eller 'In Italia si mangiano molti spaghetti'?",
+      "options": [
+        {
+          "text": "'In Italia si mangiano molti spaghetti' (eftersom 'molti spaghetti' är det syntaktiska subjektet och kräver pluralverb)",
+          "correct": true,
+          "feedback": "Korrekt! Vid si passivante styr det semantiska objektet verbets numerus i pluralis."
+        },
+        {
+          "text": "'In Italia si mangia molti spaghetti' (eftersom si alltid fordrar 3:e person singular)",
+          "correct": false,
+          "feedback": "Felaktigt. Si kräver endast singular vid intransitiva verb eller verb utan objekt."
+        },
+        {
+          "text": "Båda formerna är likvärdiga i modern italienska",
+          "correct": false,
+          "feedback": "Felaktigt. Singularverb med pluralobjekt räknas som felaktigt i standardspråket."
+        }
+      ],
+      "solution": "'In Italia si mangiano molti spaghetti' (eftersom 'molti spaghetti' är det syntaktiska subjektet och kräver pluralverb)",
+      "explanation": "Si passivante konstrueras med passiv kongruens mellan verbet och nominalfrasen."
+    },
+    {
+      "exerciseId": "EXC-REF-007",
+      "articleId": "IT-REF-04",
+      "claimIds": [
+        "CLM-REF-010"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera argumentstruktur i kausativkonstruktioner.",
+      "prompt": "Hur markeras den som utför handlingen (agenten) i en kausativkonstruktion med 'fare' när huvudverbet är transitivt (t.ex. 'Jag lät Maria läsa brevet')?",
+      "options": [
+        {
+          "text": "Med dativprepositionen 'a' ('Ho fatto leggere la lettera a Maria')",
+          "correct": true,
+          "feedback": "Korrekt! När verbet har ett direkt objekt tilldelas agenten dativkasus med a."
+        },
+        {
+          "text": "Med direkt ackusativobjekt ('Ho fatto Maria leggere la lettera')",
+          "correct": false,
+          "feedback": "Felaktigt. Italienskan tillåter inte två direkta ackusativobjekt bredvid varandra."
+        },
+        {
+          "text": "Med prepositionen 'di' ('Ho fatto leggere la lettera di Maria')",
+          "correct": false,
+          "feedback": "Felaktigt. Di skulle tolkas som possessiv genitiv (Marias brev)."
+        }
+      ],
+      "solution": "Med dativprepositionen 'a' ('Ho fatto leggere la lettera a Maria')",
+      "explanation": "Kausativ regeln omstrukturerar agenten till dativ när verbet är transitivt."
+    },
+    {
+      "exerciseId": "EXC-REF-008",
+      "articleId": "IT-REF-04",
+      "claimIds": [
+        "CLM-REF-011"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera klitisk återupptagning vid vänsterdislokation.",
+      "prompt": "Vad krävs i italiensk syntax när det direkta objektet placeras i början av satsen som tema (t.ex. 'Det här äpplet, det äter jag')?",
+      "options": [
+        {
+          "text": "Obligatorisk klitisk återupptagning med ackusativklitika ('Questa mela, la mangio io')",
+          "correct": true,
+          "feedback": "Korrekt! Vänsterdislokation av direkt objekt fordrar klitisk ripresa."
+        },
+        {
+          "text": "Att verbet ställs i passivum",
+          "correct": false,
+          "feedback": "Felaktigt. Passiv är inte nödvändigt; klitikan återupptar objektet aktivt."
+        },
+        {
+          "text": "Att negation tillfogas",
+          "correct": false,
+          "feedback": "Felaktigt. Dislokation är oberoende av negation."
+        }
+      ],
+      "solution": "Obligatorisk klitisk återupptagning med ackusativklitika ('Questa mela, la mangio io')",
+      "explanation": "Vänsterdislokation av objekt kräver i standarditalienska en klitisk återupptagningspartikel."
+    },
+    {
+      "exerciseId": "EXC-REF-009",
+      "articleId": "IT-REF-05",
+      "claimIds": [
+        "CLM-REF-013"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Koppla italienska och svenska grammatiska termer.",
+      "prompt": "Vilken svensk grammatisk term motsvarar bäst det italienska begreppet 'accordo'?",
+      "options": [
+        {
+          "text": "Kongruens (formanpassning i genus, numerus och person mellan ord)",
+          "correct": true,
+          "feedback": "Korrekt! Accordo betyder grammatisk böjningsöverensstämmelse/kongruens."
+        },
+        {
+          "text": "Rektion (valens)",
+          "correct": false,
+          "feedback": "Felaktigt. Rektion heter reggenza på italienska."
+        },
+        {
+          "text": "Ordföljd (syntax)",
+          "correct": false,
+          "feedback": "Felaktigt. Ordföljd heter ordine delle parole."
+        }
+      ],
+      "solution": "Kongruens (formanpassning i genus, numerus och person mellan ord)",
+      "explanation": "Termen accordo avser morfologisk överensstämmelse mellan nominalfrasens delar eller subjekt och verb."
+    },
+    {
+      "exerciseId": "EXC-REF-010",
+      "articleId": "IT-REF-05",
+      "claimIds": [
+        "CLM-REF-014"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå begreppen 'tema' och 'rema'.",
+      "prompt": "Vad är skillnaden mellan 'tema' och 'rema' i italiensk informationsstruktur?",
+      "options": [
+        {
+          "text": "'Tema' är den kända utgångspunkten som yttrandet handlar om, medan 'rema' är den nya informativa kärnan som sägs om temat",
+          "correct": true,
+          "feedback": "Korrekt! Tema motsvarar topik/dato, och rema motsvarar kommentar/fokus/nuovo."
+        },
+        {
+          "text": "'Tema' avser alltid subjektet och 'rema' avser alltid verbet",
+          "correct": false,
+          "feedback": "Felaktigt. Tema och rema är pragmatiska funktioner och sammanfaller inte alltid med grammatiska roller."
+        },
+        {
+          "text": "'Tema' används bara i skrift och 'rema' bara i tal",
+          "correct": false,
+          "feedback": "Felaktigt. Båda begreppen gäller för alla yttranden i såväl tal som skrift."
+        }
+      ],
+      "solution": "'Tema' är den kända utgångspunkten som yttrandet handlar om, medan 'rema' är den nya informativa kärnan som sägs om temat",
+      "explanation": "Tema och rema utgör kärnan i funktionell meningsanalys i italiensk lingvistik."
+    }
+  ]
+}

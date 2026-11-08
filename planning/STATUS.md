@@ -1,6 +1,6 @@
 # Om-Italienska — Projektstatus (STATUS.md)
 
-Uppdaterad: 8 november 2026 · Etapp: Batch 68 slutförd — **Modul HIS fullbordad — 30 av 31 moduler klara!** (IT-HIS-06..10 validerade — **386 artiklar validerade, 97,5 % totalt!**).
+Uppdaterad: 8 november 2026 · Etapp: Batch 69 slutförd — **Modul REF Del 1 klar — 391 artiklar validerade (98,7 %)!** (IT-REF-01..05 validerade — **Endast 5 artiklar kvar till 100 % fullbordan!**).
 
 ## 1. Övergripande lägesbild
 
@@ -8,8 +8,8 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 68 slutförd — **Modul HIS fullbor
 - **Git-status:** Versionskontrollerat, automatisk validering aktiv (`scripts/validate-content.js`).
 - **Totalt planerade artiklar:** 396 artiklar fördelade på 31 moduler i 5 produktionsvågor.
 - **Aktuell fas:** **Fas 7 (Produktionsvåg 5: Historisk/litterär italienska och referensverktyg)** — 20 artiklar över 2 moduler (HIS & REF).
-- **Producerade artiklar:** **386 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 + 62 i Våg 4 + 10 i Våg 5).
-- **Procentuell progress:** Projektet når **97,5 %** (386 av 396 artiklar i hela referensgrammatiken — **30 fullbordade moduler!**).
+- **Producerade artiklar:** **391 artiklar** färdigställda och validerade (76 i Våg 1 + 134 i Våg 2 + 104 i Våg 3 + 62 i Våg 4 + 15 i Våg 5).
+- **Procentuell progress:** Projektet når **98,7 %** (391 av 396 artiklar i hela referensgrammatiken — **30 fullbordade moduler!**).
 - **Fullbordade moduler (100 % klara — 30 av 31 moduler):**
   - **Modul MET (Läsanvisning, grammatiska begrepp och metod):** 10 av 10 klara (**100 %**)
   - **Modul FON (Fonetik och prosodi):** 14 av 14 klara (**100 %**)
@@ -41,11 +41,11 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 68 slutförd — **Modul HIS fullbor
   - **Modul VAR (Variation, norm och register):** 12 av 12 klara (**100 %**)
   - **Modul SVE (Svensk–italiensk kontrast och felanalys):** 12 av 12 klara (**100 %**)
   - **Modul HIS (Historisk och litterär italienska):** 10 av 10 klara (**100 %**)
-- **Återstående modul (SISTA MODULEN I HELA PROJEKTET — ENDAST 10 ARTIKLAR KVAR!):**
-  - **Modul REF (Referensregister och syntes):** 10 artiklar (`IT-REF-01..10`).
-- **Kommande etapp:**
-  - **Batch 69: Modul REF Del 1:** `IT-REF-01..05` (5 artiklar: Verbparadigm och böjningsindex, Rektions- och valensindex, Klitik- och si-index, Konstruktionsregister, Termregister svenska–italienska — tar projektet till **391 artiklar, 98,7 %**).
-- **Valideringsresultat:** **0 fel, 0 varningar** (386 artiklar, 1092 claims, 1187 exempel, 758 övningar, 73 källor).
+- **Pågående modul (SISTA MODULEN I HELA PROJEKTET — 5 AV 10 KLARA):**
+  - **Modul REF (Referensregister och syntes):** 5 av 10 artiklar klara (`IT-REF-01..05`).
+- **Kommande etapp (SLUTETAPPEN FÖR HELA PROJEKTET!):**
+  - **Batch 70: Modul REF Del 2 (FINAL FÖR OMITALIENSKA):** `IT-REF-06..10` (5 artiklar: Tveksamhetsfall A–Ö, Sammanfattande beslutsträd, Fullständigt analyserade moderna texter, Forskningsfrågor och öppna problem, Bibliografi och granskningshistorik — **FULLBORDAR HELA REFERENSGRAMMATIKEN TILL 396 AV 396 ARTIKLAR, 100 %!**).
+- **Valideringsresultat:** **0 fel, 0 varningar** (391 artiklar, 1107 claims, 1202 exempel, 768 övningar, 73 källor).
 
 ## 2. Status per artikelgrupp och fas
 
@@ -82,6 +82,7 @@ Uppdaterad: 8 november 2026 · Etapp: Batch 68 slutförd — **Modul HIS fullbor
 | **Våg 4: VAR (Sociolingvistisk variation)**| IT-VAR-01 t.o.m. IT-VAR-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 4: SVE (Svensk-italiensk kontrastiv)**| IT-SVE-01 t.o.m. IT-SVE-12 (**100 % KLAR**) | 12 | 12 | 12 | 12 | 12 |
 | **Våg 5: HIS (Språkhistoria)** | IT-HIS-01 t.o.m. IT-HIS-10 (**100 % KLAR**) | 10 | 10 | 10 | 10 | 10 |
+| **Våg 5: REF (Referensregister och index)**| IT-REF-01 t.o.m. IT-REF-05 (5 av 10)     | 10 | 5 | 5 | 5 | 5 |
 | **Våg 5: REF (Referensregister och index)**| IT-REF-01 t.o.m. IT-REF-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |
 | **Våg 5: REF (Referensregister och index)**| IT-REF-01 t.o.m. IT-REF-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |
 | **Våg 5: HIS (Språkhistoria)** | IT-HIS-01 t.o.m. IT-HIS-10 (Planerad) | 10 | 0 | 0 | 0 | 0 |

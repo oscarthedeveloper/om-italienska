@@ -1,0 +1,172 @@
+{
+  "examples": [
+    {
+      "exampleId": "EX-REF-001",
+      "articleId": "IT-REF-01",
+      "claimIds": [
+        "CLM-REF-001"
+      ],
+      "italian": "Andare (vado, vai, va, andiamo, andate, vanno; andai; andato; aux: essere) vs Dare (do, dai, dà, diamo, date, danno; diedi/detti; dato; aux: avere).",
+      "swedish": "Andare (gå: suppletivt presens med vado, aux: essere) vs Dare (ge: oregelbundet passato remoto diedi/detti, aux: avere).",
+      "context": "Rotmorfologisk alternering och hjälpvärdesval i verbparadigm.",
+      "analysis": "Verben exemplifierar suppletivism (vad-/and-) och alternerande former i passato remoto med distinkta hjälpverb."
+    },
+    {
+      "exampleId": "EX-REF-002",
+      "articleId": "IT-REF-01",
+      "claimIds": [
+        "CLM-REF-002"
+      ],
+      "italian": "Salire (inaccusativo: è salito al primo piano / transitivo: ha salito le scale con fatica).",
+      "swedish": "Salire (inackusativt: han har gått upp till första våningen / transitivt: han har gått uppför trapporna med möda).",
+      "context": "Hjälpverbsväxling beroende på argumentstruktur och transitivitet.",
+      "analysis": "När salire saknar direkt objekt tar det essere; när det tar direkt ackusativobjekt (le scale) tar det avere."
+    },
+    {
+      "exampleId": "EX-REF-003",
+      "articleId": "IT-REF-01",
+      "claimIds": [
+        "CLM-REF-003"
+      ],
+      "italian": "Solere (usato quasi solo al presente 'io soglio' e all'imperfetto 'solevo'; privo di passato remoto e futuro).",
+      "swedish": "Solere (bruka: används nästan bara i presens 'soglio' och imperfekt 'solevo'; saknar passato remoto och futurum).",
+      "context": "Defektiva verb i italiensk referensmorfologi.",
+      "analysis": "Defektiva verb har ofullständiga paradigm vars luckor ersätts av synonyma perifraser som 'essere solito'."
+    },
+    {
+      "exampleId": "EX-REF-004",
+      "articleId": "IT-REF-02",
+      "claimIds": [
+        "CLM-REF-004",
+        "CLM-REF-005"
+      ],
+      "italian": "Pensare a qualcosa/qualcuno (tänka på) vs Pensare di fare qualcosa (ha för avsikt att / anse).",
+      "swedish": "Pensare a qc/qu (rikta tanken mot) vs Pensare di fare qc (ha för avsikt att göra / tro att man gör).",
+      "context": "Rektionsskillnad vid samma verblemma.",
+      "analysis": "Prepositionen a introducerar ett mentalt objekt, medan di introducerar ett infinitivkomplement med intentionell betydelse."
+    },
+    {
+      "exampleId": "EX-REF-005",
+      "articleId": "IT-REF-02",
+      "claimIds": [
+        "CLM-REF-005"
+      ],
+      "italian": "Ringraziare qualcuno (OD) per qualcosa (prep. per) vs Svenska: 'tacka någon för något'.",
+      "swedish": "Tacka någon (direkt ackusativobjekt) för något (per-komplement).",
+      "context": "Valensmönster för tvåställigt verb med prepositionellt tillägg.",
+      "analysis": "Ringraziare tar direkt objekt utan preposition för personen (Ringrazio Marco), till skillnad från credere a Marco."
+    },
+    {
+      "exampleId": "EX-REF-006",
+      "articleId": "IT-REF-02",
+      "claimIds": [
+        "CLM-REF-006"
+      ],
+      "italian": "Decidere di partire (prep. di) vs Imparare a guidare (prep. a) vs Preferire restare (preposizione zero).",
+      "swedish": "Besluta sig för att resa (di) vs Lära sig köra (a) vs Föredra att stanna (nollpreposition).",
+      "context": "Systematisk infinitivrektion efter vanliga styrande verb.",
+      "analysis": "Infinitivkomplementets markör är strikt lexikalt betingad: decidere kräver di, imparare kräver a, medan preferire tar ren infinitiv."
+    },
+    {
+      "exampleId": "EX-REF-007",
+      "articleId": "IT-REF-03",
+      "claimIds": [
+        "CLM-REF-007",
+        "CLM-REF-008"
+      ],
+      "italian": "Glielo do volentieri (dovuto a gli + lo -> glielo) vs Dammelo subito! (enclisi con raddoppiamento sintattico).",
+      "swedish": "Jag ger det gärna till honom/henne (glielo) vs Ge mig det genast! (enklis med syntaktisk geminering).",
+      "context": "Klitikakombinationer och placeringsregler.",
+      "analysis": "Dativ- och ackusativklitiker bildar skrivet kluster med vokalväxling (i -> e) och fästs enklitiskt vid imperativ."
+    },
+    {
+      "exampleId": "EX-REF-008",
+      "articleId": "IT-REF-03",
+      "claimIds": [
+        "CLM-REF-009"
+      ],
+      "italian": "In questo negozio si vendono scarpe italiane (si passivante: verbo plurale in accordo con 'scarpe').",
+      "swedish": "I den här butiken säljs italienska skor (si passivante med pluralverb i kongruens med subjektet 'scarpe').",
+      "context": "Kongruens vid si passivante i kontrast till si impersonale.",
+      "analysis": "Det efterställda substantivet 'scarpe' är syntaktiskt subjekt och tvingar verbet vendono till pluralis."
+    },
+    {
+      "exampleId": "EX-REF-009",
+      "articleId": "IT-REF-03",
+      "claimIds": [
+        "CLM-REF-008",
+        "CLM-REF-009"
+      ],
+      "italian": "La domenica ci si sveglia tardi (si impersonale applicato al verbo riflessivo 'svegliarsi': si + si -> ci si).",
+      "swedish": "På söndagarna vaknar man sent (opersonligt reflexivt kluster där första si omvandlas till ci).",
+      "context": "Kollisionsregel vid opersonligt si och reflexiva verb.",
+      "analysis": "För att undvika den otillåtna sekvensen *si si sveglia substitueras det första reflexiva si med allomorfen ci."
+    },
+    {
+      "exampleId": "EX-REF-010",
+      "articleId": "IT-REF-04",
+      "claimIds": [
+        "CLM-REF-010"
+      ],
+      "italian": "Ho fatto riparare il rubinetto all'idraulico (costruzione causativa con verbo transitivo).",
+      "swedish": "Jag lät rörmokaren reparera kranen (kausativ konstruktion med dativmarkering 'all'idraulico').",
+      "context": "Kausativkonstruktion med fare + infinitiv.",
+      "analysis": "Eftersom grundverbet 'riparare' har ett direkt objekt (il rubinetto), tilldelas agenten (idraulico) dativprepositionen a."
+    },
+    {
+      "exampleId": "EX-REF-011",
+      "articleId": "IT-REF-04",
+      "claimIds": [
+        "CLM-REF-011"
+      ],
+      "italian": "Il caffè, lo prendo senza zucchero (dislocazione a sinistra con ripresa clitica dell'oggetto).",
+      "swedish": "Kaffet, det tar jag utan socker (vänsterdislokation med obligatorisk klitisk återupptagning med 'lo').",
+      "context": "Informationsstrukturell dislokation i italiensk syntax.",
+      "analysis": "Topikaliseringen av 'il caffè' till vänster fordrar obligatorisk återupptagning med ackusativklitikan lo."
+    },
+    {
+      "exampleId": "EX-REF-012",
+      "articleId": "IT-REF-04",
+      "claimIds": [
+        "CLM-REF-012"
+      ],
+      "italian": "È proprio di te che stavamo parlando (frase scissa con focalizzazione del sintagma preposizionale).",
+      "swedish": "Det är just om dig som vi talade (klyvsats med fokus på prepositionsfrasen 'di te').",
+      "context": "Klyvsatskonstruktion (frase scissa).",
+      "analysis": "Klyvsatsen isolerar fokuselementet mellan kopulan essere och underordnaren che."
+    },
+    {
+      "exampleId": "EX-REF-013",
+      "articleId": "IT-REF-05",
+      "claimIds": [
+        "CLM-REF-013"
+      ],
+      "italian": "Passato prossimo vs Passato remoto: il primo indica un'azione con legame psicologico col presente, il secondo un'azione conclusa senza legame.",
+      "swedish": "Passato prossimo (närtid/perfekt) vs Passato remoto (historisk dåtid/preteritum).",
+      "context": "Terminologisk ekvivalens mellan italiensk och svensk tempusgrammatik.",
+      "analysis": "Den italienska aspektdelningen skiljer sig från svenskans enkla dikotomi perfekt/imperfekt."
+    },
+    {
+      "exampleId": "EX-REF-014",
+      "articleId": "IT-REF-05",
+      "claimIds": [
+        "CLM-REF-014"
+      ],
+      "italian": "Tema (informazione già nota/data) vs Rema (informazione nuova/predicato informativo principale).",
+      "swedish": "Tema (känd information / topik) vs Rema (ny information / fokus).",
+      "context": "Begreppsapparat för informationsstruktur i italiensk lingvistik.",
+      "analysis": "Italiensk ordföljd och klitiska konstruktioner styrs direkt av spänningen mellan tema och rema."
+    },
+    {
+      "exampleId": "EX-REF-015",
+      "articleId": "IT-REF-05",
+      "claimIds": [
+        "CLM-REF-015"
+      ],
+      "italian": "Variazione diafasica (registro formale vs informale) e Variazione diamesica (scritto vs parlato).",
+      "swedish": "Diafasisk variation (situation/register: formellt vs informellt) och diamesisk variation (medium: tal vs skrift).",
+      "context": "Sociolingvistiska variationsdimensioner hos Gaetano Berruto.",
+      "analysis": "Dimensionerna definierar den lingvistiska rymden för italienska språkbruk och stilregister."
+    }
+  ]
+}
