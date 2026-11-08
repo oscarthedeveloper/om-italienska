@@ -165,6 +165,172 @@
       "swedish": "Och han såg henne ge sig av med stor sorg (äldre italienska med enklis vs modernt: 'E la vidi partire').",
       "context": "Enklis efter koordinerande konjunktioner i forn- och renässansitalienska.",
       "analysis": "I äldre skeden behandlades konjunktionerna 'e' och 'ma' som svaga prosodiska gränser som kunde utlösa enklis, till skillnad från modern italienska."
+    },
+    {
+      "exampleId": "EX-HIS-016",
+      "articleId": "IT-HIS-06",
+      "claimIds": [
+        "CLM-HIS-016"
+      ],
+      "italian": "A ciascun'alma presa e gentil core / nel cui cospetto ven lo dir presente (Dante, Vita Nuova).",
+      "swedish": "Till varje fängslad själ och ädelt hjärta, i vars åsyn detta tal nu träder.",
+      "context": "V2-liknande ordföljd i fornitalienska efter framförställd prepositionsfras.",
+      "analysis": "Verbet 'ven' (viene) placeras direkt efter det framförställda adverbialet, med subjektet 'lo dir presente' efterställt i inversion."
+    },
+    {
+      "exampleId": "EX-HIS-017",
+      "articleId": "IT-HIS-06",
+      "claimIds": [
+        "CLM-HIS-017"
+      ],
+      "italian": "Disse allora l'abate: 'Figliuol mio, abbi fede'; e partissi il cavaliere consolato.",
+      "swedish": "Då sade abboten: 'Min son, hav förtröstan'; och riddaren gav sig av tröstad.",
+      "context": "Subjekt-verbinversion och narrativ ordföljd i Decameron.",
+      "analysis": "Både 'disse allora l'abate' och 'partissi il cavaliere' illustrerar fornitalienska mönster med verbet före subjektet i berättande stil."
+    },
+    {
+      "exampleId": "EX-HIS-018",
+      "articleId": "IT-HIS-06",
+      "claimIds": [
+        "CLM-HIS-018"
+      ],
+      "italian": "Avvenne che, avendo la donna inteso il romore e paurosa levatasi, alla camera del marito corse.",
+      "swedish": "Det hände sig att hustrun, sedan hon hört larmet och skrämd stigit upp, sprang till sin makes gemak.",
+      "context": "Hypotaktisk periodbyggnad hos Boccaccio.",
+      "analysis": "Gerundiofrasen och participet skjuts in mellan subjektet och det finita verbet 'corse' som placeras sist i satsen enligt latinskt mönster."
+    },
+    {
+      "exampleId": "EX-HIS-019",
+      "articleId": "IT-HIS-07",
+      "claimIds": [
+        "CLM-HIS-019"
+      ],
+      "italian": "Amor, ch'a nullo amato amar perdona (Dante, Inf. V, 103) vs standard: 'Amore, che a nessuno amato amare perdona'.",
+      "swedish": "Kärlek, som ej tillskänker någon älskad att få slippa att älska (Dante).",
+      "context": "Litterär apokope (troncamento) i vers.",
+      "analysis": "'Amor' och 'amar' uppvisar vokalapokope av slutljudande -e för att åstadkomma en perfekt elvastavig jambisk vers."
+    },
+    {
+      "exampleId": "EX-HIS-020",
+      "articleId": "IT-HIS-07",
+      "claimIds": [
+        "CLM-HIS-020"
+      ],
+      "italian": "O de le selve abitator selvaggio (Petrarca, Canzoniere) vs standard: 'O selvaggio abitator delle selve'.",
+      "swedish": "O du skogarnas vilde invånare (Petrarca).",
+      "context": "Hyperbaton och syntaktisk distansering i klassisk lyrik.",
+      "analysis": "Genitivattributet 'de le selve' skiljs från adjektivet 'selvaggio' av huvudsubstantivet 'abitator' i konstfull poetisk symmetri."
+    },
+    {
+      "exampleId": "EX-HIS-021",
+      "articleId": "IT-HIS-07",
+      "claimIds": [
+        "CLM-HIS-021"
+      ],
+      "italian": "Quella speme ond'io vivo (poetico) vs 'Quella speranza con cui io vivo' (comune).",
+      "swedish": "Det hopp varav jag lever (poetiskt) vs Det hopp som jag lever av (vardagligt).",
+      "context": "Litterärt ordförråd och poetiska varianter.",
+      "analysis": "'Speme' (hopp) och 'onde' (varav) tillhör den specifika litterära vokabulär som var reserverad för hög poetisk stil."
+    },
+    {
+      "exampleId": "EX-HIS-022",
+      "articleId": "IT-HIS-08",
+      "claimIds": [
+        "CLM-HIS-022"
+      ],
+      "italian": "Non dolet / non dolet mica (latino) > Non fa mica male (italiano moderno con valore presupposizionale).",
+      "swedish": "Det gör inte ont / det gör inte ont en smula > Det gör väl inte ont alls (italienska med presupposition).",
+      "context": "Grammatikalisering av mica via Jespersens cykel.",
+      "analysis": "Substantivet 'micam' (smula) blev ett minimizer-ord vid negation och utvecklades därefter till en pragmatisk presuppositionsmarkör."
+    },
+    {
+      "exampleId": "EX-HIS-023",
+      "articleId": "IT-HIS-08",
+      "claimIds": [
+        "CLM-HIS-023"
+      ],
+      "italian": "Venne un giorno che il re era a caccia (antico: che temporale) vs modern: 'in cui il re era a caccia'.",
+      "swedish": "Det kom en dag då kungen var på jakt.",
+      "context": "Det polivalenta 'che' i fornitalienska texter.",
+      "analysis": "Fornitalienska använde oböjt 'che' för en rad olika relationer där modern standardskrift fordrar preposition + relativpronomen."
+    },
+    {
+      "exampleId": "EX-HIS-024",
+      "articleId": "IT-HIS-08",
+      "claimIds": [
+        "CLM-HIS-024"
+      ],
+      "italian": "Una donna bellissima, la quale avea nome Beatrice (Boccaccio) vs 'che si chiamava'.",
+      "swedish": "En mycket skön kvinna, vilken bar namnet Beatrice.",
+      "context": "Relativpronomenet 'il quale' i litterär prosa.",
+      "analysis": "Formen 'il quale / la quale' etablerades som ett högstämt determinativt relativpronomen med entydig kongruensmarkering."
+    },
+    {
+      "exampleId": "EX-HIS-025",
+      "articleId": "IT-HIS-09",
+      "claimIds": [
+        "CLM-HIS-025"
+      ],
+      "italian": "Mi / ri-tro-vai / per / u-na / sel-va o-scu-ra (Dante, Inf. I, 2: 11 sillabe con sinalefe tra 'selva' e 'oscura').",
+      "swedish": "Fann jag mig i en dunkel skog (11 stavelser med sinalefe mellan 'selva' och 'oscura').",
+      "context": "Sinalefe i klassisk italiensk endecasillabo.",
+      "analysis": "Slutvokalen i 'selva' och begynnelsevokalen i 'oscura' bildar en enda metrisk stavelse: /sɛl-va‿o-sku-ra/."
+    },
+    {
+      "exampleId": "EX-HIS-026",
+      "articleId": "IT-HIS-09",
+      "claimIds": [
+        "CLM-HIS-026"
+      ],
+      "italian": "O / a-ni-ma / cor-te-se / to-sca-na (Dante, Inf. II: dialefe tra 'O' e 'anima').",
+      "swedish": "O höviska toskanska själ (dialefe mellan 'O' och 'anima').",
+      "context": "Dialefe (metrisk vokalpaus) i vers.",
+      "analysis": "Utropet 'O' förblir en självständig metrisk stavelse före vokalen i 'anima' och sammansmälts inte på grund av dialefe."
+    },
+    {
+      "exampleId": "EX-HIS-027",
+      "articleId": "IT-HIS-09",
+      "claimIds": [
+        "CLM-HIS-027"
+      ],
+      "italian": "Dolce color d'orïental zaffiro (Dante, Purg. I, 13: dieresi su 'orïental').",
+      "swedish": "Ljuv färg av orientalisk safir (dieresis på 'orïental').",
+      "context": "Dieresi inom samma ord.",
+      "analysis": "Diftongen i 'oriental' delas upp i två separata stavelser (/o-ri-ɛn-tal/) vilket markeras grafiskt med trema."
+    },
+    {
+      "exampleId": "EX-HIS-028",
+      "articleId": "IT-HIS-10",
+      "claimIds": [
+        "CLM-HIS-028",
+        "CLM-HIS-029"
+      ],
+      "italian": "La bocca mi baciò tutto tremante. Galeotto fu 'l libro e chi lo scrisse: quel giorno più non vi leggemmo avante (Dante, Inf. V, 136-138).",
+      "swedish": "Kysste han min mun helt darrande. En Galeotto var boken och den som skrev den: den dagen läste vi inte vidare i den.",
+      "context": "Dante, Inferno Canto V: Francesca da Rimini.",
+      "analysis": "Texten uppvisar apokope ('l libro), Tobler-Mussafia (vi leggemmo avante med proklis p.g.a. framförställt 'quel giorno') och arkaisk negation."
+    },
+    {
+      "exampleId": "EX-HIS-029",
+      "articleId": "IT-HIS-10",
+      "claimIds": [
+        "CLM-HIS-029"
+      ],
+      "italian": "Debbe adunque uno principe non curare dell'infamia di crudele, per tenere e' sudditi suoi uniti e in fede (Machiavelli, Il Principe XVII).",
+      "swedish": "En furste bör alltså inte bry sig om ryktet att vara grym, för att hålla sina undersåtar enade och trogna.",
+      "context": "Machiavelli, Il Principe: Renässansens politiska prosa.",
+      "analysis": "Utdraget belyser verbinversion ('Debbe adunque uno principe'), artikelkortformen 'e'' (för i) och possessivställning ('e' sudditi suoi')."
+    },
+    {
+      "exampleId": "EX-HIS-030",
+      "articleId": "IT-HIS-10",
+      "claimIds": [
+        "CLM-HIS-030"
+      ],
+      "italian": "Sempre caro mi fu quest'ermo colle, e questa siepe, che da tanta parte de l'ultimo orizzonte il guardo esclude (Leopardi, L'infinito, 1-3).",
+      "swedish": "Alltid kär var mig denna ensliga kulle, och denna häck, som från så stor del av den yttersta horisonten utestänger blicken.",
+      "context": "Giacomo Leopardi, Canti: Romantikens syntaktiska mästerverk.",
+      "analysis": "Leopardi kombinerar klassisk inversion ('Sempre caro mi fu'), poetisk apokope och ordförråd ('ermo', 'guardo') i fri endecasillabo."
     }
   ]
 }

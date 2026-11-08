@@ -289,6 +289,296 @@
       ],
       "solution": "Efter samordnande konjunktioner som 'e' och 'ma' gällde enligt Tobler-Mussafia att enklis vid verbet var normalt eller obligatoriskt",
       "explanation": "I forn- och renässansitalienska utlöste samordnande konjunktioner ofta enklis till följd av Tobler-Mussafias lag."
+    },
+    {
+      "exerciseId": "EXC-HIS-011",
+      "articleId": "IT-HIS-06",
+      "claimIds": [
+        "CLM-HIS-016"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera V2-liknande ordningsmönster i fornitalienska.",
+      "prompt": "Vad kännetecknar satsstrukturen i fornitalienska när ett adverbial inleder en huvudsats (såsom i 'A ciascun'alma presa... ven lo dir presente')?",
+      "options": [
+        {
+          "text": "Verbet placeras i position 2 omedelbart efter det inledande ledet, och subjektet inverteras efter verbet",
+          "correct": true,
+          "feedback": "Korrekt! Fornitalienska uppvisade ett asymmetriskt V2-liknande mönster i huvudsatser."
+        },
+        {
+          "text": "Subjektet måste alltid stå före verbet precis som i modern engelska",
+          "correct": false,
+          "feedback": "Felaktigt. Fornitalienska hade friare inversion efter topikala led."
+        },
+        {
+          "text": "Verbet måste ovillkorligen placeras sist i satsen som i klassiskt latin",
+          "correct": false,
+          "feedback": "Felaktigt. Slutställt verb förekom i latininfluerad stil men var inte det obligatoriska huvudmönstret."
+        }
+      ],
+      "solution": "Verbet placeras i position 2 omedelbart efter det inledande ledet, och subjektet inverteras efter verbet",
+      "explanation": "I fornitalienska utlöste framförställda adverbial eller objekt regelbunden subjekt-verbinversion, i likhet med V2-språk."
+    },
+    {
+      "exerciseId": "EXC-HIS-012",
+      "articleId": "IT-HIS-06",
+      "claimIds": [
+        "CLM-HIS-018"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå Boccaccios periodbyggnad.",
+      "prompt": "Vilken litterär tradition inspirerade Giovanni Boccaccios komplexa, hypotaktiska meningsbyggnad i Decameron?",
+      "options": [
+        {
+          "text": "Den klassiska latinska ciceronianska perioden med inskjutna bisatser före huvudsatsen",
+          "correct": true,
+          "feedback": "Korrekt! Boccaccio anammade den klassiska latinska hypotaxen med rikt förgrenad periodbyggnad."
+        },
+        {
+          "text": "Folkliga toskanska fabler och muntliga ordspråk",
+          "correct": false,
+          "feedback": "Felaktigt. Decamerons ramberättelse och eleganta noveller präglas av avancerad latinsk retorik."
+        },
+        {
+          "text": "Franska riddarromaner med strikt parataxis (huvudsats på huvudsats)",
+          "correct": false,
+          "feedback": "Felaktigt. Boccaccios stil är utpräglat hypotaktisk, inte parataktisk."
+        }
+      ],
+      "solution": "Den klassiska latinska ciceronianska perioden med inskjutna bisatser före huvudsatsen",
+      "explanation": "Boccaccios prosa i Decameron vilar på latinska mönster med inskjutna gerundier, particip och bisatser."
+    },
+    {
+      "exerciseId": "EXC-HIS-013",
+      "articleId": "IT-HIS-07",
+      "claimIds": [
+        "CLM-HIS-019"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera litterär apokope (troncamento).",
+      "prompt": "Varför skrev Dante 'Amor, ch'a nullo amato amar perdona' i stället för 'Amore... amare'?",
+      "options": [
+        {
+          "text": "För att genom litterär vokalapokope (troncamento) uppnå en perfekt metrisk rytm och elvastavig vers (endecasillabo)",
+          "correct": true,
+          "feedback": "Korrekt! Apokope av slutvokal (-e, -o) var ett standardgrepp i klassisk italiensk poesi."
+        },
+        {
+          "text": "Därför att ändelsen -e ännu inte hade uppfunnits på 1300-talet",
+          "correct": false,
+          "feedback": "Felaktigt. Formerna 'amore' och 'amare' var fullt etablerade i talspråket."
+        },
+        {
+          "text": "Det var en felskrivning i Dantes handskrift som bevarats av misstag",
+          "correct": false,
+          "feedback": "Felaktigt. Troncamento var ett högst medvetet konstnärligt stilval."
+        }
+      ],
+      "solution": "För att genom litterär vokalapokope (troncamento) uppnå en perfekt metrisk rytm och elvastavig vers (endecasillabo)",
+      "explanation": "Litterär apokope tillät poeter att anpassa ordformer till den strikta stavelseberäkningen i italiensk vers."
+    },
+    {
+      "exerciseId": "EXC-HIS-014",
+      "articleId": "IT-HIS-07",
+      "claimIds": [
+        "CLM-HIS-020"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera hyperbaton i poetisk text.",
+      "prompt": "Vad innebär den retoriska och syntaktiska figuren hyperbaton (hyperbaton / inversione a distanza)?",
+      "options": [
+        {
+          "text": "Att två ord som syntaktiskt hör ihop (t.ex. ett substantiv och dess attribut) skiljs åt genom inskjutna ord",
+          "correct": true,
+          "feedback": "Korrekt! Hyperbaton bryter den linjära ordningsföljden för att skapa stilistisk och metrisk effekt."
+        },
+        {
+          "text": "Att ett ord upprepas i början av varje versrad",
+          "correct": false,
+          "feedback": "Felaktigt. Den figuren kallas anafor (anafora)."
+        },
+        {
+          "text": "Att använda rim i mitten av versraden",
+          "correct": false,
+          "feedback": "Felaktigt. Det kallas inre rim (rima interna)."
+        }
+      ],
+      "solution": "Att två ord som syntaktiskt hör ihop (t.ex. ett substantiv och dess attribut) skiljs åt genom inskjutna ord",
+      "explanation": "Hyperbaton var ett beundrat klassiskt grepp i latinsk och italiensk poesi (Petrarca, Tasso, Leopardi)."
+    },
+    {
+      "exerciseId": "EXC-HIS-015",
+      "articleId": "IT-HIS-08",
+      "claimIds": [
+        "CLM-HIS-022"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå Jespersens cykel och 'mica'.",
+      "prompt": "Hur uppstod italienskans negation med 'mica' (t.ex. i 'Non è mica vero') historiskt?",
+      "options": [
+        {
+          "text": "Ur det latinska substantivet 'micam' (smula), som först användes som förstärkning ('inte en smula') och sedan blev presuppositionsmarkör",
+          "correct": true,
+          "feedback": "Korrekt! Detta är ett typexempel på Jespersens cykel, precis som franskans 'pas' (steg) eller 'point' (punkt)."
+        },
+        {
+          "text": "Genom ett lån från grekiska partikeln 'mikros' under bysantinsk tid",
+          "correct": false,
+          "feedback": "Felaktigt. 'Mica' är ett rent latinskt arveord."
+        },
+        {
+          "text": "Det är en dialektal sammandragning av orden 'mille cose'",
+          "correct": false,
+          "feedback": "Felaktigt. Etymologin är lat. micam = smula."
+        }
+      ],
+      "solution": "Ur det latinska substantivet 'micam' (smula), som först användes som förstärkning ('inte en smula') och sedan blev presuppositionsmarkör",
+      "explanation": "Minimizer-ord som betecknar obetydliga ting (smula, steg, droppe) grammatikaliseras ofta till negerande partiklar."
+    },
+    {
+      "exerciseId": "EXC-HIS-016",
+      "articleId": "IT-HIS-08",
+      "claimIds": [
+        "CLM-HIS-024"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera bruket av 'il quale'.",
+      "prompt": "Varför vann formen 'il quale / la quale' stor spridning i senmedeltida och humanistisk italiensk prosa?",
+      "options": [
+        {
+          "text": "För att efterlikna latinets böjda relativpronomen och eliminera anaforisk tvetydighet genom tydlig genus- och numerusmarkering",
+          "correct": true,
+          "feedback": "Korrekt! Till skillnad från oböjliga 'che' klargör 'il quale / la quale / i quali / le quali' exakt vem korrelatet är."
+        },
+        {
+          "text": "Därför att 'che' förbjöds av påven i officiella skrivelser",
+          "correct": false,
+          "feedback": "Felaktigt. 'Che' har alltid varit det vanligaste relativpronomenet i folkspråket."
+        },
+        {
+          "text": "Det var en direkt översättning från arabiska diplomatiska dokument",
+          "correct": false,
+          "feedback": "Felaktigt. Konstruktionen är en kalkering på latinsk relativsyntaks."
+        }
+      ],
+      "solution": "För att efterlikna latinets böjda relativpronomen och eliminera anaforisk tvetydighet genom tydlig genus- och numerusmarkering",
+      "explanation": "'Il quale' ger full syntaktisk precision tack vare artikeln som kongruerar med referenten."
+    },
+    {
+      "exerciseId": "EXC-HIS-017",
+      "articleId": "IT-HIS-09",
+      "claimIds": [
+        "CLM-HIS-025"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå sinalefe i italiensk verslära.",
+      "prompt": "Vad innebär fenomenet sinalefe i italiensk metrik?",
+      "options": [
+        {
+          "text": "Att slutvokalen i ett ord och begynnelsevokalen i nästa ord sammansmälts till en enda metrisk stavelse",
+          "correct": true,
+          "feedback": "Korrekt! Sinalefe är den normala regeln vid vokalmöten mellan ord i italiensk poesi."
+        },
+        {
+          "text": "Att en betonad vokal diftongeras mitt i ett ord",
+          "correct": false,
+          "feedback": "Felaktigt. Det är en fonetisk process inom ordet."
+        },
+        {
+          "text": "Att den sista stavelsen i versraden kapas bort helt",
+          "correct": false,
+          "feedback": "Felaktigt. Det kallas versapokope eller tronco-slut."
+        }
+      ],
+      "solution": "Att slutvokalen i ett ord och begynnelsevokalen i nästa ord sammansmälts till en enda metrisk stavelse",
+      "explanation": "Sinalefe gör att ordgränser med vokaler inte bryter stavelserytmen i versen (t.ex. sel-va‿o-scu-ra)."
+    },
+    {
+      "exerciseId": "EXC-HIS-018",
+      "articleId": "IT-HIS-09",
+      "claimIds": [
+        "CLM-HIS-027"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Känna igen dieresi.",
+      "prompt": "Hur påverkar en dieresi (ofta markerad med trema, t.ex. 'orïente') stavelseberäkningen i en vers?",
+      "options": [
+        {
+          "text": "Den delar upp en normal diftong i två separata vokalljud och därmed två metriska stavelser",
+          "correct": true,
+          "feedback": "Korrekt! Dieresi skapar en extra stavelse i versraden genom att bryta diftongen."
+        },
+        {
+          "text": "Den förkortar ordet med en stavelse",
+          "correct": false,
+          "feedback": "Felaktigt. Det är sineresi som drar samman två stavelser till en."
+        },
+        {
+          "text": "Den flyttar betoningen till ordets första stavelse",
+          "correct": false,
+          "feedback": "Felaktigt. Dieresi ändrar stavelseantalet, inte ordets grundläggande accentposition."
+        }
+      ],
+      "solution": "Den delar upp en normal diftong i två separata vokalljud och därmed två metriska stavelser",
+      "explanation": "Dieresi är en verslicens som utökar stavelseantalet i ordet (o-rï-en-te räknas som 4 stavelser i stället för 3)."
+    },
+    {
+      "exerciseId": "EXC-HIS-019",
+      "articleId": "IT-HIS-10",
+      "claimIds": [
+        "CLM-HIS-028"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera Dantes syntax i Francesca da Rimini-avsnittet.",
+      "prompt": "I Dantes rad 'Galeotto fu 'l libro e chi lo scrisse', vilken syntaktisk form representerar ''l' i ''l libro'?",
+      "options": [
+        {
+          "text": "En afaresis / apokope av den bestämda artikeln 'lo' som fästs vid det föregående vokalljudet",
+          "correct": true,
+          "feedback": "Korrekt! I fornitalienska reducerades artikeln regelbundet till ''l' efter vokal."
+        },
+        {
+          "text": "Ett tryckfel i moderna tryckningar",
+          "correct": false,
+          "feedback": "Felaktigt. Det är den autentiska toskanska formen."
+        },
+        {
+          "text": "Ett klitiskt objektspronomen",
+          "correct": false,
+          "feedback": "Felaktigt. Det är den bestämda artikeln som bestämmer substantivet 'libro'."
+        }
+      ],
+      "solution": "En afaresis / apokope av den bestämda artikeln 'lo' som fästs vid det föregående vokalljudet",
+      "explanation": "Den toskanska artikeln 'il' uppstod just ur denna enkla konsonantform ''l' efter vokal."
+    },
+    {
+      "exerciseId": "EXC-HIS-020",
+      "articleId": "IT-HIS-10",
+      "claimIds": [
+        "CLM-HIS-029"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå Machiavellis ordföljd och register.",
+      "prompt": "Varför inleder Machiavelli meningen med 'Debbe adunque uno principe non curare...'?",
+      "options": [
+        {
+          "text": "Det finita modala verbet 'debbe' (bör) ställs initialt med efterföljande konnektor och subjekt enligt klassisk retorisk princip",
+          "correct": true,
+          "feedback": "Korrekt! Machiavellis prosa är spänstig och argumentativ med frekvent verbinversion."
+        },
+        {
+          "text": "Därför att renässansitalienskan saknade subjektsord",
+          "correct": false,
+          "feedback": "Felaktigt. Subjektet 'uno principe' finns med men står efter verbet."
+        },
+        {
+          "text": "Det är ett citat på latin från romersk rätt",
+          "correct": false,
+          "feedback": "Felaktigt. Texten är skriven på ren renässansflorentinska."
+        }
+      ],
+      "solution": "Det finita modala verbet 'debbe' (bör) ställs initialt med efterföljande konnektor och subjekt enligt klassisk retorisk princip",
+      "explanation": "Machiavelli använder skickligt den fria historiska ordföljden för att framhäva argumentets logiska nödvändighet."
     }
   ]
 }

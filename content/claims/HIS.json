@@ -119,6 +119,126 @@
       "sourceId": "SRC-SALVI-VANELLI-2004",
       "chapter": "Cap. 3",
       "section": "§3.4"
+    },
+    {
+      "claimId": "CLM-HIS-016",
+      "articleId": "IT-HIS-06",
+      "statement": "Fornitalienska uppvisade ett asymmetriskt V2-liknande mönster i huvudsatser där verbet placerades i andra position efter ett framförställt topikalt eller fokalt led.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. 1, Cap. III",
+      "section": "§3.1"
+    },
+    {
+      "claimId": "CLM-HIS-017",
+      "articleId": "IT-HIS-06",
+      "statement": "I forn- och renässansprosa var subjekt-verbinversion efter adverbial och i berättande huvudsats betydligt mer frekvent och syntaktiskt flexibel än i modern italienska.",
+      "sourceId": "SRC-ROHLFS-1966",
+      "chapter": "Vol. 3",
+      "section": "§720"
+    },
+    {
+      "claimId": "CLM-HIS-018",
+      "articleId": "IT-HIS-06",
+      "statement": "Boccaccios hypotaktiska periodbyggnad modellerades efter latinsk konjunktionsstruktur med framförställda infinita och underordnade satser före huvudsatsen.",
+      "sourceId": "SRC-MARAZZINI-2002",
+      "chapter": "Cap. 4",
+      "section": "§4.3"
+    },
+    {
+      "claimId": "CLM-HIS-019",
+      "articleId": "IT-HIS-07",
+      "statement": "Litterär apokope (troncamento) av vokal eller stavelse före konsonant var ett kanoniskt stilgrepp för att förhöja versens rytm och undvika vokalmöten.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. I",
+      "section": "§112"
+    },
+    {
+      "claimId": "CLM-HIS-020",
+      "articleId": "IT-HIS-07",
+      "statement": "Klassisk italiensk poetisk morfosyntax tillämpade systematisk hyperbaton och inversion där syntaktiskt sammanhörande nominalfraselement skildes åt av verb eller adverbial.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§78"
+    },
+    {
+      "claimId": "CLM-HIS-021",
+      "articleId": "IT-HIS-07",
+      "statement": "Det poetiska språket upprätthöll en tvåspråkig klyfta med lexikala dubbletter reserverade för bunden stil (speme för speranza, alma för anima, augello för uccello).",
+      "sourceId": "SRC-DARCHILLE-2010",
+      "chapter": "Cap. 2",
+      "section": "§2.4"
+    },
+    {
+      "claimId": "CLM-HIS-022",
+      "articleId": "IT-HIS-08",
+      "statement": "Italienskans negation genomgick Jespersens cykel där det latinska substantivet mica (smula) grammatikaliserades från förstärkningsord till presuppositionsmarkör (non ... mica).",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. 3, Cap. II",
+      "section": "§2.3"
+    },
+    {
+      "claimId": "CLM-HIS-023",
+      "articleId": "IT-HIS-08",
+      "statement": "Fornitalienska brukade det polivalenta che som en allmän underordnare för att inleda både temporala, kausala, konsekutiva och relativa bisatser.",
+      "sourceId": "SRC-ROHLFS-1966",
+      "chapter": "Vol. 3",
+      "section": "§756"
+    },
+    {
+      "claimId": "CLM-HIS-024",
+      "articleId": "IT-HIS-08",
+      "statement": "Den relativa determinativformen il quale lånades in och systematiserades under senmedeltiden och humanismen för att efterlikna latinets qui/quae/quod och undvika anaforisk tvetydighet.",
+      "sourceId": "SRC-PATOTA-2007",
+      "chapter": "Cap. 4",
+      "section": "§4.4"
+    },
+    {
+      "claimId": "CLM-HIS-025",
+      "articleId": "IT-HIS-09",
+      "statement": "Italiensk verslära bygger på stavelseberäkning (computo sillabico) till och med den sista betonade stavelsen, där sinalefe regelbundet sammansmälter intilliggande vokaler mellan ord.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. I",
+      "section": "§125"
+    },
+    {
+      "claimId": "CLM-HIS-026",
+      "articleId": "IT-HIS-09",
+      "statement": "Dialefe utgör ett stilistiskt eller metriskt undantag där vokalmöte mellan ord inte sammansmälts utan räknas som två separata metriska stavelser.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. I",
+      "section": "§128"
+    },
+    {
+      "claimId": "CLM-HIS-027",
+      "articleId": "IT-HIS-09",
+      "statement": "Sineresi och dieresi reglerar vokaler inom samma ord, där dieresi (ofta markerad med trema) tillåter att en diftong uppdelas i två metriska stavelser.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. I",
+      "section": "§130"
+    },
+    {
+      "claimId": "CLM-HIS-028",
+      "articleId": "IT-HIS-10",
+      "statement": "Filologisk analys av historiska originaltexter kräver identifiering av fonetiska och syntaktiska arkaismer i relation till modern italiensk parafras.",
+      "sourceId": "SRC-MARAZZINI-2002",
+      "chapter": "Cap. 3",
+      "section": "§3.2"
+    },
+    {
+      "claimId": "CLM-HIS-029",
+      "articleId": "IT-HIS-10",
+      "statement": "Boccaccios och Machiavellis prosatexter uppvisar karakteristiska skiften mellan latininfluerad hypotaxis och samtida florentinsk pragmatik.",
+      "sourceId": "SRC-MARAZZINI-2002",
+      "chapter": "Cap. 5",
+      "section": "§5.1"
+    },
+    {
+      "claimId": "CLM-HIS-030",
+      "articleId": "IT-HIS-10",
+      "statement": "Giacomo Leopardis lyriska syntax förenar Trecento-purismens ordval med en innovativ och flexibel metrisk meningsbyggnad.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§85"
     }
   ]
 }
