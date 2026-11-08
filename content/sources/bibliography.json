@@ -877,6 +877,40 @@
         "IT-ADJ-08",
         "IT-ADJ-09"
       ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-DIMOSTRATIVI",
+      "type": "encyclopedia-entry",
+      "title": "Dimostrativi, aggettivi e pronomi",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Maurizio Dardano",
+      "year": 2010,
+      "url": "https://www.treccani.it/enciclopedia/dimostrativi-aggettivi-e-pronomi_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-08",
+      "relevantTo": [
+        "IT-DET-04",
+        "IT-DET-05"
+      ]
+    },
+    {
+      "sourceId": "SRC-TRECCANI-QUANTIFICATORI",
+      "type": "encyclopedia-entry",
+      "title": "Quantificatori",
+      "in": "Enciclopedia dell'Italiano",
+      "author": "Luca Serianni",
+      "year": 2011,
+      "url": "https://www.treccani.it/enciclopedia/quantificatori_(Enciclopedia-dell'Italiano)/",
+      "publisher": "Istituto della Enciclopedia Italiana Treccani",
+      "accessStatus": "online-verified",
+      "accessDate": "2026-11-08",
+      "relevantTo": [
+        "IT-DET-06",
+        "IT-DET-07",
+        "IT-DET-08",
+        "IT-DET-09"
+      ]
     }
   ]
 }

@@ -1,0 +1,353 @@
+{
+  "moduleId": "DET",
+  "exercises": [
+    {
+      "exerciseId": "IT-DET-01-Q001",
+      "articleId": "IT-DET-01",
+      "claimIds": [
+        "IT-DET-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm vad som styr genus på italienska possessiver.",
+      "prompt": "Vad styr genus och numerus på ett italienskt possessiv (t.ex. suo/sua)?",
+      "options": [
+        {
+          "text": "Det ägda föremålet (substantivet som modifieras).",
+          "correct": true,
+          "feedback": "Korrekt! I italienskan kongruerar possessivet alltid med substantivet: Mario vende la sua macchina (sua är feminint eftersom macchina är feminint)."
+        },
+        {
+          "text": "Ägaren (subjektets kön).",
+          "correct": false,
+          "feedback": "Fel. Detta gäller i engelskan (his/her), men absolut inte i italienskan."
+        },
+        {
+          "text": "Det är alltid maskulint som standard.",
+          "correct": false,
+          "feedback": "Fel. Possessivet böjs regelbundet i maskulinum och femininum."
+        }
+      ],
+      "solution": "Det ägda föremålet (substantivet som modifieras).",
+      "explanation": "I italienskan kongruerar possessiva adjektiv och pronomen i genus och numerus med det modifierade substantivet, inte med ägarens biologiska eller grammatiska kön."
+    },
+    {
+      "exerciseId": "IT-DET-01-Q002",
+      "articleId": "IT-DET-01",
+      "claimIds": [
+        "IT-DET-01-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera egenskaperna hos possessivet loro.",
+      "prompt": "Hur böjs possessivet 'loro' i pluralis femininum framför substantivet 'case' (deras hus)?",
+      "options": [
+        {
+          "text": "le loro case (loro är invariabelt).",
+          "correct": true,
+          "feedback": "Korrekt! Loro är ett oböjligt possessiv som aldrig ändrar form; endast artikeln kongruerar (le loro case)."
+        },
+        {
+          "text": "le lore case.",
+          "correct": false,
+          "feedback": "Fel. *Lore existerar inte i italienskan."
+        },
+        {
+          "text": "i loro case.",
+          "correct": false,
+          "feedback": "Fel. Artikeln måste kongruera med feminina plurala case."
+        }
+      ],
+      "solution": "le loro case (loro är invariabelt).",
+      "explanation": "Possessivet loro härstammar från latinets genitiv illorum och är fullständigt invariabelt i italienskan."
+    },
+    {
+      "exerciseId": "IT-DET-02-Q001",
+      "articleId": "IT-DET-02",
+      "claimIds": [
+        "IT-DET-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa artikelregeln vid släktskapsord.",
+      "prompt": "Varför sätts artikeln ut i 'la mia sorellina' men inte i 'mia sorella'?",
+      "options": [
+        {
+          "text": "Eftersom 'sorellina' är ett diminutivt/modifierat släktskapsord som upphäver nollartikelregeln.",
+          "correct": true,
+          "feedback": "Korrekt! Nollartikel gäller enbart enkla, omodifierade släktskapsord i singularis."
+        },
+        {
+          "text": "Det är ett godtyckligt skrivfel.",
+          "correct": false,
+          "feedback": "Fel. Det är en strikt regel i italiensk grammatik."
+        },
+        {
+          "text": "Eftersom sorellina är ett maskulint ord.",
+          "correct": false,
+          "feedback": "Fel. Sorellina är feminint."
+        }
+      ],
+      "solution": "Eftersom 'sorellina' är ett diminutivt/modifierat släktskapsord som upphäver nollartikelregeln.",
+      "explanation": "Enkla släktskapsord i singularis saknar artikel (mio padre, mia sorella), men artikeln återinförs obligatoriskt vid smeknamn, diminutiver eller adjektivbestämningar (la mia sorellina, il mio caro padre)."
+    },
+    {
+      "exerciseId": "IT-DET-02-Q002",
+      "articleId": "IT-DET-02",
+      "claimIds": [
+        "IT-DET-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm artikelbruk vid possessivet loro framför släktskapsord.",
+      "prompt": "Vilken form är korrekt för att säga 'deras mor'?",
+      "options": [
+        {
+          "text": "la loro madre (med artikel).",
+          "correct": true,
+          "feedback": "Korrekt! Possessivet loro kräver alltid bestämd artikel, även framför släktskapsord i singularis."
+        },
+        {
+          "text": "loro madre (utan artikel).",
+          "correct": false,
+          "feedback": "Fel. Undantaget för nollartikel vid släktskapsord gäller inte för loro."
+        },
+        {
+          "text": "della loro madre.",
+          "correct": false,
+          "feedback": "Fel. Detta är en prepositionsfras."
+        }
+      ],
+      "solution": "la loro madre (med artikel).",
+      "explanation": "Possessivet loro bryter nollartikelregeln för släktskap och kräver undantagslöst bestämd artikel: la loro madre, il loro padre."
+    },
+    {
+      "exerciseId": "IT-DET-03-Q001",
+      "articleId": "IT-DET-03",
+      "claimIds": [
+        "IT-DET-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt possessiv i en opersonlig sats.",
+      "prompt": "Vilket possessiv krävs obligatoriskt i den opersonliga satsen: 'Ciascuno deve fare ___ dovere'?",
+      "options": [
+        {
+          "text": "il proprio (il proprio dovere).",
+          "correct": true,
+          "feedback": "Korrekt! I opersonliga eller distributiva satser är proprio det enda grammatiskt korrekta possessivet."
+        },
+        {
+          "text": "il suo.",
+          "correct": false,
+          "feedback": "Fel. Il suo syftar på en specifik individ och är olämpligt i opersonlig kontext."
+        },
+        {
+          "text": "il loro.",
+          "correct": false,
+          "feedback": "Fel. Ciascuno är singular."
+        }
+      ],
+      "solution": "il proprio (il proprio dovere).",
+      "explanation": "I opersonliga satser och vid distributiva subjekt som ciascuno/ognuno kräver normen reflexivt proprio."
+    },
+    {
+      "exerciseId": "IT-DET-03-Q002",
+      "articleId": "IT-DET-03",
+      "claimIds": [
+        "IT-DET-03-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm böjningen hos altrui.",
+      "prompt": "Hur böjs possessivet 'altrui' i pluralis femininum: 'Non toccate le cose ___'?",
+      "options": [
+        {
+          "text": "altrui (invariabelt).",
+          "correct": true,
+          "feedback": "Korrekt! Altrui förändras aldrig i form och slutar alltid på -i."
+        },
+        {
+          "text": "altrue.",
+          "correct": false,
+          "feedback": "Fel. *Altrue existerar inte."
+        },
+        {
+          "text": "altruie.",
+          "correct": false,
+          "feedback": "Fel. Altrui är helt oböjligt."
+        }
+      ],
+      "solution": "altrui (invariabelt).",
+      "explanation": "Possessivet altrui (från latinets alteri) är fullständigt invariabelt och kongruensböjs inte."
+    },
+    {
+      "exerciseId": "IT-DET-04-Q001",
+      "articleId": "IT-DET-04",
+      "claimIds": [
+        "IT-DET-04-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa allomorfreglerna för demonstrativet quello.",
+      "prompt": "Vilken form av demonstrativet 'quello' används framför substantivet 'studente' i singularis?",
+      "options": [
+        {
+          "text": "quello (quello studente).",
+          "correct": true,
+          "feedback": "Korrekt! Framför s+konsonant används formen quello, analogt med artikeln lo (lo studente -> quello studente)."
+        },
+        {
+          "text": "quel (quel studente).",
+          "correct": false,
+          "feedback": "Fel. Quel används bara framför vanlig enkel konsonant (som il)."
+        },
+        {
+          "text": "quell' (quell'studente).",
+          "correct": false,
+          "feedback": "Fel. Quell' används enbart framför vokal."
+        }
+      ],
+      "solution": "quello (quello studente).",
+      "explanation": "Demonstrativet quello kopierar i detalj den bestämda artikelns allomorfregler: lo studente -> quello studente."
+    },
+    {
+      "exerciseId": "IT-DET-04-Q002",
+      "articleId": "IT-DET-04",
+      "claimIds": [
+        "IT-DET-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera användningsområdet för codesto.",
+      "prompt": "Vad kännetecknar demonstrativet 'codesto' i modern italienska?",
+      "options": [
+        {
+          "text": "Det anger närhet till lyssnaren och används främst i toskanska och byråkratiskt skriftspråk.",
+          "correct": true,
+          "feedback": "Korrekt! Codesto fyller den andra personen i det klassiska tredelade deiktiska systemet."
+        },
+        {
+          "text": "Det används enbart om föremål i det förflutna.",
+          "correct": false,
+          "feedback": "Fel. Det är ett spatialt och deiktiskt demonstrativ."
+        },
+        {
+          "text": "Det är en dialektal form från Sicilien.",
+          "correct": false,
+          "feedback": "Fel. Codesto har toskanskt och litterärt ursprung."
+        }
+      ],
+      "solution": "Det anger närhet till lyssnaren och används främst i toskanska och byråkratiskt skriftspråk.",
+      "explanation": "Codesto anger närhet till samtalspartnern och överlever idag huvudsakligen i Toscana samt i officiellt administrativt fackspråk."
+    },
+    {
+      "exerciseId": "IT-DET-05-Q001",
+      "articleId": "IT-DET-05",
+      "claimIds": [
+        "IT-DET-05-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan identitet och emfas hos stesso.",
+      "prompt": "Vad innebär ordet 'stesso' när det placeras direkt efter ett personligt pronomen: 'io stesso'?",
+      "options": [
+        {
+          "text": "Emfatisk förstärkning med betydelsen 'jag själv'.",
+          "correct": true,
+          "feedback": "Korrekt! Efterställt pronomen eller substantiv fungerar stesso som en emfatisk identitetsmarkör ('själv')."
+        },
+        {
+          "text": "Att personen har en dubbelgångare.",
+          "correct": false,
+          "feedback": "Fel. Det är en grammatisk förstärkning."
+        },
+        {
+          "text": "Ett tidsadverbial med betydelsen 'samtidigt'.",
+          "correct": false,
+          "feedback": "Fel. För 'samtidigt' används nello stesso tempo."
+        }
+      ],
+      "solution": "Emfatisk förstärkning med betydelsen 'jag själv'.",
+      "explanation": "När stesso står efter ett substantiv eller pronomen (il presidente stesso, io stesso) betyder det 'själv'."
+    },
+    {
+      "exerciseId": "IT-DET-05-Q002",
+      "articleId": "IT-DET-05",
+      "claimIds": [
+        "IT-DET-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm böjningen hos tale.",
+      "prompt": "Hur böjs determinativet 'tale' i pluralis femininum framför 'circostanze'?",
+      "options": [
+        {
+          "text": "tali (in tali circostanze).",
+          "correct": true,
+          "feedback": "Korrekt! Tale tillhör tvåändelseklassen (-e i singularis, -i i pluralis för båda genus)."
+        },
+        {
+          "text": "tale.",
+          "correct": false,
+          "feedback": "Fel. Tale är singularis."
+        },
+        {
+          "text": "tala.",
+          "correct": false,
+          "feedback": "Fel. *Tala existerar inte."
+        }
+      ],
+      "solution": "tali (in tali circostanze).",
+      "explanation": "Tale är ett tvåändelseord som slutar på -i i plural för både maskulinum och femininum (tali uomini, tali donne)."
+    },
+    {
+      "exerciseId": "IT-DET-06-Q001",
+      "articleId": "IT-DET-06",
+      "claimIds": [
+        "IT-DET-06-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera artikelkravet vid tutti.",
+      "prompt": "Varför är uttrycket '*tutti giorni' felaktigt på italienska?",
+      "options": [
+        {
+          "text": "Eftersom kvantifikatorn 'tutti' obligatoriskt måste följas av bestämd artikel: 'tutti i giorni'.",
+          "correct": true,
+          "feedback": "Korrekt! Tutto kräver alltid artikel framför substantivet i pluralis."
+        },
+        {
+          "text": "Eftersom tutti bara kan användas om människor.",
+          "correct": false,
+          "feedback": "Fel. Tutti används om alla typer av substantiv."
+        },
+        {
+          "text": "Eftersom giorni är ett maskulint ord.",
+          "correct": false,
+          "feedback": "Fel. Felet ligger i den utelämnade artikeln i."
+        }
+      ],
+      "solution": "Eftersom kvantifikatorn 'tutti' obligatoriskt måste följas av bestämd artikel: 'tutti i giorni'.",
+      "explanation": "I italienskan kräver universella tutto i pluralis obligatoriskt bestämd artikel framför substantivet: tutti i giorni, tutte le volte."
+    },
+    {
+      "exerciseId": "IT-DET-06-Q002",
+      "articleId": "IT-DET-06",
+      "claimIds": [
+        "IT-DET-06-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bestäm numerus vid kvantifikatorn ogni.",
+      "prompt": "Kan kvantifikatorn 'ogni' kombineras med ett substantiv i pluralis (*ogni studenti)?",
+      "options": [
+        {
+          "text": "Nej, 'ogni' styr strikt singularis och saknar helt pluralformer (ogni studente).",
+          "correct": true,
+          "feedback": "Korrekt! Ogni är invariabelt och förenas uteslutande med singulara substantiv."
+        },
+        {
+          "text": "Ja, men bara framför feminina ord.",
+          "correct": false,
+          "feedback": "Fel. Det är alltid singularis oavsett genus."
+        },
+        {
+          "text": "Ja, i formellt skriftspråk.",
+          "correct": false,
+          "feedback": "Fel. Det är strikt ogrammatiskt i alla register."
+        }
+      ],
+      "solution": "Nej, 'ogni' styr strikt singularis och saknar helt pluralformer (ogni studente).",
+      "explanation": "Kvantifikatorn ogni är strikt singular och invariabel och kan aldrig stå med plurala substantiv eller med artikel."
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "moduleId": "DET",
+  "examples": [
+    {
+      "exampleId": "IT-DET-01-EX001",
+      "articleId": "IT-DET-01",
+      "claimIds": [
+        "IT-DET-01-C001"
+      ],
+      "italian": "Mario ha venduto la sua macchina e Lucia ha venduto il suo appartamento.",
+      "swedish": "Mario sålde sin bil och Lucia sålde sin lägenhet.",
+      "analysis": "la sua macchina (femininum efter macchina, trots att ägaren är man); il suo appartamento (maskulinum efter appartamento, trots att ägaren är kvinna).",
+      "context": "Possessivkongruens styrd av det ägda föremålet.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-01-EX002",
+      "articleId": "IT-DET-01",
+      "claimIds": [
+        "IT-DET-01-C002"
+      ],
+      "italian": "I genitori amano i loro figli e ascoltano le loro opinioni con attenzione.",
+      "swedish": "Föräldrarna älskar sina barn och lyssnar uppmärksamt på deras åsikter.",
+      "analysis": "i loro figli / le loro opinioni. Possessivet loro förblir helt oförändrat; artikeln kongruerar med substantivet.",
+      "context": "Invariabelt loro i maskulinum och femininum plural.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-01-EX003",
+      "articleId": "IT-DET-01",
+      "claimIds": [
+        "IT-DET-01-C003"
+      ],
+      "italian": "Prendi la tua borsa e lascia stare la mia; questo posto è il mio.",
+      "swedish": "Ta din väska och låt min vara; den här platsen är min.",
+      "analysis": "la tua borsa (determinativ); la mia (pronomen); il mio (predikativt pronomen).",
+      "context": "Possessiv determinativ och pronomen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-02-EX001",
+      "articleId": "IT-DET-02",
+      "claimIds": [
+        "IT-DET-02-C001"
+      ],
+      "italian": "Ho dimenticato il mio ombrello a casa di mio padre.",
+      "swedish": "Jag glömde mitt paraply hemma hos min pappa.",
+      "analysis": "il mio ombrello (obligatorisk artikel vid vanligt substantiv); mio padre (nollartikel vid släktskapsord i singular).",
+      "context": "Grundläggande syntax för possessiv och släktskap.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-02-EX002",
+      "articleId": "IT-DET-02",
+      "claimIds": [
+        "IT-DET-02-C002"
+      ],
+      "italian": "Mio fratello studia a Roma, ma i miei fratelli minori vivono ancora a Napoli.",
+      "swedish": "Min bror studerar i Rom, men mina yngre bröder bor fortfarande i Neapel.",
+      "analysis": "mio fratello (singular: nollartikel); i miei fratelli minori (plural och adjektivtillskott: obligatorisk artikel).",
+      "context": "Undantag och artikelåterkomst vid släktskapsord.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-02-EX003",
+      "articleId": "IT-DET-02",
+      "claimIds": [
+        "IT-DET-02-C003"
+      ],
+      "italian": "Vieni a casa mia stasera; quel denaro è tuo di diritto.",
+      "swedish": "Kom hem till mig ikväll; de där pengarna är dina med all rätt.",
+      "analysis": "casa mia (efterställt possessiv i fast fras); è tuo (predikativt possessiv efter essere utan artikel).",
+      "context": "Efterställt och predikativt possessiv.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-03-EX001",
+      "articleId": "IT-DET-03",
+      "claimIds": [
+        "IT-DET-03-C001"
+      ],
+      "italian": "Luca ha salutato Gianni nella propria casa (invece di nella sua casa).",
+      "swedish": "Luca hälsade på Gianni i sitt eget hus (istället för i hans/sitt hus).",
+      "analysis": "nella propria casa binder entydigt till subjektet Luca och eliminerar tvetydigheten hos sua.",
+      "context": "Reflexiv entydighet med proprio.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-03-EX002",
+      "articleId": "IT-DET-03",
+      "claimIds": [
+        "IT-DET-03-C002"
+      ],
+      "italian": "In democrazia ciascuno deve compiere il proprio dovere civico.",
+      "swedish": "I en demokrati måste var och en fullgöra sin medborgerliga plikt.",
+      "analysis": "il proprio dovere. I opersonlig eller distributiv kontext är proprio obligatoriskt.",
+      "context": "Proprio i distributiv och opersonlig sats.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-03-EX003",
+      "articleId": "IT-DET-03",
+      "claimIds": [
+        "IT-DET-03-C003"
+      ],
+      "italian": "Non bisogna giudicare la vita altrui senza conoscere le circostanze.",
+      "swedish": "Man bör inte döma andras liv utan att känna till omständigheterna.",
+      "analysis": "la vita altrui. Invariabelt possessiv som placeras efter substantivet.",
+      "context": "Användning av altrui.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-04-EX001",
+      "articleId": "IT-DET-04",
+      "claimIds": [
+        "IT-DET-04-C001"
+      ],
+      "italian": "Questo libro che ho in mano è più interessante di quel romanzo sullo scaffale.",
+      "swedish": "Den här boken som jag har i handen är mer intressant än den där romanen på hyllan.",
+      "analysis": "questo (närhet till talaren); quel (avstånd i rummet). Deiktisk kontrast.",
+      "context": "Rumslig deiktisk distinktion questo kontra quello.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-04-EX002",
+      "articleId": "IT-DET-04",
+      "claimIds": [
+        "IT-DET-04-C002"
+      ],
+      "italian": "Quel giorno incontrammo quegli studenti e quelle ragazze a teatro.",
+      "swedish": "Den dagen träffade vi de där studenterna och de där flickorna på teatern.",
+      "analysis": "quel (framför konsonant som il); quegli (framför s+konsonant som gli); quelle (feminin plural).",
+      "context": "Allomorfa former av quello.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-DIMOSTRATIVI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-04-EX003",
+      "articleId": "IT-DET-04",
+      "claimIds": [
+        "IT-DET-04-C003"
+      ],
+      "italian": "Chiedo a codesto spettabile Ministero di riesaminare la pratica.",
+      "swedish": "Jag ber detta ärevördiga ministerium (som ni representerar) att ompröva ärendet.",
+      "analysis": "codesto markerar referens till mottagaren/lyssnaren i officiell administrativ stil.",
+      "context": "Byråkratiskt bruk av codesto.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-05-EX001",
+      "articleId": "IT-DET-05",
+      "claimIds": [
+        "IT-DET-05-C001"
+      ],
+      "italian": "Abbiamo preso lo stesso treno e siamo arrivati alla medesima ora.",
+      "swedish": "Vi tog samma tåg och kom fram vid samma tid.",
+      "analysis": "lo stesso treno / alla medesima ora. Uttrycker absolut identitet med bestämd artikel.",
+      "context": "Stesso och medesimo som identitetsmarkörer.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-05-EX002",
+      "articleId": "IT-DET-05",
+      "claimIds": [
+        "IT-DET-05-C001",
+        "IT-DET-05-C002"
+      ],
+      "italian": "Il direttore stesso ha firmato l'atto, dopo aver rifiutato una tale proposta.",
+      "swedish": "Direktören själv undertecknade handlingen, efter att ha avvisat ett sådant förslag.",
+      "analysis": "il direttore stesso (emfatisk förstärkning 'själv'); una tale proposta (specifik likhet 'ett sådant').",
+      "context": "Emfatisk ställning hos stesso och likhetsbetydelse hos tale.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-MAIDEN-2007",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-05-EX003",
+      "articleId": "IT-DET-05",
+      "claimIds": [
+        "IT-DET-05-C003"
+      ],
+      "italian": "Tale decisione è stata approvata all'unanimità dal comitato.",
+      "swedish": "Nämnda beslut godkändes enhälligt av kommittén.",
+      "analysis": "tale fungerar som anaforisk determinativ ('nämnda/detta beslut') i formell sakprosa.",
+      "context": "Anaforiskt tale i formell text.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-GGIC",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-06-EX001",
+      "articleId": "IT-DET-06",
+      "claimIds": [
+        "IT-DET-06-C001"
+      ],
+      "italian": "Ogni mattina prendo il caffè al bar prima di andare al lavoro.",
+      "swedish": "Varje morgon dricker jag kaffe på baren innan jag går till jobbet.",
+      "analysis": "ogni mattina. Invariabel kvantifikator framför substantiv i singularis utan artikel.",
+      "context": "Distributiv kvantifiering med ogni.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-06-EX002",
+      "articleId": "IT-DET-06",
+      "claimIds": [
+        "IT-DET-06-C002"
+      ],
+      "italian": "Ciascun cittadino ha il dovere di contribuire; ciascuno ha fatto la sua parte.",
+      "swedish": "Varje medborgare har plikt att bidra; var och en har gjort sin del.",
+      "analysis": "ciascun cittadino (determinativ med apokope som un); ciascuno (pronominell användning).",
+      "context": "Ciascuno som determinativ och pronomen.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "exampleId": "IT-DET-06-EX003",
+      "articleId": "IT-DET-06",
+      "claimIds": [
+        "IT-DET-06-C003"
+      ],
+      "italian": "Tutti gli studenti hanno superato l'esame con ottimi voti.",
+      "swedish": "Alla studenter klarade tentamen med utmärkta betyg.",
+      "analysis": "tutti gli studenti. Universell kollektiv kvantifikator med obligatorisk bestämd artikel gli.",
+      "context": "Kollektiv universell kvantifiering med tutto.",
+      "category": "canonical",
+      "register": "standard",
+      "source": "SRC-TRECCANI-QUANTIFICATORI",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}

@@ -4,50 +4,43 @@ Detta dokument anger den exakta återupptagningspunkten för nästa session/etap
 
 ---
 
-## 1. Aktuell etapp: Fas 4, Batch 15 avslutad (Hela Modul ADJ 100 % klar: IT-ADJ-01 t.o.m. IT-ADJ-12)
+## 1. Aktuell etapp: Fas 4, Batch 16 avslutad (Modul DET Del 1 klar: IT-DET-01 t.o.m. IT-DET-06)
 
-Samtliga 12 artiklar i **Modul ADJ (Adjektivmorfologi och syntax)** är nu fullständigt författade och validerade:
-- `IT-ADJ-01` (Adjektivens böjningsklasser: fyrändelse-, tvåändelse-, treändelse- och invariabla klassen, pluralregler för -co/-go)
-- `IT-ADJ-02` (Attributiv och predikativ funktion: kopulativa verb, sekundär predikation, samordningskongruens)
-- `IT-ADJ-03` (Placering före och efter substantivet: restriktiv kontra deskriptiv position, objektivitet/subjektivitet, tema/rema)
-- `IT-ADJ-04` (Betydelseskiftande adjektiv: grande, povero, vecchio, nuovo, certo, diverso – figurativ kontra bokstavlig tolkning)
-- `IT-ADJ-05` (Bello, buono, grande och santo: allomorfi analogt med bestämd/obestämd artikel, apokope och elision)
-- `IT-ADJ-06` (Relationella och kvalificerande adjektiv: syntaktiska restriktioner, icke-gradbarhet, metaforisk omtolkning)
-- `IT-ADJ-07` (Komparativ: maggioranza, minoranza, uguaglianza, samt den exakta regeln för valet mellan di och che)
-- `IT-ADJ-08` (Superlativ: relativ och absolut superlativ, -issimo, velarbevarande h, latinska -errimo och prefix som stra-/arci-)
-- `IT-ADJ-09` (Oregelbunden och analytisk gradböjning: organisk migliore/ottimo, maggiore/minore för ålder kontra plus grande för fysik)
-- `IT-ADJ-10` (Adjektivets komplement: syntaktisk valens, rektion med di, a, per, in, samt infinitiv kontra konjunktivbisats)
-- `IT-ADJ-11` (Samordning och adjektivordning: skopushierarki, kommatecken, konjunktionen e och sandwich-strukturer)
-- `IT-ADJ-12` (Substantivering och nominal ellips: personell substantivering, abstrakt neutralt il + adjektiv, samt anaforisk kongruens)
+De första 6 artiklarna i **Modul DET (Determinativ och kvantifikatorer)** är nu fullständigt författade och validerade:
+- `IT-DET-01` (Possessivernas former: person, numerus, genus; kongruens med ägda föremålet; loro som oböjligt; determinativ vs pronomen)
+- `IT-DET-02` (Possessivernas syntax: obligatorisk artikel il mio; nollartikel vid släktskapsord i singularis mio padre; artikelns återkomst vid plural, diminutiv, adjektiv och loro; efterställt casa mia; predikativt è mio)
+- `IT-DET-03` (Proprio och altrui: reflexivt proprio vid 3:e person och obligatoriskt vid opersonliga satser; invariabelt altrui; entydighet gentemot suo)
+- `IT-DET-04` (Demonstrativer: questo/quello, allomorfa former av quello som artikeln il/lo/l'/i/gli, pronominellt bruk, byråkratiskt/toskanskt codesto)
+- `IT-DET-05` (Tale, stesso och medesimo: identitet före substantiv lo stesso, emfatisk förstärkning "själv" efter pronomen/substantiv io stesso, anaforiskt tale i sakprosa)
+- `IT-DET-06` (Ogni, ciascuno och tutti: invariabelt ogni med singular utan artikel; distributivt ciascuno; kollektivt tutti med obligatorisk artikel tutti i giorni)
 
-Sju hela moduler är därmed **100 % klara**: **MET (10/10)**, **FON (14/14)**, **ORT (12/12)**, **NOM (12/12)**, **ART (12/12)**, **VRB (16/16)** och **ADJ (12/12)**.  
-Totalt är **96 artiklar** producerade och validerade med **0 fel och 0 varningar**.  
-Databasen innehåller **222 claims**, **317 språkexempel**, **178 övningar** och **53 källor**.
+Projektet har passerat den historiska tresiffriga gränsen: **102 artiklar** är fullständigt författade och validerade med **0 fel och 0 varningar**.  
+Databasen innehåller **240 claims**, **335 språkexempel**, **190 övningar** och **55 källor**.
 
 ---
 
-## 2. Exakt nästa uppgift: Fas 4, Batch 16 (Modul DET Del 1: IT-DET-01 t.o.m. IT-DET-06)
+## 2. Exakt nästa uppgift: Fas 4, Batch 17 (Modul DET Del 2: IT-DET-07 t.o.m. IT-DET-12)
 
-I nästa etapp påbörjas **Modul DET (Determinativ och kvantifikatorer: possessiver, demonstrativer, indefiniter och kvantorord)**. Denna modul omfattar 12 artiklar. Batch 16 täcker de sex första artiklarna:
+I nästa etapp slutförs **Modul DET (Determinativ och kvantifikatorer)** genom författandet av de resterande sex artiklarna (`IT-DET-07` t.o.m. `IT-DET-12`):
 
-1. **`IT-DET-01` (Possessivernas former):**
-   - *Täckning:* Person, numerus, genus (*mio, tuo, suo, nostro, vostro, loro*); det invariabla *loro*; vad kongruensen syftar på (ägda föremålet, inte ägaren).
-2. **`IT-DET-02` (Possessivernas syntax):**
-   - *Täckning:* Obligatorisk artikel (*il mio libro*); undantag för släktskapsord i singularis (*mio padre*, men *il mio caro padre*, *la mia sorellina*, *i miei fratelli*); efterställd position (*casa mia*, *mamma mia!*); predikativ användning (*questo libro è mio*).
-3. **`IT-DET-03` (Proprio och altrui):**
-   - *Täckning:* Reflexivt possessiv *proprio* och dess obligatoriska användning vid opersonliga satser (*bisogna fare il proprio dovere*); det invariabla possessivet *altrui* (andras/någons).
-4. **`IT-DET-04` (Demonstrativer):**
-   - *Täckning:* *Questo* (närhet till talaren) kontra *quello* (avstånd från talare och lyssnare); allomorfa former av *quello* framför substantiv (*quel, quello, quell', quei, quegli, quelle*); pronominell användning (*questi, quegli* i litterär stil); det toskanska/regionala *codesto* (närhet till lyssnaren).
-5. **`IT-DET-05` (Tale, stesso och medesimo):**
-   - *Täckning:* Identitet (*lo stesso giorno*), likhet (*un tale uomo*), anaforisk återupptagning och förstärkande emfas (*lui stesso*); placering och betydelseskiftningar.
-6. **`IT-DET-06` (Ogni, ciascuno och tutti):**
-   - *Täckning:* Universell och distributiv kvantifiering; invariabla *ogni* (alltid singular utan artikel); *ciascuno* (singular, allomorfi som *uno*); *tutti* (plural med obligatorisk artikel: *tutti i giorni*); räckvidd och skopus.
+1. **`IT-DET-07` (Qualche, alcuni och certi):**
+   - *Täckning:* Obestämd kvantifiering; invariabla *qualche* (alltid singularis med plural betydelse: *qualche libro*); *alcuni/alcune* (pluralis); *certi/certe* (partikulär eller nedsättande specificitet: *certe persone*).
+2. **`IT-DET-08` (Qualunque, qualsiasi och chiunque):**
+   - *Täckning:* Fritt val (free-choice indeterminacy); invariabla *qualunque* och *qualsiasi* (före och efter substantiv: *qualsiasi decisione*, *un giorno qualsiasi*); självständiga personpronomenet *chiunque* (med konjunktiv).
+3. **`IT-DET-09` (Molto, poco, tanto, troppo och parecchio):**
+   - *Täckning:* Skalära gradkvantifikatorer; adjektiviskt bruk med böjning (*molti libri*, *poca voglia*); adverbiellt oböjligt bruk (*lavora molto*, *parla poco*); självständigt pronominellt bruk (*molti pensano che...*).
+4. **`IT-DET-10` (Nessuno, niente och nulla):**
+   - *Täckning:* Negativa kvantifikatorer och pronomen; allomorfi för *nessuno* (som *uno/un*); dubbel negation i italienskan (*non ho visto nessuno* vs *nessuno ha parlato*); pronomina *niente* och *nulla*.
+5. **`IT-DET-11` (Altro, certo och tale i indefinita sammanhang):**
+   - *Täckning:* *Altro* (alteritet, ytterligare, förflutet: *l'altro giorno*, *un altro caffè*); kombination med artiklar och kvantifikatorer (*tutt'altro*, *molti altri*); indefinita funktioner av *certo*.
+6. **`IT-DET-12` (Kvantifikatorernas syntax, ordningsföljd och skopus):**
+   - *Täckning:* Den linjära ordningsföljden för determinativ i italienska nominalfrasen (pre-determinativ, central determinativ, post-determinativ: t.ex. *tutti i miei molti libri*); logiskt skopus och interaktion med negation.
 
 ---
 
-## 3. Handlingsplan för Batch 16
-1. Skapa `content/claims/DET.json`, `content/examples/DET.json` och `content/exercises/DET.json` med claims, exempel och övningar för `IT-DET-01..06`.
-2. Författa de 6 MDX-artiklarna (`IT-DET-01.mdx` t.o.m. `IT-DET-06.mdx`) med fullständigt tiopunktskontrakt.
-3. Uppdatera status till `"drafted"` i `content/registry/articles.json`.
-4. Kör valideringssviten `scripts/validate-content.js` och bekräfta 0 fel, 0 varningar (totalt 102 validerade artiklar – tresiffrigt!).
-5. Uppdatera `STATUS.md` och `NEXT.md`, samt committa till git.
+## 3. Handlingsplan för Batch 17
+1. Utöka `content/claims/DET.json`, `content/examples/DET.json` och `content/exercises/DET.json` med data för `IT-DET-07..12`.
+2. Författa de 6 MDX-artiklarna (`IT-DET-07.mdx` t.o.m. `IT-DET-12.mdx`) med fullständigt tiopunktskontrakt.
+3. Uppdatera status till `drafted` och intern review i `content/registry/articles.json`.
+4. Validera med `scripts/validate-content.js` (förväntat: 108 artiklar, 0 fel, 0 varningar).
+5. Uppdatera `STATUS.md` och `NEXT.md`, och committa till git.

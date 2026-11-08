@@ -1,0 +1,671 @@
+{
+  "moduleId": "DET",
+  "claims": [
+    {
+      "claimId": "IT-DET-01-C001",
+      "articleId": "IT-DET-01",
+      "statement": "Italienska possessiver indelas i sex personer och kongruerar i genus och numerus med det ägda föremålet (huvudordet), aldrig med ägaren (mio, tuo, suo, nostro, vostro samt deras feminina och plurala former).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "possessivkongruens"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.180-190",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-01-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-01-C002",
+      "articleId": "IT-DET-01",
+      "statement": "Tredje person pluralis possessiv loro är morfologiskt oböjligt (invariabelt) och förändras varken i genus eller numerus, men styrs av bestämd artikel som kongruerar med huvudordet (il loro libro, le loro case).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "possessivet loro"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.185",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.10",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-01-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-01-C003",
+      "articleId": "IT-DET-01",
+      "statement": "Samma possessiva former fungerar både determinativt (som possessivt adjektiv före substantiv) och pronominellt (som självständigt possessivt pronomen med artikel), där pronominet övertar nominalfrasens syntaktiska funktion.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "possessiv determinativ vs pronomen"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kap. 3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-01-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-02-C001",
+      "articleId": "IT-DET-02",
+      "statement": "I italiensk standardsyntax föregås possessivet normalt av bestämd artikel (il mio libro, la nostra casa), vilket skiljer italienskan från svenskan och de flesta andra moderna romanska språk.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "artikelbruk vid possessiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.195-205",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-POSSESSIVI",
+          "locator": "Articolo con il possessivo",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-02-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-02-C002",
+      "articleId": "IT-DET-02",
+      "statement": "Bestämd artikel utelämnas obligatoriskt framför singulara enkla släktskapsord (mio padre, tua madre, suo fratello), men återinförs obligatoriskt vid plural (i miei fratelli), smekformer/diminutiver (la mia sorellina), bestämning med loro (il loro padre) eller tillägg av adjektiv (il mio caro padre).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "possessiv vid släktskapsord"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-CRUSCA-POSSESSIVI-PARENTELA",
+          "locator": "Hela artikeln",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.198-202",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-02-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-02-C003",
+      "articleId": "IT-DET-02",
+      "statement": "Efterställd position för possessivet förekommer i affektiva utrop och idiom (mamma mia!, casa mia, per colpa mia) samt i predikativa konstruktioner utan artikel efter kopula (questo libro è mio).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "efterställt possessiv"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.206-210",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.10",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-02-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-03-C001",
+      "articleId": "IT-DET-03",
+      "statement": "Possessivet proprio fungerar som ett strikt reflexivt possessiv i 3:e person som obligatoriskt binder till satsens subjekt, vilket eliminerar referentiell tvetydighet hos suo och loro.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "reflexivt proprio"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.212-218",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-03-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-03-C002",
+      "articleId": "IT-DET-03",
+      "statement": "I opersonliga satser med si passivante eller infinitivkonstruktioner är proprio det enda grammatiskt korrekta possessivet (bisogna compiere il proprio dovere).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "proprio i opersonliga satser"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.215",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kap. 3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-03-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-03-C003",
+      "articleId": "IT-DET-03",
+      "statement": "Possessivet altrui är morfologiskt invariabelt och refererar till andras eller andras egendom och placeras normalt efter substantivet (rispettare i diritti altrui).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "possessivet altrui"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.220-224",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.10",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-03-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-04-C001",
+      "articleId": "IT-DET-04",
+      "statement": "Italienska demonstrativer organiseras i grunden i ett tvådelat deiktiskt system: questo för närhet till talaren och quello för avstånd från både talare och lyssnare.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "deiktiskt system questo/quello"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.225-235",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-DIMOSTRATIVI",
+          "locator": "Questo e quello",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-04-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-04-C002",
+      "articleId": "IT-DET-04",
+      "statement": "När quello används som demonstrativt adjektiv före substantiv uppvisar det exakt samma allomorfa former som den bestämda artikeln: quel, quello, quell', quei, quegli, quelle.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "allomorfi hos quello"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.230-234",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-04-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-04-C003",
+      "articleId": "IT-DET-04",
+      "statement": "Demonstrativet codesto anger närhet till lyssnaren; i modern standarditalienska är det begränsat till toskansk regional användning och formell juridisk/byråkratisk stil.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "demonstrativet codesto"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.236-238",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-DIMOSTRATIVI",
+          "locator": "Codesto",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-04-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-05-C001",
+      "articleId": "IT-DET-05",
+      "statement": "Determinativet stesso (och dess formella synonym medesimo) uttrycker identitet före substantiv med bestämd artikel (lo stesso giorno), men emfatisk förstärkning ('själv') när det står efter ett substantiv eller personligt pronomen (il presidente stesso, io stesso).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "funktioner hos stesso och medesimo"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.240-248",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-05-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-05-C002",
+      "articleId": "IT-DET-05",
+      "statement": "Determinativet tale uttrycker specifik kvalitet eller likhet ('en sådan') med obestämd artikel (un tale errore), men fungerar som ett obestämt referenspronomen för en icke namngiven person utan eller med artikel (un tale mi ha detto).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "användning av tale"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.250-255",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-MAIDEN-2007",
+          "locator": "4.11",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-05-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-05-C003",
+      "articleId": "IT-DET-05",
+      "statement": "I byråkratisk och juridisk sakprosa fungerar tale och suddetto som anaforiska determinativer med syfte att peka tillbaka på en redan introducerad entitet (tale provvedimento).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "anaforiskt tale och suddetto"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kap. 3",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.252",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-05-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-06-C001",
+      "articleId": "IT-DET-06",
+      "statement": "Kvantifikatorn ogni är strikt oböjlig (invariabel), används uteslutande determinativt framför singulara substantiv och står aldrig med artikel (ogni giorno, ogni donna).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kvantifikatorn ogni"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.260-264",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-QUANTIFICATORI",
+          "locator": "Ogni",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-06-EX001"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-06-C002",
+      "articleId": "IT-DET-06",
+      "statement": "Kvantifikatorn ciascuno har distributiv funktion, förekommer i singularis maskulinum och femininum, används både determinativt och pronominellt och följer den obestämda artikelns allomorfregler före substantiv (ciascun uomo, ciascuna donna).",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kvantifikatorn ciascuno"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.265-270",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "3.4",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-06-EX002"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-DET-06-C003",
+      "articleId": "IT-DET-06",
+      "statement": "Kvantifikatorn tutto uttrycker universell kollektiv kvantifiering och kräver obligatoriskt efterföljande bestämd artikel framför substantiv i pluralis (tutti i giorni, tutte le ragazze), till skillnad från ogni som saknar artikel.",
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "kvantifikatorn tutto"
+      },
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "IV.272-278",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol I, kap. 3",
+          "relation": "supports"
+        }
+      ],
+      "examples": [
+        "IT-DET-06-EX003"
+      ],
+      "exceptions": [],
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}
