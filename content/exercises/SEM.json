@@ -407,6 +407,415 @@
       ],
       "solution": "En indefinit nominalfras (t.ex. C'è una persona alla porta).",
       "explanation": "Existenssatser introducerar prototypt nya indefinita referenter i diskursen."
+    },
+    {
+      "exerciseId": "EXC-SEM-015",
+      "articleId": "IT-SEM-08",
+      "claimIds": [
+        "CLM-SEM-022"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tillämpa negationstestet för presupposition.",
+      "prompt": "Vad förutsätts som sant i yttrandet: 'Marco non ha smesso di fumare'?",
+      "options": [
+        {
+          "text": "Att Marco tidigare har rökt och fortfarande röker.",
+          "correct": true,
+          "feedback": "Korrekt! Presuppositionen att Marco röker överlever negation av matrisverbet smesso."
+        },
+        {
+          "text": "Att Marco aldrig i sitt liv har rört en cigarett.",
+          "correct": false,
+          "feedback": "Felaktigt. Om han aldrig rökt kan han inte negeras ha slutat."
+        },
+        {
+          "text": "Att rökning är förbjudet enligt lag.",
+          "correct": false,
+          "feedback": "Felaktigt. Det är inte en semantisk presupposition i själva satsen."
+        }
+      ],
+      "solution": "Att Marco tidigare har rökt och fortfarande röker.",
+      "explanation": "Aspektuella verb som smettere förutsätter tillståndets tidigare existens, en presupposition som bevaras under negation."
+    },
+    {
+      "exerciseId": "EXC-SEM-016",
+      "articleId": "IT-SEM-08",
+      "claimIds": [
+        "CLM-SEM-023",
+        "CLM-SEM-024"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan faktiva och icke-faktiva predikat.",
+      "prompt": "Vilket av följande verb är ett faktivt predikat som förutsätter komplementets sanning?",
+      "options": [
+        {
+          "text": "Sapere (veta)",
+          "correct": true,
+          "feedback": "Korrekt! Om man säger 'So che è partito' förutsätts avresan som ett faktum."
+        },
+        {
+          "text": "Credere (tro)",
+          "correct": false,
+          "feedback": "Felaktigt. Credere är doxastiskt och förutsätter inte att det man tror är sant."
+        },
+        {
+          "text": "Sperare (hoppas)",
+          "correct": false,
+          "feedback": "Felaktigt. Sperare uttrycker en önskan utan sanningspresupposition."
+        }
+      ],
+      "solution": "Sapere (veta)",
+      "explanation": "Faktiva predikat som sapere, rendersi conto och rimpiangere förutsätter sanningen hos komplementet."
+    },
+    {
+      "exerciseId": "EXC-SEM-017",
+      "articleId": "IT-SEM-09",
+      "claimIds": [
+        "CLM-SEM-025"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera tema (topic) i en deklarativ sats.",
+      "prompt": "Vad är tema i: 'A Maria hanno regalato un magnifico orologio'?",
+      "options": [
+        {
+          "text": "A Maria (den kända referenten som yttrandet handlar om)",
+          "correct": true,
+          "feedback": "Korrekt! Det topikaliserade indirekta objektet inleder satsen som tema."
+        },
+        {
+          "text": "Un magnifico orologio",
+          "correct": false,
+          "feedback": "Felaktigt. Klockan är rema (den nya informationen som förmedlas)."
+        },
+        {
+          "text": "Hanno regalato",
+          "correct": false,
+          "feedback": "Felaktigt. Verbet ingår i remat."
+        }
+      ],
+      "solution": "A Maria (den kända referenten som yttrandet handlar om)",
+      "explanation": "I italienskan kan tema vara ett indirekt objekt eller annat led som ställs i initial position."
+    },
+    {
+      "exerciseId": "EXC-SEM-018",
+      "articleId": "IT-SEM-09",
+      "claimIds": [
+        "CLM-SEM-027"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera strukturen i en klyvsats.",
+      "prompt": "Vilket led fokuseras i klyvsatsen: 'È ieri che ho incontrato Luca'?",
+      "options": [
+        {
+          "text": "Ieri (tidsadverbialet)",
+          "correct": true,
+          "feedback": "Korrekt! Elementet mellan è och che utgör det informativa och kontrastiva fokuset."
+        },
+        {
+          "text": "Luca",
+          "correct": false,
+          "feedback": "Felaktigt. Luca ingår i den underordnade presupponerade che-satsen."
+        },
+        {
+          "text": "Ho incontrato",
+          "correct": false,
+          "feedback": "Felaktigt. Verbet ingår i bakgrundsinformationen."
+        }
+      ],
+      "solution": "Ieri (tidsadverbialet)",
+      "explanation": "Klyvsatsen (frase scissa) lyfter ut det fokuserade ledet mellan copulan och subjunktionen che."
+    },
+    {
+      "exerciseId": "EXC-SEM-019",
+      "articleId": "IT-SEM-10",
+      "claimIds": [
+        "CLM-SEM-028",
+        "CLM-SEM-029"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bedöm fokuspartiklarnas semantiska verkan.",
+      "prompt": "Vad är skillnaden mellan 'Ho visto solo Marco' och 'Ho visto anche Marco'?",
+      "options": [
+        {
+          "text": "'Solo' utesluter andra personer, medan 'anche' adderar Marco till en redan existerande mängd sedda personer.",
+          "correct": true,
+          "feedback": "Korrekt! Solo är restriktiv och uteslutande, anche är additiv och inkluderande."
+        },
+        {
+          "text": "'Solo' betyder att Marco var ensam, medan 'anche' betyder att han var i sällskap.",
+          "correct": false,
+          "feedback": "Felaktigt. Fokuspartiklarna modifierar talarens handling/seende, inte Marcos sällskapsstatus."
+        },
+        {
+          "text": "Båda meningarna har identisk betydelse i modern italienska.",
+          "correct": false,
+          "feedback": "Felaktigt. De uttrycker motsatta fokusoperatorer."
+        }
+      ],
+      "solution": "'Solo' utesluter andra personer, medan 'anche' adderar Marco till en redan existerande mängd sedda personer.",
+      "explanation": "Solo begränsar urvalet genom exklusion, medan anche genererar en additiv presupposition."
+    },
+    {
+      "exerciseId": "EXC-SEM-020",
+      "articleId": "IT-SEM-10",
+      "claimIds": [
+        "CLM-SEM-029"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Tolka skalär fokuspartikel.",
+      "prompt": "Vad tillför 'persino' i: 'Persino i bambini hanno capito la spiegazione'?",
+      "options": [
+        {
+          "text": "En presupposition om att barnen var de minst sannolika personerna att förstå på en förväntningsskala.",
+          "correct": true,
+          "feedback": "Korrekt! Persino/perfino introducerar en skalär ordning där referenten representerar en extrempunkt."
+        },
+        {
+          "text": "Att endast barnen förstod, och ingen vuxen.",
+          "correct": false,
+          "feedback": "Felaktigt. Persino är additivt, inte restriktivt som solo."
+        },
+        {
+          "text": "Att barnen inte alls förstod.",
+          "correct": false,
+          "feedback": "Felaktigt. Persino är bejakande."
+        }
+      ],
+      "solution": "En presupposition om att barnen var de minst sannolika personerna att förstå på en förväntningsskala.",
+      "explanation": "Persino är en skalär additiv partikel som signalerar att händelsen överträffar en sannolikhetströskel."
+    },
+    {
+      "exerciseId": "EXC-SEM-021",
+      "articleId": "IT-SEM-11",
+      "claimIds": [
+        "CLM-SEM-032"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt deiktiskt rörelseverb.",
+      "prompt": "Du talar i telefon med en vän som är hemma. Hur säger du: 'Jag kommer över till dig om en kvart'?",
+      "options": [
+        {
+          "text": "Vengo da te tra un quarto d'ora.",
+          "correct": true,
+          "feedback": "Korrekt! Venire används när rörelsen har samtalspartnerns origo som mål."
+        },
+        {
+          "text": "Vado da te tra un quarto d'ora.",
+          "correct": false,
+          "feedback": "Felaktigt. Vado markerar rörelse bort från båda parternas origo."
+        },
+        {
+          "text": "Parto da te tra un quarto d'ora.",
+          "correct": false,
+          "feedback": "Felaktigt. Partire da betyder att ge sig av FRÅN personen."
+        }
+      ],
+      "solution": "Vengo da te tra un quarto d'ora.",
+      "explanation": "Venire är deiktiskt orienterat mot talarens eller adressatens plats."
+    },
+    {
+      "exerciseId": "EXC-SEM-022",
+      "articleId": "IT-SEM-11",
+      "claimIds": [
+        "CLM-SEM-033"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera rumsdeiktiska demonstrativer.",
+      "prompt": "Vilket demonstrativt pronomen refererar till ett objekt som befinner sig nära talaren?",
+      "options": [
+        {
+          "text": "Questo (den här / det här)",
+          "correct": true,
+          "feedback": "Korrekt! Questo markerar proximal deixis (nära origo)."
+        },
+        {
+          "text": "Quello (den där / det där)",
+          "correct": false,
+          "feedback": "Felaktigt. Quello markerar distal deixis (avlägset från origo)."
+        },
+        {
+          "text": "Ciò (det)",
+          "correct": false,
+          "feedback": "Felaktigt. Ciò är ett abstrakt textuellt eller begreppsligt pronomen."
+        }
+      ],
+      "solution": "Questo (den här / det här)",
+      "explanation": "Questo kodar fysisk, temporal eller psykologisk närhet till talarens origo."
+    },
+    {
+      "exerciseId": "EXC-SEM-023",
+      "articleId": "IT-SEM-12",
+      "claimIds": [
+        "CLM-SEM-035"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera epistemiskt futurum.",
+      "prompt": "Vad betyder 'Avrà fame' när man ser ett barn gråta i nuet?",
+      "options": [
+        {
+          "text": "Hen är nog hungrig / hen är förmodligen hungrig just nu.",
+          "correct": true,
+          "feedback": "Korrekt! Futuro epistemico uttrycker en antagande hypotes i presens."
+        },
+        {
+          "text": "Hen kommer att bli hungrig i morgon.",
+          "correct": false,
+          "feedback": "Felaktigt. Här rör det sig inte om temporal framtid utan epistemisk bedömning."
+        },
+        {
+          "text": "Hen var hungrig i går.",
+          "correct": false,
+          "feedback": "Felaktigt. För dåtid används framtidsperfekt (avrà avuto fame)."
+        }
+      ],
+      "solution": "Hen är nog hungrig / hen är förmodligen hungrig just nu.",
+      "explanation": "Futuro semplice har en utbredd epistemisk funktion i italienskan för att gissa eller anta ett aktuellt sakförhållande."
+    },
+    {
+      "exerciseId": "EXC-SEM-024",
+      "articleId": "IT-SEM-12",
+      "claimIds": [
+        "CLM-SEM-036"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Känn igen journalistisk konditionalis.",
+      "prompt": "Vad signalerar konditionalis i rubriken: 'Il sospettato si troverebbe a Parigi'?",
+      "options": [
+        {
+          "text": "Att uppgiften är obekräftad och bygger på andrahandsinformation (condizionale di dissociazione).",
+          "correct": true,
+          "feedback": "Korrekt! Journalisten friskriver sig från att garantera påståendets fakticitet."
+        },
+        {
+          "text": "Att den misstänkte skulle vilja åka till Paris om hen fick lov.",
+          "correct": false,
+          "feedback": "Felaktigt. Det är inte ett hypotetiskt villkor utan en evidentiell rapport."
+        },
+        {
+          "text": "Att den misstänkte definitivt har befunnit sig i Paris.",
+          "correct": false,
+          "feedback": "Felaktigt. Indikativ krävs för faktiska påståenden."
+        }
+      ],
+      "solution": "Att uppgiften är obekräftad och bygger på andrahandsinformation (condizionale di dissociazione).",
+      "explanation": "I italiensk press markerar konditionalis att källan är extern och inte verifierad av talaren själv."
+    },
+    {
+      "exerciseId": "EXC-SEM-025",
+      "articleId": "IT-SEM-13",
+      "claimIds": [
+        "CLM-SEM-038"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj korrekt form för generiskt subjekt.",
+      "prompt": "Hur uttrycks 'Hundar är människans bästa vän' som en allmängiltig sanning?",
+      "options": [
+        {
+          "text": "I cani sono i migliori amici dell'uomo.",
+          "correct": true,
+          "feedback": "Korrekt! Italienskan kräver bestämd artikel (I cani) vid generiska påståenden."
+        },
+        {
+          "text": "Cani sono migliori amici dell'uomo.",
+          "correct": false,
+          "feedback": "Felaktigt. Ett naket substantiv i plural kan inte fungera som generiskt subjekt i italienskan."
+        },
+        {
+          "text": "Dei cani sono i migliori amici dell'uomo.",
+          "correct": false,
+          "feedback": "Felaktigt. Partitiv artikel betecknar en obestämd delmängd, inte hela arten."
+        }
+      ],
+      "solution": "I cani sono i migliori amici dell'uomo.",
+      "explanation": "Generiska nominalfraser som syftar på hela klassen kräver obligatoriskt bestämd artikel i italienskan."
+    },
+    {
+      "exerciseId": "EXC-SEM-026",
+      "articleId": "IT-SEM-13",
+      "claimIds": [
+        "CLM-SEM-037",
+        "CLM-SEM-039"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj mellan generisk och episodisk predikation.",
+      "prompt": "Vilken av följande satser är en episodisk predikation?",
+      "options": [
+        {
+          "text": "Ieri sera i lupi hanno attaccato il gregge.",
+          "correct": true,
+          "feedback": "Korrekt! Händelsen är knuten till en specifik tidpunkt och lokal händelse."
+        },
+        {
+          "text": "Il lupo è un predatore notturno.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en tidlös generisk klasspredikation."
+        },
+        {
+          "text": "I lupi vivono in branchi.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta beskriver en artens dispositionella egenskap."
+        }
+      ],
+      "solution": "Ieri sera i lupi hanno attaccato il gregge.",
+      "explanation": "Episodiska satser beskriver enskilda, tidsmässigt förankrade händelser snarare än allmänna lagbundenheter."
+    },
+    {
+      "exerciseId": "EXC-SEM-027",
+      "articleId": "IT-SEM-14",
+      "claimIds": [
+        "CLM-SEM-041"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Analysera syntaktisk strukturell ambiguitet.",
+      "prompt": "Varför är satsen 'Ho visto la ragazza con il binocolo' tvåtydig?",
+      "options": [
+        {
+          "text": "Prepositionsfrasen kan antingen ange ett instrument för talarens seende eller en egenskap hos flickan.",
+          "correct": true,
+          "feedback": "Korrekt! Prepositionen con kan fästas vid verpalfrasen (VP-adverbial) eller vid nominalfrasen (NP-attribut)."
+        },
+        {
+          "text": "Ordet binocolo kan betyda två olika saker.",
+          "correct": false,
+          "feedback": "Felaktigt. Det rör sig om en syntaktisk fästningsambiguitet, inte en lexikal polysemi."
+        },
+        {
+          "text": "Verbet ho visto kan tolkas som presens eller futurum.",
+          "correct": false,
+          "feedback": "Felaktigt. Tempuset är entydigt passato prossimo."
+        }
+      ],
+      "solution": "Prepositionsfrasen kan antingen ange ett instrument för talarens seende eller en egenskap hos flickan.",
+      "explanation": "Den klassiska PP-attachment-ambiguiteten beror på om prepositionsfrasen modifierar VP eller NP."
+    },
+    {
+      "exerciseId": "EXC-SEM-028",
+      "articleId": "IT-SEM-14",
+      "claimIds": [
+        "CLM-SEM-042"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Disambiguera anaforisk referens.",
+      "prompt": "Vem refererar 'sé' till i: 'Luigi ha parlato a Carlo di sé'?",
+      "options": [
+        {
+          "text": "Strikt till Luigi (subjektet i satsen).",
+          "correct": true,
+          "feedback": "Korrekt! Det toniska reflexiva pronomenet sé är bundet till satsens grammatiska subjekt."
+        },
+        {
+          "text": "Till Carlo (det indirekta objektet).",
+          "correct": false,
+          "feedback": "Felaktigt. För att syfta på Carlo används di lui."
+        },
+        {
+          "text": "Till en oidentifierad tredje person.",
+          "correct": false,
+          "feedback": "Felaktigt. Sé kan inte vara deiktiskt fri i denna kontext."
+        }
+      ],
+      "solution": "Strikt till Luigi (subjektet i satsen).",
+      "explanation": "Sé fungerar som ett anaforiskt reflexivt pronomen och måste bindas till satsens subjekt."
     }
   ]
 }

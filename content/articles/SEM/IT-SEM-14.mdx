@@ -1,0 +1,142 @@
+---
+id: "IT-SEM-14"
+title: "Ambiguitet och tolkning"
+slug: "ambiguitet-och-tolkning"
+moduleId: "SEM"
+wave: 4
+level: "B2"
+prerequisites: ["SYN", "MOD", "DET"]
+summary: "Ambiguitet och tolkningsmekanismer i italienskan: lexikal flertydighet, strukturell syntaktisk ambiguitet, skopambiguitet samt anaforisk disambiguering."
+reviewStatus: "drafted"
+---
+
+# Ambiguitet och tolkning
+
+**Ambiguitet** (mångtydighet) uppstår när ett ord, en fras eller en hel sats kan tillskrivas två eller flera distinkta semantiska tolkningar. I italiensk grammatik delas ambiguitet in i tre huvudkategorier: **lexikal**, **strukturell (syntaktisk)** och **skoprelaterad**.
+
+---
+
+## 1. Situation och funktion
+
+Tolkningen av en språklig struktur sker inte i ett vakuum. Språkbrukare disambiguerar kontinuerligt potentiella flertydigheter med hjälp av tre mekanismer:
+1. Den omgivande syntaxen och valensstrukturen.
+2. Kontexten och samtalsdeltagarnas encyklopediska världskunskap.
+3. Intonation och prosodiska pauser i tal.
+
+När en mening formuleras skriftligt kan dock brist på prosodi göra strukturen tvetydig:
+> *Ho visto l'uomo con il cannocchiale.*
+
+Satsen kan betyda antingen att talaren använde en kikare för att se mannen (instrumentell läsning), eller att mannen som sågs bar på en kikare (attributiv läsning).
+
+---
+
+## 2. Kärnregel
+
+1. **Lexikal ambiguitet (Homonymi och polysemi):**
+   * Ett enskilt ord har flera betydelser (*piano* = golv/våning, piano, långsamt, mjukt, plan). Kontexten och syntaktisk kategori selekterar rätt läsning.
+2. **Strukturell (syntaktisk) ambiguitet:**
+   * Uppstår när en fras kan knytas till olika noder i syntaxträdet (*PP-attachment*):
+     * `[VP [VP ho visto l'uomo] [PP con il cannocchiale]]` (Instrument).
+     * `[VP ho visto [NP l'uomo [PP con il cannocchiale]]]` (Attribut).
+3. **Skopambiguitet (*portata semantica*):**
+   * Uppstår när två kvantifikatorer eller en kvantifikator och en negation samverkar (*Tutti non sono venuti* = Inte alla kom, eller: Ingen kom).
+4. **Anaforisk ambiguitet:**
+   * Tredjepersonssyftningar kan skapa osäkerhet om vem som avses (*Marco ha parlato a Gianni di sua moglie* = vems fru?). Italienskan disambiguerar detta genom reflexiver som *sé* / *proprio* kontra personliga pronomen (*lui/lei*).
+
+---
+
+## 3. Analyserat grundexempel
+
+Vi analyserar anaforisk disambiguering med reflexiv:
+
+> **Marco ha parlato a Gianni di sé.**  
+> *(Marco talade med Gianni om sig själv.)*
+
+* **Subjekt:** `Marco` — Grammatisk antecedent.
+* **Indirekt objekt:** `a Gianni` — Samtalspartner.
+* **Prepositionsfras:** `di sé` — Toniskt reflexivt pronomen.
+* **Disambiguering:** Till skillnad från *di lui* (som hade kunnat syfta på Gianni eller en utomstående person) kräver det reflexiva *sé* obligatorisk ko-referens med satsens subjekt (*Marco*). Betydelsen är därmed 100 % entydig.
+
+---
+
+## 4. Formellt mönster
+
+```
+Strukturell disambiguering av prepositionsfraser:
+- Adverbial läsning (Instrument): Placera PP före objektet eller initialt
+  Exempel: Con il cannocchiale ho visto l'uomo.
+- Attributiv läsning (Egenskap): Använd relativsats
+  Exempel: Ho visto l'uomo che aveva un cannocchiale.
+
+Anaforisk disambiguering (Besittning):
+- Subjektets ägande: proprio (Marco ama la propria casa)
+- Annans ägande: di lui / di lei (Marco ama la casa di lui [= Giannis])
+
+Skopdisambiguering:
+- Partiell negation: Non tutti sono venuti.
+- Total negation: Nessuno è venuto.
+```
+
+---
+
+## 5. Fördjupning
+
+Inom psykolingvistik och syntaktisk parsning förklaras tolkningen av strukturell ambiguitet ofta genom principer som *Late Closure* och *Minimal Attachment* (Frazier 1978). 
+
+I italienskan har forskare (bl.a. De Vincenzi, Donati) visat att italiensktalande har en stark preferens för hög anknytning (*High Attachment*) vid komplexa relativa bisatser jämfört med engelsktalande:
+* *Ho incontrato il servo dell'attrice che si è fatto male.*
+  * Eftersom *fatto* är maskulint tvingar kongruensen fram tolkningen att det var betjänten (*il servo*) som skadade sig, inte skådespelerskan (*l'attrice*).
+* Om participet däremot vore feminint (*fatta male*), tvingar morfologin entydigt fram tolkningen *l'attrice*.
+
+Italienskans rika kongruensmorfologi fungerar alltså som en kraftfull biologisk mekanism för att omedelbart upphäva syntaktisk ambiguitet.
+
+---
+
+## 6. Kontrastiva exempel
+
+| Tvetydig mening | Möjlig tolkning A | Möjlig tolkning B | Disambiguering i italienska |
+| :--- | :--- | :--- | :--- |
+| *Una vecchia porta la sbarra.* | En gammal kvinna bär bommen. | En gammal dörr spärrar den. | Prosodi / Böjning (*vecchia* subst. vs adj.). |
+| *Ha visto la ragazza con gli occhiali.* | Han såg flickan med hjälp av sina glasögon. | Han såg flickan som bar glasögon. | Ordföljd: *Con gli occhiali ha visto...* |
+| *Paolo ha detto a Luca che deve partire.* | Paolo måste resa. | Luca måste resa. | Konjunktiv eller infinitivkonstruktion. |
+| *Tutti gli studenti non fumano.* | Inte alla studenter röker (vissa röker). | Inga studenter röker (alla är icke-rökare). | Välj *Non tutti fumano* el. *Nessuno fuma*. |
+
+---
+
+## 7. Vanliga fallgropar
+
+* **Oavsiktlig ambiguitet med *suo/sua*:** Att skriva *Giovanni ha incontrato Maria e sua madre* lämnar läsaren osäker på vems mamma som avses. Använd *la madre di lei* eller *la propria madre* för att garantera klarhet.
+* **Kvantifikatorambiguitet vid skrift:** Att använda formen *Tutti non...* i skriftliga instruktioner skapar förvirring om reglernas räckvidd. Officiell italiensk förvaltningsprosa föreskriver strikt *Nessuno...* för totalförbud.
+
+---
+
+## 8. Svensk kontrast
+
+Svenskan har den välkända reflexiva distinktionen mellan *sin/sitt/sina* (subjektets) och *hans/hennes* (icke-subjektets):
+* Svenska: *Marco talade med Gianni om **sin** fru.* (Marcos fru).
+* Svenska: *Marco talade med Gianni om **hans** fru.* (Giannis fru).
+
+I italienskan kan *sua moglie* syfta på båda parter. För att uppnå samma entydighet som svenskans *sin* måste italienskan använda *la propria moglie*, eller för svenskans *hans*: *la moglie di lui*.
+
+---
+
+## 9. Sammanfattande översikt
+
+| Typ av ambiguitet | Orsak | Lösning / Disambigueringsstrategi |
+| :--- | :--- | :--- |
+| **Lexikal** | Flera betydelser i samma ordform | Kontextuell selektion och syntaktisk ram |
+| **Strukturell (PP)** | Två möjliga förankringsnoder i trädet | Omflyttning av adverbialet eller omskrivning med bisats |
+| **Relativanknytning** | Osäkerhet om antecedent | Genus- och numeruskongruens på particip/adjektiv |
+| **Anaforisk** | Två tänkbara referenter för pronomen | Använd *sé / proprio* (subjekt) eller *lui / lei* (icke-subjekt) |
+| **Skoprelaterad** | Oklart hierarkiskt förhållande mellan operatorer | Placera negationen först (*Non tutti...*) eller använd *nessuno* |
+
+---
+
+## 10. Sammanfattning och källor
+
+Ambiguitet belyser hur språklig form interagerar med mänsklig tolkning. Genom att behärska italienskans rika kongruenssystem, reflexiver och exakta ordföljdsstrukturer kan skribenten eliminera flertydigheter och skapa glasklara yttranden.
+
+### Källor
+* Serianni, L. (1989). *Grammatica italiana*, kap. I (§35–38).
+* Renzi, L., Salvi, G. & Cardinaletti, A. (red.) (2001). *Grande grammatica italiana di consultazione* (GGIC), vol. I, kap. I (§4).
+* Salvi, G. & Vanelli, L. (2004). *Nuova grammatica italiana*, kap. 5 (§5.3).

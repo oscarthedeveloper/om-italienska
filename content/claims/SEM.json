@@ -167,6 +167,174 @@
       "sourceId": "SRC-SERIANNI-1989",
       "chapter": "Cap. XI",
       "section": "§92-94"
+    },
+    {
+      "claimId": "CLM-SEM-022",
+      "articleId": "IT-SEM-08",
+      "statement": "Presuppositioner överlever negation och frågetest: en förutsatt proposition förblir sann oavsett om matrisverbet negeras.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. IX §1"
+    },
+    {
+      "claimId": "CLM-SEM-023",
+      "articleId": "IT-SEM-08",
+      "statement": "Faktiva predikat (sapere, rendersi conto, rimpiangere) förutsätter sanningshalten hos sitt komplement och styr oftast indikativ.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§54-56"
+    },
+    {
+      "claimId": "CLM-SEM-024",
+      "articleId": "IT-SEM-08",
+      "statement": "Icke-faktiva predikat (credere, pensare) och kontrafaktiska predikat (fingere) saknar presupposition om komplementets sanning och styr typiskt konjunktiv.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 8",
+      "section": "§8.2"
+    },
+    {
+      "claimId": "CLM-SEM-025",
+      "articleId": "IT-SEM-09",
+      "statement": "Informationsstrukturen i italienska standardsatser följer progressionen från tema (given information, topic) till rema (ny information, comment).",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. I",
+      "section": "Cap. II §1"
+    },
+    {
+      "claimId": "CLM-SEM-026",
+      "articleId": "IT-SEM-09",
+      "statement": "Kontrastivt fokus kan placeras preverbalt med emfatisk intonationsaccent för att korrigera en specifik förutsättning.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 2",
+      "section": "§2.4"
+    },
+    {
+      "claimId": "CLM-SEM-027",
+      "articleId": "IT-SEM-09",
+      "statement": "Klyvsatser (frasi scisse) isolerar och fokuserar ett enskilt satsled genom formeln è X che P.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§175-178"
+    },
+    {
+      "claimId": "CLM-SEM-028",
+      "articleId": "IT-SEM-10",
+      "statement": "Restriktiva fokuspartiklar som solo och soltanto associeras med ett fokuserat led och utesluter alternativa element i domänen.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. IX §3"
+    },
+    {
+      "claimId": "CLM-SEM-029",
+      "articleId": "IT-SEM-10",
+      "statement": "Additiva och skalära partiklar som anche och persino förutsätter existensen av andra alternativ, där persino pekar ut det minst sannolika alternativet.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 4",
+      "section": "§4.7"
+    },
+    {
+      "claimId": "CLM-SEM-030",
+      "articleId": "IT-SEM-10",
+      "statement": "Den emfatiska partikeln proprio fungerar som precisator som pekar ut exakt identitet eller absolut grad.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XIV",
+      "section": "§206"
+    },
+    {
+      "claimId": "CLM-SEM-031",
+      "articleId": "IT-SEM-11",
+      "statement": "Deixis förankrar yttrandet i talarens origo (jag, här, nu) genom person-, rums- och tidsdeiktiska markörer.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. III",
+      "section": "Cap. II §1"
+    },
+    {
+      "claimId": "CLM-SEM-032",
+      "articleId": "IT-SEM-11",
+      "statement": "Rörelseverbens deiktiska inriktning skiljer mellan venire (mot talarens eller samtalspartnerns origo) och andare (bort från origo).",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 7",
+      "section": "§7.3"
+    },
+    {
+      "claimId": "CLM-SEM-033",
+      "articleId": "IT-SEM-11",
+      "statement": "Demonstrativsystemet i standarditalienska är tvådelat (questo = nära talaren; quello = avlägset från talaren).",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. VII",
+      "section": "§167-172"
+    },
+    {
+      "claimId": "CLM-SEM-034",
+      "articleId": "IT-SEM-12",
+      "statement": "Epistemisk modalitet anger talarens kunskapsgrad och sannolikhetsbedömning medan deontisk modalitet uttrycker skyldighet och tillåtelse.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. II",
+      "section": "Cap. V §1"
+    },
+    {
+      "claimId": "CLM-SEM-035",
+      "articleId": "IT-SEM-12",
+      "statement": "Futuro epistemico används regelbundet i nutid för att formulera en probabilistisk hypotes om ett aktuellt skeende.",
+      "sourceId": "SRC-BERTINETTO-1986",
+      "chapter": "Cap. 5",
+      "section": "§5.2"
+    },
+    {
+      "claimId": "CLM-SEM-036",
+      "articleId": "IT-SEM-12",
+      "statement": "Konditionalis i journalistiskt språkbruk fungerar evidentiellt för att markera obekräftad information eller distansering från källan.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. XI",
+      "section": "§181"
+    },
+    {
+      "claimId": "CLM-SEM-037",
+      "articleId": "IT-SEM-13",
+      "statement": "Generiska satser uttrycker tidlösa sanningar, lagbundenheter eller klassomfattande egenskaper och står i presens indikativ.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. I",
+      "section": "Cap. III §3"
+    },
+    {
+      "claimId": "CLM-SEM-038",
+      "articleId": "IT-SEM-13",
+      "statement": "Italienskan kräver obligatoriskt bestämd artikel vid generisk referens hos både singulara och plurala substantiv.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 3",
+      "section": "§3.4"
+    },
+    {
+      "claimId": "CLM-SEM-039",
+      "articleId": "IT-SEM-13",
+      "statement": "Episodiska predikationer knyter handlingen till en specifik tidpunkt och lokaliserad händelse, vilket utesluter generisk läsning.",
+      "sourceId": "SRC-BERTINETTO-1986",
+      "chapter": "Cap. 2",
+      "section": "§2.3"
+    },
+    {
+      "claimId": "CLM-SEM-040",
+      "articleId": "IT-SEM-14",
+      "statement": "Lexikal polysemi och homonymi kräver kontextuell syntaktisk selektion för att fastställa rätt semantisk betydelse.",
+      "sourceId": "SRC-SERIANNI-1989",
+      "chapter": "Cap. I",
+      "section": "§35-38"
+    },
+    {
+      "claimId": "CLM-SEM-041",
+      "articleId": "IT-SEM-14",
+      "statement": "Strukturell syntaktisk flertydighet uppstår särskilt vid prepositionella frasers dubbla anknytningsmöjligheter.",
+      "sourceId": "SRC-GGIC",
+      "chapter": "Vol. I",
+      "section": "Cap. I §4"
+    },
+    {
+      "claimId": "CLM-SEM-042",
+      "articleId": "IT-SEM-14",
+      "statement": "Anaforisk tvetydighet vid pronomen disambigueras i italienskan genom val mellan klitika, toniska subjektspronomen och reflexivt sé.",
+      "sourceId": "SRC-SALVI-VANELLI-2004",
+      "chapter": "Cap. 5",
+      "section": "§5.3"
     }
   ]
 }

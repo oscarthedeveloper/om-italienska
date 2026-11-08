@@ -232,6 +232,238 @@
       "swedish": "Direktören mottog brevet igår morse.",
       "context": "Bestämd unik referent i känd kontext.",
       "analysis": "Bestämda artikeln il och la signalerar identifierbara entiteter."
+    },
+    {
+      "exampleId": "EX-SEM-022",
+      "articleId": "IT-SEM-08",
+      "claimIds": [
+        "CLM-SEM-022"
+      ],
+      "italian": "Marco ha smesso di fumare l'anno scorso.",
+      "swedish": "Marco slutade röka förra året.",
+      "context": "Aspektuell presuppositionsutlösare (smettere).",
+      "analysis": "Yttrandet förutsätter som sant att Marco rökte före tidpunkten."
+    },
+    {
+      "exampleId": "EX-SEM-023",
+      "articleId": "IT-SEM-08",
+      "claimIds": [
+        "CLM-SEM-023"
+      ],
+      "italian": "Tutti sapevano che l'esame era difficile.",
+      "swedish": "Alla visste att provet var svårt.",
+      "context": "Faktivt verb med indikativ.",
+      "analysis": "Sapere presupponerar att komplementets påstående är ett objektivt faktum."
+    },
+    {
+      "exampleId": "EX-SEM-024",
+      "articleId": "IT-SEM-08",
+      "claimIds": [
+        "CLM-SEM-024"
+      ],
+      "italian": "Credeva che l'esame fosse facile.",
+      "swedish": "Han trodde att provet var lätt.",
+      "context": "Icke-faktivt verb med konjunktiv.",
+      "analysis": "Credeva medför ingen presupposition om huruvida provet faktiskt var lätt."
+    },
+    {
+      "exampleId": "EX-SEM-025",
+      "articleId": "IT-SEM-09",
+      "claimIds": [
+        "CLM-SEM-025"
+      ],
+      "italian": "Il treno da Milano è arrivato con dieci minuti di ritardo.",
+      "swedish": "Tåget från Milano anlände med tio minuters försening.",
+      "context": "Kanonisk tema-rema-ordföljd.",
+      "analysis": "Il treno da Milano utgör tema (topic) och predikatet utgör rema (comment)."
+    },
+    {
+      "exampleId": "EX-SEM-026",
+      "articleId": "IT-SEM-09",
+      "claimIds": [
+        "CLM-SEM-026"
+      ],
+      "italian": "A PAOLO ho prestato la macchina, non a Giovanni.",
+      "swedish": "Till PAOLO lånade jag bilen, inte till Giovanni.",
+      "context": "Preverbalt kontrastivt fokus med stark intonation.",
+      "analysis": "A Paolo bär huvudtryck och korrigerar ett förmodat missförstånd."
+    },
+    {
+      "exampleId": "EX-SEM-027",
+      "articleId": "IT-SEM-09",
+      "claimIds": [
+        "CLM-SEM-027"
+      ],
+      "italian": "È con Chiara che sono andato al concerto.",
+      "swedish": "Det är med Chiara som jag gick på konserten.",
+      "context": "Klyvsats med fokuserad prepositionsfras.",
+      "analysis": "Formeln è X che isolerar con Chiara som det informativa fokuset."
+    },
+    {
+      "exampleId": "EX-SEM-028",
+      "articleId": "IT-SEM-10",
+      "claimIds": [
+        "CLM-SEM-028"
+      ],
+      "italian": "Ho invitato soltanto tre colleghi alla festa.",
+      "swedish": "Jag bjöd bara in tre kollegor till festen.",
+      "context": "Restriktiv fokuspartikel.",
+      "analysis": "Soltanto modifierar tre colleghi och utesluter fler inbjudna."
+    },
+    {
+      "exampleId": "EX-SEM-029",
+      "articleId": "IT-SEM-10",
+      "claimIds": [
+        "CLM-SEM-029"
+      ],
+      "italian": "Persino il professore era sorpreso dal risultato.",
+      "swedish": "Till och med professorn blev förvånad över resultatet.",
+      "context": "Skalär fokuspartikel.",
+      "analysis": "Persino placerar professorn som den minst förväntade på en skala av förvåning."
+    },
+    {
+      "exampleId": "EX-SEM-030",
+      "articleId": "IT-SEM-10",
+      "claimIds": [
+        "CLM-SEM-030"
+      ],
+      "italian": "È successo proprio ieri pomeriggio.",
+      "swedish": "Det hände precis i går eftermiddag.",
+      "context": "Emfatisk precisering med proprio.",
+      "analysis": "Proprio fokuserar tidsadverbialet ieri pomeriggio med absolut exakthet."
+    },
+    {
+      "exampleId": "EX-SEM-031",
+      "articleId": "IT-SEM-11",
+      "claimIds": [
+        "CLM-SEM-031",
+        "CLM-SEM-032"
+      ],
+      "italian": "Vengo da te stasera verso le otto.",
+      "swedish": "Jag kommer hem till dig i kväll runt åttatiden.",
+      "context": "Rörelseverb med deiktisk riktning mot samtalspartnern.",
+      "analysis": "Venire används eftersom målet är adressatens origo."
+    },
+    {
+      "exampleId": "EX-SEM-032",
+      "articleId": "IT-SEM-11",
+      "claimIds": [
+        "CLM-SEM-032"
+      ],
+      "italian": "Vado a Roma domani per lavoro.",
+      "swedish": "Jag åker till Rom i morgon på affärsresa.",
+      "context": "Rörelseverb bort från talarens och adressatens origo.",
+      "analysis": "Andare markerar förflyttning mot en extern destination."
+    },
+    {
+      "exampleId": "EX-SEM-033",
+      "articleId": "IT-SEM-11",
+      "claimIds": [
+        "CLM-SEM-033"
+      ],
+      "italian": "Prendi questo libro qui e metti via quel giornale là.",
+      "swedish": "Ta den här boken här och lägg undan den där tidningen där.",
+      "context": "Rumsdeixis med demonstrativer och adverb.",
+      "analysis": "Questo/qui markerar närhet till talaren, quello/là avstånd."
+    },
+    {
+      "exampleId": "EX-SEM-034",
+      "articleId": "IT-SEM-12",
+      "claimIds": [
+        "CLM-SEM-034"
+      ],
+      "italian": "Devi fare i compiti subito.",
+      "swedish": "Du måste göra läxorna omedelbart.",
+      "context": "Deontisk modalitet (plikt).",
+      "analysis": "Dovere uttrycker ett normativt krav på mottagaren."
+    },
+    {
+      "exampleId": "EX-SEM-035",
+      "articleId": "IT-SEM-12",
+      "claimIds": [
+        "CLM-SEM-035"
+      ],
+      "italian": "Hanno suonato alla porta: sarà il postino.",
+      "swedish": "Det ringde på dörren: det är nog brevbäraren.",
+      "context": "Epistemiskt futurum i nutid.",
+      "analysis": "Sarà uttrycker en probabilistisk hypotes om en händelse i talögonblicket."
+    },
+    {
+      "exampleId": "EX-SEM-036",
+      "articleId": "IT-SEM-12",
+      "claimIds": [
+        "CLM-SEM-036"
+      ],
+      "italian": "Secondo fonti governative, il ministro si sarebbe dimesso.",
+      "swedish": "Enligt regeringskällor ska ministern ha avgått.",
+      "context": "Journalistisk konditionalis för obekräftad uppgift.",
+      "analysis": "Sarebbe dimesso markerar talarens distansering och avsaknad av direkt bekräftelse."
+    },
+    {
+      "exampleId": "EX-SEM-037",
+      "articleId": "IT-SEM-13",
+      "claimIds": [
+        "CLM-SEM-037"
+      ],
+      "italian": "L'acqua bolle a cento gradi.",
+      "swedish": "Vatten kokar vid hundra grader.",
+      "context": "Generisk naturlag i presens.",
+      "analysis": "Satsen uttrycker en tidlös vetenskaplig egenskap oberoende av ett enskilt skeende."
+    },
+    {
+      "exampleId": "EX-SEM-038",
+      "articleId": "IT-SEM-13",
+      "claimIds": [
+        "CLM-SEM-038"
+      ],
+      "italian": "I gatti amano dormire al sole.",
+      "swedish": "Katter tycker om att sova i solen.",
+      "context": "Generisk klasspredikation med obligatorisk artikel.",
+      "analysis": "I gatti refererar till kattarten som helhet; artikeln i är obligatorisk."
+    },
+    {
+      "exampleId": "EX-SEM-039",
+      "articleId": "IT-SEM-13",
+      "claimIds": [
+        "CLM-SEM-039"
+      ],
+      "italian": "Ieri sera un gatto ha attraversato improvvisamente la strada.",
+      "swedish": "I går kväll sprang en katt plötsligt över gatan.",
+      "context": "Episodisk händelse bunden till specifik tid och rum.",
+      "analysis": "Predikationen är tidsmässigt avgränsad och icke-generisk."
+    },
+    {
+      "exampleId": "EX-SEM-040",
+      "articleId": "IT-SEM-14",
+      "claimIds": [
+        "CLM-SEM-040"
+      ],
+      "italian": "Ha aperto un conto in banca ieri mattina.",
+      "swedish": "Han öppnade ett bankkonto i går morse.",
+      "context": "Kontextuell lexikal disambiguering.",
+      "analysis": "Kombinationen conto och banca utesluter betydelsen bänk/marknadsstånd."
+    },
+    {
+      "exampleId": "EX-SEM-041",
+      "articleId": "IT-SEM-14",
+      "claimIds": [
+        "CLM-SEM-041"
+      ],
+      "italian": "Il poliziotto ha inseguito il ladro con la moto.",
+      "swedish": "Polisen jagade tjuven med motorcykeln.",
+      "context": "Syntaktisk strukturell ambiguitet.",
+      "analysis": "Con la moto kan syntaktiskt modifiera verbet (instrument) eller ladro (attribut)."
+    },
+    {
+      "exampleId": "EX-SEM-042",
+      "articleId": "IT-SEM-14",
+      "claimIds": [
+        "CLM-SEM-042"
+      ],
+      "italian": "Marco ha parlato a Gianni di sé.",
+      "swedish": "Marco talade med Gianni om sig själv.",
+      "context": "Anaforisk disambiguering med reflexivt sé.",
+      "analysis": "Sé syftar strikt tillbaka på subjektet Marco, till skillnad från di lui som syftat på Gianni eller en tredje person."
     }
   ]
 }
