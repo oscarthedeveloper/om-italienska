@@ -1,0 +1,346 @@
+{
+  "moduleId": "SUB",
+  "exercises": [
+    {
+      "exerciseId": "IT-SUB-01-Q001",
+      "articleId": "IT-SUB-01",
+      "claimIds": [
+        "IT-SUB-01-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Identifiera bisatsens syntaktiska funktion.",
+      "prompt": "Vilken funktion fyller bisatsen i: 'Tutti temono [che i prezzi aumentino ulteriormente]'?",
+      "options": [
+        {
+          "text": "Argumentell objektsats (mättar verbets transitiva valens som direkt objekt)",
+          "correct": true,
+          "feedback": "Korrekt! Bisatsen fyller det direkta objektets plats för det transitiva verbet temere."
+        },
+        {
+          "text": "Adverbiell kausalsats (anger orsak)",
+          "correct": false,
+          "feedback": "Felaktigt. Bisatsen är inte en orsakssats utan ett direkt argument."
+        },
+        {
+          "text": "Attributiv relativsats (modifierar ett substantiv)",
+          "correct": false,
+          "feedback": "Felaktigt. Bisatsen modifierar inget substantiv utan styrs direkt av verbet temere."
+        },
+        {
+          "text": "Argumentell subjektsats (fungerar som subjekt)",
+          "correct": false,
+          "feedback": "Felaktigt. Satsens subjekt är tutti."
+        }
+      ],
+      "solution": "Argumentell objektsats (mättar verbets transitiva valens som direkt objekt)",
+      "explanation": "Satsen 'che i prezzi aumentino' fungerar som direkt objekt till verbet 'temere' (frukta något) och är därmed en argumentell objektsats."
+    },
+    {
+      "exerciseId": "IT-SUB-01-Q002",
+      "articleId": "IT-SUB-01",
+      "claimIds": [
+        "IT-SUB-01-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj idiomatisk italiensk konstruktion vid identiskt subjekt.",
+      "prompt": "Hur uttrycks meningen 'Jag hoppas att jag vinner matchen' naturligast i italiensk standard?",
+      "options": [
+        {
+          "text": "Spero di vincere la partita. (Implicit form med infinitiv)",
+          "correct": true,
+          "feedback": "Korrekt! Vid subjektsidentitet kräver italiensk standardnorm obligatoriskt den implicita konstruktionen med infinitiv (spero di vincere)."
+        },
+        {
+          "text": "Spero che io vinca la partita. (Explicit form med pronomen)",
+          "correct": false,
+          "feedback": "Felaktigt. Explicit form vid identiskt subjekt betraktas som klumpigt eller ogrammatiskt i standardnormen."
+        },
+        {
+          "text": "Spero che vinco la partita. (Explicit med indikativ)",
+          "correct": false,
+          "feedback": "Felaktigt. Både den explicita formen och indikativet är felaktiga."
+        },
+        {
+          "text": "Spero a vincere la partita. (Felaktig preposition)",
+          "correct": false,
+          "feedback": "Felaktigt. Sperare styr prepositionen di, inte a."
+        }
+      ],
+      "solution": "Spero di vincere la partita. (Implicit form med infinitiv)",
+      "explanation": "Koreferensprincipen föreskriver att när huvudsatsens och bisatsens subjekt sammanfaller, väljs obligatoriskt den implicita formen med infinitiv ('spero di vincere')."
+    },
+    {
+      "exerciseId": "IT-SUB-02-Q001",
+      "articleId": "IT-SUB-02",
+      "claimIds": [
+        "IT-SUB-02-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt modus i che-satsen utifrån matrisverbets semantik.",
+      "prompt": "Vilken form ska väljas i: 'Temo che il treno ______ già partito'?",
+      "options": [
+        {
+          "text": "sia (konjunktiv presens av essere, eftersom temere uttrycker fruktan/oro)",
+          "correct": true,
+          "feedback": "Korrekt! Verbet temere styr obligatoriskt konjunktiv i bisatsen (temo che sia già partito)."
+        },
+        {
+          "text": "è (indikativ presens)",
+          "correct": false,
+          "feedback": "Felaktigt. Indikativ efter temere betraktas som ett stilistiskt eller grammatiskt fel i standardnormen."
+        },
+        {
+          "text": "sarà (futurum indikativ)",
+          "correct": false,
+          "feedback": "Felaktigt. Futurum kan inte kombineras med dåtidsmarkören già här."
+        },
+        {
+          "text": "fosse stato (konjunktiv pluskvamperfekt i nutidskontext)",
+          "correct": false,
+          "feedback": "Felaktigt. Presens temo kräver sia partito för fullbordad handling."
+        }
+      ],
+      "solution": "sia (konjunktiv presens av essere, eftersom temere uttrycker fruktan/oro)",
+      "explanation": "Verb som uttrycker fruktan, oro eller tvivel (temere, aver paura, dubitare) styr ovillkorligen konjunktiv i komplementsatsen: 'Temo che sia già partito'."
+    },
+    {
+      "exerciseId": "IT-SUB-02-Q002",
+      "articleId": "IT-SUB-02",
+      "claimIds": [
+        "IT-SUB-02-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Bedöm tillåtligheten av utelämnat 'che'.",
+      "prompt": "I vilken av följande meningar är utelämning av 'che' tillåten och stilistiskt korrekt i vårdad italienska?",
+      "options": [
+        {
+          "text": "Credo sia partito per Roma ieri sera. (Framför konjunktiv vid epistemiskt verb)",
+          "correct": true,
+          "feedback": "Korrekt! Utelämning av che är fullt tillåten i vårdad italienska uteslutande framför verb i konjunktiv."
+        },
+        {
+          "text": "So è partito per Roma ieri sera. (Framför indikativ)",
+          "correct": false,
+          "feedback": "Felaktigt. Framför indikativ kan che aldrig utelämnas (*So è partito är grovt fel)."
+        },
+        {
+          "text": "Dico ha ragione lui. (Framför deklarativt verb)",
+          "correct": false,
+          "feedback": "Felaktigt. Dire kräver che."
+        },
+        {
+          "text": "Vedo piove a dirotto. (Framför perceptionsverb)",
+          "correct": false,
+          "feedback": "Felaktigt. Framför indikativ är che obligatoriskt."
+        }
+      ],
+      "solution": "Credo sia partito per Roma ieri sera. (Framför konjunktiv vid epistemiskt verb)",
+      "explanation": "Omission av 'che' är en etablerad litterär och stilistisk finess som enbart tolereras när bisatsens verb står i konjunktiv ('credo sia partito')."
+    },
+    {
+      "exerciseId": "IT-SUB-03-Q001",
+      "articleId": "IT-SUB-03",
+      "claimIds": [
+        "IT-SUB-03-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Fastställ subjektet för den underordnade infinitiven (kontrollteori).",
+      "prompt": "Vem utför handlingen 'partire' i meningen: 'Il direttore ha ordinato a Marco di partire immediatamente'?",
+      "options": [
+        {
+          "text": "Marco (objektsstyrd kontroll: PRO styrs av det indirekta objektet 'a Marco')",
+          "correct": true,
+          "feedback": "Korrekt! Vid verb som ordinare, consigliare, permettere är det objektet (den som befalls) som utför infinitivhandlingen."
+        },
+        {
+          "text": "Il direttore (subjektsstyrd kontroll)",
+          "correct": false,
+          "feedback": "Felaktigt. Direktören ger befallningen, men det är Marco som ska resa."
+        },
+        {
+          "text": "Både direktören och Marco tillsammans",
+          "correct": false,
+          "feedback": "Felaktigt. Handlingen avser uteslutande Marco."
+        },
+        {
+          "text": "En ospecificerad person (godtycklig kontroll)",
+          "correct": false,
+          "feedback": "Felaktigt. Referenten är entydigt bunden till Marco."
+        }
+      ],
+      "solution": "Marco (objektsstyrd kontroll: PRO styrs av det indirekta objektet 'a Marco')",
+      "explanation": "Vid direktiva och befallande verb ('ordinare a qualcuno di...') styrs infinitivens underförstådda subjekt (PRO) av matrixsatsens indirekta objekt: det är Marco som reser."
+    },
+    {
+      "exerciseId": "IT-SUB-03-Q002",
+      "articleId": "IT-SUB-03",
+      "claimIds": [
+        "IT-SUB-03-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt konstruktion vid opersonligt adjektiviskt predikat.",
+      "prompt": "Vilken formulering är korrekt i standarditalienska?",
+      "options": [
+        {
+          "text": "È necessario intervenire subito. (Prepositionslös infinitiv)",
+          "correct": true,
+          "feedback": "Korrekt! Opersonliga uttryck med essere + adjektiv styr ren infinitiv utan preposition i italiensk standard."
+        },
+        {
+          "text": "È necessario di intervenire subito. (Med prepositionen di)",
+          "correct": false,
+          "feedback": "Felaktigt. Att sätta di efter opersonliga uttryck är en fransk interferens eller arkaisk regionalism som avvisas i modern standard."
+        },
+        {
+          "text": "È necessario a intervenire subito. (Med prepositionen a)",
+          "correct": false,
+          "feedback": "Felaktigt. Prepositionen a används inte här."
+        },
+        {
+          "text": "È necessario per intervenire subito. (Med per)",
+          "correct": false,
+          "feedback": "Felaktigt. Per förvandlar satsen till en felsyftande finalsats."
+        }
+      ],
+      "solution": "È necessario intervenire subito. (Prepositionslös infinitiv)",
+      "explanation": "Subjektsinfinita satser som fungerar som subjekt till opersonliga strukturer ('è necessario, è bello, conviene') tar ingen preposition i standarditalienska."
+    },
+    {
+      "exerciseId": "IT-SUB-04-Q001",
+      "articleId": "IT-SUB-04",
+      "claimIds": [
+        "IT-SUB-04-C001"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Skilj indirekta frågor från konditionala bisatser.",
+      "prompt": "I vilket av följande fall fungerar 'se' som inledare till en INDIREKT FRÅGA och inte en villkorsbisats?",
+      "options": [
+        {
+          "text": "Non so se Luca verrà alla festa stasera.",
+          "correct": true,
+          "feedback": "Korrekt! Här introducerar se en argumentell total indirekt fråga under verbet non so (motsvarande svenska 'om/huruvida')."
+        },
+        {
+          "text": "Se piove, non usciremo di casa.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en hypotetisk villkorsbisats (protasis)."
+        },
+        {
+          "text": "Se avessi tempo, verrei volentieri.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är en konditional hypotessats."
+        },
+        {
+          "text": "Ti aiuto solo se prometti di fare il bravo.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta är ett restriktivt villkor."
+        }
+      ],
+      "solution": "Non so se Luca verrà alla festa stasera.",
+      "explanation": "I meningen 'Non so se...' mättar 'se'-satsen kunskapsverbet 'sapere' och fungerar som en indirekt total frågesats ('jag vet inte om han kommer')."
+    },
+    {
+      "exerciseId": "IT-SUB-04-Q002",
+      "articleId": "IT-SUB-04",
+      "claimIds": [
+        "IT-SUB-04-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Formulera en implicit indirekt fråga.",
+      "prompt": "Hur uttrycks 'Jag vet inte vad jag ska göra' korrekt och idiomatiskt på italienska?",
+      "options": [
+        {
+          "text": "Non so che cosa fare / Non so cosa fare.",
+          "correct": true,
+          "feedback": "Korrekt! Partiella indirekta frågor vid subjektsidentitet realiseras med frågeord + infinitiv."
+        },
+        {
+          "text": "Non so che fare di fare.",
+          "correct": false,
+          "feedback": "Felaktigt. Meningslös dubblering."
+        },
+        {
+          "text": "Non so cosa io faccia. (Mindre naturlig explicit form)",
+          "correct": false,
+          "feedback": "Felaktigt. Implicit form med infinitiv är den idiomatiska standardformen."
+        },
+        {
+          "text": "Non so se fare. (Total fråga istället för partiell)",
+          "correct": false,
+          "feedback": "Felaktigt. Frågan avser 'vad' (cosa), inte 'om' (se)."
+        }
+      ],
+      "solution": "Non so che cosa fare / Non so cosa fare.",
+      "explanation": "När frågeställaren och aktören är identiska uttrycks indirekta frågor idiomatiskt med frågeordet följt av ren infinitiv: 'Non so cosa fare'."
+    },
+    {
+      "exerciseId": "IT-SUB-05-Q001",
+      "articleId": "IT-SUB-05",
+      "claimIds": [
+        "IT-SUB-05-C001",
+        "IT-SUB-05-C002"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Välj rätt modus efter temporala konjunktioner.",
+      "prompt": "Vilket modus krävs obligatoriskt efter 'prima che' i italiensk standard?",
+      "options": [
+        {
+          "text": "Konjunktiv (congiuntivo): 'prima che sia troppo tardi'",
+          "correct": true,
+          "feedback": "Korrekt! Prima che styr ovillkorligen konjunktiv i standarditalienska."
+        },
+        {
+          "text": "Indikativ (indicativo): 'prima che è troppo tardi'",
+          "correct": false,
+          "feedback": "Felaktigt. Indikativ efter prima che är ett grovt grammatiskt fel."
+        },
+        {
+          "text": "Konditionalis (condizionale)",
+          "correct": false,
+          "feedback": "Felaktigt. Konditionalis styrs inte av prima che."
+        },
+        {
+          "text": "Gerundium",
+          "correct": false,
+          "feedback": "Felaktigt. Gerundium kan inte kombineras med prima che."
+        }
+      ],
+      "solution": "Konjunktiv (congiuntivo): 'prima che sia troppo tardi'",
+      "explanation": "Konjunktionen 'prima che' betecknar en händelse som vid referenstidpunkten ännu inte har inträffat (anterioritet/prospektivitet) och kräver därför obligatoriskt konjunktiv."
+    },
+    {
+      "exerciseId": "IT-SUB-05-Q002",
+      "articleId": "IT-SUB-05",
+      "claimIds": [
+        "IT-SUB-05-C003"
+      ],
+      "type": "multiple-choice",
+      "instruction": "Förstå innebörden av pleonastiskt 'non' efter 'finché'.",
+      "prompt": "Vad betyder meningen: 'Aspettami qui finché non torno'?",
+      "options": [
+        {
+          "text": "Vänta på mig här TILLS jag kommer tillbaka (handlingen upphör när talaren återvänder).",
+          "correct": true,
+          "feedback": "Korrekt! Ordet non är här pleonastiskt/expletivt och negerar inte satsen utan markerar tidpunkten för händelsens inträffande."
+        },
+        {
+          "text": "Vänta på mig här så länge jag INTE kommer tillbaka.",
+          "correct": false,
+          "feedback": "Felaktigt. Detta misstolkar den pleonastiska negationen bokstavligt."
+        },
+        {
+          "text": "Vänta inte på mig för jag kommer aldrig tillbaka.",
+          "correct": false,
+          "feedback": "Felaktigt. Huvudsatsen är en bekräftande uppmaning (aspettami)."
+        },
+        {
+          "text": "Du får inte vänta om jag inte återvänder.",
+          "correct": false,
+          "feedback": "Felaktigt. Helt felaktig tolkning."
+        }
+      ],
+      "solution": "Vänta på mig här TILLS jag kommer tillbaka (handlingen upphör när talaren återvänder).",
+      "explanation": "Efter 'finché' i betydelsen 'tills/fram till dess att' används ofta ett pleonastiskt 'non' som saknar nekande kraft och enbart markerar gränspunkten för väntan."
+    }
+  ]
+}

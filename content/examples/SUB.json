@@ -1,0 +1,224 @@
+{
+  "moduleId": "SUB",
+  "examples": [
+    {
+      "exampleId": "IT-SUB-01-EX001",
+      "articleId": "IT-SUB-01",
+      "claimIds": [
+        "IT-SUB-01-C001"
+      ],
+      "italian": "Il governo ha deciso che presenterà il disegno di legge entro la fine del mese.",
+      "swedish": "Regeringen har beslutat att den ska lägga fram lagförslaget före månadens slut.",
+      "analysis": "Explicit argumentell objektsats inledd med che och indikativfuturum presenterà.",
+      "context": "Explicit argumentell komplementsats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-01-EX002",
+      "articleId": "IT-SUB-01",
+      "claimIds": [
+        "IT-SUB-01-C002",
+        "IT-SUB-01-C003"
+      ],
+      "italian": "I ricercatori sperano di ottenere risultati significativi entro la fine dell'anno.",
+      "swedish": "Forskarna hoppas uppnå betydande resultat före årets slut.",
+      "analysis": "Implicit argumentell objektsats med prepositionen di och infinitiv ottenere under subjektsidentitet.",
+      "context": "Implicit objektsats vid subjektsidentitet.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-01-EX003",
+      "articleId": "IT-SUB-01",
+      "claimIds": [
+        "IT-SUB-01-C001",
+        "IT-SUB-01-C002"
+      ],
+      "italian": "Essendo arrivati in ritardo alla stazione, abbiamo perso la coincidenza per Milano.",
+      "swedish": "Eftersom vi anlände för sent till stationen missade vi anslutningen till Milano.",
+      "analysis": "Implicit adverbiell kausalsats realiserad som sammansatt gerundium essendo arrivati.",
+      "context": "Adverbiell gerundialsats.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SUB-02-EX001",
+      "articleId": "IT-SUB-02",
+      "claimIds": [
+        "IT-SUB-02-C001",
+        "IT-SUB-02-C002"
+      ],
+      "italian": "Tutti sanno che la situazione economica internazionale è estremamente complessa.",
+      "swedish": "Alla vet att det internationella ekonomiska läget är ytterst komplext.",
+      "analysis": "Objektsats med faktiskt deklarativt verb sapere som fordrar indikativ è.",
+      "context": "Objektsats med indikativ efter deklarativt verb.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-02-EX002",
+      "articleId": "IT-SUB-02",
+      "claimIds": [
+        "IT-SUB-02-C002"
+      ],
+      "italian": "I cittadini chiedono che le autorità intervengano tempestivamente per garantire la sicurezza.",
+      "swedish": "Medborgarna kräver att myndigheterna ingriper skyndsamt för att garantera säkerheten.",
+      "analysis": "Objektsats med viljeverb chiedere som fordrar presens konjunktiv intervengano.",
+      "context": "Objektsats med konjunktiv efter viljeverb.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-02-EX003",
+      "articleId": "IT-SUB-02",
+      "claimIds": [
+        "IT-SUB-02-C003"
+      ],
+      "italian": "Credo sia opportuno procedere con la massima cautela in questa fase delicata.",
+      "swedish": "Jag tror att det är lämpligt att gå vidare med största försiktighet i detta känsliga skede.",
+      "analysis": "Utelämning av komplementeraren che framför presens konjunktiv sia vid epistemiskt verb credere.",
+      "context": "Omission av che framför konjunktiv i vårdad stil.",
+      "category": "editorial",
+      "register": "formal",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SUB-03-EX001",
+      "articleId": "IT-SUB-03",
+      "claimIds": [
+        "IT-SUB-03-C001",
+        "IT-SUB-03-C002"
+      ],
+      "italian": "Luca ha promesso al padre di studiare con maggiore impegno per superare l'esame.",
+      "swedish": "Luca lovade sin far att studera flitigare för att klara tentamen.",
+      "analysis": "Subjektsstyrd kontroll med promettere di: det outtryckta subjektet PRO till studiare är Luca.",
+      "context": "Subjektsstyrd kontroll med di.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-03-EX002",
+      "articleId": "IT-SUB-03",
+      "claimIds": [
+        "IT-SUB-03-C001",
+        "IT-SUB-03-C002"
+      ],
+      "italian": "Il medico ha consigliato a Paolo di riposare per qualche giorno prima di riprendere il lavoro.",
+      "swedish": "Läkaren rådde Paolo att vila några dagar innan han återupptog arbetet.",
+      "analysis": "Objektsstyrd kontroll med consigliare a qualcuno di: det outtryckta subjektet PRO till riposare är Paolo.",
+      "context": "Objektsstyrd kontroll med di.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-03-EX003",
+      "articleId": "IT-SUB-03",
+      "claimIds": [
+        "IT-SUB-03-C003"
+      ],
+      "italian": "È indispensabile rispettare le scadenze fissate dal bando di concorso.",
+      "swedish": "Det är oundgängligt att respektera de tidsfrister som fastställts i utlysningen.",
+      "analysis": "Prepositionslös subjektsinfinitiv rispettare till det opersonliga predikatet è indispensabile.",
+      "context": "Prepositionslös subjektsinfinitiv vid opersonligt uttryck.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SUB-04-EX001",
+      "articleId": "IT-SUB-04",
+      "claimIds": [
+        "IT-SUB-04-C001",
+        "IT-SUB-04-C002"
+      ],
+      "italian": "Il professore mi ha chiesto se avessi compreso tutti i passaggi della dimostrazione.",
+      "swedish": "Professorn frågade mig om jag hade förstått alla steg i bevisföringen.",
+      "analysis": "Total indirekt fråga inledd med se och congiuntivo trapassato avessi compreso.",
+      "context": "Total indirekt fråga med se och konjunktiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-04-EX002",
+      "articleId": "IT-SUB-04",
+      "claimIds": [
+        "IT-SUB-04-C001",
+        "IT-SUB-04-C003"
+      ],
+      "italian": "La commissione deve ancora decidere quale candidato selezionare per la borsa di studio.",
+      "swedish": "Kommittén måste fortfarande besluta vilken kandidat som ska väljas ut för stipendiet.",
+      "analysis": "Implicit partiell indirekt fråga med frågedeterminativet quale och infinitiv selezionare.",
+      "context": "Implicit indirekt fråga med infinitiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-04-EX003",
+      "articleId": "IT-SUB-04",
+      "claimIds": [
+        "IT-SUB-04-C001",
+        "IT-SUB-04-C002"
+      ],
+      "italian": "Nessuno sapeva da dove provenisse quello strano rumore notturno.",
+      "swedish": "Ingen visste varifrån det där märkliga nattliga ljudet kom.",
+      "analysis": "Partiell indirekt fråga inledd med da dove och congiuntivo imperfetto provenisse.",
+      "context": "Partiell indirekt fråga med interrogativt adverb och konjunktiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-GGIC"
+    },
+    {
+      "exampleId": "IT-SUB-05-EX001",
+      "articleId": "IT-SUB-05",
+      "claimIds": [
+        "IT-SUB-05-C001"
+      ],
+      "italian": "Mentre passeggiavamo sul lungomare, abbiamo incontrato un vecchio amico d'infanzia.",
+      "swedish": "Medan vi promenerade på strandpromenaden träffade vi på en gammal barndomsvän.",
+      "analysis": "Temporal samtidighetssats inledd med mentre och imperfetto indicativo passeggiavamo.",
+      "context": "Temporal samtidighet med mentre.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    },
+    {
+      "exampleId": "IT-SUB-05-EX002",
+      "articleId": "IT-SUB-05",
+      "claimIds": [
+        "IT-SUB-05-C001",
+        "IT-SUB-05-C002"
+      ],
+      "italian": "Dobbiamo concludere tutti i preparativi prima che arrivino gli ospiti dall'estero.",
+      "swedish": "Vi måste slutföra alla förberedelser innan gästerna från utlandet anländer.",
+      "analysis": "Temporal förtidssats med prima che och obligatorisk presens konjunktiv arrivino.",
+      "context": "Temporal förtid med prima che och konjunktiv.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SALVI-VANELLI-2004"
+    },
+    {
+      "exampleId": "IT-SUB-05-EX003",
+      "articleId": "IT-SUB-05",
+      "claimIds": [
+        "IT-SUB-05-C003"
+      ],
+      "italian": "Resta qui con me finché non finisce questo violento temporale estivo.",
+      "swedish": "Stanna här hos mig tills det här våldsamma sommarovädret upphör.",
+      "analysis": "Temporal gränssats inledd med finché och pleonastisk negation non med indikativ finisce.",
+      "context": "Temporal gräns med finché och pleonastiskt non.",
+      "category": "editorial",
+      "register": "standard",
+      "source": "SRC-SERIANNI-1989"
+    }
+  ]
+}

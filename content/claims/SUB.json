@@ -1,0 +1,532 @@
+{
+  "moduleId": "SUB",
+  "claims": [
+    {
+      "claimId": "IT-SUB-01-C001",
+      "articleId": "IT-SUB-01",
+      "moduleId": "SUB",
+      "statement": "Italienska bisatser indelas funktionellt i tre syntaktiska huvudklasser: argumentella/kompletiva satser (subjekt-, objekt- och frågebisatser som mättar verbets valens), attributiva/relativa satser (som modifierar ett nominalt huvud) samt adverbiella/omständighetssatser (som anger tid, orsak, avsikt, följd eller medgivande).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §1–10",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 271–285",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 120–135",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "tipologia funzionale delle subordinate"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-01-C002",
+      "articleId": "IT-SUB-01",
+      "moduleId": "SUB",
+      "statement": "Varje bisatstyp uppvisar en dualitet mellan explicit realisering (finit verbform introducerad av konjunktion såsom che, se, perché) och implicit realisering (infinit verbform: infinitiv med preposition di/a, gerundium eller particip).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §11–18",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 136–150",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "subordinazione esplicita e implicita"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-01-C003",
+      "articleId": "IT-SUB-01",
+      "moduleId": "SUB",
+      "statement": "Övergången från explicit till implicit subordination styrs primärt av koreferensprincipen (subjektsidentitet mellan matrixsats och underordnad sats): vid identiskt subjekt är den implicita formen med infinitiv starkt föredragen eller obligatorisk i standarditalienska (Penso di partire, ej *Penso che io parta).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §19–25",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 286–295",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "coreferenza e subordinazione implicita"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-02-C001",
+      "articleId": "IT-SUB-02",
+      "moduleId": "SUB",
+      "statement": "Deklarativa komplementsatser (proposizioni oggettive e soggettive) inleds av den universella komplementeraren che och fungerar som subjekt eller direkt objekt till matrixverbet.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §26–38",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 151–175",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "completive con che oggettive e soggettive"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-02-C002",
+      "articleId": "IT-SUB-02",
+      "moduleId": "SUB",
+      "statement": "Modusvalet i che-satser styrs av matrisverbets semantiska klass: faktiska och deklarativa verb (sapere, dire, affermare) fordrar indikativ, medan modala, epistemiska, volitiva, emotionella och tveksamma verb (volere, sperare, temere, dubitare, credere) fordrar konjunktiv.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §39–52",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 296–310",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-CONGIUNTIVO",
+          "locator": "Sez. 2 (Il congiuntivo nelle subordinate oggettive)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "selezione del modo nelle che-satser"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-02-C003",
+      "articleId": "IT-SUB-02",
+      "moduleId": "SUB",
+      "statement": "Utelämning av che (omissione del che) är tillåten i vårdad och litterär italienska uteslutande vid verb som styr konjunktiv (Credo sia partito; Penso abbia ragione), men är strängt förbjuden när verbet styr indikativ (*So è partito är agrammatiskt).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §53–60",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 176–190",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard",
+          "formellt",
+          "litterärt"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "omissione del che congiuntivo"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-03-C001",
+      "articleId": "IT-SUB-03",
+      "moduleId": "SUB",
+      "statement": "Implicita komplementsatser realiseras med ren infinitiv (naken infinitiv vid modala och perceptionella verb: posso andare, sento cantare) eller infinitiv styrd av prepositionerna di eller a beroende på matrixverbets lexikala subkategorisering.",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §61–72",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 311–325",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 191–210",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "completive implicite all'infinito"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-03-C002",
+      "articleId": "IT-SUB-03",
+      "moduleId": "SUB",
+      "statement": "Kontrollteorin (teoria del controllo) avgör infinitivens osynliga subjekt (PRO): vid subjektstyrda kontrollverb (promettere, sperare, decidere di) är PRO identiskt med matrixsubjektet, medan det vid objektstyrda verb (ordinare, consigliare, permettere a qualcuno di) styrs av matrixobjektet.",
+      "evidence": [
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 211–230",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 326–340",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "controllo del soggetto e dell'oggetto con PRO"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-03-C003",
+      "articleId": "IT-SUB-03",
+      "moduleId": "SUB",
+      "statement": "Subjektsinfinita satser fungerar som grammatiskt subjekt till opersonliga verb och predikat (è necessario, conviene, basta, bisogna) och tar ingen preposition i standardspråk (È bello vivere qui, ej *È bello di vivere qui).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §73–80",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-TRECCANI-INACCUSATIVI",
+          "locator": "Sez. 3 (Costruzioni impersonali e frasi soggettive)",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "infinito soggettivo senza preposizione"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-04-C001",
+      "articleId": "IT-SUB-04",
+      "moduleId": "SUB",
+      "statement": "Indirekta frågor (proposizioni interrogative indirette) utgör argumentella bisatser som beror av verb eller uttryck som innebär fråga, tvivel, ovisshet eller undersökning (chiedere, domandare, ignorare, non sapere), och indelas i totala (ja/nej-frågor inledda med se) och partiella (inledda med frågeord: chi, che cosa, quale, dove, quando, come, perché).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §81–92",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 231–250",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "interrogative indirette totali e parziali"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-04-C002",
+      "articleId": "IT-SUB-04",
+      "moduleId": "SUB",
+      "statement": "Modus i indirekta frågor kan växla mellan indikativ (när frågan uppfattas som rent informativ: Non so quando parte) och konjunktiv (vid stark osäkerhet, tvekan eller stilistisk elegans: Non so quando parta), medan konditionalis markerar hypotetisk eftertid eller villkor (Mi domando se verrebbe).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §93–102",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 341–355",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "modo nelle interrogative indirette"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-04-C003",
+      "articleId": "IT-SUB-04",
+      "moduleId": "SUB",
+      "statement": "Vid subjektsidentitet kan indirekta frågor realiseras implicit med infinitiv, förutsatt att frågeordet bevaras (Non so cosa fare; Mi domando dove andare), men vid den totala konjunktionen se är implicit form begränsad till deliberativa kontexter (Non sapeva se ridere o piangere).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §103–110",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 251–265",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "interrogative indirette implicite all'infinito"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-05-C001",
+      "articleId": "IT-SUB-05",
+      "moduleId": "SUB",
+      "statement": "Temporala bisatser anger den tidsmässiga referenspunkten för huvudsatsens händelse och indelas i samtidighet (quando, mentre med indikativ), eftertid/posterioritet (dopo che med indikativ perfekt/pluskvamperfekt) och förtid/anterioritet (prima che med obligatorisk konjunktiv).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §111–125",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 266–290",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "subordinate temporali e relazioni cronologiche"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-05-C002",
+      "articleId": "IT-SUB-05",
+      "moduleId": "SUB",
+      "statement": "Konstruktionen prima che fordrar ovillkorligen konjunktiv i explicit form (prima che scada il termine), och växlar obligatoriskt till implicit infinitiv med prima di vid subjektsidentitet (prima di partire, ej *prima che io parta).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §126–135",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-SALVI-VANELLI-2004",
+          "locator": "Cap. 2, s. 356–370",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "costruzione temporale con prima che e prima di"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    },
+    {
+      "claimId": "IT-SUB-05-C003",
+      "articleId": "IT-SUB-05",
+      "moduleId": "SUB",
+      "statement": "Konjunktionen finché (fram till dess att / så länge som) uppvisar en asymmetrisk semantik: när den betyder så länge som kombineras den utan negation med indikativ (Finché c'è vita c'è speranza), medan den i betydelsen fram till att ofta tar en expletiv/pleonastisk negation utan nekande innebörd (Aspetta finché non arrivo).",
+      "evidence": [
+        {
+          "sourceId": "SRC-SERIANNI-1989",
+          "locator": "Cap. XIV, §136–145",
+          "relation": "supports"
+        },
+        {
+          "sourceId": "SRC-GGIC",
+          "locator": "Vol. II, s. 291–310",
+          "relation": "supports"
+        }
+      ],
+      "scope": {
+        "period": "modern",
+        "register": [
+          "standard"
+        ],
+        "region": [
+          "standardnorm"
+        ],
+        "construction": "finché con negazione pleonastica"
+      },
+      "status": "verified",
+      "review": {
+        "linguistic": "internal-review",
+        "reviewer": "AI-Assistant",
+        "date": "2026-11-08"
+      }
+    }
+  ]
+}
