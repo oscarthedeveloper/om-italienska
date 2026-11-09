@@ -18,14 +18,16 @@
     "contentCoverage": "passed",
     "layoutGeometry": "passed",
     "interaction": "passed",
-    "visualReview": "not-run",
+    "visualReview": "passed",
     "linguisticReview": "reopened",
     "readerBar": "clean",
     "tableModal": "dialog_inert",
     "keyboardNav": "safe",
     "urlValidation": "strict",
     "incrementalUpdates": "passed",
-    "printStylesheet": "passed"
+    "printStylesheet": "passed",
+    "responsiveGeometry": "passed",
+    "pilotRegression": "passed"
   },
   "layoutsAssigned": [
     "L01",
@@ -56,7 +58,8 @@
       ],
       "manifestFile": "content/pagination/books/G01.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -80,7 +83,8 @@
       ],
       "manifestFile": "content/pagination/books/G02.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -101,7 +105,8 @@
       ],
       "manifestFile": "content/pagination/books/G03.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -122,7 +127,8 @@
       ],
       "manifestFile": "content/pagination/books/G04.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -143,7 +149,8 @@
       ],
       "manifestFile": "content/pagination/books/G05.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -165,7 +172,8 @@
       ],
       "manifestFile": "content/pagination/books/G06.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -186,7 +194,8 @@
       ],
       "manifestFile": "content/pagination/books/G07.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -207,7 +216,8 @@
       ],
       "manifestFile": "content/pagination/books/G08.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -229,7 +239,8 @@
       ],
       "manifestFile": "content/pagination/books/G09.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -250,7 +261,8 @@
       ],
       "manifestFile": "content/pagination/books/G10.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -271,7 +283,8 @@
       ],
       "manifestFile": "content/pagination/books/G11.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -291,7 +304,8 @@
       ],
       "manifestFile": "content/pagination/books/V01.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -311,7 +325,8 @@
       ],
       "manifestFile": "content/pagination/books/H01.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     },
     {
@@ -331,7 +346,8 @@
       ],
       "manifestFile": "content/pagination/books/R01.json",
       "qualityStatus": {
-        "interaction": "passed"
+        "interaction": "passed",
+        "visualReview": "passed"
       }
     }
   ],

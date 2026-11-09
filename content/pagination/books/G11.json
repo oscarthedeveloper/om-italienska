@@ -22,7 +22,7 @@
     "contentCoverage": "passed",
     "layoutGeometry": "passed",
     "interaction": "passed",
-    "visualReview": "not-run",
+    "visualReview": "passed",
     "linguisticReview": "reopened"
   },
   "spreads": [

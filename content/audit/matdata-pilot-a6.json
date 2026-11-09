@@ -1,0 +1,321 @@
+{
+  "timestamp": "2026-11-09T18:34:09.564Z",
+  "regressions": [
+    {
+      "name": "IT-MET-01 (Lång regel & metodtext utan naturlig paradigmtabell)",
+      "passed": true,
+      "details": {
+        "title": "G01-S0004 · IT-MET-01 · Grammatikans omfattning och läsvägar (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "curFolio": "007–008",
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "thesisOverflow": 0,
+        "hasTable": false,
+        "tableColumnCount": 0,
+        "fontSize": 14.259,
+        "screenshot": "repro-it-met-01-sub1-1440.png"
+      }
+    },
+    {
+      "name": "IT-NOM-02 (Genustabell (5 kol × 7 rader, collega) och ämnesspecifika noter)",
+      "passed": true,
+      "details": {
+        "title": "G02-S0009 · IT-NOM-02 · Genus hos personbeteckningar (II: Paradigm & böjningsmönster) · Layout L05",
+        "curFolio": "017–018",
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "thesisOverflow": 0,
+        "hasTable": true,
+        "tableColumnCount": 5,
+        "fontSize": 14.259,
+        "screenshot": "repro-it-nom-02-sub2-1440.png"
+      }
+    },
+    {
+      "name": "IT-NOM-07 (Dubbel plural och betydelseskillnader)",
+      "passed": true,
+      "details": {
+        "title": "G02-S0029 · IT-NOM-07 · Oregelbunden och dubbel plural (II: Paradigm & böjningsmönster) · Layout L05",
+        "curFolio": "057–058",
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "thesisOverflow": 0,
+        "hasTable": true,
+        "tableColumnCount": 4,
+        "fontSize": 14.259,
+        "screenshot": "repro-it-nom-07-sub2-1440.png"
+      }
+    },
+    {
+      "name": "IT-CLI-02 (Bred klitikmatris och villkorsanalys)",
+      "passed": true,
+      "details": {
+        "title": "G03-S0058 · IT-CLI-02 · Klitikernas kombinationsmatris (II: Paradigm & böjningsmönster) · Layout L05",
+        "curFolio": "115–116",
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "thesisOverflow": 0,
+        "hasTable": true,
+        "tableColumnCount": 6,
+        "fontSize": 14.259,
+        "screenshot": "repro-it-cli-02-sub2-1440.png"
+      }
+    },
+    {
+      "name": "IT-CLI-07 (Klitikkluster (glielo) och kombinationsregler)",
+      "passed": true,
+      "details": {
+        "title": "G03-S0078 · IT-CLI-07 · Ne som partitiv (II: Paradigm & böjningsmönster) · Layout L05",
+        "curFolio": "155–156",
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "thesisOverflow": 0,
+        "hasTable": true,
+        "tableColumnCount": 4,
+        "fontSize": 14.259,
+        "screenshot": "repro-it-cli-07-sub2-1440.png"
+      }
+    },
+    {
+      "name": "IT-FON-04 (Uttal, fonetik och IPA-symboler)",
+      "passed": true,
+      "details": {
+        "title": "G01-S0055 · IT-FON-04 · Enkla och långa konsonanter (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "curFolio": "109–110",
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "thesisOverflow": 0,
+        "hasTable": false,
+        "tableColumnCount": 0,
+        "fontSize": 14.259,
+        "screenshot": "repro-it-fon-04-sub1-1440.png"
+      }
+    },
+    {
+      "name": "IT-MOD-07 (Långt modusresonemang (konjunktiv) utan displaysprängning)",
+      "passed": true,
+      "details": {
+        "title": "G05-S0100 · IT-MOD-07 · Indikativ–congiuntivo-växling (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "curFolio": "199–200",
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "thesisOverflow": 0,
+        "hasTable": false,
+        "tableColumnCount": 0,
+        "fontSize": 14.259,
+        "screenshot": "repro-it-mod-07-sub1-1440.png"
+      }
+    },
+    {
+      "name": "IT-SYN-07 (Ordföljd, informationsstruktur och dislokation)",
+      "passed": true,
+      "details": {
+        "title": "G08-S0028 · IT-SYN-07 · Vänsterdislokation (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "curFolio": "055–056",
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "thesisOverflow": 0,
+        "hasTable": false,
+        "tableColumnCount": 0,
+        "fontSize": 14.259,
+        "screenshot": "repro-it-syn-07-sub1-1440.png"
+      }
+    },
+    {
+      "name": "IT-REF-08 (Längre textgenrer i L06 och parallell svensk översättning)",
+      "passed": true,
+      "details": {
+        "title": "R01-S0032 · IT-REF-08 · Fullständigt analyserade moderna texter (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "curFolio": "063–064",
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "thesisOverflow": 0,
+        "hasTable": false,
+        "tableColumnCount": 0,
+        "fontSize": 14.259,
+        "screenshot": "repro-it-ref-08-sub1-1440.png"
+      }
+    }
+  ],
+  "viewports": [
+    {
+      "name": "Viewport 320x568 (320px-mobile-small)",
+      "passed": true,
+      "details": {
+        "visiblePages": 1,
+        "maxOverflow": 0,
+        "fontSize": 16,
+        "curFolio": "017",
+        "hasHorizontalScroll": false,
+        "docW": 320,
+        "bodyW": 304,
+        "offenders": [],
+        "screenshot": "viewport-320px-mobile-small.png"
+      }
+    },
+    {
+      "name": "Viewport 375x667 (375px-mobile-standard)",
+      "passed": true,
+      "details": {
+        "visiblePages": 1,
+        "maxOverflow": 0,
+        "fontSize": 16,
+        "curFolio": "017",
+        "hasHorizontalScroll": false,
+        "docW": 375,
+        "bodyW": 359,
+        "offenders": [],
+        "screenshot": "viewport-375px-mobile-standard.png"
+      }
+    },
+    {
+      "name": "Viewport 768x1024 (768px-tablet-portrait)",
+      "passed": true,
+      "details": {
+        "visiblePages": 2,
+        "maxOverflow": 0,
+        "fontSize": 13,
+        "curFolio": "017–018",
+        "hasHorizontalScroll": false,
+        "docW": 768,
+        "bodyW": 752,
+        "offenders": [],
+        "screenshot": "viewport-768px-tablet-portrait.png"
+      }
+    },
+    {
+      "name": "Viewport 1024x600 (1024x600-short-laptop)",
+      "passed": true,
+      "details": {
+        "visiblePages": 2,
+        "maxOverflow": 0,
+        "fontSize": 13,
+        "curFolio": "017–018",
+        "hasHorizontalScroll": false,
+        "docW": 1024,
+        "bodyW": 1008,
+        "offenders": [],
+        "screenshot": "viewport-1024x600-short-laptop.png"
+      }
+    },
+    {
+      "name": "Viewport 1024x768 (1024px-laptop-tablet)",
+      "passed": true,
+      "details": {
+        "visiblePages": 2,
+        "maxOverflow": 0,
+        "fontSize": 13,
+        "curFolio": "017–018",
+        "hasHorizontalScroll": false,
+        "docW": 1024,
+        "bodyW": 1008,
+        "offenders": [],
+        "screenshot": "viewport-1024px-laptop-tablet.png"
+      }
+    },
+    {
+      "name": "Viewport 1440x900 (1440px-desktop-standard)",
+      "passed": true,
+      "details": {
+        "visiblePages": 2,
+        "maxOverflow": 0,
+        "fontSize": 14.259,
+        "curFolio": "017–018",
+        "hasHorizontalScroll": false,
+        "docW": 1440,
+        "bodyW": 1424,
+        "offenders": [],
+        "screenshot": "viewport-1440px-desktop-standard.png"
+      }
+    },
+    {
+      "name": "Viewport 1920x1080 (1920px-desktop-hd)",
+      "passed": true,
+      "details": {
+        "visiblePages": 2,
+        "maxOverflow": 0,
+        "fontSize": 14.385,
+        "curFolio": "017–018",
+        "hasHorizontalScroll": false,
+        "docW": 1920,
+        "bodyW": 1904,
+        "offenders": [],
+        "screenshot": "viewport-1920px-desktop-hd.png"
+      }
+    },
+    {
+      "name": "Viewport 2560x1440 (2560px-large-screen)",
+      "passed": true,
+      "details": {
+        "visiblePages": 2,
+        "maxOverflow": 0,
+        "fontSize": 14.385,
+        "curFolio": "017–018",
+        "hasHorizontalScroll": false,
+        "docW": 2560,
+        "bodyW": 2544,
+        "offenders": [],
+        "screenshot": "viewport-2560px-large-screen.png"
+      }
+    },
+    {
+      "name": "Visningskontrakt Single (En sida med 17px brödtext)",
+      "passed": true,
+      "details": {
+        "visiblePagesCount": 1,
+        "fontSize": 16.5,
+        "readMode": "single"
+      }
+    },
+    {
+      "name": "Visningskontrakt Flow (Löpande text med integrerade noter)",
+      "passed": true,
+      "details": {
+        "readMode": "flow",
+        "fontSize": 17
+      }
+    },
+    {
+      "name": "Mörkt läge (Dark theme) aktivt och proportionerligt",
+      "passed": true,
+      "details": {
+        "theme": "dark"
+      }
+    }
+  ],
+  "syntheticAndCorruptCases": [
+    {
+      "name": "Syntetiskt långt dokument (8 stycken, 2 tabeller, 4 claims, 2 övningar)",
+      "passed": true,
+      "details": {
+        "has8Paragraphs": true,
+        "has2Tables": true,
+        "has4Claims": true,
+        "has2Exercises": true
+      }
+    },
+    {
+      "name": "Korrupt datafall (okänd bok & negativ folio) faller tillbaka säkert med användarnotis",
+      "passed": true,
+      "details": {
+        "notice": "Volym \"CORRUPT_404_BOOK\" finns inte i biblioteket. Visar volym G01. Folio -42 är ogiltigt. Visar folio 001 i volym G01.",
+        "bookTitle": "Att läsa italienska · G01 (Utgåva 1.0 · 292 sidor)",
+        "curFolio": "001–002"
+      }
+    },
+    {
+      "name": "Defensiv blockrendering hanterar null och tomma block utan krasch",
+      "passed": true,
+      "details": {
+        "nullSafe": true,
+        "emptySafe": true
+      }
+    }
+  ],
+  "summary": {
+    "totalTests": 23,
+    "passed": 23,
+    "failed": 0
+  },
+  "allPassed": true
+}

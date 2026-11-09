@@ -17,9 +17,15 @@
     "schema": "passed",
     "contentCoverage": "passed",
     "layoutGeometry": "passed",
-    "interaction": "not-run",
+    "interaction": "passed",
     "visualReview": "not-run",
-    "linguisticReview": "reopened"
+    "linguisticReview": "reopened",
+    "readerBar": "clean",
+    "tableModal": "dialog_inert",
+    "keyboardNav": "safe",
+    "urlValidation": "strict",
+    "incrementalUpdates": "passed",
+    "printStylesheet": "passed"
   },
   "layoutsAssigned": [
     "L01",
@@ -48,7 +54,10 @@
         1,
         292
       ],
-      "manifestFile": "content/pagination/books/G01.json"
+      "manifestFile": "content/pagination/books/G01.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "G02",
@@ -69,7 +78,10 @@
         1,
         460
       ],
-      "manifestFile": "content/pagination/books/G02.json"
+      "manifestFile": "content/pagination/books/G02.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "G03",
@@ -87,7 +99,10 @@
         1,
         232
       ],
-      "manifestFile": "content/pagination/books/G03.json"
+      "manifestFile": "content/pagination/books/G03.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "G04",
@@ -105,7 +120,10 @@
         1,
         230
       ],
-      "manifestFile": "content/pagination/books/G04.json"
+      "manifestFile": "content/pagination/books/G04.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "G05",
@@ -123,7 +141,10 @@
         1,
         274
       ],
-      "manifestFile": "content/pagination/books/G05.json"
+      "manifestFile": "content/pagination/books/G05.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "G06",
@@ -142,7 +163,10 @@
         1,
         352
       ],
-      "manifestFile": "content/pagination/books/G06.json"
+      "manifestFile": "content/pagination/books/G06.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "G07",
@@ -160,7 +184,10 @@
         1,
         216
       ],
-      "manifestFile": "content/pagination/books/G07.json"
+      "manifestFile": "content/pagination/books/G07.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "G08",
@@ -178,7 +205,10 @@
         1,
         214
       ],
-      "manifestFile": "content/pagination/books/G08.json"
+      "manifestFile": "content/pagination/books/G08.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "G09",
@@ -197,7 +227,10 @@
         1,
         286
       ],
-      "manifestFile": "content/pagination/books/G09.json"
+      "manifestFile": "content/pagination/books/G09.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "G10",
@@ -215,7 +248,10 @@
         1,
         168
       ],
-      "manifestFile": "content/pagination/books/G10.json"
+      "manifestFile": "content/pagination/books/G10.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "G11",
@@ -233,7 +269,10 @@
         1,
         196
       ],
-      "manifestFile": "content/pagination/books/G11.json"
+      "manifestFile": "content/pagination/books/G11.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "V01",
@@ -250,7 +289,10 @@
         1,
         102
       ],
-      "manifestFile": "content/pagination/books/V01.json"
+      "manifestFile": "content/pagination/books/V01.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "H01",
@@ -267,7 +309,10 @@
         1,
         86
       ],
-      "manifestFile": "content/pagination/books/H01.json"
+      "manifestFile": "content/pagination/books/H01.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     },
     {
       "bookId": "R01",
@@ -284,7 +329,10 @@
         1,
         86
       ],
-      "manifestFile": "content/pagination/books/R01.json"
+      "manifestFile": "content/pagination/books/R01.json",
+      "qualityStatus": {
+        "interaction": "passed"
+      }
     }
   ],
   "spreadIndex": [

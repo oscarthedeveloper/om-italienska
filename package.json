@@ -14,7 +14,8 @@
     "validate:design": "node scripts/validate-design.js",
     "validate:geometry": "node scripts/validate-layout-geometry.js",
     "validate:interaction": "node scripts/validate-interaction-a5.js",
-    "validate": "node scripts/validate-content.js && node scripts/validate-canonical.js && node scripts/validate-design.js && node scripts/validate-interaction-a5.js",
+    "validate:pilot": "node scripts/validate-pilot-regression-a6.js",
+    "validate": "node scripts/validate-content.js && node scripts/validate-canonical.js && node scripts/validate-design.js && node scripts/validate-interaction-a5.js && node scripts/validate-pilot-regression-a6.js",
     "test": "npm run validate"
   },
   "keywords": [

@@ -38,10 +38,14 @@ Arbetet följer den strikta ordningen i [Atgardsplan-till-genomforande-AI.md](fi
    - **F26 (Inkrementella DOM-uppdateringar):** Klick på övningsalternativ (`data-book-ex`) och översättningsväxling (`data-toggle-sv`) uppdaterar enbart den specifika komponenten i DOM, behåller fokus på den klickade knappen och river inte ner `#oi-spread`.
    - **F27 (Utskrifts- och PDF-stilmall):** Ny utskriftsknapp "Skriv ut uppslag / PDF ⎙" samt fullständig `@page { size: A4 landscape; margin: 10mm 12mm; }` och `@media print` som döljer gränssnittskontroller och renderar boksidor och folios rent och proportionerligt.
    - Automatiserad interaktions- och åtkomlighetskontroll byggd i `scripts/validate-interaction-a5.js` (8/8 kontroller godkända i headless Chrome), mätdata sparade i `content/audit/matdata-interaktion-a5.json`, och `qualityStatus.interaction` satt till `passed`.
-7. ⏭️ **Nästa steg (`A6`):**
-   - **`A6` · Riktad pilot före massproduktion (`F01–F27`, `F29–F30`):**
-     - Regressionsmatris över samtliga 12 pilotartiklar samt `IT-MET-01`, `IT-NOM-02` och `IT-REF-08`.
-     - Syntetiskt långt dokument och korrupt datafall.
-     - Responsiv granskning och skärmbildsinsamling vid `320, 375, 768, 1024, 1440, 1920, 2560 px`.
-8. ⏳ **Därefter (`A7`):**
-   - `A7`: Fullskanning över hela utgåvan, separat italienskspråklig sakkontroll (`F28`), slutlig felredovisning och ny utgivningsrapport.
+7. ✅ **`A6` · Riktad pilot före massproduktion (`F01–F27`, `F29–F30`):**
+   - **Del 1 (Obligatoriska regressionsartiklar):** Samtliga 9 artiklar (`IT-MET-01`, `IT-NOM-02`, `IT-NOM-07`, `IT-CLI-02`, `IT-CLI-07`, `IT-FON-04`, `IT-MOD-07`, `IT-SYN-07`, `IT-REF-08`) godkända i headless Chrome med 0px överflöde och verifierad tabell-/tesrendering.
+   - **Del 2 (Responsiv viewport-matris):** Alla 8 målupplösningar (`320x568`, `375x667`, `768x1024`, `1024x600`, `1024x768`, `1440x900`, `1920x1080`, `2560x1440`) passerar med 0px overflow, 0px horisontell scroll (`body.scrollWidth === clientWidth`) och läsbar typografi (16px mobil, 13–15px uppslag).
+   - **Del 3 (Visningskontrakt, skalor och tema):** `Single` (17.0px brödtext), `Flow` (löpande flödestext) och `Dark theme` verifierade med skärmbilder.
+   - **Del 4 (Syntetiskt och felåterhämtning):** `SYNTH-LONG-01` (8 sektioner, 2 tabeller, 4 claims, 2 övningar), okända böcker och negativa folios hanteras defensivt utan renderingkrascher.
+   - Automatiserad pilotkontroll byggd i `scripts/validate-pilot-regression-a6.js` (23/23 godkända tester), mätdata sparade i `content/audit/matdata-pilot-a6.json`, 20 skärmbilder sparade i `content/audit/screenshots/a6-pilot/`, och `qualityStatus.visualReview` satt till `passed`.
+8. ⏭️ **Nästa steg (`A7`):**
+   - **`A7` · Kvalitetssäkra hela utgåvan och språkstoffet (`F06`, `F28`, `F30`):**
+     - **Innehålls- och geometrisvep:** Kontrollera att alla 396 artiklar / 1 597 uppslag över alla 14 volymer kan öppnas utan fel eller överflöde.
+     - **Italienskspråklig sakkontroll (`F28`):** Granska tabellklassificering (`IT-NOM-02` `collega` - maskulint/feminint slutar på `-a`, plural `-i`/`-e`), `IT-MET-01` (`alcunché` vs `nulla`), terminologi och normpåståenden.
+     - **Slutlig utgåva och releaseverifiering:** Uppdatera `RELEASE-1.0.md` med transparent redovisning av åtgärderna, frys slutliga kontrollsummor och verifiera att `npm test` ger 100% grönt.

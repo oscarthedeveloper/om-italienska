@@ -282,7 +282,7 @@
    ========================================================================== */
 
 :root {
-  --oi-spread-base-font: clamp(11.5px, 0.98cqw, 15px);
+  --oi-spread-base-font: clamp(13px, 1.05cqw, 15px);
   --oi-single-base-font: 16.5px;
   --oi-flow-base-font: 17px;
 }
@@ -478,6 +478,70 @@
 }
 #oi-home-study[data-read-mode="flow"] .oi-book-table {
   font-size: calc(14.5px * var(--micro-scale));
+}
+
+@media (max-width: 760px) {
+  #oi-home-study .oi-book,
+  #oi-home-study[data-read-mode="spread"] .oi-book {
+    grid-template-columns: 1fr !important;
+    display: block !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+  #oi-home-study[data-read-mode="spread"] .oi-page {
+    font-size: 16px !important;
+    padding: 24px 18px 20px !important;
+  }
+  #oi-home-study[data-read-mode="spread"] .oi-main {
+    font-size: 16px !important;
+    line-height: 1.45 !important;
+  }
+  #oi-home-study .oi-table-wrap {
+    overflow-x: auto !important;
+    max-width: 100% !important;
+  }
+  #oi-home-study .oi-reader-toolbar {
+    padding: 6px 8px;
+    gap: 6px;
+  }
+}
+
+/* Skydd för kodblock och förformaterad text (löser overflow i alla viewports) */
+#oi-home-study pre,
+#oi-home-study code,
+#oi-home-study .oi-code-block {
+  max-width: 100% !important;
+  white-space: pre-wrap !important;
+  word-break: break-word !important;
+  overflow-wrap: anywhere !important;
+  box-sizing: border-box !important;
+}
+
+#oi-home-study .oi-code-block {
+  background: rgba(0, 0, 0, 0.04);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-family: 'Andale Mono', monospace;
+  font-size: 0.9em;
+  margin: 10px 0;
+  overflow-x: auto;
+}
+
+#oi-home-study .oi-main,
+#oi-home-study .oi-annotated,
+#oi-home-study .oi-page,
+#oi-home-study .oi-pagebody {
+  min-width: 0 !important;
+}
+
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+#oi-home-study {
+  max-width: 100vw;
+  overflow-x: hidden;
 }
 
 /* --------------------------------------------------------------------------
@@ -1324,6 +1388,9 @@ function renderSectionBlocks(sec, artId) {
   if (!sec || !sec.blocks) return '';
   return sec.blocks.map(b => renderBlock(b, artId)).join('');
 }
+
+window.renderBlock = renderBlock;
+window.renderSectionBlocks = renderSectionBlocks;
 
 // ==========================================================================
 // RENDERARE FÖR UTGÅVA 1.0 (Etapp A2 & A3: Fullständig kanonisk modell)
@@ -2530,6 +2597,8 @@ narrow.addEventListener('change', () => render());
 if (!applyHashState()) {
   render();
 }
+window.render = render;
+window.applyHashState = applyHashState;
 saveReadingPosition();
 })();
 </script>
