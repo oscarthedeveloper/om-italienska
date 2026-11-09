@@ -30,13 +30,18 @@ Arbetet följer den strikta ordningen i [Atgardsplan-till-genomforande-AI.md](fi
      - **Negativt kontrollprov (Rött test):** Avsiktligt överflöde i headless Chrome fångas och underkänns som förväntat (garanterar att mätaren inte är en tyst pass).
      - **Positiv geometrikontroll (Grönt test):** 13 testsviter över samtliga malltyper och visningskontrakt klarar 0px överflöde, 0 utstickande element och 0 överlappningar.
      - Mätdata sparade i `content/audit/matdata-geometri-a4.json`, och `qualityStatus.layoutGeometry` är verifierad som `passed`.
-6. ⏭️ **Nästa steg (`A5`):**
-   - **`A5` · Förenkla läsflödet och reparera åtkomligheten (`F21–F27`):**
-     - Rensa läsarkontrollraden under boken (föregående, innehåll, folio och nästa direkt synliga; intern diagnostik och mallknappar till redaktionsläge).
-     - Implementera korrekt tabellpanel med dialogsemantik (`role="dialog"`, `aria-modal="true"`, fokusflytt vid öppning, returfokus vid stängning, Escape-lyssnare och bakgrundslåsning/inert).
-     - Säkra tangentbordsstyrning och förhindra att bläddring triggas vid tangentbordsinmatning i formulärfält.
-     - Validera URL-delningslänkar vid hash-laddning.
-     - Inför inkrementell DOM-uppdatering och definierad utskriftsstil (`@media print`).
-7. ⏳ **Därefter (`A6` → `A7`):**
-   - `A6`: Riktad pilot och regressionsmatris vid `320, 375, 768, 1024, 1440, 1920, 2560 px`.
-   - `A7`: Fullskanning över hela utgåvan, separat italienskspråklig sakkontroll (`F28`) och slutlig utgivningsrapport.
+6. ✅ **`A5` · Förenkla läsflödet och reparera åtkomligheten (`F21–F27`):**
+   - **F21 (Ren läslist & redaktionsläge):** Standardläslisten är ren och proportionerlig (`← Föregående`, `Folio`, `Innehåll ↓`, `Nästa →`). Utvecklarverktyg, pilotgenvägar och layoutflikar är flyttade till ett diskret "Redaktionsläge ⚙" (`#oi-editorial-toggle`).
+   - **F23 (Tabellmodal med dialogsemantik):** Tabellvyn är ombyggd till en semantisk modal (`role="dialog"`, `aria-modal="true"`, `aria-labelledby="oi-table-modal-title"`). Den sätter `inert` och `aria-hidden="true"` på hela bakgrunden, flyttar initialt fokus till stäng-knappen (`#oi-close-table-modal`), fångar fokus (`Tab`), och återställer fokus till trigger-elementet vid stängning via kryss, Escape eller klick på backdrop.
+   - **F24 (Säker tangentbordsnavigering):** Piltangenter blockeras helt när modal är öppen eller när fokus är i inmatningsfält (`INPUT`, `TEXTAREA`, `SELECT`, `isContentEditable`) eller när TOC är öppen. Escape stänger översta lagret (modal först, därefter TOC).
+   - **F25 (Strikt URL-hashvalidering):** Samtliga hash-parametrar (`view`, `readMode`, `mode`, `book`, `article`, `sub`, `folio`) valideras strikt mot scheman och enums. Felaktiga böcker och ogiltiga/överskridande folion clampas säkert till volymens giltiga omfång och visar användarvänliga notiser via `#oi-notice`.
+   - **F26 (Inkrementella DOM-uppdateringar):** Klick på övningsalternativ (`data-book-ex`) och översättningsväxling (`data-toggle-sv`) uppdaterar enbart den specifika komponenten i DOM, behåller fokus på den klickade knappen och river inte ner `#oi-spread`.
+   - **F27 (Utskrifts- och PDF-stilmall):** Ny utskriftsknapp "Skriv ut uppslag / PDF ⎙" samt fullständig `@page { size: A4 landscape; margin: 10mm 12mm; }` och `@media print` som döljer gränssnittskontroller och renderar boksidor och folios rent och proportionerligt.
+   - Automatiserad interaktions- och åtkomlighetskontroll byggd i `scripts/validate-interaction-a5.js` (8/8 kontroller godkända i headless Chrome), mätdata sparade i `content/audit/matdata-interaktion-a5.json`, och `qualityStatus.interaction` satt till `passed`.
+7. ⏭️ **Nästa steg (`A6`):**
+   - **`A6` · Riktad pilot före massproduktion (`F01–F27`, `F29–F30`):**
+     - Regressionsmatris över samtliga 12 pilotartiklar samt `IT-MET-01`, `IT-NOM-02` och `IT-REF-08`.
+     - Syntetiskt långt dokument och korrupt datafall.
+     - Responsiv granskning och skärmbildsinsamling vid `320, 375, 768, 1024, 1440, 1920, 2560 px`.
+8. ⏳ **Därefter (`A7`):**
+   - `A7`: Fullskanning över hela utgåvan, separat italienskspråklig sakkontroll (`F28`), slutlig felredovisning och ny utgivningsrapport.

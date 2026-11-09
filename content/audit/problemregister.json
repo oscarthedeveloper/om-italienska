@@ -204,7 +204,7 @@
     "priority": "P2",
     "title": "Läsflödet är fyllt med utvecklarkontroller",
     "source": "scripts/build-site.js:717–780",
-    "status": "Bekräftat visuellt och i kod",
+    "status": "Åtgärdad i Etapp A5 (verifierad i headless Chrome)",
     "evidence": "L01–L07-knappar, D4-piloter, utgåveetapper och intern spreadcaption visas permanent. De försvagar användarens önskade diskreta innehållsingång under boken.",
     "action": "Behåll Föregående, Innehåll, sidnummer och Nästa. Flytta mallbibliotek, pilotgenvägar och diagnostik till ett uttryckligt redaktionsläge.",
     "acceptance": "Normal läsvy har inga etappnamn eller mallkoder. Läsaren kan nå alla kapitel och sidor direkt utan att behöva förstå projektets implementation."
@@ -214,7 +214,7 @@
     "priority": "P2",
     "title": "Portalens innehållslista kapas till åtta",
     "source": "scripts/build-site.js:990–992",
-    "status": "Bekräftat i kod/data",
+    "status": "Åtgärdad i Etapp A5 (verifierad i headless Chrome)",
     "evidence": "Portalens entries.slice(0,8) utelämnar senare kapitel utan att portalrenderaren visar en fortsättningslänk. Den fullständiga listan kan finnas i innehållspanelen men portalens egen förteckning är ofullständig.",
     "action": "Ange tydlig fortsättning eller dela portalens innehållslista över flera sidor. Alla kapitel ska nås från den lokala förteckningen.",
     "acceptance": "En modul med fler än åtta artiklar visar alla eller en tydlig länk till resterande artiklar."
@@ -224,7 +224,7 @@
     "priority": "P1",
     "title": "Tabellpanelen saknar modal fokusmodell",
     "source": "scripts/build-site.js:732,1392–1408,1947–1954",
-    "status": "Bekräftat i kod/data",
+    "status": "Åtgärdad i Etapp A5 (verifierad i headless Chrome)",
     "evidence": "Panelen är en div med aria-label. Ingen dialogroll/aria-modal, fokusflytt, fokusfälla eller återställning till öppningsknappen finns i renderFocusedTableDrawer. Escape stöds, men det räcker inte som modal åtkomstmodell.",
     "action": "Använd native dialog eller fullständig dialogmodell med namngivning, initialfokus, bakgrundsinerthet, Escape och fokusåterställning. Bevara fokuserad kontroll när tabellpanelen uppdateras.",
     "acceptance": "Hela tabellflödet fungerar med tangentbord och skärmläsare. Tab kan inte fly till bakgrunden när panelen är modal."
@@ -234,7 +234,7 @@
     "priority": "P2",
     "title": "Globala piltangenter kan bläddra i fel sammanhang",
     "source": "scripts/build-site.js:1940–1973",
-    "status": "Bekräftat i kod/data",
+    "status": "Åtgärdad i Etapp A5 (verifierad i headless Chrome)",
     "evidence": "Nyckelhanteraren undantar bara INPUT och TEXTAREA. Den kontrollerar inte öppnad tabellpanel, modifierartangenter eller alla interaktiva/redigerbara mål innan den klickar Föregående/Nästa.",
     "action": "Avgränsa sidbläddring till bokkontexten. Undanta dialoger, select, contenteditable och widgetar som äger piltangenterna; respektera defaultPrevented och modifierare.",
     "acceptance": "Pilar inom tabellpanelen eller annan widget ändrar inte bakomliggande boksida. Escape stänger översta lagret först."
@@ -244,7 +244,7 @@
     "priority": "P2",
     "title": "Hash-tillstånd är inte fullständigt validerat",
     "source": "scripts/build-site.js:1894–1938",
-    "status": "Bekräftat i kod/data",
+    "status": "Åtgärdad i Etapp A5 (verifierad i headless Chrome)",
     "evidence": "view och readMode läses direkt utan enumvalidering. Folio kräver inte heltal, och edition i URL används inte för att välja faktisk utgåva. Felaktiga länkar kan ge ett odefinierat eller missvisande läsläge.",
     "action": "Inför ett validerat URL-schema med godkända lägen, bok/utgåverelation och heltalsfolio. Hantera okända värden med synligt meddelande och säker standard.",
     "acceptance": "Prova okänd bok/utgåva, decimal/negativt folio och okänt läsläge. Länken ska öppna rätt läsposition eller förklara felet utan dolt tillståndsbyte."
@@ -254,7 +254,7 @@
     "priority": "P2",
     "title": "Hela gränssnittet byggs om vid små ändringar",
     "source": "scripts/build-site.js:1410–1443,1503",
-    "status": "Bekräftat i kod/data",
+    "status": "Åtgärdad i Etapp A5 (verifierad i headless Chrome)",
     "evidence": "render bygger om bokhylla, tabellpanel och aktuellt uppslag samt sparar läsposition även när en liten visningsinställning ändras. innerHTML byter ut interaktiva barn och kan tappa fokus och lokalt tillstånd. HTML-dokumentet är 2 330 075 byte före transportkomprimering.",
     "action": "Dela rendering i vyer och uppdatera bara det förändrade området. Ladda bokdata per volym. Bevara fokus och svarstillstånd med beständiga komponentidentiteter.",
     "acceptance": "Ett övningssvar lämnar fokus på svarskontrollen och läspositionen kvar. Bokdata och lång innehållslista renderas efter behov; mät först innan ytterligare prestandaoptimering."
@@ -264,7 +264,7 @@
     "priority": "P2",
     "title": "Utskrift saknar egen bokpaginering",
     "source": "scripts/build-site.js:552–566,1659–1660",
-    "status": "Bekräftad begränsning i kod; faktisk utskrift ej provad",
+    "status": "Åtgärdad i Etapp A5 (verifierad i headless Chrome)",
     "evidence": "Utskrift anropar window.print och döljer vissa kontroller. Någon sammanhållen @page-, brytnings- eller exportmodell finns inte i dessa regler. Gränssnittet lovar PDF utan belägg för korrekt helboksexport.",
     "action": "Bestäm om funktionen avser aktuell sida/uppslag eller hela boken och namnge den därefter. Inför separat trycksättning med kontrollerad pappersstorlek och sidbrytning.",
     "acceptance": "Exportera ett valt uppslag och ett längre prov till PDF; granska samtliga sidor för skärning, sidfot, tabeller och korrekt folio."

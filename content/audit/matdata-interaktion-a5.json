@@ -1,0 +1,143 @@
+{
+  "timestamp": "2026-11-09T16:25:43.122Z",
+  "tests": [
+    {
+      "id": "F21-INITIAL",
+      "description": "Normalläget döljer redaktionsverktyg och håller läslisten ren",
+      "passed": true,
+      "details": {
+        "pilotShortcutsHidden": true,
+        "tabPilotHidden": true,
+        "tabLayoutsHidden": true,
+        "editorialAriaPressed": "false",
+        "pagerExists": true
+      }
+    },
+    {
+      "id": "F21-TOGGLE",
+      "description": "Redaktionsläge aktiverar pilotgenvägar och referensflikar",
+      "passed": true,
+      "details": {
+        "pilotShortcutsHidden": false,
+        "tabPilotHidden": false,
+        "tabLayoutsHidden": false,
+        "editorialAriaPressed": "true",
+        "notice": "Redaktionsläge aktiverat. Pilot- och referensverktyg visas."
+      }
+    },
+    {
+      "id": "F23-MODAL-INITIAL",
+      "description": "Tabellmodal är initialt dold och sidans viewport är aktiv",
+      "passed": true,
+      "details": {
+        "hidden": true,
+        "stageInert": false,
+        "stageAriaHidden": null
+      }
+    },
+    {
+      "id": "F23-MODAL-OPENED",
+      "description": "Tabellmodal är semantisk (role=dialog, aria-modal), sätter bakgrund till inert och fokuserar stäng-knapp",
+      "passed": true,
+      "details": {
+        "drawerHidden": false,
+        "hasRoleDialog": true,
+        "ariaModal": "true",
+        "ariaLabelledby": "oi-table-modal-title",
+        "stageInert": true,
+        "stageAriaHidden": "true",
+        "controlbarInert": true,
+        "activeElementIsCloseBtn": true
+      }
+    },
+    {
+      "id": "F24-ARROW-IN-MODAL",
+      "description": "Piltangenter blockeras helt när modal är öppen (ändrar ej uppslag)",
+      "passed": true,
+      "details": {
+        "folioBeforeKey": "017–018",
+        "folioAfterArrowInModal": "017–018"
+      }
+    },
+    {
+      "id": "F23-ESCAPE-RETURN-FOCUS",
+      "description": "Escape stänger tabellmodal, tar bort inert och återställer fokus till triggerelementet",
+      "passed": true,
+      "details": {
+        "drawerHidden": true,
+        "stageInertRemoved": true,
+        "activeIsExpandBtn": true
+      }
+    },
+    {
+      "id": "F24-ARROW-IN-INPUT",
+      "description": "Piltangenter blockeras när användaren har fokus i sökruta/inmatningsfält",
+      "passed": true,
+      "details": {
+        "folioBeforeInputKey": "017–018",
+        "folioAfterInputKey": "017–018"
+      }
+    },
+    {
+      "id": "F24-ESCAPE-CLOSES-TOC",
+      "description": "Escape stänger innehållsförteckning och flyttar fokus till toggle-knappen",
+      "passed": true,
+      "details": {
+        "tocHidden": true,
+        "toggleExpanded": "false",
+        "activeIsToggle": true
+      }
+    },
+    {
+      "id": "F24-NORM-ARROW-NAVIGATION",
+      "description": "Piltangent i normalläge bläddrar uppslag som förväntat",
+      "passed": true,
+      "details": {
+        "folioBeforeNormArrow": "017–018",
+        "folioAfterNormArrow": "019–020"
+      }
+    },
+    {
+      "id": "F25-MALFORMED-HASH-RECOVERY",
+      "description": "Ogiltig bok och orimlig folio faller tillbaka säkert till volym G01 och maxfolio med tydlig användarnotis",
+      "passed": true,
+      "details": {
+        "notice": "Volym \"NON_EXISTENT_XYZ\" finns inte i biblioteket. Visar volym G01. Folio 99999 överstiger volym G01s omfång (292 sidor). Visar sista uppslaget.",
+        "curFolio": "291–292",
+        "bookTitle": "Att läsa italienska · G01 (Utgåva 1.0 · 292 sidor)"
+      }
+    },
+    {
+      "id": "F26-INCREMENTAL-EXERCISE",
+      "description": "Övningsklick uppdaterar endast övningens DOM, behåller fokus på knappen och river inte ner hela uppslaget",
+      "passed": true,
+      "details": {
+        "btnText": "scrittrice ✓",
+        "btnAnsState": "correct",
+        "focusRetainedOnButton": true,
+        "hasFeedback": true,
+        "spreadNotDestroyed": true
+      }
+    },
+    {
+      "id": "F27-PRINT-BUTTON",
+      "description": "Utskriftsknapp har tydlig märkning för PDF och utskrift",
+      "passed": true,
+      "details": {
+        "exists": true,
+        "text": "Skriv ut uppslag / PDF ⎙",
+        "title": "Skriv ut aktuellt uppslag som PDF eller papper"
+      }
+    },
+    {
+      "id": "F27-PRINT-STYLESHEET",
+      "description": "Stilmallen innehåller @page (A4 landscape) och @media print för ren utskrift utan chrome",
+      "passed": true,
+      "details": {
+        "foundPage": true,
+        "foundMediaPrint": true
+      }
+    }
+  ],
+  "allPassed": true
+}

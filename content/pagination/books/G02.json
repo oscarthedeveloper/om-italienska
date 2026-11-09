@@ -24,7 +24,7 @@
     "schema": "passed",
     "contentCoverage": "passed",
     "layoutGeometry": "passed",
-    "interaction": "not-run",
+    "interaction": "passed",
     "visualReview": "not-run",
     "linguisticReview": "reopened"
   },

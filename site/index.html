@@ -670,6 +670,191 @@
   border-bottom: none;
 }
 
+/* --------------------------------------------------------------------------
+   F23: Fokuserad tabellvy — Semantisk modal dialog & inert bakgrund
+   -------------------------------------------------------------------------- */
+.oi-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(18, 17, 15, 0.72);
+  backdrop-filter: blur(4px);
+  z-index: 9000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.oi-modal-backdrop[hidden] {
+  display: none !important;
+}
+.oi-modal-dialog {
+  background: #faf8f5;
+  color: #1e1b18;
+  border: 1px solid #c9c2b5;
+  border-radius: 8px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+  max-width: 92vw;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  z-index: 9001;
+}
+.oi-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: #f0ebe1;
+  border-bottom: 1px solid #ded6c9;
+}
+.oi-modal-title {
+  margin: 0;
+  font-family: var(--oi-font-serif, serif);
+  font-size: 16px;
+  font-weight: 600;
+  color: #1b1917;
+}
+.oi-modal-close {
+  background: #fff;
+  border: 1px solid #8c827a;
+  border-radius: 4px;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.oi-modal-close:hover,
+.oi-modal-close:focus {
+  background: #2a2521;
+  color: #fff;
+  outline: 2px solid #554d42;
+}
+.oi-modal-body {
+  padding: 18px;
+  overflow: auto;
+}
+
+/* --------------------------------------------------------------------------
+   F21 & F25: Användarnotiser och redaktionskontroller
+   -------------------------------------------------------------------------- */
+.oi-notice {
+  font: 500 12px/1.4 'Helvetica Neue', Arial, sans-serif;
+  color: #2e4c1f;
+  background: #eef5ea;
+  border: 1px solid #c4dcbe;
+  padding: 6px 14px;
+  border-radius: 4px;
+  margin: 8px auto 0;
+  max-width: 720px;
+  text-align: center;
+  box-sizing: border-box;
+}
+.oi-notice:empty {
+  display: none !important;
+}
+
+.oi-editorial-tag {
+  display: inline-block;
+  background: #e4decb;
+  color: #4a4539;
+  font: 600 9px/1 'Andale Mono', monospace;
+  padding: 2px 6px;
+  border-radius: 3px;
+  text-transform: uppercase;
+  margin-right: 6px;
+}
+
+/* --------------------------------------------------------------------------
+   F27: Utskrifts- och PDF-stilmall (@page & @media print)
+   -------------------------------------------------------------------------- */
+@page {
+  size: A4 landscape;
+  margin: 10mm 12mm;
+}
+
+@media print {
+  #oi-top,
+  .oi-reader-toolbar,
+  .oi-controlbar,
+  #oi-table-focus-drawer,
+  .oi-modal-backdrop,
+  #oi-shelf,
+  #oi-home,
+  #oi-toc,
+  .oi-notice,
+  button,
+  input {
+    display: none !important;
+  }
+
+  body, html {
+    background: #fff !important;
+    color: #1a1a1a !important;
+    font-size: 11pt !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #oi-home-study,
+  #oi-reader,
+  .oi-stage-viewport {
+    display: block !important;
+    overflow: visible !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .oi-book {
+    box-shadow: none !important;
+    border: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 12mm !important;
+    page-break-inside: avoid !important;
+  }
+
+  .oi-page {
+    border: none !important;
+    box-shadow: none !important;
+    background: #fff !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    page-break-inside: avoid !important;
+  }
+
+  .oi-page-head,
+  .oi-page-foot {
+    border-color: #888 !important;
+    color: #333 !important;
+  }
+
+  .oi-book-table th,
+  .oi-book-table td {
+    border-color: #ccc !important;
+  }
+
+  .oi-source-list {
+    page-break-inside: avoid !important;
+  }
+
+  .oi-caption {
+    display: block !important;
+    font-size: 8pt !important;
+    color: #666 !important;
+    margin-top: 5mm !important;
+    text-align: center !important;
+  }
+}
+
 </style>
 <!-- Pre-laddade kanoniska grundvolymer (G01, G02, G03) för omedelbar och tillförlitlig visning -->
 <script src="data/books/G01.js"></script>
@@ -811,7 +996,8 @@
       <button type="button" id="oi-scale-up" aria-label="Öka textstorlek">A+</button>
       <span style="color:#777166;margin:0 4px">|</span>
       <button type="button" id="oi-share-link" title="Kopiera direktlänk till aktuell boksida">Dela länk ⎘</button>
-      <button type="button" id="oi-print-spread" title="Skriv ut aktuellt uppslag">Skriv ut ⎙</button>
+      <button type="button" id="oi-print-spread" title="Skriv ut aktuellt uppslag som PDF eller papper">Skriv ut uppslag / PDF ⎙</button>
+      <button type="button" id="oi-editorial-toggle" aria-pressed="false" title="Växla redaktionsverktyg och pilotgenvägar">Redaktionsläge ⚙</button>
     </div>
   </div>
 
@@ -819,8 +1005,16 @@
     <div class="oi-book" id="oi-spread" role="region" aria-label="Det öppna bokuppslaget"></div>
   </div>
 
-  <!-- Fokuserad tabellvy (dialog) -->
-  <div id="oi-table-focus-drawer" role="dialog" aria-modal="true" aria-label="Fokuserad tabellvy" class="oi-table-drawer" hidden></div>
+  <!-- Fokuserad tabellvy (Semantisk modal dialog) -->
+  <div id="oi-table-focus-drawer" class="oi-modal-backdrop" hidden>
+    <div role="dialog" aria-modal="true" aria-labelledby="oi-table-modal-title" class="oi-modal-dialog">
+      <div class="oi-modal-header">
+        <h2 id="oi-table-modal-title" class="oi-modal-title">Fokuserad tabellvy</h2>
+        <button type="button" id="oi-close-table-modal" class="oi-modal-close" aria-label="Stäng fokuserad tabellvy">Stäng ✕</button>
+      </div>
+      <div id="oi-table-modal-content" class="oi-modal-body"></div>
+    </div>
+  </div>
 
   <!-- Permanent kompakt kontrollrad & innehållsförteckning under boken -->
   <nav class="oi-controlbar" id="oi-controlbar" aria-label="Sidbläddring och innehållsförteckning">
@@ -833,7 +1027,12 @@
       <button type="button" class="oi-pager-btn" id="oi-next" aria-label="Nästa uppslag">Nästa →</button>
     </div>
 
-    <div class="oi-pilot-bar" id="oi-pilot-shortcuts" aria-label="Snabbval i Verklig pilot & Utgåva 1.0">
+    <!-- Tydlig status- och informationsrad synlig för alla användare -->
+    <div id="oi-notice" class="oi-notice" role="status" aria-live="polite"></div>
+
+    <!-- Redaktionsverktyg: Dolda som standard för ren läsupplevelse (F21) -->
+    <div class="oi-pilot-bar" id="oi-pilot-shortcuts" aria-label="Snabbval i Verklig pilot & Utgåva 1.0" hidden>
+      <span class="oi-editorial-tag">Redaktion:</span>
       <button type="button" data-pilot-article="IT-MET-01" data-pilot-sub="1">Repro 3 · IT-MET-01 (Tes & metod)</button>
       <button type="button" data-pilot-article="IT-NOM-02" data-pilot-sub="2">Repro 1/2 · IT-NOM-02 (Genus & tabell)</button>
       <button type="button" data-pilot-article="IT-NOM-07" data-pilot-sub="2">Bredtabell · IT-NOM-07 (Dubbel plural)</button>
@@ -844,8 +1043,8 @@
     <div id="oi-toc" class="oi-toc" hidden>
       <div class="oi-toc-tabs" role="tablist" aria-label="Innehållsvy">
         <button type="button" role="tab" id="oi-tab-chapters" aria-selected="true" data-toc-tab="chapters">Bokens kapitel (396 artiklar över 14 volymer)</button>
-        <button type="button" role="tab" id="oi-tab-pilot" aria-selected="false" data-toc-tab="pilot">Pilotutgåva D4 (42 uppslag · Folio 024–107)</button>
-        <button type="button" role="tab" id="oi-tab-layouts" aria-selected="false" data-toc-tab="layouts">Referensbibliotek (L01–L07)</button>
+        <button type="button" role="tab" id="oi-tab-pilot" aria-selected="false" data-toc-tab="pilot" hidden>Pilotutgåva D4 (42 uppslag · Folio 024–107)</button>
+        <button type="button" role="tab" id="oi-tab-layouts" aria-selected="false" data-toc-tab="layouts" hidden>Referensbibliotek (L01–L07)</button>
       </div>
       <div id="oi-toc-panel-chapters">
         <div class="oi-toc-search">
@@ -864,7 +1063,6 @@
         <input id="oi-folio" inputmode="numeric" type="number" min="1" max="350" value="1">
         <button type="button" id="oi-go">Öppna →</button>
       </div>
-      <div id="oi-notice" class="oi-notice" role="status" aria-live="polite"></div>
     </div>
   </nav>
   <p class="oi-caption" id="oi-caption">Volym G01 · Sida 001–002</p>
@@ -1007,10 +1205,26 @@ const state = {
   readMode: 'spread', // 'spread' | 'single' | 'flow'
   tocTab: 'chapters',
   searchQuery: '',
+  editorialMode: false,
   showSwTranslation: {},
   exerciseAnswers: {},
-  focusedTable: null
+  focusedTable: null,
+  noticeTimer: null
 };
+
+let lastFocusedElement = null;
+
+function showNotice(msg, autoClearMs = 6000) {
+  const el = root.querySelector('#oi-notice');
+  if (!el) return;
+  el.textContent = msg;
+  if (state.noticeTimer) clearTimeout(state.noticeTimer);
+  if (autoClearMs > 0 && msg) {
+    state.noticeTimer = setTimeout(() => {
+      if (el.textContent === msg) el.textContent = '';
+    }, autoClearMs);
+  }
+}
 
 const narrow = window.matchMedia('(max-width:760px)');
 const specs = [
@@ -1490,25 +1704,82 @@ function renderBookChapters() {
   listEl.innerHTML = out;
 }
 
-function renderFocusedTableDrawer() {
+function openFocusedTableModal(table, title, triggerBtn) {
+  lastFocusedElement = triggerBtn || document.activeElement;
+  state.focusedTable = { table, title };
+
   const drawer = root.querySelector('#oi-table-focus-drawer');
-  if (!drawer) return;
-  if (!state.focusedTable) {
-    drawer.hidden = true;
-    drawer.innerHTML = '';
-    return;
-  }
-  const { table, title } = state.focusedTable;
+  const titleEl = root.querySelector('#oi-table-modal-title');
+  const contentEl = root.querySelector('#oi-table-modal-content');
+  const closeBtn = root.querySelector('#oi-close-table-modal');
+
   const headers = table.headersHtml || table.headers.map(h => formatInlineMd(h));
   const rows = table.rowsHtml || table.rows.map(r => r.map(c => formatInlineMd(c)));
   const ths = headers.map(h => '<th>' + h + '</th>').join('');
   const trs = rows.map(r => '<tr>' + r.map(c => '<td>' + c + '</td>').join('') + '</tr>').join('');
 
-  drawer.hidden = false;
-  drawer.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">' +
-    '<strong>Fokuserad tabellvy · ' + escapeHome(title) + ' (' + (table.columnCount || table.headers.length) + ' kolumner × ' + (table.rowCount || table.rows.length) + ' rader)</strong>' +
-    '<button type="button" id="oi-close-table-modal" style="padding:5px 12px;border:1px solid #222;background:#fff;cursor:pointer">Stäng ✕</button></div>' +
-    '<div style="overflow-x:auto"><table class="oi-book-table" style="font-size:14px"><thead><tr>' + ths + '</tr></thead><tbody>' + trs + '</tbody></table></div>';
+  if (titleEl) {
+    titleEl.textContent = 'Fokuserad tabellvy · ' + title + ' (' + (table.columnCount || table.headers.length) + ' kolumner × ' + (table.rowCount || table.rows.length) + ' rader)';
+  }
+  if (contentEl) {
+    contentEl.innerHTML = '<table class="oi-book-table" style="font-size:14.5px;line-height:1.45"><thead><tr>' + ths + '</tr></thead><tbody>' + trs + '</tbody></table>';
+  }
+
+  if (drawer) drawer.hidden = false;
+
+  // Gör bakgrunden inert och aria-hidden (F23)
+  const bgTargets = [
+    root.querySelector('#oi-top'),
+    root.querySelector('.oi-reader-toolbar'),
+    root.querySelector('.oi-stage-viewport'),
+    root.querySelector('#oi-controlbar'),
+    root.querySelector('#oi-caption')
+  ];
+  bgTargets.forEach(el => {
+    if (el) {
+      el.setAttribute('inert', '');
+      el.setAttribute('aria-hidden', 'true');
+    }
+  });
+
+  // Initialt fokus på stäng-knappen (F23)
+  if (closeBtn) closeBtn.focus();
+}
+
+function closeFocusedTableModal() {
+  const drawer = root.querySelector('#oi-table-focus-drawer');
+  if (drawer) drawer.hidden = true;
+  state.focusedTable = null;
+
+  // Ta bort inert och aria-hidden från bakgrunden
+  const bgTargets = [
+    root.querySelector('#oi-top'),
+    root.querySelector('.oi-reader-toolbar'),
+    root.querySelector('.oi-stage-viewport'),
+    root.querySelector('#oi-controlbar'),
+    root.querySelector('#oi-caption')
+  ];
+  bgTargets.forEach(el => {
+    if (el) {
+      el.removeAttribute('inert');
+      el.removeAttribute('aria-hidden');
+    }
+  });
+
+  // Återställ fokus till föregående aktiva element (F23)
+  if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+    try {
+      lastFocusedElement.focus();
+    } catch (_) {}
+  }
+}
+
+function renderFocusedTableDrawer() {
+  const drawer = root.querySelector('#oi-table-focus-drawer');
+  if (!drawer) return;
+  if (!state.focusedTable) {
+    drawer.hidden = true;
+  }
 }
 
 function render() {
@@ -1599,6 +1870,11 @@ root.querySelector('#oi-toc-pilot-items').innerHTML = pilotSpreads.map((sp, i) =
 ).join('');
 
 root.addEventListener('click', e => {
+  const backdrop = e.target.closest('#oi-table-focus-drawer');
+  if (e.target.id === 'oi-table-focus-drawer') {
+    closeFocusedTableModal();
+    return;
+  }
   const shelfLink = e.target.closest('[data-home-shelf]');
   if (shelfLink) {
     e.preventDefault();
@@ -1618,8 +1894,20 @@ root.addEventListener('click', e => {
   if (!button) return;
 
   if (button.id === 'oi-close-table-modal') {
-    state.focusedTable = null;
-    renderFocusedTableDrawer();
+    closeFocusedTableModal();
+    return;
+  }
+  if (button.id === 'oi-editorial-toggle') {
+    state.editorialMode = !state.editorialMode;
+    button.setAttribute('aria-pressed', String(state.editorialMode));
+    root.dataset.editorialMode = String(state.editorialMode);
+    const pilotBar = root.querySelector('#oi-pilot-shortcuts');
+    if (pilotBar) pilotBar.hidden = !state.editorialMode;
+    const tabPilot = root.querySelector('#oi-tab-pilot');
+    const tabLayouts = root.querySelector('#oi-tab-layouts');
+    if (tabPilot) tabPilot.hidden = !state.editorialMode;
+    if (tabLayouts) tabLayouts.hidden = !state.editorialMode;
+    showNotice(state.editorialMode ? 'Redaktionsläge aktiverat. Pilot- och referensverktyg visas.' : 'Normalläge aktiverat. Redaktionsverktyg dolda.');
     return;
   }
   if (button.dataset.expandTable) {
@@ -1631,8 +1919,7 @@ root.addEventListener('click', e => {
         for (const s of a.sections) {
           for (const b of s.blocks) {
             if (b.type === 'table' && 'CAN-' + b.blockId === key) {
-              state.focusedTable = { table: b, title: a.articleId + ' · ' + s.title };
-              renderFocusedTableDrawer();
+              openFocusedTableModal(b, a.articleId + ' · ' + s.title, button);
               return;
             }
           }
@@ -1644,11 +1931,63 @@ root.addEventListener('click', e => {
   if (button.dataset.toggleSv) {
     const k = button.dataset.toggleSv;
     state.showSwTranslation[k] = !state.showSwTranslation[k];
+    const transBlock = root.querySelector('#' + k);
+    if (transBlock) {
+      transBlock.hidden = !state.showSwTranslation[k];
+      button.setAttribute('aria-expanded', String(!transBlock.hidden));
+      button.textContent = transBlock.hidden ? 'Visa svensk översättning ↓' : 'Dölj svensk översättning ↑';
+      button.focus();
+      return;
+    }
     render();
     return;
   }
   if (button.dataset.bookEx) {
-    state.exerciseAnswers[button.dataset.bookEx] = button.dataset.bookOpt;
+    const exId = button.dataset.bookEx;
+    const optText = button.dataset.bookOpt;
+    state.exerciseAnswers[exId] = optText;
+
+    // F26: Inkrementell DOM-uppdatering utan att riva ner hela uppslaget
+    const exContainer = button.closest('.oi-book-exercise');
+    if (exContainer) {
+      const curBook = window.OI_CANONICAL_BOOKS && window.OI_CANONICAL_BOOKS[state.book];
+      let foundEx = null;
+      if (curBook && curBook.articles) {
+        for (const a of curBook.articles) {
+          if (a.exercises) {
+            foundEx = a.exercises.find(x => x.exerciseId === exId);
+            if (foundEx) break;
+          }
+        }
+      }
+      if (foundEx) {
+        const optsContainer = exContainer.querySelector('.oi-book-exercise-opts');
+        if (optsContainer) {
+          optsContainer.querySelectorAll('button[data-book-ex]').forEach(btn => {
+            const bOpt = btn.dataset.bookOpt;
+            const optData = foundEx.options.find(o => o.text === bOpt);
+            const isChosen = bOpt === optText;
+            const isCorrect = optData && optData.correct;
+            const ansState = isCorrect ? 'correct' : (isChosen ? 'wrong' : '');
+            if (ansState) {
+              btn.setAttribute('data-ans-state', ansState);
+            } else {
+              btn.removeAttribute('data-ans-state');
+            }
+            btn.textContent = bOpt + (isCorrect ? ' ✓' : (isChosen ? ' ✗' : ''));
+          });
+        }
+        let fbEl = exContainer.querySelector('.oi-book-exercise-feedback');
+        if (!fbEl) {
+          fbEl = document.createElement('div');
+          fbEl.className = 'oi-book-exercise-feedback';
+          exContainer.appendChild(fbEl);
+        }
+        fbEl.innerHTML = '<strong>Facit:</strong> ' + escapeHome(foundEx.solution) + '<br><strong>Förklaring:</strong> ' + escapeHome(foundEx.explanation);
+        button.focus();
+        return;
+      }
+    }
     render();
     return;
   }
@@ -1746,7 +2085,7 @@ root.addEventListener('click', e => {
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(fullUrl).catch(() => {});
     }
-    root.querySelector('#oi-notice').textContent = 'Delningslänk kopierad: ' + hash;
+    showNotice('Delningslänk kopierad: ' + hash);
     return;
   }
   if (button.dataset.tocTab) {
@@ -1769,7 +2108,7 @@ root.addEventListener('click', e => {
           state.focusedTable = null;
           state.view = 'reader';
           render();
-          root.querySelector('#oi-notice').textContent = 'Öppnade ' + art.id + ' (' + art.title + ') i volym ' + art.bookId + ', folio ' + String(art.startFolio).padStart(3, '0') + '–' + String(art.endFolio).padStart(3, '0') + '.';
+          showNotice('Öppnade ' + art.id + ' (' + art.title + ') i volym ' + art.bookId + ', folio ' + String(art.startFolio).padStart(3, '0') + '–' + String(art.endFolio).padStart(3, '0') + '.');
         }
       });
       return;
@@ -1891,7 +2230,7 @@ function goTo() {
   const value = Number(root.querySelector('#oi-folio').value);
   if (state.mode === 'pilot') {
     if (!Number.isInteger(value) || value < 24 || value > 107) {
-      root.querySelector('#oi-notice').textContent = 'Pilotutgåvan innehåller sidorna 024–107.';
+      showNotice('Pilotutgåvan innehåller sidorna 024–107.');
       return;
     }
     const spreadIdx = Math.floor((value - 24) / 2);
@@ -1899,13 +2238,13 @@ function goTo() {
     state.side = value % 2;
     state.focusedTable = null;
     render();
-    root.querySelector('#oi-notice').textContent = 'Sida ' + String(value).padStart(3, '0') + ' (' + pilotSpreads[spreadIdx].title + ').';
+    showNotice('Sida ' + String(value).padStart(3, '0') + ' (' + pilotSpreads[spreadIdx].title + ').');
     return;
   }
   const bSpreads = editionSpreadsByBook[state.book] || editionSpreadsByBook.G01;
   const maxPage = bSpreads.length * 2;
   if (!Number.isInteger(value) || value < 1 || value > maxPage) {
-    root.querySelector('#oi-notice').textContent = 'Volym ' + state.book + ' omfattar folio 001–' + String(maxPage).padStart(3, '0') + '.';
+    showNotice('Volym ' + state.book + ' omfattar folio 001–' + String(maxPage).padStart(3, '0') + '.');
     return;
   }
   const spreadIdx = Math.floor((value - 1) / 2);
@@ -1914,7 +2253,7 @@ function goTo() {
   state.side = (value - 1) % 2;
   state.focusedTable = null;
   render();
-  root.querySelector('#oi-notice').textContent = 'Volym ' + state.book + ', sida ' + String(value).padStart(3, '0') + ' (' + bSpreads[spreadIdx].title + ').';
+  showNotice('Volym ' + state.book + ', sida ' + String(value).padStart(3, '0') + ' (' + bSpreads[spreadIdx].title + ').');
 }
 
 root.querySelector('#oi-go').addEventListener('click', goTo);
@@ -1969,77 +2308,207 @@ function applyHashState() {
   const rawHash = window.location.hash.replace(/^#/, '');
   if (!rawHash) return false;
   const params = new URLSearchParams(rawHash);
-  if (params.get('view')) state.view = params.get('view');
-  if (params.get('readMode')) state.readMode = params.get('readMode');
-  if (params.get('book') && editionSpreadsByBook[params.get('book')]) {
-    state.book = params.get('book');
-  }
-  if (params.get('mode')) {
-    state.mode = params.get('mode');
+  const notices = [];
+
+  // F25: Strikt validering av view mot giltiga vyer
+  const validViews = ['home', 'shelf', 'reader'];
+  const viewParam = params.get('view');
+  if (viewParam) {
+    if (validViews.includes(viewParam)) {
+      state.view = viewParam;
+    } else {
+      notices.push('Okänd vy "' + viewParam + '". Återgick till startvyn.');
+      state.view = 'home';
+    }
+  } else if (params.get('book') || params.get('article') || params.get('folio')) {
+    state.view = 'reader';
   }
 
+  // F25: Strikt validering av readMode
+  const validReadModes = ['spread', 'single', 'flow'];
+  const rmParam = params.get('readMode');
+  if (rmParam) {
+    if (validReadModes.includes(rmParam)) {
+      state.readMode = rmParam;
+    } else {
+      state.readMode = 'spread';
+    }
+  }
+
+  // F25: Strikt validering av mode
+  const validModes = ['edition', 'pilot', 'reference'];
+  const modeParam = params.get('mode');
+  if (modeParam) {
+    if (validModes.includes(modeParam)) {
+      state.mode = modeParam;
+    } else {
+      state.mode = 'edition';
+    }
+  } else if (params.get('book') || params.get('article') || params.get('folio')) {
+    state.mode = 'edition';
+  }
+
+  // F25: Strikt validering av bok-ID mot de 14 giltiga volymerna
+  const bookParam = params.get('book');
+  if (bookParam) {
+    if (editionSpreadsByBook[bookParam]) {
+      state.book = bookParam;
+    } else {
+      notices.push('Volym "' + bookParam + '" finns inte i biblioteket. Visar volym G01.');
+      state.book = 'G01';
+    }
+  }
+
+  // F25: Strikt validering av artikel-ID
   const artId = params.get('article');
   if (artId) {
     const art = articleById.get(artId);
     if (art) {
       state.book = art.bookId;
+    } else {
+      notices.push('Artikeln "' + artId + '" hittades inte.');
     }
   }
 
-  const folioVal = params.get('folio') ? Number(params.get('folio')) : null;
+  const subSpreadParam = params.get('sub') ? parseInt(params.get('sub'), 10) : 1;
+
+  // F25: Strikt validering och heltalskontroll av folio
+  const folioRaw = params.get('folio');
+  let folioVal = null;
+  if (folioRaw !== null && folioRaw !== '') {
+    const parsed = parseInt(folioRaw, 10);
+    if (Number.isInteger(parsed)) {
+      folioVal = parsed;
+    } else {
+      notices.push('Sidnummer "' + folioRaw + '" är inte giltigt.');
+    }
+  }
 
   loadBookData(state.book, () => {
     const bSpreads = editionSpreadsByBook[state.book] || editionSpreadsByBook.G01;
-    if (state.mode === 'pilot' && folioVal !== null) {
-      if (folioVal >= 24 && folioVal <= 107) {
+    const maxFolio = bSpreads.length * 2;
+
+    if (state.mode === 'pilot') {
+      if (folioVal !== null) {
+        if (folioVal < 24) {
+          notices.push('Folio ' + folioVal + ' ligger före pilotutgåvan (folio 024–107). Visar folio 024.');
+          folioVal = 24;
+        } else if (folioVal > 107) {
+          notices.push('Folio ' + folioVal + ' överstiger pilotutgåvan (folio 024–107). Visar folio 107.');
+          folioVal = 107;
+        }
         state.view = 'reader';
         state.pilotIndex = Math.floor((folioVal - 24) / 2);
         state.side = folioVal % 2;
       }
-    } else if (folioVal !== null) {
-      if (folioVal >= 1 && folioVal <= bSpreads.length * 2) {
+    } else if (state.mode === 'edition') {
+      if (folioVal !== null) {
+        if (folioVal < 1) {
+          notices.push('Folio ' + folioVal + ' är ogiltigt. Visar folio 001 i volym ' + state.book + '.');
+          folioVal = 1;
+        } else if (folioVal > maxFolio) {
+          notices.push('Folio ' + folioVal + ' överstiger volym ' + state.book + 's omfång (' + maxFolio + ' sidor). Visar sista uppslaget.');
+          folioVal = maxFolio;
+        }
         state.view = 'reader';
-        state.mode = 'edition';
         state.editionSpreadIndex = Math.floor((folioVal - 1) / 2);
         state.side = (folioVal - 1) % 2;
-      }
-    } else if (artId) {
-      const edIdx = bSpreads.findIndex(s => s.articleId === artId);
-      if (edIdx >= 0) {
-        state.view = 'reader';
-        state.mode = 'edition';
-        state.editionSpreadIndex = edIdx;
-        state.side = 0;
+      } else if (artId) {
+        const targetSub = Number.isInteger(subSpreadParam) && subSpreadParam > 0 ? subSpreadParam : 1;
+        let edIdx = bSpreads.findIndex(s => s.articleId === artId && s.articleSpreadIndex === targetSub);
+        if (edIdx < 0) edIdx = bSpreads.findIndex(s => s.articleId === artId);
+        if (edIdx >= 0) {
+          state.view = 'reader';
+          state.editionSpreadIndex = edIdx;
+          state.side = 0;
+        }
       }
     }
     render();
+    if (notices.length > 0) {
+      showNotice(notices.join(' '));
+    }
   });
   return true;
 }
 
 window.addEventListener('hashchange', () => applyHashState());
 
+// F24: Robust tangentbordsnavigering och modaltillstånd
 document.addEventListener('keydown', e => {
-  if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+  // 1. Modifier-tangenter ska inte trigga sidbläddring (F24)
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+  // 2. Escape stänger översta lagret (F24)
   if (e.key === 'Escape') {
     if (state.focusedTable) {
-      state.focusedTable = null;
-      renderFocusedTableDrawer();
+      e.preventDefault();
+      closeFocusedTableModal();
       return;
     }
     const tocPanel = root.querySelector('#oi-toc');
     if (tocPanel && !tocPanel.hidden) {
+      e.preventDefault();
       tocPanel.hidden = true;
-      root.querySelector('#oi-toggle').setAttribute('aria-expanded', 'false');
-      root.querySelector('#oi-toggle').textContent = panel.hidden ? 'Innehåll ↓' : 'Innehåll ↑';
+      const toggleBtn = root.querySelector('#oi-toggle');
+      if (toggleBtn) {
+        toggleBtn.setAttribute('aria-expanded', 'false');
+        toggleBtn.textContent = 'Innehåll ↓';
+        toggleBtn.focus();
+      }
+      return;
     }
     return;
   }
+
+  // 3. Om modal är öppen: hantera fokusfälla (Tab) och blockera all sidbläddring (F23 & F24)
+  if (state.focusedTable) {
+    if (e.key === 'Tab') {
+      const dialog = root.querySelector('.oi-modal-dialog');
+      if (dialog) {
+        const focusables = Array.from(dialog.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])')).filter(el => !el.disabled && el.offsetParent !== null);
+        if (focusables.length > 0) {
+          const first = focusables[0];
+          const last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+          } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+          }
+        }
+      }
+    }
+    if (['ArrowLeft', 'ArrowRight', 'PageUp', 'PageDown', 'Home', 'End'].includes(e.key)) {
+      return;
+    }
+  }
+
+  // 4. Ignorera bläddring om fokus är i formulärelement eller redigerbart element (F24)
+  const activeEl = document.activeElement;
+  const isInput = activeEl && (
+    activeEl.tagName === 'INPUT' ||
+    activeEl.tagName === 'TEXTAREA' ||
+    activeEl.tagName === 'SELECT' ||
+    activeEl.isContentEditable
+  );
+  if (isInput) return;
+
+  // 5. Ignorera bläddring om TOC är öppen (F24)
+  const tocPanel = root.querySelector('#oi-toc');
+  if (tocPanel && !tocPanel.hidden && ['ArrowLeft', 'ArrowRight', 'PageUp', 'PageDown'].includes(e.key)) {
+    return;
+  }
+
+  // 6. Säker bläddring med piltangenter i normalläge (F24)
   if (state.view === 'reader') {
-    if (e.key === 'ArrowLeft') {
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+      e.preventDefault();
       const prevBtn = root.querySelector('#oi-prev');
       if (prevBtn && !prevBtn.disabled) prevBtn.click();
-    } else if (e.key === 'ArrowRight') {
+    } else if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+      e.preventDefault();
       const nextBtn = root.querySelector('#oi-next');
       if (nextBtn && !nextBtn.disabled) nextBtn.click();
     }
