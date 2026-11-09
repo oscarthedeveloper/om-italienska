@@ -1,6 +1,6 @@
 {
   "schemaId": "OM-ITALIENSKA-CANONICAL-SCHEMA-2.0",
-  "buildId": "OI-CANONICAL-A1-bd64276e916f",
+  "buildId": "OI-CANONICAL-A1-91ecb8c1bb6c",
   "bookId": "G01",
   "editionId": "G01-1.0",
   "title": "Att läsa italienska",
@@ -83,7 +83,7 @@
     "visualReview": "not-run",
     "linguisticReview": "reopened"
   },
-  "contentHash": "75af954d4ce2647c01f10596e83ca29414f4eaf634f9c49c8f053007c0b78293",
+  "contentHash": "dffe1d5c83eedf073a1c641b2038c2f63f91d5e12bb4042d0a79ee267b201eb8",
   "articles": [
     {
       "articleId": "IT-MET-01",
@@ -714,13 +714,13 @@
           "claimIds": [
             "IT-MET-01-C001"
           ],
-          "italian": "Egli non disse nulla (standard letterario) vs Lui non ha detto niente (neostandard parlato).",
-          "swedish": "Han sade ingenting (litterär standard) vs Han sade ingenting (talad neostandard).",
+          "italian": "Egli non disse alcunché (Standard letterario) vs Lui non ha detto niente (Neostandard comune).",
+          "swedish": "Han sade ingenting (litterär standard) vs Han sade ingenting (vardaglig neostandard).",
           "analysis": "Visar dimensionen diafasisk och diamesisk variation i italienskan enligt Berrutos arkitektur.",
           "context": "Registerkontrast mellan traditionell skriftspråksnorm och modern neostandard.",
           "register": "standard",
           "sourceId": "SRC-BERRUTO-1987",
-          "contentHash": "ee6b661a18fc01696b9f748d41e4267f9cbc9a6d84d3b251dcb2ac36428e84ff"
+          "contentHash": "99cfab29625751ecc32f6501e901432703615ec4737a456e40f648f1378957d7"
         },
         {
           "exampleId": "IT-MET-01-EX002",
@@ -848,10 +848,10 @@
         "canonicalSource": "authored-mdx-section-3",
         "authoredPrimaryItalian": "Egli non disse alcunché (Standard letterario) vs Lui non ha detto niente (Neostandard comune).",
         "firstStructuredExampleId": "IT-MET-01-EX001",
-        "firstStructuredItalian": "Egli non disse nulla (standard letterario) vs Lui non ha detto niente (neostandard parlato).",
-        "note": "MDX Sektion 3 använder \"Egli non disse alcunché\" och analyserar uttryckligen \"alcunché\" i den sociolingvistiska analysen; JSON-posten IT-MET-01-EX001 hade \"nulla\". Den författade MDX-lydelsen är vald som kanonisk."
+        "firstStructuredItalian": "Egli non disse alcunché (Standard letterario) vs Lui non ha detto niente (Neostandard comune).",
+        "note": "MDX Sektion 3 använder \"Egli non disse alcunché\" och analyserar uttryckligen \"alcunché\" i den sociolingvistiska analysen; JSON-posten IT-MET-01-EX001 är harmoniserad med MDX till \"alcunché\"."
       },
-      "contentHash": "929f038c25b155f1237b88778747958dc90740b7348b3b22c3af943933381925"
+      "contentHash": "9a38fea60df5308ccfbae999bcd9ba3ec485a5c498aba5bf6d3e947cdd13579f"
     },
     {
       "articleId": "IT-MET-02",

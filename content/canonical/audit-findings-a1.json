@@ -1,7 +1,7 @@
 {
-  "buildId": "OI-CANONICAL-A1-bd64276e916f",
+  "buildId": "OI-CANONICAL-A1-91ecb8c1bb6c",
   "stage": "A1",
-  "generatedAt": "2026-11-09T13:09:20.449Z",
+  "generatedAt": "2026-11-09T18:43:29.093Z",
   "summary": "Spårbar redovisning av schemaadaptrar, grafemkonverteringar, exempelavvikelser och sakkontrollflaggor identifierade i A1.",
   "claimAdapterSummary": {
     "totalClaimsNormalized": 1122,
@@ -69,8 +69,8 @@
       "articleId": "IT-MET-01",
       "exampleId": "IT-MET-01-EX001",
       "authoredMdx": "Egli non disse alcunché (Standard letterario) vs Lui non ha detto niente (Neostandard comune).",
-      "structuredJson": "Egli non disse nulla (standard letterario) vs Lui non ha detto niente (neostandard parlato).",
-      "resolution": "MDX Sektion 3 använder \"Egli non disse alcunché\" och analyserar uttryckligen \"alcunché\" i den sociolingvistiska analysen; JSON-posten IT-MET-01-EX001 hade \"nulla\". Den författade MDX-lydelsen är vald som kanonisk."
+      "structuredJson": "Egli non disse alcunché (Standard letterario) vs Lui non ha detto niente (Neostandard comune).",
+      "resolution": "MDX Sektion 3 använder \"Egli non disse alcunché\" och analyserar uttryckligen \"alcunché\" i den sociolingvistiska analysen; JSON-posten IT-MET-01-EX001 är harmoniserad med MDX till \"alcunché\"."
     }
   ],
   "linguisticAuditFlags": [

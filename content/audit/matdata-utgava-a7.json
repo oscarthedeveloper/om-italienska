@@ -1,0 +1,280 @@
+{
+  "timestamp": "2026-11-09T18:44:02.580Z",
+  "structuralIntegrity": {
+    "14 volymer i register och utgåvemanifest": {
+      "name": "14 volymer i register och utgåvemanifest",
+      "passed": true,
+      "details": {
+        "expected": 14,
+        "actual": 14
+      }
+    },
+    "Samtliga 396 artiklar paginerade": {
+      "name": "Samtliga 396 artiklar paginerade",
+      "passed": true,
+      "details": {
+        "expected": 396,
+        "actual": 396
+      }
+    },
+    "Dynamiskt sidantal (1 597 uppslag / 3 194 sidor)": {
+      "name": "Dynamiskt sidantal (1 597 uppslag / 3 194 sidor)",
+      "passed": true,
+      "details": {
+        "expectedSpreads": 1597,
+        "actualSpreads": 1597,
+        "expectedPages": 3194,
+        "actualPages": 3194
+      }
+    },
+    "100% innehållstäckning (3 961 sektioner bevarade)": {
+      "name": "100% innehållstäckning (3 961 sektioner bevarade)",
+      "passed": true,
+      "details": {
+        "sectionsPreserved": 3961
+      }
+    }
+  },
+  "linguisticReview": {
+    "IT-NOM-02: collega är korrekt klassificerad under ändelsetyp -a": {
+      "name": "IT-NOM-02: collega är korrekt klassificerad under ändelsetyp -a",
+      "passed": true,
+      "details": {
+        "collegaRow": [
+          "**-a (övriga)**",
+          "*il collega*",
+          "*la collega*",
+          "*i colleghi*",
+          "*le colleghe*"
+        ]
+      }
+    },
+    "IT-NOM-02: Kärnregel har preciserat källstöd och korrekt ordklassificering": {
+      "name": "IT-NOM-02: Kärnregel har preciserat källstöd och korrekt ordklassificering",
+      "passed": true,
+      "details": {
+        "coreRuleSnippet": "**Kärnregel:**\n1. **Morfologisk motion:** När ett substantiv refererar till en mänsklig person anpassas formen oftast efter personens kön:\n   - Ord på *-o* blir *-a* (*il ragazzo* $\\rightarrow$ *la ragazza*, *il maestro*"
+      }
+    },
+    "IT-MET-01: Källsynkning mellan MDX och JSON-exempel (alcunché harmoniserat)": {
+      "name": "IT-MET-01: Källsynkning mellan MDX och JSON-exempel (alcunché harmoniserat)",
+      "passed": true,
+      "details": {
+        "jsonExample": "Egli non disse alcunché (Standard letterario) vs Lui non ha detto niente (Neostandard comune).",
+        "canonicalExample": "Egli non disse alcunché (Standard letterario) vs Lui non ha detto niente (Neostandard comune)."
+      }
+    }
+  },
+  "userFlow": {
+    "Startsida: Aktiv och korrekt strukturerad med 4 ingångar": {
+      "name": "Startsida: Aktiv och korrekt strukturerad med 4 ingångar",
+      "passed": true,
+      "details": {
+        "homeVisible": true,
+        "shelfHidden": true,
+        "readerHidden": true,
+        "title": "Ett bibliotek av italienska former, betydelser och sammanhang",
+        "entryCardCount": 4
+      }
+    },
+    "Bokhylla: Visar samtliga 14 bokvolymer med omslag": {
+      "name": "Bokhylla: Visar samtliga 14 bokvolymer med omslag",
+      "passed": true,
+      "details": {
+        "shelfVisible": true,
+        "volumeCards": 14,
+        "hash": "#view=shelf"
+      }
+    },
+    "Läsare: Öppnar bok (G03) i bokvy med korrekt folio": {
+      "name": "Läsare: Öppnar bok (G03) i bokvy med korrekt folio",
+      "passed": true,
+      "details": {
+        "readerVisible": true,
+        "curFolio": "005–006",
+        "caption": "G03-S0003 · Del 1 · PRO: Pronomen och anafor (12 kapitel) · Layout L04+L03",
+        "spreadElements": 2
+      }
+    },
+    "Innehållsförteckning & Delningsknapp: Navigerar till IT-CLI-07 och genererar delningshash": {
+      "name": "Innehållsförteckning & Delningsknapp: Navigerar till IT-CLI-07 och genererar delningshash",
+      "passed": true,
+      "details": {
+        "caption": "G03-S0077 · IT-CLI-07 · Ne som partitiv (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "curFolio": "153–154",
+        "tocHidden": false,
+        "hash": "#view=reader&mode=edition&book=G03&edition=G03-1.0&folio=153&article=IT-CLI-07&readMode=spread"
+      }
+    },
+    "Delningslänk och omladdning: Återskapar exakt position och läsläge": {
+      "name": "Delningslänk och omladdning: Återskapar exakt position och läsläge",
+      "passed": true,
+      "details": {
+        "savedHash": "#view=reader&mode=edition&book=G03&edition=G03-1.0&folio=153&article=IT-CLI-07&readMode=spread",
+        "reloadedHash": "#view=reader&mode=edition&book=G03&edition=G03-1.0&folio=153&article=IT-CLI-07&readMode=spread",
+        "curFolio": "153–154"
+      }
+    }
+  },
+  "volumeGeometrySweep": [
+    {
+      "name": "G01: G01 Fonetik & Grundlära (IT-MET-01)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "007–008",
+        "caption": "G01-S0004 · IT-MET-01 · Grammatikans omfattning och läsvägar (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "G02: G02 Substantiv (IT-NOM-02)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "017–018",
+        "caption": "G02-S0009 · IT-NOM-02 · Genus hos personbeteckningar (II: Paradigm & böjningsmönster) · Layout L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "G03: G03 Klitika (IT-CLI-02)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "115–116",
+        "caption": "G03-S0058 · IT-CLI-02 · Klitikernas kombinationsmatris (II: Paradigm & böjningsmönster) · Layout L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "G04: G04 Adjektiv (IT-ADJ-01)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "203–204",
+        "caption": "G02-S0102 · IT-ADJ-01 · Adjektivens böjningsklasser (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "G05: G05 Modus (IT-MOD-07)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "199–200",
+        "caption": "G05-S0100 · IT-MOD-07 · Indikativ–congiuntivo-växling (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "G06: G06 Si passivt/impersonellt (IT-SI-02)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "013–014",
+        "caption": "G06-S0007 · IT-SI-02 · Reciprokt si (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "G07: G07 Konjunktioner (IT-CON-01)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "013–014",
+        "caption": "G07-S0007 · IT-PRE-01 · Prepositionssystemets struktur (IV: Textanalys, svensk kontrast & övning) · Layout L06+L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "G08: G08 Syntax (IT-SYN-07)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "055–056",
+        "caption": "G08-S0028 · IT-SYN-07 · Vänsterdislokation (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "G09: G09 Prepositioner (IT-PRE-01)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "007–008",
+        "caption": "G07-S0004 · IT-PRE-01 · Prepositionssystemets struktur (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "G10: G10 Infinitiver (IT-INF-01)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "257–258",
+        "caption": "G06-S0129 · IT-INF-01 · Infinitivens former och funktioner (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "G11: G11 Diskurspartiklar (IT-DIS-01)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "095–096",
+        "caption": "G10-S0048 · IT-DIS-01 · Textbindning och referenskedjor (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "V01: V01 Ordbildning (IT-LEX-01)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "095–096",
+        "caption": "V01-S0048 · IT-VAR-12 · Variationens evidensregister (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "H01: H01 Historisk språkutveckling (IT-HIS-01)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "007–008",
+        "caption": "H01-S0004 · IT-HIS-01 · Från latin till italienska (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "hasHorizontalScroll": false
+      }
+    },
+    {
+      "name": "R01: R01 Referens- och textanalys (IT-REF-08)",
+      "passed": true,
+      "details": {
+        "pageCount": 2,
+        "maxOverflow": 0,
+        "curFolio": "063–064",
+        "caption": "R01-S0032 · IT-REF-08 · Fullständigt analyserade moderna texter (I: Tes, situation & kärnregel) · Layout L07+L05",
+        "hasHorizontalScroll": false
+      }
+    }
+  ],
+  "summary": {
+    "totalTests": 26,
+    "passed": 26,
+    "failed": 0
+  }
+}

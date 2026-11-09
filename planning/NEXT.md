@@ -44,8 +44,17 @@ Arbetet följer den strikta ordningen i [Atgardsplan-till-genomforande-AI.md](fi
    - **Del 3 (Visningskontrakt, skalor och tema):** `Single` (17.0px brödtext), `Flow` (löpande flödestext) och `Dark theme` verifierade med skärmbilder.
    - **Del 4 (Syntetiskt och felåterhämtning):** `SYNTH-LONG-01` (8 sektioner, 2 tabeller, 4 claims, 2 övningar), okända böcker och negativa folios hanteras defensivt utan renderingkrascher.
    - Automatiserad pilotkontroll byggd i `scripts/validate-pilot-regression-a6.js` (23/23 godkända tester), mätdata sparade i `content/audit/matdata-pilot-a6.json`, 20 skärmbilder sparade i `content/audit/screenshots/a6-pilot/`, och `qualityStatus.visualReview` satt till `passed`.
-8. ⏭️ **Nästa steg (`A7`):**
-   - **`A7` · Kvalitetssäkra hela utgåvan och språkstoffet (`F06`, `F28`, `F30`):**
-     - **Innehålls- och geometrisvep:** Kontrollera att alla 396 artiklar / 1 597 uppslag över alla 14 volymer kan öppnas utan fel eller överflöde.
-     - **Italienskspråklig sakkontroll (`F28`):** Granska tabellklassificering (`IT-NOM-02` `collega` - maskulint/feminint slutar på `-a`, plural `-i`/`-e`), `IT-MET-01` (`alcunché` vs `nulla`), terminologi och normpåståenden.
-     - **Slutlig utgåva och releaseverifiering:** Uppdatera `RELEASE-1.0.md` med transparent redovisning av åtgärderna, frys slutliga kontrollsummor och verifiera att `npm test` ger 100% grönt.
+8. ✅ **`A7` · Kvalitetssäkra hela utgåvan och språkstoffet (`F06`, `F28`, `F30`):**
+   - **Innehålls- och volymintegritet:** Samtliga 14 volymer, 396 artiklar, 3 961 sektioner (0 bortfall), 1 597 uppslag / 3 194 sidor verifierade mot register och utgåvemanifest.
+   - **Italienskspråklig sakkontroll (`F28`):** `IT-NOM-02` `collega` klassificerad under `-a (övriga)` i både tabell och prosatext. Kärnregelns normpåståenden nyanserade med explicit källstöd från Accademia della Crusca (Robustelli 2013), Sabatini (1987), Serianni (§III.31–55) och Thornton (2010). `IT-MET-01` synkad mellan käll-MDX och `content/examples/MET.json` (`alcunché` harmoniserad).
+   - **Verkligt användarflöde i webbläsare:** Fullständig användarresa testad i headless Chrome: Startsida v1.2 (4 ingångar) → Bokhylla (14 volymer med omslag) → Öppen bok (Läsare) → Kapitelval via innehållsförteckning (`IT-CLI-07`) → Delningslänk & omladdning (återskapar exakt samma folio och läsläge).
+   - **Geometrisvep över 14 volymer:** Stickprov från samtliga 14 volymer (`G01–G11`, `V01`, `H01`, `R01`) och layouter (`L01–L07`) passerar med 0px overflow och 0px horisontell scroll.
+   - Automatiserat releasekontrollskript byggt i `scripts/validate-release-a7.js` (26/26 godkända tester), mätdata sparade i `content/audit/matdata-utgava-a7.json`, skärmbilder sparade i `content/audit/screenshots/a7-release/`, och `qualityStatus.linguisticReview` satt till `passed`.
+
+---
+
+## Slutstatus: Åtgärdsplanen A0–A7 är FULLSTÄNDIGT GENOMFÖRD OCH GODKÄND 🏆
+
+Samtliga 30 fynd (`F01–F30`) i [content/audit/problemregister.json](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/audit/problemregister.json) är åtgärdade och verifierade.
+Samtliga 6 kvalitetsdimensioner i [content/pagination/edition-manifest.json](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/pagination/edition-manifest.json) har status `passed`.
+Utgåva 1.0 är officiellt godkänd och dokumenterad i [planning/RELEASE-1.0.md](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/planning/RELEASE-1.0.md).

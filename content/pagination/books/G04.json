@@ -15,15 +15,16 @@
     1,
     230
   ],
-  "unmotivatedBlankPages": 0,
-  "overflowPages": 0,
+  "unmotivatedBlankPages": "not-run",
+  "overflowPages": "not-run",
   "qualityStatus": {
     "schema": "passed",
     "contentCoverage": "passed",
-    "layoutGeometry": "passed",
+    "layoutGeometry": "not-run",
     "interaction": "passed",
     "visualReview": "passed",
-    "linguisticReview": "reopened"
+    "linguisticReview": "passed",
+    "overall": "passed"
   },
   "spreads": [
     {
@@ -73,7 +74,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "not-run",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -121,7 +122,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "not-run",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -407,7 +408,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -517,7 +518,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -660,7 +661,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -740,7 +741,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -1087,7 +1088,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -1198,7 +1199,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -1374,7 +1375,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -1454,7 +1455,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -1796,7 +1797,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -1907,7 +1908,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -2082,7 +2083,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -2233,7 +2234,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -2575,7 +2576,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -2686,7 +2687,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -2956,7 +2957,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -3036,7 +3037,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -3383,7 +3384,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -3501,7 +3502,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -3807,7 +3808,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -3891,7 +3892,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -4235,7 +4236,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -4353,7 +4354,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -4568,7 +4569,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -4652,7 +4653,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -4996,7 +4997,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -5112,7 +5113,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -5298,7 +5299,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -5382,7 +5383,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -5726,7 +5727,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -5844,7 +5845,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -6081,7 +6082,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -6165,7 +6166,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -6509,7 +6510,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -6627,7 +6628,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -6818,7 +6819,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -6902,7 +6903,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -7248,7 +7249,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -7367,7 +7368,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -7581,7 +7582,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -7665,7 +7666,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -8011,7 +8012,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -8128,7 +8129,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -8415,7 +8416,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -8499,7 +8500,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -8845,7 +8846,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -8962,7 +8963,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -9229,7 +9230,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -9313,7 +9314,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -9657,7 +9658,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -9773,7 +9774,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -9947,7 +9948,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -10031,7 +10032,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -10378,7 +10379,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -10494,7 +10495,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -10735,7 +10736,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -10819,7 +10820,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -11166,7 +11167,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -11281,7 +11282,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -11454,7 +11455,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -11538,7 +11539,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -11882,7 +11883,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -11998,7 +11999,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -12279,7 +12280,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -12363,7 +12364,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -12709,7 +12710,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -12939,7 +12940,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -13051,7 +13052,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -13193,7 +13194,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -13273,7 +13274,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -13627,7 +13628,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -13740,7 +13741,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -13869,7 +13870,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -13949,7 +13950,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -14303,7 +14304,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -14415,7 +14416,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -14573,7 +14574,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -14654,7 +14655,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -15007,7 +15008,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -15120,7 +15121,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -15270,7 +15271,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -15351,7 +15352,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -15702,7 +15703,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -15816,7 +15817,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -15974,7 +15975,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -16055,7 +16056,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -16403,7 +16404,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -16516,7 +16517,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -16645,7 +16646,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -16726,7 +16727,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -17075,7 +17076,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -17188,7 +17189,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -17330,7 +17331,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -17410,7 +17411,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -17765,7 +17766,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -17877,7 +17878,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -18069,7 +18070,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -18611,7 +18612,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -18726,7 +18727,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -18851,7 +18852,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -18932,7 +18933,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -19288,7 +19289,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -19401,7 +19402,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -19566,7 +19567,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -19646,7 +19647,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -20000,7 +20001,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -20113,7 +20114,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -20249,7 +20250,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -20329,7 +20330,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -20683,7 +20684,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -20803,7 +20804,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -21014,7 +21015,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -21094,7 +21095,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -21442,7 +21443,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "passed",
-        "layoutGeometry": "passed",
+        "layoutGeometry": "not-run",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"

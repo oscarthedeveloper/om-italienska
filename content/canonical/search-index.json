@@ -1,6 +1,6 @@
 {
   "schemaId": "OM-ITALIENSKA-CANONICAL-SCHEMA-2.0",
-  "buildId": "OI-CANONICAL-A1-bd64276e916f",
+  "buildId": "OI-CANONICAL-A1-91ecb8c1bb6c",
   "originKind": "editorial-summary",
   "usagePolicy": "Sammanfattning av dokumentträdet för sökning, bokhylla och innehållsförteckning. Bokvyn ska alltid rendera det författade dokumentträdet.",
   "totalArticles": 396,
@@ -37,7 +37,7 @@
         "SRC-DARCHILLE-2010",
         "SRC-SERIANNI-1989"
       ],
-      "contentHash": "929f038c25b155f1237b88778747958dc90740b7348b3b22c3af943933381925"
+      "contentHash": "9a38fea60df5308ccfbae999bcd9ba3ec485a5c498aba5bf6d3e947cdd13579f"
     },
     {
       "articleId": "IT-MET-02",
@@ -1294,7 +1294,7 @@
         "SRC-CRUSCA-FEMMINILE-PROFESSIONI",
         "SRC-TRECCANI-GENERE"
       ],
-      "contentHash": "b3c83ae67b77913027f180a7c5d5425a732b7d57a9c316a0a2d9730082055624"
+      "contentHash": "ed1e5a752e337407c8e75f33d46be63381abad5f39c6eb9ce2bce72f10d1066b"
     },
     {
       "articleId": "IT-NOM-03",

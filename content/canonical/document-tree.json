@@ -1,8 +1,8 @@
 {
   "schemaId": "OM-ITALIENSKA-CANONICAL-SCHEMA-2.0",
-  "buildId": "OI-CANONICAL-A1-bd64276e916f",
+  "buildId": "OI-CANONICAL-A1-91ecb8c1bb6c",
   "stage": "A1 · En publiceringsmodell och explicita schemaadaptrar",
-  "generatedAt": "2026-11-09T13:09:20.449Z",
+  "generatedAt": "2026-11-09T18:43:29.093Z",
   "qualityStatus": {
     "schema": "passed",
     "contentCoverage": "canonical-100pct",
@@ -58,7 +58,7 @@
       "claimCount": 42,
       "exampleCount": 89,
       "exerciseCount": 42,
-      "contentHash": "75af954d4ce2647c01f10596e83ca29414f4eaf634f9c49c8f053007c0b78293",
+      "contentHash": "dffe1d5c83eedf073a1c641b2038c2f63f91d5e12bb4042d0a79ee267b201eb8",
       "canonicalFile": "content/canonical/books/G01.json"
     },
     {
@@ -80,7 +80,7 @@
       "claimCount": 169,
       "exampleCount": 182,
       "exerciseCount": 116,
-      "contentHash": "5d71ac9bfe6cc4e1c17d2d2a7913e0550262d02fc9115d771bbcc3ff8c540fbc",
+      "contentHash": "940425a277f6306579fc581fd927423484d88cbd59b6902ac90e66f8f4392422",
       "canonicalFile": "content/canonical/books/G02.json"
     },
     {
@@ -941,13 +941,13 @@
           "claimIds": [
             "IT-MET-01-C001"
           ],
-          "italian": "Egli non disse nulla (standard letterario) vs Lui non ha detto niente (neostandard parlato).",
-          "swedish": "Han sade ingenting (litterär standard) vs Han sade ingenting (talad neostandard).",
+          "italian": "Egli non disse alcunché (Standard letterario) vs Lui non ha detto niente (Neostandard comune).",
+          "swedish": "Han sade ingenting (litterär standard) vs Han sade ingenting (vardaglig neostandard).",
           "analysis": "Visar dimensionen diafasisk och diamesisk variation i italienskan enligt Berrutos arkitektur.",
           "context": "Registerkontrast mellan traditionell skriftspråksnorm och modern neostandard.",
           "register": "standard",
           "sourceId": "SRC-BERRUTO-1987",
-          "contentHash": "ee6b661a18fc01696b9f748d41e4267f9cbc9a6d84d3b251dcb2ac36428e84ff"
+          "contentHash": "99cfab29625751ecc32f6501e901432703615ec4737a456e40f648f1378957d7"
         },
         {
           "exampleId": "IT-MET-01-EX002",
@@ -1075,10 +1075,10 @@
         "canonicalSource": "authored-mdx-section-3",
         "authoredPrimaryItalian": "Egli non disse alcunché (Standard letterario) vs Lui non ha detto niente (Neostandard comune).",
         "firstStructuredExampleId": "IT-MET-01-EX001",
-        "firstStructuredItalian": "Egli non disse nulla (standard letterario) vs Lui non ha detto niente (neostandard parlato).",
-        "note": "MDX Sektion 3 använder \"Egli non disse alcunché\" och analyserar uttryckligen \"alcunché\" i den sociolingvistiska analysen; JSON-posten IT-MET-01-EX001 hade \"nulla\". Den författade MDX-lydelsen är vald som kanonisk."
+        "firstStructuredItalian": "Egli non disse alcunché (Standard letterario) vs Lui non ha detto niente (Neostandard comune).",
+        "note": "MDX Sektion 3 använder \"Egli non disse alcunché\" och analyserar uttryckligen \"alcunché\" i den sociolingvistiska analysen; JSON-posten IT-MET-01-EX001 är harmoniserad med MDX till \"alcunché\"."
       },
-      "contentHash": "929f038c25b155f1237b88778747958dc90740b7348b3b22c3af943933381925"
+      "contentHash": "9a38fea60df5308ccfbae999bcd9ba3ec485a5c498aba5bf6d3e947cdd13579f"
     },
     {
       "articleId": "IT-MET-02",
@@ -37996,7 +37996,7 @@
         "usagePolicy": "Endast för register, sökindex och översikter — får aldrig ersätta författad artikeltext i läsvyn."
       },
       "sourceFile": "content/articles/NOM/IT-NOM-02.mdx",
-      "sourceMdxSha256": "8e1c8d52c7c766ecee6698360a58811acc31740125bce6e9e0120a17bee1f0ea",
+      "sourceMdxSha256": "f482293360871e2c07b6d87468519e4698dafcb8c9eca9060332b97fda9b15f2",
       "sectionCount": 10,
       "blockCount": 33,
       "tableCount": 1,
@@ -38064,7 +38064,7 @@
           "sourceNode": "IT-NOM-02/IT-NOM-02-S02",
           "blockCount": 1,
           "tableCount": 0,
-          "contentHash": "a5ba0bc4354149346747a9176421921801833e76fd78557830e63db51484aca7",
+          "contentHash": "ad77ac2d0762e80c57d45f55b78029d6624a378015c9266ce6bfdbfe7ccb9e6f",
           "blocks": [
             {
               "articleId": "IT-NOM-02",
@@ -38074,10 +38074,10 @@
               "language": "sv+it",
               "originKind": "authored",
               "sourceNode": "IT-NOM-02/IT-NOM-02-S02/node-001",
-              "markdown": "**Kärnregel:**\n1. **Morfologisk motion:** När ett substantiv refererar till en mänsklig person anpassas formen oftast efter personens kön:\n   - Ord på *-o* blir *-a* (*il ragazzo* $\\rightarrow$ *la ragazza*, *il maestro* $\\rightarrow$ *la maestra*).\n   - Ord på *-e* blir *-a* (*il signore* $\\rightarrow$ *la signora*, *l'infermiere* $\\rightarrow$ *l'infermiera*).\n   - Agentivsuffixet *-tore* blir regelbundet *-trice* (*l'attore* $\\rightarrow$ *l'attrice*, *lo scrittore* $\\rightarrow$ *la scrittrice*, *il direttore* $\\rightarrow$ *la direttrice*).\n   - Augmentativliknande *-one* blir *-ona* (*il burlone* $\\rightarrow$ *la burlona*).\n2. **Gemensamt genus (*nomi di genere comune*):** Substantiv på *-ista* (*il/la farmacista*), *-cida* (*il/la suicida*), partisiper på *-nte* (*il/la cantante*, *il/la docente*) samt vissa ord på *-e* (*il/la collega*, *il/la nipote*) ändrar inte form i singularis; könet markeras uteslutande genom determinanter och adjektivkongruens.\n3. **Moderna yrkestitlar och ämbeten:** Enligt officiella rekommendationer (Accademia della Crusca, Sabatini-rapporten) används reguljär motion med slutet på *-a* för kvinnliga ämbetsinnehavare: *la ministra*, *la sindaca*, *l'avvocata*, *la rettrice*, *la magistrata*. Användning av maskulin form med feminin artikel (*\\*la ministro*) eller pejorativa suffix som *-essa* (*\\*la ministressa*) avråds bestämt i formellt språkbruk.",
-              "text": "Kärnregel:1. Morfologisk motion: När ett substantiv refererar till en mänsklig person anpassas formen oftast efter personens kön: - Ord på -o blir -a (il ragazzo → la ragazza, il maestro → la maestra). - Ord på -e blir -a (il signore → la signora, l'infermiere → l'infermiera). - Agentivsuffixet -tore blir regelbundet -trice (l'attore → l'attrice, lo scrittore → la scrittrice, il direttore → la direttrice). - Augmentativliknande -one blir -ona (il burlone → la burlona).2. *Gemensamt genus (nomi di genere comune): Substantiv på -ista (il/la farmacista), -cida (il/la suicida), partisiper på -nte (il/la cantante, il/la docente) samt vissa ord på -e (il/la collega, il/la nipote*) ändrar inte form i singularis; könet markeras uteslutande genom determinanter och adjektivkongruens.3. Moderna yrkestitlar och ämbeten: Enligt officiella rekommendationer (Accademia della Crusca, Sabatini-rapporten) används reguljär motion med slutet på -a för kvinnliga ämbetsinnehavare: la ministra, la sindaca, l'avvocata, la rettrice, la magistrata. Användning av maskulin form med feminin artikel (*la ministro) eller pejorativa suffix som -essa (*la ministressa) avråds bestämt i formellt språkbruk.",
-              "html": "<blockquote class=\"oi-core-quote\" data-block-id=\"IT-NOM-02-S02-Q01\"><strong>Kärnregel:</strong><br/>1. <strong>Morfologisk motion:</strong> När ett substantiv refererar till en mänsklig person anpassas formen oftast efter personens kön:<br/>   - Ord på <em lang=\"it\">-o</em> blir <em lang=\"it\">-a</em> (<em lang=\"it\">il ragazzo</em> → <em lang=\"it\">la ragazza</em>, <em lang=\"it\">il maestro</em> → <em lang=\"it\">la maestra</em>).<br/>   - Ord på <em lang=\"it\">-e</em> blir <em lang=\"it\">-a</em> (<em lang=\"it\">il signore</em> → <em lang=\"it\">la signora</em>, <em lang=\"it\">l'infermiere</em> → <em lang=\"it\">l'infermiera</em>).<br/>   - Agentivsuffixet <em lang=\"it\">-tore</em> blir regelbundet <em lang=\"it\">-trice</em> (<em lang=\"it\">l'attore</em> → <em lang=\"it\">l'attrice</em>, <em lang=\"it\">lo scrittore</em> → <em lang=\"it\">la scrittrice</em>, <em lang=\"it\">il direttore</em> → <em lang=\"it\">la direttrice</em>).<br/>   - Augmentativliknande <em lang=\"it\">-one</em> blir <em lang=\"it\">-ona</em> (<em lang=\"it\">il burlone</em> → <em lang=\"it\">la burlona</em>).<br/>2. *<em lang=\"it\">Gemensamt genus (</em>nomi di genere comune<em lang=\"it\">):</em><em> Substantiv på </em>-ista<em lang=\"it\"> (</em>il/la farmacista<em lang=\"it\">), </em>-cida<em lang=\"it\"> (</em>il/la suicida<em>), partisiper på </em>-nte<em lang=\"it\"> (</em>il/la cantante<em lang=\"it\">, </em>il/la docente<em>) samt vissa ord på </em>-e<em lang=\"it\"> (</em>il/la collega<em lang=\"it\">, </em>il/la nipote*) ändrar inte form i singularis; könet markeras uteslutande genom determinanter och adjektivkongruens.<br/>3. <strong>Moderna yrkestitlar och ämbeten:</strong> Enligt officiella rekommendationer (Accademia della Crusca, Sabatini-rapporten) används reguljär motion med slutet på <em lang=\"it\">-a</em> för kvinnliga ämbetsinnehavare: <em lang=\"it\">la ministra</em>, <em lang=\"it\">la sindaca</em>, <em lang=\"it\">l'avvocata</em>, <em lang=\"it\">la rettrice</em>, <em lang=\"it\">la magistrata</em>. Användning av maskulin form med feminin artikel (*<em lang=\"it\">la ministro</em>) eller pejorativa suffix som <em lang=\"it\">-essa</em> (*<em lang=\"it\">la ministressa</em>) avråds bestämt i formellt språkbruk.</blockquote>",
-              "contentHash": "c64a03e58846fc909260351669204f1ea0628a72a308f694eda8f6a9b836139e"
+              "markdown": "**Kärnregel:**\n1. **Morfologisk motion:** När ett substantiv refererar till en mänsklig person anpassas formen oftast efter personens kön:\n   - Ord på *-o* blir *-a* (*il ragazzo* $\\rightarrow$ *la ragazza*, *il maestro* $\\rightarrow$ *la maestra*).\n   - Ord på *-e* blir *-a* (*il signore* $\\rightarrow$ *la signora*, *l'infermiere* $\\rightarrow$ *l'infermiera*).\n   - Agentivsuffixet *-tore* blir regelbundet *-trice* (*l'attore* $\\rightarrow$ *l'attrice*, *lo scrittore* $\\rightarrow$ *la scrittrice*, *il direttore* $\\rightarrow$ *la direttrice*).\n   - Augmentativliknande *-one* blir *-ona* (*il burlone* $\\rightarrow$ *la burlona*).\n2. **Gemensamt genus (*nomi di genere comune*):** Substantiv på *-ista* (*il/la farmacista*), *-cida* (*il/la suicida*), partisiper på *-nte* (*il/la cantante*, *il/la docente*), ord på *-a* (*il/la collega*) samt ord på *-e* (*il/la nipote*, *il/la custode*) ändrar inte form i singularis; könet markeras uteslutande genom determinanter och adjektivkongruens.\n3. **Moderna yrkestitlar och ämbeten:** Enligt officiella språkvårdsrekommendationer från *Accademia della Crusca* (Robustelli 2013) och *Presidenza del Consiglio* (Sabatini 1987) rekommenderas reguljär motion med slutet på *-a* för kvinnliga ämbetsinnehavare (*la ministra*, *la sindaca*, *l'avvocata*, *la rettrice*, *la magistrata*). Även om viss variation förekommer i praktiken (där en del företrädare av tradition eller politisk preferens väljer maskulin form, t.ex. *il Presidente del Consiglio*), avråder ledande språkvårdsinstitutioner från hybrider med feminin artikel till maskulin ändelse (*\\*la ministro*) och från nya bildningar med suffixet *-essa* (*\\*la ministressa*).",
+              "text": "Kärnregel:1. Morfologisk motion: När ett substantiv refererar till en mänsklig person anpassas formen oftast efter personens kön: - Ord på -o blir -a (il ragazzo → la ragazza, il maestro → la maestra). - Ord på -e blir -a (il signore → la signora, l'infermiere → l'infermiera). - Agentivsuffixet -tore blir regelbundet -trice (l'attore → l'attrice, lo scrittore → la scrittrice, il direttore → la direttrice). - Augmentativliknande -one blir -ona (il burlone → la burlona).2. *Gemensamt genus (nomi di genere comune): Substantiv på -ista (il/la farmacista), -cida (il/la suicida), partisiper på -nte (il/la cantante, il/la docente), ord på -a (il/la collega) samt ord på -e (il/la nipote, il/la custode*) ändrar inte form i singularis; könet markeras uteslutande genom determinanter och adjektivkongruens.3. Moderna yrkestitlar och ämbeten: Enligt officiella språkvårdsrekommendationer från Accademia della Crusca (Robustelli 2013) och Presidenza del Consiglio (Sabatini 1987) rekommenderas reguljär motion med slutet på -a för kvinnliga ämbetsinnehavare (la ministra, la sindaca, l'avvocata, la rettrice, la magistrata). Även om viss variation förekommer i praktiken (där en del företrädare av tradition eller politisk preferens väljer maskulin form, t.ex. il Presidente del Consiglio), avråder ledande språkvårdsinstitutioner från hybrider med feminin artikel till maskulin ändelse (*la ministro) och från nya bildningar med suffixet -essa (*la ministressa).",
+              "html": "<blockquote class=\"oi-core-quote\" data-block-id=\"IT-NOM-02-S02-Q01\"><strong>Kärnregel:</strong><br/>1. <strong>Morfologisk motion:</strong> När ett substantiv refererar till en mänsklig person anpassas formen oftast efter personens kön:<br/>   - Ord på <em lang=\"it\">-o</em> blir <em lang=\"it\">-a</em> (<em lang=\"it\">il ragazzo</em> → <em lang=\"it\">la ragazza</em>, <em lang=\"it\">il maestro</em> → <em lang=\"it\">la maestra</em>).<br/>   - Ord på <em lang=\"it\">-e</em> blir <em lang=\"it\">-a</em> (<em lang=\"it\">il signore</em> → <em lang=\"it\">la signora</em>, <em lang=\"it\">l'infermiere</em> → <em lang=\"it\">l'infermiera</em>).<br/>   - Agentivsuffixet <em lang=\"it\">-tore</em> blir regelbundet <em lang=\"it\">-trice</em> (<em lang=\"it\">l'attore</em> → <em lang=\"it\">l'attrice</em>, <em lang=\"it\">lo scrittore</em> → <em lang=\"it\">la scrittrice</em>, <em lang=\"it\">il direttore</em> → <em lang=\"it\">la direttrice</em>).<br/>   - Augmentativliknande <em lang=\"it\">-one</em> blir <em lang=\"it\">-ona</em> (<em lang=\"it\">il burlone</em> → <em lang=\"it\">la burlona</em>).<br/>2. *<em lang=\"it\">Gemensamt genus (</em>nomi di genere comune<em lang=\"it\">):</em><em> Substantiv på </em>-ista<em lang=\"it\"> (</em>il/la farmacista<em lang=\"it\">), </em>-cida<em lang=\"it\"> (</em>il/la suicida<em>), partisiper på </em>-nte<em lang=\"it\"> (</em>il/la cantante<em lang=\"it\">, </em>il/la docente<em>), ord på </em>-a<em lang=\"it\"> (</em>il/la collega<em>) samt ord på </em>-e<em lang=\"it\"> (</em>il/la nipote<em lang=\"it\">, </em>il/la custode*) ändrar inte form i singularis; könet markeras uteslutande genom determinanter och adjektivkongruens.<br/>3. <strong>Moderna yrkestitlar och ämbeten:</strong> Enligt officiella språkvårdsrekommendationer från <em lang=\"it\">Accademia della Crusca</em> (Robustelli 2013) och <em lang=\"it\">Presidenza del Consiglio</em> (Sabatini 1987) rekommenderas reguljär motion med slutet på <em lang=\"it\">-a</em> för kvinnliga ämbetsinnehavare (<em lang=\"it\">la ministra</em>, <em lang=\"it\">la sindaca</em>, <em lang=\"it\">l'avvocata</em>, <em lang=\"it\">la rettrice</em>, <em lang=\"it\">la magistrata</em>). Även om viss variation förekommer i praktiken (där en del företrädare av tradition eller politisk preferens väljer maskulin form, t.ex. <em lang=\"it\">il Presidente del Consiglio</em>), avråder ledande språkvårdsinstitutioner från hybrider med feminin artikel till maskulin ändelse (*<em lang=\"it\">la ministro</em>) och från nya bildningar med suffixet <em lang=\"it\">-essa</em> (*<em lang=\"it\">la ministressa</em>).</blockquote>",
+              "contentHash": "8cc679c0a5500fb6a0082d894dbe4ad40902d63302c45dc5f3aa894dea5f578c"
             }
           ]
         },
@@ -38788,7 +38788,7 @@
           "sourceNode": "IT-NOM-02/IT-NOM-02-S10",
           "blockCount": 4,
           "tableCount": 0,
-          "contentHash": "fba8f8c823afd25b824664c4480cc7a116f8956110aa2dce7b8f0c91f4b59fa8",
+          "contentHash": "862202a1aaced40ce6810316e35ad2ac349f404c2b752613df149732df23efd9",
           "blocks": [
             {
               "articleId": "IT-NOM-02",
@@ -38824,13 +38824,13 @@
                   "html": "Substantiv med gemensamt genus (<em lang=\"it\">nomi di genere comune</em>) signalerar kön uteslutande via syntaktisk kongruens."
                 },
                 {
-                  "markdown": "Moderna institutionella normer föreskriver feminina former för samtliga yrken och ämbeten och avråder från nyskapade former på *-essa*.",
-                  "text": "Moderna institutionella normer föreskriver feminina former för samtliga yrken och ämbeten och avråder från nyskapade former på -essa.",
-                  "html": "Moderna institutionella normer föreskriver feminina former för samtliga yrken och ämbeten och avråder från nyskapade former på <em lang=\"it\">-essa</em>."
+                  "markdown": "Språkvårdande rekommendationer (Accademia della Crusca, Sabatini) förespråkar reguljära feminina former på *-a* (*la ministra*, *la sindaca*) för moderna yrken och ämbeten samt avråder från hybrider (*\\*la ministro*) och nyskapade former på *-essa*.",
+                  "text": "Språkvårdande rekommendationer (Accademia della Crusca, Sabatini) förespråkar reguljära feminina former på -a (la ministra, la sindaca) för moderna yrken och ämbeten samt avråder från hybrider (*la ministro) och nyskapade former på -essa.",
+                  "html": "Språkvårdande rekommendationer (Accademia della Crusca, Sabatini) förespråkar reguljära feminina former på <em lang=\"it\">-a</em> (<em lang=\"it\">la ministra</em>, <em lang=\"it\">la sindaca</em>) för moderna yrken och ämbeten samt avråder från hybrider (*<em lang=\"it\">la ministro</em>) och nyskapade former på <em lang=\"it\">-essa</em>."
                 }
               ],
-              "html": "<ul class=\"oi-list\" data-block-id=\"IT-NOM-02-S10-L01\"><li>Reguljär motion med <em lang=\"it\">-a</em> (<em lang=\"it\">maestra</em>, <em lang=\"it\">ministra</em>) och <em lang=\"it\">-trice</em> (<em lang=\"it\">attrice</em>) är den grammatiska huvudregeln.</li><li>Substantiv med gemensamt genus (<em lang=\"it\">nomi di genere comune</em>) signalerar kön uteslutande via syntaktisk kongruens.</li><li>Moderna institutionella normer föreskriver feminina former för samtliga yrken och ämbeten och avråder från nyskapade former på <em lang=\"it\">-essa</em>.</li></ul>",
-              "contentHash": "12d883ee52844b60a88a6e0433e0f99f3ddec4200c96bd124eedb6188ba753fb"
+              "html": "<ul class=\"oi-list\" data-block-id=\"IT-NOM-02-S10-L01\"><li>Reguljär motion med <em lang=\"it\">-a</em> (<em lang=\"it\">maestra</em>, <em lang=\"it\">ministra</em>) och <em lang=\"it\">-trice</em> (<em lang=\"it\">attrice</em>) är den grammatiska huvudregeln.</li><li>Substantiv med gemensamt genus (<em lang=\"it\">nomi di genere comune</em>) signalerar kön uteslutande via syntaktisk kongruens.</li><li>Språkvårdande rekommendationer (Accademia della Crusca, Sabatini) förespråkar reguljära feminina former på <em lang=\"it\">-a</em> (<em lang=\"it\">la ministra</em>, <em lang=\"it\">la sindaca</em>) för moderna yrken och ämbeten samt avråder från hybrider (*<em lang=\"it\">la ministro</em>) och nyskapade former på <em lang=\"it\">-essa</em>.</li></ul>",
+              "contentHash": "08b4b77ac8d4d68a1215b89913ccf2caf5d66d0f9003beac90451d7d7eceb0ed"
             },
             {
               "articleId": "IT-NOM-02",
@@ -39182,7 +39182,7 @@
         "firstStructuredItalian": "L'attore e l'attrice hanno ringraziato il direttore e la direttrice dello spettacolo.",
         "note": null
       },
-      "contentHash": "b3c83ae67b77913027f180a7c5d5425a732b7d57a9c316a0a2d9730082055624"
+      "contentHash": "ed1e5a752e337407c8e75f33d46be63381abad5f39c6eb9ce2bce72f10d1066b"
     },
     {
       "articleId": "IT-NOM-03",

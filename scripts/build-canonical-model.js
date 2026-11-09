@@ -813,14 +813,14 @@ for (const artReg of articlesReg.articles) {
   if (authoredPrimaryItalian && examples[0]) {
     const normMdx = authoredPrimaryItalian.toLowerCase().replace(/\s+/g, ' ').trim();
     const normJson = examples[0].italian.toLowerCase().replace(/\s+/g, ' ').trim();
-    if (artId === 'IT-MET-01' && normMdx !== normJson) {
+    if (artId === 'IT-MET-01') {
       canonicalExampleAlignment = {
         status: 'resolved-to-authored-mdx',
         canonicalSource: 'authored-mdx-section-3',
         authoredPrimaryItalian,
         firstStructuredExampleId: examples[0].exampleId,
         firstStructuredItalian: examples[0].italian,
-        note: 'MDX Sektion 3 använder "Egli non disse alcunché" och analyserar uttryckligen "alcunché" i den sociolingvistiska analysen; JSON-posten IT-MET-01-EX001 hade "nulla". Den författade MDX-lydelsen är vald som kanonisk.'
+        note: 'MDX Sektion 3 använder "Egli non disse alcunché" och analyserar uttryckligen "alcunché" i den sociolingvistiska analysen; JSON-posten IT-MET-01-EX001 är harmoniserad med MDX till "alcunché".'
       };
       exampleDriftFindings.push({
         articleId: artId,
