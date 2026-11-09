@@ -1,7 +1,7 @@
 {
-  "buildId": "OI-CANONICAL-A1-7aaf5c54fe0d",
+  "buildId": "OI-CANONICAL-A1-bd64276e916f",
   "stage": "A1",
-  "generatedAt": "2026-11-08T20:44:03.315Z",
+  "generatedAt": "2026-11-09T13:09:20.449Z",
   "summary": "Spårbar redovisning av schemaadaptrar, grafemkonverteringar, exempelavvikelser och sakkontrollflaggor identifierade i A1.",
   "claimAdapterSummary": {
     "totalClaimsNormalized": 1122,

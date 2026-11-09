@@ -26,7 +26,7 @@
         "Huvudspalten visar interna filsökvägar (content/pagination/books/G02.json och content/articles/NOM/IT-NOM-02.mdx) i stället för Sektion 6–7.",
         "I tabellen ligger substantivet 'collega' under ändelsetyp '-e' trots att ordet slutar på '-a' (F28)."
       ],
-      "status": "open",
+      "status": "verified-a2-a3",
       "screenshots": {
         "standard": "content/audit/screenshots/baseline/REPRO-01-standard.png",
         "enlarged": "content/audit/screenshots/baseline/REPRO-01-enlarged.png"
@@ -96,6 +96,88 @@
             }
           ]
         }
+      },
+      "a2a3Screenshots": {
+        "standard": "content/audit/screenshots/after-a2-a3/REPRO-01-standard.png",
+        "enlarged": "content/audit/screenshots/after-a2-a3/REPRO-01-enlarged.png"
+      },
+      "a2a3Measurements": {
+        "standard": {
+          "bookRect": {
+            "x": 36,
+            "y": 146.296875,
+            "width": 1368,
+            "height": 1816,
+            "top": 146.296875,
+            "right": 1404,
+            "bottom": 1962.296875,
+            "left": 36
+          },
+          "proseFontSizePx": "13.7077px",
+          "tableFontSizePx": "12.611px",
+          "thesisFontSizePx": null,
+          "thesisBoxHeightPx": null,
+          "thesisScrollHeightPx": null,
+          "thesisOverflowPx": 0,
+          "pages": [
+            {
+              "folio": "015IT-NOM-02 · Paradigm och tabellerOm Italienska",
+              "clientHeight": 1816,
+              "scrollHeight": 1816,
+              "overflowPx": 0
+            },
+            {
+              "folio": "016IT-NOM-02 · Villkor och variationOm Italienska",
+              "clientHeight": 1816,
+              "scrollHeight": 1816,
+              "overflowPx": 0
+            }
+          ],
+          "contentChecks": {
+            "hasCollegaInA": true,
+            "hasGlossB": false,
+            "hasInternalPaths": false,
+            "hasContrastTable": false
+          }
+        },
+        "enlarged": {
+          "bookRect": {
+            "x": 36,
+            "y": 146.296875,
+            "width": 1368,
+            "height": 2593.453125,
+            "top": 146.296875,
+            "right": 1404,
+            "bottom": 2739.75,
+            "left": 36
+          },
+          "proseFontSizePx": "17.7002px",
+          "tableFontSizePx": "16.2842px",
+          "thesisFontSizePx": null,
+          "thesisBoxHeightPx": null,
+          "thesisScrollHeightPx": null,
+          "thesisOverflowPx": 0,
+          "pages": [
+            {
+              "folio": "015IT-NOM-02 · Paradigm och tabellerOm Italienska",
+              "clientHeight": 2593,
+              "scrollHeight": 2593,
+              "overflowPx": 0
+            },
+            {
+              "folio": "016IT-NOM-02 · Villkor och variationOm Italienska",
+              "clientHeight": 2593,
+              "scrollHeight": 2593,
+              "overflowPx": 0
+            }
+          ],
+          "contentChecks": {
+            "hasCollegaInA": true,
+            "hasGlossB": false,
+            "hasInternalPaths": false,
+            "hasContrastTable": false
+          }
+        }
       }
     },
     {
@@ -117,7 +199,7 @@
         "Stor oanvänd nedre yta på grund av trunkerat innehåll och fast aspektratio.",
         "Textförstoringen (A+, max 1.28) räcker inte för att göra enkelsidan läsbar."
       ],
-      "status": "open",
+      "status": "verified-a2-a3",
       "screenshots": {
         "standard": "content/audit/screenshots/baseline/REPRO-02-standard.png",
         "enlarged": "content/audit/screenshots/baseline/REPRO-02-enlarged.png"
@@ -175,6 +257,76 @@
             }
           ]
         }
+      },
+      "a2a3Screenshots": {
+        "standard": "content/audit/screenshots/after-a2-a3/REPRO-02-standard.png",
+        "enlarged": "content/audit/screenshots/after-a2-a3/REPRO-02-enlarged.png"
+      },
+      "a2a3Measurements": {
+        "standard": {
+          "bookRect": {
+            "x": 330,
+            "y": 146.296875,
+            "width": 780,
+            "height": 1787.734375,
+            "top": 146.296875,
+            "right": 1110,
+            "bottom": 1934.03125,
+            "left": 330
+          },
+          "proseFontSizePx": "16.995px",
+          "tableFontSizePx": "14.42px",
+          "thesisFontSizePx": null,
+          "thesisBoxHeightPx": null,
+          "thesisScrollHeightPx": null,
+          "thesisOverflowPx": 0,
+          "pages": [
+            {
+              "folio": "016IT-NOM-02 · Villkor och variationOm Italienska",
+              "clientHeight": 1788,
+              "scrollHeight": 1788,
+              "overflowPx": 0
+            }
+          ],
+          "contentChecks": {
+            "hasCollegaInA": true,
+            "hasGlossB": false,
+            "hasInternalPaths": false,
+            "hasContrastTable": false
+          }
+        },
+        "enlarged": {
+          "bookRect": {
+            "x": 330,
+            "y": 146.296875,
+            "width": 780,
+            "height": 2212.828125,
+            "top": 146.296875,
+            "right": 1110,
+            "bottom": 2359.125,
+            "left": 330
+          },
+          "proseFontSizePx": "21.945px",
+          "tableFontSizePx": "18.62px",
+          "thesisFontSizePx": null,
+          "thesisBoxHeightPx": null,
+          "thesisScrollHeightPx": null,
+          "thesisOverflowPx": 0,
+          "pages": [
+            {
+              "folio": "016IT-NOM-02 · Villkor och variationOm Italienska",
+              "clientHeight": 2213,
+              "scrollHeight": 2213,
+              "overflowPx": 0
+            }
+          ],
+          "contentChecks": {
+            "hasCollegaInA": true,
+            "hasGlossB": false,
+            "hasInternalPaths": false,
+            "hasContrastTable": false
+          }
+        }
       }
     },
     {
@@ -196,7 +348,7 @@
         "Den första claim-texten i IT-MET-01 är en lång sociolingvistisk regel som automatiskt sätts som L07-tes i 3.22cqw inom en 44cqw-ruta och spränger sidans gränser.",
         "Exemplet i MDX (alcunché) avviker från exemplet i JSON-registret (nulla)."
       ],
-      "status": "open",
+      "status": "verified-a2-a3",
       "screenshots": {
         "standard": "content/audit/screenshots/baseline/REPRO-03-standard.png",
         "enlarged": "content/audit/screenshots/baseline/REPRO-03-enlarged.png"
@@ -266,6 +418,88 @@
             }
           ]
         }
+      },
+      "a2a3Screenshots": {
+        "standard": "content/audit/screenshots/after-a2-a3/REPRO-03-standard.png",
+        "enlarged": "content/audit/screenshots/after-a2-a3/REPRO-03-enlarged.png"
+      },
+      "a2a3Measurements": {
+        "standard": {
+          "bookRect": {
+            "x": 36,
+            "y": 146.296875,
+            "width": 1368,
+            "height": 1205.8125,
+            "top": 146.296875,
+            "right": 1404,
+            "bottom": 1352.109375,
+            "left": 36
+          },
+          "proseFontSizePx": "13.7077px",
+          "tableFontSizePx": null,
+          "thesisFontSizePx": "13.1593px",
+          "thesisBoxHeightPx": 99,
+          "thesisScrollHeightPx": 56,
+          "thesisOverflowPx": 0,
+          "pages": [
+            {
+              "folio": "007IT-MET-01 · Situation och tesOm Italienska",
+              "clientHeight": 1206,
+              "scrollHeight": 1206,
+              "overflowPx": 0
+            },
+            {
+              "folio": "008IT-MET-01 · Kärnregel och grundexempelOm Italienska",
+              "clientHeight": 1206,
+              "scrollHeight": 1206,
+              "overflowPx": 0
+            }
+          ],
+          "contentChecks": {
+            "hasCollegaInA": false,
+            "hasGlossB": false,
+            "hasInternalPaths": false,
+            "hasContrastTable": false
+          }
+        },
+        "enlarged": {
+          "bookRect": {
+            "x": 36,
+            "y": 146.296875,
+            "width": 1368,
+            "height": 1755.984375,
+            "top": 146.296875,
+            "right": 1404,
+            "bottom": 1902.28125,
+            "left": 36
+          },
+          "proseFontSizePx": "17.7002px",
+          "tableFontSizePx": null,
+          "thesisFontSizePx": "16.9922px",
+          "thesisBoxHeightPx": 139,
+          "thesisScrollHeightPx": 96,
+          "thesisOverflowPx": 0,
+          "pages": [
+            {
+              "folio": "007IT-MET-01 · Situation och tesOm Italienska",
+              "clientHeight": 1756,
+              "scrollHeight": 1756,
+              "overflowPx": 0
+            },
+            {
+              "folio": "008IT-MET-01 · Kärnregel och grundexempelOm Italienska",
+              "clientHeight": 1756,
+              "scrollHeight": 1756,
+              "overflowPx": 0
+            }
+          ],
+          "contentChecks": {
+            "hasCollegaInA": false,
+            "hasGlossB": false,
+            "hasInternalPaths": false,
+            "hasContrastTable": false
+          }
+        }
       }
     },
     {
@@ -290,7 +524,7 @@
         "MET-01:s kontrasttabell i Sektion 8 tappas eftersom sec8Text bara läser första stycket och ignorerar tabeller i Sektion 8.",
         "Källsektionen (§10) saknas i normalrenderaren."
       ],
-      "status": "open",
+      "status": "verified-a2-a3",
       "screenshots": {
         "standard": "content/audit/screenshots/baseline/REPRO-04-standard.png",
         "enlarged": "content/audit/screenshots/baseline/REPRO-04-enlarged.png"
@@ -359,6 +593,97 @@
               "overflowPx": 0
             }
           ]
+        }
+      },
+      "a2a3Screenshots": {
+        "standard": "content/audit/screenshots/after-a2-a3/REPRO-04-standard.png",
+        "enlarged": "content/audit/screenshots/after-a2-a3/REPRO-04-enlarged.png",
+        "spread3": "content/audit/screenshots/after-a2-a3/REPRO-04-spread3-standard.png"
+      },
+      "a2a3Measurements": {
+        "standard": {
+          "bookRect": {
+            "x": 36,
+            "y": 146.296875,
+            "width": 1368,
+            "height": 1071.875,
+            "top": 146.296875,
+            "right": 1404,
+            "bottom": 1218.171875,
+            "left": 36
+          },
+          "proseFontSizePx": "13.7077px",
+          "tableFontSizePx": null,
+          "thesisFontSizePx": null,
+          "thesisBoxHeightPx": null,
+          "thesisScrollHeightPx": null,
+          "thesisOverflowPx": 0,
+          "pages": [
+            {
+              "folio": "009IT-MET-01 · Paradigm och tabellerOm Italienska",
+              "clientHeight": 1072,
+              "scrollHeight": 1072,
+              "overflowPx": 0
+            },
+            {
+              "folio": "010IT-MET-01 · Villkor och variationOm Italienska",
+              "clientHeight": 1072,
+              "scrollHeight": 1072,
+              "overflowPx": 0
+            }
+          ],
+          "contentChecks": {
+            "hasCollegaInA": false,
+            "hasGlossB": false,
+            "hasInternalPaths": false,
+            "hasContrastTable": false
+          }
+        },
+        "enlarged": {
+          "bookRect": {
+            "x": 36,
+            "y": 146.296875,
+            "width": 1368,
+            "height": 1732.421875,
+            "top": 146.296875,
+            "right": 1404,
+            "bottom": 1878.71875,
+            "left": 36
+          },
+          "proseFontSizePx": "17.7002px",
+          "tableFontSizePx": null,
+          "thesisFontSizePx": null,
+          "thesisBoxHeightPx": null,
+          "thesisScrollHeightPx": null,
+          "thesisOverflowPx": 0,
+          "pages": [
+            {
+              "folio": "009IT-MET-01 · Paradigm och tabellerOm Italienska",
+              "clientHeight": 1732,
+              "scrollHeight": 1732,
+              "overflowPx": 0
+            },
+            {
+              "folio": "010IT-MET-01 · Villkor och variationOm Italienska",
+              "clientHeight": 1732,
+              "scrollHeight": 1732,
+              "overflowPx": 0
+            }
+          ],
+          "contentChecks": {
+            "hasCollegaInA": false,
+            "hasGlossB": false,
+            "hasInternalPaths": false,
+            "hasContrastTable": false
+          }
+        },
+        "spread3": {
+          "hasContrastTable": true,
+          "hasExercises": true,
+          "hasSources": true,
+          "hasGlossB": false,
+          "hasInternalPaths": false,
+          "tableFontSizePx": "16.2842px"
         }
       }
     }

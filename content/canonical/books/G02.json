@@ -1,6 +1,6 @@
 {
   "schemaId": "OM-ITALIENSKA-CANONICAL-SCHEMA-2.0",
-  "buildId": "OI-CANONICAL-A1-7aaf5c54fe0d",
+  "buildId": "OI-CANONICAL-A1-bd64276e916f",
   "bookId": "G02",
   "editionId": "G02-1.0",
   "title": "Ordens former",
@@ -119,7 +119,7 @@
     "visualReview": "not-run",
     "linguisticReview": "reopened"
   },
-  "contentHash": "6b8ae8bea826fcfe0fc03fa67d3eea645a31e0e4f66fa33d8dd2f4987a4fe194",
+  "contentHash": "5d71ac9bfe6cc4e1c17d2d2a7913e0550262d02fc9115d771bbcc3ff8c540fbc",
   "articles": [
     {
       "articleId": "IT-NOM-01",
@@ -1398,7 +1398,7 @@
         "usagePolicy": "Endast för register, sökindex och översikter — får aldrig ersätta författad artikeltext i läsvyn."
       },
       "sourceFile": "content/articles/NOM/IT-NOM-02.mdx",
-      "sourceMdxSha256": "72893580a1c971c016ef6f0edaac25bb7ead1eb004ce66363bc25938b33d9505",
+      "sourceMdxSha256": "8e1c8d52c7c766ecee6698360a58811acc31740125bce6e9e0120a17bee1f0ea",
       "sectionCount": 10,
       "blockCount": 33,
       "tableCount": 1,
@@ -1801,7 +1801,7 @@
           "sourceNode": "IT-NOM-02/IT-NOM-02-S05",
           "blockCount": 3,
           "tableCount": 1,
-          "contentHash": "1fc5721d79cb3fb30cf9e632e7dfde0ed4e46c3e616013405f9d23de6513fd1e",
+          "contentHash": "9161dc6b148c94da0c633cbb51aab8af2b4efaeba1ee4323f55035a0a653b107",
           "blocks": [
             {
               "articleId": "IT-NOM-02",
@@ -1875,7 +1875,7 @@
                   "*le dirigenti*"
                 ],
                 [
-                  "**-e (övriga)**",
+                  "**-a (övriga)**",
                   "*il collega*",
                   "*la collega*",
                   "*i colleghi*",
@@ -1926,7 +1926,7 @@
                   "<em lang=\"it\">le dirigenti</em>"
                 ],
                 [
-                  "<strong>-e (övriga)</strong>",
+                  "<strong>-a (övriga)</strong>",
                   "<em lang=\"it\">il collega</em>",
                   "<em lang=\"it\">la collega</em>",
                   "<em lang=\"it\">i colleghi</em>",
@@ -1943,7 +1943,7 @@
               "columnCount": 5,
               "rowCount": 7,
               "isWide": true,
-              "contentHash": "126148606f67e228ffbd0ec3e30132c530b7aa2e44892153b69df221c5969b1d"
+              "contentHash": "cf2574809577e68ae13d8a25caf4d31d813fb3e768dcae375b70bb0f5ebd95e9"
             },
             {
               "articleId": "IT-NOM-02",
@@ -2584,7 +2584,7 @@
         "firstStructuredItalian": "L'attore e l'attrice hanno ringraziato il direttore e la direttrice dello spettacolo.",
         "note": null
       },
-      "contentHash": "1287d9a9c2eb1833cdb1e9b17e1d3d493e225dd035781d439f986fbe594e4c89"
+      "contentHash": "b3c83ae67b77913027f180a7c5d5425a732b7d57a9c316a0a2d9730082055624"
     },
     {
       "articleId": "IT-NOM-03",

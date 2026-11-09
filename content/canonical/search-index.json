@@ -1,6 +1,6 @@
 {
   "schemaId": "OM-ITALIENSKA-CANONICAL-SCHEMA-2.0",
-  "buildId": "OI-CANONICAL-A1-7aaf5c54fe0d",
+  "buildId": "OI-CANONICAL-A1-bd64276e916f",
   "originKind": "editorial-summary",
   "usagePolicy": "Sammanfattning av dokumentträdet för sökning, bokhylla och innehållsförteckning. Bokvyn ska alltid rendera det författade dokumentträdet.",
   "totalArticles": 396,
@@ -1294,7 +1294,7 @@
         "SRC-CRUSCA-FEMMINILE-PROFESSIONI",
         "SRC-TRECCANI-GENERE"
       ],
-      "contentHash": "1287d9a9c2eb1833cdb1e9b17e1d3d493e225dd035781d439f986fbe594e4c89"
+      "contentHash": "b3c83ae67b77913027f180a7c5d5425a732b7d57a9c316a0a2d9730082055624"
     },
     {
       "articleId": "IT-NOM-03",
