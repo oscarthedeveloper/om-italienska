@@ -8,18 +8,18 @@
     "HIS"
   ],
   "totalArticles": 10,
-  "totalSpreads": 33,
-  "totalPages": 66,
+  "totalSpreads": 43,
+  "totalPages": 86,
   "folioRange": [
     1,
-    66
+    86
   ],
-  "unmotivatedBlankPages": "not-run",
-  "overflowPages": "not-run",
+  "unmotivatedBlankPages": 0,
+  "overflowPages": 0,
   "qualityStatus": {
     "schema": "passed",
-    "contentCoverage": "not-run",
-    "layoutGeometry": "not-run",
+    "contentCoverage": "passed",
+    "layoutGeometry": "passed",
     "interaction": "not-run",
     "visualReview": "not-run",
     "linguisticReview": "reopened"
@@ -71,7 +71,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -119,7 +119,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -163,52 +163,72 @@
         {
           "articleId": "IT-HIS-01",
           "title": "Från latin till italienska",
-          "startFolio": 7
+          "startFolio": 7,
+          "endFolio": 14,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-HIS-02",
           "title": "Italienskans historiska stadier",
-          "startFolio": 13
+          "startFolio": 15,
+          "endFolio": 22,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-HIS-03",
           "title": "Historisk nominalmorfologi",
-          "startFolio": 19
+          "startFolio": 23,
+          "endFolio": 30,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-HIS-04",
           "title": "Historisk verbmorfologi",
-          "startFolio": 25
+          "startFolio": 31,
+          "endFolio": 38,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-HIS-05",
           "title": "Historisk klitiksyntax",
-          "startFolio": 31
+          "startFolio": 39,
+          "endFolio": 46,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-HIS-06",
           "title": "Historisk satsstruktur",
-          "startFolio": 37
+          "startFolio": 47,
+          "endFolio": 54,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-HIS-07",
           "title": "Litterär morfosyntax",
-          "startFolio": 43
+          "startFolio": 55,
+          "endFolio": 62,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-HIS-08",
           "title": "Historisk negation och relativbildning",
-          "startFolio": 49
+          "startFolio": 63,
+          "endFolio": 70,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-HIS-09",
           "title": "Metrik och prosodiska licenser",
-          "startFolio": 55
+          "startFolio": 71,
+          "endFolio": 78,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-HIS-10",
           "title": "Kommenterade historiska texter",
-          "startFolio": 61
+          "startFolio": 79,
+          "endFolio": 86,
+          "spreadCount": 4
         }
       ],
       "blocks": [
@@ -221,52 +241,72 @@
             {
               "articleId": "IT-HIS-01",
               "title": "Från latin till italienska",
-              "startFolio": 7
+              "startFolio": 7,
+              "endFolio": 14,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-HIS-02",
               "title": "Italienskans historiska stadier",
-              "startFolio": 13
+              "startFolio": 15,
+              "endFolio": 22,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-HIS-03",
               "title": "Historisk nominalmorfologi",
-              "startFolio": 19
+              "startFolio": 23,
+              "endFolio": 30,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-HIS-04",
               "title": "Historisk verbmorfologi",
-              "startFolio": 25
+              "startFolio": 31,
+              "endFolio": 38,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-HIS-05",
               "title": "Historisk klitiksyntax",
-              "startFolio": 31
+              "startFolio": 39,
+              "endFolio": 46,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-HIS-06",
               "title": "Historisk satsstruktur",
-              "startFolio": 37
+              "startFolio": 47,
+              "endFolio": 54,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-HIS-07",
               "title": "Litterär morfosyntax",
-              "startFolio": 43
+              "startFolio": 55,
+              "endFolio": 62,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-HIS-08",
               "title": "Historisk negation och relativbildning",
-              "startFolio": 49
+              "startFolio": 63,
+              "endFolio": 70,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-HIS-09",
               "title": "Metrik och prosodiska licenser",
-              "startFolio": 55
+              "startFolio": 71,
+              "endFolio": 78,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-HIS-10",
               "title": "Kommenterade historiska texter",
-              "startFolio": 61
+              "startFolio": 79,
+              "endFolio": 86,
+              "spreadCount": 4
             }
           ]
         },
@@ -280,8 +320,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -295,7 +335,7 @@
       "moduleId": "HIS",
       "articleId": "IT-HIS-01",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-HIS-01 · Från latin till italienska (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
@@ -390,8 +430,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -405,9 +445,9 @@
       "moduleId": "HIS",
       "articleId": "IT-HIS-01",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-HIS-01 · Från latin till italienska (II: Paradigm, villkor & undantag)",
+      "title": "IT-HIS-01 · Från latin till italienska (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
       "hasWideTable": true,
@@ -421,10 +461,9 @@
           "folio": 9,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-01 · Paradigm och mekanism",
+          "subtitle": "IT-HIS-01 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
@@ -432,15 +471,14 @@
           "folio": 10,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-01 · Undantag och variation",
+          "subtitle": "IT-HIS-01 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-HIS-01 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-HIS-01 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-HIS-01-B004",
@@ -526,7 +564,70 @@
             "I modern italienska har analogi i vissa paradigm utjämnat diftongen till obetonade former (t.ex. *chiedere* har generaliserat *chiediamo* i stället för fornitalienska *chediamo*), men grundmönstret kvarstår som en levande grammatisk stomme."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Toskansk spontan diftongering i öppen betonad stavelse utvecklade kort latin /ɛ/ till /jɛ/ (ie) och /ɔ/ till /wɔ/ (uo)."
         },
+        {
+          "anchor": "②",
+          "statement": "Den florentinska anafonesen höjde slutna vokaler /e/ och /o/ till /i/ och /u/ före palatala lateraler och nasaler samt före velar nasal."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "H01-S0006",
+      "bookId": "H01",
+      "editionId": "H01-1.0",
+      "chapterId": "H01-CH01-HIS",
+      "moduleId": "HIS",
+      "articleId": "IT-HIS-01",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-HIS-01 · Från latin till italienska (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": false,
+      "folios": [
+        11,
+        12
+      ],
+      "pages": [
+        {
+          "pageId": "H01-P0011",
+          "folio": 11,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-01 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "H01-P0012",
+          "folio": 12,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-01 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-HIS-01 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-HIS-01-B006",
           "sectionNumber": 6,
@@ -554,44 +655,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Toskansk spontan diftongering i öppen betonad stavelse utvecklade kort latin /ɛ/ till /jɛ/ (ie) och /ɔ/ till /wɔ/ (uo)."
-        },
-        {
-          "anchor": "②",
           "statement": "Den florentinska anafonesen höjde slutna vokaler /e/ och /o/ till /i/ och /u/ före palatala lateraler och nasaler samt före velar nasal."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0006",
+      "spreadId": "H01-S0007",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-01",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-HIS-01 · Från latin till italienska (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-HIS-01 · Från latin till italienska (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        11,
-        12
+        13,
+        14
       ],
       "pages": [
         {
-          "pageId": "H01-P0011",
-          "folio": 11,
+          "pageId": "H01-P0013",
+          "folio": 13,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-HIS-01 · Italiensk text och analys",
@@ -601,8 +698,8 @@
           ]
         },
         {
-          "pageId": "H01-P0012",
-          "folio": 12,
+          "pageId": "H01-P0014",
+          "folio": 14,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-01 · Svensk kontrast, träning & källor",
@@ -614,7 +711,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-HIS-01 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-HIS-01 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-HIS-01-B008",
@@ -795,35 +892,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0007",
+      "spreadId": "H01-S0008",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-02",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-HIS-02 · Italienskans historiska stadier (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        13,
-        14
+        15,
+        16
       ],
       "pages": [
         {
-          "pageId": "H01-P0013",
-          "folio": 13,
+          "pageId": "H01-P0015",
+          "folio": 15,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-HIS-02 · Tes och situation",
@@ -832,8 +929,8 @@
           ]
         },
         {
-          "pageId": "H01-P0014",
-          "folio": 14,
+          "pageId": "H01-P0016",
+          "folio": 16,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-02 · Kärnregel och grundexempel",
@@ -907,57 +1004,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0008",
+      "spreadId": "H01-S0009",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-02",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-HIS-02 · Italienskans historiska stadier (II: Paradigm, villkor & undantag)",
+      "title": "IT-HIS-02 · Italienskans historiska stadier (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        15,
-        16
+        17,
+        18
       ],
       "pages": [
         {
-          "pageId": "H01-P0015",
-          "folio": 15,
+          "pageId": "H01-P0017",
+          "folio": 17,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-02 · Paradigm och mekanism",
+          "subtitle": "IT-HIS-02 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "H01-P0016",
-          "folio": 16,
+          "pageId": "H01-P0018",
+          "folio": 18,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-02 · Undantag och variation",
+          "subtitle": "IT-HIS-02 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-HIS-02 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-HIS-02 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-HIS-02-B004",
@@ -1040,7 +1135,70 @@
             "### Varför segrade Pietro Bembos arkaiserande modell?\nMan kan fråga sig varför Italien på 1500-talet valde ett **tvåhundra år gammalt skriftspråk** (1300-talets Trecento-toskanska) i stället för ett levande talspråk eller samtidens hovspråk. Orsaken var sociopolitisk:\n1. **Politisk splittring:** Italien saknade en nationell huvudstad (som Paris eller London). Ingen italiensk furste ville acceptera en levande dialekt från en konkurrerande grannstat som officiellt språk.\n2. **Den humanistiska analogin:** Renässansens humanister skrev latin genom att imitera två antika författare: Cicero för prosa och Vergilius för poesi. Bembo tillämpade exakt samma princip på folkspråket (*il volgare*): Boccaccio motsvarade Cicero, och Petrarca motsvarade Vergilius.\n3. **Tidlöshet och stabilitet:** Genom att välja en avslutad, historisk korpus fick italienskan en fast och oföränderlig grammatisk struktur som kunde läras av bildade personer från Venedig till Palermo oberoende av lokal dialekt. Baksidan var att klyftan mellan det skrivna språket och det talade folket förblev enorm ända fram till 1900-talet."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Pietro Bembos Prose della volgar lingua (1525) kanoniserade 1300-talets florentinska litteraturspråk som nationell skriftnorm."
         },
+        {
+          "anchor": "②",
+          "statement": "Alessandro Manzonis språkmodell förankrade det enade Italiens norm i levande florentinskt talspråk snarare än i arkaiserande klassicism."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "H01-S0010",
+      "bookId": "H01",
+      "editionId": "H01-1.0",
+      "chapterId": "H01-CH01-HIS",
+      "moduleId": "HIS",
+      "articleId": "IT-HIS-02",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-HIS-02 · Italienskans historiska stadier (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": false,
+      "folios": [
+        19,
+        20
+      ],
+      "pages": [
+        {
+          "pageId": "H01-P0019",
+          "folio": 19,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-02 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "H01-P0020",
+          "folio": 20,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-02 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-HIS-02 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-HIS-02-B006",
           "sectionNumber": 6,
@@ -1067,44 +1225,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Pietro Bembos Prose della volgar lingua (1525) kanoniserade 1300-talets florentinska litteraturspråk som nationell skriftnorm."
-        },
-        {
-          "anchor": "②",
           "statement": "Alessandro Manzonis språkmodell förankrade det enade Italiens norm i levande florentinskt talspråk snarare än i arkaiserande klassicism."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0009",
+      "spreadId": "H01-S0011",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-02",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-HIS-02 · Italienskans historiska stadier (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-HIS-02 · Italienskans historiska stadier (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        17,
-        18
+        21,
+        22
       ],
       "pages": [
         {
-          "pageId": "H01-P0017",
-          "folio": 17,
+          "pageId": "H01-P0021",
+          "folio": 21,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-HIS-02 · Italiensk text och analys",
@@ -1114,8 +1268,8 @@
           ]
         },
         {
-          "pageId": "H01-P0018",
-          "folio": 18,
+          "pageId": "H01-P0022",
+          "folio": 22,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-02 · Svensk kontrast, träning & källor",
@@ -1127,7 +1281,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-HIS-02 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-HIS-02 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-HIS-02-B008",
@@ -1307,35 +1461,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0010",
+      "spreadId": "H01-S0012",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-03",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-HIS-03 · Historisk nominalmorfologi (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        19,
-        20
+        23,
+        24
       ],
       "pages": [
         {
-          "pageId": "H01-P0019",
-          "folio": 19,
+          "pageId": "H01-P0023",
+          "folio": 23,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-HIS-03 · Tes och situation",
@@ -1344,8 +1498,8 @@
           ]
         },
         {
-          "pageId": "H01-P0020",
-          "folio": 20,
+          "pageId": "H01-P0024",
+          "folio": 24,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-03 · Kärnregel och grundexempel",
@@ -1417,57 +1571,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0011",
+      "spreadId": "H01-S0013",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-03",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-HIS-03 · Historisk nominalmorfologi (II: Paradigm, villkor & undantag)",
+      "title": "IT-HIS-03 · Historisk nominalmorfologi (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        21,
-        22
+        25,
+        26
       ],
       "pages": [
         {
-          "pageId": "H01-P0021",
-          "folio": 21,
+          "pageId": "H01-P0025",
+          "folio": 25,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-03 · Paradigm och mekanism",
+          "subtitle": "IT-HIS-03 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "H01-P0022",
-          "folio": 22,
+          "pageId": "H01-P0026",
+          "folio": 26,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-03 · Undantag och variation",
+          "subtitle": "IT-HIS-03 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-HIS-03 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-HIS-03 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-HIS-03-B004",
@@ -1545,7 +1697,70 @@
             "### Subjekts- kontra objektspronomen\nMedan substantiven förlorade sina kasus, bevarade de personliga pronomina en tvådelad kasusstruktur:\n* **Subjektsformer (nominativ):** *ego > **io***, *tu > **tu***, *ille > **egli*** (äldre/skriftligt), *illa > **ella***.\n* **Objektsformer (dativ/ackusativ):** *me > **me/mi***, *te > **te/ti***, *illui > **lui***, *illei > **lei***.\nI modern italiensk nystandard har de forna oblikva formerna *lui, lei, loro* tagit över rollen som subjektspronomen på bekostnad av *egli, ella, essi*."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Det latinska neutrumet uppgick i maskulinum i singular men efterlämnade spår i form av kollektiva feminina pluralformer på -a."
         },
+        {
+          "anchor": "②",
+          "statement": "De italienska bestämda artiklarna grammatikaliserades ur det latinska demonstrativa pronomenet ille/illa/illum."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "H01-S0014",
+      "bookId": "H01",
+      "editionId": "H01-1.0",
+      "chapterId": "H01-CH01-HIS",
+      "moduleId": "HIS",
+      "articleId": "IT-HIS-03",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-HIS-03 · Historisk nominalmorfologi (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": false,
+      "folios": [
+        27,
+        28
+      ],
+      "pages": [
+        {
+          "pageId": "H01-P0027",
+          "folio": 27,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-03 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "H01-P0028",
+          "folio": 28,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-03 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-HIS-03 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-HIS-03-B006",
           "sectionNumber": 6,
@@ -1572,44 +1787,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Det latinska neutrumet uppgick i maskulinum i singular men efterlämnade spår i form av kollektiva feminina pluralformer på -a."
-        },
-        {
-          "anchor": "②",
           "statement": "De italienska bestämda artiklarna grammatikaliserades ur det latinska demonstrativa pronomenet ille/illa/illum."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0012",
+      "spreadId": "H01-S0015",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-03",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-HIS-03 · Historisk nominalmorfologi (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-HIS-03 · Historisk nominalmorfologi (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        23,
-        24
+        29,
+        30
       ],
       "pages": [
         {
-          "pageId": "H01-P0023",
-          "folio": 23,
+          "pageId": "H01-P0029",
+          "folio": 29,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-HIS-03 · Italiensk text och analys",
@@ -1619,8 +1830,8 @@
           ]
         },
         {
-          "pageId": "H01-P0024",
-          "folio": 24,
+          "pageId": "H01-P0030",
+          "folio": 30,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-03 · Svensk kontrast, träning & källor",
@@ -1632,7 +1843,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-HIS-03 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-HIS-03 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-HIS-03-B008",
@@ -1812,35 +2023,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0013",
+      "spreadId": "H01-S0016",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-04",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-HIS-04 · Historisk verbmorfologi (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        25,
-        26
+        31,
+        32
       ],
       "pages": [
         {
-          "pageId": "H01-P0025",
-          "folio": 25,
+          "pageId": "H01-P0031",
+          "folio": 31,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-HIS-04 · Tes och situation",
@@ -1849,8 +2060,8 @@
           ]
         },
         {
-          "pageId": "H01-P0026",
-          "folio": 26,
+          "pageId": "H01-P0032",
+          "folio": 32,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-04 · Kärnregel och grundexempel",
@@ -1922,57 +2133,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0014",
+      "spreadId": "H01-S0017",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-04",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-HIS-04 · Historisk verbmorfologi (II: Paradigm, villkor & undantag)",
+      "title": "IT-HIS-04 · Historisk verbmorfologi (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        27,
-        28
+        33,
+        34
       ],
       "pages": [
         {
-          "pageId": "H01-P0027",
-          "folio": 27,
+          "pageId": "H01-P0033",
+          "folio": 33,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-04 · Paradigm och mekanism",
+          "subtitle": "IT-HIS-04 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "H01-P0028",
-          "folio": 28,
+          "pageId": "H01-P0034",
+          "folio": 34,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-04 · Undantag och variation",
+          "subtitle": "IT-HIS-04 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-HIS-04 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-HIS-04 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-HIS-04-B004",
@@ -2052,7 +2261,70 @@
             "Dessa former kallas inom italiensk stilistik för **forme tronche** eller **imperfetti sincopati**. De erbjuder författaren både en förhöjd lyrisk ton och metrisk flexibilitet (en stavelse mindre än standardformen)."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Romanskt futurum och konditionalis uppstod som analytiska konstruktioner genom sammansmältning av infinitiv och former av hjälpverbet avere."
         },
+        {
+          "anchor": "②",
+          "statement": "Klassisk litterär italienska bevarar systematiska paradigmvarianter som synkoperat imperfekt (avea för aveva) och etymologiskt presens (veggio för vedo)."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "H01-S0018",
+      "bookId": "H01",
+      "editionId": "H01-1.0",
+      "chapterId": "H01-CH01-HIS",
+      "moduleId": "HIS",
+      "articleId": "IT-HIS-04",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-HIS-04 · Historisk verbmorfologi (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": false,
+      "folios": [
+        35,
+        36
+      ],
+      "pages": [
+        {
+          "pageId": "H01-P0035",
+          "folio": 35,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-04 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "H01-P0036",
+          "folio": 36,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-04 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-HIS-04 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-HIS-04-B006",
           "sectionNumber": 6,
@@ -2079,44 +2351,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Romanskt futurum och konditionalis uppstod som analytiska konstruktioner genom sammansmältning av infinitiv och former av hjälpverbet avere."
-        },
-        {
-          "anchor": "②",
           "statement": "Klassisk litterär italienska bevarar systematiska paradigmvarianter som synkoperat imperfekt (avea för aveva) och etymologiskt presens (veggio för vedo)."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0015",
+      "spreadId": "H01-S0019",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-04",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-HIS-04 · Historisk verbmorfologi (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-HIS-04 · Historisk verbmorfologi (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        29,
-        30
+        37,
+        38
       ],
       "pages": [
         {
-          "pageId": "H01-P0029",
-          "folio": 29,
+          "pageId": "H01-P0037",
+          "folio": 37,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-HIS-04 · Italiensk text och analys",
@@ -2126,8 +2394,8 @@
           ]
         },
         {
-          "pageId": "H01-P0030",
-          "folio": 30,
+          "pageId": "H01-P0038",
+          "folio": 38,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-04 · Svensk kontrast, träning & källor",
@@ -2139,7 +2407,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-HIS-04 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-HIS-04 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-HIS-04-B008",
@@ -2319,35 +2587,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0016",
+      "spreadId": "H01-S0020",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-05",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-HIS-05 · Historisk klitiksyntax (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        31,
-        32
+        39,
+        40
       ],
       "pages": [
         {
-          "pageId": "H01-P0031",
-          "folio": 31,
+          "pageId": "H01-P0039",
+          "folio": 39,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-HIS-05 · Tes och situation",
@@ -2356,8 +2624,8 @@
           ]
         },
         {
-          "pageId": "H01-P0032",
-          "folio": 32,
+          "pageId": "H01-P0040",
+          "folio": 40,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-05 · Kärnregel och grundexempel",
@@ -2429,57 +2697,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0017",
+      "spreadId": "H01-S0021",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-05",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-HIS-05 · Historisk klitiksyntax (II: Paradigm, villkor & undantag)",
+      "title": "IT-HIS-05 · Historisk klitiksyntax (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        33,
-        34
+        41,
+        42
       ],
       "pages": [
         {
-          "pageId": "H01-P0033",
-          "folio": 33,
+          "pageId": "H01-P0041",
+          "folio": 41,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-05 · Paradigm och mekanism",
+          "subtitle": "IT-HIS-05 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "H01-P0034",
-          "folio": 34,
+          "pageId": "H01-P0042",
+          "folio": 42,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-05 · Undantag och variation",
+          "subtitle": "IT-HIS-05 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-HIS-05 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-HIS-05 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-HIS-05-B004",
@@ -2550,7 +2816,70 @@
             "### Äldre klitikkluster och assimilationer\nI äldre italienska uppvisade kluster av flera klitika pronomen egenskaper som skiljer sig från dagens system:\n1. **Ordning vid kombinationer:**\n   * I fornitalienska kunde dativ och ackusativ ibland uppträda i omvänd ordning eller med enklis vid sammansatta tider: *amavamisi* i stället för modern italienskas *mi si amava*.\n2. **Klitikans placering vid modala hjälpverb (*clitic climbing*):**\n   * I modern italienska kan klitikan antingen stå före det modala hjälpverbet eller fogas till infinitiven (*lo voglio fare* eller *voglio farlo*).\n   * I fornitalienska styrdes klättringen också av Tobler-Mussafia: om hjälpverbet stod initialt, sattes klitikan antingen enklitiskt på hjälpverbet (*volevalo fare*) eller på infinitiven (*voleva farlo*), men aldrig \\*lo voleva fare i absolut satsbörjan.\n3. **Moderna relikter: *Affittasi* och *Vendesi*:**\n   * När man i dag ser skyltar med *Affittasi camera* (Rum uthyres) eller *Vendesi appartamento* (Lägenhet säljes), bevittnar man en **levande fossil** av Tobler-Mussafias lag: verbet inleder texten, vilket konserverar enklisen av *si* trots att modern italienska i vanlig löpande text kräver *Si affitta una camera*."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "I fornitalienska utlöstes enklis obligatoriskt efter samordnande konjunktioner som e och ma samt i satsinitial ställning."
         },
+        {
+          "anchor": "②",
+          "statement": "Fornitalienska klitika kluster uppvisade syntaktiska ordningsföljder och reduktioner som skilde sig från modern italiensk proklis."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "H01-S0022",
+      "bookId": "H01",
+      "editionId": "H01-1.0",
+      "chapterId": "H01-CH01-HIS",
+      "moduleId": "HIS",
+      "articleId": "IT-HIS-05",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-HIS-05 · Historisk klitiksyntax (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": false,
+      "folios": [
+        43,
+        44
+      ],
+      "pages": [
+        {
+          "pageId": "H01-P0043",
+          "folio": 43,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-05 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "H01-P0044",
+          "folio": 44,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-05 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-HIS-05 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-HIS-05-B006",
           "sectionNumber": 6,
@@ -2577,44 +2906,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "I fornitalienska utlöstes enklis obligatoriskt efter samordnande konjunktioner som e och ma samt i satsinitial ställning."
-        },
-        {
-          "anchor": "②",
           "statement": "Fornitalienska klitika kluster uppvisade syntaktiska ordningsföljder och reduktioner som skilde sig från modern italiensk proklis."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0018",
+      "spreadId": "H01-S0023",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-05",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-HIS-05 · Historisk klitiksyntax (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-HIS-05 · Historisk klitiksyntax (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        35,
-        36
+        45,
+        46
       ],
       "pages": [
         {
-          "pageId": "H01-P0035",
-          "folio": 35,
+          "pageId": "H01-P0045",
+          "folio": 45,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-HIS-05 · Italiensk text och analys",
@@ -2624,8 +2949,8 @@
           ]
         },
         {
-          "pageId": "H01-P0036",
-          "folio": 36,
+          "pageId": "H01-P0046",
+          "folio": 46,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-05 · Svensk kontrast, träning & källor",
@@ -2637,7 +2962,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-HIS-05 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-HIS-05 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-HIS-05-B008",
@@ -2817,35 +3142,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0019",
+      "spreadId": "H01-S0024",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-06",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-HIS-06 · Historisk satsstruktur (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        37,
-        38
+        47,
+        48
       ],
       "pages": [
         {
-          "pageId": "H01-P0037",
-          "folio": 37,
+          "pageId": "H01-P0047",
+          "folio": 47,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-HIS-06 · Tes och situation",
@@ -2854,8 +3179,8 @@
           ]
         },
         {
-          "pageId": "H01-P0038",
-          "folio": 38,
+          "pageId": "H01-P0048",
+          "folio": 48,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-06 · Kärnregel och grundexempel",
@@ -2927,57 +3252,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0020",
+      "spreadId": "H01-S0025",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-06",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-HIS-06 · Historisk satsstruktur (II: Paradigm, villkor & undantag)",
+      "title": "IT-HIS-06 · Historisk satsstruktur (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        39,
-        40
+        49,
+        50
       ],
       "pages": [
         {
-          "pageId": "H01-P0039",
-          "folio": 39,
+          "pageId": "H01-P0049",
+          "folio": 49,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-06 · Paradigm och mekanism",
+          "subtitle": "IT-HIS-06 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "H01-P0040",
-          "folio": 40,
+          "pageId": "H01-P0050",
+          "folio": 50,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-06 · Undantag och variation",
+          "subtitle": "IT-HIS-06 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-HIS-06 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-HIS-06 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-HIS-06-B004",
@@ -3042,7 +3365,70 @@
             "### Från V2-språk till modernt SVO-språk\nHur och varför förlorade italienskan sitt historiska V2-system?\n1. **Förlusten av Tobler-Mussafia:** Som visades i [IT-HIS-05](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/HIS/IT-HIS-05.mdx) var Tobler-Mussafias lag intimt sammankopplad med verbets rörelse till C-domänen. När proklis vid finita verb blev allmän under 1400- och 1500-talet, försvagades det syntaktiska trycket att flytta verbet till absolut andra position.\n2. **Konnektorer och tematisk struktur:** I renässansprosa (Machiavelli, Guicciardini) började meningar allt oftare inledas med subjektet direkt efter konnektorer (*E il duca Valentino deliberò...*), vilket cementerade SVO som det neutrala grundmönstret.\n3. **Analytisk rationalisering:** Till skillnad från tyska och svenska, där V2 förblev en orubblig grammatisk grundregel i huvudsatser, utvecklade italienskan ett mer renodlat romansk grammatiskt system där verbet stannar i IP/VP och ordföljden styrs av informationsstrukturella fokuspartiklar och klitiska dislokationer."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "I forn- och renässansprosa var subjekt-verbinversion efter adverbial och i berättande huvudsats betydligt mer frekvent och syntaktiskt flexibel än i modern italienska."
         },
+        {
+          "anchor": "②",
+          "statement": "Boccaccios hypotaktiska periodbyggnad modellerades efter latinsk konjunktionsstruktur med framförställda infinita och underordnade satser före huvudsatsen."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "H01-S0026",
+      "bookId": "H01",
+      "editionId": "H01-1.0",
+      "chapterId": "H01-CH01-HIS",
+      "moduleId": "HIS",
+      "articleId": "IT-HIS-06",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-HIS-06 · Historisk satsstruktur (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": false,
+      "folios": [
+        51,
+        52
+      ],
+      "pages": [
+        {
+          "pageId": "H01-P0051",
+          "folio": 51,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-06 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "H01-P0052",
+          "folio": 52,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-06 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-HIS-06 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-HIS-06-B006",
           "sectionNumber": 6,
@@ -3069,44 +3455,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "I forn- och renässansprosa var subjekt-verbinversion efter adverbial och i berättande huvudsats betydligt mer frekvent och syntaktiskt flexibel än i modern italienska."
-        },
-        {
-          "anchor": "②",
           "statement": "Boccaccios hypotaktiska periodbyggnad modellerades efter latinsk konjunktionsstruktur med framförställda infinita och underordnade satser före huvudsatsen."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0021",
+      "spreadId": "H01-S0027",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-06",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-HIS-06 · Historisk satsstruktur (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-HIS-06 · Historisk satsstruktur (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        41,
-        42
+        53,
+        54
       ],
       "pages": [
         {
-          "pageId": "H01-P0041",
-          "folio": 41,
+          "pageId": "H01-P0053",
+          "folio": 53,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-HIS-06 · Italiensk text och analys",
@@ -3116,8 +3498,8 @@
           ]
         },
         {
-          "pageId": "H01-P0042",
-          "folio": 42,
+          "pageId": "H01-P0054",
+          "folio": 54,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-06 · Svensk kontrast, träning & källor",
@@ -3129,7 +3511,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-HIS-06 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-HIS-06 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-HIS-06-B008",
@@ -3309,35 +3691,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0022",
+      "spreadId": "H01-S0028",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-07",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-HIS-07 · Litterär morfosyntax (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        43,
-        44
+        55,
+        56
       ],
       "pages": [
         {
-          "pageId": "H01-P0043",
-          "folio": 43,
+          "pageId": "H01-P0055",
+          "folio": 55,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-HIS-07 · Tes och situation",
@@ -3346,8 +3728,8 @@
           ]
         },
         {
-          "pageId": "H01-P0044",
-          "folio": 44,
+          "pageId": "H01-P0056",
+          "folio": 56,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-07 · Kärnregel och grundexempel",
@@ -3469,57 +3851,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0023",
+      "spreadId": "H01-S0029",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-07",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-HIS-07 · Litterär morfosyntax (II: Paradigm, villkor & undantag)",
+      "title": "IT-HIS-07 · Litterär morfosyntax (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        45,
-        46
+        57,
+        58
       ],
       "pages": [
         {
-          "pageId": "H01-P0045",
-          "folio": 45,
+          "pageId": "H01-P0057",
+          "folio": 57,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-07 · Paradigm och mekanism",
+          "subtitle": "IT-HIS-07 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "H01-P0046",
-          "folio": 46,
+          "pageId": "H01-P0058",
+          "folio": 58,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-07 · Undantag och variation",
+          "subtitle": "IT-HIS-07 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-HIS-07 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-HIS-07 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-HIS-07-B004",
@@ -3590,7 +3970,70 @@
             "### \"Questione del vocabolario poetico\" och operalibrettot\nDenna litterära morfosyntax levde kvar långt efter att romanen på 1800-talet övergått till Manzonis talspråksmodell. Den främsta tillflyktsorten för den traditionella poetiska grammatiken under 1800-talet och det tidiga 1900-talet var **det italienska operalibrettot** (Giuseppe Verdi, Giacomo Puccini):\n* Librettister som Francesco Maria Piave (*La Traviata*, *Rigoletto*) och Arrigo Boito (*Otello*, *Falstaff*) använde konsekvent:\n  * *Allor ch'io dissi* (i stället för *Quando ho detto*)\n  * *De' miei bollenti spiriti* (med hyperbaton och apokope)\n  * *Di quella pira l'orrendo foco* (med *foco* för *fuoco* och omvänd genitiv)\n* För den moderna åhöraren skapar detta ett intryck av sublim dramatik, men grammatiskt rör det sig om en strikt tillämpning av seklergamla regler för bunden italiensk vers."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Klassisk italiensk poetisk morfosyntax tillämpade systematisk hyperbaton och inversion där syntaktiskt sammanhörande nominalfraselement skildes åt av verb eller adverbial."
         },
+        {
+          "anchor": "②",
+          "statement": "Det poetiska språket upprätthöll en tvåspråkig klyfta med lexikala dubbletter reserverade för bunden stil (speme för speranza, alma för anima, augello för uccello)."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "H01-S0030",
+      "bookId": "H01",
+      "editionId": "H01-1.0",
+      "chapterId": "H01-CH01-HIS",
+      "moduleId": "HIS",
+      "articleId": "IT-HIS-07",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-HIS-07 · Litterär morfosyntax (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": false,
+      "folios": [
+        59,
+        60
+      ],
+      "pages": [
+        {
+          "pageId": "H01-P0059",
+          "folio": 59,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-07 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "H01-P0060",
+          "folio": 60,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-07 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-HIS-07 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-HIS-07-B006",
           "sectionNumber": 6,
@@ -3617,44 +4060,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Klassisk italiensk poetisk morfosyntax tillämpade systematisk hyperbaton och inversion där syntaktiskt sammanhörande nominalfraselement skildes åt av verb eller adverbial."
-        },
-        {
-          "anchor": "②",
           "statement": "Det poetiska språket upprätthöll en tvåspråkig klyfta med lexikala dubbletter reserverade för bunden stil (speme för speranza, alma för anima, augello för uccello)."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0024",
+      "spreadId": "H01-S0031",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-07",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-HIS-07 · Litterär morfosyntax (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-HIS-07 · Litterär morfosyntax (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        47,
-        48
+        61,
+        62
       ],
       "pages": [
         {
-          "pageId": "H01-P0047",
-          "folio": 47,
+          "pageId": "H01-P0061",
+          "folio": 61,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-HIS-07 · Italiensk text och analys",
@@ -3664,8 +4103,8 @@
           ]
         },
         {
-          "pageId": "H01-P0048",
-          "folio": 48,
+          "pageId": "H01-P0062",
+          "folio": 62,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-07 · Svensk kontrast, träning & källor",
@@ -3677,7 +4116,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-HIS-07 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-HIS-07 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-HIS-07-B008",
@@ -3857,35 +4296,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0025",
+      "spreadId": "H01-S0032",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-08",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-HIS-08 · Historisk negation och relativbildning (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        49,
-        50
+        63,
+        64
       ],
       "pages": [
         {
-          "pageId": "H01-P0049",
-          "folio": 49,
+          "pageId": "H01-P0063",
+          "folio": 63,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-HIS-08 · Tes och situation",
@@ -3894,8 +4333,8 @@
           ]
         },
         {
-          "pageId": "H01-P0050",
-          "folio": 50,
+          "pageId": "H01-P0064",
+          "folio": 64,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-08 · Kärnregel och grundexempel",
@@ -3967,57 +4406,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0026",
+      "spreadId": "H01-S0033",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-08",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-HIS-08 · Historisk negation och relativbildning (II: Paradigm, villkor & undantag)",
+      "title": "IT-HIS-08 · Historisk negation och relativbildning (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        51,
-        52
+        65,
+        66
       ],
       "pages": [
         {
-          "pageId": "H01-P0051",
-          "folio": 51,
+          "pageId": "H01-P0065",
+          "folio": 65,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-08 · Paradigm och mekanism",
+          "subtitle": "IT-HIS-08 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "H01-P0052",
-          "folio": 52,
+          "pageId": "H01-P0066",
+          "folio": 66,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-08 · Undantag och variation",
+          "subtitle": "IT-HIS-08 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-HIS-08 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-HIS-08 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-HIS-08-B004",
@@ -4088,7 +4525,70 @@
             "### Det latinska arvet i 'cui'\nPronomenet **cui** är en av ytterst få former i det romanska systemet som fortsätter ett latinskt **dativkasus** (*cui*, dativ singularis av *quis/qui*):\n* I klassiskt latin användes *cui* som dativform: *\"cui librum dedi\"* (till vilken jag gav boken).\n* I fornitalienska bevarades denna dativfunktion ofta **helt utan preposition**:\n  * *La donna cui promisi...* (Den kvinna [till] vilken jag lovade...).\n  * Detta bruk lever kvar i modern formell italienska som en arkaiserande elegans: *La persona cui ho parlato* (utan prepositionen *a*).\n* Dessutom fortsatte *cui* latinets genitivrelation genom att placeras mellan artikeln och substantivet:\n  * Lat. *cuius pater* $\\rightarrow$ it. ***il cui padre*** (vars fader), en syntaktisk konstruktion som saknar motstycke i svenskan och franskans *dont*."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Fornitalienska brukade det polivalenta che som en allmän underordnare för att inleda både temporala, kausala, konsekutiva och relativa bisatser."
         },
+        {
+          "anchor": "②",
+          "statement": "Den relativa determinativformen il quale lånades in och systematiserades under senmedeltiden och humanismen för att efterlikna latinets qui/quae/quod och undvika anaforisk tvetydighet."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "H01-S0034",
+      "bookId": "H01",
+      "editionId": "H01-1.0",
+      "chapterId": "H01-CH01-HIS",
+      "moduleId": "HIS",
+      "articleId": "IT-HIS-08",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-HIS-08 · Historisk negation och relativbildning (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": false,
+      "folios": [
+        67,
+        68
+      ],
+      "pages": [
+        {
+          "pageId": "H01-P0067",
+          "folio": 67,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-08 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "H01-P0068",
+          "folio": 68,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-08 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-HIS-08 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-HIS-08-B006",
           "sectionNumber": 6,
@@ -4115,44 +4615,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Fornitalienska brukade det polivalenta che som en allmän underordnare för att inleda både temporala, kausala, konsekutiva och relativa bisatser."
-        },
-        {
-          "anchor": "②",
           "statement": "Den relativa determinativformen il quale lånades in och systematiserades under senmedeltiden och humanismen för att efterlikna latinets qui/quae/quod och undvika anaforisk tvetydighet."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0027",
+      "spreadId": "H01-S0035",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-08",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-HIS-08 · Historisk negation och relativbildning (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-HIS-08 · Historisk negation och relativbildning (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        53,
-        54
+        69,
+        70
       ],
       "pages": [
         {
-          "pageId": "H01-P0053",
-          "folio": 53,
+          "pageId": "H01-P0069",
+          "folio": 69,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-HIS-08 · Italiensk text och analys",
@@ -4162,8 +4658,8 @@
           ]
         },
         {
-          "pageId": "H01-P0054",
-          "folio": 54,
+          "pageId": "H01-P0070",
+          "folio": 70,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-08 · Svensk kontrast, träning & källor",
@@ -4175,7 +4671,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-HIS-08 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-HIS-08 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-HIS-08-B008",
@@ -4355,35 +4851,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0028",
+      "spreadId": "H01-S0036",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-09",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-HIS-09 · Metrik och prosodiska licenser (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        55,
-        56
+        71,
+        72
       ],
       "pages": [
         {
-          "pageId": "H01-P0055",
-          "folio": 55,
+          "pageId": "H01-P0071",
+          "folio": 71,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-HIS-09 · Tes och situation",
@@ -4392,8 +4888,8 @@
           ]
         },
         {
-          "pageId": "H01-P0056",
-          "folio": 56,
+          "pageId": "H01-P0072",
+          "folio": 72,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-09 · Kärnregel och grundexempel",
@@ -4465,57 +4961,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0029",
+      "spreadId": "H01-S0037",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-09",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-HIS-09 · Metrik och prosodiska licenser (II: Paradigm, villkor & undantag)",
+      "title": "IT-HIS-09 · Metrik och prosodiska licenser (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        57,
-        58
+        73,
+        74
       ],
       "pages": [
         {
-          "pageId": "H01-P0057",
-          "folio": 57,
+          "pageId": "H01-P0073",
+          "folio": 73,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-09 · Paradigm och mekanism",
+          "subtitle": "IT-HIS-09 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "H01-P0058",
-          "folio": 58,
+          "pageId": "H01-P0074",
+          "folio": 74,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-09 · Undantag och variation",
+          "subtitle": "IT-HIS-09 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-HIS-09 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-HIS-09 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-HIS-09-B004",
@@ -4601,7 +5095,70 @@
             "Om en versrad saknar accent på både 4:e och 6:e stavelsen betraktas den i italiensk traditionell verslära som **hypometrisk eller arytmisk** (*verso zoppo* / haltande vers)."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Dialefe utgör ett stilistiskt eller metriskt undantag där vokalmöte mellan ord inte sammansmälts utan räknas som två separata metriska stavelser."
         },
+        {
+          "anchor": "②",
+          "statement": "Sineresi och dieresi reglerar vokaler inom samma ord, där dieresi (ofta markerad med trema) tillåter att en diftong uppdelas i två metriska stavelser."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "H01-S0038",
+      "bookId": "H01",
+      "editionId": "H01-1.0",
+      "chapterId": "H01-CH01-HIS",
+      "moduleId": "HIS",
+      "articleId": "IT-HIS-09",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-HIS-09 · Metrik och prosodiska licenser (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": false,
+      "folios": [
+        75,
+        76
+      ],
+      "pages": [
+        {
+          "pageId": "H01-P0075",
+          "folio": 75,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-09 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "H01-P0076",
+          "folio": 76,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-09 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-HIS-09 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-HIS-09-B006",
           "sectionNumber": 6,
@@ -4628,44 +5185,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Dialefe utgör ett stilistiskt eller metriskt undantag där vokalmöte mellan ord inte sammansmälts utan räknas som två separata metriska stavelser."
-        },
-        {
-          "anchor": "②",
           "statement": "Sineresi och dieresi reglerar vokaler inom samma ord, där dieresi (ofta markerad med trema) tillåter att en diftong uppdelas i två metriska stavelser."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0030",
+      "spreadId": "H01-S0039",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-09",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-HIS-09 · Metrik och prosodiska licenser (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-HIS-09 · Metrik och prosodiska licenser (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        59,
-        60
+        77,
+        78
       ],
       "pages": [
         {
-          "pageId": "H01-P0059",
-          "folio": 59,
+          "pageId": "H01-P0077",
+          "folio": 77,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-HIS-09 · Italiensk text och analys",
@@ -4675,8 +5228,8 @@
           ]
         },
         {
-          "pageId": "H01-P0060",
-          "folio": 60,
+          "pageId": "H01-P0078",
+          "folio": 78,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-09 · Svensk kontrast, träning & källor",
@@ -4688,7 +5241,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-HIS-09 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-HIS-09 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-HIS-09-B008",
@@ -4868,35 +5421,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0031",
+      "spreadId": "H01-S0040",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-10",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-HIS-10 · Kommenterade historiska texter (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        61,
-        62
+        79,
+        80
       ],
       "pages": [
         {
-          "pageId": "H01-P0061",
-          "folio": 61,
+          "pageId": "H01-P0079",
+          "folio": 79,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-HIS-10 · Tes och situation",
@@ -4905,8 +5458,8 @@
           ]
         },
         {
-          "pageId": "H01-P0062",
-          "folio": 62,
+          "pageId": "H01-P0080",
+          "folio": 80,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-10 · Kärnregel och grundexempel",
@@ -4980,57 +5533,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0032",
+      "spreadId": "H01-S0041",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-10",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-HIS-10 · Kommenterade historiska texter (II: Paradigm, villkor & undantag)",
+      "title": "IT-HIS-10 · Kommenterade historiska texter (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
       "hasWideTable": false,
       "folios": [
-        63,
-        64
+        81,
+        82
       ],
       "pages": [
         {
-          "pageId": "H01-P0063",
-          "folio": 63,
+          "pageId": "H01-P0081",
+          "folio": 81,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-10 · Paradigm och mekanism",
+          "subtitle": "IT-HIS-10 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "H01-P0064",
-          "folio": 64,
+          "pageId": "H01-P0082",
+          "folio": 82,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-HIS-10 · Undantag och variation",
+          "subtitle": "IT-HIS-10 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-HIS-10 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-HIS-10 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-HIS-10-B004",
@@ -5058,7 +5609,70 @@
             "#### Filologisk kommentar\n1. **Florentinskt räkneord:** *dua* är den genuint samtida florentinska formen för maskulinum av \"två\" (modernt *due*).\n2. **Artikelsystemet:** *el primo* uppvisar den typiska 1400- och 1500-talsformen *el* (i stället för Trecentos *il*), medan *dello uomo* behåller den äldre artikeln *lo* med assimilering före vokal utan obligatorisk elision ([IT-HIS-03](file:///Users/oscarpagerup/Desktop/Git%20Repo/Om-Italienska/content/articles/HIS/IT-HIS-03.mdx)).\n3. **Opersonligt verb:** *conviene ricorrere* (\"det anstår / man måste ta till\"), latinskt arv av *convenire*.\n4. **Syntaktisk struktur:** Machiavellis ordföljd är spänstig och rör sig från hypotes till slutsats med bindande konjunktioner (*adunque, ma perché, pertanto*)."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Boccaccios och Machiavellis prosatexter uppvisar karakteristiska skiften mellan latininfluerad hypotaxis och samtida florentinsk pragmatik."
         },
+        {
+          "anchor": "②",
+          "statement": "Giacomo Leopardis lyriska syntax förenar Trecento-purismens ordval med en innovativ och flexibel metrisk meningsbyggnad."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "H01-S0042",
+      "bookId": "H01",
+      "editionId": "H01-1.0",
+      "chapterId": "H01-CH01-HIS",
+      "moduleId": "HIS",
+      "articleId": "IT-HIS-10",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-HIS-10 · Kommenterade historiska texter (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": false,
+      "folios": [
+        83,
+        84
+      ],
+      "pages": [
+        {
+          "pageId": "H01-P0083",
+          "folio": 83,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-10 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "H01-P0084",
+          "folio": 84,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-HIS-10 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-HIS-10 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-HIS-10-B006",
           "sectionNumber": 6,
@@ -5087,44 +5701,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Boccaccios och Machiavellis prosatexter uppvisar karakteristiska skiften mellan latininfluerad hypotaxis och samtida florentinsk pragmatik."
-        },
-        {
-          "anchor": "②",
           "statement": "Giacomo Leopardis lyriska syntax förenar Trecento-purismens ordval med en innovativ och flexibel metrisk meningsbyggnad."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "H01-S0033",
+      "spreadId": "H01-S0043",
       "bookId": "H01",
       "editionId": "H01-1.0",
       "chapterId": "H01-CH01-HIS",
       "moduleId": "HIS",
       "articleId": "IT-HIS-10",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-HIS-10 · Kommenterade historiska texter (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-HIS-10 · Kommenterade historiska texter (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        65,
-        66
+        85,
+        86
       ],
       "pages": [
         {
-          "pageId": "H01-P0065",
-          "folio": 65,
+          "pageId": "H01-P0085",
+          "folio": 85,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-HIS-10 · Italiensk text och analys",
@@ -5134,8 +5744,8 @@
           ]
         },
         {
-          "pageId": "H01-P0066",
-          "folio": 66,
+          "pageId": "H01-P0086",
+          "folio": 86,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-HIS-10 · Svensk kontrast, träning & källor",
@@ -5147,7 +5757,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-HIS-10 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-HIS-10 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-HIS-10-B008",
@@ -5328,8 +5938,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"

@@ -12,6 +12,7 @@
     "validate:content": "node scripts/validate-content.js",
     "validate:canonical": "node scripts/validate-canonical.js",
     "validate:design": "node scripts/validate-design.js",
+    "validate:geometry": "node scripts/validate-layout-geometry.js",
     "validate": "node scripts/validate-content.js && node scripts/validate-canonical.js && node scripts/validate-design.js",
     "test": "npm run validate"
   },

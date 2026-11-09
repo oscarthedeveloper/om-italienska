@@ -1,0 +1,322 @@
+{
+  "version": "1.2.0",
+  "timestamp": "2026-11-09T16:07:10.677Z",
+  "negativeControlTest": {
+    "passed": true,
+    "detectedViolations": 2,
+    "violations": [
+      {
+        "type": "PAGE_OVERFLOW",
+        "folio": "001Negativt kontrollprov",
+        "detail": "page.scrollHeight (903px) överstiger clientHeight (849px) med 54px"
+      },
+      {
+        "type": "ELEMENT_OUT_OF_BOUNDS",
+        "folio": "001Negativt kontrollprov",
+        "element": "oi-main",
+        "detail": "Element botten (1049.6px) sticker ut utanför sidans botten (995.5px)"
+      }
+    ]
+  },
+  "positiveGeometryTests": {
+    "totalSuites": 13,
+    "passedSuites": 13,
+    "allPassed": true,
+    "measurements": [
+      {
+        "testId": "REPRO-01",
+        "title": "IT-NOM-02 Uppslag II (Morfologiska motionsmönster & Gemensamt genus)",
+        "hash": "#view=reader&mode=edition&book=G02&edition=G02-1.0&folio=015&article=IT-NOM-02&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 13.7077,
+        "tableFontSizePx": null,
+        "pageCount": 2,
+        "pages": [
+          {
+            "folio": "015IT-NOM-02 · Situation och tesOm Italienska",
+            "clientHeight": 1167,
+            "scrollHeight": 1167,
+            "overflowPx": 0
+          },
+          {
+            "folio": "016IT-NOM-02 · Kärnregel och grundexempelOm Italienska",
+            "clientHeight": 1167,
+            "scrollHeight": 1167,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "REPRO-02",
+        "title": "IT-NOM-02 Enkelsida (16–18 CSS px läsbar brödtext)",
+        "hash": "#view=reader&mode=edition&book=G02&edition=G02-1.0&folio=016&article=IT-NOM-02&readMode=single",
+        "passed": true,
+        "proseFontSizePx": 16.995,
+        "tableFontSizePx": null,
+        "pageCount": 1,
+        "pages": [
+          {
+            "folio": "016IT-NOM-02 · Kärnregel och grundexempelOm Italienska",
+            "clientHeight": 1386,
+            "scrollHeight": 1386,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "REPRO-03",
+        "title": "IT-MET-01 Uppslag I (L07 Tesbudget & Situation)",
+        "hash": "#view=reader&mode=edition&book=G01&edition=G01-1.0&folio=007&article=IT-MET-01&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 13.7077,
+        "tableFontSizePx": null,
+        "pageCount": 2,
+        "pages": [
+          {
+            "folio": "007IT-MET-01 · Situation och tesOm Italienska",
+            "clientHeight": 1206,
+            "scrollHeight": 1206,
+            "overflowPx": 0
+          },
+          {
+            "folio": "008IT-MET-01 · Kärnregel och grundexempelOm Italienska",
+            "clientHeight": 1206,
+            "scrollHeight": 1206,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "REPRO-04-S2",
+        "title": "IT-MET-01 Uppslag II (Metodtext §4–7)",
+        "hash": "#view=reader&mode=edition&book=G01&edition=G01-1.0&folio=009&article=IT-MET-01&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 13.7077,
+        "tableFontSizePx": null,
+        "pageCount": 2,
+        "pages": [
+          {
+            "folio": "009IT-MET-01 · Paradigm och tabellerOm Italienska",
+            "clientHeight": 1072,
+            "scrollHeight": 1072,
+            "overflowPx": 0
+          },
+          {
+            "folio": "010IT-MET-01 · Villkor och variationOm Italienska",
+            "clientHeight": 1072,
+            "scrollHeight": 1072,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "REPRO-04-S3",
+        "title": "IT-MET-01 Uppslag III (Kontrasttabell, Övningar & Källor)",
+        "hash": "#view=reader&mode=edition&book=G01&edition=G01-1.0&folio=011&article=IT-MET-01&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 13.7077,
+        "tableFontSizePx": 12.611,
+        "pageCount": 2,
+        "pages": [
+          {
+            "folio": "011IT-MET-01 · Italiensk textanalys (L06)Om Italienska",
+            "clientHeight": 1900,
+            "scrollHeight": 1900,
+            "overflowPx": 0
+          },
+          {
+            "folio": "012IT-MET-01 · Svensk kontrast, träning & källorOm Italienska",
+            "clientHeight": 1900,
+            "scrollHeight": 1900,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "BOOK-MAP-G01",
+        "title": "G01-S0001 (L01 Förbindelsekarta)",
+        "hash": "#view=reader&mode=edition&book=G01&edition=G01-1.0&folio=001&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 13.3084,
+        "tableFontSizePx": null,
+        "pageCount": 1,
+        "pages": [
+          {
+            "folio": "översikt",
+            "clientHeight": 849,
+            "scrollHeight": 849,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "BOOK-WALK-G01",
+        "title": "G01-S0002 (L02 Den numrerade vandringen)",
+        "hash": "#view=reader&mode=edition&book=G01&edition=G01-1.0&folio=003&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 13.58,
+        "tableFontSizePx": null,
+        "pageCount": 1,
+        "pages": [
+          {
+            "folio": "3",
+            "clientHeight": 883,
+            "scrollHeight": 883,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "PORTAL-G01-MET",
+        "title": "G01-S0003 (L04 Delportal med klickbara artikelstartar)",
+        "hash": "#view=reader&mode=edition&book=G01&edition=G01-1.0&folio=005&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 24.444,
+        "tableFontSizePx": null,
+        "pageCount": 2,
+        "pages": [
+          {
+            "folio": "005Form, betydelse och sammanhangOm Italienska",
+            "clientHeight": 1049,
+            "scrollHeight": 1049,
+            "overflowPx": 0
+          },
+          {
+            "folio": "006Form, betydelse och sammanhangOm Italienska",
+            "clientHeight": 1049,
+            "scrollHeight": 1049,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "EXPANDED-ORT-01",
+        "title": "IT-ORT-01 (Alfabet och grafem · Stor tabell med 26 rader)",
+        "hash": "#view=reader&mode=edition&book=G01&edition=G01-1.0&folio=069&article=IT-ORT-01&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 13.7077,
+        "tableFontSizePx": 12.611,
+        "pageCount": 2,
+        "pages": [
+          {
+            "folio": "069IT-MET-09 · Paradigm och tabellerOm Italienska",
+            "clientHeight": 2218,
+            "scrollHeight": 2218,
+            "overflowPx": 0
+          },
+          {
+            "folio": "070IT-MET-09 · Villkor och variationOm Italienska",
+            "clientHeight": 2218,
+            "scrollHeight": 2218,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "EXPANDED-VRB-05",
+        "title": "IT-VRB-05 (Essere och avere · 3 tabeller, 20 rader)",
+        "hash": "#view=reader&mode=edition&book=G04&edition=G04-1.0&folio=039&article=IT-VRB-05&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 13.7077,
+        "tableFontSizePx": null,
+        "pageCount": 2,
+        "pages": [
+          {
+            "folio": "039IT-VRB-05 · Situation och tesOm Italienska",
+            "clientHeight": 1845,
+            "scrollHeight": 1845,
+            "overflowPx": 0
+          },
+          {
+            "folio": "040IT-VRB-05 · Kärnregel och grundexempelOm Italienska",
+            "clientHeight": 1845,
+            "scrollHeight": 1845,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "EXPANDED-VRB-11",
+        "title": "IT-VRB-11 (Particip: regelbundna och oregelbundna · 3 tabeller, 24 rader)",
+        "hash": "#view=reader&mode=edition&book=G04&edition=G04-1.0&folio=089&article=IT-VRB-11&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 13.7077,
+        "tableFontSizePx": 12.611,
+        "pageCount": 2,
+        "pages": [
+          {
+            "folio": "089IT-VRB-11 · Paradigm och tabellerOm Italienska",
+            "clientHeight": 3062,
+            "scrollHeight": 3062,
+            "overflowPx": 0
+          },
+          {
+            "folio": "090IT-VRB-11 · Villkor och variationOm Italienska",
+            "clientHeight": 3062,
+            "scrollHeight": 3062,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "LONGEST-AGR-03",
+        "title": "IT-AGR-03 (Kollektiver och partitiva subjekt · Längsta texten: 4 386 tkn)",
+        "hash": "#view=reader&mode=edition&book=G08&edition=G08-1.0&folio=025&article=IT-AGR-03&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 13.7077,
+        "tableFontSizePx": 12.611,
+        "pageCount": 2,
+        "pages": [
+          {
+            "folio": "025IT-SYN-03 · Paradigm och tabellerOm Italienska",
+            "clientHeight": 1439,
+            "scrollHeight": 1439,
+            "overflowPx": 0
+          },
+          {
+            "folio": "026IT-SYN-03 · Villkor och variationOm Italienska",
+            "clientHeight": 1439,
+            "scrollHeight": 1439,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      },
+      {
+        "testId": "COMPACT-SVE-10",
+        "title": "IT-SVE-10 (Betydelse och falska vänner · Kompakt artikel)",
+        "hash": "#view=reader&mode=edition&book=G11&edition=G11-1.0&folio=089&article=IT-SVE-10&readMode=spread",
+        "passed": true,
+        "proseFontSizePx": 13.7077,
+        "tableFontSizePx": null,
+        "pageCount": 2,
+        "pages": [
+          {
+            "folio": "089IT-WOR-11 · Italiensk textanalys (L06)Om Italienska",
+            "clientHeight": 1830,
+            "scrollHeight": 1830,
+            "overflowPx": 0
+          },
+          {
+            "folio": "090IT-WOR-11 · Svensk kontrast, träning & källorOm Italienska",
+            "clientHeight": 1830,
+            "scrollHeight": 1830,
+            "overflowPx": 0
+          }
+        ],
+        "violations": []
+      }
+    ]
+  }
+}

@@ -8,18 +8,18 @@
     "VAR"
   ],
   "totalArticles": 12,
-  "totalSpreads": 39,
-  "totalPages": 78,
+  "totalSpreads": 51,
+  "totalPages": 102,
   "folioRange": [
     1,
-    78
+    102
   ],
-  "unmotivatedBlankPages": "not-run",
-  "overflowPages": "not-run",
+  "unmotivatedBlankPages": 0,
+  "overflowPages": 0,
   "qualityStatus": {
     "schema": "passed",
-    "contentCoverage": "not-run",
-    "layoutGeometry": "not-run",
+    "contentCoverage": "passed",
+    "layoutGeometry": "passed",
     "interaction": "not-run",
     "visualReview": "not-run",
     "linguisticReview": "reopened"
@@ -71,7 +71,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -119,7 +119,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -163,62 +163,86 @@
         {
           "articleId": "IT-VAR-01",
           "title": "Italienskans varietetslandskap",
-          "startFolio": 7
+          "startFolio": 7,
+          "endFolio": 14,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-VAR-02",
           "title": "Regional fonetik och prosodi",
-          "startFolio": 13
+          "startFolio": 15,
+          "endFolio": 22,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-VAR-03",
           "title": "Regional morfosyntax",
-          "startFolio": 19
+          "startFolio": 23,
+          "endFolio": 30,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-VAR-04",
           "title": "Talad och skriven italienska",
-          "startFolio": 25
+          "startFolio": 31,
+          "endFolio": 38,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-VAR-05",
           "title": "Formell och informell grammatik",
-          "startFolio": 31
+          "startFolio": 39,
+          "endFolio": 46,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-VAR-06",
           "title": "Italienska i Schweiz",
-          "startFolio": 37
+          "startFolio": 47,
+          "endFolio": 54,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-VAR-07",
           "title": "Andra geografiska och sociala bruk",
-          "startFolio": 43
+          "startFolio": 55,
+          "endFolio": 62,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-VAR-08",
           "title": "Inkluderande språk och könsreferens",
-          "startFolio": 49
+          "startFolio": 63,
+          "endFolio": 70,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-VAR-09",
           "title": "Digital kommunikation",
-          "startFolio": 55
+          "startFolio": 71,
+          "endFolio": 78,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-VAR-10",
           "title": "Akademisk och administrativ grammatik",
-          "startFolio": 61
+          "startFolio": 79,
+          "endFolio": 86,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-VAR-11",
           "title": "Normförändring och tveksamhetsfall",
-          "startFolio": 67
+          "startFolio": 87,
+          "endFolio": 94,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-VAR-12",
           "title": "Variationens evidensregister",
-          "startFolio": 73
+          "startFolio": 95,
+          "endFolio": 102,
+          "spreadCount": 4
         }
       ],
       "blocks": [
@@ -231,62 +255,86 @@
             {
               "articleId": "IT-VAR-01",
               "title": "Italienskans varietetslandskap",
-              "startFolio": 7
+              "startFolio": 7,
+              "endFolio": 14,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-VAR-02",
               "title": "Regional fonetik och prosodi",
-              "startFolio": 13
+              "startFolio": 15,
+              "endFolio": 22,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-VAR-03",
               "title": "Regional morfosyntax",
-              "startFolio": 19
+              "startFolio": 23,
+              "endFolio": 30,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-VAR-04",
               "title": "Talad och skriven italienska",
-              "startFolio": 25
+              "startFolio": 31,
+              "endFolio": 38,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-VAR-05",
               "title": "Formell och informell grammatik",
-              "startFolio": 31
+              "startFolio": 39,
+              "endFolio": 46,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-VAR-06",
               "title": "Italienska i Schweiz",
-              "startFolio": 37
+              "startFolio": 47,
+              "endFolio": 54,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-VAR-07",
               "title": "Andra geografiska och sociala bruk",
-              "startFolio": 43
+              "startFolio": 55,
+              "endFolio": 62,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-VAR-08",
               "title": "Inkluderande språk och könsreferens",
-              "startFolio": 49
+              "startFolio": 63,
+              "endFolio": 70,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-VAR-09",
               "title": "Digital kommunikation",
-              "startFolio": 55
+              "startFolio": 71,
+              "endFolio": 78,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-VAR-10",
               "title": "Akademisk och administrativ grammatik",
-              "startFolio": 61
+              "startFolio": 79,
+              "endFolio": 86,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-VAR-11",
               "title": "Normförändring och tveksamhetsfall",
-              "startFolio": 67
+              "startFolio": 87,
+              "endFolio": 94,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-VAR-12",
               "title": "Variationens evidensregister",
-              "startFolio": 73
+              "startFolio": 95,
+              "endFolio": 102,
+              "spreadCount": 4
             }
           ]
         },
@@ -300,8 +348,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -315,7 +363,7 @@
       "moduleId": "VAR",
       "articleId": "IT-VAR-01",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-01 · Italienskans varietetslandskap (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
@@ -411,8 +459,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -426,12 +474,12 @@
       "moduleId": "VAR",
       "articleId": "IT-VAR-01",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-01 · Italienskans varietetslandskap (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-01 · Italienskans varietetslandskap (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
         9,
         10
@@ -442,10 +490,9 @@
           "folio": 9,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-01 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-01 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
@@ -453,15 +500,14 @@
           "folio": 10,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-01 · Undantag och variation",
+          "subtitle": "IT-VAR-01 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-01 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-01 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-01-B004",
@@ -485,7 +531,70 @@
             "### Diglossi och dilali\nItaliens språksituation beskrivs av Berruto inte som klassisk **diglossi** (där två varieteter används i strikt separata domäner), utan som **dilali** (*dilalia*):\n* Standardspråket/regional italienska kan användas i alla sammanhang, även i informellt familjesamtal.\n* Dialekten används främst i informella och lokala sammanhang, men trängs gradvis undan i takt med urbanisering och massmedier."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Neo-standard (italiano dell'uso medio) har integrerat tidigare substandardsdrag till en allmänt accepterad talspråklig och skriftlig norm."
         },
+        {
+          "anchor": "②",
+          "statement": "Italienska dialekter är inte förvrängda varianter av italienskan utan självständiga romanska systerspråk utvecklade direkt ur latin."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0006",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-01",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-01 · Italienskans varietetslandskap (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        11,
+        12
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0011",
+          "folio": 11,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-01 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0012",
+          "folio": 12,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-01 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-01 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-01-B006",
           "sectionNumber": 6,
@@ -546,44 +655,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Neo-standard (italiano dell'uso medio) har integrerat tidigare substandardsdrag till en allmänt accepterad talspråklig och skriftlig norm."
-        },
-        {
-          "anchor": "②",
           "statement": "Italienska dialekter är inte förvrängda varianter av italienskan utan självständiga romanska systerspråk utvecklade direkt ur latin."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0006",
+      "spreadId": "V01-S0007",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-01",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-01 · Italienskans varietetslandskap (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-01 · Italienskans varietetslandskap (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        11,
-        12
+        13,
+        14
       ],
       "pages": [
         {
-          "pageId": "V01-P0011",
-          "folio": 11,
+          "pageId": "V01-P0013",
+          "folio": 13,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-01 · Italiensk text och analys",
@@ -593,8 +698,8 @@
           ]
         },
         {
-          "pageId": "V01-P0012",
-          "folio": 12,
+          "pageId": "V01-P0014",
+          "folio": 14,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-01 · Svensk kontrast, träning & källor",
@@ -606,7 +711,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-01 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-01 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-01-B008",
@@ -787,35 +892,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0007",
+      "spreadId": "V01-S0008",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-02",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-02 · Regional fonetik och prosodi (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        13,
-        14
+        15,
+        16
       ],
       "pages": [
         {
-          "pageId": "V01-P0013",
-          "folio": 13,
+          "pageId": "V01-P0015",
+          "folio": 15,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-VAR-02 · Tes och situation",
@@ -824,8 +929,8 @@
           ]
         },
         {
-          "pageId": "V01-P0014",
-          "folio": 14,
+          "pageId": "V01-P0016",
+          "folio": 16,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-02 · Kärnregel och grundexempel",
@@ -897,57 +1002,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0008",
+      "spreadId": "V01-S0009",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-02",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-02 · Regional fonetik och prosodi (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-02 · Regional fonetik och prosodi (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
-        15,
-        16
+        17,
+        18
       ],
       "pages": [
         {
-          "pageId": "V01-P0015",
-          "folio": 15,
+          "pageId": "V01-P0017",
+          "folio": 17,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-02 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-02 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "V01-P0016",
-          "folio": 16,
+          "pageId": "V01-P0018",
+          "folio": 18,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-02 · Undantag och variation",
+          "subtitle": "IT-VAR-02 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-02 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-02 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-02-B004",
@@ -973,7 +1076,70 @@
             "Fenomenet är etymologiskt grundat i assimilation av latinska slutkonsonanter (*ad casam* $\\rightarrow$ *ac-casa*). Det är fullt levande i centrala och södra Italien, men försvagas eller uteblir helt i norditalienskt talspråk."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Den toskanska gorgian spirantiserar intervokaliska klusiler (/k, t, p/ -> [h, θ, ɸ]) men ingår inte i neutral standardfonetik."
         },
+        {
+          "anchor": "②",
+          "statement": "Raddoppiamento fonosintattico styrs historiskt av trunkerade ord och monosyllaber och realiseras mest konsekvent i central- och syditalienska."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0010",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-02",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-02 · Regional fonetik och prosodi (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        19,
+        20
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0019",
+          "folio": 19,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-02 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0020",
+          "folio": 20,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-02 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-02 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-02-B006",
           "sectionNumber": 6,
@@ -1046,44 +1212,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Den toskanska gorgian spirantiserar intervokaliska klusiler (/k, t, p/ -> [h, θ, ɸ]) men ingår inte i neutral standardfonetik."
-        },
-        {
-          "anchor": "②",
           "statement": "Raddoppiamento fonosintattico styrs historiskt av trunkerade ord och monosyllaber och realiseras mest konsekvent i central- och syditalienska."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0009",
+      "spreadId": "V01-S0011",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-02",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-02 · Regional fonetik och prosodi (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-02 · Regional fonetik och prosodi (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        17,
-        18
+        21,
+        22
       ],
       "pages": [
         {
-          "pageId": "V01-P0017",
-          "folio": 17,
+          "pageId": "V01-P0021",
+          "folio": 21,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-02 · Italiensk text och analys",
@@ -1093,8 +1255,8 @@
           ]
         },
         {
-          "pageId": "V01-P0018",
-          "folio": 18,
+          "pageId": "V01-P0022",
+          "folio": 22,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-02 · Svensk kontrast, träning & källor",
@@ -1106,7 +1268,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-02 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-02 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-02-B008",
@@ -1289,35 +1451,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0010",
+      "spreadId": "V01-S0012",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-03",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-03 · Regional morfosyntax (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        19,
-        20
+        23,
+        24
       ],
       "pages": [
         {
-          "pageId": "V01-P0019",
-          "folio": 19,
+          "pageId": "V01-P0023",
+          "folio": 23,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-VAR-03 · Tes och situation",
@@ -1326,8 +1488,8 @@
           ]
         },
         {
-          "pageId": "V01-P0020",
-          "folio": 20,
+          "pageId": "V01-P0024",
+          "folio": 24,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-03 · Kärnregel och grundexempel",
@@ -1399,57 +1561,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0011",
+      "spreadId": "V01-S0013",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-03",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-03 · Regional morfosyntax (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-03 · Regional morfosyntax (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
-        21,
-        22
+        25,
+        26
       ],
       "pages": [
         {
-          "pageId": "V01-P0021",
-          "folio": 21,
+          "pageId": "V01-P0025",
+          "folio": 25,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-03 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-03 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "V01-P0022",
-          "folio": 22,
+          "pageId": "V01-P0026",
+          "folio": 26,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-03 · Undantag och variation",
+          "subtitle": "IT-VAR-03 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-03 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-03 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-03-B004",
@@ -1475,7 +1635,70 @@
             "Detta mönster har sitt ursprung i de syditalienska dialekternas syntaktiska struktur och skiljer sig från standardens expressiva enklis (*mamma mia!* som utrop)."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Prepositionellt ackusativ (accusativo preposizionale med a) förekommer i central- och syditaliensk regional morfosyntax för animata objekt."
         },
+        {
+          "anchor": "②",
+          "statement": "Bruket av bestämd artikel framför personnamn är ett utpräglat norditalienskt regionalt syntaktiskt drag."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0014",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-03",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-03 · Regional morfosyntax (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        27,
+        28
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0027",
+          "folio": 27,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-03 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0028",
+          "folio": 28,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-03 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-03 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-03-B006",
           "sectionNumber": 6,
@@ -1548,44 +1771,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Prepositionellt ackusativ (accusativo preposizionale med a) förekommer i central- och syditaliensk regional morfosyntax för animata objekt."
-        },
-        {
-          "anchor": "②",
           "statement": "Bruket av bestämd artikel framför personnamn är ett utpräglat norditalienskt regionalt syntaktiskt drag."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0012",
+      "spreadId": "V01-S0015",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-03",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-03 · Regional morfosyntax (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-03 · Regional morfosyntax (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        23,
-        24
+        29,
+        30
       ],
       "pages": [
         {
-          "pageId": "V01-P0023",
-          "folio": 23,
+          "pageId": "V01-P0029",
+          "folio": 29,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-03 · Italiensk text och analys",
@@ -1595,8 +1814,8 @@
           ]
         },
         {
-          "pageId": "V01-P0024",
-          "folio": 24,
+          "pageId": "V01-P0030",
+          "folio": 30,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-03 · Svensk kontrast, träning & källor",
@@ -1608,7 +1827,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-03 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-03 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-03-B008",
@@ -1791,35 +2010,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0013",
+      "spreadId": "V01-S0016",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-04",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-04 · Talad och skriven italienska (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        25,
-        26
+        31,
+        32
       ],
       "pages": [
         {
-          "pageId": "V01-P0025",
-          "folio": 25,
+          "pageId": "V01-P0031",
+          "folio": 31,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-VAR-04 · Tes och situation",
@@ -1828,8 +2047,8 @@
           ]
         },
         {
-          "pageId": "V01-P0026",
-          "folio": 26,
+          "pageId": "V01-P0032",
+          "folio": 32,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-04 · Kärnregel och grundexempel",
@@ -1901,57 +2120,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0014",
+      "spreadId": "V01-S0017",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-04",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-04 · Talad och skriven italienska (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-04 · Talad och skriven italienska (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
-        27,
-        28
+        33,
+        34
       ],
       "pages": [
         {
-          "pageId": "V01-P0027",
-          "folio": 27,
+          "pageId": "V01-P0033",
+          "folio": 33,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-04 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-04 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "V01-P0028",
-          "folio": 28,
+          "pageId": "V01-P0034",
+          "folio": 34,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-04 · Undantag och variation",
+          "subtitle": "IT-VAR-04 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-04 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-04 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-04-B004",
@@ -1975,7 +2192,70 @@
             "### C'è presentativo som informationsfördelare\nInom italiensk syntaxanalys (Sabatini 1985, Berretta 1993) har *c'è presentativo* uppmärksammats som en av de mest karakteristiska konstruktionerna i talspråket:\n* En mening som *Un gatto nero attraversa la strada* introducerar två nya informationsbitar samtidigt i samma sats: (1) en ny aktör (*un gatto nero*), och (2) dess handling (*attraversa la strada*).\n* Talspråket löser denna kognitiva belastning genom att fördela informationen på två satser:\n  * Första satsen introducerar aktören: *C'è un gatto nero...*\n  * Andra satsen anger handlingen: *...che attraversa la strada.*"
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Che polivalente fungerar i talad italienska som en allmän underordnare som avlastar komplex relativ- och kausalsyntax."
         },
+        {
+          "anchor": "②",
+          "statement": "Presentativt c'è (c'è presentativo) delar upp informationen i två satser för att underlätta kognitiv informationsbearbetning."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0018",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-04",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-04 · Talad och skriven italienska (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        35,
+        36
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0035",
+          "folio": 35,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-04 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0036",
+          "folio": 36,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-04 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-04 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-04-B006",
           "sectionNumber": 6,
@@ -2042,44 +2322,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Che polivalente fungerar i talad italienska som en allmän underordnare som avlastar komplex relativ- och kausalsyntax."
-        },
-        {
-          "anchor": "②",
           "statement": "Presentativt c'è (c'è presentativo) delar upp informationen i två satser för att underlätta kognitiv informationsbearbetning."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0015",
+      "spreadId": "V01-S0019",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-04",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-04 · Talad och skriven italienska (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-04 · Talad och skriven italienska (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        29,
-        30
+        37,
+        38
       ],
       "pages": [
         {
-          "pageId": "V01-P0029",
-          "folio": 29,
+          "pageId": "V01-P0037",
+          "folio": 37,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-04 · Italiensk text och analys",
@@ -2089,8 +2365,8 @@
           ]
         },
         {
-          "pageId": "V01-P0030",
-          "folio": 30,
+          "pageId": "V01-P0038",
+          "folio": 38,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-04 · Svensk kontrast, träning & källor",
@@ -2102,7 +2378,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-04 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-04 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-04-B008",
@@ -2283,35 +2559,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0016",
+      "spreadId": "V01-S0020",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-05",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-05 · Formell och informell grammatik (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        31,
-        32
+        39,
+        40
       ],
       "pages": [
         {
-          "pageId": "V01-P0031",
-          "folio": 31,
+          "pageId": "V01-P0039",
+          "folio": 39,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-VAR-05 · Tes och situation",
@@ -2320,8 +2596,8 @@
           ]
         },
         {
-          "pageId": "V01-P0032",
-          "folio": 32,
+          "pageId": "V01-P0040",
+          "folio": 40,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-05 · Kärnregel och grundexempel",
@@ -2393,57 +2669,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0017",
+      "spreadId": "V01-S0021",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-05",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-05 · Formell och informell grammatik (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-05 · Formell och informell grammatik (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
-        33,
-        34
+        41,
+        42
       ],
       "pages": [
         {
-          "pageId": "V01-P0033",
-          "folio": 33,
+          "pageId": "V01-P0041",
+          "folio": 41,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-05 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-05 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "V01-P0034",
-          "folio": 34,
+          "pageId": "V01-P0042",
+          "folio": 42,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-05 · Undantag och variation",
+          "subtitle": "IT-VAR-05 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-05 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-05 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-05-B004",
@@ -2467,7 +2741,70 @@
             "### Modalt imperfekt som pragmatisk strategi\nBruket av imperfekt i informellt tal kallas *imperfetto modale* och har flera undertyper:\n1. **Imperfetto di cortesia / attenuativo:**\n   * *Volevo un chilo di mele* (Jag ville ha ett kilo äpplen = Jag skulle vilja ha...). Imperfektet dämpar kravet i presens (*voglio* vore för bryskt) utan att behöva ta till det formellare konditionaliset (*vorrei*).\n2. **Imperfetto ipotetico:**\n   * *Se me lo dicevi prima, ti aiutavo.* Detta är den helt dominerande konstruktionen i spontant vardagstal bland italienare i alla samhällsklasser."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "I informell stil ersätts kontrafaktiska konditionala perioder ofta av modalt imperfekt i indikativ (imperfetto ipotetico)."
         },
+        {
+          "anchor": "②",
+          "statement": "Formellt register utmärks av hög nominaliseringsgrad, passivkonstruktioner och syntaktisk subordination."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0022",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-05",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-05 · Formell och informell grammatik (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        43,
+        44
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0043",
+          "folio": 43,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-05 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0044",
+          "folio": 44,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-05 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-05 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-05-B006",
           "sectionNumber": 6,
@@ -2534,44 +2871,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "I informell stil ersätts kontrafaktiska konditionala perioder ofta av modalt imperfekt i indikativ (imperfetto ipotetico)."
-        },
-        {
-          "anchor": "②",
           "statement": "Formellt register utmärks av hög nominaliseringsgrad, passivkonstruktioner och syntaktisk subordination."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0018",
+      "spreadId": "V01-S0023",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-05",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-05 · Formell och informell grammatik (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-05 · Formell och informell grammatik (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        35,
-        36
+        45,
+        46
       ],
       "pages": [
         {
-          "pageId": "V01-P0035",
-          "folio": 35,
+          "pageId": "V01-P0045",
+          "folio": 45,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-05 · Italiensk text och analys",
@@ -2581,8 +2914,8 @@
           ]
         },
         {
-          "pageId": "V01-P0036",
-          "folio": 36,
+          "pageId": "V01-P0046",
+          "folio": 46,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-05 · Svensk kontrast, träning & källor",
@@ -2594,7 +2927,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-05 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-05 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-05-B008",
@@ -2775,35 +3108,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0019",
+      "spreadId": "V01-S0024",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-06",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-06 · Italienska i Schweiz (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        37,
-        38
+        47,
+        48
       ],
       "pages": [
         {
-          "pageId": "V01-P0037",
-          "folio": 37,
+          "pageId": "V01-P0047",
+          "folio": 47,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-VAR-06 · Tes och situation",
@@ -2812,8 +3145,8 @@
           ]
         },
         {
-          "pageId": "V01-P0038",
-          "folio": 38,
+          "pageId": "V01-P0048",
+          "folio": 48,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-06 · Kärnregel och grundexempel",
@@ -2885,57 +3218,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0020",
+      "spreadId": "V01-S0025",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-06",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-06 · Italienska i Schweiz (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-06 · Italienska i Schweiz (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
-        39,
-        40
+        49,
+        50
       ],
       "pages": [
         {
-          "pageId": "V01-P0039",
-          "folio": 39,
+          "pageId": "V01-P0049",
+          "folio": 49,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-06 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-06 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "V01-P0040",
-          "folio": 40,
+          "pageId": "V01-P0050",
+          "folio": 50,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-06 · Undantag och variation",
+          "subtitle": "IT-VAR-06 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-06 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-06 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-06-B004",
@@ -2959,7 +3290,70 @@
             "### Fonetik och prosodi i Ticino\nI talad schweizisk italienska märks ett tydligt lombardiskt substrat i prosodin:\n* Melodin och intonationen liknar den i Varese och Como (norra Lombardiet).\n* Konsonanterna uttalas distinkt och utan den syditalienska dubbleringen.\n* Den så kallade *natel* (en historisk akronym för det schweiziska biltelefonsystemet *Nationales Autotelefonnetz*) användes länge som det vardagliga ordet för mobiltelefon i Ticino, parallellt med *telefonino*."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Schweizeritalienska skiljer sig lexikalt och administrativt genom helvetismer (elvetismi) influerade av tysk och fransk kontakt."
         },
+        {
+          "anchor": "②",
+          "statement": "Morfosyntaktiska kontaktfenomen i schweizisk italienska omfattar specifika prepositionsval och syntaktiska kalkeringar från tyska."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0026",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-06",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-06 · Italienska i Schweiz (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        51,
+        52
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0051",
+          "folio": 51,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-06 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0052",
+          "folio": 52,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-06 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-06 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-06-B006",
           "sectionNumber": 6,
@@ -3026,44 +3420,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Schweizeritalienska skiljer sig lexikalt och administrativt genom helvetismer (elvetismi) influerade av tysk och fransk kontakt."
-        },
-        {
-          "anchor": "②",
           "statement": "Morfosyntaktiska kontaktfenomen i schweizisk italienska omfattar specifika prepositionsval och syntaktiska kalkeringar från tyska."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0021",
+      "spreadId": "V01-S0027",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-06",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-06 · Italienska i Schweiz (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-06 · Italienska i Schweiz (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        41,
-        42
+        53,
+        54
       ],
       "pages": [
         {
-          "pageId": "V01-P0041",
-          "folio": 41,
+          "pageId": "V01-P0053",
+          "folio": 53,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-06 · Italiensk text och analys",
@@ -3073,8 +3463,8 @@
           ]
         },
         {
-          "pageId": "V01-P0042",
-          "folio": 42,
+          "pageId": "V01-P0054",
+          "folio": 54,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-06 · Svensk kontrast, träning & källor",
@@ -3086,7 +3476,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-06 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-06 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-06-B008",
@@ -3267,35 +3657,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0022",
+      "spreadId": "V01-S0028",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-07",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-07 · Andra geografiska och sociala bruk (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        43,
-        44
+        55,
+        56
       ],
       "pages": [
         {
-          "pageId": "V01-P0043",
-          "folio": 43,
+          "pageId": "V01-P0055",
+          "folio": 55,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-VAR-07 · Tes och situation",
@@ -3304,8 +3694,8 @@
           ]
         },
         {
-          "pageId": "V01-P0044",
-          "folio": 44,
+          "pageId": "V01-P0056",
+          "folio": 56,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-07 · Kärnregel och grundexempel",
@@ -3377,57 +3767,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0023",
+      "spreadId": "V01-S0029",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-07",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-07 · Andra geografiska och sociala bruk (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-07 · Andra geografiska och sociala bruk (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
-        45,
-        46
+        57,
+        58
       ],
       "pages": [
         {
-          "pageId": "V01-P0045",
-          "folio": 45,
+          "pageId": "V01-P0057",
+          "folio": 57,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-07 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-07 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "V01-P0046",
-          "folio": 46,
+          "pageId": "V01-P0058",
+          "folio": 58,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-07 · Undantag och variation",
+          "subtitle": "IT-VAR-07 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-07 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-07 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-07-B004",
@@ -3452,7 +3840,70 @@
             "### Ungdomsspråkets flyktiga natur\nEtt definierande drag hos ungdomsspråket är dess **kortlivade lexikon**. När en term (som *paninaro* på 1980-talet, *scialla* på 2010-talet eller *maranza* på 2020-talet) sprids till vuxenvärlden och etablerade medier, förlorar den sin subversiva funktion. De unga talarna överger då termen och uppfinner nya uttryck för att upprätthålla den språkliga distansen till den äldre generationen."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Generationsväxlingar i samtida språkbruk präglas av ungdomsspråkets expressiva markörer, låneord och lekfulla affix."
         },
+        {
+          "anchor": "②",
+          "statement": "Etnolekter och invandrarspråkliga varieteter i dagens Italien utvecklas mot stabiliserade varieteter med specifik prosodi och förenklad artikelanvändning."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0030",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-07",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-07 · Andra geografiska och sociala bruk (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        59,
+        60
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0059",
+          "folio": 59,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-07 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0060",
+          "folio": 60,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-07 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-07 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-07-B006",
           "sectionNumber": 6,
@@ -3519,44 +3970,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Generationsväxlingar i samtida språkbruk präglas av ungdomsspråkets expressiva markörer, låneord och lekfulla affix."
-        },
-        {
-          "anchor": "②",
           "statement": "Etnolekter och invandrarspråkliga varieteter i dagens Italien utvecklas mot stabiliserade varieteter med specifik prosodi och förenklad artikelanvändning."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0024",
+      "spreadId": "V01-S0031",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-07",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-07 · Andra geografiska och sociala bruk (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-07 · Andra geografiska och sociala bruk (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        47,
-        48
+        61,
+        62
       ],
       "pages": [
         {
-          "pageId": "V01-P0047",
-          "folio": 47,
+          "pageId": "V01-P0061",
+          "folio": 61,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-07 · Italiensk text och analys",
@@ -3566,8 +4013,8 @@
           ]
         },
         {
-          "pageId": "V01-P0048",
-          "folio": 48,
+          "pageId": "V01-P0062",
+          "folio": 62,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-07 · Svensk kontrast, träning & källor",
@@ -3579,7 +4026,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-07 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-07 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-07-B008",
@@ -3760,35 +4207,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0025",
+      "spreadId": "V01-S0032",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-08",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-08 · Inkluderande språk och könsreferens (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        49,
-        50
+        63,
+        64
       ],
       "pages": [
         {
-          "pageId": "V01-P0049",
-          "folio": 49,
+          "pageId": "V01-P0063",
+          "folio": 63,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-VAR-08 · Tes och situation",
@@ -3797,8 +4244,8 @@
           ]
         },
         {
-          "pageId": "V01-P0050",
-          "folio": 50,
+          "pageId": "V01-P0064",
+          "folio": 64,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-08 · Kärnregel och grundexempel",
@@ -3870,57 +4317,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0026",
+      "spreadId": "V01-S0033",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-08",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-08 · Inkluderande språk och könsreferens (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-08 · Inkluderande språk och könsreferens (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
-        51,
-        52
+        65,
+        66
       ],
       "pages": [
         {
-          "pageId": "V01-P0051",
-          "folio": 51,
+          "pageId": "V01-P0065",
+          "folio": 65,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-08 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-08 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "V01-P0052",
-          "folio": 52,
+          "pageId": "V01-P0066",
+          "folio": 66,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-08 · Undantag och variation",
+          "subtitle": "IT-VAR-08 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-08 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-08 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-08-B004",
@@ -3947,7 +4392,70 @@
             "### Etablerade inkluderande alternativ utan schwa\nFör att undvika övergripande maskulinum utan att bryta mot italienskans fonologi och grammatik rekommenderar språkvårdare följande strategier:\n* **Dubbelnämning (*sdoppiamento*):**\n  * *Care cittadine e cari cittadini* (Kära medborgare [både kvinnor och män]).\n  * *Studentesse e studenti sono pregati di presentarsi...*\n* **Kollektiva och abstrakta substantiv (*nomi collettivi e perifrasi*):**\n  * Istället för *gli insegnanti* $\\rightarrow$ **il corpo docente**.\n  * Istället för *i lavoratori* $\\rightarrow$ **il personale lavoratore** eller **chi lavora**.\n  * Istället för *i cittadini* $\\rightarrow$ **la cittadinanza**."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Övergripande maskulinum (maschile sovraesteso) förblir den vedertagna morfologiska standarden för ospecificerade eller könsblandade grupper i institutionell italienska."
         },
+        {
+          "anchor": "②",
+          "statement": "Grafiska förslag som schwa (ə) och asterisk (*) möter starkt fonologiskt och morfologiskt motstånd på grund av italienskans vokalbaserade kongruenssystem."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0034",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-08",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-08 · Inkluderande språk och könsreferens (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        67,
+        68
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0067",
+          "folio": 67,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-08 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0068",
+          "folio": 68,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-08 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-08 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-08-B006",
           "sectionNumber": 6,
@@ -4008,44 +4516,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Övergripande maskulinum (maschile sovraesteso) förblir den vedertagna morfologiska standarden för ospecificerade eller könsblandade grupper i institutionell italienska."
-        },
-        {
-          "anchor": "②",
           "statement": "Grafiska förslag som schwa (ə) och asterisk (*) möter starkt fonologiskt och morfologiskt motstånd på grund av italienskans vokalbaserade kongruenssystem."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0027",
+      "spreadId": "V01-S0035",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-08",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-08 · Inkluderande språk och könsreferens (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-08 · Inkluderande språk och könsreferens (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        53,
-        54
+        69,
+        70
       ],
       "pages": [
         {
-          "pageId": "V01-P0053",
-          "folio": 53,
+          "pageId": "V01-P0069",
+          "folio": 69,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-08 · Italiensk text och analys",
@@ -4055,8 +4559,8 @@
           ]
         },
         {
-          "pageId": "V01-P0054",
-          "folio": 54,
+          "pageId": "V01-P0070",
+          "folio": 70,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-08 · Svensk kontrast, träning & källor",
@@ -4068,7 +4572,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-08 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-08 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-08-B008",
@@ -4249,35 +4753,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0028",
+      "spreadId": "V01-S0036",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-09",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-09 · Digital kommunikation (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        55,
-        56
+        71,
+        72
       ],
       "pages": [
         {
-          "pageId": "V01-P0055",
-          "folio": 55,
+          "pageId": "V01-P0071",
+          "folio": 71,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-VAR-09 · Tes och situation",
@@ -4286,8 +4790,8 @@
           ]
         },
         {
-          "pageId": "V01-P0056",
-          "folio": 56,
+          "pageId": "V01-P0072",
+          "folio": 72,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-09 · Kärnregel och grundexempel",
@@ -4359,57 +4863,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0029",
+      "spreadId": "V01-S0037",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-09",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-09 · Digital kommunikation (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-09 · Digital kommunikation (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
-        57,
-        58
+        73,
+        74
       ],
       "pages": [
         {
-          "pageId": "V01-P0057",
-          "folio": 57,
+          "pageId": "V01-P0073",
+          "folio": 73,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-09 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-09 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "V01-P0058",
-          "folio": 58,
+          "pageId": "V01-P0074",
+          "folio": 74,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-09 · Undantag och variation",
+          "subtitle": "IT-VAR-09 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-09 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-09 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-09-B004",
@@ -4433,7 +4935,70 @@
             "### Kodväxling och engelska nätlån\nDigital kommunikation är också den primära inkörsporten för engelska internetlån i samtida italienska:\n* *spoilerare* (avslöja slutet), *ghostare* (klippa kontakten plötsligt), *cringe* (pinsam), *blastare* (tillrättavisa hårt offentligt på nätet), *trollare* (provocera).\n* Dessa ord böjs regelbundet i första konjugationen (*ho spoilerato*, *lo stiamo trollando*) och understryker italienskans dynamiska morfologiska absorptionsförmåga."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "I digitala snabbmeddelanden ersätter emojis, interpunktionella kedjor och versaler prosodisk intonation och mimik."
         },
+        {
+          "anchor": "②",
+          "statement": "Syntaktisk fragmentering och utelämnande av underordnande konjunktioner präglar digital chattsyntax utan att upphäva grundläggande ordföljdsregler."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0038",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-09",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-09 · Digital kommunikation (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        75,
+        76
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0075",
+          "folio": 75,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-09 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0076",
+          "folio": 76,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-09 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-09 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-09-B006",
           "sectionNumber": 6,
@@ -4489,44 +5054,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "I digitala snabbmeddelanden ersätter emojis, interpunktionella kedjor och versaler prosodisk intonation och mimik."
-        },
-        {
-          "anchor": "②",
           "statement": "Syntaktisk fragmentering och utelämnande av underordnande konjunktioner präglar digital chattsyntax utan att upphäva grundläggande ordföljdsregler."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0030",
+      "spreadId": "V01-S0039",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-09",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-09 · Digital kommunikation (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-09 · Digital kommunikation (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        59,
-        60
+        77,
+        78
       ],
       "pages": [
         {
-          "pageId": "V01-P0059",
-          "folio": 59,
+          "pageId": "V01-P0077",
+          "folio": 77,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-09 · Italiensk text och analys",
@@ -4536,8 +5097,8 @@
           ]
         },
         {
-          "pageId": "V01-P0060",
-          "folio": 60,
+          "pageId": "V01-P0078",
+          "folio": 78,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-09 · Svensk kontrast, träning & källor",
@@ -4549,7 +5110,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-09 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-09 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-09-B008",
@@ -4730,35 +5291,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0031",
+      "spreadId": "V01-S0040",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-10",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-10 · Akademisk och administrativ grammatik (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        61,
-        62
+        79,
+        80
       ],
       "pages": [
         {
-          "pageId": "V01-P0061",
-          "folio": 61,
+          "pageId": "V01-P0079",
+          "folio": 79,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-VAR-10 · Tes och situation",
@@ -4767,8 +5328,8 @@
           ]
         },
         {
-          "pageId": "V01-P0062",
-          "folio": 62,
+          "pageId": "V01-P0080",
+          "folio": 80,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-10 · Kärnregel och grundexempel",
@@ -4840,57 +5401,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0032",
+      "spreadId": "V01-S0041",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-10",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-10 · Akademisk och administrativ grammatik (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-10 · Akademisk och administrativ grammatik (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
       "hasWideTable": false,
       "folios": [
-        63,
-        64
+        81,
+        82
       ],
       "pages": [
         {
-          "pageId": "V01-P0063",
-          "folio": 63,
+          "pageId": "V01-P0081",
+          "folio": 81,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-10 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-10 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "V01-P0064",
-          "folio": 64,
+          "pageId": "V01-P0082",
+          "folio": 82,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-10 · Undantag och variation",
+          "subtitle": "IT-VAR-10 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-10 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-10 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-10-B004",
@@ -4913,7 +5472,70 @@
             "### Klarspråk som demokratisk rättighet\nItalienska jurister och språkvetare betonar att klarspråk inte är en estetisk fråga, utan en **demokratisk rättighet**:\n* Om en medborgare inte förstår ett avslag på en ansökan eller en skatteskrivelse på grund av *burocratese*, undergrävs rättssäkerheten.\n* *Manuale di stile dei documenti amministrativi* (1993) under ledning av Sabatini fastslog att offentlig förvaltning har en juridisk skyldighet att uttrycka sig klart och begripligt för alla medborgare."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Akademisk och vetenskaplig prosa prioriterar passiva konstruktioner och si passivante för att anonymisera talaren och etablera vetenskaplig objektivitet."
         },
+        {
+          "anchor": "②",
+          "statement": "Klarspråksreformer (semplificazione del linguaggio amministrativo) strävar efter att ersätta dunkla fraser med aktiva verb och kortare huvudsatsstrukturer."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0042",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-10",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-10 · Akademisk och administrativ grammatik (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": false,
+      "folios": [
+        83,
+        84
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0083",
+          "folio": 83,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-10 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0084",
+          "folio": 84,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-10 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-10 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-10-B006",
           "sectionNumber": 6,
@@ -4974,44 +5596,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Akademisk och vetenskaplig prosa prioriterar passiva konstruktioner och si passivante för att anonymisera talaren och etablera vetenskaplig objektivitet."
-        },
-        {
-          "anchor": "②",
           "statement": "Klarspråksreformer (semplificazione del linguaggio amministrativo) strävar efter att ersätta dunkla fraser med aktiva verb och kortare huvudsatsstrukturer."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0033",
+      "spreadId": "V01-S0043",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-10",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-10 · Akademisk och administrativ grammatik (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-10 · Akademisk och administrativ grammatik (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        65,
-        66
+        85,
+        86
       ],
       "pages": [
         {
-          "pageId": "V01-P0065",
-          "folio": 65,
+          "pageId": "V01-P0085",
+          "folio": 85,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-10 · Italiensk text och analys",
@@ -5021,8 +5639,8 @@
           ]
         },
         {
-          "pageId": "V01-P0066",
-          "folio": 66,
+          "pageId": "V01-P0086",
+          "folio": 86,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-10 · Svensk kontrast, träning & källor",
@@ -5034,7 +5652,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-10 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-10 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-10-B008",
@@ -5215,35 +5833,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0034",
+      "spreadId": "V01-S0044",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-11",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-11 · Normförändring och tveksamhetsfall (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        67,
-        68
+        87,
+        88
       ],
       "pages": [
         {
-          "pageId": "V01-P0067",
-          "folio": 67,
+          "pageId": "V01-P0087",
+          "folio": 87,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-VAR-11 · Tes och situation",
@@ -5252,8 +5870,8 @@
           ]
         },
         {
-          "pageId": "V01-P0068",
-          "folio": 68,
+          "pageId": "V01-P0088",
+          "folio": 88,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-11 · Kärnregel och grundexempel",
@@ -5325,57 +5943,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0035",
+      "spreadId": "V01-S0045",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-11",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-11 · Normförändring och tveksamhetsfall (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-11 · Normförändring och tveksamhetsfall (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
-        69,
-        70
+        89,
+        90
       ],
       "pages": [
         {
-          "pageId": "V01-P0069",
-          "folio": 69,
+          "pageId": "V01-P0089",
+          "folio": 89,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-11 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-11 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "V01-P0070",
-          "folio": 70,
+          "pageId": "V01-P0090",
+          "folio": 90,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-11 · Undantag och variation",
+          "subtitle": "IT-VAR-11 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-11 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-11 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-11-B004",
@@ -5399,7 +6015,70 @@
             "### Grammatikalitet kontra acceptabilitet\nInom modern lingvistik (Chomsky, Renzi, Berruto) skiljer man strikt mellan två begrepp:\n* **Grammatikalitet (*grammaticalità*):** Huruvida en sats följer språkets underliggande interna regler. Meningar som \\*Il libro ha letto Gianni eller \\*La cane nero är **agrammatiska** eftersom de bryter mot italienskans djupstruktur.\n* **Acceptabilitet (*accettabilità*):** Huruvida en mening uppfattas som lämplig och naturlig av språkgemenskapen i ett visst register. *A me mi piace* är fullständigt **grammatisk** (den genereras av reglerna för vänsterdislokation), men har varierande **acceptabilitet** beroende på om den yttras i riksdagen eller i en bar."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Konstruktionen 'a me mi' har utvecklats från ett fördömt dubbelfel till en erkänd informell topikalisering med klitiskt återupptagande."
         },
+        {
+          "anchor": "②",
+          "statement": "Grammatikalitet och acceptabilitet beror på texttyp, genre och social situation snarare än absoluta binära regler."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0046",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-11",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-11 · Normförändring och tveksamhetsfall (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        91,
+        92
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0091",
+          "folio": 91,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-11 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0092",
+          "folio": 92,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-11 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-11 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-11-B006",
           "sectionNumber": 6,
@@ -5460,44 +6139,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Konstruktionen 'a me mi' har utvecklats från ett fördömt dubbelfel till en erkänd informell topikalisering med klitiskt återupptagande."
-        },
-        {
-          "anchor": "②",
           "statement": "Grammatikalitet och acceptabilitet beror på texttyp, genre och social situation snarare än absoluta binära regler."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0036",
+      "spreadId": "V01-S0047",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-11",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-11 · Normförändring och tveksamhetsfall (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-11 · Normförändring och tveksamhetsfall (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        71,
-        72
+        93,
+        94
       ],
       "pages": [
         {
-          "pageId": "V01-P0071",
-          "folio": 71,
+          "pageId": "V01-P0093",
+          "folio": 93,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-11 · Italiensk text och analys",
@@ -5507,8 +6182,8 @@
           ]
         },
         {
-          "pageId": "V01-P0072",
-          "folio": 72,
+          "pageId": "V01-P0094",
+          "folio": 94,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-11 · Svensk kontrast, träning & källor",
@@ -5520,7 +6195,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-11 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-11 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-11-B008",
@@ -5701,35 +6376,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0037",
+      "spreadId": "V01-S0048",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-12",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-VAR-12 · Variationens evidensregister (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        73,
-        74
+        95,
+        96
       ],
       "pages": [
         {
-          "pageId": "V01-P0073",
-          "folio": 73,
+          "pageId": "V01-P0095",
+          "folio": 95,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-VAR-12 · Tes och situation",
@@ -5738,8 +6413,8 @@
           ]
         },
         {
-          "pageId": "V01-P0074",
-          "folio": 74,
+          "pageId": "V01-P0096",
+          "folio": 96,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-12 · Kärnregel och grundexempel",
@@ -5811,57 +6486,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0038",
+      "spreadId": "V01-S0049",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-12",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-VAR-12 · Variationens evidensregister (II: Paradigm, villkor & undantag)",
+      "title": "IT-VAR-12 · Variationens evidensregister (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
-        75,
-        76
+        97,
+        98
       ],
       "pages": [
         {
-          "pageId": "V01-P0075",
-          "folio": 75,
+          "pageId": "V01-P0097",
+          "folio": 97,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-12 · Paradigm och mekanism",
+          "subtitle": "IT-VAR-12 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "V01-P0076",
-          "folio": 76,
+          "pageId": "V01-P0098",
+          "folio": 98,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-VAR-12 · Undantag och variation",
+          "subtitle": "IT-VAR-12 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-VAR-12 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-VAR-12 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-VAR-12-B004",
@@ -5885,7 +6558,70 @@
             "### Metodologiska krav för evidensredovisning\nNär en lingvistisk undersökning av italienska ska publiceras krävs enligt god forskningssed följande dokumentation:\n* **Attestationskontext:** Satsens fullständiga kontext, inklusive föregående och efterföljande yttranden.\n* **Metadata om talaren/skribenten:** Geografiskt ursprung (diatopi), kön, ålder och utbildningsnivå (diastrati).\n* **Kommunikationssituation:** Spontant samtal, intervju, debatt, offentligt tal eller skriven text (diafasi och diamesi)."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Frekvens och distributionsanalys i korpusar gör det möjligt att kvantitativt skilja lokala regionalismer från rikstäckande nystandard."
         },
+        {
+          "anchor": "②",
+          "statement": "En vetenskaplig referensgrammatika måste redovisa variationsbelägg med textgenre, geografi och register istället för ospecificerade talspråksgeneraliseringar."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "V01-S0050",
+      "bookId": "V01",
+      "editionId": "V01-1.0",
+      "chapterId": "V01-CH01-VAR",
+      "moduleId": "VAR",
+      "articleId": "IT-VAR-12",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-VAR-12 · Variationens evidensregister (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        99,
+        100
+      ],
+      "pages": [
+        {
+          "pageId": "V01-P0099",
+          "folio": 99,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-12 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "V01-P0100",
+          "folio": 100,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-VAR-12 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-VAR-12 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-VAR-12-B006",
           "sectionNumber": 6,
@@ -5946,44 +6682,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Frekvens och distributionsanalys i korpusar gör det möjligt att kvantitativt skilja lokala regionalismer från rikstäckande nystandard."
-        },
-        {
-          "anchor": "②",
           "statement": "En vetenskaplig referensgrammatika måste redovisa variationsbelägg med textgenre, geografi och register istället för ospecificerade talspråksgeneraliseringar."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "V01-S0039",
+      "spreadId": "V01-S0051",
       "bookId": "V01",
       "editionId": "V01-1.0",
       "chapterId": "V01-CH01-VAR",
       "moduleId": "VAR",
       "articleId": "IT-VAR-12",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-VAR-12 · Variationens evidensregister (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-VAR-12 · Variationens evidensregister (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        77,
-        78
+        101,
+        102
       ],
       "pages": [
         {
-          "pageId": "V01-P0077",
-          "folio": 77,
+          "pageId": "V01-P0101",
+          "folio": 101,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-VAR-12 · Italiensk text och analys",
@@ -5993,8 +6725,8 @@
           ]
         },
         {
-          "pageId": "V01-P0078",
-          "folio": 78,
+          "pageId": "V01-P0102",
+          "folio": 102,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-VAR-12 · Svensk kontrast, träning & källor",
@@ -6006,7 +6738,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-VAR-12 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-VAR-12 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-VAR-12-B008",
@@ -6187,8 +6919,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"

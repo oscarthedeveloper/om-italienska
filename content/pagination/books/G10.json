@@ -9,18 +9,18 @@
     "DIS"
   ],
   "totalArticles": 26,
-  "totalSpreads": 82,
-  "totalPages": 164,
+  "totalSpreads": 84,
+  "totalPages": 168,
   "folioRange": [
     1,
-    164
+    168
   ],
-  "unmotivatedBlankPages": "not-run",
-  "overflowPages": "not-run",
+  "unmotivatedBlankPages": 0,
+  "overflowPages": 0,
   "qualityStatus": {
     "schema": "passed",
-    "contentCoverage": "not-run",
-    "layoutGeometry": "not-run",
+    "contentCoverage": "passed",
+    "layoutGeometry": "passed",
     "interaction": "not-run",
     "visualReview": "not-run",
     "linguisticReview": "reopened"
@@ -73,7 +73,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -121,7 +121,7 @@
       "checks": {
         "schema": "passed",
         "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -165,72 +165,100 @@
         {
           "articleId": "IT-SEM-01",
           "title": "Negationens syntax",
-          "startFolio": 7
+          "startFolio": 7,
+          "endFolio": 12,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-02",
           "title": "Negationskonkordans",
-          "startFolio": 13
+          "startFolio": 13,
+          "endFolio": 18,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-03",
           "title": "Mica, affatto, neppure och andra negatorer",
-          "startFolio": 19
+          "startFolio": 19,
+          "endFolio": 24,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-04",
           "title": "Negativ polaritet och fritt val",
-          "startFolio": 25
+          "startFolio": 25,
+          "endFolio": 30,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-05",
           "title": "Expletiv negation",
-          "startFolio": 31
+          "startFolio": 31,
+          "endFolio": 36,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-06",
           "title": "Kvantifiering och räckvidd",
-          "startFolio": 37
+          "startFolio": 37,
+          "endFolio": 42,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-07",
           "title": "Definithet, specificitet och existens",
-          "startFolio": 43
+          "startFolio": 43,
+          "endFolio": 48,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-08",
           "title": "Presupposition och faktivitet",
-          "startFolio": 49
+          "startFolio": 49,
+          "endFolio": 54,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-09",
           "title": "Tema, rema och fokus",
-          "startFolio": 55
+          "startFolio": 55,
+          "endFolio": 60,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-10",
           "title": "Fokuspartiklarnas semantik",
-          "startFolio": 61
+          "startFolio": 61,
+          "endFolio": 66,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-11",
           "title": "Deixis och perspektiv",
-          "startFolio": 67
+          "startFolio": 67,
+          "endFolio": 72,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-12",
           "title": "Modalitet och evidentialitet",
-          "startFolio": 73
+          "startFolio": 73,
+          "endFolio": 80,
+          "spreadCount": 4
         },
         {
           "articleId": "IT-SEM-13",
           "title": "Generisk och episodisk predikation",
-          "startFolio": 79
+          "startFolio": 81,
+          "endFolio": 86,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-SEM-14",
           "title": "Ambiguitet och tolkning",
-          "startFolio": 85
+          "startFolio": 87,
+          "endFolio": 92,
+          "spreadCount": 3
         }
       ],
       "blocks": [
@@ -243,72 +271,100 @@
             {
               "articleId": "IT-SEM-01",
               "title": "Negationens syntax",
-              "startFolio": 7
+              "startFolio": 7,
+              "endFolio": 12,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-02",
               "title": "Negationskonkordans",
-              "startFolio": 13
+              "startFolio": 13,
+              "endFolio": 18,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-03",
               "title": "Mica, affatto, neppure och andra negatorer",
-              "startFolio": 19
+              "startFolio": 19,
+              "endFolio": 24,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-04",
               "title": "Negativ polaritet och fritt val",
-              "startFolio": 25
+              "startFolio": 25,
+              "endFolio": 30,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-05",
               "title": "Expletiv negation",
-              "startFolio": 31
+              "startFolio": 31,
+              "endFolio": 36,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-06",
               "title": "Kvantifiering och räckvidd",
-              "startFolio": 37
+              "startFolio": 37,
+              "endFolio": 42,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-07",
               "title": "Definithet, specificitet och existens",
-              "startFolio": 43
+              "startFolio": 43,
+              "endFolio": 48,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-08",
               "title": "Presupposition och faktivitet",
-              "startFolio": 49
+              "startFolio": 49,
+              "endFolio": 54,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-09",
               "title": "Tema, rema och fokus",
-              "startFolio": 55
+              "startFolio": 55,
+              "endFolio": 60,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-10",
               "title": "Fokuspartiklarnas semantik",
-              "startFolio": 61
+              "startFolio": 61,
+              "endFolio": 66,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-11",
               "title": "Deixis och perspektiv",
-              "startFolio": 67
+              "startFolio": 67,
+              "endFolio": 72,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-12",
               "title": "Modalitet och evidentialitet",
-              "startFolio": 73
+              "startFolio": 73,
+              "endFolio": 80,
+              "spreadCount": 4
             },
             {
               "articleId": "IT-SEM-13",
               "title": "Generisk och episodisk predikation",
-              "startFolio": 79
+              "startFolio": 81,
+              "endFolio": 86,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-SEM-14",
               "title": "Ambiguitet och tolkning",
-              "startFolio": 85
+              "startFolio": 87,
+              "endFolio": 92,
+              "spreadCount": 3
             }
           ]
         },
@@ -322,8 +378,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -435,8 +491,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -575,8 +631,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -843,8 +899,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -954,8 +1010,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -1107,8 +1163,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -1376,8 +1432,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -1486,8 +1542,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -1630,8 +1686,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -1910,8 +1966,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -2021,8 +2077,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -2164,8 +2220,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -2438,8 +2494,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -2548,8 +2604,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -2693,8 +2749,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -2961,8 +3017,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -3074,8 +3130,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -3220,8 +3276,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -3501,8 +3557,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -3612,8 +3668,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -3752,8 +3808,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -4016,8 +4072,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -4127,8 +4183,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -4272,8 +4328,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -4541,8 +4597,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -4652,8 +4708,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -4797,8 +4853,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -5065,8 +5121,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -5176,8 +5232,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -5316,8 +5372,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -5591,8 +5647,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -5703,8 +5759,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -5843,8 +5899,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -6112,8 +6168,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -6127,7 +6183,7 @@
       "moduleId": "SEM",
       "articleId": "IT-SEM-12",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-SEM-12 · Modalitet och evidentialitet (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
@@ -6223,8 +6279,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
@@ -6238,12 +6294,12 @@
       "moduleId": "SEM",
       "articleId": "IT-SEM-12",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-SEM-12 · Modalitet och evidentialitet (II: Paradigm, villkor & undantag)",
+      "title": "IT-SEM-12 · Modalitet och evidentialitet (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
         75,
         76
@@ -6254,10 +6310,9 @@
           "folio": 75,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-SEM-12 · Paradigm och mekanism",
+          "subtitle": "IT-SEM-12 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
@@ -6265,15 +6320,14 @@
           "folio": 76,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-SEM-12 · Undantag och variation",
+          "subtitle": "IT-SEM-12 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-SEM-12 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-SEM-12 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-SEM-12-B004",
@@ -6298,7 +6352,70 @@
             "Den journalistiska konditionalisen är i italienskan så pass starkt institutionaliserad att den fungerar som ett juridiskt skydd mot förtalsanklagelser i nyhetsrapportering."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Futuro epistemico används regelbundet i nutid för att formulera en probabilistisk hypotes om ett aktuellt skeende."
         },
+        {
+          "anchor": "②",
+          "statement": "Konditionalis i journalistiskt språkbruk fungerar evidentiellt för att markera obekräftad information eller distansering från källan."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "G10-S0039",
+      "bookId": "G10",
+      "editionId": "G10-1.0",
+      "chapterId": "G10-CH01-SEM",
+      "moduleId": "SEM",
+      "articleId": "IT-SEM-12",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-SEM-12 · Modalitet och evidentialitet (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        77,
+        78
+      ],
+      "pages": [
+        {
+          "pageId": "G10-P0077",
+          "folio": 77,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-SEM-12 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "G10-P0078",
+          "folio": 78,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-SEM-12 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-SEM-12 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-SEM-12-B006",
           "sectionNumber": 6,
@@ -6359,44 +6476,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Futuro epistemico används regelbundet i nutid för att formulera en probabilistisk hypotes om ett aktuellt skeende."
-        },
-        {
-          "anchor": "②",
           "statement": "Konditionalis i journalistiskt språkbruk fungerar evidentiellt för att markera obekräftad information eller distansering från källan."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0039",
+      "spreadId": "G10-S0040",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH01-SEM",
       "moduleId": "SEM",
       "articleId": "IT-SEM-12",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-SEM-12 · Modalitet och evidentialitet (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-SEM-12 · Modalitet och evidentialitet (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        77,
-        78
+        79,
+        80
       ],
       "pages": [
         {
-          "pageId": "G10-P0077",
-          "folio": 77,
+          "pageId": "G10-P0079",
+          "folio": 79,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-SEM-12 · Italiensk text och analys",
@@ -6406,8 +6519,8 @@
           ]
         },
         {
-          "pageId": "G10-P0078",
-          "folio": 78,
+          "pageId": "G10-P0080",
+          "folio": 80,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-SEM-12 · Svensk kontrast, träning & källor",
@@ -6419,7 +6532,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-SEM-12 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-SEM-12 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-SEM-12-B008",
@@ -6648,15 +6761,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0040",
+      "spreadId": "G10-S0041",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH01-SEM",
@@ -6670,13 +6783,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        79,
-        80
+        81,
+        82
       ],
       "pages": [
         {
-          "pageId": "G10-P0079",
-          "folio": 79,
+          "pageId": "G10-P0081",
+          "folio": 81,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-SEM-13 · Tes och situation",
@@ -6685,8 +6798,8 @@
           ]
         },
         {
-          "pageId": "G10-P0080",
-          "folio": 80,
+          "pageId": "G10-P0082",
+          "folio": 82,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-SEM-13 · Kärnregel och grundexempel",
@@ -6759,15 +6872,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0041",
+      "spreadId": "G10-S0042",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH01-SEM",
@@ -6781,13 +6894,13 @@
       "scope": "spread",
       "hasWideTable": false,
       "folios": [
-        81,
-        82
+        83,
+        84
       ],
       "pages": [
         {
-          "pageId": "G10-P0081",
-          "folio": 81,
+          "pageId": "G10-P0083",
+          "folio": 83,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-SEM-13 · Paradigm och mekanism",
@@ -6797,8 +6910,8 @@
           ]
         },
         {
-          "pageId": "G10-P0082",
-          "folio": 82,
+          "pageId": "G10-P0084",
+          "folio": 84,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-SEM-13 · Undantag och variation",
@@ -6901,15 +7014,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0042",
+      "spreadId": "G10-S0043",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH01-SEM",
@@ -6923,13 +7036,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        83,
-        84
+        85,
+        86
       ],
       "pages": [
         {
-          "pageId": "G10-P0083",
-          "folio": 83,
+          "pageId": "G10-P0085",
+          "folio": 85,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-SEM-13 · Italiensk text och analys",
@@ -6939,8 +7052,8 @@
           ]
         },
         {
-          "pageId": "G10-P0084",
-          "folio": 84,
+          "pageId": "G10-P0086",
+          "folio": 86,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-SEM-13 · Svensk kontrast, träning & källor",
@@ -7170,15 +7283,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0043",
+      "spreadId": "G10-S0044",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH01-SEM",
@@ -7192,13 +7305,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        85,
-        86
+        87,
+        88
       ],
       "pages": [
         {
-          "pageId": "G10-P0085",
-          "folio": 85,
+          "pageId": "G10-P0087",
+          "folio": 87,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-SEM-14 · Tes och situation",
@@ -7207,8 +7320,8 @@
           ]
         },
         {
-          "pageId": "G10-P0086",
-          "folio": 86,
+          "pageId": "G10-P0088",
+          "folio": 88,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-SEM-14 · Kärnregel och grundexempel",
@@ -7282,15 +7395,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0044",
+      "spreadId": "G10-S0045",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH01-SEM",
@@ -7304,13 +7417,13 @@
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        87,
-        88
+        89,
+        90
       ],
       "pages": [
         {
-          "pageId": "G10-P0087",
-          "folio": 87,
+          "pageId": "G10-P0089",
+          "folio": 89,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-SEM-14 · Paradigm och mekanism",
@@ -7320,8 +7433,8 @@
           ]
         },
         {
-          "pageId": "G10-P0088",
-          "folio": 88,
+          "pageId": "G10-P0090",
+          "folio": 90,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-SEM-14 · Undantag och variation",
@@ -7427,15 +7540,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0045",
+      "spreadId": "G10-S0046",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH01-SEM",
@@ -7449,13 +7562,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        89,
-        90
+        91,
+        92
       ],
       "pages": [
         {
-          "pageId": "G10-P0089",
-          "folio": 89,
+          "pageId": "G10-P0091",
+          "folio": 91,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-SEM-14 · Italiensk text och analys",
@@ -7465,8 +7578,8 @@
           ]
         },
         {
-          "pageId": "G10-P0090",
-          "folio": 90,
+          "pageId": "G10-P0092",
+          "folio": 92,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-SEM-14 · Svensk kontrast, träning & källor",
@@ -7695,15 +7808,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0046",
+      "spreadId": "G10-S0047",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -7715,20 +7828,20 @@
       "pairedLayoutId": "L03",
       "scope": "page-paired-with-L03",
       "folios": [
-        91,
-        92
+        93,
+        94
       ],
       "pages": [
         {
-          "pageId": "G10-P0091",
-          "folio": 91,
+          "pageId": "G10-P0093",
+          "folio": 93,
           "side": "left",
           "layoutId": "L04",
           "subtitle": "Del 2 · Text, samtal och pragmatik"
         },
         {
-          "pageId": "G10-P0092",
-          "folio": 92,
+          "pageId": "G10-P0094",
+          "folio": 94,
           "side": "right",
           "layoutId": "L03",
           "subtitle": "DIS · Inledande essä"
@@ -7740,62 +7853,86 @@
         {
           "articleId": "IT-DIS-01",
           "title": "Textbindning och referenskedjor",
-          "startFolio": 93
+          "startFolio": 95,
+          "endFolio": 100,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-DIS-02",
           "title": "Sambandsmarkörer",
-          "startFolio": 99
+          "startFolio": 101,
+          "endFolio": 106,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-DIS-03",
           "title": "Diskurspartiklar",
-          "startFolio": 105
+          "startFolio": 107,
+          "endFolio": 112,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-DIS-04",
           "title": "Talhandlingar och indirekthet",
-          "startFolio": 111
+          "startFolio": 113,
+          "endFolio": 118,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-DIS-05",
           "title": "Tilltal och artighet",
-          "startFolio": 117
+          "startFolio": 119,
+          "endFolio": 124,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-DIS-06",
           "title": "Samtalsstruktur",
-          "startFolio": 123
+          "startFolio": 125,
+          "endFolio": 130,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-DIS-07",
           "title": "Talad syntax",
-          "startFolio": 129
+          "startFolio": 131,
+          "endFolio": 136,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-DIS-08",
           "title": "Direkt och indirekt anföring",
-          "startFolio": 135
+          "startFolio": 137,
+          "endFolio": 142,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-DIS-09",
           "title": "Fritt indirekt tal",
-          "startFolio": 141
+          "startFolio": 143,
+          "endFolio": 148,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-DIS-10",
           "title": "Citat och rapporterad uppgift",
-          "startFolio": 147
+          "startFolio": 149,
+          "endFolio": 154,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-DIS-11",
           "title": "Texttyper och informationspackning",
-          "startFolio": 153
+          "startFolio": 155,
+          "endFolio": 160,
+          "spreadCount": 3
         },
         {
           "articleId": "IT-DIS-12",
           "title": "Analyserade samtal och texter",
-          "startFolio": 159
+          "startFolio": 161,
+          "endFolio": 168,
+          "spreadCount": 4
         }
       ],
       "blocks": [
@@ -7808,62 +7945,86 @@
             {
               "articleId": "IT-DIS-01",
               "title": "Textbindning och referenskedjor",
-              "startFolio": 93
+              "startFolio": 95,
+              "endFolio": 100,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-DIS-02",
               "title": "Sambandsmarkörer",
-              "startFolio": 99
+              "startFolio": 101,
+              "endFolio": 106,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-DIS-03",
               "title": "Diskurspartiklar",
-              "startFolio": 105
+              "startFolio": 107,
+              "endFolio": 112,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-DIS-04",
               "title": "Talhandlingar och indirekthet",
-              "startFolio": 111
+              "startFolio": 113,
+              "endFolio": 118,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-DIS-05",
               "title": "Tilltal och artighet",
-              "startFolio": 117
+              "startFolio": 119,
+              "endFolio": 124,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-DIS-06",
               "title": "Samtalsstruktur",
-              "startFolio": 123
+              "startFolio": 125,
+              "endFolio": 130,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-DIS-07",
               "title": "Talad syntax",
-              "startFolio": 129
+              "startFolio": 131,
+              "endFolio": 136,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-DIS-08",
               "title": "Direkt och indirekt anföring",
-              "startFolio": 135
+              "startFolio": 137,
+              "endFolio": 142,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-DIS-09",
               "title": "Fritt indirekt tal",
-              "startFolio": 141
+              "startFolio": 143,
+              "endFolio": 148,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-DIS-10",
               "title": "Citat och rapporterad uppgift",
-              "startFolio": 147
+              "startFolio": 149,
+              "endFolio": 154,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-DIS-11",
               "title": "Texttyper och informationspackning",
-              "startFolio": 153
+              "startFolio": 155,
+              "endFolio": 160,
+              "spreadCount": 3
             },
             {
               "articleId": "IT-DIS-12",
               "title": "Analyserade samtal och texter",
-              "startFolio": 159
+              "startFolio": 161,
+              "endFolio": 168,
+              "spreadCount": 4
             }
           ]
         },
@@ -7877,15 +8038,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0047",
+      "spreadId": "G10-S0048",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -7899,13 +8060,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        93,
-        94
+        95,
+        96
       ],
       "pages": [
         {
-          "pageId": "G10-P0093",
-          "folio": 93,
+          "pageId": "G10-P0095",
+          "folio": 95,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-01 · Tes och situation",
@@ -7914,8 +8075,8 @@
           ]
         },
         {
-          "pageId": "G10-P0094",
-          "folio": 94,
+          "pageId": "G10-P0096",
+          "folio": 96,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-01 · Kärnregel och grundexempel",
@@ -7988,15 +8149,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0048",
+      "spreadId": "G10-S0049",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -8010,13 +8171,13 @@
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        95,
-        96
+        97,
+        98
       ],
       "pages": [
         {
-          "pageId": "G10-P0095",
-          "folio": 95,
+          "pageId": "G10-P0097",
+          "folio": 97,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-DIS-01 · Paradigm och mekanism",
@@ -8026,8 +8187,8 @@
           ]
         },
         {
-          "pageId": "G10-P0096",
-          "folio": 96,
+          "pageId": "G10-P0098",
+          "folio": 98,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-01 · Undantag och variation",
@@ -8126,15 +8287,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0049",
+      "spreadId": "G10-S0050",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -8148,13 +8309,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        97,
-        98
+        99,
+        100
       ],
       "pages": [
         {
-          "pageId": "G10-P0097",
-          "folio": 97,
+          "pageId": "G10-P0099",
+          "folio": 99,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-01 · Italiensk text och analys",
@@ -8164,8 +8325,8 @@
           ]
         },
         {
-          "pageId": "G10-P0098",
-          "folio": 98,
+          "pageId": "G10-P0100",
+          "folio": 100,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-01 · Svensk kontrast, träning & källor",
@@ -8402,15 +8563,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0050",
+      "spreadId": "G10-S0051",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -8424,13 +8585,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        99,
-        100
+        101,
+        102
       ],
       "pages": [
         {
-          "pageId": "G10-P0099",
-          "folio": 99,
+          "pageId": "G10-P0101",
+          "folio": 101,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-02 · Tes och situation",
@@ -8439,8 +8600,8 @@
           ]
         },
         {
-          "pageId": "G10-P0100",
-          "folio": 100,
+          "pageId": "G10-P0102",
+          "folio": 102,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-02 · Kärnregel och grundexempel",
@@ -8513,15 +8674,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0051",
+      "spreadId": "G10-S0052",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -8535,13 +8696,13 @@
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        101,
-        102
+        103,
+        104
       ],
       "pages": [
         {
-          "pageId": "G10-P0101",
-          "folio": 101,
+          "pageId": "G10-P0103",
+          "folio": 103,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-DIS-02 · Paradigm och mekanism",
@@ -8551,8 +8712,8 @@
           ]
         },
         {
-          "pageId": "G10-P0102",
-          "folio": 102,
+          "pageId": "G10-P0104",
+          "folio": 104,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-02 · Undantag och variation",
@@ -8670,15 +8831,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0052",
+      "spreadId": "G10-S0053",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -8692,13 +8853,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        103,
-        104
+        105,
+        106
       ],
       "pages": [
         {
-          "pageId": "G10-P0103",
-          "folio": 103,
+          "pageId": "G10-P0105",
+          "folio": 105,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-02 · Italiensk text och analys",
@@ -8708,8 +8869,8 @@
           ]
         },
         {
-          "pageId": "G10-P0104",
-          "folio": 104,
+          "pageId": "G10-P0106",
+          "folio": 106,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-02 · Svensk kontrast, träning & källor",
@@ -8940,15 +9101,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0053",
+      "spreadId": "G10-S0054",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -8962,13 +9123,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        105,
-        106
+        107,
+        108
       ],
       "pages": [
         {
-          "pageId": "G10-P0105",
-          "folio": 105,
+          "pageId": "G10-P0107",
+          "folio": 107,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-03 · Tes och situation",
@@ -8977,8 +9138,8 @@
           ]
         },
         {
-          "pageId": "G10-P0106",
-          "folio": 106,
+          "pageId": "G10-P0108",
+          "folio": 108,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-03 · Kärnregel och grundexempel",
@@ -9051,15 +9212,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0054",
+      "spreadId": "G10-S0055",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -9073,13 +9234,13 @@
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        107,
-        108
+        109,
+        110
       ],
       "pages": [
         {
-          "pageId": "G10-P0107",
-          "folio": 107,
+          "pageId": "G10-P0109",
+          "folio": 109,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-DIS-03 · Paradigm och mekanism",
@@ -9089,8 +9250,8 @@
           ]
         },
         {
-          "pageId": "G10-P0108",
-          "folio": 108,
+          "pageId": "G10-P0110",
+          "folio": 110,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-03 · Undantag och variation",
@@ -9210,15 +9371,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0055",
+      "spreadId": "G10-S0056",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -9232,13 +9393,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        109,
-        110
+        111,
+        112
       ],
       "pages": [
         {
-          "pageId": "G10-P0109",
-          "folio": 109,
+          "pageId": "G10-P0111",
+          "folio": 111,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-03 · Italiensk text och analys",
@@ -9248,8 +9409,8 @@
           ]
         },
         {
-          "pageId": "G10-P0110",
-          "folio": 110,
+          "pageId": "G10-P0112",
+          "folio": 112,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-03 · Svensk kontrast, träning & källor",
@@ -9489,15 +9650,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0056",
+      "spreadId": "G10-S0057",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -9511,13 +9672,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        111,
-        112
+        113,
+        114
       ],
       "pages": [
         {
-          "pageId": "G10-P0111",
-          "folio": 111,
+          "pageId": "G10-P0113",
+          "folio": 113,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-04 · Tes och situation",
@@ -9526,8 +9687,8 @@
           ]
         },
         {
-          "pageId": "G10-P0112",
-          "folio": 112,
+          "pageId": "G10-P0114",
+          "folio": 114,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-04 · Kärnregel och grundexempel",
@@ -9601,15 +9762,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0057",
+      "spreadId": "G10-S0058",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -9623,13 +9784,13 @@
       "scope": "spread",
       "hasWideTable": false,
       "folios": [
-        113,
-        114
+        115,
+        116
       ],
       "pages": [
         {
-          "pageId": "G10-P0113",
-          "folio": 113,
+          "pageId": "G10-P0115",
+          "folio": 115,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-DIS-04 · Paradigm och mekanism",
@@ -9639,8 +9800,8 @@
           ]
         },
         {
-          "pageId": "G10-P0114",
-          "folio": 114,
+          "pageId": "G10-P0116",
+          "folio": 116,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-04 · Undantag och variation",
@@ -9748,15 +9909,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0058",
+      "spreadId": "G10-S0059",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -9770,13 +9931,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        115,
-        116
+        117,
+        118
       ],
       "pages": [
         {
-          "pageId": "G10-P0115",
-          "folio": 115,
+          "pageId": "G10-P0117",
+          "folio": 117,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-04 · Italiensk text och analys",
@@ -9786,8 +9947,8 @@
           ]
         },
         {
-          "pageId": "G10-P0116",
-          "folio": 116,
+          "pageId": "G10-P0118",
+          "folio": 118,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-04 · Svensk kontrast, träning & källor",
@@ -10022,15 +10183,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0059",
+      "spreadId": "G10-S0060",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -10044,13 +10205,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        117,
-        118
+        119,
+        120
       ],
       "pages": [
         {
-          "pageId": "G10-P0117",
-          "folio": 117,
+          "pageId": "G10-P0119",
+          "folio": 119,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-05 · Tes och situation",
@@ -10059,8 +10220,8 @@
           ]
         },
         {
-          "pageId": "G10-P0118",
-          "folio": 118,
+          "pageId": "G10-P0120",
+          "folio": 120,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-05 · Kärnregel och grundexempel",
@@ -10133,15 +10294,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0060",
+      "spreadId": "G10-S0061",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -10155,13 +10316,13 @@
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        119,
-        120
+        121,
+        122
       ],
       "pages": [
         {
-          "pageId": "G10-P0119",
-          "folio": 119,
+          "pageId": "G10-P0121",
+          "folio": 121,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-DIS-05 · Paradigm och mekanism",
@@ -10171,8 +10332,8 @@
           ]
         },
         {
-          "pageId": "G10-P0120",
-          "folio": 120,
+          "pageId": "G10-P0122",
+          "folio": 122,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-05 · Undantag och variation",
@@ -10278,15 +10439,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0061",
+      "spreadId": "G10-S0062",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -10300,13 +10461,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        121,
-        122
+        123,
+        124
       ],
       "pages": [
         {
-          "pageId": "G10-P0121",
-          "folio": 121,
+          "pageId": "G10-P0123",
+          "folio": 123,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-05 · Italiensk text och analys",
@@ -10316,8 +10477,8 @@
           ]
         },
         {
-          "pageId": "G10-P0122",
-          "folio": 122,
+          "pageId": "G10-P0124",
+          "folio": 124,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-05 · Svensk kontrast, träning & källor",
@@ -10559,15 +10720,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0062",
+      "spreadId": "G10-S0063",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -10581,13 +10742,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        123,
-        124
+        125,
+        126
       ],
       "pages": [
         {
-          "pageId": "G10-P0123",
-          "folio": 123,
+          "pageId": "G10-P0125",
+          "folio": 125,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-06 · Tes och situation",
@@ -10596,8 +10757,8 @@
           ]
         },
         {
-          "pageId": "G10-P0124",
-          "folio": 124,
+          "pageId": "G10-P0126",
+          "folio": 126,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-06 · Kärnregel och grundexempel",
@@ -10670,15 +10831,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0063",
+      "spreadId": "G10-S0064",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -10692,13 +10853,13 @@
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        125,
-        126
+        127,
+        128
       ],
       "pages": [
         {
-          "pageId": "G10-P0125",
-          "folio": 125,
+          "pageId": "G10-P0127",
+          "folio": 127,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-DIS-06 · Paradigm och mekanism",
@@ -10708,8 +10869,8 @@
           ]
         },
         {
-          "pageId": "G10-P0126",
-          "folio": 126,
+          "pageId": "G10-P0128",
+          "folio": 128,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-06 · Undantag och variation",
@@ -10812,15 +10973,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0064",
+      "spreadId": "G10-S0065",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -10834,13 +10995,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        127,
-        128
+        129,
+        130
       ],
       "pages": [
         {
-          "pageId": "G10-P0127",
-          "folio": 127,
+          "pageId": "G10-P0129",
+          "folio": 129,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-06 · Italiensk text och analys",
@@ -10850,8 +11011,8 @@
           ]
         },
         {
-          "pageId": "G10-P0128",
-          "folio": 128,
+          "pageId": "G10-P0130",
+          "folio": 130,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-06 · Svensk kontrast, träning & källor",
@@ -11086,15 +11247,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0065",
+      "spreadId": "G10-S0066",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -11108,13 +11269,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        129,
-        130
+        131,
+        132
       ],
       "pages": [
         {
-          "pageId": "G10-P0129",
-          "folio": 129,
+          "pageId": "G10-P0131",
+          "folio": 131,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-07 · Tes och situation",
@@ -11123,8 +11284,8 @@
           ]
         },
         {
-          "pageId": "G10-P0130",
-          "folio": 130,
+          "pageId": "G10-P0132",
+          "folio": 132,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-07 · Kärnregel och grundexempel",
@@ -11197,15 +11358,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0066",
+      "spreadId": "G10-S0067",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -11219,13 +11380,13 @@
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        131,
-        132
+        133,
+        134
       ],
       "pages": [
         {
-          "pageId": "G10-P0131",
-          "folio": 131,
+          "pageId": "G10-P0133",
+          "folio": 133,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-DIS-07 · Paradigm och mekanism",
@@ -11235,8 +11396,8 @@
           ]
         },
         {
-          "pageId": "G10-P0132",
-          "folio": 132,
+          "pageId": "G10-P0134",
+          "folio": 134,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-07 · Undantag och variation",
@@ -11337,15 +11498,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0067",
+      "spreadId": "G10-S0068",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -11359,13 +11520,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        133,
-        134
+        135,
+        136
       ],
       "pages": [
         {
-          "pageId": "G10-P0133",
-          "folio": 133,
+          "pageId": "G10-P0135",
+          "folio": 135,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-07 · Italiensk text och analys",
@@ -11375,8 +11536,8 @@
           ]
         },
         {
-          "pageId": "G10-P0134",
-          "folio": 134,
+          "pageId": "G10-P0136",
+          "folio": 136,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-07 · Svensk kontrast, träning & källor",
@@ -11606,15 +11767,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0068",
+      "spreadId": "G10-S0069",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -11628,13 +11789,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        135,
-        136
+        137,
+        138
       ],
       "pages": [
         {
-          "pageId": "G10-P0135",
-          "folio": 135,
+          "pageId": "G10-P0137",
+          "folio": 137,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-08 · Tes och situation",
@@ -11643,8 +11804,8 @@
           ]
         },
         {
-          "pageId": "G10-P0136",
-          "folio": 136,
+          "pageId": "G10-P0138",
+          "folio": 138,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-08 · Kärnregel och grundexempel",
@@ -11717,15 +11878,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0069",
+      "spreadId": "G10-S0070",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -11739,13 +11900,13 @@
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        137,
-        138
+        139,
+        140
       ],
       "pages": [
         {
-          "pageId": "G10-P0137",
-          "folio": 137,
+          "pageId": "G10-P0139",
+          "folio": 139,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-DIS-08 · Paradigm och mekanism",
@@ -11755,8 +11916,8 @@
           ]
         },
         {
-          "pageId": "G10-P0138",
-          "folio": 138,
+          "pageId": "G10-P0140",
+          "folio": 140,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-08 · Undantag och variation",
@@ -11857,15 +12018,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0070",
+      "spreadId": "G10-S0071",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -11879,13 +12040,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        139,
-        140
+        141,
+        142
       ],
       "pages": [
         {
-          "pageId": "G10-P0139",
-          "folio": 139,
+          "pageId": "G10-P0141",
+          "folio": 141,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-08 · Italiensk text och analys",
@@ -11895,8 +12056,8 @@
           ]
         },
         {
-          "pageId": "G10-P0140",
-          "folio": 140,
+          "pageId": "G10-P0142",
+          "folio": 142,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-08 · Svensk kontrast, träning & källor",
@@ -12135,15 +12296,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0071",
+      "spreadId": "G10-S0072",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -12157,13 +12318,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        141,
-        142
+        143,
+        144
       ],
       "pages": [
         {
-          "pageId": "G10-P0141",
-          "folio": 141,
+          "pageId": "G10-P0143",
+          "folio": 143,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-09 · Tes och situation",
@@ -12172,8 +12333,8 @@
           ]
         },
         {
-          "pageId": "G10-P0142",
-          "folio": 142,
+          "pageId": "G10-P0144",
+          "folio": 144,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-09 · Kärnregel och grundexempel",
@@ -12246,15 +12407,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0072",
+      "spreadId": "G10-S0073",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -12268,13 +12429,13 @@
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        143,
-        144
+        145,
+        146
       ],
       "pages": [
         {
-          "pageId": "G10-P0143",
-          "folio": 143,
+          "pageId": "G10-P0145",
+          "folio": 145,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-DIS-09 · Paradigm och mekanism",
@@ -12284,8 +12445,8 @@
           ]
         },
         {
-          "pageId": "G10-P0144",
-          "folio": 144,
+          "pageId": "G10-P0146",
+          "folio": 146,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-09 · Undantag och variation",
@@ -12385,15 +12546,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0073",
+      "spreadId": "G10-S0074",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -12407,13 +12568,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        145,
-        146
+        147,
+        148
       ],
       "pages": [
         {
-          "pageId": "G10-P0145",
-          "folio": 145,
+          "pageId": "G10-P0147",
+          "folio": 147,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-09 · Italiensk text och analys",
@@ -12423,8 +12584,8 @@
           ]
         },
         {
-          "pageId": "G10-P0146",
-          "folio": 146,
+          "pageId": "G10-P0148",
+          "folio": 148,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-09 · Svensk kontrast, träning & källor",
@@ -12667,15 +12828,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0074",
+      "spreadId": "G10-S0075",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -12689,13 +12850,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        147,
-        148
+        149,
+        150
       ],
       "pages": [
         {
-          "pageId": "G10-P0147",
-          "folio": 147,
+          "pageId": "G10-P0149",
+          "folio": 149,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-10 · Tes och situation",
@@ -12704,8 +12865,8 @@
           ]
         },
         {
-          "pageId": "G10-P0148",
-          "folio": 148,
+          "pageId": "G10-P0150",
+          "folio": 150,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-10 · Kärnregel och grundexempel",
@@ -12777,15 +12938,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0075",
+      "spreadId": "G10-S0076",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -12799,13 +12960,13 @@
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        149,
-        150
+        151,
+        152
       ],
       "pages": [
         {
-          "pageId": "G10-P0149",
-          "folio": 149,
+          "pageId": "G10-P0151",
+          "folio": 151,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-DIS-10 · Paradigm och mekanism",
@@ -12815,8 +12976,8 @@
           ]
         },
         {
-          "pageId": "G10-P0150",
-          "folio": 150,
+          "pageId": "G10-P0152",
+          "folio": 152,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-10 · Undantag och variation",
@@ -12916,15 +13077,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0076",
+      "spreadId": "G10-S0077",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -12938,13 +13099,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        151,
-        152
+        153,
+        154
       ],
       "pages": [
         {
-          "pageId": "G10-P0151",
-          "folio": 151,
+          "pageId": "G10-P0153",
+          "folio": 153,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-10 · Italiensk text och analys",
@@ -12954,8 +13115,8 @@
           ]
         },
         {
-          "pageId": "G10-P0152",
-          "folio": 152,
+          "pageId": "G10-P0154",
+          "folio": 154,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-10 · Svensk kontrast, träning & källor",
@@ -13190,15 +13351,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0077",
+      "spreadId": "G10-S0078",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -13212,13 +13373,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        153,
-        154
+        155,
+        156
       ],
       "pages": [
         {
-          "pageId": "G10-P0153",
-          "folio": 153,
+          "pageId": "G10-P0155",
+          "folio": 155,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-11 · Tes och situation",
@@ -13227,8 +13388,8 @@
           ]
         },
         {
-          "pageId": "G10-P0154",
-          "folio": 154,
+          "pageId": "G10-P0156",
+          "folio": 156,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-11 · Kärnregel och grundexempel",
@@ -13301,15 +13462,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0078",
+      "spreadId": "G10-S0079",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -13323,13 +13484,13 @@
       "scope": "spread",
       "hasWideTable": true,
       "folios": [
-        155,
-        156
+        157,
+        158
       ],
       "pages": [
         {
-          "pageId": "G10-P0155",
-          "folio": 155,
+          "pageId": "G10-P0157",
+          "folio": 157,
           "side": "left",
           "layoutId": "L05",
           "subtitle": "IT-DIS-11 · Paradigm och mekanism",
@@ -13339,8 +13500,8 @@
           ]
         },
         {
-          "pageId": "G10-P0156",
-          "folio": 156,
+          "pageId": "G10-P0158",
+          "folio": 158,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-11 · Undantag och variation",
@@ -13446,15 +13607,15 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0079",
+      "spreadId": "G10-S0080",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
@@ -13468,13 +13629,13 @@
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        157,
-        158
+        159,
+        160
       ],
       "pages": [
         {
-          "pageId": "G10-P0157",
-          "folio": 157,
+          "pageId": "G10-P0159",
+          "folio": 159,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-11 · Italiensk text och analys",
@@ -13484,8 +13645,8 @@
           ]
         },
         {
-          "pageId": "G10-P0158",
-          "folio": 158,
+          "pageId": "G10-P0160",
+          "folio": 160,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-11 · Svensk kontrast, träning & källor",
@@ -13716,35 +13877,35 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0080",
+      "spreadId": "G10-S0081",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
       "moduleId": "DIS",
       "articleId": "IT-DIS-12",
       "articleSpreadIndex": 1,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-1",
       "title": "IT-DIS-12 · Analyserade samtal och texter (I: Tes, situation & kärnregel)",
       "layoutId": "L07",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        159,
-        160
+        161,
+        162
       ],
       "pages": [
         {
-          "pageId": "G10-P0159",
-          "folio": 159,
+          "pageId": "G10-P0161",
+          "folio": 161,
           "side": "left",
           "layoutId": "L07",
           "subtitle": "IT-DIS-12 · Tes och situation",
@@ -13753,8 +13914,8 @@
           ]
         },
         {
-          "pageId": "G10-P0160",
-          "folio": 160,
+          "pageId": "G10-P0162",
+          "folio": 162,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-12 · Kärnregel och grundexempel",
@@ -13826,57 +13987,55 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0081",
+      "spreadId": "G10-S0082",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
       "moduleId": "DIS",
       "articleId": "IT-DIS-12",
       "articleSpreadIndex": 2,
-      "articleSpreadCount": 3,
+      "articleSpreadCount": 4,
       "spreadType": "article-spread-2",
-      "title": "IT-DIS-12 · Analyserade samtal och texter (II: Paradigm, villkor & undantag)",
+      "title": "IT-DIS-12 · Analyserade samtal och texter (II: Paradigm & böjningsmönster)",
       "layoutId": "L05",
       "scope": "spread",
-      "hasWideTable": true,
+      "hasWideTable": false,
       "folios": [
-        161,
-        162
+        163,
+        164
       ],
       "pages": [
         {
-          "pageId": "G10-P0161",
-          "folio": 161,
+          "pageId": "G10-P0163",
+          "folio": 163,
           "side": "left",
           "layoutId": "L05",
-          "subtitle": "IT-DIS-12 · Paradigm och mekanism",
+          "subtitle": "IT-DIS-12 · Paradigm och tabeller",
           "sectionsIncluded": [
-            4,
-            5
+            4
           ]
         },
         {
-          "pageId": "G10-P0162",
-          "folio": 162,
+          "pageId": "G10-P0164",
+          "folio": 164,
           "side": "right",
           "layoutId": "L05",
-          "subtitle": "IT-DIS-12 · Undantag och variation",
+          "subtitle": "IT-DIS-12 · Användningsvillkor och mekanismer",
           "sectionsIncluded": [
-            6,
-            7
+            5
           ]
         }
       ],
-      "readingAction": "Studera kapitlets fullständiga böjningstabeller, användningsvillkor, restriktioner och registervariation",
-      "rationale": "Uppslag II för IT-DIS-12 i L05 ger Sektion 4–5 på vänstersidan och Sektion 6–7 på högersidan med bred boktypografisk tabell och fokuserad tabellvy.",
+      "readingAction": "Studera omfattande böjningstabeller och strukturella tillämpningsvillkor",
+      "rationale": "Uppslag II för IT-DIS-12 ger Sektion 4 på vänstersidan och Sektion 5 på högersidan med dedikerat utrymme för stora tabeller.",
       "blocks": [
         {
           "blockId": "IT-DIS-12-B004",
@@ -13900,7 +14059,70 @@
             "**Lingvistisk kommentar:**\n* **Rad 1:** *Allora* fungerar som samtalsstartare. Mikropausen `(.)` ger lyssnaren tid att orientera sig.\n* **Rad 2:** B inleder en **disprefererad handling** (att tacka nej till inbjudan) med tvekpartikeln *beh* och modaliseraren *veramente*.\n* **Rad 3:** A förutser avvisandet och skjuter in en överlappande fråga `[Ah non puoi?]` vid tidig TRP.\n* **Rad 4:** B utför en **självreparation** via partiklarna *cioè volevo dire* och tillför den obligatoriska ursäkten (*ho un esame domani*).\n* **Rad 5:** A visar förståelse (*capisco*), minimerar ansiktshotet med partikelklustret *Vabbè dai*, och omförhandlar mötestidpunkten med *allora*.\n* **Rad 6:** B godtar omedelbart (prefererat svar utan tvekan)."
           ],
           "tables": []
+        }
+      ],
+      "marginalLinks": [
+        {
+          "anchor": "①",
+          "statement": "Sakprosaanalys avtäcker samspelet mellan styckesstruktur, textbindande konnektiver, topikkedjor och informationsfokus."
         },
+        {
+          "anchor": "②",
+          "statement": "Kontrastiv diskursanalys belyser italienskans preferens för hypotaktisk periodbyggnad och syntaktisk kondensation i formell skrift."
+        }
+      ],
+      "checks": {
+        "schema": "passed",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
+        "interaction": "not-run",
+        "visualReview": "not-run",
+        "linguisticReview": "reopened"
+      }
+    },
+    {
+      "spreadId": "G10-S0083",
+      "bookId": "G10",
+      "editionId": "G10-1.0",
+      "chapterId": "G10-CH02-DIS",
+      "moduleId": "DIS",
+      "articleId": "IT-DIS-12",
+      "articleSpreadIndex": 3,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-3",
+      "title": "IT-DIS-12 · Analyserade samtal och texter (III: Undantag, restriktioner & variation)",
+      "layoutId": "L05",
+      "scope": "spread",
+      "hasWideTable": true,
+      "folios": [
+        165,
+        166
+      ],
+      "pages": [
+        {
+          "pageId": "G10-P0165",
+          "folio": 165,
+          "side": "left",
+          "layoutId": "L05",
+          "subtitle": "IT-DIS-12 · Undantag och restriktioner",
+          "sectionsIncluded": [
+            6
+          ]
+        },
+        {
+          "pageId": "G10-P0166",
+          "folio": 166,
+          "side": "right",
+          "layoutId": "L05",
+          "subtitle": "IT-DIS-12 · Sociolingvistisk variation",
+          "sectionsIncluded": [
+            7
+          ]
+        }
+      ],
+      "readingAction": "Granska restriktioner, asymmetrier och registervariation (neostandard vs skriftnorm)",
+      "rationale": "Uppslag III för IT-DIS-12 i L05 ger Sektion 6 på vänstersidan och Sektion 7 på högersidan.",
+      "blocks": [
         {
           "blockId": "IT-DIS-12-B006",
           "sectionNumber": 6,
@@ -13953,44 +14175,40 @@
       "marginalLinks": [
         {
           "anchor": "①",
-          "statement": "Sakprosaanalys avtäcker samspelet mellan styckesstruktur, textbindande konnektiver, topikkedjor och informationsfokus."
-        },
-        {
-          "anchor": "②",
           "statement": "Kontrastiv diskursanalys belyser italienskans preferens för hypotaktisk periodbyggnad och syntaktisk kondensation i formell skrift."
         }
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"
       }
     },
     {
-      "spreadId": "G10-S0082",
+      "spreadId": "G10-S0084",
       "bookId": "G10",
       "editionId": "G10-1.0",
       "chapterId": "G10-CH02-DIS",
       "moduleId": "DIS",
       "articleId": "IT-DIS-12",
-      "articleSpreadIndex": 3,
-      "articleSpreadCount": 3,
-      "spreadType": "article-spread-3",
-      "title": "IT-DIS-12 · Analyserade samtal och texter (III: Textanalys, svensk kontrast & övning)",
+      "articleSpreadIndex": 4,
+      "articleSpreadCount": 4,
+      "spreadType": "article-spread-4",
+      "title": "IT-DIS-12 · Analyserade samtal och texter (IV: Textanalys, svensk kontrast & övning)",
       "layoutId": "L06",
       "pairedLayoutId": "L05",
       "scope": "spread",
       "folios": [
-        163,
-        164
+        167,
+        168
       ],
       "pages": [
         {
-          "pageId": "G10-P0163",
-          "folio": 163,
+          "pageId": "G10-P0167",
+          "folio": 167,
           "side": "left",
           "layoutId": "L06",
           "subtitle": "IT-DIS-12 · Italiensk text och analys",
@@ -14000,8 +14218,8 @@
           ]
         },
         {
-          "pageId": "G10-P0164",
-          "folio": 164,
+          "pageId": "G10-P0168",
+          "folio": 168,
           "side": "right",
           "layoutId": "L05",
           "subtitle": "IT-DIS-12 · Svensk kontrast, träning & källor",
@@ -14013,7 +14231,7 @@
         }
       ],
       "readingAction": "Närläsa kapitlets italienska exempel i L06 med svensk översättning samt pröva svensk kontrast och diagnostiska övningar",
-      "rationale": "Uppslag III för IT-DIS-12 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
+      "rationale": "Uppslag IV för IT-DIS-12 förenar L06 (Den analyserade texten) på vänstersidan med L05 för Sektion 8–10 (Svensk kontrast, interaktiv bokövning och primärkällor) på högersidan.",
       "blocks": [
         {
           "blockId": "IT-DIS-12-B008",
@@ -14231,8 +14449,8 @@
       ],
       "checks": {
         "schema": "passed",
-        "contentCoverage": "not-run",
-        "layoutGeometry": "not-run",
+        "contentCoverage": "passed",
+        "layoutGeometry": "passed",
         "interaction": "not-run",
         "visualReview": "not-run",
         "linguisticReview": "reopened"

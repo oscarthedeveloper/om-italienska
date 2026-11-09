@@ -1124,31 +1124,83 @@ function renderEditionSpread(bookId, spreadIdx) {
   }
 
   // --- UPPSLAG II: Paradigm, villkor, undantag & register (L05 + L05) ---
-  if (sp.articleSpreadIndex === 2) {
-    const leftBody = labels('Paradigm', art.articleId + ' · ' + escapeHome(sec4 ? sec4.title : 'Systematik'), 'Uppslag II / III') +
-      '<div class="oi-annotated"><div class="oi-main">' +
-      '<div class="oi-sec-heading">§ 4 · ' + escapeHome(sec4 ? sec4.title : 'Morfologiska paradigm') + '</div>' +
-      renderSectionBlocks(sec4, art.articleId) +
-      '</div>' +
-      '<aside class="oi-gloss"><p><strong>Morfologi</strong><br>Systematisk formöversikt med boktypografiska tabeller.</p></aside>' +
-      '<aside class="oi-synthesis"><p><span class="oi-syn-title">Bredtabeller</span><span class="oi-syn-body">Klicka på ”Fokuserad tabellvy ⤢” för fullskärmsgranskning av samtliga kolumner.</span></p></aside>' +
-      '</div>';
+  const isFourSpread = sp.articleSpreadCount === 4;
 
-    const rightBody = labels('Restriktioner', art.articleId + ' · Villkor, undantag & variation', 'Norm & bruk') +
-      '<div class="oi-annotated"><div class="oi-main">' +
-      '<div class="oi-sec-heading">§ 5 · ' + escapeHome(sec5 ? sec5.title : 'Användningsvillkor') + '</div>' +
-      renderSectionBlocks(sec5, art.articleId) +
-      '<div class="oi-sec-heading" style="margin-top:14px">§ 6 · ' + escapeHome(sec6 ? sec6.title : 'Undantag och restriktioner') + '</div>' +
-      renderSectionBlocks(sec6, art.articleId) +
-      '<div class="oi-sec-heading" style="margin-top:14px">§ 7 · ' + escapeHome(sec7 ? sec7.title : 'Sociolingvistisk variation') + '</div>' +
-      renderSectionBlocks(sec7, art.articleId) +
-      '</div>' +
-      '<aside class="oi-gloss"><p class="oi-slant">Norm och register</p><p><strong>Neostandard:</strong><br>Levande samtida språkbruk.</p><p><strong>Standard:</strong><br>Traditionell skriftnorm.</p></aside>' +
-      '<aside class="oi-synthesis"><p><span class="oi-syn-title">Variationsaxlar</span><span class="oi-syn-body">Diamesisk (tal/skrift) och diafasisk (formellt/informellt) variation enligt Berruto (1987).</span></p></aside>' +
-      '</div>';
+  if (isFourSpread) {
+    if (sp.articleSpreadIndex === 2) {
+      // Uppslag II / IV: Morfologiska paradigm & böjning (Sektion 4 vänster, Sektion 5 höger)
+      const leftBody = labels('Paradigm', art.articleId + ' · ' + escapeHome(sec4 ? sec4.title : 'Paradigm'), 'Uppslag II / IV') +
+        '<div class="oi-annotated"><div class="oi-main">' +
+        '<div class="oi-sec-heading">§ 4 · ' + escapeHome(sec4 ? sec4.title : 'Morfologiska paradigm') + '</div>' +
+        renderSectionBlocks(sec4, art.articleId) +
+        '</div>' +
+        '<aside class="oi-gloss"><p><strong>Morfologi</strong><br>Systematisk formöversikt med boktypografiska tabeller.</p></aside>' +
+        '<aside class="oi-synthesis"><p><span class="oi-syn-title">Bredtabeller</span><span class="oi-syn-body">Klicka på ”Fokuserad tabellvy ⤢” för fullskärmsgranskning.</span></p></aside>' +
+        '</div>';
 
-    return page(leftBody, fLeft, '', art.articleId + ' · Paradigm och tabeller') +
-           page(rightBody, fRight, '', art.articleId + ' · Villkor och variation');
+      const rightBody = labels('Mekanism', art.articleId + ' · ' + escapeHome(sec5 ? sec5.title : 'Användningsvillkor'), 'Uppslag II / IV') +
+        '<div class="oi-annotated"><div class="oi-main">' +
+        '<div class="oi-sec-heading">§ 5 · ' + escapeHome(sec5 ? sec5.title : 'Användningsvillkor och mekanismer') + '</div>' +
+        renderSectionBlocks(sec5, art.articleId) +
+        '</div>' +
+        '<aside class="oi-gloss"><p class="oi-slant">Tillämpning</p><p>Strukturella villkor för paradigmet.</p></aside>' +
+        '<aside class="oi-synthesis"><p><span class="oi-syn-title">Restriktioner</span><span class="oi-syn-body">Morfologiska ramar i italienskt språkbruk.</span></p></aside>' +
+        '</div>';
+
+      return page(leftBody, fLeft, '', art.articleId + ' · Paradigm') +
+             page(rightBody, fRight, '', art.articleId + ' · Användningsvillkor');
+    }
+
+    if (sp.articleSpreadIndex === 3) {
+      // Uppslag III / IV: Undantag, restriktioner & sociolingvistisk variation (Sektion 6 vänster, Sektion 7 höger)
+      const leftBody = labels('Restriktioner', art.articleId + ' · ' + escapeHome(sec6 ? sec6.title : 'Undantag'), 'Uppslag III / IV') +
+        '<div class="oi-annotated"><div class="oi-main">' +
+        '<div class="oi-sec-heading">§ 6 · ' + escapeHome(sec6 ? sec6.title : 'Undantag och restriktioner') + '</div>' +
+        renderSectionBlocks(sec6, art.articleId) +
+        '</div>' +
+        '<aside class="oi-gloss"><p class="oi-slant">Undantag</p><p>Asymmetrier och historiska relikter.</p></aside>' +
+        '<aside class="oi-synthesis"><p><span class="oi-syn-title">Restriktioner</span><span class="oi-syn-body">Avvikelser från huvudregeln.</span></p></aside>' +
+        '</div>';
+
+      const rightBody = labels('Variation', art.articleId + ' · ' + escapeHome(sec7 ? sec7.title : 'Sociolingvistisk variation'), 'Uppslag III / IV') +
+        '<div class="oi-annotated"><div class="oi-main">' +
+        '<div class="oi-sec-heading">§ 7 · ' + escapeHome(sec7 ? sec7.title : 'Sociolingvistisk variation') + '</div>' +
+        renderSectionBlocks(sec7, art.articleId) +
+        '</div>' +
+        '<aside class="oi-gloss"><p class="oi-slant">Norm och register</p><p><strong>Neostandard:</strong><br>Levande samtida språkbruk.</p><p><strong>Standard:</strong><br>Traditionell skriftnorm.</p></aside>' +
+        '<aside class="oi-synthesis"><p><span class="oi-syn-title">Variationsaxlar</span><span class="oi-syn-body">Diamesisk och diafasisk variation enligt Berruto (1987).</span></p></aside>' +
+        '</div>';
+
+      return page(leftBody, fLeft, '', art.articleId + ' · Undantag') +
+             page(rightBody, fRight, '', art.articleId + ' · Variation');
+    }
+  } else {
+    if (sp.articleSpreadIndex === 2) {
+      const leftBody = labels('Paradigm', art.articleId + ' · ' + escapeHome(sec4 ? sec4.title : 'Systematik'), 'Uppslag II / III') +
+        '<div class="oi-annotated"><div class="oi-main">' +
+        '<div class="oi-sec-heading">§ 4 · ' + escapeHome(sec4 ? sec4.title : 'Morfologiska paradigm') + '</div>' +
+        renderSectionBlocks(sec4, art.articleId) +
+        '</div>' +
+        '<aside class="oi-gloss"><p><strong>Morfologi</strong><br>Systematisk formöversikt med boktypografiska tabeller.</p></aside>' +
+        '<aside class="oi-synthesis"><p><span class="oi-syn-title">Bredtabeller</span><span class="oi-syn-body">Klicka på ”Fokuserad tabellvy ⤢” för fullskärmsgranskning av samtliga kolumner.</span></p></aside>' +
+        '</div>';
+
+      const rightBody = labels('Restriktioner', art.articleId + ' · Villkor, undantag & variation', 'Norm & bruk') +
+        '<div class="oi-annotated"><div class="oi-main">' +
+        '<div class="oi-sec-heading">§ 5 · ' + escapeHome(sec5 ? sec5.title : 'Användningsvillkor') + '</div>' +
+        renderSectionBlocks(sec5, art.articleId) +
+        '<div class="oi-sec-heading" style="margin-top:14px">§ 6 · ' + escapeHome(sec6 ? sec6.title : 'Undantag och restriktioner') + '</div>' +
+        renderSectionBlocks(sec6, art.articleId) +
+        '<div class="oi-sec-heading" style="margin-top:14px">§ 7 · ' + escapeHome(sec7 ? sec7.title : 'Sociolingvistisk variation') + '</div>' +
+        renderSectionBlocks(sec7, art.articleId) +
+        '</div>' +
+        '<aside class="oi-gloss"><p class="oi-slant">Norm och register</p><p><strong>Neostandard:</strong><br>Levande samtida språkbruk.</p><p><strong>Standard:</strong><br>Traditionell skriftnorm.</p></aside>' +
+        '<aside class="oi-synthesis"><p><span class="oi-syn-title">Variationsaxlar</span><span class="oi-syn-body">Diamesisk (tal/skrift) och diafasisk (formellt/informellt) variation enligt Berruto (1987).</span></p></aside>' +
+        '</div>';
+
+      return page(leftBody, fLeft, '', art.articleId + ' · Paradigm och tabeller') +
+             page(rightBody, fRight, '', art.articleId + ' · Villkor och variation');
+    }
   }
 
   // --- UPPSLAG III: Textanalys, svensk kontrast & övning (L06 + L05) ---
@@ -1220,7 +1272,7 @@ function renderEditionSpread(bookId, spreadIdx) {
     '</ul>';
 
   const rightPageHtml = page(
-    labels('Kontrast', art.articleId + ' · Svensk kontrast, övning & källor', 'Uppslag III / III') +
+    labels('Kontrast', art.articleId + ' · Svensk kontrast, övning & källor', 'Uppslag ' + (isFourSpread ? 'IV / IV' : 'III / III')) +
     '<div class="oi-annotated"><div class="oi-main">' +
     '<div class="oi-sec-heading">§ 8 · ' + escapeHome(sec8 ? sec8.title : 'Svensk kontrast och fallgropar') + '</div>' +
     renderSectionBlocks(sec8, art.articleId) +

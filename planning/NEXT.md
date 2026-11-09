@@ -22,12 +22,21 @@ Arbetet följer den strikta ordningen i [Atgardsplan-till-genomforande-AI.md](fi
      3. `Löpande läsning` (`flow`): 17 CSS px brödtext, semantiskt placerade noter, naturligt flödesdokument.
    - Redaktionell budget för L07-teser: långa regler sätts med anpassad rubrik/tes så varken tesbox eller boksida har något överflöde (0 px overflow).
    - Samtliga fyra reproduktionsfall (`REPRO-01..04`) verifierade och dokumenterade med skärmbilder och DOM-mätningar i headless Chrome.
-5. ⏭️ **Nästa steg (`A4`):**
-   - **`A4` · Gör om sidmanuset efter faktisk text (`F05`, `F07`, `F12–F13`, `F16`):**
-     - Slopa det stela kravet på exakt 3 uppslag / 2 494 sidor.
-     - Paginera dynamiskt efter uppmätt DOM-höjd för artiklar med omfattande tabeller eller långa textmassor.
-     - Bygg automatiserad geometrikontroll i headless Chrome (inklusive ett avsiktligt överflödande negativt testprov som måste lysa rött).
-6. ⏳ **Därefter (`A5` → `A6` → `A7`):**
-   - `A5`: Förenklad läsarkontrollrad, dialogsemantik för tabellvy, säkra kortkommandon, URL-validering, fokusbevarande interaktion och definierad utskrift.
+5. ✅ **`A4` · Gör om sidmanuset efter faktisk text (`F05`, `F07`, `F12–F13`, `F16`):**
+   - Det gamla mekaniska kravet på exakt 3 uppslag / 2 494 sidor är avskaffat.
+   - Dynamisk sidpaginering implementerad i `scripts/build-edition-pagination.js`: artiklar med omfattande morfologiska paradigm eller stora tabeller (t.ex. `IT-VRB-05`, `IT-VRB-11`, `IT-ORT-01`) expanderas till 4 uppslag med dedikerade uppslag för böjningsmönster och restriktioner. Slutligt sidantal beräknat till **1 597 uppslag (3 194 boksidor)** över 14 volymer.
+   - Modulportaler (L04) uppdaterade med exakta dynamiska `startFolio` och `endFolio` för samtliga 396 artiklar.
+   - Automatiserad layoutgeometrimätare byggd i `scripts/validate-layout-geometry.js`:
+     - **Negativt kontrollprov (Rött test):** Avsiktligt överflöde i headless Chrome fångas och underkänns som förväntat (garanterar att mätaren inte är en tyst pass).
+     - **Positiv geometrikontroll (Grönt test):** 13 testsviter över samtliga malltyper och visningskontrakt klarar 0px överflöde, 0 utstickande element och 0 överlappningar.
+     - Mätdata sparade i `content/audit/matdata-geometri-a4.json`, och `qualityStatus.layoutGeometry` är verifierad som `passed`.
+6. ⏭️ **Nästa steg (`A5`):**
+   - **`A5` · Förenkla läsflödet och reparera åtkomligheten (`F21–F27`):**
+     - Rensa läsarkontrollraden under boken (föregående, innehåll, folio och nästa direkt synliga; intern diagnostik och mallknappar till redaktionsläge).
+     - Implementera korrekt tabellpanel med dialogsemantik (`role="dialog"`, `aria-modal="true"`, fokusflytt vid öppning, returfokus vid stängning, Escape-lyssnare och bakgrundslåsning/inert).
+     - Säkra tangentbordsstyrning och förhindra att bläddring triggas vid tangentbordsinmatning i formulärfält.
+     - Validera URL-delningslänkar vid hash-laddning.
+     - Inför inkrementell DOM-uppdatering och definierad utskriftsstil (`@media print`).
+7. ⏳ **Därefter (`A6` → `A7`):**
    - `A6`: Riktad pilot och regressionsmatris vid `320, 375, 768, 1024, 1440, 1920, 2560 px`.
    - `A7`: Fullskanning över hela utgåvan, separat italienskspråklig sakkontroll (`F28`) och slutlig utgivningsrapport.

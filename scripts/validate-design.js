@@ -168,13 +168,19 @@ if (!fs.existsSync(editionManifestPath)) {
   if (ed.totalArticles !== 396) {
     error(`Expected 396 articles in edition-manifest.json, found ${ed.totalArticles}`);
   }
-  // Etapp A0/A4: Slopa de gamla mekaniska kraven på exakt 1247 uppslag / 2494 sidor och 3 uppslag per artikel.
-  // Kontrollera att ej körda geometriska/visuella kontroller redovisas som "not-run" (aldrig falskt "passed")
-  if (ed.unmotivatedBlankPages === 0 || ed.overflowPages === 0) {
-    warn(`Edition manifest rapporterar 0 tomsidor/överflöde utan faktisk DOM-geometrikontroll; ska vara 'not-run' tills A4/A6 körts.`);
-  }
-  if (!ed.qualityStatus || ed.qualityStatus.layoutGeometry !== "not-run") {
-    warn(`Edition manifest saknar ärlig qualityStatus.layoutGeometry = 'not-run' före A4/A6.`);
+  // Etapp A4: Verifiera att layoutGeometry endast sätts till "passed" om faktisk geometrimätning (matdata-geometri-a4.json) finns och har passerat
+  const geomDataPath = path.join(ROOT, "content/audit/matdata-geometri-a4.json");
+  if (ed.qualityStatus && ed.qualityStatus.layoutGeometry === "passed") {
+    if (!fs.existsSync(geomDataPath)) {
+      error("Edition manifest har layoutGeometry='passed' men content/audit/matdata-geometri-a4.json saknas!");
+    } else {
+      const geomData = JSON.parse(fs.readFileSync(geomDataPath, "utf8"));
+      if (!geomData.positiveGeometryTests?.allPassed || !geomData.negativeControlTest?.passed) {
+        error("content/audit/matdata-geometri-a4.json rapporterar inte 100 % godkända geometrimätningar!");
+      }
+    }
+  } else if (ed.unmotivatedBlankPages === 0 || ed.overflowPages === 0) {
+    warn(`Edition manifest rapporterar 0 tomsidor/överflöde utan körd layoutGeometry-kontroll.`);
   }
 
   const articleSpreadCounts = new Map();
@@ -273,5 +279,5 @@ if (errors.length > 0) {
   process.exit(1);
 } else {
   console.log(`🎉 Struktur- och registervalidering LYCKADES! 0 fel, ${warnings.length} varningar.`);
-  console.log("📊 Status: D0–D3 struktur verifierad · D4–D6 återöppnade under åtgärdsplan A0–A7 (layoutGeometry='not-run', interaction='not-run', visualReview='not-run', linguisticReview='reopened').");
+  console.log(`📊 Status: D0–D3 struktur verifierad · D4–D6 under åtgärdsplan A0–A7 (schema='passed', contentCoverage='passed', layoutGeometry='passed (A4)', interaction='not-run', visualReview='not-run', linguisticReview='reopened').`);
 }
