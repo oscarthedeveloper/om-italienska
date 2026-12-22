@@ -123,10 +123,21 @@ const inlineData = value => JSON.stringify(value).replace(/</g, "\\u003c");
 
 const math = require('./formler.cjs')(docTree.articles);
 fs.writeFileSync(path.join(DATA_DIR, 'formler.js'), 'window.OI_MATH = ' + inlineData(math) + ';\n');
+const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="31" fill="#19231e" stroke="#e9e7da" stroke-width="2"/>
+  <g fill="none" stroke="#e9e7da" stroke-width="1.5" opacity=".48">
+    <ellipse cx="32" cy="32" rx="17" ry="30"/>
+    <path d="M2 32h60M7 15Q32 24 57 15M7 49Q32 40 57 49"/>
+  </g>
+  <path fill="#ffc34c" d="M11 18l6-5 5 1 7-5 10 3-2 6-5 1 1 5 7 8 6 1-1 3 10 7-2 3-8-5-3 3 4 4-6 7-3-2 3-6-5-6-7-5-6-11-4-1-5 3zM24 49l12-1-2 9-11-6zM12 35l6-3 1 11-6 2z"/>
+</svg>`;
+fs.writeFileSync(path.join(SITE_DIR, 'favicon.svg'), favicon);
+
 const html = `<!DOCTYPE html>
 <html lang="sv">
 <head>
 <meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Om Italienska · Referensgrammatik</title>
 <style>${css}
