@@ -1,7 +1,7 @@
 {
   "name": "om-italienska",
   "version": "1.2.0",
-  "description": "Om-Italienska — en självständigt författad digital vetenskaplig och pedagogisk referensgrammatik på svenska i ett digitalt bibliotek av levande böcker.",
+  "description": "Svenskspråkig digital referensgrammatik över modern och historisk italienska.",
   "private": true,
   "scripts": {
     "build:canonical": "node scripts/build-canonical-model.js",
@@ -12,12 +12,9 @@
     "validate:content": "node scripts/validate-content.js",
     "validate:canonical": "node scripts/validate-canonical.js",
     "validate:design": "node scripts/validate-design.js",
-    "validate:geometry": "node scripts/validate-layout-geometry.js",
-    "validate:interaction": "node scripts/validate-interaction-a5.js",
-    "validate:pilot": "node scripts/validate-pilot-regression-a6.js",
-    "validate:release": "node scripts/validate-release-a7.js",
-    "validate": "node scripts/validate-content.js && node scripts/validate-canonical.js && node scripts/validate-design.js && node scripts/validate-interaction-a5.js && node scripts/validate-pilot-regression-a6.js && node scripts/validate-release-a7.js",
-    "test": "npm run validate"
+    "validate": "npm run validate:content && npm run validate:canonical && npm run validate:design && npm run validate:workshop",
+    "test": "npm run validate",
+    "validate:workshop": "node scripts/validate-workshop.js"
   },
   "keywords": [
     "italienska",

@@ -1,0 +1,4157 @@
+[
+  {
+    "id": "IT-MET-07-S05-M01",
+    "display": true,
+    "raw": "\\text{Normaliserad frekvens (ipm)} = \\frac{\\text{Absoluta träffar (råfrekvens)}}{\\text{Korpuskärnans totala antal ord}} \\times 1\\,000\\,000"
+  },
+  {
+    "id": "IT-FON-02-S02-Q01",
+    "display": false,
+    "raw": "\\text{/i, e, ɛ, a, ɔ, o, u/}"
+  },
+  {
+    "id": "IT-FON-02-S02-Q01",
+    "display": false,
+    "raw": "\\text{/i, e, a, o, u/}"
+  },
+  {
+    "id": "IT-FON-03-S02-Q01",
+    "display": false,
+    "raw": "\\approx 0"
+  },
+  {
+    "id": "IT-FON-07-S06-M01",
+    "display": true,
+    "raw": "\\text{Halvvokal [j eller w]} + \\text{Full vokalkärna} + \\text{Halvvokal [j]}"
+  },
+  {
+    "id": "IT-FON-12-S02-Q01",
+    "display": false,
+    "raw": "\\text{H}^*\\text{L}\\%"
+  },
+  {
+    "id": "IT-FON-12-S02-Q01",
+    "display": false,
+    "raw": "\\text{L}^*\\text{H}\\%"
+  },
+  {
+    "id": "IT-FON-12-S10-L01",
+    "display": false,
+    "raw": "\\text{L}^*\\text{H}\\%"
+  },
+  {
+    "id": "IT-FON-13-S04-P01",
+    "display": false,
+    "raw": "\\approx 0"
+  },
+  {
+    "id": "IT-ORT-01-S02-Q01",
+    "display": false,
+    "raw": "\\text{A, B, C, D, E, F, G, H, I, L, M, N, O, P, Q, R, S, T, U, V, Z}"
+  },
+  {
+    "id": "IT-ORT-05-S04-M01",
+    "display": true,
+    "raw": "\\mathbf{Q} + \\mathbf{U} + \\mathbf{Vokal} \\quad (\\text{a, e, i, o})"
+  },
+  {
+    "id": "IT-ORT-05-S06-M01",
+    "display": true,
+    "raw": "\\mathbf{C} + \\mathbf{Q} + \\mathbf{U} + \\mathbf{Vokal} \\quad = \\quad \\mathbf{[kkw]}"
+  },
+  {
+    "id": "IT-ORT-08-S02-Q01",
+    "display": false,
+    "raw": "\\text{dà, dì, è, là, lì, né, sé, sì, tè}"
+  },
+  {
+    "id": "IT-ORT-08-S02-Q01",
+    "display": false,
+    "raw": "\\text{fa, va, sa, sto, sta, do, re, tre, blu, su, fu}"
+  },
+  {
+    "id": "IT-ART-05-S05-Q01",
+    "display": false,
+    "raw": "\\approx"
+  },
+  {
+    "id": "IT-ADJ-01-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Il simpatico professore indossava una camicia blu e scarpe eleganti, circondato da studenti entusiasti.}}"
+  },
+  {
+    "id": "IT-ADJ-02-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Il celebre scrittore è rimasto silenzioso durante la cena, ma ha lasciato la stanza soddisfatto.}}"
+  },
+  {
+    "id": "IT-ADJ-03-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{\\textbf{Exempel A (efterställt):}} \\quad & \\textit{Gli operai qualificati hanno scioperato ieri.} \\\\\n\\text{\\textbf{Exempel B (föranställt):}} \\quad & \\textit{I qualificati operai hanno scioperato ieri.}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-ADJ-04-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Garibaldi fu un grande uomo della storia italiana, ma visse a lungo come un uomo povero a Caprera.}}"
+  },
+  {
+    "id": "IT-ADJ-05-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Che bel ragazzo e che bello spettacolo! Hanno fatto un buon lavoro e hanno visitato San Pietro e Sant'Angelo.}}"
+  },
+  {
+    "id": "IT-ADJ-06-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Il governo ha approvato un importante decreto presidenziale per fronteggiare la grave crisi energetica.}}"
+  },
+  {
+    "id": "IT-ADJ-06-S03-L02",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-ADJ-06-S03-L02",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-ADJ-07-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Luca è più alto di suo fratello, ma in realtà è più pigro che incapace, e trascorre più tempo al computer che sui libri.}}"
+  },
+  {
+    "id": "IT-ADJ-08-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Roma è la città più affascinante d'Italia, ed è una meta ricchissima di monumenti celeberrimi.}}"
+  },
+  {
+    "id": "IT-ADJ-09-S02-Q01",
+    "display": false,
+    "raw": "\\sim"
+  },
+  {
+    "id": "IT-ADJ-09-S02-Q01",
+    "display": false,
+    "raw": "\\sim"
+  },
+  {
+    "id": "IT-ADJ-09-S02-Q01",
+    "display": false,
+    "raw": "\\sim"
+  },
+  {
+    "id": "IT-ADJ-09-S02-Q01",
+    "display": false,
+    "raw": "\\sim"
+  },
+  {
+    "id": "IT-ADJ-09-S02-Q01",
+    "display": false,
+    "raw": "\\sim"
+  },
+  {
+    "id": "IT-ADJ-09-S02-Q01",
+    "display": false,
+    "raw": "\\sim"
+  },
+  {
+    "id": "IT-ADJ-09-S02-Q01",
+    "display": false,
+    "raw": "\\sim"
+  },
+  {
+    "id": "IT-ADJ-09-S02-Q01",
+    "display": false,
+    "raw": "\\sim"
+  },
+  {
+    "id": "IT-ADJ-09-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Mio fratello maggiore ha acquistato una casa più grande della mia, spendendo una somma minima per i lavori.}}"
+  },
+  {
+    "id": "IT-ADJ-10-S02-Q01",
+    "display": false,
+    "raw": "\\text{[AP Adjektiv + Preposition + Nominalfras / Infinitiv / Bisats]}"
+  },
+  {
+    "id": "IT-ADJ-10-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Il professore era fiero dei suoi studenti, abile nell'insegnamento e sempre pronto ad ascoltare ogni dubbio.}}"
+  },
+  {
+    "id": "IT-ADJ-11-S02-Q01",
+    "display": false,
+    "raw": "\\text{Substantiv} → \\text{1. Relationellt} → \\text{2. Restriktivt (Färg/Form/Nationalitet)} → \\text{3. Kvalificerande}"
+  },
+  {
+    "id": "IT-ADJ-11-S02-Q01",
+    "display": false,
+    "raw": "\\text{[Föranställt värderande adjektiv] + Substantiv + [Efterställt restriktivt adjektiv]}"
+  },
+  {
+    "id": "IT-ADJ-11-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Il museo espone una preziosa collezione archeologica romana recentemente restaurata.}}"
+  },
+  {
+    "id": "IT-ADJ-12-S02-Q01",
+    "display": false,
+    "raw": "\\textbf{il} + \\text{Adjektiv i maskulinum singular} = \\text{Abstrakt essens (\"det ...-a\")}"
+  },
+  {
+    "id": "IT-ADJ-12-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Il bello di questa discussione è che i giovani hanno ascoltato i saggi, scegliendo la proposta più saggia tra quelle presentate.}}"
+  },
+  {
+    "id": "IT-ADJ-12-S09-P01",
+    "display": false,
+    "raw": "\\kappa\\alpha\\lambda\\grave{o}\\varsigma\\ \\kappa\\alpha\\grave{\\iota}\\ \\grave{\\alpha}\\gamma\\alpha\\theta\\acute{o}\\varsigma"
+  },
+  {
+    "id": "IT-DET-02-S03-L01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-DET-12-S02-Q01",
+    "display": false,
+    "raw": "\\text{Pre-det} \\longrightarrow \\text{Central Det} \\longrightarrow \\text{Possessiv} \\longrightarrow \\text{Räkneord} \\longrightarrow \\text{Kvantor/Altro} \\longrightarrow \\text{Adjektiv} \\longrightarrow \\text{Substantiv}"
+  },
+  {
+    "id": "IT-DET-12-S06-L02",
+    "display": false,
+    "raw": "\\neg \\forall"
+  },
+  {
+    "id": "IT-DET-12-S06-L02",
+    "display": false,
+    "raw": "\\forall \\neg"
+  },
+  {
+    "id": "IT-DET-12-S06-L03",
+    "display": false,
+    "raw": "\\neg \\forall"
+  },
+  {
+    "id": "IT-DET-12-S06-L03",
+    "display": false,
+    "raw": "\\forall \\neg"
+  },
+  {
+    "id": "IT-PRO-01-S02-Q01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-PRO-01-S03-L01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "j \\neq i"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-11-S02-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-11-S03-L01",
+    "display": false,
+    "raw": "\\text{PRO}_j"
+  },
+  {
+    "id": "IT-PRO-11-S06-L01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-11-S06-L01",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-PRO-11-S06-L01",
+    "display": false,
+    "raw": "_{i/j/k}"
+  },
+  {
+    "id": "IT-PRO-11-S06-L01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-11-S06-L01",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-PRO-11-S06-L01",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-PRO-12-S01-P05",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-PRO-12-S02-Q01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-PRO-12-S02-Q01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-PRO-12-S02-Q01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-PRO-12-S02-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-PRO-12-S02-Q01",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-PRO-12-S02-Q01",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-PRO-12-S02-Q01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-PRO-12-S03-L01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-PRO-12-S03-L01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-PRO-12-S07-P01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-PRO-12-S07-P01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-PRO-12-S10-L01",
+    "display": false,
+    "raw": "\\varnothing"
+  },
+  {
+    "id": "IT-CLI-02-S02-Q01",
+    "display": false,
+    "raw": "\\text{Dativ (indirekt)} + \\text{Ackusativ (direkt) / Ne}"
+  },
+  {
+    "id": "IT-CLI-02-S02-Q01",
+    "display": false,
+    "raw": "i → e"
+  },
+  {
+    "id": "IT-CLI-03-S02-Q01",
+    "display": false,
+    "raw": "\\text{mi} → \\textbf{me} \\quad \\text{ti} → \\textbf{te} \\quad \\text{si} → \\textbf{se} \\quad \\text{ci} → \\textbf{ce} \\quad \\text{vi} → \\textbf{ve}"
+  },
+  {
+    "id": "IT-CLI-03-S02-Q01",
+    "display": false,
+    "raw": "\\textbf{glielo} \\quad \\textbf{gliela} \\quad \\textbf{glieli} \\quad \\textbf{gliele} \\quad \\textbf{gliene}"
+  },
+  {
+    "id": "IT-CLI-07-S02-Q01",
+    "display": false,
+    "raw": "\\text{ne} + \\text{avere} + \\text{particip i rätt genus/numerus (-o, -a, -i, -e)} + \\text{kvantitet}"
+  },
+  {
+    "id": "IT-CLI-09-S02-L01",
+    "display": false,
+    "raw": "\\text{ci} + \\text{ne} \\longrightarrow \\mathbf{ce\\ ne}"
+  },
+  {
+    "id": "IT-CLI-09-S02-L01",
+    "display": false,
+    "raw": "\\text{ce ne} + \\text{è} \\longrightarrow \\mathbf{ce\\ n'\\grave{e}}"
+  },
+  {
+    "id": "IT-CLI-09-S02-L01",
+    "display": false,
+    "raw": "\\text{ce ne sono}\\quad (\\text{aldrig } *\\text{ce n'sono})"
+  },
+  {
+    "id": "IT-CLI-09-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Non\\ andare\\ in\\ cantina:\\ ce\\ ne\\ sono\\ gi\\grave{a}\\ troppe\\ di\\ bottiglie\\ quass\\grave{u}.}"
+  },
+  {
+    "id": "IT-CLI-10-S01-M01",
+    "display": true,
+    "raw": "\\mathbf{da' + mi \\longrightarrow dammi}"
+  },
+  {
+    "id": "IT-CLI-10-S01-M02",
+    "display": true,
+    "raw": "\\mathbf{fa' + lo \\longrightarrow fallo}"
+  },
+  {
+    "id": "IT-CLI-10-S01-M03",
+    "display": true,
+    "raw": "\\mathbf{di' + mi \\longrightarrow dimmi}"
+  },
+  {
+    "id": "IT-CLI-10-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Dammelo\\ subito,\\ per\\ favore,\\ e\\ dimmi\\ dove\\ l'hai\\ trovato.}"
+  },
+  {
+    "id": "IT-CLI-11-S02-L01",
+    "display": false,
+    "raw": "\\text{ausiliare} = \\mathbf{essere}"
+  },
+  {
+    "id": "IT-CLI-11-S02-L01",
+    "display": false,
+    "raw": "\\text{Io (man)}:\\quad \\text{Me la sono } \\mathbf{cavata}\\quad (\\text{aldrig } *\\text{cavato})"
+  },
+  {
+    "id": "IT-CLI-11-S02-L01",
+    "display": false,
+    "raw": "\\text{Noi (män)}:\\quad \\text{Ce la siamo } \\mathbf{cavata}\\quad (\\text{aldrig } *\\text{cavati})"
+  },
+  {
+    "id": "IT-CLI-11-S02-L01",
+    "display": false,
+    "raw": "\\text{Lui se n'\\grave{e} } \\mathbf{andato},\\quad \\text{Lei se n'\\grave{e} } \\mathbf{andata},\\quad \\text{Loro se ne sono } \\mathbf{andati/andate}"
+  },
+  {
+    "id": "IT-CLI-11-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Non\\ prendertela\\ per\\ cos\\grave{i}\\ poco:\\ capita\\ a\\ tutti\\ di\\ sbagliare.}"
+  },
+  {
+    "id": "IT-CLI-11-S06-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-CLI-11-S06-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-CLI-11-S06-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-CLI-11-S06-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-CLI-11-S06-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-CLI-12-S01-M01",
+    "display": true,
+    "raw": "\\mathbf{Mi\\ bevo\\ una\\ birra.}"
+  },
+  {
+    "id": "IT-CLI-12-S01-M02",
+    "display": true,
+    "raw": "\\mathbf{Non\\ mi\\ fare\\ tardi!}"
+  },
+  {
+    "id": "IT-CLI-12-S02-L01",
+    "display": false,
+    "raw": "\\text{Mi bevo una birra} \\iff \\text{Bevo una birra}"
+  },
+  {
+    "id": "IT-CLI-12-S02-L01",
+    "display": false,
+    "raw": "\\text{Ho mangiato una mela} \\longrightarrow \\mathbf{Mi\\ sono\\ mangiato\\ una\\ mela}"
+  },
+  {
+    "id": "IT-CLI-12-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Stasera\\ mi\\ guardo\\ una\\ bella\\ partita\\ in\\ televisione.}"
+  },
+  {
+    "id": "IT-CLI-13-S01-M01",
+    "display": true,
+    "raw": "\\text{Mario compra il giornale.}"
+  },
+  {
+    "id": "IT-CLI-13-S01-M02",
+    "display": true,
+    "raw": "\\mathbf{Il\\ giornale,\\ lo\\ compra\\ Mario.}"
+  },
+  {
+    "id": "IT-CLI-13-S01-M03",
+    "display": true,
+    "raw": "\\mathbf{Lo\\ compra\\ Mario,\\ il\\ giornale.}"
+  },
+  {
+    "id": "IT-CLI-13-S02-L01",
+    "display": false,
+    "raw": "\\text{[Objekt]}_i \\text{, } [\\mathbf{clitico}_i + \\text{Verb}] \\dots"
+  },
+  {
+    "id": "IT-CLI-13-S02-L01",
+    "display": false,
+    "raw": "\\text{Di mele, }\\mathbf{ne}\\text{ ho comprate tre.}"
+  },
+  {
+    "id": "IT-CLI-13-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{L'}\\text{ho gi\\grave{a} letta, la tua lettera.}"
+  },
+  {
+    "id": "IT-CLI-13-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Quel\\ romanzo,\\ l'ho\\ letto\\ durante\\ le\\ vacanze\\ estive.}"
+  },
+  {
+    "id": "IT-CLI-14-S01-M01",
+    "display": true,
+    "raw": "\\text{Me lo dici.}\\quad (\\text{\"Du säger det till mig.\"})"
+  },
+  {
+    "id": "IT-CLI-14-S01-M02",
+    "display": true,
+    "raw": "\\mathbf{Non\\ me\\ lo\\ dici.}"
+  },
+  {
+    "id": "IT-CLI-14-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{non} + \\text{klitika / kluster} + \\text{finit verb}"
+  },
+  {
+    "id": "IT-CLI-14-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Non\\ lo\\ fare!}"
+  },
+  {
+    "id": "IT-CLI-14-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Non\\ farlo!}"
+  },
+  {
+    "id": "IT-CLI-14-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Non\\ te\\ lo\\ posso\\ dire.}"
+  },
+  {
+    "id": "IT-CLI-14-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Non\\ posso\\ dirtelo.}"
+  },
+  {
+    "id": "IT-CLI-14-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Non\\ glielo\\ ha\\ mai\\ detto\\ nessuno.}"
+  },
+  {
+    "id": "IT-CLI-14-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Non\\ te\\ lo\\ posso\\ rivelare\\ fino\\ a\\ domani.}"
+  },
+  {
+    "id": "IT-CLI-15-S02-L01",
+    "display": false,
+    "raw": "\\text{*}\\mathbf{lo\\ e\\ la\\ vedo}\\quad (\\text{Ogrammatiskt})"
+  },
+  {
+    "id": "IT-CLI-15-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Vedo\\ lui\\ e\\ lei.}"
+  },
+  {
+    "id": "IT-CLI-15-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Lo\\ vedo\\ e\\ la\\ vedo.}"
+  },
+  {
+    "id": "IT-CLI-15-S02-L01",
+    "display": false,
+    "raw": "\\text{— Chi hai salutato? — }\\mathbf{Lei.}\\quad (\\text{aldrig } *\\mathbf{La})"
+  },
+  {
+    "id": "IT-CLI-15-S02-L01",
+    "display": false,
+    "raw": "\\text{*}\\mathbf{Ti\\ sempre\\ penso}\\longrightarrow \\mathbf{Ti\\ penso\\ sempre}\\quad (\\text{eller }\\mathbf{Penso\\ sempre\\ a\\ te})"
+  },
+  {
+    "id": "IT-CLI-15-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Vedo\\ lui\\ e\\ lei\\ ogni\\ mattina\\ al\\ bar.}"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{ci\\ penso}"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{ci\\ credo}"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{ci\\ vado}"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{ne\\ parlo}"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{ne\\ ho\\ paura}"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{ne\\ vengo}"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\text{\"Jag vet inte\"} \\longrightarrow \\mathbf{Non\\ lo\\ so}\\quad (\\text{aldrig } *\\mathbf{Non\\ so})"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\text{\"Jag sa ju det\"} \\longrightarrow \\mathbf{Te\\ l'avevo\\ detto}"
+  },
+  {
+    "id": "IT-CLI-16-S02-L01",
+    "display": false,
+    "raw": "\\text{\"De älskar varandra\"} \\longrightarrow \\mathbf{Si\\ amano\\ (a\\ vicenda)}"
+  },
+  {
+    "id": "IT-CLI-16-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Conosco\\ bene\\ quel\\ ristorante:\\ ci\\ vado\\ spesso\\ e\\ ne\\ conosco\\ il\\ proprietario.}"
+  },
+  {
+    "id": "IT-NUM-01-S02-L01",
+    "display": false,
+    "raw": "\\text{venti} + \\text{uno} \\longrightarrow \\mathbf{ventuno}"
+  },
+  {
+    "id": "IT-NUM-01-S02-L01",
+    "display": false,
+    "raw": "\\text{trenta} + \\text{otto} \\longrightarrow \\mathbf{trentotto}"
+  },
+  {
+    "id": "IT-NUM-01-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{ventitr\\acute{e}},\\quad \\mathbf{trentatr\\acute{e}},\\quad \\mathbf{centotr\\acute{e}},\\quad \\mathbf{milletr\\acute{e}}"
+  },
+  {
+    "id": "IT-NUM-01-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Quel\\ professore\\ ha\\ ventuno\\ anni\\ di\\ servizio\\ e\\ ventotto\\ pubblicazioni\\ all'attivo.}"
+  },
+  {
+    "id": "IT-NUM-02-S02-L01",
+    "display": false,
+    "raw": "\\text{undici} \\longrightarrow \\mathbf{undicesimo}"
+  },
+  {
+    "id": "IT-NUM-02-S02-L01",
+    "display": false,
+    "raw": "\\text{venti} \\longrightarrow \\mathbf{ventesimo}"
+  },
+  {
+    "id": "IT-NUM-02-S02-L01",
+    "display": false,
+    "raw": "\\text{cento} \\longrightarrow \\mathbf{centesimo}"
+  },
+  {
+    "id": "IT-NUM-02-S02-L01",
+    "display": false,
+    "raw": "\\text{mille} \\longrightarrow \\mathbf{millesimo}"
+  },
+  {
+    "id": "IT-NUM-02-S02-L01",
+    "display": false,
+    "raw": "\\text{ventitré} \\longrightarrow \\mathbf{ventitreesimo}\\quad (\\text{inte } *\\text{ventitresimo})"
+  },
+  {
+    "id": "IT-NUM-02-S02-L01",
+    "display": false,
+    "raw": "\\text{ventisei} \\longrightarrow \\mathbf{ventiseiesimo}"
+  },
+  {
+    "id": "IT-NUM-02-S02-L01",
+    "display": false,
+    "raw": "\\text{Luigi XIV} \\longrightarrow \\text{Luigi quattordicesimo}"
+  },
+  {
+    "id": "IT-NUM-02-S02-L01",
+    "display": false,
+    "raw": "\\text{Benedetto XVI} \\longrightarrow \\text{Benedetto sedicesimo}"
+  },
+  {
+    "id": "IT-NUM-02-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Questa\\ \\grave{e}\\ la\\ prima\\ volta\\ che\\ visito\\ Roma,\\ ed\\ \\grave{e}\\ la\\ seconda\\ tappa\\ del\\ mio\\ viaggio.}"
+  },
+  {
+    "id": "IT-NUM-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{la\\ met\\grave{a}\\ della\\ torta}"
+  },
+  {
+    "id": "IT-NUM-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{un\\ mezzo\\ chilo}"
+  },
+  {
+    "id": "IT-NUM-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{mezza\\ mela}"
+  },
+  {
+    "id": "IT-NUM-03-S02-L01",
+    "display": false,
+    "raw": "3,5 \\longrightarrow \\mathbf{tre\\ virgola\\ cinque}"
+  },
+  {
+    "id": "IT-NUM-03-S02-L01",
+    "display": false,
+    "raw": "0,75 \\longrightarrow \\mathbf{zero\\ virgola\\ settantacinque}"
+  },
+  {
+    "id": "IT-NUM-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{il\\ dieci\\ per\\ cento},\\quad \\mathbf{l'otto\\ per\\ cento}"
+  },
+  {
+    "id": "IT-NUM-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Il\\ venti\\ per\\ cento\\ degli\\ studenti\\ hanno\\ superato\\ l'esame.}"
+  },
+  {
+    "id": "IT-NUM-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Il\\ dieci\\ per\\ cento\\ \\grave{e}\\ sufficiente.}"
+  },
+  {
+    "id": "IT-NUM-03-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{I\\ due\\ terzi\\ dell'assemblea\\ hanno\\ approvato\\ la\\ mozione\\ a\\ maggioranza.}"
+  },
+  {
+    "id": "IT-NUM-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{\\grave{E}\\ l'una}\\quad (\\text{feminin singular med eliderad artikel } l')"
+  },
+  {
+    "id": "IT-NUM-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Sono\\ le\\ [tal]}\\quad (\\text{feminin plural } le\\text{; pluralt verb } sono)"
+  },
+  {
+    "id": "IT-NUM-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{\\grave{E}\\ mezzogiorno},\\quad \\mathbf{\\grave{E}\\ mezzanotte}\\quad (\\text{singularis utan artikel})"
+  },
+  {
+    "id": "IT-NUM-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{alle\\ [tal]}\\quad (\\text{alle tre, alle otto e mezza})"
+  },
+  {
+    "id": "IT-NUM-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{all'una}\\quad (\\text{all'una in punto})"
+  },
+  {
+    "id": "IT-NUM-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{a\\ mezzogiorno},\\quad \\mathbf{a\\ mezzanotte}\\quad (\\text{enkel preposition } a)"
+  },
+  {
+    "id": "IT-NUM-04-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Che\\ ore\\ sono?\\ —\\ Sono\\ le\\ tre\\ in\\ punto,\\ ma\\ sembra\\ gi\\grave{a}\\ sera.}"
+  },
+  {
+    "id": "IT-NUM-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{il\\ due\\ maggio},\\quad \\mathbf{il\\ quindici\\ agosto},\\quad \\mathbf{il\\ trentuno\\ dicembre}"
+  },
+  {
+    "id": "IT-NUM-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{l'otto\\ marzo},\\quad \\mathbf{l'undici\\ settembre}"
+  },
+  {
+    "id": "IT-NUM-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{il\\ primo\\ gennaio},\\quad \\mathbf{il\\ primo\\ maggio}"
+  },
+  {
+    "id": "IT-NUM-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{nel\\ 1492},\\quad \\mathbf{nel\\ 2026},\\quad \\mathbf{nel\\ 1945}"
+  },
+  {
+    "id": "IT-NUM-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{nell'800},\\quad \\mathbf{nell'anno\\ mille}"
+  },
+  {
+    "id": "IT-NUM-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{il\\ ventesimo\\ secolo}"
+  },
+  {
+    "id": "IT-NUM-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{il\\ ventunesimo\\ secolo}"
+  },
+  {
+    "id": "IT-NUM-05-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{La\\ festa\\ dei\\ lavoratori\\ si\\ celebra\\ il\\ primo\\ maggio,\\ non\\ il\\ due.}"
+  },
+  {
+    "id": "IT-NUM-06-S02-L01",
+    "display": false,
+    "raw": "\\text{tre} + \\text{metri} \\longrightarrow \\mathbf{tre\\ metri}"
+  },
+  {
+    "id": "IT-NUM-06-S02-L01",
+    "display": false,
+    "raw": "\\text{cinque} + \\text{chili} \\longrightarrow \\mathbf{cinque\\ chili}"
+  },
+  {
+    "id": "IT-NUM-06-S02-L01",
+    "display": false,
+    "raw": "\\text{due} + \\text{litri} \\longrightarrow \\mathbf{due\\ litri}"
+  },
+  {
+    "id": "IT-NUM-06-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{un\\ chilo\\ di\\ pane},\\quad \\mathbf{due\\ litri\\ di\\ latte},\\quad \\mathbf{tre\\ metri\\ di\\ stoffa}"
+  },
+  {
+    "id": "IT-NUM-06-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{un\\ euro},\\quad \\mathbf{due\\ euro},\\quad \\mathbf{cento\\ euro}\\quad (\\text{aldrig } *\\mathbf{euri})"
+  },
+  {
+    "id": "IT-NUM-06-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{un\\ centesimo},\\quad \\mathbf{cinquanta\\ centesimi}"
+  },
+  {
+    "id": "IT-NUM-06-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{alto\\ un\\ metro\\ e\\ ottanta},\\quad \\mathbf{lungo\\ tre\\ metri}"
+  },
+  {
+    "id": "IT-NUM-06-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{una\\ profondit\\grave{a}\\ di\\ due\\ metri},\\quad \\mathbf{largo\\ di\\ due\\ metri}"
+  },
+  {
+    "id": "IT-NUM-06-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Ho\\ comprato\\ tre\\ chili\\ di\\ mele\\ e\\ due\\ litri\\ di\\ latte\\ fresco.}"
+  },
+  {
+    "id": "IT-NUM-07-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-NUM-07-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{due\\ paia}"
+  },
+  {
+    "id": "IT-NUM-07-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-NUM-07-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{due\\ centinaia}"
+  },
+  {
+    "id": "IT-NUM-07-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-NUM-07-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{due\\ migliaia}"
+  },
+  {
+    "id": "IT-NUM-07-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{un\\ paio\\ di\\ scarpe},\\quad \\mathbf{una\\ dozzina\\ di\\ uova},\\quad \\mathbf{migliaia\\ di\\ persone}"
+  },
+  {
+    "id": "IT-NUM-07-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Migliaia\\ di\\ cittadini\\ sono\\ scesi\\ in\\ piazza\\ per\\ protestare.}"
+  },
+  {
+    "id": "IT-NUM-08-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Det} + (\\mathbf{Poss}) + \\mathbf{Num} + \\mathbf{Substantiv}"
+  },
+  {
+    "id": "IT-NUM-08-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{camera\\ ventidue},\\quad \\mathbf{binario\\ tre},\\quad \\mathbf{gruppo\\ quattro}"
+  },
+  {
+    "id": "IT-NUM-08-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{il\\ sette},\\quad \\mathbf{l'otto},\\quad \\mathbf{l'undici},\\quad \\mathbf{lo\\ zero}"
+  },
+  {
+    "id": "IT-NUM-08-S02-L01",
+    "display": false,
+    "raw": "\\text{Quante mele hai mangiato?}\\longrightarrow \\mathbf{Ne\\ ho\\ mangiate\\ tre.}\\quad (\\text{inte } *\\mathbf{mangiato})"
+  },
+  {
+    "id": "IT-NUM-08-S02-L01",
+    "display": false,
+    "raw": "\\text{Quanti libri hai letto?}\\longrightarrow \\mathbf{Ne\\ ho\\ letti\\ tre.}\\quad (\\text{inte } *\\mathbf{letto})"
+  },
+  {
+    "id": "IT-NUM-08-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{I\\ miei\\ tre\\ fratelli\\ vivono\\ tutti\\ all'estero.}"
+  },
+  {
+    "id": "IT-VRB-01-S04-M01",
+    "display": true,
+    "raw": "\\text{Verbform} = \\text{Rot (radice)} + \\text{Temavokal (vocale tematica)} + \\text{Böjningsändelse (desinenza)}"
+  },
+  {
+    "id": "IT-VRB-02-S02-Q01",
+    "display": false,
+    "raw": "a → e"
+  },
+  {
+    "id": "IT-VRB-02-S06-L01",
+    "display": false,
+    "raw": "ar → er"
+  },
+  {
+    "id": "IT-VRB-08-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Oggi non posso uscire perché devo rimanere a casa per aspettare Mario.}}"
+  },
+  {
+    "id": "IT-VRB-09-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Quando tu cerchi le chiavi, lui si siede e invia i messaggi con calma.}}"
+  },
+  {
+    "id": "IT-VRB-10-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Nel 1300 Dante scrisse i primi canti, e quando noi leggemmo quei versi ne comprendemmo la grandezza.}}"
+  },
+  {
+    "id": "IT-VRB-11-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Abbiamo trovato un documento scritto a mano con inchiostro indelebile, rimasto nascosto per secoli.}}"
+  },
+  {
+    "id": "IT-VRB-12-S02-Q01",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-VRB-12-S02-Q01",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-VRB-12-S02-Q01",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-VRB-12-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Mentre la questione verteva su dettagli tecnici, il cielo si oscurò e cominciò a piovere a dirotto.}}"
+  },
+  {
+    "id": "IT-VRB-13-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Stamattina Chiara si è svegliata presto, si è lavata il viso e si è accorta che era tardi.}}"
+  },
+  {
+    "id": "IT-VRB-14-S02-Q01",
+    "display": false,
+    "raw": "\\text{Finit hjälpverb (\\textit{essere} eller \\textit{avere})} + \\text{Participio passato}"
+  },
+  {
+    "id": "IT-VRB-14-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Quando Maria è arrivata a casa, Luca aveva già preparato la cena e le ha offerto il vino che aveva comprato.}}"
+  },
+  {
+    "id": "IT-VRB-15-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{\\textbf{Post A (intransitiv):}} \\quad & \\textit{Il treno è salito in montagna.} \\quad (\\text{aux: essere, valens: bivalent intransitiv}) \\\\\n\\text{\\textbf{Post B (transitiv):}} \\quad & \\textit{Mario ha salito le scale.} \\quad (\\text{aux: avere, valens: bivalent transitiv})\n\\end{aligned}"
+  },
+  {
+    "id": "IT-VRB-16-S02-Q01",
+    "display": false,
+    "raw": "\\textbf{-ei, -esti, -ebbe, -emmo, -este, -ebbero}"
+  },
+  {
+    "id": "IT-VRB-16-S03-M01",
+    "display": true,
+    "raw": "\\text{\\textit{Se avessi saputo che saresti venuto prima, ti avrei aspettato leggendo un libro in biblioteca.}}"
+  },
+  {
+    "id": "IT-AUX-01-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-AUX-01-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Ho\\ letto}\\text{ il libro},\\quad \\mathbf{Abbiamo\\ visto}\\text{ un film}"
+  },
+  {
+    "id": "IT-AUX-01-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-AUX-01-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-AUX-01-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Ho\\ camminato},\\quad \\mathbf{Ha\\ dormito}\\text{ bene}"
+  },
+  {
+    "id": "IT-AUX-01-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-AUX-01-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Sono\\ arrivato},\\quad \\mathbf{\\grave{E}\\ morta}"
+  },
+  {
+    "id": "IT-AUX-01-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-AUX-01-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Mi\\ sono\\ alzato},\\quad \\mathbf{Si\\ sono\\ parlati},\\quad \\mathbf{Ci\\ siamo\\ accorti}"
+  },
+  {
+    "id": "IT-AUX-01-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-AUX-01-S02-L01",
+    "display": false,
+    "raw": "\\text{Il libro }\\mathbf{\\grave{e}\\ stato\\ letto}\\text{ da tutti.}"
+  },
+  {
+    "id": "IT-AUX-01-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Marta\\ ha\\ camminato\\ a\\ lungo\\ nel\\ parco,\\ poi\\ \\grave{e}\\ tornata\\ a\\ casa\\ prima\\ di\\ sera.}"
+  },
+  {
+    "id": "IT-AUX-02-S02-L01",
+    "display": false,
+    "raw": "\\text{Transitivt objekt:}\\quad \\text{Ho comprato tre libri}\\longrightarrow \\mathbf{Ne\\ ho\\ comprati\\ tre.}"
+  },
+  {
+    "id": "IT-AUX-02-S02-L01",
+    "display": false,
+    "raw": "\\text{Inackusativt subjekt:}\\quad \\text{Sono arrivati tre treni}\\longrightarrow \\mathbf{Ne\\ sono\\ arrivati\\ tre.}"
+  },
+  {
+    "id": "IT-AUX-02-S02-L01",
+    "display": false,
+    "raw": "\\text{Inergativt subjekt:}\\quad \\text{Hanno parlato tre professori}\\longrightarrow *\\mathbf{Ne\\ hanno\\ parlato\\ tre.}"
+  },
+  {
+    "id": "IT-AUX-02-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{I\\ treni\\ arrivati\\ in\\ ritardo}"
+  },
+  {
+    "id": "IT-AUX-02-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Alla\\ stazione\\ ne\\ sono\\ arrivati\\ tre\\ di\\ treni\\ in\\ ritardo.}"
+  },
+  {
+    "id": "IT-AUX-03-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-AUX-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Ho\\ corso}\\text{ a lungo},\\quad \\mathbf{L'uccello\\ ha\\ volato}\\text{ nel cielo}"
+  },
+  {
+    "id": "IT-AUX-03-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-AUX-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Sono\\ corso}\\text{ a casa},\\quad \\mathbf{L'uccello\\ \\grave{e}\\ volato}\\text{ via dal nido}"
+  },
+  {
+    "id": "IT-AUX-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{\\grave{E}\\ piovuto}\\quad \\iff\\quad \\mathbf{Ha\\ piovuto}"
+  },
+  {
+    "id": "IT-AUX-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{\\grave{E}\\ nevicato}\\quad \\iff\\quad \\mathbf{Ha\\ nevicato}"
+  },
+  {
+    "id": "IT-AUX-03-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-AUX-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Ha\\ salito}\\text{ le scale},\\quad \\mathbf{Ha\\ cambiato}\\text{ idea},\\quad \\mathbf{Ha\\ finito}\\text{ il libro}"
+  },
+  {
+    "id": "IT-AUX-03-S02-L01",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-AUX-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{\\grave{E}\\ salito}\\text{ in soffitta},\\quad \\mathbf{\\grave{E}\\ cambiato}\\text{ molto},\\quad \\text{La lezione }\\mathbf{\\grave{e}\\ finita}"
+  },
+  {
+    "id": "IT-AUX-03-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Marco\\ ha\\ corso\\ per\\ un'ora\\ intera,\\ poi\\ \\grave{e}\\ corso\\ all'ospedale\\ per\\ un'emergenza.}"
+  },
+  {
+    "id": "IT-AUX-04-S02-L01",
+    "display": false,
+    "raw": "\\text{infinito con avere}\\longrightarrow \\mathbf{ha\\ potuto\\ leggere}"
+  },
+  {
+    "id": "IT-AUX-04-S02-L01",
+    "display": false,
+    "raw": "\\text{infinito con essere}\\longrightarrow \\mathbf{\\grave{e}\\ dovuto\\ partire},\\quad \\mathbf{sono\\ voluti\\ andare}"
+  },
+  {
+    "id": "IT-AUX-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{\\grave{E}\\ dovuto\\ partire}\\quad \\iff\\quad \\mathbf{Ha\\ dovuto\\ partire}"
+  },
+  {
+    "id": "IT-AUX-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{\\grave{E}\\ voluta\\ venire}\\quad \\iff\\quad \\mathbf{Ha\\ voluto\\ venire}"
+  },
+  {
+    "id": "IT-AUX-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Ci\\ \\grave{e}\\ dovuto\\ andare}\\quad (\\text{aldrig } *\\mathbf{Ci\\ ha\\ dovuto\\ andare})"
+  },
+  {
+    "id": "IT-AUX-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Non\\ ci\\ sono\\ potuto\\ venire}\\quad (\\text{aldrig } *\\mathbf{Non\\ ci\\ ho\\ potuto\\ venire})"
+  },
+  {
+    "id": "IT-AUX-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Ha\\ dovuto\\ andarci},\\quad \\mathbf{Ho\\ potuto\\ venirci}"
+  },
+  {
+    "id": "IT-AUX-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Ha\\ dovuto\\ essere}\\text{ forte},\\quad \\mathbf{Ha\\ voluto\\ essere}\\text{ presente}\\quad (\\text{aldrig } *\\mathbf{\\grave{e}\\ dovuto\\ essere})"
+  },
+  {
+    "id": "IT-AUX-04-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Anna\\ \\grave{e}\\ dovuta\\ partire\\ all'improvviso\\ per\\ motivi\\ di\\ lavoro.}"
+  },
+  {
+    "id": "IT-AUX-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{ausiliare} = \\mathbf{essere}"
+  },
+  {
+    "id": "IT-AUX-05-S02-L01",
+    "display": false,
+    "raw": "\\text{Maria }\\mathbf{si\\ \\grave{e}\\ vestita}\\quad (\\text{Maria klädde sig själv})"
+  },
+  {
+    "id": "IT-AUX-05-S02-L01",
+    "display": false,
+    "raw": "\\text{Paolo e Maria }\\mathbf{si\\ sono\\ amati}\\quad (\\text{de älskade varandra})"
+  },
+  {
+    "id": "IT-AUX-05-S02-L01",
+    "display": false,
+    "raw": "\\text{Elena }\\mathbf{si\\ \\grave{e}\\ lavata}\\text{ le mani}\\quad (\\text{Elena tvättade sina händer})"
+  },
+  {
+    "id": "IT-AUX-05-S02-L01",
+    "display": false,
+    "raw": "\\text{I soldati }\\mathbf{si\\ sono\\ arresi}\\quad (\\text{soldaterna gav upp})"
+  },
+  {
+    "id": "IT-AUX-05-S02-L01",
+    "display": false,
+    "raw": "\\text{Loro }\\mathbf{si\\ sono\\ parlati}\\quad (\\text{mask. plur. } -i)"
+  },
+  {
+    "id": "IT-AUX-05-S02-L01",
+    "display": false,
+    "raw": "\\text{Le ragazze }\\mathbf{si\\ sono\\ alzate}\\quad (\\text{fem. plur. } -e)"
+  },
+  {
+    "id": "IT-AUX-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Maria\\ si\\ \\grave{e}\\ lavata\\ le\\ mani.}"
+  },
+  {
+    "id": "IT-AUX-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Maria\\ si\\ \\grave{e}\\ lavate\\ le\\ mani.}"
+  },
+  {
+    "id": "IT-AUX-05-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{I\\ due\\ presidenti\\ si\\ sono\\ stretti\\ la\\ mano\\ davanti\\ ai\\ giornalisti.}"
+  },
+  {
+    "id": "IT-AUX-06-S02-L01",
+    "display": false,
+    "raw": "\\begin{aligned}<br/>\\text{Maskulin singularis:} & \\quad \\text{Paolo }\\mathbf{\\grave{e}\\ partito.} \\\\<br/>\\text{Feminin singularis:} & \\quad \\text{Maria }\\mathbf{\\grave{e}\\ partita.} \\\\<br/>\\text{Maskulin pluralis:} & \\quad \\text{I ragazzi }\\mathbf{sono\\ partiti.} \\\\<br/>\\text{Feminin pluralis:} & \\quad \\text{Le ragazze }\\mathbf{sono\\ partite.}<br/>\\end{aligned}"
+  },
+  {
+    "id": "IT-AUX-06-S02-L01",
+    "display": false,
+    "raw": "\\text{Paolo e Maria }\\mathbf{sono\\ partiti}\\quad (\\text{inte } *\\mathbf{partite})"
+  },
+  {
+    "id": "IT-AUX-06-S02-L01",
+    "display": false,
+    "raw": "\\text{Il gatto e la gatta }\\mathbf{sono\\ scappati}"
+  },
+  {
+    "id": "IT-AUX-06-S02-L01",
+    "display": false,
+    "raw": "\\text{Chiara e Francesca }\\mathbf{sono\\ uscite}"
+  },
+  {
+    "id": "IT-AUX-06-S02-L01",
+    "display": false,
+    "raw": "\\text{La proposta }\\mathbf{\\grave{e}\\ stata\\ approvata.}"
+  },
+  {
+    "id": "IT-AUX-06-S02-L01",
+    "display": false,
+    "raw": "\\text{I decreti }\\mathbf{sono\\ stati\\ firmati.}"
+  },
+  {
+    "id": "IT-AUX-06-S02-L01",
+    "display": false,
+    "raw": "\\text{Le leggi }\\mathbf{erano\\ state\\ promulgate.}"
+  },
+  {
+    "id": "IT-AUX-06-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Le\\ studentesse\\ sono\\ arrivate\\ puntuali\\ all'esame\\ universitario.}"
+  },
+  {
+    "id": "IT-AUX-07-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Ho\\ comprato}\\text{ le riviste},\\quad \\mathbf{Abbiamo\\ salutato}\\text{ le ragazze}"
+  },
+  {
+    "id": "IT-AUX-07-S02-L01",
+    "display": false,
+    "raw": "\\text{I libri che }\\mathbf{ho\\ letto}\\quad \\iff\\quad \\text{I libri che }\\mathbf{ho\\ letti}"
+  },
+  {
+    "id": "IT-AUX-07-S02-L01",
+    "display": false,
+    "raw": "\\text{La lettera che }\\mathbf{ha\\ scritto}\\quad \\iff\\quad \\text{La lettera che }\\mathbf{ha\\ scritta}"
+  },
+  {
+    "id": "IT-AUX-07-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Ho\\ comprato\\ tutte\\ le\\ riviste\\ di\\ moda\\ disponibili\\ in\\ edicola.}"
+  },
+  {
+    "id": "IT-AUX-09-S02-L01",
+    "display": false,
+    "raw": "\\text{La casa }\\mathbf{\\grave{e}\\ circondata}\\text{ dalla polizia}\\quad (\\text{handling})"
+  },
+  {
+    "id": "IT-AUX-09-S02-L01",
+    "display": false,
+    "raw": "\\text{La casa }\\mathbf{\\grave{e}\\ circondata}\\text{ da un bel giardino}\\quad (\\text{tillstånd})"
+  },
+  {
+    "id": "IT-AUX-09-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Il\\ museo\\ viene\\ aperto}\\text{ alle nove},\\quad \\mathbf{Veniva\\ criticato}\\text{ da tutti}"
+  },
+  {
+    "id": "IT-AUX-09-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Questo\\ libro\\ va\\ letto}\\quad (=\\text{deve essere letto})"
+  },
+  {
+    "id": "IT-AUX-09-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Le\\ regole\\ vanno\\ rispettate}\\quad (=\\text{devono essere rispettate})"
+  },
+  {
+    "id": "IT-AUX-09-S02-L01",
+    "display": false,
+    "raw": "\\text{Il documento }\\mathbf{\\grave{e}\\ andato\\ perduto.}"
+  },
+  {
+    "id": "IT-AUX-09-S02-L01",
+    "display": false,
+    "raw": "\\text{La casa }\\mathbf{\\grave{e}\\ andata\\ distrutta}\\text{ nell'incendio.}"
+  },
+  {
+    "id": "IT-AUX-09-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Il\\ cancello\\ viene\\ chiuso\\ ogni\\ sera\\ alle\\ ventidue\\ in\\ punto.}"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{ausiliare} = \\mathbf{\\grave{e}}\\quad (\\text{aldrig } *\\mathbf{si\\ ha})"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\text{arrivare}\\longrightarrow \\mathbf{Si\\ \\grave{e}\\ arrivati}\\quad (\\text{aldrig } *\\mathbf{si\\ \\grave{e}\\ arrivato})"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\text{partire}\\longrightarrow \\mathbf{Si\\ \\grave{e}\\ partiti}"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\text{andare}\\longrightarrow \\mathbf{Si\\ \\grave{e}\\ andati}"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\text{lavorare}\\longrightarrow \\mathbf{Si\\ \\grave{e}\\ lavorato}\\text{ molto}"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\text{dormire}\\longrightarrow \\mathbf{Si\\ \\grave{e}\\ dormito}\\text{ poco}"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\text{mangiare}\\longrightarrow \\mathbf{Si\\ \\grave{e}\\ mangiato}\\text{ bene}"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\text{Quando }\\mathbf{si\\ \\grave{e}\\ giovani}\\dots\\quad (\\text{inte } *\\mathbf{giovane})"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Si\\ \\grave{e}\\ sempre\\ contenti}\\text{ quando si vince.}"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\text{Nei tempi composti:}\\quad \\mathbf{Si\\ \\grave{e}\\ stati\\ bravi.}"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\text{si + si lava}\\longrightarrow \\mathbf{ci\\ si\\ lava}"
+  },
+  {
+    "id": "IT-AUX-10-S02-L01",
+    "display": false,
+    "raw": "\\text{Nei tempi composti:}\\quad \\mathbf{ci\\ si\\ \\grave{e}\\ svegliati}\\text{ presto}"
+  },
+  {
+    "id": "IT-AUX-10-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Ieri\\ si\\ \\grave{e}\\ arrivati\\ tardi\\ alla\\ riunione\\ a\\ causa\\ dello\\ sciopero\\ dei\\ treni.}"
+  },
+  {
+    "id": "IT-AUX-11-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Li\\ ho\\ fatto\\ entrare},\\quad \\mathbf{L'ho\\ fatto\\ chiamare}"
+  },
+  {
+    "id": "IT-AUX-11-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Li\\ ho\\ fatti\\ entrare},\\quad \\mathbf{L'ho\\ fatta\\ chiamare}"
+  },
+  {
+    "id": "IT-AUX-11-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{L'ho\\ vista\\ uscire}\\quad (\\text{feminin singular med } l'\\text{ = lei})"
+  },
+  {
+    "id": "IT-AUX-11-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Li\\ ho\\ sentiti\\ cantare}\\quad (\\text{maskulin plural med } li)"
+  },
+  {
+    "id": "IT-AUX-11-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Le\\ ho\\ lasciate\\ andare}\\quad (\\text{feminin plural med } le)"
+  },
+  {
+    "id": "IT-AUX-11-S02-L01",
+    "display": false,
+    "raw": "\\text{Ho fatto entrare }\\mathbf{Mario}\\longrightarrow \\mathbf{L'ho\\ fatto\\ entrare}\\quad (\\text{ackusativ } lo)"
+  },
+  {
+    "id": "IT-AUX-11-S02-L01",
+    "display": false,
+    "raw": "\\text{Ho fatto riparare la macchina }\\mathbf{a\\ Mario}\\longrightarrow \\mathbf{Gli\\ ho\\ fatto\\ riparare}\\text{ la macchina}"
+  },
+  {
+    "id": "IT-AUX-11-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Ho\\ fatto\\ riparare\\ la\\ macchina\\ al\\ meccanico\\ di\\ fiducia.}"
+  },
+  {
+    "id": "IT-AUX-11-S03-M02",
+    "display": true,
+    "raw": "\\mathbf{Gli\\ ho\\ fatto\\ riparare\\ la\\ macchina.}"
+  },
+  {
+    "id": "IT-AUX-11-S03-M03",
+    "display": true,
+    "raw": "\\mathbf{Gliel'ho\\ fatta\\ / \\ fatto\\ riparare.}"
+  },
+  {
+    "id": "IT-AUX-12-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{-o}\\text{ (mask. sing.)},\\quad \\mathbf{-a}\\text{ (fem. sing.)},\\quad \\mathbf{-i}\\text{ (mask. plur.)},\\quad \\mathbf{-e}\\text{ (fem. plur.)}"
+  },
+  {
+    "id": "IT-AUX-12-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{L'ho\\ vista},\\quad \\mathbf{Le\\ ho\\ comprate},\\quad \\mathbf{Ne\\ ho\\ presi\\ tre}"
+  },
+  {
+    "id": "IT-AUX-12-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Marta\\ si\\ \\grave{e}\\ alzata,\\ ha\\ fatto\\ colazione\\ ed\\ \\grave{e}\\ uscita\\ di\\ casa.}"
+  },
+  {
+    "id": "IT-TAM-01-S02-L01",
+    "display": false,
+    "raw": "T_E = T_S"
+  },
+  {
+    "id": "IT-TAM-01-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Adesso\\ lavoro},\\quad \\mathbf{Che\\ fai?}"
+  },
+  {
+    "id": "IT-TAM-01-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{La\\ Terra\\ gira}\\text{ intorno al Sole},\\quad \\text{Chi dorme }\\mathbf{non\\ piglia}\\text{ pesci}"
+  },
+  {
+    "id": "IT-TAM-01-S02-L01",
+    "display": false,
+    "raw": "\\text{Nel 1492 Colombo }\\mathbf{sbarca}\\text{ in America}"
+  },
+  {
+    "id": "IT-TAM-01-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Domani\\ parto},\\quad \\mathbf{Stasera\\ ceniamo}\\text{ insieme}"
+  },
+  {
+    "id": "IT-TAM-01-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Studio}\\text{ l'italiano }\\mathbf{da\\ due\\ anni}\\quad (\\text{\"Jag har studerat italienska i två år\"})"
+  },
+  {
+    "id": "IT-TAM-01-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{La\\ Terra\\ gira\\ intorno\\ al\\ Sole\\ compiendo\\ un'orbita\\ completa\\ ogni\\ anno.}"
+  },
+  {
+    "id": "IT-TAM-02-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{ho\\ mangiato},\\quad \\mathbf{sono\\ andato/-a},\\quad \\mathbf{ci\\ siamo\\ visti/-e}"
+  },
+  {
+    "id": "IT-TAM-02-S02-L01",
+    "display": false,
+    "raw": "T_E"
+  },
+  {
+    "id": "IT-TAM-02-S02-L01",
+    "display": false,
+    "raw": "T_E < T_S"
+  },
+  {
+    "id": "IT-TAM-02-S02-L01",
+    "display": false,
+    "raw": "T_S"
+  },
+  {
+    "id": "IT-TAM-02-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Stamattina\\ ho\\ già\\ risposto}\\text{ a venti lettere di lavoro}"
+  },
+  {
+    "id": "IT-TAM-02-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Ho\\ perso\\ le\\ chiavi\\ di\\ casa\\ e\\ adesso\\ non\\ posso\\ entrare.}"
+  },
+  {
+    "id": "IT-TAM-03-S02-L01",
+    "display": false,
+    "raw": "T_E"
+  },
+  {
+    "id": "IT-TAM-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Mentre\\ studiavo},\\quad \\mathbf{pioveva},\\quad \\mathbf{aveva\\ fame}"
+  },
+  {
+    "id": "IT-TAM-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Ogni\\ domenica\\ andavamo}\\text{ dai nonni}"
+  },
+  {
+    "id": "IT-TAM-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Volevo\\ sapere}\\text{ se avete posto}"
+  },
+  {
+    "id": "IT-TAM-03-S02-L01",
+    "display": false,
+    "raw": "\\text{Se me lo dicevi prima, }\\mathbf{venivo}\\text{ anch'io}\\quad (=\\text{Se me lo avessi detto, sarei venuto})"
+  },
+  {
+    "id": "IT-TAM-03-S02-L01",
+    "display": false,
+    "raw": "\\text{Facciamo che io }\\mathbf{ero}\\text{ il cavaliere e tu }\\mathbf{eri}\\text{ la principessa}"
+  },
+  {
+    "id": "IT-TAM-03-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Mentre\\ Paolo\\ preparava\\ la\\ cena,\\ la\\ pioggia\\ batteva\\ forte\\ sui\\ vetri.}"
+  },
+  {
+    "id": "IT-TAM-03-S04-L02",
+    "display": false,
+    "raw": "<"
+  },
+  {
+    "id": "IT-TAM-03-S04-L02",
+    "display": false,
+    "raw": "<"
+  },
+  {
+    "id": "IT-TAM-03-S04-L02",
+    "display": false,
+    "raw": "<"
+  },
+  {
+    "id": "IT-TAM-03-S04-L02",
+    "display": false,
+    "raw": "<"
+  },
+  {
+    "id": "IT-TAM-04-S02-L01",
+    "display": false,
+    "raw": "T_E < T_S"
+  },
+  {
+    "id": "IT-TAM-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Dante\\ morì}\\text{ nel 1321},\\quad \\mathbf{Cesare\\ fu\\ assassinato}"
+  },
+  {
+    "id": "IT-TAM-04-S02-L01",
+    "display": false,
+    "raw": "\\text{Arrivò, vide, vinse}"
+  },
+  {
+    "id": "IT-TAM-04-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Dante\\ Alighieri\\ morì\\ a\\ Ravenna\\ nell'anno\\ milletrecentoventuno.}"
+  },
+  {
+    "id": "IT-TAM-05-S01-P02",
+    "display": false,
+    "raw": "T_E < R"
+  },
+  {
+    "id": "IT-TAM-05-S02-L01",
+    "display": false,
+    "raw": "T_E"
+  },
+  {
+    "id": "IT-TAM-05-S02-L01",
+    "display": false,
+    "raw": "R"
+  },
+  {
+    "id": "IT-TAM-05-S02-L01",
+    "display": false,
+    "raw": "T_S"
+  },
+  {
+    "id": "IT-TAM-05-S02-L01",
+    "display": false,
+    "raw": "T_E < R < T_S"
+  },
+  {
+    "id": "IT-TAM-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{avevo\\ visto},\\quad \\mathbf{era\\ arrivata},\\quad \\mathbf{ci\\ eravamo\\ persi}"
+  },
+  {
+    "id": "IT-TAM-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Avevo\\ deciso}\\text{ di partire, ma poi ho cambiato idea}"
+  },
+  {
+    "id": "IT-TAM-05-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Quando\\ Marco\\ è\\ arrivato\\ alla\\ stazione,\\ il\\ treno\\ era\\ già\\ partito\\ da\\ dieci\\ minuti.}"
+  },
+  {
+    "id": "IT-TAM-05-S10-L01",
+    "display": false,
+    "raw": "T_E < R < T_S"
+  },
+  {
+    "id": "IT-TAM-06-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{ebbi\\ parlato},\\quad \\mathbf{ebbe\\ finito},\\quad \\mathbf{fu\\ partito},\\quad \\mathbf{furono\\ arrivati}"
+  },
+  {
+    "id": "IT-TAM-06-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{appena},\\quad \\mathbf{non\\ appena},\\quad \\mathbf{dopo\\ che},\\quad \\mathbf{quando},\\quad \\mathbf{tosto\\ che}"
+  },
+  {
+    "id": "IT-TAM-06-S02-L01",
+    "display": false,
+    "raw": "\\text{Bisats: }\\mathbf{Trapassato\\ remoto}\\quad \\Longleftrightarrow \\quad \\text{Huvudsats: }\\mathbf{Passato\\ remoto}"
+  },
+  {
+    "id": "IT-TAM-06-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Non\\ appena\\ ebbe\\ finito\\ di\\ parlare,\\ la\\ folla\\ esplose\\ in\\ un\\ fragoroso\\ applauso.}"
+  },
+  {
+    "id": "IT-TAM-07-S02-L01",
+    "display": false,
+    "raw": "T_E > T_S"
+  },
+  {
+    "id": "IT-TAM-07-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Domani\\ pioverà},\\quad \\mathbf{Nel\\ 2030\\ completeremo}\\text{ il progetto}"
+  },
+  {
+    "id": "IT-TAM-07-S02-L01",
+    "display": false,
+    "raw": "\\text{Che ore sono? – }\\mathbf{Saranno\\ le\\ tre}\\quad (\\text{\"Klockan är nog/cirka tre\"})"
+  },
+  {
+    "id": "IT-TAM-07-S02-L01",
+    "display": false,
+    "raw": "\\text{Quanti anni ha Marco? – }\\mathbf{Ne\\ avrà\\ quaranta}\\quad (\\text{\"Han är nog runt fyrtio\"})"
+  },
+  {
+    "id": "IT-TAM-07-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{I\\ trasgressori\\ pagheranno}\\text{ una multa},\\quad \\mathbf{Farai}\\text{ esattamente come ti dico}"
+  },
+  {
+    "id": "IT-TAM-07-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Sarà\\ pure\\ bravo}\\text{ come dicono, ma a me non convince affatto}"
+  },
+  {
+    "id": "IT-TAM-07-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{L'anno\\ prossimo\\ l'azienda\\ aprirà\\ una\\ nuova\\ filiale\\ a\\ Torino.}"
+  },
+  {
+    "id": "IT-TAM-07-S05-M01",
+    "display": true,
+    "raw": "\\text{cantare habeo}\\quad \\longrightarrow \\quad \\text{cantare \\*ao}\\quad \\longrightarrow \\quad \\mathbf{canterò}"
+  },
+  {
+    "id": "IT-TAM-07-S05-M02",
+    "display": true,
+    "raw": "\\text{cantare habet}\\quad \\longrightarrow \\quad \\text{cantare \\*at}\\quad \\longrightarrow \\quad \\mathbf{canterà}"
+  },
+  {
+    "id": "IT-TAM-07-S10-L01",
+    "display": false,
+    "raw": "T_E > T_S"
+  },
+  {
+    "id": "IT-TAM-08-S02-L01",
+    "display": false,
+    "raw": "T_E"
+  },
+  {
+    "id": "IT-TAM-08-S02-L01",
+    "display": false,
+    "raw": "R"
+  },
+  {
+    "id": "IT-TAM-08-S02-L01",
+    "display": false,
+    "raw": "T_S"
+  },
+  {
+    "id": "IT-TAM-08-S02-L01",
+    "display": false,
+    "raw": "T_S < T_E < R"
+  },
+  {
+    "id": "IT-TAM-08-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{avrò\\ letto},\\quad \\mathbf{sarà\\ arrivata},\\quad \\mathbf{ci\\ saremo\\ visti}"
+  },
+  {
+    "id": "IT-TAM-08-S02-L01",
+    "display": false,
+    "raw": "\\text{Bisats: }\\mathbf{Futuro\\ anteriore}\\quad \\Longleftrightarrow \\quad \\text{Huvudsats: }\\mathbf{Futuro\\ semplice\\ /\\ Imperativo}"
+  },
+  {
+    "id": "IT-TAM-08-S02-L01",
+    "display": false,
+    "raw": "\\text{A che ora è arrivato ieri sera? – }\\mathbf{Saranno\\ state}\\text{ le undici}\\quad (\\text{\"Klockan var nog/cirka elva\"})"
+  },
+  {
+    "id": "IT-TAM-08-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Quando\\ avrò\\ superato\\ tutti\\ gli\\ esami,\\ farò\\ un\\ lungo\\ viaggio.}"
+  },
+  {
+    "id": "IT-TAM-08-S05-M01",
+    "display": true,
+    "raw": "\\text{habere i futurum + participium perfectum}\\quad (\\text{cantare habebo scriptum}\\longrightarrow \\mathbf{avrò\\ scritto})"
+  },
+  {
+    "id": "IT-TAM-08-S10-L01",
+    "display": false,
+    "raw": "T_S < T_E < R"
+  },
+  {
+    "id": "IT-TAM-10-S02-L01",
+    "display": false,
+    "raw": "\\text{Ha dormito / camminato }\\mathbf{per\\ due\\ ore}\\quad (\\text{men inte }*\\text{in due ore})"
+  },
+  {
+    "id": "IT-TAM-10-S02-L01",
+    "display": false,
+    "raw": "\\text{Ha costruito il ponte / letto il libro }\\mathbf{in\\ due\\ mesi}\\quad (\\text{men inte }*\\text{per due mesi})"
+  },
+  {
+    "id": "IT-TAM-10-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{L'architetto\\ ha\\ costruito\\ il\\ ponte\\ in\\ sei\\ mesi.}"
+  },
+  {
+    "id": "IT-TAM-11-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Che\\ stai\\ facendo?}\\quad \\mathbf{Sto\\ lavorando}"
+  },
+  {
+    "id": "IT-TAM-11-S02-M01",
+    "display": true,
+    "raw": "\\mathbf{*Stetti\\ leggendo}\\quad (\\text{passato remoto}),\\quad \\mathbf{*Sono\\ stato\\ leggendo}\\quad (\\text{passato prossimo})"
+  },
+  {
+    "id": "IT-TAM-11-S02-L02",
+    "display": false,
+    "raw": "\\mathbf{Lo\\ sto\\ guardando}\\quad \\Longleftrightarrow \\quad \\mathbf{Sto\\ guardandolo}"
+  },
+  {
+    "id": "IT-TAM-11-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Mentre\\ stavo\\ cucinando,\\ qualcuno\\ ha\\ bussato\\ con\\ forza\\ alla\\ porta.}"
+  },
+  {
+    "id": "IT-TAM-11-S08-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-TAM-11-S08-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-TAM-12-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{stare\\ per\\ +\\ infinitiv},\\quad \\mathbf{accingersi\\ a\\ +\\ infinitiv}"
+  },
+  {
+    "id": "IT-TAM-12-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{cominciare\\ a\\ +\\ infinitiv},\\quad \\mathbf{iniziare\\ a\\ +\\ infinitiv},\\quad \\mathbf{mettersi\\ a\\ +\\ infinitiv}"
+  },
+  {
+    "id": "IT-TAM-12-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{continuare\\ a\\ +\\ infinitiv},\\quad \\mathbf{seguitare\\ a\\ +\\ infinitiv},\\quad \\mathbf{ostinarsi\\ a\\ +\\ infinitiv}"
+  },
+  {
+    "id": "IT-TAM-12-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{finire\\ di\\ +\\ infinitiv},\\quad \\mathbf{smettere\\ di\\ +\\ infinitiv},\\quad \\mathbf{cessare\\ di\\ +\\ infinitiv}"
+  },
+  {
+    "id": "IT-TAM-12-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Prendi\\ l'ombrello:\\ il\\ cielo\\ è\\ nerissimo\\ e\\ sta\\ per\\ piovere\\ a\\ dirotto.}"
+  },
+  {
+    "id": "IT-TAM-12-S04-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-TAM-12-S04-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-TAM-12-S04-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-TAM-13-S02-L01",
+    "display": false,
+    "raw": "\\text{Lexikal aktionsart } + \\text{ Grammatisk operator } \\xrightarrow{\\text{koercion}} \\text{ Skiftad betydelse}"
+  },
+  {
+    "id": "IT-TAM-13-S02-L01",
+    "display": false,
+    "raw": "\\xrightarrow{\\text{perfektiv}}"
+  },
+  {
+    "id": "IT-TAM-13-S02-L01",
+    "display": false,
+    "raw": "\\xrightarrow{\\text{perfektiv}}"
+  },
+  {
+    "id": "IT-TAM-13-S02-L01",
+    "display": false,
+    "raw": "\\xrightarrow{\\text{perfektiv}}"
+  },
+  {
+    "id": "IT-TAM-13-S02-L01",
+    "display": false,
+    "raw": "\\text{lampeggiare / tossire / bussare} + \\mathbf{per\\ un'ora}\\quad \\longrightarrow \\quad \\text{cyklisk upprepning}"
+  },
+  {
+    "id": "IT-TAM-13-S02-L01",
+    "display": false,
+    "raw": "\\text{correre} + \\mathbf{in\\ tre\\ ore}\\quad \\longrightarrow \\quad \\text{sprang [en given sträcka] på tre timmar}"
+  },
+  {
+    "id": "IT-TAM-13-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Quando\\ vide\\ il\\ cane\\ ringhiare,\\ Marco\\ ebbe\\ improvvisamente\\ paura.}"
+  },
+  {
+    "id": "IT-TAM-14-S02-L01",
+    "display": false,
+    "raw": "T_E"
+  },
+  {
+    "id": "IT-TAM-14-S02-L01",
+    "display": false,
+    "raw": "T_R"
+  },
+  {
+    "id": "IT-TAM-14-S02-L01",
+    "display": false,
+    "raw": "T_E = T_R"
+  },
+  {
+    "id": "IT-TAM-14-S02-L01",
+    "display": false,
+    "raw": "T_E < T_R"
+  },
+  {
+    "id": "IT-TAM-14-S02-L01",
+    "display": false,
+    "raw": "T_E > T_R"
+  },
+  {
+    "id": "IT-TAM-14-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Ci\\ ha\\ assicurato\\ che\\ il\\ treno\\ era\\ già\\ partito\\ quando\\ lui\\ è\\ arrivato\\ alla\\ stazione.}"
+  },
+  {
+    "id": "IT-TAM-15-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Disse\\ che\\ sarebbe\\ arrivato},\\quad \\mathbf{Sapevo\\ che\\ avresti\\ vinto}"
+  },
+  {
+    "id": "IT-TAM-15-S02-L01",
+    "display": false,
+    "raw": "\\text{Ha promesso che }\\mathbf{avrebbe\\ pagato}\\text{ il debito}\\quad (\\text{\"Han lovade att han skulle betala\"})"
+  },
+  {
+    "id": "IT-TAM-15-S02-L01",
+    "display": false,
+    "raw": "\\text{Ha detto che }\\mathbf{pagherebbe}\\text{ volentieri se avesse i soldi}\\quad (\\text{\"Han sa att han gärna skulle betala om han hade pengar\"})"
+  },
+  {
+    "id": "IT-TAM-15-S02-L01",
+    "display": false,
+    "raw": "\\text{Mi aveva detto che }\\mathbf{veniva}\\quad (=\\text{che sarebbe venuto})"
+  },
+  {
+    "id": "IT-TAM-15-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Ieri\\ Marco\\ mi\\ ha\\ promesso\\ che\\ sarebbe\\ venuto\\ alla\\ festa\\ stasera.}"
+  },
+  {
+    "id": "IT-TAM-16-S02-L01",
+    "display": false,
+    "raw": "T_{E1} < T_{E2} < T_{E3}"
+  },
+  {
+    "id": "IT-TAM-16-S02-L01",
+    "display": false,
+    "raw": "R"
+  },
+  {
+    "id": "IT-TAM-16-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Entrò},\\quad \\mathbf{vide}\\text{ il pericolo},\\quad \\mathbf{fuggì}"
+  },
+  {
+    "id": "IT-TAM-16-S02-L01",
+    "display": false,
+    "raw": "T_E < R"
+  },
+  {
+    "id": "IT-TAM-16-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Renzo\\ aprì\\ la\\ porta,\\ accese\\ la\\ luce\\ e\\ trovò\\ una\\ lettera\\ sulla\\ scrivania.}"
+  },
+  {
+    "id": "IT-TAM-17-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Stamattina\\ andai\\ a\\ comprare\\ il\\ pane\\ e\\ incontrai\\ Luigi\\ vicino\\ alla\\ piazza.}"
+  },
+  {
+    "id": "IT-TAM-18-S01-L02",
+    "display": false,
+    "raw": "R"
+  },
+  {
+    "id": "IT-TAM-18-S01-L02",
+    "display": false,
+    "raw": "T_E < R"
+  },
+  {
+    "id": "IT-TAM-18-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{TAM} = \\langle \\text{Temporal dexis},\\ \\text{Grammatisk aspekt},\\ \\text{Lexikal aktionsart} \\rangle"
+  },
+  {
+    "id": "IT-TAM-18-S02-L01",
+    "display": false,
+    "raw": "S, E, R"
+  },
+  {
+    "id": "IT-TAM-18-S02-L01",
+    "display": false,
+    "raw": "S"
+  },
+  {
+    "id": "IT-TAM-18-S02-L01",
+    "display": false,
+    "raw": "E"
+  },
+  {
+    "id": "IT-TAM-18-S02-L01",
+    "display": false,
+    "raw": "R"
+  },
+  {
+    "id": "IT-TAM-18-S02-L01",
+    "display": false,
+    "raw": "\\text{Steg 1: Tidsaxel} \\longrightarrow \\text{Steg 2: Aspektuell gräns} \\longrightarrow \\text{Steg 3: Aktionsart} \\longrightarrow \\text{Steg 4: Register}"
+  },
+  {
+    "id": "IT-TAM-18-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Quando\\ Paolo\\ telefonò,\\ noi\\ avevamo\\ già\\ cenato\\ e\\ stavamo\\ guardando\\ la\\ televisione.}"
+  },
+  {
+    "id": "IT-TAM-18-S09-L02",
+    "display": false,
+    "raw": "E < R < S"
+  },
+  {
+    "id": "IT-TAM-18-S09-L02",
+    "display": false,
+    "raw": "E"
+  },
+  {
+    "id": "IT-TAM-18-S09-L02",
+    "display": false,
+    "raw": "R"
+  },
+  {
+    "id": "IT-TAM-18-S09-L02",
+    "display": false,
+    "raw": "S"
+  },
+  {
+    "id": "IT-TAM-18-S09-L02",
+    "display": false,
+    "raw": "S < E < R"
+  },
+  {
+    "id": "IT-TAM-18-S09-L02",
+    "display": false,
+    "raw": "E = R = S"
+  },
+  {
+    "id": "IT-TAM-18-S09-L02",
+    "display": false,
+    "raw": "R < E < S"
+  },
+  {
+    "id": "IT-TAM-18-S09-P04",
+    "display": false,
+    "raw": "E"
+  },
+  {
+    "id": "IT-TAM-18-S09-P04",
+    "display": false,
+    "raw": "R"
+  },
+  {
+    "id": "IT-TAM-18-S09-P04",
+    "display": false,
+    "raw": "S"
+  },
+  {
+    "id": "IT-TAM-18-S10-L01",
+    "display": false,
+    "raw": "S, E, R"
+  },
+  {
+    "id": "IT-MOD-03-S02-M01",
+    "display": true,
+    "raw": "\\text{Congiuntivo passato} = \\text{hjälpverb (\\textit{avere} / \\textit{essere}) i congiuntivo presente} + \\text{huvudverbets \\textit{participio passato}}"
+  },
+  {
+    "id": "IT-MOD-05-S02-M01",
+    "display": true,
+    "raw": "\\text{Congiuntivo trapassato} = \\text{hjälpverbet (\\textit{avere} / \\textit{essere}) i congiuntivo imperfetto} + \\text{huvudverbets \\textit{participio passato}}"
+  },
+  {
+    "id": "IT-MOD-11-S02-M01",
+    "display": true,
+    "raw": "\\text{Condizionale passato} = \\text{hjälpverbet (\\textit{avere} / \\textit{essere}) i condizionale presente} + \\text{huvudverbets \\textit{participio passato}}"
+  },
+  {
+    "id": "IT-SI-02-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-SI-02-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-SI-02-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-SI-09-S02-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-SI-13-S02-L01",
+    "display": false,
+    "raw": "V_{trans}(Subj_{Agent}, Obj_{Patient}) \\longrightarrow V_{pass}(Subj_{Patient}, [PP_{da\\text{-}Agent}])"
+  },
+  {
+    "id": "IT-VAL-01-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Piove},\\quad \\mathbf{Nevica},\\quad \\mathbf{Tuona}"
+  },
+  {
+    "id": "IT-VAL-01-S02-L01",
+    "display": false,
+    "raw": "\\text{Marco }\\mathbf{cammina},\\quad \\text{Il vaso }\\mathbf{cade},\\quad \\text{Lucia }\\mathbf{dorme}"
+  },
+  {
+    "id": "IT-VAL-01-S02-L01",
+    "display": false,
+    "raw": "\\text{Marco }\\mathbf{legge}\\text{ un libro},\\quad \\text{Paolo }\\mathbf{abita}\\text{ a Roma},\\quad \\text{Questo }\\mathbf{dipende}\\text{ da te}"
+  },
+  {
+    "id": "IT-VAL-01-S02-L01",
+    "display": false,
+    "raw": "\\text{Gianni }\\mathbf{dà}\\text{ una mela a Maria},\\quad \\text{Luigi }\\mathbf{mette}\\text{ il libro sul tavolo}"
+  },
+  {
+    "id": "IT-VAL-01-S02-L01",
+    "display": false,
+    "raw": "\\text{La ditta }\\mathbf{trasferisce}\\text{ la sede da Milano a Roma}"
+  },
+  {
+    "id": "IT-VAL-01-S02-L01",
+    "display": false,
+    "raw": "\\text{Agente} > \\text{Esperiente} > \\text{Tema/Paziente} > \\text{Meta/Beneficiario} > \\text{Strumento/Locativo}"
+  },
+  {
+    "id": "IT-VAL-01-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Marco\\ [agente]\\ ha\\ consegnato\\ le\\ chiavi\\ [tema]\\ al\\ portiere\\ [meta]\\ ieri\\ sera\\ [circostanziale].}"
+  },
+  {
+    "id": "IT-VAL-02-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Marco\\ scrive\\ una\\ lettera},\\quad \\mathbf{Luisa\\ mangia\\ la\\ mela}"
+  },
+  {
+    "id": "IT-VAL-02-S02-L01",
+    "display": false,
+    "raw": "\\text{Leggo il libro} \\longrightarrow \\mathbf{Lo\\ leggo}"
+  },
+  {
+    "id": "IT-VAL-02-S02-L01",
+    "display": false,
+    "raw": "\\text{Marco mangia la mela} \\longrightarrow \\mathbf{La\\ mela\\ è\\ mangiata\\ da\\ Marco}"
+  },
+  {
+    "id": "IT-VAL-02-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Ha\\ letto},\\quad \\mathbf{Ha\\ visto},\\quad \\mathbf{Ha\\ mangiato}"
+  },
+  {
+    "id": "IT-VAL-02-S02-L01",
+    "display": false,
+    "raw": "\\text{Paolo mangia una mela} \\longleftrightarrow \\mathbf{Paolo\\ mangia\\ alle\\ otto}"
+  },
+  {
+    "id": "IT-VAL-02-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Vivere\\ una\\ vita}\\text{ felice},\\quad \\mathbf{Dormire\\ sonni}\\text{ tranquilli},\\quad \\mathbf{Piangere\\ lacrime}\\text{ amare}"
+  },
+  {
+    "id": "IT-VAL-02-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Paolo\\ ha\\ letto\\ il\\ giornale\\ con\\ grande\\ attenzione\\ durante\\ la\\ colazione.}"
+  },
+  {
+    "id": "IT-VAL-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Subjekt\\ [NP]}\\ +\\ \\mathbf{Verb}\\ +\\ \\mathbf{Direkt\\ objekt\\ [NP]}\\ +\\ \\mathbf{Indirekt\\ objekt\\ [a\\ +\\ NP]}"
+  },
+  {
+    "id": "IT-VAL-03-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{mi},\\quad \\mathbf{ti},\\quad \\mathbf{gli}\\ (\\text{mask. sg.}),\\quad \\mathbf{le}\\ (\\text{fem. sg.}),\\quad \\mathbf{ci},\\quad \\mathbf{vi},\\quad \\mathbf{loro}\\ (\\text{eller talspråkligt } \\mathbf{gli})"
+  },
+  {
+    "id": "IT-VAL-03-S02-L01",
+    "display": false,
+    "raw": "mi + lo \\longrightarrow \\mathbf{me\\ lo},\\quad ci + la \\longrightarrow \\mathbf{ce\\ la}"
+  },
+  {
+    "id": "IT-VAL-03-S02-L01",
+    "display": false,
+    "raw": "gli / le + lo \\longrightarrow \\mathbf{glielo},\\quad gli / le + la \\longrightarrow \\mathbf{gliela},\\quad gli / le + ne \\longrightarrow \\mathbf{gliene}"
+  },
+  {
+    "id": "IT-VAL-03-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Il\\ libro\\ a\\ Marco?\\ Gliel'ho\\ già\\ restituito\\ ieri\\ pomeriggio.}"
+  },
+  {
+    "id": "IT-VAL-03-S04-L02",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-VAL-04-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Verb}\\ +\\ [\\mathbf{a}\\ +\\ \\text{NP / Infinitiv}]\\quad \\text{eller}\\quad \\mathbf{Verb}\\ +\\ [\\mathbf{di}\\ +\\ \\text{NP / Infinitiv}]"
+  },
+  {
+    "id": "IT-VAL-04-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Non\\ riesco\\ ancora\\ ad\\ abituarmi\\ a\\ questo\\ freddo\\ pungente.}"
+  },
+  {
+    "id": "IT-VAL-04-S03-M02",
+    "display": true,
+    "raw": "\\mathbf{Ha\\ deciso\\ di\\ partire\\ all'alba\\ senza\\ avvisare\\ nessuno.}"
+  },
+  {
+    "id": "IT-VAL-04-S04-L01",
+    "display": false,
+    "raw": "\\text{Telefono a Marco} \\longrightarrow \\mathbf{Gli\\ telefono}"
+  },
+  {
+    "id": "IT-VAL-04-S04-L01",
+    "display": false,
+    "raw": "\\text{Penso a questo esame} \\longrightarrow \\mathbf{Ci\\ penso}"
+  },
+  {
+    "id": "IT-VAL-04-S04-L01",
+    "display": false,
+    "raw": "\\text{Credi a questa storia?} \\longrightarrow \\mathbf{Ci\\ credi?}"
+  },
+  {
+    "id": "IT-VAL-04-S04-L01",
+    "display": false,
+    "raw": "\\text{Tutti parlano di politica} \\longrightarrow \\mathbf{Tutti\\ ne\\ parlano}"
+  },
+  {
+    "id": "IT-VAL-04-S04-L01",
+    "display": false,
+    "raw": "\\text{Dubito della sua parola} \\longrightarrow \\mathbf{Ne\\ dubito}"
+  },
+  {
+    "id": "IT-VAL-05-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Verb}\\ +\\ [\\mathbf{da\\ /\\ su\\ /\\ con\\ /\\ per\\ /\\ in}\\ +\\ \\text{NP / Infinitiv}]"
+  },
+  {
+    "id": "IT-VAL-05-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Il\\ successo\\ del\\ progetto\\ dipende\\ interamente\\ dall'impegno\\ di\\ tutti.}"
+  },
+  {
+    "id": "IT-VAL-05-S04-L01",
+    "display": false,
+    "raw": "\\text{Vengo da Roma} \\longrightarrow \\mathbf{Ne\\ vengo}"
+  },
+  {
+    "id": "IT-VAL-05-S04-L01",
+    "display": false,
+    "raw": "\\text{Si è liberato da quel debito} \\longrightarrow \\mathbf{Se\\ ne\\ è\\ liberato}"
+  },
+  {
+    "id": "IT-VAL-05-S04-L01",
+    "display": false,
+    "raw": "\\text{Dipende da Marco} \\longrightarrow \\mathbf{Dipende\\ da\\ lui}\\quad (\\text{inte } *\\text{ne dipende})"
+  },
+  {
+    "id": "IT-VAL-05-S04-L01",
+    "display": false,
+    "raw": "\\text{Conti su questo accordo? – Sì, }\\mathbf{ci\\ conto}\\text{ molto.}"
+  },
+  {
+    "id": "IT-VAL-05-S04-L01",
+    "display": false,
+    "raw": "\\text{Credi in Dio? – Sì, }\\mathbf{ci\\ credo.}"
+  },
+  {
+    "id": "IT-VAL-05-S04-L01",
+    "display": false,
+    "raw": "\\text{Conto su Marco} \\longrightarrow \\mathbf{Conto\\ su\\ di\\ lui}"
+  },
+  {
+    "id": "IT-VAL-05-S04-L01",
+    "display": false,
+    "raw": "\\text{Collaboro con Maria} \\longrightarrow \\mathbf{Collaboro\\ con\\ lei}"
+  },
+  {
+    "id": "IT-VAL-06-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Verb}\\ +\\ \\text{Preposition}_1 \\longrightarrow \\text{Betydelse}_1"
+  },
+  {
+    "id": "IT-VAL-06-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Verb}\\ +\\ \\text{Preposition}_2 \\longrightarrow \\text{Betydelse}_2"
+  },
+  {
+    "id": "IT-VAL-06-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Marco\\ ha\\ mancato\\ di\\ rispetto\\ ai\\ colleghi.}"
+  },
+  {
+    "id": "IT-VAL-06-S03-M02",
+    "display": true,
+    "raw": "\\mathbf{Mi\\ mancano\\ tanto\\ i\\ miei\\ amici.}"
+  },
+  {
+    "id": "IT-VAL-07-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Mi\\ piace\\ il\\ mare}\\quad (\\text{singular}),\\quad \\mathbf{Mi\\ piacciono\\ le\\ montagne}\\quad (\\text{plural})"
+  },
+  {
+    "id": "IT-VAL-07-S02-L01",
+    "display": false,
+    "raw": "\\text{Questa canzone mi }\\mathbf{è\\ piaciuta}\\quad (\\text{fem. sing.})"
+  },
+  {
+    "id": "IT-VAL-07-S02-L01",
+    "display": false,
+    "raw": "\\text{Quei libri mi }\\mathbf{sono\\ piaciuti}\\quad (\\text{mask. plur.})"
+  },
+  {
+    "id": "IT-VAL-07-S02-L01",
+    "display": false,
+    "raw": "\\text{Gianni [esperiente] }\\mathbf{teme}\\text{ i temporali [stimolo]}"
+  },
+  {
+    "id": "IT-VAL-07-S02-L01",
+    "display": false,
+    "raw": "\\text{Questo problema [stimolo] }\\mathbf{preoccupa}\\text{ Gianni [esperiente/ack.]}"
+  },
+  {
+    "id": "IT-VAL-07-S02-L01",
+    "display": false,
+    "raw": "\\text{A Gianni [esperiente/dat.] }\\mathbf{piace}\\text{ la musica [stimolo]}"
+  },
+  {
+    "id": "IT-VAL-07-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Mi\\ sono\\ piaciuti\\ tutti\\ i\\ film\\ presentati\\ al\\ festival.}"
+  },
+  {
+    "id": "IT-VAL-07-S10-L02",
+    "display": false,
+    "raw": "\\theta"
+  },
+  {
+    "id": "IT-VAL-08-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Subjekt\\ [NP]}\\ +\\ \\mathbf{Kopula}\\ +\\ \\mathbf{Predikatsfyllnad\\ [Adjektivfras\\ /\\ Nominalfras]}"
+  },
+  {
+    "id": "IT-VAL-08-S02-L01",
+    "display": false,
+    "raw": "\\text{Marco è }\\mathbf{alto},\\quad \\text{Maria è }\\mathbf{alta},\\quad \\text{I ragazzi sono }\\mathbf{alti},\\quad \\text{Le ragazze sono }\\mathbf{alte}"
+  },
+  {
+    "id": "IT-VAL-08-S02-L01",
+    "display": false,
+    "raw": "\\text{Questo compito sembra }\\mathbf{difficile}"
+  },
+  {
+    "id": "IT-VAL-08-S02-L01",
+    "display": false,
+    "raw": "\\text{Il cielo si è fatto }\\mathbf{scuro},\\quad \\text{È diventata }\\mathbf{avvocato/avvocatessa}"
+  },
+  {
+    "id": "IT-VAL-08-S02-L01",
+    "display": false,
+    "raw": "\\text{Siamo rimasti }\\mathbf{senza\\ parole},\\quad \\text{I bambini stanno }\\mathbf{tranquilli}"
+  },
+  {
+    "id": "IT-VAL-08-S02-L01",
+    "display": false,
+    "raw": "\\text{La cura si è rivelata }\\mathbf{efficace}"
+  },
+  {
+    "id": "IT-VAL-08-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{I\\ negozi\\ del\\ centro\\ sono\\ rimasti\\ chiusi\\ per\\ tutto\\ il\\ fine\\ settimana.}"
+  },
+  {
+    "id": "IT-VAL-09-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Subjekt}\\ +\\ \\mathbf{Verb}\\ +\\ \\mathbf{Subjektspredikativ}"
+  },
+  {
+    "id": "IT-VAL-09-S02-L01",
+    "display": false,
+    "raw": "\\text{Maria è partita }\\mathbf{serena},\\quad \\text{Luigi è nato }\\mathbf{ricco},\\quad \\text{Paolo è stato nominato }\\mathbf{direttore}"
+  },
+  {
+    "id": "IT-VAL-09-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Subjekt}\\ +\\ \\mathbf{Verb}\\ +\\ \\mathbf{Direkt\\ objekt}\\ +\\ \\mathbf{Objektspredikativ}"
+  },
+  {
+    "id": "IT-VAL-09-S02-L01",
+    "display": false,
+    "raw": "\\text{Ritengo }\\mathbf{[_{SC}\\ Marco\\ colpevole]}"
+  },
+  {
+    "id": "IT-VAL-09-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Tutti\\ i\\ colleghi\\ considerano\\ Marco\\ una\\ persona\\ di\\ grandissima\\ integrità.}"
+  },
+  {
+    "id": "IT-VAL-09-S03-M02",
+    "display": true,
+    "raw": "\\mathbf{Marco\\ è\\ considerato\\ una\\ persona\\ di\\ grandissima\\ integrità\\ da\\ tutti\\ i\\ colleghi.}"
+  },
+  {
+    "id": "IT-VAL-09-S04-L02",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-VAL-09-S04-L02",
+    "display": false,
+    "raw": "\\longrightarrow"
+  },
+  {
+    "id": "IT-VAL-09-S06-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-VAL-11-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{lasciare\\ +\\ infinitiv}\\quad (\\text{\"tillåta / låta ske\"})"
+  },
+  {
+    "id": "IT-VAL-11-S02-L01",
+    "display": false,
+    "raw": "\\text{Lascio uscire Maria} \\longrightarrow \\mathbf{La\\ lascio\\ uscire}"
+  },
+  {
+    "id": "IT-VAL-11-S02-L01",
+    "display": false,
+    "raw": "\\text{Lascio guidare la macchina a Marco} \\longrightarrow \\mathbf{Gli\\ lascio\\ guidare\\ la\\ macchina}"
+  },
+  {
+    "id": "IT-VAL-11-S02-L01",
+    "display": false,
+    "raw": "\\text{Ha lasciato riparare l'orologio }\\mathbf{da\\ un\\ esperto}"
+  },
+  {
+    "id": "IT-VAL-11-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Lo\\ lascio\\ parlare}\\quad (\\text{vanligast, standard}) \\longleftrightarrow \\mathbf{Lascio\\ parlarlo / Lascialo parlare!}"
+  },
+  {
+    "id": "IT-VAL-11-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{Gli\\ ho\\ lasciato\\ guidare\\ la\\ macchina\\ nuova\\ per\\ tutto\\ il\\ viaggio.}"
+  },
+  {
+    "id": "IT-VAL-12-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Perceptionsverb}\\ +\\ \\mathbf{Subjekt_{inf}}\\ +\\ \\mathbf{Infinitiv}"
+  },
+  {
+    "id": "IT-VAL-12-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Perceptionsverb}\\ +\\ \\mathbf{Objekt}\\ +\\ \\mathbf{che}\\ +\\ \\mathbf{Finit\\ verb\\ (presens\\ /\\ imperfetto)}"
+  },
+  {
+    "id": "IT-VAL-12-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{Ho\\ visto\\ Maria\\ che\\ usciva}\\quad (\\text{imperfetto = öppet pågående förlopp})"
+  },
+  {
+    "id": "IT-VAL-12-S02-L01",
+    "display": false,
+    "raw": "\\mathbf{*Ho\\ visto\\ Maria\\ che\\ è\\ uscita\\ /\\ uscì}\\quad (\\text{OGRAMMATISKT! Perfektiva tempus är förbjudna})"
+  },
+  {
+    "id": "IT-VAL-12-S02-L01",
+    "display": false,
+    "raw": "\\text{Ho visto Paolo picchiarlo} \\longleftrightarrow \\mathbf{Gliel'ho\\ visto\\ fare}"
+  },
+  {
+    "id": "IT-VAL-12-S03-M01",
+    "display": true,
+    "raw": "\\mathbf{L'ho\\ vista\\ attraversare\\ la\\ strada\\ con\\ grande\\ prudenza.}"
+  },
+  {
+    "id": "IT-VAL-13-S02-L05",
+    "display": false,
+    "raw": "PRO_{arb}"
+  },
+  {
+    "id": "IT-VAL-15-S02-L03",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-VAL-15-S02-L03",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-VAL-15-S02-L03",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-INF-03-S03-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-INF-03-S03-Q01",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-INF-03-S03-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-INF-03-S03-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-INF-03-S03-Q01",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-INF-03-S03-Q01",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-INF-04-S03-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-INF-04-S03-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-INF-04-S03-Q01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-INF-04-S03-Q01",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-INF-08-S04-M01",
+    "display": true,
+    "raw": "\\mathbf{PARTICIPIO} + \\mathbf{SUBJEKT / TEMA}"
+  },
+  {
+    "id": "IT-INF-09-S05-L02",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-INF-09-S05-L02",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-INF-11-S02-M01",
+    "display": true,
+    "raw": "\\text{Subjekt}_i \\dots [\\text{PRO}_i + \\text{Gerundio}]"
+  },
+  {
+    "id": "IT-PRE-13-S01-L01",
+    "display": false,
+    "raw": "P"
+  },
+  {
+    "id": "IT-PRE-13-S02-L01",
+    "display": false,
+    "raw": "P"
+  },
+  {
+    "id": "IT-PRE-13-S10-L01",
+    "display": false,
+    "raw": "P"
+  },
+  {
+    "id": "IT-SYN-02-S01-M01",
+    "display": true,
+    "raw": "\\mathbf{S}ubjekt - \\mathbf{V}erb - \\mathbf{O}bjekt \\quad (\\mathbf{SVO})"
+  },
+  {
+    "id": "IT-SYN-04-S02-M01",
+    "display": true,
+    "raw": "\\mathbf{VERB} - \\mathbf{DIREKT \\ OBJEKT} - \\mathbf{INDIREKT \\ OBJEKT \\ (a)} \\quad (\\mathbf{V} - \\mathbf{OD} - \\mathbf{OI})"
+  },
+  {
+    "id": "IT-SYN-05-S05-L01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-SYN-05-S05-L01",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-SYN-07-S02-Q01",
+    "display": false,
+    "raw": "\\text{[Direkt objekt]}_i\\text{, } [\\text{klitik}]_i + \\text{verb...}"
+  },
+  {
+    "id": "IT-SYN-08-S02-M01",
+    "display": true,
+    "raw": "[\\text{L'ho già \\textbf{COMPRATO}}]_{\\text{Fokus}} \\quad [,\\text{ quel libro}]_{\\text{Plan ton}}"
+  },
+  {
+    "id": "IT-SYN-10-S02-M01",
+    "display": true,
+    "raw": "[\\text{\\textbf{DUECENTO EURO}}]_{\\text{Fokusaccent (Hög ton)}} \\quad [\\text{ho pagato, non cinquanta}]_{\\text{Låg ton}}"
+  },
+  {
+    "id": "IT-SYN-11-S02-M01",
+    "display": true,
+    "raw": "\\mathbf{ESSERE} + \\mathbf{FOKUSLED} + \\mathbf{CHE} + \\mathbf{BISATS}"
+  },
+  {
+    "id": "IT-SYN-12-S01-P02",
+    "display": false,
+    "raw": "A'"
+  },
+  {
+    "id": "IT-SYN-12-S02-M01",
+    "display": true,
+    "raw": "[\\text{CP} \\ \\text{\\textbf{Chi}}_i \\ \\text{credi} \\ [\\text{CP} \\ t_i \\ \\text{che Mario abbia incontrato} \\ t_i \\ ?]]"
+  },
+  {
+    "id": "IT-SYN-13-S02-L02",
+    "display": false,
+    "raw": "t_i"
+  },
+  {
+    "id": "IT-SYN-13-S02-L02",
+    "display": false,
+    "raw": "t_i"
+  },
+  {
+    "id": "IT-SYN-13-S04-P01",
+    "display": false,
+    "raw": "CoordP"
+  },
+  {
+    "id": "IT-SYN-13-S04-P01",
+    "display": false,
+    "raw": "\\&P"
+  },
+  {
+    "id": "IT-SYN-13-S04-M01",
+    "display": true,
+    "raw": "\\begin{array}{|l|l|l|}\n\\hline\n\\textbf{Konstellation} & \\textbf{Preverbal position (S + V)} & \\textbf{Postverbal position (V + S)} \\\\\n\\hline\n\\text{m.sg + m.sg} & \\text{Plural maskulinum } (\\text{\\textit{sono arrivati}}) & \\text{Plural } (\\text{\\textit{sono arrivati}}) \\text{ el. Sing. } (\\text{\\textit{è arrivato}}) \\\\\n\\text{f.sg + f.sg} & \\text{Plural femininum } (\\text{\\textit{sono arrivate}}) & \\text{Plural } (\\text{\\textit{sono arrivate}}) \\text{ el. Sing. } (\\text{\\textit{è arrivata}}) \\\\\n\\text{m.sg + f.sg} & \\text{Plural maskulinum } (\\text{\\textit{sono partiti}}) & \\text{Plural mask. el. Sing. efter NP1} \\\\\n\\text{sg + pl} & \\text{Plural } (\\text{\\textit{hanno deciso}}) & \\text{Singular efter NP1 } (\\text{\\textit{è venuto Marco e i suoi...}}) \\\\\n\\hline\n\\end{array}"
+  },
+  {
+    "id": "IT-SYN-13-S06-L03",
+    "display": false,
+    "raw": "t_i"
+  },
+  {
+    "id": "IT-SYN-13-S06-L03",
+    "display": false,
+    "raw": "t_i"
+  },
+  {
+    "id": "IT-SYN-13-S06-L03",
+    "display": false,
+    "raw": "t_i"
+  },
+  {
+    "id": "IT-SYN-13-S07-L01",
+    "display": false,
+    "raw": "1 + 1 = 2"
+  },
+  {
+    "id": "IT-SYN-14-S02-L02",
+    "display": false,
+    "raw": "e"
+  },
+  {
+    "id": "IT-SYN-14-S02-L04",
+    "display": false,
+    "raw": "[\\text{CP} \\ \\text{chi}_i \\ [\\text{IP} \\ \\cancel{\\text{abbia rubato i documenti}} \\ t_i \\ ]]"
+  },
+  {
+    "id": "IT-SYN-14-S03-L01",
+    "display": false,
+    "raw": "e"
+  },
+  {
+    "id": "IT-SYN-14-S03-L02",
+    "display": false,
+    "raw": "NP_1"
+  },
+  {
+    "id": "IT-SYN-14-S03-L02",
+    "display": false,
+    "raw": "V"
+  },
+  {
+    "id": "IT-SYN-14-S03-L02",
+    "display": false,
+    "raw": "NP_2"
+  },
+  {
+    "id": "IT-SYN-14-S03-L02",
+    "display": false,
+    "raw": "PP"
+  },
+  {
+    "id": "IT-SYN-14-S03-L02",
+    "display": false,
+    "raw": "NP_1"
+  },
+  {
+    "id": "IT-SYN-14-S03-L02",
+    "display": false,
+    "raw": "NP_2"
+  },
+  {
+    "id": "IT-SYN-14-S03-L02",
+    "display": false,
+    "raw": "PP"
+  },
+  {
+    "id": "IT-SYN-14-S03-L02",
+    "display": false,
+    "raw": "[V \\ e]"
+  },
+  {
+    "id": "IT-SYN-14-S04-M01",
+    "display": true,
+    "raw": "\\text{Första sats:} \\ [\\text{IP} \\ \\dots \\ [\\text{PP} \\ \\text{da qualcuno}] \\ \\dots]"
+  },
+  {
+    "id": "IT-SYN-14-S04-M02",
+    "display": true,
+    "raw": "\\text{Sluiced CP:} \\ [\\text{CP} \\ [\\text{PP} \\ \\text{da chi}]_i \\ [\\text{IP} \\ \\cancel{\\text{sia stato spedito } t_i} \\ ]]"
+  },
+  {
+    "id": "IT-SYN-14-S04-M03",
+    "display": true,
+    "raw": "*[\\text{CP} \\ \\text{Chi} \\ [\\text{IP} \\ \\cancel{\\dots} \\ ]]"
+  },
+  {
+    "id": "IT-SYN-15-S04-P01",
+    "display": false,
+    "raw": "DiscourseP"
+  },
+  {
+    "id": "IT-SYN-15-S04-M01",
+    "display": true,
+    "raw": "\\text{Direkt citat} + [\\text{Inquit-sats: } \\mathbf{V}_{\\text{yttrande}} + \\mathbf{NP}_{\\text{subjekt}} + (\\text{PP}_{\\text{sätt}})]"
+  },
+  {
+    "id": "IT-SYN-15-S04-M02",
+    "display": true,
+    "raw": "\\text{«Verrò presto», } [\\mathbf{promise} \\ (\\text{V}) \\ \\mathbf{Marco} \\ (\\text{NP}) \\ \\text{sorridendo} \\ (\\text{Ger})] \\quad \\checkmark"
+  },
+  {
+    "id": "IT-SYN-15-S04-M03",
+    "display": true,
+    "raw": "* \\text{«Verrò presto», } [\\mathbf{Marco} \\ (\\text{NP}) \\ \\mathbf{promise} \\ (\\text{V})] \\quad \\text{(Oidiomatiskt i narrativ stil)}"
+  },
+  {
+    "id": "IT-SYN-16-S02-M01",
+    "display": true,
+    "raw": "\\textbf{Protasi (Försats: tema/bakgrund)} \\longrightarrow \\textbf{Apodosi (Eftersats: rema/kärna)}"
+  },
+  {
+    "id": "IT-SYN-16-S04-M01",
+    "display": true,
+    "raw": "\\text{Basstruktur: } [[\\mathbf{NP}_{\\text{tung}}] \\ [\\text{V} \\dots]] \\quad \\xrightarrow{\\text{Extraposition}} \\quad [\\text{V} \\dots \\ [\\mathbf{NP}_{\\text{tung}}]_{\\text{Focus/Rema}}]"
+  },
+  {
+    "id": "IT-SYN-16-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-SYN-16-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-01-S04-M01",
+    "display": true,
+    "raw": "[\\text{VP} \\ \\mathbf{V}_{[\\text{Pers: }\\alpha, \\ \\text{Num: }\\beta]} \\dots \\ \\mathbf{NP}_{[\\text{Pers: }\\alpha, \\ \\text{Num: }\\beta]} \\ ]"
+  },
+  {
+    "id": "IT-AGR-02-S02-M01",
+    "display": true,
+    "raw": "\\mathbf{1:a \\ person} \\ > \\ \\mathbf{2:a \\ person} \\ > \\ \\mathbf{3:e \\ person}"
+  },
+  {
+    "id": "IT-AGR-02-S03-L01",
+    "display": false,
+    "raw": "1 + 3 = 1.pl"
+  },
+  {
+    "id": "IT-AGR-02-S03-L02",
+    "display": false,
+    "raw": "2 + 3 = 2.pl"
+  },
+  {
+    "id": "IT-AGR-02-S04-M01",
+    "display": true,
+    "raw": "\\text{Person}(V) = \\min(\\text{Person}(NP_1), \\ \\text{Person}(NP_2), \\ \\dots)"
+  },
+  {
+    "id": "IT-AGR-02-S04-P01",
+    "display": false,
+    "raw": "1 < 2 < 3"
+  },
+  {
+    "id": "IT-AGR-02-S04-M02",
+    "display": true,
+    "raw": "\\text{Numerus}(V) = \\text{Plural}"
+  },
+  {
+    "id": "IT-AGR-02-S04-M03",
+    "display": true,
+    "raw": "\\begin{array}{|l|l|l|}\n\\hline\n\\textbf{Konjunktion och semantik} & \\textbf{Preverbal position} & \\textbf{Postverbal position} \\\\\n\\hline\n\\text{Kopulativ } (e, ed) & \\text{Alltid Plural } (\\text{\\textit{partono}}) & \\text{Plural el. Sing. (närhet)} \\\\\n\\text{Exklusiv disjunktion } (o) & \\text{Singular } (\\text{\\textit{firmerà}}) & \\text{Singular } (\\text{\\textit{firmerà}}) \\\\\n\\text{Inklusiv disjunktion } (o) & \\text{Plural } (\\text{\\textit{fanno}}) & \\text{Plural } (\\text{\\textit{fanno}}) \\\\\n\\text{Nekande korrelativ } (n\\acute{e}\\dots n\\acute{e}) & \\text{Plural } (\\text{\\textit{sanno}}) & \\text{Plural el. Singular} \\\\\n\\hline\n\\end{array}"
+  },
+  {
+    "id": "IT-AGR-02-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-02-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-02-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-02-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-02-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-02-S10-P01",
+    "display": false,
+    "raw": "1 > 2 > 3"
+  },
+  {
+    "id": "IT-AGR-03-S04-M01",
+    "display": true,
+    "raw": "\\begin{array}{|l|l|l|}\n\\hline\n\\textbf{Subjektstyp} & \\textbf{Singularis} & \\textbf{Pluralis} \\\\\n\\hline\n\\text{Kollektiv } (\\text{\\textit{gente, folla, clero}}) & \\textbf{Obligatorisk} & \\text{Agrammatiskt (fel)} \\\\\n\\text{Partitiv } (\\text{\\textit{la maggior parte di}}) & \\textbf{Grammatisk norm} & \\textbf{Accepterad ad sensum} \\\\\n\\text{Kvantifikator } (\\text{\\textit{un centinaio di}}) & \\text{Ovanlig / Pedantisk} & \\textbf{Standard och naturlig} \\\\\n\\hline\n\\end{array}"
+  },
+  {
+    "id": "IT-AGR-04-S04-M01",
+    "display": true,
+    "raw": "\\begin{array}{|l|l|l|}\n\\hline\n\\textbf{Konstruktion} & \\textbf{Manlig adressat} & \\textbf{Kvinnlig adressat} \\\\\n\\hline\n\\text{Adjektiv med } essere & \\text{\\textit{Lei è gentile / fortunato}} & \\text{\\textit{Lei è gentile / fortunata}} \\\\\n\\text{Passato con } essere & \\text{\\textit{Lei è arrivato / è stato invitato}} & \\text{\\textit{Lei è arrivata / è stata invitata}} \\\\\n\\text{Objektsklitika } La & \\text{\\textit{La ringrazio / L'ho vista (o visto)}} & \\text{\\textit{La ringrazio / L'ho vista}} \\\\\n\\text{Possessiv } & \\text{\\textit{Il Suo parere / La Sua casa}} & \\text{\\textit{Il Suo parere / La Sua casa}} \\\\\n\\hline\n\\end{array}"
+  },
+  {
+    "id": "IT-AGR-04-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-04-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-05-S02-P03",
+    "display": false,
+    "raw": "1 + 1 = 2"
+  },
+  {
+    "id": "IT-AGR-05-S04-P01",
+    "display": false,
+    "raw": "CoordP"
+  },
+  {
+    "id": "IT-AGR-05-S04-M01",
+    "display": true,
+    "raw": "\\text{Genus}(Adj) = \\begin{cases} \\text{Femininum}, & \\text{om } \\text{Genus}(NP_1) = \\text{Fem} \\ \\land \\ \\text{Genus}(NP_2) = \\text{Fem} \\\\ \\text{Maskulinum}, & \\text{i alla andra fall} \\end{cases}"
+  },
+  {
+    "id": "IT-AGR-05-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-05-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-05-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-07-S02-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-07-S02-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-07-S02-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-07-S02-L02",
+    "display": false,
+    "raw": "NP_1"
+  },
+  {
+    "id": "IT-AGR-07-S02-L02",
+    "display": false,
+    "raw": "NP_2"
+  },
+  {
+    "id": "IT-AGR-07-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-07-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-07-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-07-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-08-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-08-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-08-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-09-S04-M01",
+    "display": true,
+    "raw": "\\begin{array}{|l|l|l|}\n\\hline\n\\textbf{Geografisk typ} & \\textbf{Isolerad form / Grundform} & \\textbf{Med prepositionen } in \\\\\n\\hline\n\\text{Stad } & \\text{\\textit{Roma, Milano, Parigi}} & \\text{\\textit{a Roma, a Milano, a Parigi}} \\\\\n\\text{Land (f.sg) } & \\text{\\textit{l'Italia, la Francia, la Spagna}} & \\text{\\textit{in Italia, in Francia, in Spagna}} \\\\\n\\text{Land (m.sg/pl) } & \\text{\\textit{il Canada, il Brasile, gli Stati Uniti}} & \\text{\\textit{in Canada, nel Regno Unito, negli USA}} \\\\\n\\text{Region } & \\text{\\textit{la Toscana, il Piemonte, il Lazio}} & \\text{\\textit{in Toscana, in Piemonte, nel Lazio}} \\\\\n\\text{Flod / Berg } & \\text{\\textit{il Po, il Tevere, il Monte Bianco}} & \\text{\\textit{nel Po, sul Monte Bianco}} \\\\\n\\hline\n\\end{array}"
+  },
+  {
+    "id": "IT-AGR-10-S04-M01",
+    "display": true,
+    "raw": "\\textbf{Attribut} \\ > \\ \\textbf{Predikativ} \\ > \\ \\textbf{Relativpronomen} \\ > \\ \\textbf{Personligt pronomen}"
+  },
+  {
+    "id": "IT-AGR-10-S04-M02",
+    "display": true,
+    "raw": "\\xleftarrow{\\text{Strikt grammatiskt genus}} \\qquad\\qquad\\qquad\\qquad \\xrightarrow{\\text{Semantiskt genus tillåtet}}"
+  },
+  {
+    "id": "IT-AGR-10-S04-M03",
+    "display": true,
+    "raw": "\\begin{array}{|l|l|l|l|}\n\\hline\n\\textbf{Maskulin grundform} & \\textbf{Modern norm (Crusca)} & \\textbf{Tidigare övergångsform} & \\textbf{Status} \\\\\n\\hline\n\\text{\\textit{il ministro}} & \\textbf{\\textit{la ministra}} & \\text{\\textit{la ministro / il ministro donna}} & \\text{Etablerad standard} \\\\\n\\text{\\textit{il sindaco}} & \\textbf{\\textit{la sindaca}} & \\text{\\textit{la sindaco}} & \\text{Etablerad standard} \\\\\n\\text{\\textit{l'avvocato}} & \\textbf{\\textit{l'avvocata}} & \\text{\\textit{l'avvocatessa}} & \\text{Standard (Crusca)} \\\\\n\\text{\\textit{il chirurgo}} & \\textbf{\\textit{la chirurga}} & \\text{\\textit{la donna chirurgo}} & \\text{Etablerad standard} \\\\\n\\text{\\textit{il presidente}} & \\textbf{\\textit{la presidente}} & \\text{\\textit{la presidentessa}} & \\text{Epikön form på -e} \\\\\n\\hline\n\\end{array}"
+  },
+  {
+    "id": "IT-AGR-10-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-10-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-AGR-10-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-SUB-01-S02-L02",
+    "display": false,
+    "raw": "S_1 = S_2"
+  },
+  {
+    "id": "IT-SUB-01-S02-L02",
+    "display": false,
+    "raw": "S_1 \\neq S_2"
+  },
+  {
+    "id": "IT-SUB-01-S04-M01",
+    "display": true,
+    "raw": "\\begin{array}{|l|l|l|}\n\\hline\n\\textbf{Bisatsfunktion} & \\textbf{Explicit form (Finit)} & \\textbf{Implicit form (Infinit)} \\\\\n\\hline\n\\text{Objektsats } & \\text{\\textit{Credo che tu sia onesto}} & \\text{\\textit{Credo di essere onesto}} \\\\\n\\text{Subjektsats } & \\text{\\textit{È bello che tu venga}} & \\text{\\textit{È bello venire con te}} \\\\\n\\text{Kausalsats } & \\text{\\textit{Poiché pioveva, restammo}} & \\text{\\textit{Piovendo, restammo}} \\\\\n\\text{Temporalsats } & \\text{\\textit{Prima che arrivasse Mario}} & \\text{\\textit{Prima di arrivare a casa}} \\\\\n\\text{Finalsats } & \\text{\\textit{Affinché tutti capiscano}} & \\text{\\textit{Per capire meglio}} \\\\\n\\text{Koncessivsats } & \\text{\\textit{Benché fosse malato}} & \\text{\\textit{Pur essendo malato}} \\\\\n\\hline\n\\end{array}"
+  },
+  {
+    "id": "IT-SUB-01-S06-L02",
+    "display": false,
+    "raw": "S_1 \\neq S_2"
+  },
+  {
+    "id": "IT-SUB-01-S06-L02",
+    "display": false,
+    "raw": "S_1 = S_2"
+  },
+  {
+    "id": "IT-SUB-01-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-SUB-01-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-SUB-02-S04-M01",
+    "display": true,
+    "raw": "\\text{Omission av } \\textit{che} \\implies \\text{Modus}(IP) = \\text{Konjunktiv}"
+  },
+  {
+    "id": "IT-SUB-02-S04-M02",
+    "display": true,
+    "raw": "*\\text{Omission av } \\textit{che} \\land \\text{Modus}(IP) = \\text{Indikativ}"
+  },
+  {
+    "id": "IT-SUB-03-S02-L02",
+    "display": false,
+    "raw": "_i"
+  },
+  {
+    "id": "IT-SUB-03-S02-L02",
+    "display": false,
+    "raw": "PRO_i"
+  },
+  {
+    "id": "IT-SUB-03-S02-L02",
+    "display": false,
+    "raw": "_j"
+  },
+  {
+    "id": "IT-SUB-03-S02-L02",
+    "display": false,
+    "raw": "PRO_j"
+  },
+  {
+    "id": "IT-SUB-03-S04-M01",
+    "display": true,
+    "raw": "\\begin{array}{|l|l|l|}\n\\hline\n\\textbf{Kontrolltyp} & \\textbf{Styrande verb} & \\textbf{Struktur} \\\\\n\\hline\n\\text{Subjektskontroll } (S_1 = PRO) & \\text{\\textit{promettere, sperare, decidere, rifiutare}} & \\text{NP}_1 \\text{ V (a NP}_2) \\text{ di } [PRO_1 \\dots] \\\\\n\\text{Objektskontroll } (Obj = PRO) & \\text{\\textit{ordinare, consigliare, permettere, vietare}} & \\text{NP}_1 \\text{ V a NP}_2 \\text{ di } [PRO_2 \\dots] \\\\\n\\text{Objektskontroll ackusativ} & \\text{\\textit{costringere, convincere, invitare}} & \\text{NP}_1 \\text{ V NP}_2 \\text{ a } [PRO_2 \\dots] \\\\\n\\text{Godtycklig kontroll } (PRO_{arb}) & \\text{\\textit{opersonliga: conviene, bisogna, è bello}} & \\text{V } [PRO_{arb} \\dots] \\\\\n\\hline\n\\end{array}"
+  },
+  {
+    "id": "IT-SUB-03-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-SUB-03-S09-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-SUB-04-S04-M01",
+    "display": true,
+    "raw": "\\begin{array}{|l|l|l|}\n\\hline\n\\textbf{Matrixverb / Kontext} & \\textbf{Modus} & \\textbf{Exempel} \\\\\n\\hline\n\\text{Enkel förfrågan om fakta} & \\textbf{Indikativ} & \\text{\\textit{Dimmi a che ora parte il treno.}} \\\\\n\\text{Osäkerhet, tvekan, skrift} & \\textbf{Konjunktiv} & \\text{\\textit{Non so chi sia quell'uomo.}} \\\\\n\\text{Hypotes / Framtid i dåtid} & \\textbf{Konditionalis} & \\text{\\textit{Mi domandavo se verrebbe / sarebbe venuto.}} \\\\\n\\text{Identiskt subjekt} & \\textbf{Infinitiv} & \\text{\\textit{Non so cosa fare.}} \\\\\n\\hline\n\\end{array}"
+  },
+  {
+    "id": "IT-SUB-05-S02-L02",
+    "display": false,
+    "raw": "S_1 \\neq S_2"
+  },
+  {
+    "id": "IT-SUB-05-S02-L02",
+    "display": false,
+    "raw": "S_1 = S_2"
+  },
+  {
+    "id": "IT-SUB-05-S04-M01",
+    "display": true,
+    "raw": "\\begin{array}{|l|l|l|}\n\\hline\n\\textbf{Konjunktion} & \\textbf{Obligatoriskt Modus} & \\textbf{Exempel} \\\\\n\\hline\n\\text{\\textit{quando}} & \\text{Indikativ (framtid/dåtid)} & \\text{\\textit{Quando arriverai, chiamami.}} \\\\\n\\text{\\textit{mentre}} & \\text{Indikativ (imperfetto)} & \\text{\\textit{Mentre studiava, ascoltava musica.}} \\\\\n\\text{\\textit{prima che}} & \\textbf{Konjunktiv (alltid)} & \\text{\\textit{Prima che sia troppo tardi.}} \\\\\n\\text{\\textit{prima di}} & \\textbf{Infinitiv (identiskt subj.)} & \\text{\\textit{Prima di uscire, spegni la luce.}} \\\\\n\\text{\\textit{dopo che}} & \\text{Indikativ (dåtidsformer)} & \\text{\\textit{Dopo che ebbe parlato, se ne andò.}} \\\\\n\\text{\\textit{dopo}} & \\textbf{Infinitiv perfekt} & \\text{\\textit{Dopo aver parlato, se ne andò.}} \\\\\n\\text{\\textit{finché / finché non}} & \\text{Indikativ} & \\text{\\textit{Aspettò finché non fu giorno.}} \\\\\n\\hline\n\\end{array}"
+  },
+  {
+    "id": "IT-SUB-06-S04-M01",
+    "display": true,
+    "raw": "\\begin{array}{lcccc}\n\\textbf{Tematisk orsak (Tema):} & [\\text{Poiché / Siccome / Dato che } + \\text{Sats}] & , & [\\text{Huvudsats}] \\\\\n\\textbf{Rematisk orsak (Rema):} & [\\text{Huvudsats}] & & [\\text{perché } + \\text{Sats}]\n\\end{array}"
+  },
+  {
+    "id": "IT-SUB-06-S04-M02",
+    "display": true,
+    "raw": "\\text{Kausalsats} \\implies \\begin{cases} \\textbf{Indikativ}, & \\text{vid verklig, faktiskt inträffad orsak} \\\\ \\textbf{Konjunktiv}, & \\text{efter } \\textit{non perché} \\text{ (avvisad orsak)} \\end{cases}"
+  },
+  {
+    "id": "IT-SUB-07-S04-P02",
+    "display": false,
+    "raw": "PRO"
+  },
+  {
+    "id": "IT-SUB-09-S01-P02",
+    "display": false,
+    "raw": "P"
+  },
+  {
+    "id": "IT-SUB-09-S01-P02",
+    "display": false,
+    "raw": "Q"
+  },
+  {
+    "id": "IT-SUB-09-S01-P02",
+    "display": false,
+    "raw": "Q"
+  },
+  {
+    "id": "IT-SUB-09-S01-P02",
+    "display": false,
+    "raw": "P"
+  },
+  {
+    "id": "IT-SUB-09-S01-P02",
+    "display": false,
+    "raw": "P \\land Q"
+  },
+  {
+    "id": "IT-SUB-10-S04-P02",
+    "display": false,
+    "raw": "[+irrealis]"
+  },
+  {
+    "id": "IT-SUB-12-S01-P02",
+    "display": false,
+    "raw": "y = f(x)"
+  },
+  {
+    "id": "IT-REL-01-S04-P02",
+    "display": false,
+    "raw": "NP"
+  },
+  {
+    "id": "IT-REL-01-S04-P02",
+    "display": false,
+    "raw": "D"
+  },
+  {
+    "id": "IT-REL-01-S04-P02",
+    "display": false,
+    "raw": "DP"
+  },
+  {
+    "id": "IT-REL-02-S04-P02",
+    "display": false,
+    "raw": "[che_i ... t_i]"
+  },
+  {
+    "id": "IT-REL-03-S04-P01",
+    "display": false,
+    "raw": "[PP \\text{ di cui}]"
+  },
+  {
+    "id": "IT-REL-03-S04-P01",
+    "display": false,
+    "raw": "\\bar{A}"
+  },
+  {
+    "id": "IT-REL-05-S04-P02",
+    "display": false,
+    "raw": "D"
+  },
+  {
+    "id": "IT-REL-05-S04-P02",
+    "display": false,
+    "raw": "N"
+  },
+  {
+    "id": "IT-REL-06-S04-P02",
+    "display": false,
+    "raw": "[t_i]"
+  },
+  {
+    "id": "IT-REL-07-S04-P01",
+    "display": false,
+    "raw": "e"
+  },
+  {
+    "id": "IT-REL-08-S04-P01",
+    "display": false,
+    "raw": "[+irr]"
+  },
+  {
+    "id": "IT-REL-09-S04-P01",
+    "display": false,
+    "raw": "CP/IP"
+  },
+  {
+    "id": "IT-REL-09-S04-P01",
+    "display": false,
+    "raw": "PRO"
+  },
+  {
+    "id": "IT-REL-09-S04-P02",
+    "display": false,
+    "raw": "[PRO_i]"
+  },
+  {
+    "id": "IT-REL-10-S04-P01",
+    "display": false,
+    "raw": "CP"
+  },
+  {
+    "id": "IT-HYP-01-S04-P01",
+    "display": false,
+    "raw": "CP_{cond}"
+  },
+  {
+    "id": "IT-HYP-01-S04-P02",
+    "display": false,
+    "raw": "[+irrealis]"
+  },
+  {
+    "id": "IT-HYP-02-S01-P02",
+    "display": false,
+    "raw": "P → Q"
+  },
+  {
+    "id": "IT-HYP-02-S01-P02",
+    "display": false,
+    "raw": "P"
+  },
+  {
+    "id": "IT-HYP-02-S01-P02",
+    "display": false,
+    "raw": "Q"
+  },
+  {
+    "id": "IT-HYP-02-S04-P01",
+    "display": false,
+    "raw": "TP"
+  },
+  {
+    "id": "IT-HYP-02-S04-P02",
+    "display": false,
+    "raw": "CP"
+  },
+  {
+    "id": "IT-HYP-03-S04-P01",
+    "display": false,
+    "raw": "[+irrealis/potenziale]"
+  },
+  {
+    "id": "IT-HYP-04-S04-P02",
+    "display": false,
+    "raw": "AspP"
+  },
+  {
+    "id": "IT-HYP-05-S04-P01",
+    "display": false,
+    "raw": "T_{past}"
+  },
+  {
+    "id": "IT-HYP-05-S04-P01",
+    "display": false,
+    "raw": "T_{pres}"
+  },
+  {
+    "id": "IT-HYP-05-S04-P02",
+    "display": false,
+    "raw": "AspP"
+  },
+  {
+    "id": "IT-HYP-05-S04-P02",
+    "display": false,
+    "raw": "TP"
+  },
+  {
+    "id": "IT-HYP-06-S04-P01",
+    "display": false,
+    "raw": "CP_{cond}"
+  },
+  {
+    "id": "IT-HYP-06-S04-P02",
+    "display": false,
+    "raw": "PRO"
+  },
+  {
+    "id": "IT-SEM-06-S02-L01",
+    "display": false,
+    "raw": "\\neg \\forall x P(x) \\equiv \\exists x \\neg P(x)"
+  },
+  {
+    "id": "IT-SEM-06-S02-L01",
+    "display": false,
+    "raw": "\\forall x \\neg P(x) \\equiv \\neg \\exists x P(x)"
+  },
+  {
+    "id": "IT-SEM-06-S05-L01",
+    "display": false,
+    "raw": "\\exists > \\forall"
+  },
+  {
+    "id": "IT-SEM-06-S05-L01",
+    "display": false,
+    "raw": "\\forall > \\exists"
+  },
+  {
+    "id": "IT-SEM-06-S05-P03",
+    "display": false,
+    "raw": "\\forall > \\exists"
+  },
+  {
+    "id": "IT-SEM-07-S05-P02",
+    "display": false,
+    "raw": "\\forall w \\in W"
+  },
+  {
+    "id": "IT-SEM-07-S05-P02",
+    "display": false,
+    "raw": "w_0"
+  },
+  {
+    "id": "IT-SEM-10-S02-L01",
+    "display": false,
+    "raw": "x \\neq \\text{Marco}"
+  },
+  {
+    "id": "IT-SEM-10-S02-L01",
+    "display": false,
+    "raw": "x"
+  },
+  {
+    "id": "IT-SEM-10-S05-M01",
+    "display": true,
+    "raw": "\\llbracket \\text{Marco}_F \\text{ ha parlato} \\rrbracket^A = \\{ \\text{Marco ha parlato, Luca ha parlato, Anna ha parlato...} \\}"
+  },
+  {
+    "id": "IT-SEM-10-S05-L01",
+    "display": false,
+    "raw": "P(\\text{Marco}) < P(\\text{Luca})"
+  },
+  {
+    "id": "IT-DIS-01-S04-C01",
+    "display": false,
+    "raw": "\\downarrow"
+  },
+  {
+    "id": "IT-DIS-01-S04-C01",
+    "display": false,
+    "raw": "\\downarrow"
+  },
+  {
+    "id": "IT-DIS-01-S04-C01",
+    "display": false,
+    "raw": "\\downarrow"
+  },
+  {
+    "id": "IT-DIS-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-DIS-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-DIS-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-DIS-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-DIS-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-DIS-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-DIS-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-DIS-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-DIS-11-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-DIS-11-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-DIS-11-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-DIS-11-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-01-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-01-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-01-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-01-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-01-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-01-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-02-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-02-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-02-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-02-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-02-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-02-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-02-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-02-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-02-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-02-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-03-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-03-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-03-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-03-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-03-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-03-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-03-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-03-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-03-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-03-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-03-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-04-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-04-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-04-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-04-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-04-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-04-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-04-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-04-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-04-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-04-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-05-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-06-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-WOR-08-S04-C01",
+    "display": false,
+    "raw": "\\rightarrow"
+  },
+  {
+    "id": "IT-HIS-01-S02-L01",
+    "display": false,
+    "raw": "\\bar{a}, \\breve{a}, \\bar{e}, \\breve{e}, \\bar{\\imath}, \\breve{\\imath}, \\bar{o}, \\breve{o}, \\bar{u}, \\breve{u}"
+  },
+  {
+    "id": "IT-HIS-01-S02-L01",
+    "display": false,
+    "raw": "\\bar{\\imath} →"
+  },
+  {
+    "id": "IT-HIS-01-S02-L01",
+    "display": false,
+    "raw": "\\breve{\\imath}, \\bar{e} →"
+  },
+  {
+    "id": "IT-HIS-01-S02-L01",
+    "display": false,
+    "raw": "\\breve{e} →"
+  },
+  {
+    "id": "IT-HIS-01-S02-L01",
+    "display": false,
+    "raw": "\\bar{a}, \\breve{a} →"
+  },
+  {
+    "id": "IT-HIS-01-S02-L01",
+    "display": false,
+    "raw": "\\breve{o} →"
+  },
+  {
+    "id": "IT-HIS-01-S02-L01",
+    "display": false,
+    "raw": "\\bar{o}, \\breve{u} →"
+  },
+  {
+    "id": "IT-HIS-01-S02-L01",
+    "display": false,
+    "raw": "\\bar{u} →"
+  },
+  {
+    "id": "IT-HIS-01-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Klassiskt latin:} & \\quad \\text{p\\u{e}-dem (ack. sing.)} & \\quad \\text{fam\\u{\\imath}-li-am (ack. sing.)} \\\\\n\\text{Vulg\\\"{a}rlatin:} & \\quad \\text{/'p\\varepsilon-de/} & \\quad \\text{/fa'me-lja/} \\\\\n\\text{Toskansk utveckling:} & \\quad \\text{/'pj\\varepsilon-de/ (diftongering)} & \\quad \\text{/fa'mi-\\lambda a/ (anafones)} \\\\\n\\text{Modern standarditalienska:} & \\quad \\textbf{piede} & \\quad \\textbf{famiglia}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-HIS-03-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Klassiskt latin:} & \\quad \\text{il-lum brā-chi-um (ack. sing.)} & \\quad \\text{il-la brā-chi-a (ack. plur.)} \\\\\n\\text{Vulg\\\"{a}rlatin:} & \\quad \\text{/lo 'brat-tsjo/} & \\quad \\text{/le 'brat-tsja/} \\\\\n\\text{Modern italienska:} & \\quad \\textbf{il braccio} \\text{ (mask. sing.)} & \\quad \\textbf{le braccia} \\text{ (fem. plur.)}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-HIS-04-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Analytiskt vulg\\\"{a}rlatin:} & \\quad \\text{cant\\={a}-re + \\ast a(b)o (jag har att sjunga)} & \\quad \\text{Lat. f\\={e}-c\\={\\imath} (perfekt)} \\\\\n\\text{Toskansk f\\\"{o}rsvagning (-ar- > -er-):} & \\quad \\text{canter- + -\\`{o}} & \\quad \\text{/'f\\varepsilon-t\\int i/} \\\\\n\\text{Modern standardform:} & \\quad \\textbf{canter\\`{o}} \\text{ (futurum)} & \\quad \\textbf{feci} \\text{ (passato remoto)}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-HIS-05-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Vers 1--2 (framf\\\"{o}rst\\\"{a}llt led):} & \\quad \\text{Nel mezzo del cammin... } \\textbf{mi ritrovai} \\text{ (proklis)} \\\\\n\\text{Vers 67 (verbinitial huvudsats):} & \\quad \\textbf{Rispuosemi}: \\text{'Non omo, omo gi\\`{a} fui' (enklis)}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-HIS-06-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Initial konstituent (PP):} & \\quad \\text{[}_{\\text{PP}} \\text{ nel cui cospetto ]} \\\\\n\\text{Finit verb (Position 2):} & \\quad \\text{[}_{\\text{V}} \\text{ ven } \\text{ (viene) ]} \\\\\n\\text{Postverbalt subjekt (Inversion):} & \\quad \\text{[}_{\\text{DP}} \\text{ lo dir presente ]}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-HIS-07-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Poetisk originalvers:} & \\quad \\text{Silvia, rimembri ancora... quando belt\\textasciigrave{} } \\textbf{splendea} \\text{ negli occhi tuoi } \\textbf{ridenti e fuggitivi} \\\\\n\\text{Modern prosaparafras:} & \\quad \\text{Silvia, ricordi ancora... quando la bellezza } \\textbf{splendeva} \\text{ nei tuoi occhi } \\textbf{che ridevano e fuggivano}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-HIS-08-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Latinskt ursprung:} & \\quad \\text{non timeo } \\textbf{micam} \\text{ (ackusativ av mica = smula)} \\\\\n\\text{Italiensk fas 2:} & \\quad \\text{non temo } \\textbf{mica} \\text{ (f\\textasciicircum orst\\textasciidieresis arkt negation: inte ett dugg)} \\\\\n\\text{Modern fas 3 (presupposition):} & \\quad \\textbf{Mica} \\text{ temo! / Non temo } \\textbf{mica}! \\text{ (jag \\textasciidieresis ar v\\textasciidieresis al inte r\\textasciidieresis add)}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-HIS-09-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Grafisk text:} & \\quad \\text{Nel mezzo del cammin di nostra vita} \\\\\n\\text{Stavelsedelning:} & \\quad \\text{Nel (1) / mez-zo (2-3) / del (4) / cam-min (5-6) / di (7) / no-stra (8-9) / vi-ta (10-11)} \\\\\n\\text{Metriska accenter:} & \\quad \\text{Nel mezzo (2) ... cammin (6) ... vita (10)} \\\\\n\\text{Klassificering:} & \\quad \\textbf{Endecasillabo a maiore} \\text{ (huvudaccent på 6:e och 10:e stavelsen)}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-SVE-03-S02-L01",
+    "display": false,
+    "raw": "\\Rightarrow"
+  },
+  {
+    "id": "IT-SVE-03-S02-L01",
+    "display": false,
+    "raw": "\\Rightarrow"
+  },
+  {
+    "id": "IT-SVE-03-S02-L01",
+    "display": false,
+    "raw": "\\Rightarrow"
+  },
+  {
+    "id": "IT-SVE-10-S02-L01",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-SVE-10-S02-L01",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-SVE-10-S02-L01",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-SVE-10-S02-L01",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-SVE-10-S02-L01",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-SVE-10-S02-L01",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-SVE-11-S03-Q01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-SVE-11-S03-Q01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-SVE-11-S10-L01",
+    "display": false,
+    "raw": "\\neq"
+  },
+  {
+    "id": "IT-SVE-12-S08-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-SVE-12-S08-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-SVE-12-S08-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-SVE-12-S08-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-SVE-12-S08-L01",
+    "display": false,
+    "raw": "\\longleftrightarrow"
+  },
+  {
+    "id": "IT-REF-01-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Presens indikativ:} & \\quad \\textbf{vengo, vieni, viene, veniamo, venite, vengono} \\\\\n\\text{Passato remoto:} & \\quad \\textbf{venni} \\text{ (1)}, \\text{ venisti (2)}, \\textbf{venne} \\text{ (3)}, \\text{ venimmo (4)}, \\text{ veniste (5)}, \\textbf{vennero} \\text{ (6)} \\\\\n\\text{Futurum / Konditionalis:} & \\quad \\textbf{verrò, verrai...} \\text{ / } \\textbf{verrei, vorrebbe...} \\text{ (synkope + assimilering -nr- > -rr-)} \\\\\n\\text{Hj\\\\\"{a}lpverb:} & \\quad \\textbf{essere} \\text{ (inackusativt r\\\\\"{o}relseverb: } \\textit{\\`{e} venuto, sono venuti}\\text{)}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-REF-02-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Valensformel:} & \\quad \\text{CHIEDERE } [ \\text{Arg}_1: \\text{Subjekt} ] + [ \\text{Arg}_2: \\text{Direkt ackusativobjekt} ] + [ \\text{Arg}_3: \\text{Indirekt dativkomplement (a)} ] \\\\\n\\text{Italiensk sats:} & \\quad \\text{Marco } (\\text{Arg}_1) \\text{ ha chiesto un favore } (\\text{Arg}_2) \\text{ a Luca } (\\text{Arg}_3). \\\\\n\\text{Svensk kontrast:} & \\quad \\text{Marco bad Luca om en tj\\\\\"{a}nst.}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-REF-03-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Dativ + Ackusativ:} & \\quad \\text{ti (dativ) + le (ack. fem. plur.) } \\rightarrow \\textbf{te le} \\\\\n\\text{Verb i passato prossimo:} & \\quad \\text{ho spedito} \\\\\n\\text{Klitikplacering + Kongruens:} & \\quad \\textbf{Te le ho spedite} \\text{ ieri.} \\\\\n\\text{Svensk \\textasciidieresis overs\\textasciidieresis attning:} & \\quad \\text{Jag skickade dem till dig i g\\textasciicircum ar.}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-REF-04-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Basstruktur (tv\\\\aa{} satser):} & \\quad \\text{Io faccio [ Il meccanico ripara la macchina ]} \\\\\n\\text{Kausativ sammansm\\\\\"{a}ltning:} & \\quad \\text{Io faccio riparare } \\underbrace{\\text{la macchina}}_{\\text{Direkt ackusativobjekt (OD)}} \\quad \\underbrace{\\text{al meccanico}}_{\\text{Omvandlat dativkomplement (Prep. A)}} \\\\\n\\text{Pronominalisering:} & \\quad \\textbf{Gliela faccio riparare.} \\text{ (gli = al meccanico; la = la macchina)}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-REF-05-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Italiensk term:} & \\quad \\textbf{Accordo del participio passato con il clitico oggetto} \\\\\n\\text{Svensk fackterm:} & \\quad \\text{Perfektparticipets kongruensb\\\\\"{o}jning med framf\\\\\"{o}rst\\\\\"{a}llt ackusativpronomen} \\\\\n\\text{Exempel:} & \\quad \\text{Ieri ho visto Maria } \\rightarrow \\text{Ieri l'ho vist}\\textbf{a}\\text{.} \\\\\n\\text{Teoriramverk:} & \\quad \\text{Morfosyntax och nominal kongruens i GGIC (Vol. 1, Cap. II)}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-REF-06-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Felaktig stavning:} & \\quad \\ast\\text{Qual'è il tuo scopo?} \\quad \\text{(Stigmatiserat fel)} \\\\\n\\text{Korrekt stavning:} & \\quad \\textbf{Qual è il tuo scopo?} \\quad \\text{(Officiell standard)} \\\\\n\\text{Lingvistisk f\\\\\"{o}rklaring:} & \\quad \\text{Troncamento (apokope): } \\textit{quale} \\rightarrow \\textit{qual} \\text{ existerar oberoende av vokal.} \\\\\n\\text{Analogt exempel:} & \\quad \\text{Un buon amico (inte } \\ast\\text{un buon'amico, ty } \\textit{buon} \\text{ \\\\\"{a}r apokope ur } \\textit{buono}\\text{).}\n\\end{aligned}"
+  },
+  {
+    "id": "IT-REF-08-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Koncessiv bisats:} & \\quad \\text{[}_{\\text{CP}} \\text{ Sebbene non si possa negare } [ \\text{ che la diffusione... abbia favorito... } ] ] \\\\\n\\text{Huvudsats:} & \\quad \\text{[}_{\\text{IP}} \\text{ sarebbe tuttavia erroneo } [ \\text{ ritenere } [ \\text{ che le variet\\`{a}... siano destinate... } ] ] ]\n\\end{aligned}"
+  },
+  {
+    "id": "IT-REF-09-S03-M01",
+    "display": true,
+    "raw": "\\begin{aligned}\n\\text{Traditionell konservativ praxis:} & \\quad \\text{Il ministro Maria Rossi } \\text{ (maskulin titel om kvinna)} \\\\\n\\text{Morfologisk kanonisk norm (Crusca):} & \\quad \\textbf{La ministra Maria Rossi} \\text{ (organisk feminin b\\\\\"{o}jning p\\\\aa{} -a)} \\\\\n\\text{Icke-kanonisk grafisk reform:} & \\quad \\ast\\text{L\\\\textschwa{} ministr\\\\textschwa{} / Car\\\\ast{} tutt\\\\ast{}} \\text{ (avvisas av normv\\\\aa{}rden)}\n\\end{aligned}"
+  }
+]

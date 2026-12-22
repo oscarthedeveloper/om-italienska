@@ -1,46 +1,23 @@
-# Om-Italienska
+# Om Italienska 4.4
 
-**Om-Italienska** är en självständigt författad, heltäckande digital referensgrammatika över modern och historisk italienska för svensktalande inlärare, studenter, lärare och forskare. Verket är formgivet som **en bokhylla av levande böcker** enligt `Om-Italienska-designpaket` (version 1.2) och kombinerar vetenskaplig precision, korpusverifiering och källkritik med boktypografisk omsorg.
+Kör `npm run build` med Node.js 24 och öppna site/index.html. Behåll assets och data tillsammans med index.html. Webbpaketet innehåller den körklara versionen.
 
----
+## Läsning
 
-## Projektets omfattning och status
+I IT-SVE-01, avsnitt 04, ligger fem svenska mönster bredvid motsvarande italienska exempel. Knappen Förstora tabellen ger mer läsutrymme. I IT-NOM-03, avsnitt 04, visas en faktaruta med rubriken Observera. Visningsreglerna finns i src/design/lasstod.js. Råmaterialet bevaras för ombyggnad.
 
-- **Innehållsproduktion (100 % KLAR):** **396 validerade huvudartiklar** över **31 moduler** i 5 produktionsvågor, med **1 122 atomära claims**, **1 217 exempel**, **778 övningar** och **73 källor**.
-- **Bokindelning (14 volymer + planerad kulturserie):**
-  - **Italiensk grammatik (`G01–G11`):** 11 volymer (364 artiklar)
-  - **Italiensk språkvariation (`V01`):** 1 volym (12 artiklar)
-  - **Italienska genom tiden (`H01`):** 1 volym (10 artiklar)
-  - **Register och referens (`R01`):** 1 volym (10 artiklar)
-  - **Italiensk kultur (`K`):** Planerad serie (tydligt märkt som kommande)
-- **Designproduktion (Designplan 1.2):**
-  - **Etapp D0–D3 (SLUTFÖRDA):** Referensregister med SHA-256 (`content/registry/layouts.json`), volymregister (`content/registry/books.json`), sättningsspecifikation v1.1 (`content/registry/typography.json`), Startsida v1.2, Bokhyllan och Den öppna boken med alla 7 layoutprinciper (`L01–L07`), tre läslägen (*Uppslag*, *En sida*, *Löpande läsning*) och permanent innehållsförteckning under boken (`site/index.html`).
-  - **Nästa etapp:** **Etapp D4 (Verklig pilot)** — Provsättning av de 12 pilotartiklarna, längre italienskt textprov (`L06`) och breda tabeller i bokform.
+Sidan Anteckningar är borttagen. Appen läser, skriver eller raderar inga egna anteckningar från tidigare versioner.
 
----
+## Kontroll efter bygge
 
-## Datamodell, bokvärld och verifierbarhet
+Kör npm test, node scripts/g1-baseline.cjs --check, node scripts/g3-paritet.cjs och node scripts/lasprov.cjs. För webbläsarprov används node scripts/g3-browser.cjs och python3 scripts/g3-bilder.py. Öppna sedan g3-svep.html, g3-resor.html, g3-axe.html och g3-bilder.html under site. Filerna fore.html, etapp2.html och bildprov.html är historiska testunderlag. De ingår inte i webbpaketet.
 
-1. `content/registry/articles.json`: Kanoniskt innehållsregister över samtliga 396 artiklar.
-2. `content/registry/books.json`: De 14 bokvolymerna (`G01–R01`) och kopplingen till modulerna och artiklarna.
-3. `content/registry/layouts.json`: De 7 layoutprinciperna (`L01–L07`) och SHA-256-referenserna (inklusive dokumentation av att bild 5 och 6 är byteidentiska).
-4. `content/registry/typography.json`: Sättningsspecifikation v1.1 vid 1040 CSS-pixlars satscontainerbredd.
-5. `content/sources/bibliography.json`: 73 primära och sekundära källor (GGIC, Serianni, Salvi-Vanelli, Berruto, Patota, Rohlfs, CORIS, KIParla, Crusca m.fl.).
-6. `content/claims/<MODULE>.json`, `content/examples/<MODULE>.json`, `content/exercises/<MODULE>.json`: Atomära regelpåståenden, språkexempel och övningar.
-7. `content/articles/<MODULE>/<ID>.mdx`: De 396 artiklarna enligt tiopunktskontraktet.
-8. `site/index.html`: Den byggda interaktiva webbapplikationen (Startsida v1.2, Bokhylla, Öppen bok och L01–L07).
+## Startsidan
 
----
+Kartdata från Natural Earth via world-atlas 2.0.2. Projektionen förstorar Europa. Se src/design/atlas.js och atlas.css samt scripts/build-site.js för sidmarkup. Kör python3 scripts/atlas-test.py efter bygge och öppna site/atlas-test.html för layoutprov.
 
-## Bygg och validering
+## Gemensam navigation
 
-```bash
-# Bygg webbapplikationen (site/index.html & site/data/catalog.json)
-npm run build
+Alla vyer delar sidhuvudet i scripts/navigation.cjs. Menyerna styrs av src/design/atlas.js. IBM Plex Sans levereras lokalt via Fontsource Variable 5.3.1 med licens i src/assets/fonts. Huvudrubrikerna använder Cormorant Garamond. Globens rörelse följer systemets inställning för minskad rörelse och tidigare sparade val.
 
-# Kör både innehålls- och designvalidering
-npm test
-# eller separat:
-npm run validate:content
-npm run validate:design
-```
+Fristående länkar på undersidorna utanför navigationsfältet markeras med en ockragul bakgrund vid pekning eller tangentbordsfokus. Knappar och menyplattor använder sin befintliga bakgrund.

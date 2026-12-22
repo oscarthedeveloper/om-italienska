@@ -1,0 +1,104 @@
+# grund | Grundläggande ord
+ciao|hej (informellt); buongiorno|god dag; buonasera|god kväll; buonanotte|god natt; arrivederci|på återseende; grazie|tack; prego|varsågod (som svar på tack); per favore/per piacere|snälla (vid en begäran); scusa|ursäkta (till en du säger tu till); mi dispiace|jag beklagar
+sì|ja; no|nej; forse|kanske; certo|visst; bene|bra (adverb); male|dåligt (adverb); molto|mycket (adverb); poco|lite (motsats till mycket); abbastanza|tillräckligt; troppo|för mycket
+chi|vem; che cosa/cosa|vad (frågeord); dove|var (frågeord); quando|när (frågeord); come|hur (frågeord); perché|varför; quanto|hur mycket (ett ord); quale|vilken (singular, med slut-e); qui/qua|här; lì/là|där
+io|jag; tu|du (informellt); lui|han (modernt subjekt); lei|hon (modernt subjekt); noi|vi (subjekt); voi|ni (flera personer); loro|de (modernt subjekt); qualcuno|någon (obestämd person); nessuno|ingen (obestämd person); tutti|alla (maskulin plural)
+essere|vara; avere|ha; fare|göra; dire|säga; andare|gå eller åka (ta sig till en plats); venire|komma; vedere|se; sentire|höra; sapere|veta; capire|förstå
+
+# vardag | Vardag och omgivning
+la città|staden; il paese|byn eller det lilla samhället; la strada|gatan; il marciapiede|trottoaren; la piazza|torget; il quartiere|stadsdelen; il negozio|butiken; il mercato|marknaden; il supermercato|livsmedelsbutiken av stormarknadstyp; la farmacia|apoteket
+la panetteria|bageributiken; la libreria|bokhandeln; la biblioteca|biblioteket; l’ufficio postale|postkontoret; il municipio|stadshuset; la banca|banken; il parco|parken; la fontana|fontänen; il ponte|bron; il semaforo|trafikljuset
+l’indirizzo|adressen; la chiave|nyckeln; il portafoglio|plånboken; il telefono|telefonen; l’ombrello|paraplyet; la borsa|väskan eller handväskan; lo zaino|ryggsäcken; il sacchetto|den lilla påsen; il denaro/i soldi|pengarna; il resto|växeln (pengar man får tillbaka)
+pagare|betala; comprare/acquistare|köpa; vendere|sälja; costare|kosta; cercare|leta efter; trovare|hitta; perdere|tappa bort; aprire|öppna; chiudere|stänga; aspettare|vänta
+entrare|gå in; uscire|gå ut; attraversare|korsa (en gata); girare|svänga; vicino|nära; lontano|långt bort; a destra|till höger; a sinistra|till vänster; dritto/diritto|rakt fram (ett ord); dietro|bakom
+
+# mat-klader | Kropp, kläder och mat
+la testa|huvudet; il viso/la faccia|ansiktet; l’occhio|ögat; il naso|näsan; la bocca|munnen; l’orecchio|örat; il dente|tanden; la mano|handen; il braccio|armen; il piede|foten
+la camicia|skjortan; la maglietta|t-tröjan; i pantaloni|byxorna; la gonna|kjolen; il vestito/l’abito|klänningen; la giacca|jackan eller kavajen; il cappotto|rocken; la scarpa|skon; il calzino|strumpan (kort); il cappello|hatten
+l’acqua|vattnet; il latte|mjölken; il caffè|kaffet; il tè|teet; il pane|brödet; il riso|riset (livsmedlet); la pasta|pastan; il burro|smöret; il formaggio|osten; l’uovo|ägget
+la carne|köttet; il pesce|fisken; il pollo|kycklingen; la patata|potatisen; il pomodoro|tomaten; la carota|moroten; la cipolla|löken; la mela|äpplet; la pera|päronet; l’arancia|apelsinen
+la colazione|frukosten; il pranzo|lunchen; la cena|middagen (kvällsmåltiden); il gelato|glassen; lo zucchero|sockret; il sale|saltet; mangiare|äta; bere|dricka; cucinare|laga mat; ordinare|beställa (på restaurang)
+
+# tid | Tid och kalender
+oggi|i dag; ieri|i går; domani|i morgon; dopodomani|i övermorgon; l’altro ieri|i förrgår; adesso/ora|nu; presto|tidigt; tardi|sent; prima|före (tidsadverb, ett ord); dopo|efter (tidsadverb, ett ord)
+lunedì|måndag; martedì|tisdag; mercoledì|onsdag; giovedì|torsdag; venerdì|fredag; sabato|lördag; domenica|söndag; il fine settimana/il weekend|veckoslutet; la settimana|veckan; il giorno|dagen (tidsenhet)
+gennaio|januari; febbraio|februari; marzo|mars; aprile|april; maggio|maj; giugno|juni; luglio|juli; agosto|augusti; settembre|september; ottobre|oktober; novembre|november; dicembre|december
+la primavera|våren; l’estate|sommaren; l’autunno|hösten; l’inverno|vintern; il mese|månaden; l’anno|året; l’ora|timmen; il minuto|minuten
+la mattina/il mattino|morgonen; il pomeriggio|eftermiddagen; la sera|kvällen; la notte|natten; mezzogiorno|klockan tolv på dagen (ett ord); mezzanotte|midnatt; la data|datumet; il compleanno|födelsedagen; la scadenza|sista dagen för något; il calendario|kalendern
+
+# hem | Hem och möbler
+la casa|huset eller hemmet; l’appartamento|lägenheten; la stanza/la camera|rummet; la cucina|köket; il soggiorno/il salotto|vardagsrummet; il bagno|badrummet; la camera da letto|sovrummet; il corridoio|korridoren; il balcone|balkongen; il giardino|trädgården
+la porta|dörren; la finestra|fönstret; il pavimento|golvet; il soffitto|innertaket; la parete|innerväggen; il tetto|yttertaket; le scale|trappan (plural på italienska); l’ascensore|hissen; il garage|garaget; la cantina|källaren
+il tavolo|bordet; la sedia|stolen; il divano|soffan; la poltrona|fåtöljen; il letto|sängen; l’armadio|garderoben; il comodino|sängbordet; lo scaffale|hyllan; il cassetto|byrålådan; lo specchio|spegeln
+la lampada|lampan; il tappeto|mattan; la tenda|gardinen; il cuscino|kudden; la coperta|filten; il materasso|madrassen; il lenzuolo|lakanet; l’asciugamano|handduken; la doccia|duschen; il lavandino|handfatet
+il frigorifero/il frigo|kylskåpet; il forno|ugnen; la lavatrice|tvättmaskinen; la lavastoviglie|diskmaskinen; l’aspirapolvere|dammsugaren; la scopa|sopborsten; il secchio|hinken; il rubinetto|vattenkranen; la serratura|dörrlåset; il campanello|ringklockan
+
+# fritid | Fritid och sport
+il tempo libero|fritiden; la passeggiata|promenaden; l’escursione|utflykten eller vandringen; il campeggio|campingen; la spiaggia|stranden; la piscina|simbassängen; la palestra|gymmet; lo stadio|stadion; la squadra|laget; la partita|matchen
+l’allenamento|träningen (träningspasset); l’allenatore|tränaren (man); il campionato|mästerskapet eller ligan; il torneo|turneringen; la gara|tävlingen; la vittoria|segern; la sconfitta|förlusten (i en match); il pareggio|det oavgjorda resultatet; il gol/la rete|målet (poäng i fotboll); il fischietto|visselpipan
+il calcio|fotbollen (sporten); la pallavolo|volleybollen; la pallacanestro/il basket|basketbollen (sporten); il nuoto|simningen; il ciclismo|cykelsporten; la corsa|löpningen; lo sci|skidåkningen; il pattinaggio|skridskoåkningen; l’arrampicata|klättringen; l’equitazione|ridningen
+nuotare|simma; correre|springa; pedalare|trampa (på en cykel); sciare|åka skidor; pattinare|åka skridskor; giocare|spela eller leka; allenarsi|träna sig; vincere|vinna; pareggiare|spela oavgjort; tifare|heja på (ett lag)
+gli scacchi|schacket; il mazzo di carte|kortleken; il dado|tärningen; il gioco da tavolo|brädspelet; il passatempo|tidsfördrivet; il ricamo|broderiet; il giardinaggio|trädgårdsskötseln; il disegno|teckningen; la fotografia|fotograferingen eller fotografiet; il collezionismo|samlandet som hobby
+
+# resor | Resor och transport
+il viaggio|resan; il biglietto|biljetten; la prenotazione|bokningen; la partenza|avgången; l’arrivo|ankomsten; il ritardo|förseningen; la coincidenza|anslutningen (till ett annat färdmedel); il binario|järnvägsspåret (vid avgång); la stazione|stationen; la fermata|hållplatsen
+il treno|tåget; l’autobus|bussen; il tram|spårvagnen; la metropolitana|tunnelbanan; il taxi|taxin; il traghetto|färjan; l’aereo|flygplanet; l’automobile/la macchina/l’auto|bilen; la bicicletta/la bici|cykeln; la motocicletta/la moto|motorcykeln
+l’aeroporto|flygplatsen; il porto|hamnen; il volo|flygningen; il bagaglio|bagaget; la valigia|resväskan; il passaporto|passet; la carta d’imbarco|boardingkortet; il posto a sedere|sittplatsen; il finestrino|fönstret på ett fordon; il pedaggio|vägtullen
+l’albergo/l’hotel|hotellet; l’ostello|vandrarhemmet; la reception|hotellreceptionen; la camera singola|enkelrummet; la camera doppia|dubbelrummet; la mezza pensione|halvpensionen; il supplemento|tilläggsavgiften; la cancellazione|avbokningen; il soggiorno|vistelsen; l’itinerario|resrutten
+prenotare|boka; noleggiare|hyra (ett fordon); guidare|köra (en bil); parcheggiare|parkera; imbarcarsi|gå ombord på ett fartyg eller flygplan; atterrare|landa; decollare|lyfta (om flygplan); cambiare treno|byta tåg; a piedi|till fots; andata e ritorno|tur och retur
+
+# halsa | Hälsa och kropp
+il medico/il dottore|läkaren (man); l’infermiera|sjuksköterskan (kvinna); il dentista|tandläkaren (man); l’ospedale|sjukhuset; il pronto soccorso|akutmottagningen; l’ambulanza|ambulansen; la visita medica|läkarbesöket; la ricetta|receptet (på ett läkemedel); il farmaco/il medicinale|läkemedlet; la compressa/la pastiglia|tabletten (läkemedel)
+la febbre|febern; la tosse|hostan; il raffreddore|förkylningen; l’influenza|influensan; il mal di testa|huvudvärken; il mal di gola|halsontet; la nausea|illamåendet; l’allergia|allergin; la ferita|såret (efter skada); la frattura|benbrottet
+la spalla|axeln; il gomito|armbågen; il polso|handleden; il dito|fingret; il ginocchio|knäet; la caviglia|fotleden; la schiena|ryggen; il cuore|hjärtat; il polmone|lungan; lo stomaco|magsäcken
+il sangue|blodet; la pelle|huden; il muscolo|muskeln; l’osso|benet (i skelettet); la gola|halsen (invändigt); il respiro|andetaget eller andningen; la pressione sanguigna|blodtrycket; il battito cardiaco|hjärtslaget; la digestione|matsmältningen; l’udito|hörseln
+guarire|bli frisk; ammalarsi|bli sjuk; curare|behandla (en sjukdom); riposare|vila; tossire|hosta; starnutire|nysa; respirare|andas; misurare la temperatura|mäta temperaturen; avere male|ha ont; sentirsi meglio|må bättre
+
+# arbete | Arbete och utbildning
+il lavoro|arbetet; l’impiego|anställningen; il mestiere|yrket eller hantverket; la professione|professionen; l’azienda/l’impresa|företaget; l’ufficio|kontoret; il collega|kollegan (man); la collega|kollegan (kvinna); il datore di lavoro|arbetsgivaren; il dipendente|den anställde (man)
+lo stipendio|månadslönen; il contratto|avtalet; il colloquio di lavoro|anställningsintervjun; il curriculum|meritförteckningen (ett ord); la candidatura|kandidaturen eller jobbansökan; il turno|arbetsskiftet; l’orario di lavoro|arbetstiden eller arbetsschemat; le ferie|semestern från arbetet; il congedo|tjänstledigheten; le dimissioni|den egna uppsägningen
+la scuola|skolan; l’università|universitetet; l’aula|lektionssalen; il corso|kursen; la lezione|lektionen; il compito|uppgiften; l’esame|examenstillfället eller provet (ett ord); il voto|betyget; la laurea|universitetsexamen; il diploma|examensbeviset
+lo studente|studenten (man); la studentessa|studenten (kvinna); l’insegnante|läraren; la materia|skolämnet; il quaderno|skrivhäftet; la penna|pennan (med bläck); la matita|blyertspennan; la lavagna|skrivtavlan; il dizionario|ordboken; il manuale|läroboken eller handboken
+studiare|studera; insegnare|undervisa; imparare/apprendere|lära sig; spiegare|förklara; ripassare|repetera studiestoff; superare un esame|klara ett prov; assumere|anställa; licenziare|säga upp (en anställd); consegnare|lämna in (en uppgift); iscriversi|skriva in sig
+
+# relationer | Känslor och relationer
+la gioia|glädjen; la tristezza|sorgsenheten; la paura|rädslan; la rabbia|ilskan; la vergogna|skammen; la sorpresa|överraskningen; il sollievo|lättnaden; la delusione|besvikelsen; la speranza|hoppet; la nostalgia|nostalgin
+la felicità|lyckan; l’ansia|ångesten eller oron; la noia|tristessen; la gelosia|svartsjukan; l’invidia|avundsjukan; l’orgoglio|stoltheten; la gratitudine|tacksamheten; il rimorso|samvetskvalet; il rimpianto|ångern över en förlorad möjlighet; l’affetto|tillgivenheten
+l’amicizia|vänskapen; la fiducia|förtroendet; il rispetto|respekten; la simpatia|sympatin eller gillandet; il litigio|grälet; il malinteso|missförståndet; la pace|freden; la coppia|paret (i ett förhållande); il matrimonio|äktenskapet eller bröllopet; il divorzio|skilsmässan
+l’amico|vännen (man); l’amica|vännen (kvinna); il vicino|grannen (man); la vicina|grannen (kvinna); il marito|maken; la moglie|hustrun; il fidanzato|pojkvännen eller fästmannen; la fidanzata|flickvännen eller fästmön; il suocero|svärfadern; la suocera|svärmodern
+sorridere|le; piangere|gråta; ridere|skratta; abbracciare|krama; baciare|kyssa; litigare|gräla; perdonare|förlåta; fidarsi|lita på (reflexivt verb); innamorarsi|bli kär; riconciliarsi|försonas
+
+# miljo | Natur och miljö
+la montagna|berget; la collina|kullen; la valle|dalen; la pianura|slätten; il bosco|den mindre skogen; la foresta|den stora skogen; il fiume|floden; il lago|sjön; il mare|havet; l’isola|ön
+la costa|kusten; la scogliera|klippkusten; la cascata|vattenfallet; il ghiacciaio|glaciären; il vulcano|vulkanen; il deserto|öknen; il sentiero|stigen; il terreno|marken eller terrängen; il suolo|jorden som markskikt; la roccia|klippan
+la pioggia|regnet; la neve|snön; la grandine|haglet; il vento|vinden; la nebbia|dimman; il temporale|åskvädret; il fulmine|blixten; il tuono|åskknallen; la siccità|torkan; l’alluvione|översvämningen (naturkatastrofen)
+l’albero|trädet; la foglia|lövet; il ramo|grenen; la radice|roten; il fiore|blomman; il seme|fröet; l’erba|gräset; il fungo|svampen; l’uccello|fågeln; l’insetto|insekten
+l’ambiente|miljön; l’inquinamento|föroreningen som fenomen; i rifiuti|avfallet; il riciclaggio|materialåtervinningen; la raccolta differenziata|källsorteringen; la biodiversità|den biologiska mångfalden; l’energia rinnovabile|den förnybara energin; il cambiamento climatico|klimatförändringen; l’emissione|utsläppet; la tutela ambientale|miljöskyddet
+
+# kultur | Kultur och medier
+il museo|museet; la mostra/l’esposizione|utställningen; la galleria|galleriet; il dipinto/il quadro|målningen (tavlan); la scultura|skulpturen; il ritratto|porträttet; l’affresco|fresken; il restauro|restaureringen; il patrimonio culturale|kulturarvet; il capolavoro|mästerverket
+il teatro|teatern; il palcoscenico|scenen (den fysiska spelplatsen); il sipario|ridån; lo spettacolo|föreställningen; la commedia|komedin; il dramma|dramat; l’attore|skådespelaren (man); l’attrice|skådespelaren (kvinna); il regista|regissören (man); il pubblico|publiken
+il film|filmen; il documentario|dokumentärfilmen; la sceneggiatura|filmmanuset; la trama|handlingen (i ett verk); i sottotitoli|undertexterna; il doppiaggio|dubbningen; la colonna sonora|filmens ljudspår eller filmmusik; la scena|scenen (avsnitt i en film); il personaggio|rollfiguren; la recensione|recensionen
+il romanzo|romanen; il racconto|berättelsen (kort prosatext); la poesia|dikten; il verso|versraden; l’autore|författaren (man); l’autrice|författaren (kvinna); l’editore|förläggaren (man); la copertina|omslaget; il capitolo|kapitlet; la traduzione|översättningen
+il giornale|tidningen; la rivista|tidskriften; il quotidiano|dagstidningen; il titolo|rubriken; il telegiornale|tv-nyheterna; l’intervista|intervjun; il servizio giornalistico|reportaget; la notizia|nyheten (enskild uppgift); la pubblicità|reklamen; il comunicato stampa|pressmeddelandet
+
+# samhalle | Politik och samhälle
+lo Stato|staten; il governo|regeringen; il parlamento|parlamentet; il comune|kommunen; la regione|regionen; la provincia|provinsen; la costituzione|grundlagen (författningen); la legge|lagen; il decreto|dekretet; il regolamento|förordningen eller reglementet
+le elezioni|valet (politisk process, plural); la scheda elettorale|valsedeln; l’elettore|väljaren (man); il candidato|kandidaten (man); il partito|partiet; la maggioranza|majoriteten; la minoranza|minoriteten; l’opposizione|oppositionen; la coalizione|koalitionen; il referendum|folkomröstningen
+il sindaco|borgmästaren (man); la sindaca|borgmästaren (kvinna); il ministro|ministern (man); la ministra|ministern (kvinna); il deputato|parlamentsledamoten i deputeradekammaren (man); il senatore|senatorn (man); il mandato|mandatet; la riforma|reformen; il bilancio|budgeten eller bokslutet; la tassa|avgiften eller skatten knuten till en tjänst
+il diritto|rättigheten eller rätten; il dovere|skyldigheten; la cittadinanza|medborgarskapet; la libertà|friheten; l’uguaglianza|jämlikheten; la giustizia|rättvisan; il tribunale|domstolen; il giudice|domaren (man); la sentenza|domen (domstolsavgörandet); il ricorso|överklagandet
+il sindacato|fackförbundet; lo sciopero|strejken; la manifestazione|demonstrationen; la petizione|namninsamlingen eller petitionen; il volontariato|volontärarbetet som verksamhet; l’associazione|föreningen; il censimento|folkräkningen; il welfare/lo stato sociale|välfärdsstaten eller välfärdssystemet; la disoccupazione|arbetslösheten; il reddito|inkomsten
+
+# begrepp | Abstrakt tänkande
+il concetto|begreppet; l’idea|idén; il pensiero|tanken; il ragionamento|resonemanget; la premessa|premissen; la conclusione|slutsatsen; la deduzione|deduktionen; l’inferenza|inferensen; l’argomento|argumentet (skäl); la controprova|kontrollbeviset eller motprovet
+la causa|orsaken; l’effetto|effekten; la conseguenza|konsekvensen; la condizione|villkoret; il presupposto|förutsättningen; il criterio|kriteriet; il principio|principen; la regola|regeln; l’eccezione|undantaget; il caso limite|gränsfallet
+la possibilità|möjligheten; la necessità|nödvändigheten; la probabilità|sannolikheten; la certezza|vissheten; il dubbio|tvivlet; l’incertezza|osäkerheten; l’ambiguità|tvetydigheten; la contraddizione|motsägelsen; la coerenza|samstämmigheten eller koherensen; l’incoerenza|bristen på inre samstämmighet (ett substantiv)
+la somiglianza|likheten; la differenza|skillnaden; l’analogia|analogin; il contrasto|kontrasten; la distinzione|åtskillnaden; la complessità|komplexiteten; la semplicità|enkelheten; il rapporto/la relazione|relationen eller sambandet; il nesso|kopplingen mellan led i ett resonemang; la reciprocità|ömsesidigheten
+supporre|förmoda; ipotizzare|anta hypotetiskt; dedurre|härleda eller sluta sig till; negare|förneka; affermare|hävda eller påstå; dimostrare|bevisa; confutare|vederlägga; distinguere|skilja åt; confrontare/paragonare|jämföra; sintetizzare|sammanfatta genom att föra ihop huvuddragen
+
+# akademi | Akademiskt språk
+la ricerca|forskningen; lo studio|studien; l’indagine|undersökningen; l’ipotesi|hypotesen; la metodologia|metodologin; il metodo|metoden; il campione|urvalet (av undersökta enheter); il dato|datapunkten; la variabile|variabeln; il parametro|parametern
+la misurazione|mätningen; l’esperimento|experimentet; il gruppo di controllo|kontrollgruppen; la correlazione|korrelationen; la causalità|kausaliteten; la distribuzione|fördelningen; la media|medelvärdet; la mediana|medianen; la deviazione standard|standardavvikelsen; l’intervallo di confidenza|konfidensintervallet
+l’articolo scientifico|den vetenskapliga artikeln; la monografia|monografin; la tesi|avhandlingen eller examensarbetet; il riassunto/la sintesi|sammanfattningen; la bibliografia|bibliografin; la citazione|citatet; la nota a piè di pagina|fotnoten; il riferimento bibliografico|den bibliografiska hänvisningen; la fonte primaria|primärkällan; l’appendice|bilagan i slutet av en bok
+il corpus|korpusen; la frequenza|frekvensen; l’attestazione|belägget (dokumenterad förekomst); l’occorrenza|förekomsten (enskild träff); il contesto|kontexten; la classificazione|klassificeringen; la tassonomia|taxonomin; il paradigma|paradigmet; la definizione|definitionen; la terminologia|terminologin
+rilevare|registrera eller påvisa (ett mönster); verificare|kontrollera eller verifiera; replicare|upprepa en studie (ett ord); stimare|skatta (ett värde); quantificare|kvantifiera; formulare|formulera; corroborare|underbygga med ytterligare belägg; circoscrivere|avgränsa; generalizzare|generalisera; documentare|dokumentera

@@ -2,13 +2,13 @@
 /**
  * Om-Italienska — Utgåvepaginering för Etapp D5 (Slutligt sidmanus)
  * Paginerar samtliga 14 volymer (G01–G11, V01, H01, R01), 31 moduler och 396 validerade artiklar
- * (3 960 sektioner, 1 122 claims, 1 217 exempel, 778 övningar) till ett komplett, låst sidmanus:
- * - content/pagination/edition-manifest.json (Huvudmanifest för hela verket: 1 247 uppslag / 2 494 boksidor)
+ * (3 961 sektioner, 1 122 claims, 1 217 exempel, 778 övningar) till ett komplett, låst sidmanus:
+ * - content/pagination/edition-manifest.json (Huvudmanifest för hela verket: 1 597 uppslag / 3 194 boksidor)
  * - content/pagination/books/<BOOK_ID>.json (Detaljerat sid- och blockmanifest per bokvolym)
  *
  * Krav enligt Designplan v1.2 §§8–10 (Etapp D5):
  * - Varje färdig sida i alla 14 böcker har en tilldelad layoutprincip (L01–L07) och redaktionellt motiv
- * - 0 omotiverade tomsidor, 0 överfulla sidor, 0 faktabortfall (3 960 / 3 960 sektioner)
+ * - 0 omotiverade tomsidor, 0 överfulla sidor, 0 faktabortfall (3 961 / 3 961 sektioner)
  * - Beständiga identiteter: bookId, editionId, chapterId, spreadId, pageId, folio, articleId, blockId, layoutId
  */
 
@@ -809,6 +809,8 @@ console.log(`✅ Byggde slutligt sidmanus (Etapp D5) i content/pagination/editio
 console.log(`   - Böcker: ${editionManifest.totalBooks} volymer (G01–G11, V01, H01, R01)`);
 console.log(`   - Moduler & Artiklar: ${editionManifest.totalModules} moduler, ${editionManifest.totalArticles} artiklar`);
 console.log(`   - Totalt antal bokuppslag: ${editionManifest.totalSpreads} uppslag (${editionManifest.totalPages} numrerade boksidor)`);
-console.log(`   - Bevarade sektioner: ${editionManifest.totalSectionsPreserved} av ${editionManifest.totalArticles * 10} (100,0 %)`);
+const sectionTarget = JSON.parse(fs.readFileSync(path.join(ROOT, "content/canonical/document-tree.json"), "utf8")).counts.sections;
+console.log(`   - Bevarade sektioner: ${editionManifest.totalSectionsPreserved} av ${sectionTarget}`);
+if (editionManifest.totalSectionsPreserved !== sectionTarget) throw new Error("Avvikande antal avsnitt i sidmanuset");
 console.log(`   - Boktypografiska tabeller: ${editionManifest.totalTablesPreserved} st (varav ${editionManifest.totalWideTables} bredtabeller)`);
 console.log(`   - Omotiverade tomsidor: ${editionManifest.unmotivatedBlankPages} · Överfulla sidor: ${editionManifest.overflowPages}`);

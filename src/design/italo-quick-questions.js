@@ -1,0 +1,8 @@
+const quickQuestions = [
+  { label: 'VERBDRILLEN / PRESENS', sentence: 'Io <span>___</span> italiano.', answers: ['studio', 'studi', 'studia'], correct: 0, feedback: ['Rätt. Io studio italiano — jag studerar italienska.', 'Studi hör till tu. Med io använder du studio.', 'Studia hör till tredje person singular. Med io använder du studio.'] },
+  { label: 'KONSTRUKTIONER / ARTIKEL', sentence: '<span>___</span> libro è sul tavolo.', answers: ['La', 'Il', 'Le'], correct: 1, feedback: ['Libro är maskulint och står i singular: il libro.', 'Rätt. Il libro è sul tavolo — boken ligger på bordet.', 'Le är feminin plural. Här står libro i maskulin singular: il libro.'] },
+  { label: 'VERBDRILLEN / PLURAL', sentence: 'Noi <span>___</span> a Roma.', answers: ['abito', 'abitiamo', 'abitano'], correct: 1, feedback: ['Abito hör till io. Med noi använder du abitiamo.', 'Rätt. Noi abitiamo a Roma — vi bor i Rom.', 'Abitano hör till loro. Med noi använder du abitiamo.'] },
+  { label: 'KONSTRUKTIONER / HJÄLPVERB', sentence: 'Maria <span>___</span> arrivata ieri sera.', answers: ['ha', 'è', 'sono'], correct: 1, feedback: ['Arrivare är ett inackusativt rörelseverb och tar essere: è arrivata.', 'Rätt. Maria è arrivata ieri sera — med participkongruens (-a).', 'Sono hör till io eller loro. Tredje person singular är è.'] },
+  { label: 'MENINGSBYGGET / KLITIKA', sentence: 'Hai visto Marco? Sì, <span>___</span> ho visto.', answers: ['lo', 'l’', 'gli'], correct: 1, feedback: ['Framför vokal (ho) elideras normalt lo till l’ i vårdat standardspråk.', 'Rätt. Sì, l’ho visto — direkt objektsklitika med elision framför ho.', 'Gli är indirekt objekt (dativ: till honom), medan vedere styr direkt objekt.'] }
+];
+

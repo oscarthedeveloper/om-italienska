@@ -1,0 +1,85 @@
+:root {
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --ease-in-out:cubic-bezier(.4,0,.2,1);
+  --time-press:140ms; --time-local:200ms; --time-turn:320ms;
+  --time-article:380ms; --time-intro:750ms;
+}
+@media screen {
+  .sky-light {
+    position:absolute; inset:-4%; z-index:-1; pointer-events:none; opacity:0;
+    background:radial-gradient(ellipse 29% 42% at 73% 37%,#edffd970,transparent 95%);
+  }
+  [data-theme=dark] .sky-light {background:radial-gradient(ellipse 28% 50% at 78% 45%,#92f3bc36,transparent)}
+  .ambient-switch {position:absolute;right:5%;top:106px;display:grid;justify-items:end;gap:4px}
+  #ambient,.ambient-switch [role=status]:not(:empty) {
+    border:1px solid #d5f3e063;border-radius:32px;background:#082a20ec;color:#f0fff6;
+    padding:8px 16px;font:500 .875rem var(--font-mono)
+  }
+  #ambient {display:flex;align-items:center;gap:9px}
+  #ambient:disabled {cursor:default}
+  #ambient::before {content:'';box-sizing:border-box;width:10px;height:12px;border-inline:3px solid}
+  #ambient[aria-pressed=false]::before {width:0;border:6px solid transparent;border-left:10px solid;border-right:0}
+  #ambient:disabled::before {border:1px solid;width:12px;border-radius:50%}
+  @media(max-width:900px) {
+    .ambient-switch {position:static;align-self:start;order:1;margin-top:-52px}
+    .land .dock {order:2}
+  }
+  @media(max-width:660px) {
+    .land {gap:24px}
+    .ambient-switch {margin:0}
+    .end {background-image:linear-gradient(90deg,#021910f0,#03271991),url(assets/skog640.webp)}
+    #italo-view:has(.workshop-shell) {background-image:linear-gradient(#06241cb5,#081f17ee),url(assets/skog640.webp)}
+  }
+  .meter-track {display:block;border-radius:8px;height:8px;background:var(--line);overflow:hidden;margin:6px 0}
+  .workshop-activity .meter-track {margin:0 0 20px}
+  .meter-track i {display:block;height:100%;background:var(--accent);transform-origin:left}
+  #path-progress:has(+.meter-track),.workshop-activity progress:has(+.meter-track) {
+    position:absolute;width:1px;height:1px;margin:0;clip-path:inset(50%)
+  }
+  @supports not selector(:has(*)) {.meter-track {display:none}}
+  #route-status:not(:empty) {position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:5;
+    background:#082a20;color:white;border:1px solid #f2cc76;padding:12px 20px;border-radius:24px}
+  .workshop-activity {scroll-margin-block:14px}
+  .workshop-feedback:focus,.exercise-feedback:focus {outline:2px solid var(--accent);outline-offset:3px}
+  .workshop-filters select:focus-visible {outline-color:#f2cc76}
+  .directory-tools input {color:var(--ink);background:var(--paper-light)}
+  .directory-tools input::placeholder {color:var(--ink);opacity:.78}
+}
+@media screen and (prefers-reduced-motion:no-preference) {
+  .has-light .sky-light {opacity:1;animation:light-drift 20s var(--ease-in-out) infinite alternate paused;transition:opacity var(--time-intro) var(--ease-out)}
+  .has-light.is-lit .sky-light {animation-play-state:running}
+  @keyframes light-drift {from {transform:translate(-1%,-1%)} to {transform:translate(1%,1%)}}
+  .go,.secondary,button,.dock a,.folder-item,.home-nav a {transition:transform var(--time-press) var(--ease-out),border-color var(--time-press)}
+  :is(button:enabled,.go,.secondary,.dock a,.folder-item):active {transform:scale(.98)}
+  @media(hover:hover) {.go:hover,.secondary:hover,.dock a:hover,.folder-item:hover {transform:translateY(-2px)}}
+  @keyframes appear {from {opacity:0;transform:translateY(8px)}}
+  @keyframes leave {to {opacity:0}}
+  @keyframes shade {from {opacity:0}}
+  dialog[open] {animation:appear var(--time-local) var(--ease-out)}
+  dialog[open]::backdrop {animation:shade var(--time-local) var(--ease-out)}
+  @media(max-width:700px) {.menu-toggle[aria-expanded=true]+nav {animation:appear var(--time-local) var(--ease-out)}}
+  :root[data-turn]::view-transition {pointer-events:none}
+  :root[data-turn]::view-transition-old(root) {animation:leave var(--time-local) var(--ease-in-out) both}
+  :root[data-turn]::view-transition-new(root) {animation:appear var(--time-turn) var(--ease-out) both}
+  :root[data-turn=article]::view-transition-new(root) {animation-duration:var(--time-article)}
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*) {animation:none!important}
+}
+@media print {.ambient-switch,.sky-light,.meter-track,#route-status {display:none}}
+/* Reserve the same space for navigation, including above the landscape.
+   Keep the shared footer below the first screen even on short study pages. */
+@media screen {
+  html {scrollbar-gutter:stable}
+  #italo-main {display:flow-root;min-height:100vh;min-height:100svh}
+  .site-header .home-nav a {padding-inline:12px}
+  @media(min-width:901px) {
+    .site-header {margin-inline:14px}
+    .site-header.home-header {position:relative;inset:auto;transform:translateY(14px)}
+    #italo-home .land {margin-top:-66px}
+  }
+  @media(max-width:1000px) {
+    .site-header .home-nav a,.site-header .home-nav a[aria-current=page] {padding-inline:5px}
+  }
+}

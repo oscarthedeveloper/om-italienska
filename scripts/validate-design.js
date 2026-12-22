@@ -219,44 +219,33 @@ if (!fs.existsSync(siteHtmlPath) || !fs.existsSync(catalogPath) || !fs.existsSyn
 } else {
   const html = fs.readFileSync(siteHtmlPath, "utf8");
   const requiredMarkers = [
-    'id="oi-home-study"',
-    'id="oi-home"',
-    'id="oi-shelf"',
-    'id="oi-reader"',
-    'id="oi-spread"',
-    'id="oi-toc"',
-    'id="oi-jump"',
-    'id="oi-folio"',
-    'id="oi-share-link"',
-    'id="oi-home-coverstrip"',
-    'id="oi-home-titleindex"',
-    'id="oi-home-workshop"',
-    'id="oi-home-path"',
-    'id="oi-home-notes"',
-    'id="oi-table-focus-drawer"',
-    'id="oi-pilot-shortcuts"',
-    'id="oi-toc-pilot-items"',
-    'data-read-mode-btn="spread"',
-    'data-read-mode-btn="single"',
-    'data-read-mode-btn="flow"',
-    'oi-book-table',
-    'editionSpreadsByBook',
-    'buildCanonicalHash',
-    'applyHashState',
+    'id="italo-app"',
+    'id="italo-main"',
+    'id="italo-home"',
+    'id="italo-view"',
+    'data-nav="shelf"',
+    'data-nav="path"',
+    'data-nav="exercises"',
+    'function comparisonHTML',
+    'id="italo-table-dialog"',
+    'class="document-layout"',
+    'data-content-block',
+    'function renderArticleDocument',
+    'function renderPath',
+    'function renderExercises',
+    'function readingMarkup',
     'hashchange',
-    'om_italienska_reading_state_v12',
-    'ArrowLeft',
-    'ArrowRight',
-    'Escape',
-    'prefers-reduced-motion',
     'lang="sv"',
     'lang="it"',
-    'aria-live="polite"',
-    'L01', 'L02', 'L03', 'L04', 'L05', 'L06', 'L07'
+    'role="status"'
   ];
+  const retiredMarkers = ['data-read-mode-btn=', 'id="oi-spread"', 'id="oi-editorial-toggle"', 'id="oi-volume-start"'];
+  for (const marker of retiredMarkers) {
+    if (html.includes(marker)) error("Den gamla bokläsaren finns kvar i den byggda sajten: " + marker);
+  }
   for (const marker of requiredMarkers) {
     if (!html.includes(marker)) {
-      error(`site/index.html missing required D1–D6 design/accessibility marker: ${marker}`);
+      error(`site/index.html missing required article interface marker: ${marker}`);
     }
   }
   const scriptMatch = html.match(/<script>([\s\S]*?)<\/script>/);
@@ -269,7 +258,7 @@ if (!fs.existsSync(siteHtmlPath) || !fs.existsSync(catalogPath) || !fs.existsSyn
       error(`JavaScript syntax error in site/index.html: ${err.message}`);
     }
   }
-  console.log("✅ D6 · Grundläggande applikationsstruktur validerad (delningslänkar, localStorage, tangentbordsstyrning, språkmarkering; full interaktions- och geometrikontroll körs i A4–A7).");
+  console.log("✅ Artikelarkivets struktur och JavaScript-syntax validerade.");
 }
 
 console.log("\n=================================");
@@ -279,5 +268,5 @@ if (errors.length > 0) {
   process.exit(1);
 } else {
   console.log(`🎉 Struktur- och registervalidering LYCKADES! 0 fel, ${warnings.length} varningar.`);
-  console.log(`📊 Status: D0–D3 struktur verifierad · D4–D6 under åtgärdsplan A0–A7 (schema='passed', contentCoverage='passed', layoutGeometry='passed (A4)', interaction='not-run', visualReview='not-run', linguisticReview='reopened').`);
+
 }
