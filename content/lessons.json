@@ -1,0 +1,1270 @@
+{
+  "IT-MET-01": {
+    "title": "Var ska jag börja?",
+    "example": "Il libro è nuovo. – Boken är ny.",
+    "rule": "Undrar du varför det står *il*? Börja med artiklar. Vill du veta varför *nuovo* slutar på *o*? Gå till adjektiv. Utgå gärna från en mening du själv vill förstå."
+  },
+  "IT-MET-02": {
+    "title": "Form och uppgift",
+    "example": "Anna vede Luca. – Anna ser Luca.",
+    "rule": "Byt plats på namnen. I *Luca vede Anna* är Anna den som blir sedd. Namnet ser likadant ut men har bytt uppgift från subjekt till objekt."
+  },
+  "IT-MET-03": {
+    "title": "Stam och ändelse",
+    "example": "Parlo, parli, parliamo. – Jag talar, du talar, vi talar.",
+    "rule": "Delen *parl-* bär betydelsen. Ändelsen visar vem som talar. Prova att sätta samma ändelser på *cant-* för att säga vem som sjunger."
+  },
+  "IT-MET-04": {
+    "title": "Vilka ord hör ihop?",
+    "example": "La mia nuova bici è rossa. – Min nya cykel är röd.",
+    "rule": "Hela gruppen *la mia nuova bici* svarar på frågan ”Vad är rött?”. En sådan grupp med ett substantiv som kärna kallas nominalfras."
+  },
+  "IT-MET-05": {
+    "title": "Vad behöver verbet?",
+    "example": "Do un libro a Sara. – Jag ger Sara en bok.",
+    "rule": "Fråga vad jag ger och vem som får det. Verbet *dare* ger plats åt både saken och mottagaren. Med *dormo* (jag sover) behövs inget av dem."
+  },
+  "IT-MET-06": {
+    "title": "Hur läser man tecknen?",
+    "example": "La casa bianca. – det vita huset.",
+    "rule": "En stjärna framför *la casa bianco* visar att formen är fel här. Ett frågetecken framför ett exempel betyder ofta att det låter tveksamt i just det sammanhanget."
+  },
+  "IT-MET-07": {
+    "title": "Vad säger en källa?",
+    "example": "Lui parla italiano. – Han talar italienska.",
+    "rule": "En äldre grammatik kan lyfta fram *egli*. I vardagligt tal hör du ofta *lui*. Kontrollera vilken tid och vilken sorts språk källan beskriver."
+  },
+  "IT-MET-08": {
+    "title": "Två sätt att beskriva en mening",
+    "example": "Mi piace il mare. – Jag tycker om havet.",
+    "rule": "Vem känner något? Jag. Vad är subjekt? *Il mare*. Båda frågorna hjälper dig att förstå varför det heter *mi piacciono i laghi* när det gäller flera sjöar."
+  },
+  "IT-MET-09": {
+    "title": "Grammatikord på italienska",
+    "example": "Il gatto dorme. – Katten sover.",
+    "rule": "I en italiensk lärobok kallas *il gatto* för *soggetto* (subjekt) och *dorme* för *verbo* (verb). Leta efter orden i en mening när du lär dig termerna."
+  },
+  "IT-MET-10": {
+    "title": "Läs flera meningar ihop",
+    "example": "Marta entra. Si siede. – Marta kommer in. Hon sätter sig.",
+    "rule": "Stryk under verben och fråga vem som gör vad. Här fortsätter den andra meningen att handla om Marta trots att hennes namn bara står en gång."
+  },
+  "IT-FON-01": {
+    "title": "Bokstav och ljud",
+    "example": "Cena – middag. Casa – hus.",
+    "rule": "Samma bokstav låter olika. I *cena* hör du ett ljud som liknar ch i engelskans *chair*, i *casa* ett k. Ljudskriften visar skillnaden med /tʃ/ och /k/."
+  },
+  "IT-FON-02": {
+    "title": "Fem bokstäver, sju vokalljud",
+    "example": "Pèsca – persika. Pésca – fiske.",
+    "rule": "I standarduttal kan betonat *e* och *o* låta öppna eller slutna. Här visar accenterna uttalet. I vanlig text skrivs båda orden *pesca*."
+  },
+  "IT-FON-03": {
+    "title": "Hör skillnad på konsonanterna",
+    "example": "Palla – boll. Balla – han eller hon dansar.",
+    "rule": "Lägg ett finger på halsen. Vid *b* vibrerar stämbanden redan när ljudet börjar. Vid *p* är de stilla."
+  },
+  "IT-FON-04": {
+    "title": "En eller två konsonanter?",
+    "example": "Pala – spade. Palla – boll.",
+    "rule": "Håll kvar tungan lite längre vid *l* i *palla*. Det är längden på själva konsonanten som skiljer orden åt.",
+    "more": "Tänk dig att du vill beställa pasta. *Penne* är pastasorten, medan *pene* bland annat kan betyda plågor. Håll kvar n ett ögonblick innan du släpper fram sista vokalen."
+  },
+  "IT-FON-05": {
+    "title": "Hur låter gn, gli och sc?",
+    "example": "Bagno – badrum. Figlio – son. Pesce – fisk.",
+    "rule": "Läs *gn* som ett sammanhängande nj-liknande ljud och *gli* i *figlio* som ett mjukt l med tungan mot gommen. I *pesce* hörs ett sj-liknande ljud."
+  },
+  "IT-FON-06": {
+    "title": "När s och z låter olika",
+    "example": "Sole – sol. Sbaglio – misstag.",
+    "rule": "I *sole* är s tonlöst. I *sbaglio* hörs en vibration framför b. Bokstaven z kan motsvara både /ts/ och /dz/."
+  },
+  "IT-FON-07": {
+    "title": "En eller två stavelser?",
+    "example": "Piano – långsamt. Paese – land.",
+    "rule": "Klappa takten. *Pia-no* har två stavelser och *pa-e-se* tre. I *piano* glider i över i a som ett kort j."
+  },
+  "IT-FON-08": {
+    "title": "Dela upp ordet",
+    "example": "Gatto – katt. Strada – gata.",
+    "rule": "Dela *gat-to* mellan de två t-ljuden. I *stra-da* hör hela gruppen *str* till första stavelsen. Den kan ju också inleda ett ord."
+  },
+  "IT-FON-09": {
+    "title": "Var ligger betoningen?",
+    "example": "Àncora – ankare. Ancóra – fortfarande.",
+    "rule": "Läs först med tryck på a och sedan på o. I vanlig text står det *ancora* i båda fallen, så sammanhanget hjälper dig."
+  },
+  "IT-FON-10": {
+    "title": "Lång konsonant mellan ord",
+    "example": "A casa – hemma eller hem.",
+    "rule": "I exempelvis Toscana kan *a casa* låta som *a ccasa*. Nästa ord börjar med en längre konsonant, men stavningen är densamma."
+  },
+  "IT-FON-11": {
+    "title": "När orden flyter ihop",
+    "example": "Dove abiti? – Var bor du?",
+    "rule": "Säg först orden var för sig. Läs sedan frågan i ett svep och låt e i *dove* glida direkt över i a i *abiti*."
+  },
+  "IT-FON-12": {
+    "title": "Vad vill du betona?",
+    "example": "Vieni domani? – Kommer du i morgon?",
+    "rule": "Lägg trycket på *domani* om du undrar vilken dag det blir. Betona *vieni* om du undrar om personen alls kommer."
+  },
+  "IT-FON-13": {
+    "title": "Uttal för svensktalande",
+    "example": "Luna – måne. Vino – vin.",
+    "rule": "Prova ett svenskt o som i ”sol” för italienskt u. Håll sedan i-ljudet i *vino* jämnt hela vägen utan att lägga till ett j."
+  },
+  "IT-FON-14": {
+    "title": "Uttal i olika delar av Italien",
+    "example": "Casa – hus.",
+    "rule": "Du kan höra både ett tonande och ett tonlöst s i *casa*. Lyssna på hur olika talare säger ordet. Betydelsen är densamma."
+  },
+  "IT-ORT-01": {
+    "title": "Bokstavera på italienska",
+    "example": "Come si scrive? – Hur stavas det?",
+    "rule": "Bokstavera *Roma* med de italienska bokstavsnamnen *erre, o, emme, a*. Det är särskilt användbart när du lämnar ditt namn i telefon."
+  },
+  "IT-ORT-02": {
+    "title": "C och g före e och i",
+    "example": "Amico – vän. Amici – vänner. Amiche – kvinnliga vänner.",
+    "rule": "Framför e och i blir c och g mjuka. Ett h emellan bevarar det hårda ljudet, som i *che* och *ghi*."
+  },
+  "IT-ORT-03": {
+    "title": "När behövs dubbelteckning?",
+    "example": "Sete – törst. Sette – sju.",
+    "rule": "Lyssna efter hur länge t hålls kvar. Ett extra t ändrar betydelsen. Jämför *ho sete* (jag är törstig) med *sono le sette* (klockan är sju)."
+  },
+  "IT-ORT-04": {
+    "title": "È eller é?",
+    "example": "Caffè – kaffe. Perché – varför eller därför att.",
+    "rule": "Betonat öppet e skrivs med grav accent i *caffè*. Slutet e får akut accent i *perché*. Båda orden betonas på sista stavelsen."
+  },
+  "IT-ORT-05": {
+    "title": "Qu, cu och cqu",
+    "example": "Quadro – tavla. Cuore – hjärta. Acqua – vatten.",
+    "rule": "Du hör ungefär samma kombination av k och ett kort u i *quadro* och *cuore*. Lär dig *cuore* som ett vanligt undantag och skriv *acqua* med cq."
+  },
+  "IT-ORT-06": {
+    "title": "När slutet försvinner",
+    "example": "Un buon amico – en god vän.",
+    "rule": "*Buono* kortas till *buon* även före en konsonant, som i *buon viaggio*. Därför skriver du ingen apostrof."
+  },
+  "IT-ORT-07": {
+    "title": "När behövs apostrof?",
+    "example": "Un’amica – en väninna. Un amico – en vän.",
+    "rule": "*Una* tappar sitt a framför vokalen i *amica*. Apostrofen visar var a stod. Den maskulina formen *un* är redan färdig."
+  },
+  "IT-ORT-08": {
+    "title": "Accent som skiljer ord åt",
+    "example": "È qui e aspetta. – Han är här och väntar.",
+    "rule": "*È* betyder ”är” och *e* betyder ”och”. Prova samma skillnad med *sì* (ja) och *si* (sig)."
+  },
+  "IT-ORT-09": {
+    "title": "Komma och semikolon",
+    "example": "Mangiamo, Luca! – Nu äter vi, Luca!",
+    "rule": "Kommat visar vem du tilltalar. Ett semikolon kan i stället hålla ihop två fullständiga meningar som hör nära samman."
+  },
+  "IT-ORT-10": {
+    "title": "Så återger du vad någon säger",
+    "example": "Anna disse: «Ciao!» – Anna sa ”Hej!”",
+    "rule": "Citattecknen avgränsar Annas egna ord. Före en längre replik ser du ofta kolon. I dialog kan ett tankstreck markera en ny talare."
+  },
+  "IT-ORT-11": {
+    "title": "Var kan ordet delas?",
+    "example": "Ragazza – flicka.",
+    "rule": "Dela ordet *ra-gaz-za*. Vid ett radbyte hamnar de två z på var sin rad om du delar just där."
+  },
+  "IT-ORT-12": {
+    "title": "Skrivs det med h?",
+    "example": "Ho fame. – Jag är hungrig.",
+    "rule": "Byt till dåtid. Om *avevo fame* fungerar är *ho* en form av *avere*. Utan h betyder *o* ”eller”."
+  },
+  "IT-NOM-01": {
+    "title": "Maskulint eller feminint?",
+    "example": "Il libro – boken. La casa – huset.",
+    "rule": "Ord på *-o* är ofta maskulina och ord på *-a* ofta feminina. Lär dig artikeln samtidigt, särskilt vid *-e*, som i *il mare* och *la notte*."
+  },
+  "IT-NOM-02": {
+    "title": "Ord för personer",
+    "example": "Il collega, la collega – kollegan.",
+    "rule": "Här visar artikeln vem du syftar på. I plural syns skillnaden även i slutet av ordet, *i colleghi* och *le colleghe*."
+  },
+  "IT-NOM-03": {
+    "title": "När genus är fast",
+    "example": "La persona – personen.",
+    "rule": "Även en man kan vara *una persona gentile*. Artikeln följer ordet *persona* oavsett vem du talar om."
+  },
+  "IT-NOM-04": {
+    "title": "När artikeln ändrar betydelsen",
+    "example": "Il fine – syftet. La fine – slutet.",
+    "rule": "I *alla fine del film* handlar det om filmens slut. Ska du beskriva syftet med en kurs väljer du *il fine del corso*."
+  },
+  "IT-NOM-05": {
+    "title": "Från en till flera",
+    "example": "Libro, libri – bok, böcker. Casa, case – hus, flera hus.",
+    "rule": "Byt oftast *-o* mot *-i* och feminint *-a* mot *-e*. För ord på *-e* brukar pluralen sluta på *-i*, som i *notte, notti*."
+  },
+  "IT-NOM-06": {
+    "title": "Ska i eller h vara kvar?",
+    "example": "Camicia, camicie – skjorta, skjortor. Arancia, arance – apelsin, apelsiner.",
+    "rule": "Vid obetonat *-cia* och *-gia* brukar i stå kvar efter vokal och falla bort efter konsonant. I *amiche* bevarar h k-ljudet."
+  },
+  "IT-NOM-07": {
+    "title": "Två olika pluralformer",
+    "example": "Le braccia – armarna. I bracci – armarna på exempelvis en kran.",
+    "rule": "Båda kommer från *il braccio*. Tänk på vad armarna hör till innan du väljer plural."
+  },
+  "IT-NOM-08": {
+    "title": "Samma form i plural",
+    "example": "Un caffè, due caffè – en kaffe, två kaffe.",
+    "rule": "Ord med betoning på sista vokalen ändras normalt inte i plural. Många lånord fungerar likadant, som *il film, i film*."
+  },
+  "IT-NOM-09": {
+    "title": "Ord som helst står i plural",
+    "example": "Dove sono le forbici? – Var är saxen?",
+    "rule": "Italienskan använder oftast plural för en sax. Därför blir även verbet plural, *sono*."
+  },
+  "IT-NOM-10": {
+    "title": "Lite kaffe eller två koppar?",
+    "example": "Vorrei del caffè. – Jag skulle vilja ha lite kaffe.",
+    "rule": "När du beställer *due caffè* räknar du två portioner. Samma ord kan alltså ange både innehållet och antalet koppar."
+  },
+  "IT-NOM-11": {
+    "title": "En grupp eller flera personer?",
+    "example": "La gente aspetta. – Folk väntar.",
+    "rule": "*Gente* omfattar många men står i singular. Byter du till *le persone* behöver du också byta verb till *aspettano*."
+  },
+  "IT-NOM-12": {
+    "title": "Namn på människor och platser",
+    "example": "Anna vive a Roma. – Anna bor i Rom.",
+    "rule": "Personnamn och stadsnamn står här utan artikel. Landsnamn får ofta artikel när de är subjekt, som i *l’Italia è bella*."
+  },
+  "IT-ART-01": {
+    "title": "Il, lo eller la?",
+    "example": "Il libro – boken. Lo studente – studenten. La casa – huset.",
+    "rule": "Titta först på genus och antal. Lyssna sedan på nästa ord. Före s följt av konsonant får maskulina ord *lo* i singular och *gli* i plural.",
+    "more": "Jämför *lo zaino* (ryggsäcken) med *il nuovo zaino* (den nya ryggsäcken). När *nuovo* kommer emellan är det n som styr. Före vokal säger du *l’amico* och *l’amica*, men i plural hörs skillnaden igen i *gli amici* och *le amiche*."
+  },
+  "IT-ART-02": {
+    "title": "Un, uno eller una?",
+    "example": "Un libro – en bok. Uno zaino – en ryggsäck. Una borsa – en väska.",
+    "rule": "Använd *uno* där du skulle säga *lo*. Före vokal får du *un amico* men *un’amica*. Bara *una* tappar en vokal här."
+  },
+  "IT-ART-03": {
+    "title": "När preposition och artikel går ihop",
+    "example": "Vado al cinema. – Jag går på bio.",
+    "rule": "*A* och *il* blir *al*. Byter du till *la stazione* blir det *alla stazione*. Börja med att hitta artikeln."
+  },
+  "IT-ART-04": {
+    "title": "Lite eller några",
+    "example": "Compro del pane e delle mele. – Jag köper bröd och några äpplen.",
+    "rule": "*Del* anger en obestämd mängd. *Delle* står framför något du kan räkna. På svenska utelämnar vi ofta ”lite”."
+  },
+  "IT-ART-05": {
+    "title": "När behövs ingen artikel?",
+    "example": "Luca è medico. – Luca är läkare.",
+    "rule": "När du bara anger yrket räcker *medico*. Beskriver du hur bra han är kan du säga *è un bravo medico* (han är en bra läkare).",
+    "more": "Samma mönster fungerar med nationalitet. *È italiana* betyder ”hon är italienska”. Vill du presentera henne som en av flera deltagare kan du säga *è una delle partecipanti italiane* (hon är en av de italienska deltagarna)."
+  },
+  "IT-ART-06": {
+    "title": "Vilken bok menar du?",
+    "example": "Ho comprato un libro. – Jag har köpt en bok.",
+    "rule": "Du vet vilken bok det är, men din vän hör om den för första gången. Nästa gång kan du säga *il libro* eftersom ni båda vet vilken du menar."
+  },
+  "IT-ART-07": {
+    "title": "När du talar om något i allmänhet",
+    "example": "Mi piacciono i gatti. – Jag tycker om katter.",
+    "rule": "På italienska kan bestämd artikel syfta på hela gruppen. Här betyder *i gatti* katter i allmänhet."
+  },
+  "IT-ART-08": {
+    "title": "Min mamma och mina systrar",
+    "example": "Mia madre e le mie sorelle – min mamma och mina systrar.",
+    "rule": "Med ett enkelt släktskapsord i singular utelämnar du oftast artikeln precis som i *mia madre*. I plural kommer artikeln tillbaka."
+  },
+  "IT-ART-09": {
+    "title": "Städer och länder",
+    "example": "Visito l’Italia. – Jag besöker Italien.",
+    "rule": "Efter *in* säger du normalt *in Italia*. Med en stad använder du ofta *a*, som i *a Roma*."
+  },
+  "IT-ART-10": {
+    "title": "Kroppsdelar och vardagsuttryck",
+    "example": "Mi lavo le mani. – Jag tvättar händerna.",
+    "rule": "*Mi* visar vems händer det gäller. Därför räcker *le mani*. På svenska gör vi ofta likadant."
+  },
+  "IT-ART-11": {
+    "title": "En eller två artiklar?",
+    "example": "Il direttore e il fondatore – direktören och grundaren.",
+    "rule": "Upprepa artikeln när du vill göra det tydligt att rollerna tillhör olika personer. *Il direttore e fondatore* kan beskriva en enda person."
+  },
+  "IT-ART-12": {
+    "title": "Var syns bestämdheten?",
+    "example": "La macchina rossa – den röda bilen.",
+    "rule": "På svenska syns bestämdheten både i *den* och i slutet av *bilen*. På italienska står artikeln framför ordgruppen och *macchina* behåller sin form."
+  },
+  "IT-ADJ-01": {
+    "title": "Så böjer du adjektivet",
+    "example": "Un gatto nero, due gatte nere – en svart hankatt, två svarta honkatter.",
+    "rule": "Låt adjektivet följa substantivet. *Nero* har fyra former, *nero, nera, neri, nere*. *Verde* har bara två, *verde* och *verdi*."
+  },
+  "IT-ADJ-02": {
+    "title": "Före eller efter verbet?",
+    "example": "Le porte rosse – de röda dörrarna. Le porte sono rosse. – Dörrarna är röda.",
+    "rule": "Även när *sono* står emellan får *rosse* samma feminina pluralform som i *le porte rosse*."
+  },
+  "IT-ADJ-03": {
+    "title": "Var ska adjektivet stå?",
+    "example": "Una macchina blu – en blå bil.",
+    "rule": "Börja med färgen efter substantivet. Ord som uttrycker en personlig bedömning står ofta före, som i *una bella macchina*."
+  },
+  "IT-ADJ-04": {
+    "title": "När placeringen ändrar betydelsen",
+    "example": "Un vecchio amico – en gammal vän. Un amico vecchio – en vän som är gammal.",
+    "rule": "Före substantivet kan *vecchio* säga hur länge ni känt varandra. Efteråt handlar det oftare om åldern."
+  },
+  "IT-ADJ-05": {
+    "title": "Bel, bello eller bell’?",
+    "example": "Un bel libro – en fin bok. Un bello zaino – en fin ryggsäck.",
+    "rule": "Före maskulina substantiv följer *bello* samma mönster som *il, lo, l’*. Jämför *l’albero* och *un bell’albero*."
+  },
+  "IT-ADJ-06": {
+    "title": "Egenskap eller typ?",
+    "example": "Una scuola italiana – en italiensk skola.",
+    "rule": "*Italiana* beskriver här vilken sorts skola det är. *Grande* beskriver en egenskap som du lätt kan gradera, *molto grande*."
+  },
+  "IT-ADJ-07": {
+    "title": "Jämför med più och meno",
+    "example": "Luca è più alto di me. – Luca är längre än jag.",
+    "rule": "Använd *di* när du jämför två personer. När du jämför två egenskaper hos samma person passar *che*, som i *più gentile che simpatico*."
+  },
+  "IT-ADJ-08": {
+    "title": "Störst eller väldigt stor?",
+    "example": "È la più grande. – Den är störst. È grandissima. – Den är jättestor.",
+    "rule": "Med *la più grande* jämför du med andra. Ändelsen *-issima* räcker när du bara vill förstärka."
+  },
+  "IT-ADJ-09": {
+    "title": "Bättre och sämre",
+    "example": "Questa pizza è migliore. – Den här pizzan är bättre.",
+    "rule": "*Buono* kan bli *migliore* och *cattivo* kan bli *peggiore*. Jämförelsen finns redan i ordet, så utelämna *più*."
+  },
+  "IT-ADJ-10": {
+    "title": "Vad kommer efter adjektivet?",
+    "example": "Sono pronto a partire. – Jag är redo att åka.",
+    "rule": "Lär dig *pronto a* ihop. Ett annat adjektiv kan kräva *di*, som i *sono felice di partire* (jag är glad att få åka)."
+  },
+  "IT-ADJ-11": {
+    "title": "Flera adjektiv i rad",
+    "example": "Una bella casa bianca – ett vackert vitt hus.",
+    "rule": "På italienska kan adjektiven hamna på var sin sida om substantivet. Två likvärdiga färger binds ofta ihop med *e*, som i *bianca e blu*."
+  },
+  "IT-ADJ-12": {
+    "title": "När substantivet är underförstått",
+    "example": "Prendo quella rossa. – Jag tar den röda.",
+    "rule": "Om ni redan pratar om väskor behöver du inte upprepa *borsa*. Både *quella* och *rossa* visar att det utelämnade ordet är feminint."
+  },
+  "IT-DET-01": {
+    "title": "Min, mitt och mina",
+    "example": "Il mio libro e le mie chiavi – min bok och mina nycklar.",
+    "rule": "Det du äger styr formen. Säg *mio* till *libro* och *mie* till *chiavi* oavsett vem du är."
+  },
+  "IT-DET-02": {
+    "title": "Var står ägarordet?",
+    "example": "La bici è mia. – Cykeln är min.",
+    "rule": "Jämför *la mia bici* (min cykel). När *mia* står för sig efter *è* och anger ägaren behövs normalt ingen artikel framför det."
+  },
+  "IT-DET-03": {
+    "title": "Sin egen eller någon annans?",
+    "example": "Ognuno porta il proprio pranzo. – Var och en tar med sin egen lunch.",
+    "rule": "*Proprio* pekar tillbaka på den som gör något. *Altrui* betyder i stället ”andras”, som i *le cose altrui*."
+  },
+  "IT-DET-04": {
+    "title": "Den här och den där",
+    "example": "Questo libro e quello zaino – den här boken och den där ryggsäcken.",
+    "rule": "*Questo* pekar ofta på det som är nära. *Quello* anpassas efter nästa ljud, så det heter *quel libro* men *quello zaino*."
+  },
+  "IT-DET-05": {
+    "title": "Samma eller en sådan?",
+    "example": "Abbiamo lo stesso problema. – Vi har samma problem.",
+    "rule": "*Medesimo* kan också betyda ”samma” men låter mer formellt. *Un tale problema* betyder ”ett sådant problem”."
+  },
+  "IT-DET-06": {
+    "title": "Varje eller alla?",
+    "example": "Ogni giorno – varje dag. Tutti i giorni – alla dagar.",
+    "rule": "Efter *ogni* står ordet i singular. Efter *tutti* följer här artikel och plural. *Ciascuno* lyfter fram var och en."
+  },
+  "IT-DET-07": {
+    "title": "Några med singular eller plural?",
+    "example": "Qualche libro, alcuni libri – några böcker.",
+    "rule": "Trots att du tänker på flera böcker står *libro* i singular efter *qualche*. Med *alcuni* behöver du plural."
+  },
+  "IT-DET-08": {
+    "title": "Vilken som helst eller vem som helst?",
+    "example": "Scegli un giorno qualsiasi. – Välj vilken dag som helst.",
+    "rule": "*Qualsiasi* och *qualunque* kan stå med ett substantiv. *Chiunque* syftar självt på en person, som i *chiunque può venire* (vem som helst kan komma)."
+  },
+  "IT-DET-09": {
+    "title": "Mycket och många",
+    "example": "Ho molte amiche. – Jag har många väninnor.",
+    "rule": "Framför ett substantiv böjs *molto*. I *sono molto gentili* (de är mycket snälla) förstärker det adjektivet och behåller formen."
+  },
+  "IT-DET-10": {
+    "title": "Ingen och ingenting",
+    "example": "Non vedo nessuno. – Jag ser ingen.",
+    "rule": "När *nessuno* kommer efter verbet behövs normalt *non*. Står det först räcker *nessuno*, som i *nessuno parla* (ingen talar)."
+  },
+  "IT-DET-11": {
+    "title": "En till eller en annan?",
+    "example": "Vuoi un altro caffè? – Vill du ha en kaffe till?",
+    "rule": "*Altro* kan också betyda ”annan”. I *preferisco un altro bar* vill du hellre gå till ett annat kafé."
+  },
+  "IT-DET-12": {
+    "title": "Vad omfattar inte?",
+    "example": "Non tutti capiscono. – Alla förstår inte.",
+    "rule": "Några kan mycket väl förstå. Vill du säga att ingen förstår använder du *nessuno capisce*."
+  },
+  "IT-NUM-01": {
+    "title": "Sätt ihop tal",
+    "example": "Ventuno, ventotto – tjugoett, tjugoåtta.",
+    "rule": "Ta bort sista vokalen i *venti* före *uno* och *otto*. Behåll den i *ventidue*. Tal som slutar på *-tré* får accent, som i *ventitré*."
+  },
+  "IT-NUM-02": {
+    "title": "Första, andra, tredje",
+    "example": "La prima volta – första gången.",
+    "rule": "Ordningstal böjs som adjektiv. Det blir *il primo giorno* men *la prima volta*. Från elva är *-esimo* en bra utgångspunkt."
+  },
+  "IT-NUM-03": {
+    "title": "Bråk och decimaler",
+    "example": "Un quarto – en fjärdedel. Tre quarti – tre fjärdedelar.",
+    "rule": "Böj nämnaren i plural när du har flera delar. Läs 0,25 som *zero virgola venticinque* och 25 % som *venticinque per cento*."
+  },
+  "IT-NUM-04": {
+    "title": "Vad är klockan?",
+    "example": "È l’una. Sono le due. – Klockan är ett. Klockan är två.",
+    "rule": "Använd singular för ett och plural för två till tolv. För ett möte säger du *all’una* eller *alle due*."
+  },
+  "IT-NUM-05": {
+    "title": "Säg datumet",
+    "example": "Il primo maggio – första maj. Il due maggio – andra maj.",
+    "rule": "Använd ordningstal för månadens första dag. Därefter räcker grundtalen. Skriv månaden med liten bokstav."
+  },
+  "IT-NUM-06": {
+    "title": "Mått och priser",
+    "example": "Due chili di mele costano tre euro. – Två kilo äpplen kostar tre euro.",
+    "rule": "Sätt *di* mellan måttet och varan. *Chilo* blir *chili* i plural medan *euro* behåller samma form."
+  },
+  "IT-NUM-07": {
+    "title": "Dubbelt och ett dussin",
+    "example": "Una dozzina di uova – ett dussin ägg.",
+    "rule": "Efter *una dozzina* följer *di* och det du räknar. Vill du ha dubbelt så mycket kan du be om *il doppio*."
+  },
+  "IT-NUM-08": {
+    "title": "När talet är ett substantiv",
+    "example": "Il sette è il mio numero preferito. – Sju är mitt favorittal.",
+    "rule": "När du talar om själva siffran kan du sätta *il* framför den. När du räknar saker räcker *sette libri* (sju böcker)."
+  },
+  "IT-PRO-01": {
+    "title": "Behövs io och tu?",
+    "example": "Parlo italiano. – Jag talar italienska.",
+    "rule": "Ändelsen i *parlo* visar redan vem som talar. Lägg till *io* när du vill göra en jämförelse, som i *io parlo italiano, tu parli svedese*."
+  },
+  "IT-PRO-02": {
+    "title": "När du vill betona mig eller dig",
+    "example": "Cercano te. – Det är dig de söker.",
+    "rule": "Jämför *ti cercano* (de söker dig). Formen *te* låter dig betona personen och behövs även efter en preposition, som i *per te*."
+  },
+  "IT-PRO-03": {
+    "title": "Lo, la, li och le",
+    "example": "Vedi Anna? Sì, la vedo. – Ser du Anna? Ja, jag ser henne.",
+    "rule": "Byt ut namnet mot *la* och sätt det före verbet. Med två flickor blir det *le vedo*."
+  },
+  "IT-PRO-04": {
+    "title": "Sig eller varandra?",
+    "example": "Si lavano. – De tvättar sig. Si salutano. – De hälsar på varandra.",
+    "rule": "Samma *si* kan syfta på var och en för sig eller på något två personer gör mot varandra. Verbet och situationen hjälper dig att välja."
+  },
+  "IT-PRO-05": {
+    "title": "Du, ni och artigt tilltal",
+    "example": "Scusi, Lei parla inglese? – Ursäkta, talar ni engelska?",
+    "rule": "Till en person du tilltalar artigt använder du *Lei* med verbet i tredje person. Till flera säger du normalt *voi* och *parlate*."
+  },
+  "IT-PRO-06": {
+    "title": "Till honom eller till henne?",
+    "example": "Gli scrivo. – Jag skriver till honom. Le scrivo. – Jag skriver till henne.",
+    "rule": "*Gli* används också ofta för ”till dem”. I mer formell text kan du se *scrivo loro*."
+  },
+  "IT-PRO-07": {
+    "title": "Lo kan ersätta en hel tanke",
+    "example": "Sai che parte? Sì, lo so. – Vet du att hon åker? Ja, det vet jag.",
+    "rule": "Här syftar *lo* på hela upplysningen att hon åker. Samma form fungerar oavsett vem upplysningen handlar om."
+  },
+  "IT-PRO-08": {
+    "title": "Den här eller den där?",
+    "example": "Preferisco questa. – Jag föredrar den här.",
+    "rule": "Pekar du på en kjol, *una gonna*, passar *questa*. Pekar du på ett par skor säger du *queste*."
+  },
+  "IT-PRO-09": {
+    "title": "Vem, vad och vilken?",
+    "example": "Chi viene? – Vem kommer? Quale vuoi? – Vilken vill du ha?",
+    "rule": "Använd *chi* för personer och *quale* när du väljer bland flera alternativ. Med *che cosa* frågar du vad något är eller vad någon gör."
+  },
+  "IT-PRO-10": {
+    "title": "Som och som du talar med",
+    "example": "La ragazza che canta – flickan som sjunger.",
+    "rule": "Med en preposition använder du ofta *cui*. Jämför *la ragazza con cui parlo* (flickan jag talar med). Italienskan sätter *con* före *cui*."
+  },
+  "IT-PRO-11": {
+    "title": "Vem syftar pronomenet på?",
+    "example": "Anna parla di sé. – Anna talar om sig själv.",
+    "rule": "*Sé* pekar tillbaka på Anna. I *Anna parla di lei* talar Anna normalt om en annan kvinna."
+  },
+  "IT-PRO-12": {
+    "title": "När personen byts ut",
+    "example": "Marta entra e saluta. – Marta kommer in och hälsar.",
+    "rule": "Vi utgår från att Marta gör båda sakerna. Byter du person kan du säga *Marta entra e Luca saluta* så att läsaren hänger med."
+  },
+  "IT-CLI-01": {
+    "title": "Före eller efter verbet?",
+    "example": "Ti chiamo. – Jag ringer dig. Voglio chiamarti. – Jag vill ringa dig.",
+    "rule": "I presens står *ti* före verbet. Fäster du det vid grundformen *chiamare* faller sista e bort."
+  },
+  "IT-CLI-02": {
+    "title": "Två korta pronomen ihop",
+    "example": "Te lo do. – Jag ger dig den.",
+    "rule": "Börja med mottagaren *te* och lägg sedan till saken *lo*. Byter du ut saken mot *la chiave* (nyckeln) blir det *te la do*.",
+    "more": "Hur blir det om du ger boken till Anna? *Le do il libro* blir *glielo do* (jag ger henne den). Just *glie-* skrivs ihop med nästa pronomen."
+  },
+  "IT-CLI-03": {
+    "title": "Varför blir mi till me?",
+    "example": "Mi dai il libro? Me lo dai? – Ger du mig boken? Ger du mig den?",
+    "rule": "När *lo* läggs till byter *mi* form till *me*. Samma byte hörs i *ti* och *te*, som i *te lo porto* (jag tar med den till dig)."
+  },
+  "IT-CLI-04": {
+    "title": "Två möjliga platser",
+    "example": "Lo voglio vedere. Voglio vederlo. – Jag vill se honom.",
+    "rule": "Med *volere* följt av en grundform kan du sätta *lo* först eller fästa det sist. Välj en av platserna."
+  },
+  "IT-CLI-05": {
+    "title": "Ci för en plats eller en tanke",
+    "example": "Vai a Roma? Sì, ci vado. – Ska du till Rom? Ja, jag ska dit.",
+    "rule": "*Ci* ersätter här *a Roma*. Det kan också ersätta det du tänker på, som i *ci penso* (jag tänker på det)."
+  },
+  "IT-CLI-06": {
+    "title": "När ci hör till uttrycket",
+    "example": "Quanto ci vuole? – Hur lång tid tar det?",
+    "rule": "Lär dig *volerci* som ett eget uttryck. Säg *ci vuole un’ora* men *ci vogliono due ore*. Tiden styr verbets form."
+  },
+  "IT-CLI-07": {
+    "title": "Ne när du anger antal",
+    "example": "Quante mele vuoi? Ne voglio due. – Hur många äpplen vill du ha? Jag vill ha två.",
+    "rule": "Låt *ne* ersätta äpplena och behåll antalet. På svenska räcker det ofta att säga ”två”."
+  },
+  "IT-CLI-08": {
+    "title": "Ne för det du talar om",
+    "example": "Parliamo del viaggio? Ne parliamo domani. – Ska vi prata om resan? Vi pratar om den i morgon.",
+    "rule": "*Parlare di* hör ihop. När ämnet redan är känt kan *ne* ersätta hela gruppen *del viaggio*."
+  },
+  "IT-CLI-09": {
+    "title": "När ci möter ne",
+    "example": "C’è del pane? Ce n’è ancora. – Finns det bröd? Det finns lite kvar.",
+    "rule": "Före *ne* blir *ci* till *ce*. Framför *è* förkortas sedan *ne* till *n’*. I plural ser du hela formen i *ce ne sono due*."
+  },
+  "IT-CLI-10": {
+    "title": "Skriv ihop uppmaningen",
+    "example": "Dimmi! – Säg mig! Dammi la mano! – Ge mig handen!",
+    "rule": "Efter korta uppmaningar som *di’* och *da’* fördubblas ofta första konsonanten i pronomenet. Jämför *dillo* (säg det)."
+  },
+  "IT-CLI-11": {
+    "title": "När flera småord hör till verbet",
+    "example": "Non ce la faccio. – Jag klarar det inte.",
+    "rule": "Lär dig *farcela* som en helhet. I frågan *ce la fai?* (klarar du det?) ändras bara verbformen."
+  },
+  "IT-CLI-12": {
+    "title": "När mi visar engagemang",
+    "example": "Non mi cadere! – Ramla nu inte!",
+    "rule": "Du kan också säga *non cadere*. Med *mi* hörs det tydligare att den som talar oroar sig för den andre."
+  },
+  "IT-CLI-13": {
+    "title": "Varför nämns boken två gånger?",
+    "example": "Il libro, l’ho letto. – Boken har jag läst.",
+    "rule": "Talaren tar först upp boken som samtalsämne. Sedan syftar *l’* tillbaka på den. På svenska räcker det att flytta fram ”boken”."
+  },
+  "IT-CLI-14": {
+    "title": "Var står non?",
+    "example": "Non te lo posso dire. – Jag kan inte säga det till dig.",
+    "rule": "Sätt *non* före hela gruppen *te lo*. Du kan också flytta båda pronomenen till slutet och säga *non posso dirtelo*."
+  },
+  "IT-CLI-15": {
+    "title": "Vad betyder ci här?",
+    "example": "Ci vedono. – De ser oss. Ci vanno. – De åker dit.",
+    "rule": "Pröva att sätta tillbaka ett namn eller en plats. I första meningen svarar *ci* på ”vilka?” och i andra på ”vart?”."
+  },
+  "IT-CLI-16": {
+    "title": "När svenskan säger det",
+    "example": "Lo so. – Jag vet det. Ci penso. – Jag tänker på det. Ne parlo. – Jag talar om det.",
+    "rule": "Börja med det italienska verbet. *Sapere* tar saken direkt, *pensare a* ger *ci* och *parlare di* ger *ne*."
+  },
+  "IT-VRB-01": {
+    "title": "Så hittar du verbformen",
+    "example": "Parliamo italiano. – Vi talar italienska.",
+    "rule": "Slå upp *parlare*. Jämför stammen *parl-* med ändelsen *-iamo* som visar att det är vi som talar."
+  },
+  "IT-VRB-02": {
+    "title": "Verb på -are",
+    "example": "Canto, canti, canta – jag sjunger, du sjunger, hon sjunger.",
+    "rule": "Ta bort *-are* i *cantare*. Lägg till *-o, -i, -a* i singular och *-iamo, -ate, -ano* i plural."
+  },
+  "IT-VRB-03": {
+    "title": "Verb på -ere",
+    "example": "Prendo il treno. – Jag tar tåget.",
+    "rule": "Utgå från *prend-* i *prendere*. Presensformerna är *prendo, prendi, prende, prendiamo, prendete, prendono*."
+  },
+  "IT-VRB-04": {
+    "title": "Verb på -ire",
+    "example": "Dormo – jag sover. Finisco – jag slutar.",
+    "rule": "En del verb får *-isc-* i presens. Jämför *finisco, finisci, finisce* med *finiamo, finite* och *finiscono*. Lär dig jagformen tillsammans med grundformen."
+  },
+  "IT-VRB-05": {
+    "title": "Att vara och att ha",
+    "example": "Sono stanco e ho fame. – Jag är trött och hungrig.",
+    "rule": "På italienska säger man att man har hunger. I duform blir samma mening *sei stanco e hai fame*. Lär dig uttrycket ihop med verbet."
+  },
+  "IT-VRB-06": {
+    "title": "Andare, dare, fare och stare",
+    "example": "Vado a casa. – Jag går hem. Andiamo a casa. – Vi går hem.",
+    "rule": "*Andare* byter stam. Öva jagformen och viformen i par även för *do, diamo*, *faccio, facciamo* och *sto, stiamo*."
+  },
+  "IT-VRB-07": {
+    "title": "Oregelbundna verbstammar",
+    "example": "Bevo acqua. – Jag dricker vatten.",
+    "rule": "I *bere* syns inget v, men du hör det i *bevo* och *beviamo*. Jämför *dire, dico*, *porre, pongo* och *trarre, traggo*."
+  },
+  "IT-VRB-08": {
+    "title": "Kan, vill och måste",
+    "example": "Posso entrare? – Får jag komma in?",
+    "rule": "Byt bara första verbet. *Voglio entrare* betyder att jag vill gå in och *devo entrare* att jag måste. *Entrare* behåller sin grundform."
+  },
+  "IT-VRB-09": {
+    "title": "När stavningen ändras",
+    "example": "Cerco, cerchi – jag söker, du söker.",
+    "rule": "Ett h framför i bevarar k-ljudet i *cerchi*. Säg formerna högt så hör du varför stavningen behöver ändras."
+  },
+  "IT-VRB-10": {
+    "title": "Passato remoto i berättelser",
+    "example": "Venne, vide e vinse. – Han kom, såg och segrade.",
+    "rule": "I många oregelbundna verb delar jagformen, tredje person singular och tredje person plural stam. Jämför *venni, venne, vennero*."
+  },
+  "IT-VRB-11": {
+    "title": "Hur bildas participet?",
+    "example": "Ho parlato. – Jag har talat. Ho scritto. – Jag har skrivit.",
+    "rule": "*Parlare* följer mönstret *-are* till *-ato*. Lär dig vanliga undantag i par, som *scrivere, scritto* och *leggere, letto*."
+  },
+  "IT-VRB-12": {
+    "title": "Verb som saknar vissa former",
+    "example": "Si addice al ruolo. – Det passar för rollen.",
+    "rule": "*Addirsi* används främst i tredje person. När du stöter på ett ovanligt verb kan du först lära dig de former du faktiskt möter."
+  },
+  "IT-VRB-13": {
+    "title": "Verb på -si",
+    "example": "Mi alzo alle sette. – Jag går upp klockan sju.",
+    "rule": "Grundformen är *alzarsi*. Byt både pronomen och verb när du byter person, *ti alzi* (du går upp) och *ci alziamo* (vi går upp)."
+  },
+  "IT-VRB-14": {
+    "title": "Två ord bildar en verbform",
+    "example": "Abbiamo mangiato. – Vi har ätit.",
+    "rule": "*Abbiamo* visar person och tid. *Mangiato* säger vad vi gjort. Byt till *avevamo mangiato* så får du ”vi hade ätit”."
+  },
+  "IT-VRB-15": {
+    "title": "Vad behöver du lära dig om ett verb?",
+    "example": "Ho aperto la porta. – Jag öppnade dörren.",
+    "rule": "Anteckna grundformen *aprire*, participet *aperto* och en hel mening. Då ser du också att verbet kan ta ett objekt direkt."
+  },
+  "IT-VRB-16": {
+    "title": "Så läser du en böjningstabell",
+    "example": "Leggevamo – vi läste.",
+    "rule": "Leta upp *leggere*, välj *imperfetto* och följ raden för *noi*. Jämför med *leggiamo* i presens för att se vad som ändras."
+  },
+  "IT-AUX-01": {
+    "title": "Essere eller avere?",
+    "example": "Ho mangiato. – Jag har ätit. Sono partita. – Jag har åkt.",
+    "rule": "De flesta verb med direkt objekt tar *avere*. Många verb som beskriver en förändring tar *essere*. Lär dig gärna *partire* ihop med *sono partito*."
+  },
+  "IT-AUX-02": {
+    "title": "Verb utan objekt",
+    "example": "Ho dormito. – Jag har sovit. Sono arrivato. – Jag har kommit fram.",
+    "rule": "Båda meningarna fungerar utan objekt men hjälpverben skiljer sig. Rörelse räcker inte som ledtråd. Det heter till exempel *ho camminato*."
+  },
+  "IT-AUX-03": {
+    "title": "När samma verb byter hjälpverb",
+    "example": "Ho iniziato il corso. – Jag började kursen. Il corso è iniziato. – Kursen började.",
+    "rule": "Fråga vem som börjar något. När kursen själv är subjekt och inget objekt följer byter *iniziare* till *essere*."
+  },
+  "IT-AUX-04": {
+    "title": "Hjälpverb med dovere",
+    "example": "Ho dovuto lavorare. – Jag var tvungen att arbeta. Sono dovuta partire. – Jag var tvungen att åka.",
+    "rule": "Ett bra första val är att följa huvudverbet. Jämför *ho lavorato* och *sono partita*."
+  },
+  "IT-AUX-05": {
+    "title": "Hjälpverb med reflexiva verb",
+    "example": "Mi sono svegliata presto. – Jag vaknade tidigt.",
+    "rule": "Med *svegliarsi* använder du *essere*. I plural blir det *ci siamo svegliati* eller *ci siamo svegliate*."
+  },
+  "IT-AUX-06": {
+    "title": "Particip med essere",
+    "example": "Anna è arrivata. – Anna har kommit. Anna e Lia sono arrivate. – Anna och Lia har kommit.",
+    "rule": "Låt slutet på *arrivato* följa den eller dem som kommer. För två kvinnor blir ändelsen *-e*."
+  },
+  "IT-AUX-07": {
+    "title": "Particip med avere",
+    "example": "Ho comprato due mele. – Jag köpte två äpplen.",
+    "rule": "När objektet följer efter verbet behåller participet normalt *-o*. Det heter också *abbiamo comprato due mele*."
+  },
+  "IT-AUX-08": {
+    "title": "När objektet kommer först",
+    "example": "Le mele? Le ho comprate. – Äpplena? Dem har jag köpt.",
+    "rule": "När *lo, la, li* eller *le* står före hjälpverbet följer participet pronomenet. Här ger *le* ändelsen *-e*."
+  },
+  "IT-AUX-09": {
+    "title": "Particip i passiv",
+    "example": "Le lettere sono state spedite. – Breven har skickats.",
+    "rule": "Utgå från *le lettere*. Både *state* och *spedite* får feminin plural eftersom de hör till breven."
+  },
+  "IT-AUX-10": {
+    "title": "När si betyder man",
+    "example": "Si è mangiato bene. – Man åt gott.",
+    "rule": "Med opersonligt *si* används *essere* i sammansatt tid. Jämför *si è partiti presto* (man åkte tidigt), där *partiti* står i plural."
+  },
+  "IT-AUX-11": {
+    "title": "Pronomen och hjälpverb tillsammans",
+    "example": "Mi sono dovuta alzare. Ho dovuto alzarmi. – Jag var tvungen att gå upp.",
+    "rule": "Lägg märke till var *mi* står. Framför hjälpverbet får du *sono*. När *mi* sitter på *alzarmi* använder du *ho* här."
+  },
+  "IT-AUX-12": {
+    "title": "Välj hjälpverb steg för steg",
+    "example": "Maria ha chiuso la porta. – Maria stängde dörren. La porta si è chiusa. – Dörren stängdes.",
+    "rule": "Hitta först grundformen. *Chiudere qualcosa* tar *avere*. Med *chiudersi* väljer du *essere* och låter *chiusa* följa *porta*."
+  },
+  "IT-TAM-01": {
+    "title": "Presens för nu och senare",
+    "example": "Oggi lavoro. Domani parto. – I dag arbetar jag. I morgon åker jag.",
+    "rule": "Båda verben står i presens. Tidsorden visar att det ena gäller i dag och det andra en plan för i morgon. Svenskan fungerar likadant."
+  },
+  "IT-TAM-02": {
+    "title": "Berätta vad som hände",
+    "example": "Ieri ho perso le chiavi. – I går tappade jag nycklarna.",
+    "rule": "Använd *passato prossimo* för en avslutad händelse i ett samtal. Bilda formen med *avere* eller *essere* i presens och ett particip. På svenska passar ofta enkel dåtid."
+  },
+  "IT-TAM-03": {
+    "title": "Beskriv hur det var",
+    "example": "Da piccola andavo spesso al mare. – Som liten åkte jag ofta till havet.",
+    "rule": "*Imperfetto* passar när du beskriver en vana. Jämför *ieri sono andata al mare* (i går åkte jag till havet), som gäller ett tillfälle.",
+    "more": "Tänk på skillnaden mellan ”brukade” och ”en gång”. *Da bambino giocavo a calcio* berättar vad jag brukade göra som barn. *Sabato ho giocato a calcio* berättar vad jag gjorde i lördags."
+  },
+  "IT-TAM-04": {
+    "title": "Dåtid i berättelser",
+    "example": "Il re entrò nella sala. – Kungen gick in i salen.",
+    "rule": "I böcker ser du ofta *passato remoto* när berättelsen går framåt. I ett vardagligt samtal skulle många säga *è entrato*."
+  },
+  "IT-TAM-05": {
+    "title": "Vad hade redan hänt?",
+    "example": "Quando sono arrivato, il treno era già partito. – När jag kom fram hade tåget redan gått.",
+    "rule": "Tåget gick först. Använd *trapassato prossimo* för den tidigare händelsen. Sätt hjälpverbet i imperfetto och behåll participet."
+  },
+  "IT-TAM-06": {
+    "title": "Två händelser tätt efter varandra",
+    "example": "Appena ebbe finito, uscì. – Så snart han var klar gick han ut.",
+    "rule": "*Ebbe finito* är *trapassato remoto*. Du möter formen framför allt i berättelser efter exempelvis *appena*. Börja med att känna igen den när du läser."
+  },
+  "IT-TAM-07": {
+    "title": "Framtid och gissningar",
+    "example": "Domani pioverà. – I morgon kommer det att regna.",
+    "rule": "*Futuro semplice* kan också uttrycka en gissning om nuet. *Saranno le otto* betyder ungefär ”klockan är väl åtta”."
+  },
+  "IT-TAM-08": {
+    "title": "Vad kommer att vara klart?",
+    "example": "Quando avrai finito, usciremo. – När du är klar går vi ut.",
+    "rule": "*Avrai finito* visar att du först ska bli färdig. På svenska räcker ofta presens för båda händelserna."
+  },
+  "IT-TAM-09": {
+    "title": "Bakgrund och händelse",
+    "example": "Leggevo quando ha squillato il telefono. – Jag läste när telefonen ringde.",
+    "rule": "Läsningen pågick redan. *Leggevo* ger bakgrunden och *ha squillato* berättar vad som hände mitt i den."
+  },
+  "IT-TAM-10": {
+    "title": "Finns det ett naturligt slut?",
+    "example": "Ho corso per un’ora. – Jag sprang i en timme.",
+    "rule": "Att springa har inget givet mål. Lägg till en sträcka så får du en slutpunkt, *ho corso cinque chilometri in un’ora* (jag sprang fem kilometer på en timme)."
+  },
+  "IT-TAM-11": {
+    "title": "Vad håller du på med?",
+    "example": "Sto cucinando. – Jag håller på att laga mat.",
+    "rule": "Böj *stare* och lägg till *-ando* eller *-endo* på verbstammen. *Sto leggendo* betyder att jag håller på att läsa."
+  },
+  "IT-TAM-12": {
+    "title": "På väg att börja eller precis färdig?",
+    "example": "Sto per uscire. – Jag ska precis gå ut.",
+    "rule": "*Stare per* pekar framåt. *Ho appena finito di lavorare* (jag har precis arbetat klart) blickar i stället tillbaka."
+  },
+  "IT-TAM-13": {
+    "title": "När tiden ändrar betydelsen",
+    "example": "Conoscevo Anna. – Jag kände Anna. Ho conosciuto Anna a Roma. – Jag lärde känna Anna i Rom.",
+    "rule": "Med *imperfetto* beskriver du hur det var. Med *passato prossimo* kan samma verb ange när något började."
+  },
+  "IT-TAM-14": {
+    "title": "Tid i återberättat tal",
+    "example": "Dice che è stanca. – Hon säger att hon är trött.",
+    "rule": "Flytta hela situationen bakåt. *Ha detto che era stanca* betyder att hon sa att hon var trött. Tröttheten och det hon sa hör till samma tid."
+  },
+  "IT-TAM-15": {
+    "title": "Skulle göra något senare",
+    "example": "Ha detto che sarebbe tornato. – Han sa att han skulle komma tillbaka.",
+    "rule": "Återkomsten låg i framtiden när han talade. Italienskan använder här *sarebbe tornato* även om svenskan bara säger ”skulle komma tillbaka”."
+  },
+  "IT-TAM-16": {
+    "title": "Håll ihop en berättelse",
+    "example": "Pioveva. Ho aperto l’ombrello. – Det regnade. Jag fällde upp paraplyet.",
+    "rule": "Måla först upp situationen med *imperfetto*. För sedan berättelsen framåt med *passato prossimo*. Bytet visar läsaren vad som händer."
+  },
+  "IT-TAM-17": {
+    "title": "Dåtid i olika delar av Italien",
+    "example": "Ieri l’ho visto. Ieri lo vidi. – Jag såg honom i går.",
+    "rule": "Den första formen är vanlig i samtal i stora delar av Italien. Den andra hörs också i vardagligt tal i delar av södern. Ordet *ieri* avgör inte ensamt valet."
+  },
+  "IT-TAM-18": {
+    "title": "Välj dåtid efter vad du vill berätta",
+    "example": "Dormivo. – Jag sov. Ho dormito due ore. – Jag sov i två timmar.",
+    "rule": "På svenska står ”sov” i båda fallen. Fråga om du vill beskriva något som pågick eller se hela perioden som en avslutad händelse."
+  },
+  "IT-MOD-01": {
+    "title": "Fakta, önskan eller uppmaning?",
+    "example": "Vieni. – Du kommer. Spero che tu venga. – Jag hoppas att du kommer.",
+    "rule": "Svenskans ”kommer” ser likadant ut. Italienskan byter här från indikativ till konjunktiv efter *spero che*."
+  },
+  "IT-MOD-02": {
+    "title": "Konjunktiv i presens",
+    "example": "Voglio che tu resti. – Jag vill att du stannar.",
+    "rule": "Efter *voglio che* får *restare* formen *resti*. För regelbundna verb på *-are* är de tre singularformerna i konjunktiv lika."
+  },
+  "IT-MOD-03": {
+    "title": "Konjunktiv om något som har hänt",
+    "example": "Credo che sia partita. – Jag tror att hon har åkt.",
+    "rule": "Jag tror det nu, men resan har redan börjat. Sätt hjälpverbet i konjunktiv presens och lägg till participet, *sia partita* eller *abbia mangiato*."
+  },
+  "IT-MOD-04": {
+    "title": "Konjunktiv efter dåtid",
+    "example": "Volevo che tu restassi. – Jag ville att du skulle stanna.",
+    "rule": "Jämför *voglio che tu resti*. När *voglio* blir *volevo* ändras också *resti* till *restassi*."
+  },
+  "IT-MOD-05": {
+    "title": "Om jag hade vetat",
+    "example": "Se l’avessi saputo, sarei venuto. – Om jag hade vetat det skulle jag ha kommit.",
+    "rule": "Villkoret blev aldrig uppfyllt. Sätt *avessi saputo* efter *se* och använd *sarei venuto* för följden."
+  },
+  "IT-MOD-06": {
+    "title": "Vilka uttryck följs av konjunktiv?",
+    "example": "È importante che tu venga. – Det är viktigt att du kommer.",
+    "rule": "Lär dig början och fortsättningen ihop. *È importante che*, *spero che* och *voglio che* följs normalt av konjunktiv."
+  },
+  "IT-MOD-07": {
+    "title": "Jag vet eller jag tror?",
+    "example": "So che è qui. – Jag vet att hon är här. Credo che sia qui. – Jag tror att hon är här.",
+    "rule": "Titta på uttrycket före *che*. Med *so* presenterar du något som känt. Efter *credo* är konjunktiv det vanliga valet i vårdad skrift."
+  },
+  "IT-MOD-08": {
+    "title": "När du söker någon",
+    "example": "Cerco qualcuno che parli italiano. – Jag söker någon som talar italienska.",
+    "rule": "Du vet kanske ännu inte vem det är. Jämför *conosco una persona che parla italiano* (jag känner en person som talar italienska)."
+  },
+  "IT-MOD-09": {
+    "title": "En önskan utan huvudsats",
+    "example": "Magari fosse vero! – Tänk om det vore sant!",
+    "rule": "*Fosse* är konjunktiv av *essere*. Här räcker *magari* och konjunktiven för att uttrycka en stark önskan."
+  },
+  "IT-MOD-10": {
+    "title": "En artig fråga med skulle",
+    "example": "Vorrei un caffè. – Jag skulle vilja ha en kaffe.",
+    "rule": "*Vorrei* låter mjukare än *voglio* (jag vill ha). Prova också *potresti aiutarmi?* (skulle du kunna hjälpa mig?)."
+  },
+  "IT-MOD-11": {
+    "title": "Vad du skulle ha gjort",
+    "example": "Sarei venuta, ma ero malata. – Jag skulle ha kommit, men jag var sjuk.",
+    "rule": "Böj hjälpverbet i konditionalis och lägg till participet. Med *avere* får du exempelvis *avrei telefonato* (jag skulle ha ringt)."
+  },
+  "IT-MOD-12": {
+    "title": "Be någon göra något",
+    "example": "Apri la porta! – Öppna dörren!",
+    "rule": "Till en vän säger du *apri*. Till flera säger du *aprite*. Vid artigt tilltal till en person använder du *apra*.",
+    "more": "Med vanliga verb på *-are* slutar uppmaningen till en vän på *-a*. Jämför *parla!* (tala!) med *prendi!* (ta!) och *dormi!* (sov!)."
+  },
+  "IT-MOD-13": {
+    "title": "Säg åt någon att låta bli",
+    "example": "Non parlare! – Prata inte!",
+    "rule": "Till en vän använder du *non* och grundformen. Till flera blir det *non parlate*."
+  },
+  "IT-MOD-14": {
+    "title": "Måste eller får inte?",
+    "example": "Non devi entrare. – Du får inte gå in.",
+    "rule": "Om du i stället menar att det är frivilligt kan du säga *non è necessario entrare* (du behöver inte gå in). Då undviker du ett missförstånd."
+  },
+  "IT-MOD-15": {
+    "title": "Hur säker är du?",
+    "example": "Forse è a casa. – Hon är kanske hemma.",
+    "rule": "Byt *forse* mot *sicuramente* (säkert). Ett enda adverb ändrar hur säker du låter utan att du behöver ändra verbet."
+  },
+  "IT-MOD-16": {
+    "title": "Konjunktiv i tal och skrift",
+    "example": "Penso che sia vero. – Jag tror att det är sant.",
+    "rule": "I samtal kan du också höra *penso che è vero*. När du själv skriver en formell text är *sia* ett bra val här."
+  },
+  "IT-SI-01": {
+    "title": "När si betyder sig",
+    "example": "Anna si lava. – Anna tvättar sig.",
+    "rule": "Anna både utför handlingen och blir tvättad. Byter du person ändras också pronomenet, *mi lavo* (jag tvättar mig)."
+  },
+  "IT-SI-02": {
+    "title": "När si betyder varandra",
+    "example": "Anna e Luca si abbracciano. – Anna och Luca kramar varandra.",
+    "rule": "Båda gör något mot den andre. Prova att lägga till *a vicenda* (varandra) om du vill göra betydelsen tydlig."
+  },
+  "IT-SI-03": {
+    "title": "När si hör till verbet",
+    "example": "Si accorge dell’errore. – Hon märker felet.",
+    "rule": "Slå upp *accorgersi di* som ett helt uttryck. På svenska behövs inget ”sig”. I jagform heter det *mi accorgo*."
+  },
+  "IT-SI-04": {
+    "title": "När något händer av sig självt",
+    "example": "La porta si apre. – Dörren öppnas.",
+    "rule": "Här får vi veta vad som händer med dörren. Vill du berätta vem som öppnar den kan du säga *Luca apre la porta*."
+  },
+  "IT-SI-05": {
+    "title": "När si betyder man",
+    "example": "Qui si mangia bene. – Här äter man gott.",
+    "rule": "Använd *si* och verbet i tredje person singular när du talar allmänt om vad folk gör utan att nämna någon särskild."
+  },
+  "IT-SI-06": {
+    "title": "När verbet följer saken",
+    "example": "Si vendono libri. – Böcker säljs.",
+    "rule": "*Libri* står i plural och därför heter det *vendono*. Med en enda sak får du *si vende una bici* (en cykel säljs).",
+    "more": "Jämför *qui si mangia bene* (här äter man gott) med *qui si mangiano molti gelati* (här äter man mycket glass). I andra meningen får *gelati* verbet att stå i plural."
+  },
+  "IT-SI-07": {
+    "title": "Varför säger man ci si?",
+    "example": "Qui ci si alza presto. – Här går man upp tidigt.",
+    "rule": "*Alzarsi* har redan ett *si*. När du dessutom vill säga ”man” blir kombinationen *ci si* så att du slipper två *si* i rad."
+  },
+  "IT-SI-08": {
+    "title": "Si i dåtid",
+    "example": "Ieri si è lavorato molto. – I går arbetade man mycket.",
+    "rule": "Använd *essere* med opersonligt *si* i dåtid. Jämför den personliga meningen *abbiamo lavorato molto* (vi arbetade mycket)."
+  },
+  "IT-SI-09": {
+    "title": "Passiv med essere",
+    "example": "La torta è stata preparata da Luca. – Tårtan gjordes av Luca.",
+    "rule": "Börja med det som handlingen gäller. Lägg till *da* om du också vill berätta vem som gjorde något."
+  },
+  "IT-SI-10": {
+    "title": "Passiv med venire och andare",
+    "example": "La porta viene chiusa alle otto. – Dörren stängs klockan åtta.",
+    "rule": "*Viene chiusa* beskriver vad som händer. *La porta va chiusa* betyder här att dörren ska eller måste stängas."
+  },
+  "IT-SI-11": {
+    "title": "Är dörren stängd eller stängs den?",
+    "example": "La porta è chiusa. – Dörren är stängd.",
+    "rule": "Detta beskriver ofta hur dörren är just nu. Vill du betona själva handlingen kan du säga *la porta viene chiusa*."
+  },
+  "IT-SI-12": {
+    "title": "Andra sätt att säga man",
+    "example": "Dicono che pioverà. – Det sägs att det ska regna.",
+    "rule": "Med tredje person plural kan du lämna öppet vilka som säger något. *Si dice che* fungerar också."
+  },
+  "IT-SI-13": {
+    "title": "Samma händelse från två håll",
+    "example": "Il vento ha rotto il vetro. – Vinden krossade rutan.",
+    "rule": "Börja med rutan i stället. *Il vetro si è rotto* betyder att rutan gick sönder. Då behöver du inte ange orsaken."
+  },
+  "IT-SI-14": {
+    "title": "Vad betyder si i meningen?",
+    "example": "Si lava. – Hon tvättar sig. Si parte. – Nu åker man.",
+    "rule": "Pröva först om ”sig” passar. Med flera personer kan ”varandra” fungera. Handlar det om folk i allmänhet ligger ”man” närmare."
+  },
+  "IT-VAL-01": {
+    "title": "Vem gör vad åt vem?",
+    "example": "Lia manda una foto a Paolo. – Lia skickar ett foto till Paolo.",
+    "rule": "Hitta verbet *manda*. Fråga sedan vem som skickar, vad som skickas och vem som får det. Då har du hittat de tre viktigaste delarna."
+  },
+  "IT-VAL-02": {
+    "title": "Med eller utan objekt?",
+    "example": "Leggo un libro. – Jag läser en bok. Dormo. – Jag sover.",
+    "rule": "Du kan fråga ”vad läser jag?” och få *un libro* som svar. Ett sådant direkt objekt är typiskt för transitiva verb."
+  },
+  "IT-VAL-03": {
+    "title": "Saken och mottagaren",
+    "example": "Regalo un libro a mia sorella. – Jag ger min syster en bok i present.",
+    "rule": "Boken är saken och systern är mottagaren. Ersätt *a mia sorella* med *le* så får du *le regalo un libro*."
+  },
+  "IT-VAL-04": {
+    "title": "A eller di före nästa verb?",
+    "example": "Inizio a leggere. – Jag börjar läsa. Finisco di leggere. – Jag läser klart.",
+    "rule": "Lär dig första verbet med sin preposition, *iniziare a* och *finire di*. Svenskans ”att” ger sällan hela svaret."
+  },
+  "IT-VAL-05": {
+    "title": "Vilken preposition hör till verbet?",
+    "example": "Conto su di te. – Jag räknar med dig.",
+    "rule": "På italienska heter det *contare su*. Med ett namn blir det *conto su Anna*. Anteckna gärna hela uttrycket."
+  },
+  "IT-VAL-06": {
+    "title": "När prepositionen ändrar betydelsen",
+    "example": "Penso a te. – Jag tänker på dig. Penso di partire. – Jag funderar på att åka.",
+    "rule": "*Pensare a* anger vad tankarna gäller. *Pensare di* med grundform kan uttrycka vad du överväger att göra."
+  },
+  "IT-VAL-07": {
+    "title": "Varför heter det mi piacciono?",
+    "example": "Mi piace la pizza. – Jag gillar pizza. Mi piacciono le olive. – Jag gillar oliver.",
+    "rule": "Det du gillar är subjekt på italienska. En pizza ger *piace* och flera oliver ger *piacciono*. *Mi* är samma i båda meningarna."
+  },
+  "IT-VAL-08": {
+    "title": "Essere eller stare?",
+    "example": "Sono stanca. – Jag är trött. Sto bene. – Jag mår bra.",
+    "rule": "Använd *essere* med *stanco* och *stare* med *bene* eller *male* när du berättar hur du mår. Båda tillstånden kan vara tillfälliga."
+  },
+  "IT-VAL-09": {
+    "title": "Beskriv någon genom verbet",
+    "example": "Trovo Maria simpatica. – Jag tycker att Maria är trevlig.",
+    "rule": "*Simpatica* beskriver Maria. Med två personer får du *trovo Maria e Anna simpatiche*. Adjektivet följer dem du beskriver."
+  },
+  "IT-VAL-10": {
+    "title": "Få någon att göra något",
+    "example": "Faccio riparare la bici. – Jag låter reparera cykeln.",
+    "rule": "Med *fare* och en grundform visar du att du ordnar så att någon annan gör arbetet. *Riparo la bici* betyder att jag gör det själv."
+  },
+  "IT-VAL-11": {
+    "title": "Låta någon göra något",
+    "example": "Lascio giocare i bambini. – Jag låter barnen leka.",
+    "rule": "*Lasciare* följt av en grundform kan uttrycka tillåtelse. I *lasciami parlare* (låt mig tala) visar *mi* vem som ska få tala."
+  },
+  "IT-VAL-12": {
+    "title": "Se och höra någon göra något",
+    "example": "Sento Anna cantare. – Jag hör Anna sjunga.",
+    "rule": "Efter *sentire* kan du ange personen och sedan handlingen i grundform. Samma mönster finns i *vedo Luca correre* (jag ser Luca springa)."
+  },
+  "IT-VAL-13": {
+    "title": "Vem ska utföra handlingen?",
+    "example": "Prometto a Lia di partire. – Jag lovar Lia att åka.",
+    "rule": "Här ska jag åka. Byt till *chiedo a Lia di partire* (jag ber Lia att åka) så är det Lia som ska åka. Det första verbet avgör."
+  },
+  "IT-VAL-14": {
+    "title": "Två sätt att säga verkar",
+    "example": "Luca sembra dormire. – Luca verkar sova.",
+    "rule": "Du kan också säga *sembra che Luca dorma* (det verkar som om Luca sover). Med *che* behöver du en böjd verbform."
+  },
+  "IT-VAL-15": {
+    "title": "Flytta ett kort pronomen",
+    "example": "Ti posso aiutare? Posso aiutarti? – Kan jag hjälpa dig?",
+    "rule": "Båda fungerar. Sätt *ti* före *posso* eller fäst det vid *aiutare* och ta bort sista e."
+  },
+  "IT-VAL-16": {
+    "title": "Verb som hör ihop med ett substantiv",
+    "example": "Faccio una domanda. – Jag ställer en fråga.",
+    "rule": "Lär dig *fare una domanda* som en enhet. Italienskan använder *fare* även i *fare una passeggiata* (ta en promenad)."
+  },
+  "IT-VAL-17": {
+    "title": "Läge och förflyttning",
+    "example": "Il libro è sul tavolo. – Boken ligger på bordet.",
+    "rule": "För att lägga boken där säger du *metto il libro sul tavolo*. Verbet går från *essere* till *mettere* men *sul tavolo* står kvar."
+  },
+  "IT-VAL-18": {
+    "title": "Så lär du dig ett verbs mönster",
+    "example": "Aiuto Marco. – Jag hjälper Marco. Telefono a Marco. – Jag ringer Marco.",
+    "rule": "Anteckna *aiutare qualcuno* och *telefonare a qualcuno*. Då blir det lättare att välja mellan *lo aiuto* och *gli telefono*."
+  },
+  "IT-INF-01": {
+    "title": "Verbets grundform",
+    "example": "Leggere è bello. – Det är härligt att läsa.",
+    "rule": "Grundformen kallas infinitiv. Den kan vara subjekt, som här, eller följa ett annat verb, som i *voglio leggere* (jag vill läsa)."
+  },
+  "IT-INF-02": {
+    "title": "Med a, di eller ingenting?",
+    "example": "Voglio partire. – Jag vill åka. Provo a partire. – Jag försöker åka.",
+    "rule": "Första verbet avgör vad som kommer emellan. Jämför också *decido di partire* (jag bestämmer mig för att åka)."
+  },
+  "IT-INF-03": {
+    "title": "Vem gör det andra verbet?",
+    "example": "Spero di vincere. – Jag hoppas vinna.",
+    "rule": "Den som hoppas är också den som vill vinna. Gäller förhoppningen dig säger jag *spero che tu vinca* (jag hoppas att du vinner)."
+  },
+  "IT-INF-04": {
+    "title": "Grundform eller en sats med che?",
+    "example": "Penso di avere ragione. – Jag tror att jag har rätt.",
+    "rule": "När personen byts ut behövs ofta en hel sats. *Penso che tu abbia ragione* betyder ”jag tror att du har rätt”."
+  },
+  "IT-INF-05": {
+    "title": "Grundform på skyltar",
+    "example": "Non fumare. – Rök inte.",
+    "rule": "På skyltar, i recept och i instruktioner kan en grundform stå ensam. *Mescolare bene* betyder ”blanda väl”."
+  },
+  "IT-INF-06": {
+    "title": "Ord på -ante och -ente",
+    "example": "Una storia interessante – en intressant berättelse.",
+    "rule": "Många former av presens particip används som adjektiv eller substantiv. I plural blir det *storie interessanti*."
+  },
+  "IT-INF-07": {
+    "title": "Particip som verb och adjektiv",
+    "example": "Ho aperto la finestra. – Jag öppnade fönstret.",
+    "rule": "I *la finestra aperta* (det öppna fönstret) beskriver participet fönstret och får därför ändelsen *-a*."
+  },
+  "IT-INF-08": {
+    "title": "När en kort fras anger tiden",
+    "example": "Finita la lezione, siamo usciti. – När lektionen var slut gick vi ut.",
+    "rule": "*Finita* hör till *la lezione*. Du kan utveckla början till *quando è finita la lezione* om du vill se sambandet tydligare."
+  },
+  "IT-INF-09": {
+    "title": "Två saker samtidigt",
+    "example": "Camminando, ascolto musica. – Jag lyssnar på musik medan jag går.",
+    "rule": "*Camminando* är gerundium. Här gör samma person båda sakerna. På svenska använder vi ofta ”medan” och ett böjt verb."
+  },
+  "IT-INF-10": {
+    "title": "Något som hände först",
+    "example": "Avendo perso il treno, ho preso un taxi. – Eftersom jag hade missat tåget tog jag en taxi.",
+    "rule": "*Avendo* och *perso* visar att jag missade tåget först. Sammanhanget visar att det också var orsaken till taxiresan."
+  },
+  "IT-INF-11": {
+    "title": "Vem gör båda sakerna?",
+    "example": "Uscendo, ho visto Luca. – När jag gick ut såg jag Luca.",
+    "rule": "Det var jag som gick ut. Om Luca gick ut är *ho visto Luca mentre usciva* ett tydligare val när sammanhanget pekar på honom."
+  },
+  "IT-INF-12": {
+    "title": "Sätt pronomenet sist",
+    "example": "Voglio vederla. – Jag vill se henne. Vedendola, sorrido. – När jag ser henne ler jag.",
+    "rule": "Infinitiven *vedere* tappar sitt sista e före *la*. Gerundiet *vedendo* behåller däremot hela formen."
+  },
+  "IT-PRE-01": {
+    "title": "Små ord som binder ihop",
+    "example": "Vado a Roma con Luca. – Jag åker till Rom med Luca.",
+    "rule": "*A* visar vart jag åker och *con* vem som följer med. Lär dig prepositioner i korta fraser som du kan återanvända."
+  },
+  "IT-PRE-02": {
+    "title": "Di för ägare och innehåll",
+    "example": "Il libro di Anna – Annas bok. Un bicchiere d’acqua – ett glas vatten.",
+    "rule": "Sätt ägaren efter *di*. När du anger innehåll kommer också *di* före det som glaset innehåller. Före *acqua* blir det *d’*."
+  },
+  "IT-PRE-03": {
+    "title": "A för stad och mottagare",
+    "example": "Scrivo a Luca. – Jag skriver till Luca. Vivo a Roma. – Jag bor i Rom.",
+    "rule": "Samma *a* kan ange en mottagare eller en plats. Även med rörelse till en stad heter det *a Roma*."
+  },
+  "IT-PRE-04": {
+    "title": "Da för ursprung och besök",
+    "example": "Vengo da Milano. – Jag kommer från Milano. Vado da Anna. – Jag ska hem till Anna.",
+    "rule": "Med en person kan *da* betyda både ”hos” och ”hem till”. Verbet visar om du redan är där eller är på väg."
+  },
+  "IT-PRE-05": {
+    "title": "In med länder och färdmedel",
+    "example": "Vado in Italia in treno. – Jag åker till Italien med tåg.",
+    "rule": "På svenska använder vi två olika prepositioner. Italienskan har *in* både framför landet och framför färdmedlet."
+  },
+  "IT-PRE-06": {
+    "title": "Con, su, per, tra och fra",
+    "example": "Parto con Anna per Roma fra due ore. – Jag åker med Anna till Rom om två timmar.",
+    "rule": "*Con* anger sällskap och *per* resans mål efter *partire*. *Fra* kan bytas mot *tra*. Använd *su* för ”på”, som i *sul tavolo*."
+  },
+  "IT-PRE-07": {
+    "title": "Var eller vart?",
+    "example": "Sono a scuola. – Jag är i skolan. Vado a scuola. – Jag går till skolan.",
+    "rule": "På italienska kan prepositionen vara densamma. Lyssna på verbet för att avgöra om någon befinner sig på platsen eller är på väg dit."
+  },
+  "IT-PRE-08": {
+    "title": "Sedan, i eller om två år?",
+    "example": "Vivo qui da due anni. – Jag har bott här i två år.",
+    "rule": "Använd presens med *da* om du fortfarande bor kvar. *Per due anni* anger en period och *fra due anni* betyder ”om två år”.",
+    "more": "Jämför *studio italiano da due anni* (jag har läst italienska i två år) med *ho iniziato due anni fa* (jag började för två år sedan). *Da* står före tidsrymden och *fa* efter den."
+  },
+  "IT-PRE-09": {
+    "title": "Prepositioner med flera ord",
+    "example": "Abito vicino alla scuola. – Jag bor nära skolan.",
+    "rule": "Lär dig *vicino a* tillsammans. När nästa ord har artikeln *la* blir det *vicino alla*. Samma sak händer i *davanti alla scuola* (framför skolan)."
+  },
+  "IT-PRE-10": {
+    "title": "Efter en preposition",
+    "example": "Vieni con me? – Följer du med mig?",
+    "rule": "Välj de längre formerna *me* och *te* efter en preposition. Jämför *per te* (för dig) och *senza di me* (utan mig)."
+  },
+  "IT-PRE-11": {
+    "title": "När behöver du upprepa prepositionen?",
+    "example": "Parlo con Anna e Luca. – Jag talar med Anna och Luca.",
+    "rule": "Här gäller *con* båda namnen. Framför två städer är det naturligt att upprepa *a*, som i *a Roma e a Milano*."
+  },
+  "IT-PRE-12": {
+    "title": "Preposition efter substantiv och adjektiv",
+    "example": "Ho paura di volare. – Jag är rädd för att flyga.",
+    "rule": "Lär dig *paura di* som ett par. Ett närliggande adjektiv kan ha ett annat mönster, som *pronto a partire* (redo att åka)."
+  },
+  "IT-PRE-13": {
+    "title": "Vad hör till prepositionen?",
+    "example": "Sul tavolo della cucina – på köksbordet.",
+    "rule": "Börja med *sul tavolo* (på bordet). Lägg sedan till *della cucina* (i köket) för att precisera vilket bord du menar."
+  },
+  "IT-PRE-14": {
+    "title": "När svenskans på blir olika ord",
+    "example": "A scuola – i skolan. Al lavoro – på jobbet. In banca – på banken.",
+    "rule": "Lär dig hela platsuttrycket. Samma svenska ”på” kan ge *al* eller *in*. Med en yta som i ”på bordet” använder du *sul tavolo*."
+  },
+  "IT-ADV-01": {
+    "title": "Vad berättar adverbet?",
+    "example": "Oggi lavoro qui. – I dag arbetar jag här.",
+    "rule": "Fråga när och var. *Oggi* anger tid och *qui* plats. Lägg till *lentamente* (långsamt) för att också säga hur."
+  },
+  "IT-ADV-02": {
+    "title": "Bilda adverb med -mente",
+    "example": "Parla lentamente. – Hon talar långsamt.",
+    "rule": "Utgå från femininformen *lenta* och lägg till *-mente*. Vid *facile* faller sista e bort och du får *facilmente* (lätt)."
+  },
+  "IT-ADV-03": {
+    "title": "När adjektivet fungerar som adverb",
+    "example": "Parlate piano! – Tala tyst!",
+    "rule": "*Piano* beskriver hur ni talar. Därför ändras ordet inte när flera personer tilltalas. Jämför *parla piano* till en person."
+  },
+  "IT-ADV-04": {
+    "title": "Var står adverbet?",
+    "example": "Ho già mangiato. – Jag har redan ätit.",
+    "rule": "*Già* står ofta mellan hjälpverbet och participet. Prova samma plats med *sempre* i *ho sempre abitato qui* (jag har alltid bott här)."
+  },
+  "IT-ADV-05": {
+    "title": "Redan, fortfarande och ännu",
+    "example": "È già qui. – Hon är redan här. È ancora qui. – Hon är fortfarande här.",
+    "rule": "Lägg till *non* i *non è ancora qui* så blir betydelsen ”hon är inte här än”."
+  },
+  "IT-ADV-06": {
+    "title": "Här, där och dit",
+    "example": "Vieni qui! – Kom hit! Resta qui! – Stanna här!",
+    "rule": "Svenskan skiljer mellan ”hit” och ”här”. Italienskan kan använda *qui* i båda fallen eftersom verbet visar riktningen."
+  },
+  "IT-ADV-07": {
+    "title": "Hur mycket eller hur starkt?",
+    "example": "È molto cara. – Den är mycket dyr. È troppo cara. – Den är för dyr.",
+    "rule": "*Molto* förstärker bara. Med *troppo* säger du också att priset går över en gräns."
+  },
+  "IT-ADV-08": {
+    "title": "Bättre och sämre som adverb",
+    "example": "Ora parlo meglio. – Nu talar jag bättre.",
+    "rule": "När du jämför hur någon gör något blir *bene* till *meglio* och *male* till *peggio*. För en bättre bok säger du däremot *un libro migliore*."
+  },
+  "IT-ADV-09": {
+    "title": "Vad syftar bara på?",
+    "example": "Solo Anna legge. – Bara Anna läser. Anna legge solo romanzi. – Anna läser bara romaner.",
+    "rule": "Sätt *solo* nära det du vill begränsa. I första meningen gäller det personen och i andra vad hon läser."
+  },
+  "IT-ADV-10": {
+    "title": "Kanske och lyckligtvis",
+    "example": "Forse piove. – Det regnar kanske. Per fortuna piove. – Som tur är regnar det.",
+    "rule": "*Forse* visar osäkerhet. *Per fortuna* visar vad talaren tycker om hela situationen."
+  },
+  "IT-ADV-11": {
+    "title": "Ja, nej och korta svar",
+    "example": "Vieni? Certo! – Kommer du? Självklart!",
+    "rule": "Ett kort svar kan visa hur säker du är. *Forse* lämnar frågan öppen medan *certo* ger ett tydligt ja."
+  },
+  "IT-ADV-12": {
+    "title": "Flera ord med en uppgift",
+    "example": "Ci vediamo ogni tanto. – Vi ses då och då.",
+    "rule": "Hela uttrycket *ogni tanto* svarar på frågan ”hur ofta?”. Lär dig det som en enhet, precis som *di solito* (vanligtvis)."
+  }
+}
