@@ -82,12 +82,29 @@ function editLesson(article) {
   const exercises = [];
   for (const part of article.sections.slice(1)) {
     const n = part.sectionNumber;
-    if (n === 8 && /svensk/i.test(part.title)) {
+    // Textprov och uppslagslistor är själva innehållet i de här artiklarna.
+    const id = article.articleId;
+    if (id === 'IT-HIS-10' && n >= 3 && n <= 6) {
+      add(part, ['Dante', 'Boccaccio', 'Machiavelli', 'Leopardi'][n - 3]);
+    } else if (article.moduleId === 'REF' && n === 2) {
+      add(part, ['Verbformer', 'Verb och prepositioner', 'Pronomen i kortform',
+        'Vanliga konstruktioner', 'Ordlista', 'Språkfrågor i bokstavsordning',
+        'Sex guider', 'Texter med svenska översättningar', 'Frågor som diskuteras',
+        'Källor och granskning'][Number(id.slice(-2)) - 1]);
+    } else if ((n === 4 || n === 5) && ['G08','G09','G10','G11','V01'].includes(article.bookId)
+               && !(id === 'IT-SVE-01' && n === 4)) {
+      // Spara tabellerna men hoppa över teoretiska syntaxträd och forskningshistorik.
+      add(part, n === 4 ? 'Mönster i en tabell' : 'Fler fall', tables(part));
+    } else if (n === 4 && part.title === 'Formellt mönster') {
+      add(part, article.moduleId === 'REF' ? 'Slå upp och jämför' : 'Mönster och exempel');
+    } else if (n === 6 && ['SYN','AGR','SUB','REL','HYP'].includes(article.moduleId)) {
+      add(part, 'Jämför exemplen');
+    } else if (n === 8 && /svensk/i.test(part.title)) {
       add(part, 'Jämför med svenska');
     } else if (/övningar|diagnostisk träning/i.test(part.title)) {
       exercises.push(part);
     } else if (/fallgrop|vanliga fel|felanalys/i.test(part.title)) {
-      add(part, 'Vanliga misstag');
+      add(part, n === 6 ? 'Jämför uttrycken' : 'Vanliga misstag');
     } else if (n === 4 && tables(part).length && /^Morfologiska och syntaktiska|^Formellt mönster/.test(part.title)) {
       add(part, 'Översikt med exempel', part.blocks.filter((b, i) => b.type === 'table' || b.type === 'heading' && part.blocks[i + 1]?.type === 'table'));
     } else if (n === 4 || (n === 5 && !/historisk|diakron/i.test(part.title))) {
@@ -97,7 +114,7 @@ function editLesson(article) {
         .replace(/^Den kompletta paradigm-matrisen$/, 'Alla former i en tabell');
       add(part, title);
     } else if (tables(part).length) {
-      add(part, 'Översikt', tables(part));
+      add(part, n === 6 ? 'Jämför uttrycken' : n === 9 ? 'Kort sammanfattning' : 'Översikt', tables(part));
     }
   }
   for (const part of exercises) add(part, 'Prova själv');
@@ -113,11 +130,9 @@ for (const b of booksReg.books) {
   const dstBookJsPath = path.join(SITE_BOOKS_DIR, `${b.id}.js`);
 
   const bookData = JSON.parse(fs.readFileSync(srcBookPath, "utf8"));
-  if (/^G0[1-7]$/.test(b.id)) {
-    bookData.articles.forEach(editLesson);
-    for (const key of ['blockCount', 'sectionCount']) {
-      bookData[key] = bookData.articles.reduce((sum, a) => sum + a[key], 0);
-    }
+  bookData.articles.forEach(editLesson);
+  for (const key of ['blockCount', 'sectionCount']) {
+    bookData[key] = bookData.articles.reduce((sum, a) => sum + a[key], 0);
   }
   canonicalBooksMap[b.id] = bookData;
 
@@ -140,9 +155,7 @@ for (const bId of Object.keys(canonicalBooksMap)) {
 
 // 3. Skapa katalog för sökindex och översikter
 const catalogArticles = docTree.articles.map((original) => {
-  const art = lessons[original.articleId]
-    ? canonicalBooksMap[original.bookId].articles.find(a => a.articleId === original.articleId)
-    : original;
+  const art = canonicalBooksMap[original.bookId].articles.find(a => a.articleId === original.articleId);
   const bSpreads = compactEditionSpreadsByBook[art.bookId] || [];
   const artSpreads = bSpreads.filter((s) => s.articleId === art.articleId);
   const startFolio = artSpreads.length > 0 ? artSpreads[0].folios[0] : 1;
