@@ -8,7 +8,7 @@
     "build:pilot": "node scripts/build-pilot-pagination.js",
     "build:edition": "node scripts/build-edition-pagination.js",
     "build:site": "node scripts/build-site.js",
-    "build": "node scripts/build-canonical-model.js && node scripts/build-pilot-pagination.js && node scripts/build-edition-pagination.js && node scripts/build-site.js",
+    "build": "node scripts/build-canonical-model.js && node scripts/build-pilot-pagination.js && node scripts/build-edition-pagination.js && node scripts/build-site.js && npm --prefix web install --no-audit --no-fund && npm --prefix web run build",
     "validate:content": "node scripts/validate-content.js",
     "validate:canonical": "node scripts/validate-canonical.js",
     "validate:design": "node scripts/validate-design.js",

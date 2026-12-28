@@ -1,0 +1,17 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  flex: none;
+  padding: 0;
+  border: 1px solid var(--hairline);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.button svg { width: 16px; height: 16px; }
+.button:hover { color: var(--ink); background: var(--surface-soft); border-color: var(--line-strong); }
+.button[aria-pressed='true'] { color: var(--accent); }

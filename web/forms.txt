@@ -1,0 +1,10 @@
+V01|När verbet får -isc-|Person;Dormire;Finire|io;dormo;finisco/tu;dormi;finisci/lui, lei;dorme;finisce/noi;dormiamo;finiamo/voi;dormite;finite/loro;dormono;finiscono
+V02|Gå, göra och stå|Person;Andare;Fare;Stare|io;vado;faccio;sto/tu;vai;fai;stai/lui, lei;va;fa;sta/noi;andiamo;facciamo;stiamo/voi;andate;fate;state/loro;vanno;fanno;stanno
+V02|Vilja, kunna och behöva|Person;Volere;Potere;Dovere|io;voglio;posso;devo/tu;vuoi;puoi;devi/lui, lei;vuole;può;deve/noi;vogliamo;possiamo;dobbiamo/voi;volete;potete;dovete/loro;vogliono;possono;devono
+T02|Så bildas de två tidsformerna|Person;Passato prossimo;Imperfetto|io;ho parlato;parlavo/tu;hai parlato;parlavi/lui, lei;ha parlato;parlava/noi;abbiamo parlato;parlavamo/voi;avete parlato;parlavate/loro;hanno parlato;parlavano
+T03|Passato remoto av tre regelbundna verb|Person;Parlare;Credere;Dormire|io;parlai;credetti;dormii/tu;parlasti;credesti;dormisti/lui, lei;parlò;credette;dormì/noi;parlammo;credemmo;dormimmo/voi;parlaste;credeste;dormiste/loro;parlarono;credettero;dormirono
+M01|Konjunktiv av regelbundna verb|Person;Parlare;Prendere;Dormire|io, tu, lui, lei;parli;prenda;dorma/noi;parliamo;prendiamo;dormiamo/voi;parliate;prendiate;dormiate/loro;parlino;prendano;dormano
+M02|Imperfekt konjunktiv|Person;Essere;Avere;Parlare|io, tu;fossi;avessi;parlassi/lui, lei;fosse;avesse;parlasse/noi;fossimo;avessimo;parlassimo/voi;foste;aveste;parlaste/loro;fossero;avessero;parlassero
+M04|Konditionalis med hjälpverb|Person;Essere;Avere|io;sarei;avrei/tu;saresti;avresti/lui, lei;sarebbe;avrebbe/noi;saremmo;avremmo/voi;sareste;avreste/loro;sarebbero;avrebbero
+P05|Vem eller till vem?|Person;Direkt objekt;Indirekt objekt|io;mi;mi/tu;ti;ti/lui;lo;gli/lei;la;le/noi;ci;ci/voi;vi;vi/loro;li, le;gli
+A01|Fyra kombinationer|Singular;Plural;Betydelse|il libro nuovo;i libri nuovi;nya böcker/la casa nuova;le case nuove;nya hus/il libro interessante;i libri interessanti;intressanta böcker/la casa interessante;le case interessanti;intressanta hus

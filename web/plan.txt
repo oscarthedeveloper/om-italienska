@@ -1,0 +1,43 @@
+@G Grunder & uttal
+FON 3,3,3,5 Ljud och bokstäver|Dubbla konsonanter och svåra ljud|Stavelser och betoning|Så låter talad italienska
+ORT 3,5,4 Alfabetet och stavningen|Accenter och apostrofer|Skiljetecken och skrivregler
+@S Substantiv & artiklar
+NOM 4,4,4 Maskulint eller feminint?|Plural av substantiv|När går det att räkna?
+ART 2,1,2,2,3,2 Bestämd och obestämd artikel|Al, del och andra sammandragningar|Lite, några eller ingen artikel?|När använder man bestämd form?|Familj, platser och vardagsuttryck|Svensk och italiensk bestämdhet
+@A Adjektiv & räkneord
+ADJ 2,4,3,3 Adjektivets böjning|Före eller efter substantivet?|Jämförelser och superlativ|Flera ord runt ett adjektiv
+NUM 3,3,2 Grundtal, ordningstal och bråk|Klockan, datum och priser|Antal och mängder
+@P Pronomen
+DET 3,2,3,4 Min, din och sin|Den här och den där|Varje, några och vem som helst|Mycket, lite och ingenting
+PRO 3,3,3,3 Jag, mig och dig|Sig, varandra och artigt tilltal|Det, den och vilken?|Vem syftar ordet på?
+CLI 4,2,3,2,5 Två pronomen i samma mening|När använder man ci?|När använder man ne?|Pronomen i uppmaningar och fasta uttryck|Småord i samtal
+@V Verb
+VRB 4,4,4,4 Regelbundna verb i presens|Vanliga oregelbundna verb|Stam, stavning och particip|Reflexiva och sammansatta former
+AUX 3,3,3,3 Essere eller avere?|Hjälpverb med modalverb och reflexiva verb|När ändras participet?|Välj hjälpverb i längre meningar
+@T Tempus
+TAM 1,2,3,2,2,3,3,2 Presens|Passato prossimo eller imperfetto?|Passato remoto och pluskvamperfekt|Futurum|Pågående eller avslutat?|Att hålla på, börja och sluta|Berätta vad någon sa|Tidsformer i tal och skrift
+@M Modus
+MOD 3,2,4,2,2,3 Konjunktiv i presens och perfekt|Konjunktiv i dåtid|När behövs konjunktiv?|Konditionalis|Imperativ|Måste, får och kanske
+HYP 2,3,3,4 Villkor med se|Om jag hade kunnat|Villkor i samtal|Frågor och utrop
+@K Verb i meningar
+SI 4,4,3,3 Sig och varandra|Man och passiv med si|Passiv med essere, venire och andare|Olika sätt att beskriva samma händelse
+VAL 3,3,3,3,3,3 Verb och objekt|Prepositioner efter verb|Piacere, essere och stare|Få, låta, se och höra|Vem gör vad i en verbkedja?|Vanliga verbkombinationer
+INF 5,3,4 Infinitiv med och utan preposition|Particip|Gerundium
+@R Prepositioner & adverb
+PRE 4,2,3,5 Di, a och da|In, con, su, per, tra och fra|Tid och plats|Prepositioner på svenska och italienska
+ADV 4,4,4 Hur bildas adverb?|Tid, rum och grad|Bara, också och andra småord
+@Y Ordföljd & satser
+SYN 4,4,4,4 Bygg en italiensk mening|När subjektet saknas|Betona och framhäva|Bind ihop meningar
+AGR 3,3,4 Subjekt och verb|Adjektiv som hör till flera ord|Böjning i längre uttryck
+SUB 4,4,5,1 Bisatser med che, di och se|Tid, orsak och följd|Jämförelser och undantag|Läs en lång mening
+REL 3,3,4 Che och cui|Il quale, vars och där|Vem som helst och något att göra
+@D Samtal & ordbildning
+SEM 3,3,4,4 Inte, aldrig och ingenting|När negationen ändrar betydelsen|Vad vill du framhäva?|Perspektiv och tolkning
+DIS 3,4,3,2 Bind ihop ett resonemang|Artighet och samtal|Direkt och indirekt tal|Vardagstexter
+WOR 4,4,4 Bilda nya ord|Förled, ändelser och sammansättningar|Lånord och idiom
+@E Mer grammatik
+SVE 3,3,3,3 Från svensk till italiensk ordföljd|Svenska verb och bindeord|Man, det och prepositioner|Falska vänner och vanliga fel
+VAR 3,3,3,3 Italienska i olika regioner|Tal, skrift och formellt språk|Italienska i vardagen|Språk som förändras
+HIS 2,4,3,1 Från latin till italienska|Läs äldre italienska|Dikt och opera|Fyra författare
+MET 3,3,3,1 Så läser du grammatiken|Så analyserar du en mening|Grammatikord och källor|Läs en text
+REF 3,4,1,2 Slå upp verb och pronomen|Ordlista och språkfrågor|Sex moderna texter|Källor och språkbruk

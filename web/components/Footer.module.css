@@ -1,0 +1,273 @@
+.footer {
+  width: 100%;
+  margin-top: 0;
+  background-color: var(--canvas);
+  background-image: none;
+  background-size: 28px 28px;
+  border-bottom: 1px solid var(--surface-soft);
+}
+
+/* Full-Bleed Bottom Ice-Blue Horizontal Frame Band with Dotted Intersection Ticks */
+.blueBarBottom {
+  width: 100%;
+  height: 28px;
+  background-color: var(--flavin-blue);
+  background-image: none;
+  background-size: 28px 28px;
+  border-top: 1.5px solid var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+  display: grid;
+  grid-template-columns: 34px 28px 1fr 28px 34px;
+}
+
+.barTickCol {
+  border-right: 1.5px dotted var(--ink);
+}
+
+.barTickColInner {
+  border-right: 1.5px dotted var(--ink);
+}
+
+.barTickColInnerRight {
+  border-left: 1.5px dotted var(--ink);
+}
+
+.barTickColRight {
+  border-left: 1.5px dotted var(--ink);
+}
+
+.colophonWrap {
+  padding: 28px 68px 28px;
+}
+
+.inner {
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+  padding-bottom: 28px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.column {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.columnTitle {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--tube-pink-deep);
+  margin: 0 0 8px;
+  line-height: 28px;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.list li {
+  margin: 0;
+  line-height: 28px;
+}
+
+.link {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  line-height: 28px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.link:hover {
+  background: var(--flavin-yellow);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.colophonLines {
+  position: relative;
+}
+
+.colophonRow {
+  height: 28px;
+  line-height: 28px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.94rem;
+  color: var(--ink-soft);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.colophonAuthor {
+  padding-right: 160px;
+}
+
+.colophonBottomRow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+
+.colophonBottomRow span:nth-child(2) {
+  text-align: center;
+}
+
+.colophonBottomRow span:last-child {
+  text-align: right;
+}
+
+.creditLink,
+.creditLink:hover {
+  color: inherit;
+  text-decoration: underline;
+}
+
+/* Hand-drawn Graphite Pencil Signature overlapping rows 2–4 */
+.pencilSignature {
+  position: absolute;
+  right: 140px;
+  top: 22px;
+  width: 280px;
+  height: 78px;
+  pointer-events: none;
+  opacity: 0.88;
+}
+
+/* Subtle Circular Blind Embossed Seal */
+.blindSeal {
+  position: absolute;
+  right: 48px;
+  top: 36px;
+  width: 118px;
+  height: 118px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(130, 134, 118, 0.28);
+  box-shadow:
+    inset 1px 1px 2px rgba(255, 255, 255, 0.65),
+    1px 1px 2px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: rgba(110, 114, 98, 0.3);
+  font-size: 0.52rem;
+  letter-spacing: 0.14em;
+  transform: rotate(-8deg);
+  pointer-events: none;
+  user-select: none;
+}
+
+.blindSeal strong {
+  font-size: 0.62rem;
+  margin: 4px 0;
+  letter-spacing: 0.18em;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pencilSignature,
+  .blindSeal {
+    display: none;
+  }
+  .colophonAuthor {
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .colophonWrap {
+    padding: 20px 16px;
+  }
+  .colophonRow {
+    height: auto;
+    min-height: 28px;
+    white-space: normal;
+    flex-wrap: wrap;
+    font-size: 0.8rem;
+  }
+  .colophonBottomRow {
+    grid-template-columns: 1fr;
+  }
+  .colophonBottomRow span:nth-child(2),
+  .colophonBottomRow span:last-child {
+    text-align: left;
+  }
+}
+/* Quiet directory below the visual and learning content. */
+.footer { background:var(--surface); background-image:none; border-bottom:0; }
+.blueBarBottom { height:6px; border:0; background:linear-gradient(90deg,var(--tube-pink-deep) 0 34%,var(--tube-yellow) 34% 68%,var(--tube-pink-core) 68%); display:block; }
+.blueBarBottom > * {display:none;}
+.colophonWrap {max-width:1520px;margin:auto;padding:56px 48px 28px;}
+.grid {gap:40px;border-color:var(--hairline);padding-bottom:40px;margin-bottom:24px;}
+.columnTitle {font:600 .78rem/1.5 var(--font-sans);color:var(--accent);margin-bottom:20px;}
+.link {font:.86rem/1.55 var(--font-sans);padding-block:7px;}
+.link:hover {background:transparent;color:var(--accent);}
+.colophonRow {font:.75rem/1.6 var(--font-sans);height:auto;white-space:normal;overflow:visible;gap:20px;color:var(--muted);}
+@media(max-width:720px){.colophonWrap{padding:36px 24px 24px;}.grid{gap:30px 24px;}.colophonBottomRow{grid-template-columns:1fr;gap:8px;}.colophonBottomRow span:nth-child(2),.colophonBottomRow span:last-child{text-align:left;}}
+@media(max-width:400px){.grid{grid-template-columns:1fr;}}
+
+/* The landscape and the reading room share a quiet directory. */
+.footer { background: var(--canvas); }
+.blueBarBottom { height: 1px; background: var(--hairline); }
+.columnTitle { font-size: 10px; letter-spacing: .035em; color: var(--muted); }
+.link { font-size: 12px; padding-block: 4px; color: var(--ink-soft); }
+.colophonWrap { padding-top: 38px; }
+
+@font-face {
+  font-family: 'Oscarx Wordmark';
+  src: url('./media/fonts/oscarx/wordmark.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+.colophonBottomRow {
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  min-height: 32px;
+}
+
+.colophonBottomRow > span:first-child { justify-self: start; }
+.colophonBottomRow > span:last-child { justify-self: end; text-align: right; white-space: nowrap; }
+
+.portfolioLink {
+  justify-self: center;
+  display: inline-flex;
+  align-items: baseline;
+  color: var(--ink-soft);
+  font: 700 22px/1 'Oscarx Wordmark', var(--font-sans);
+  letter-spacing: -.105em;
+  text-decoration: none;
+  transition: color .15s;
+}
+
+.portfolioLink:hover { color: var(--ink); text-decoration: none; }
+.portfolioDot { color: #2346db; }
+:global(html[data-theme='dark']) .portfolioDot { color: #8099ff; }
+
+@media (max-width: 400px) {
+  .colophonBottomRow { gap: 8px; font-size: 11px; }
+  .portfolioLink { font-size: 20px; }
+}

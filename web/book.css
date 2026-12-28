@@ -1,0 +1,7 @@
+#app{display:contents}
+.jumpIt{display:block;color:inherit;background:none;border:0;text-align:left;cursor:pointer;font:inherit;padding:.35rem 0}
+.doneIt{background:var(--ink);color:var(--canvas);padding:.8rem 1.3rem;font:inherit;border:0;border-radius:2rem;cursor:pointer;margin:1.2rem 0}
+.pagerIt{display:flex;justify-content:space-between;gap:2rem;border-top:1px solid var(--hairline);padding:2rem 0}
+.miniIt{padding:1.2rem}.toolIt{width:100%;height:85dvh;border:0}
+.mdxContent section{scroll-margin:5rem}.mdxContent .tablepronomina{overflow:auto}
+body:has(.studyShell) #app>footer{display:none}

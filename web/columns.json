@@ -1,0 +1,12 @@
+{
+"G01":"Bokstäver|Uttal|Exempel","G02":"Enkel|Betydelse|Dubbel","G03":"Betoning|Stavelser|Betydelse","G05":"Stavning|Uttal|Exempel","G06":"Utan accent|Betydelse|Med accent",
+"S01":"Ändelse|Vanligt genus|Exempel","S02":"Singular|Plural|På svenska","S04":"Bestämd singular|Bestämd plural|Obestämd singular","S05":"Artikel|a, di, da|in, su","S08":"Italienska|Svenska|Mönster",
+"A01":"Form|Svart|Grön","A05":"Tal|Första delen|Fortsättning","A06":"Tid|Klockan är|Vi ses klockan",
+"P01":"Ägare|En bok|Flera böcker","P02":"Den här|Den där|De där","P05":"Person|Italienska|Svenska","P09":"Kombination|Mening|På svenska","P12":"Delar|Uppmaning|På svenska",
+"V01":"Person|Parlare, prendere|Dormire","V02":"Person|Essere|Avere","V03":"Infinitiv|Particip|Exempel","V04":"Person|Alzarsi|På svenska","V05":"Infinitiv|Perfekt|På svenska","V06":"Presens|Dåtid|På svenska",
+"T04":"Person|Parlare|På svenska","M01":"Person|Essere|Avere","M04":"Person|Volere|På svenska","M05":"Verb|Du, ni (flera)|Artigt (Lei)","M10":"Frågeord|På svenska|Exempel",
+"K06":"Uttryck|På svenska|Exempel","K13":"Infinitiv|Gerundium|På svenska","R04":"Svenska|Italienska|Användning","R05":"Maskulinum|Femininum|Adverb",
+"Y03":"Italienska|Svenska|Betoning","Y04":"Bindeord|På svenska|Exempel","Y09":"Italienska|Svenska|Funktion","Y10":"Uttryck|På svenska|Exempel",
+"D03":"Fråga|På svenska|Svar","D09":"Verb|På svenska|Substantiv","D11":"Singular|På svenska|Plural",
+"E01":"Svenska|Italienska|Genus","E09":"Latin|Italienska|Svenska","E10":"Äldre form|Nutida form|På svenska","E11":"Kort form|Full form|På svenska","E12":"Författare|Period|Genre","E15":"Italienska|Svenska|Exempel","E19":"Genre|Italienska|Svenska","E20":"Källa|Område|Fråga"
+}

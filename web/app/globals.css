@@ -1,0 +1,747 @@
+/* ═══════════════════════════════════════════════════════════════════
+   Om Italienska — designsystem
+   Modern italiensk färgpalett, digital struktur och luftig typografi.
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* ─── 1. TOKENS ─────────────────────────────────────────────────── */
+
+:root {
+  --ink: #24281f;
+  --canvas: #fefefb;
+  --inverse-canvas: #21191b;
+  --inverse-ink: #fffdf9;
+  --hairline: #292f2115;
+  --hairline-soft: #292f210c;
+  --surface-soft: #f1f2ea;
+  --muted: #7c836f;
+
+  --flavin-blue: #f8eee8;
+  --flavin-pink: #e35846;
+  --flavin-yellow: #f3bf43;
+  --grid-green: transparent;
+
+  /* Compatibility aliases for existing pages and exercise components. */
+  --tube-daylight: #f8eee8;
+  --bar-blue: #f8eee8;
+  --blue: #f8eee8;
+  --tube-pink: #e35846;
+  --tube-pink-core: #e35846;
+  --tube-pink-deep: #a93135;
+  --tube-pink-soft: #d7b4a52e;
+  --tube-yellow: #f3bf43;
+  --tube-yellow-soft: #e7d59b52;
+  --rule-blueprint: #e6dedd;
+  --line-strong: #292f2133;
+  --navy:               #21191b;
+  --rule: #e6dedd;
+  --line: #e6dedd;
+  --grid-celadon-strong: #6e987a;
+  --paper: #fffdf9;
+  --paper-elevated: #ffffff;
+  --ink-soft: #62685b;
+  --ink-muted: #7c836f;
+  --font-display: 'IBM Plex Sans', sans-serif;
+
+  --block-lime: #edf1e8;
+  --block-lilac: #f3eeee;
+  --block-cream: #fff1ce;
+  --block-pink: #f9e8e4;
+  --block-mint: #e7f0e9;
+  --block-coral: #f9e8e4;
+  --block-navy: #35131c;
+
+  --accent-magenta: #a93135;
+  --success:        #346f4a;
+
+  /* Pedagogiska markörer — mörka varianter av blockfärgerna, valda för
+     att klara kontrastkravet mot vitt. Bär grammatisk betydelse och är
+     medvetet skilda från gränssnittets palett. */
+  --g-subjekt:    #6a45a1;
+  --g-verb:       #b03048;
+  --g-objekt:     #1e6650;
+  --g-bindeord:   #6c3a7a;
+  --g-konjunktiv: #2d633b;
+
+  /* IBM Plex Sans is self-hosted; serif and monospace keep their distinct roles. */
+  --font-sans: 'IBM Plex Sans', sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --accent: #927348;
+  --archive-green: #6b393b;
+  --grid-line: transparent;
+  --marker: #f3bf43;
+  --font-mono: 'Courier New', Courier, monospace;
+
+  --r-xs: 2px;
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --r-pill: 4px;
+  --r-full: 9999px;
+
+  --s-xxs: 4px;
+  --s-xs: 8px;
+  --s-sm: 12px;
+  --s-md: 16px;
+  --s-lg: 24px;
+  --s-xl: 32px;
+  --s-xxl: 48px;
+  --s-section: 96px;
+
+  --navbar-height: 74px;
+  --content-width: 1280px;
+  --brand-dark: #292f24;
+}
+
+/* ─── 2. BAS ────────────────────────────────────────────────────── */
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--navbar-height) + var(--s-lg));
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--canvas);
+  background-image: none;
+  background-size: 28px 28px;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: -0.005em;
+  font-feature-settings: 'kern' 1;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--block-lime);
+  color: var(--ink);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--ink);
+  text-wrap: balance;
+  margin: 0 0 var(--s-md);
+}
+
+h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.25rem, 5.2vw, 3.4rem);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.022em;
+}
+
+h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 3vw, 2.1rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.018em;
+}
+
+h3 {
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.012em;
+}
+
+h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.008em;
+}
+
+p { margin: 0 0 1.15rem; }
+
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+  border-radius: var(--r-xs);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--hairline);
+  margin: var(--s-xxl) 0;
+}
+
+img, svg, video, audio { max-width: 100%; }
+
+strong { font-weight: 600; }
+
+ul, ol { padding-left: 1.35rem; margin: 0 0 1.15rem; }
+li { margin-bottom: 0.35rem; }
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  background: var(--surface-soft);
+  border-radius: var(--r-xs);
+  padding: 0.1em 0.35em;
+}
+
+pre {
+  font-family: var(--font-mono);
+  background: var(--surface-soft);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  padding: var(--s-md);
+  overflow-x: auto;
+}
+
+pre code { background: none; padding: 0; }
+
+blockquote {
+  border-left: 3px solid var(--ink);
+  padding-left: var(--s-lg);
+  margin: var(--s-lg) 0;
+  font-size: 1.0625rem;
+}
+
+audio {
+  height: 34px;
+  vertical-align: middle;
+}
+
+figure { margin: 0; }
+
+/* ─── 3. GEMENSAMMA KOMPONENTER ─────────────────────────────────── */
+
+.pillButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-xs);
+  border: 0;
+  border-radius: var(--r-pill);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: -0.012em;
+  line-height: 1.4;
+  min-height: 44px;
+  padding: 10px 22px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.12s ease;
+}
+
+.pillButton:hover { text-decoration: none;  }
+
+.pillButton--primary { background: var(--ink); color: var(--inverse-ink); }
+.pillButton--primary:hover { color: var(--inverse-ink); }
+
+.pillButton--secondary {
+  background: var(--canvas);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--hairline);
+}
+.pillButton--secondary:hover { background: var(--surface-soft); color: var(--ink); }
+
+.pillButton--onColor { background: var(--canvas); color: var(--ink); }
+.pillButton--onColor:hover { color: var(--ink); }
+
+.pillButton--magenta { background: var(--accent-magenta); color: var(--inverse-ink); }
+.pillButton--magenta:hover { color: var(--inverse-ink); }
+
+.pillButton:disabled { opacity: 0.35; cursor: not-allowed; transform: none; }
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skipLink {
+  position: absolute;
+  left: -9999px;
+  top: var(--s-xs);
+  z-index: 100;
+  background: var(--ink);
+  color: var(--inverse-ink);
+  border-radius: var(--r-pill);
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+.skipLink:focus {
+  left: var(--s-lg);
+}
+
+/* ─── 4. INNEHÅLLET (MDX) ───────────────────────────────────────── */
+
+.tableScroll {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: var(--s-lg) 0;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+}
+
+/* Tabellerna skrivs som rå HTML i innehållet, så de stylas på elementet
+   och inte via en komponent. */
+
+.mdxContent table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--s-lg) 0;
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Breda tabeller ska bli så breda som innehållet kräver och scrolla i
+   behållaren. Med width: 100% pressas de i stället ihop till en bokstav
+   per kolumn. */
+.tableScroll > table {
+  margin: 0;
+  width: auto;
+  min-width: 100%;
+}
+
+.mdxContent th { white-space: nowrap; }
+
+.mdxContent th,
+.mdxContent td {
+  text-align: left;
+  vertical-align: middle;
+  padding: 9px 14px;
+  border: 0;
+  border-bottom: 1px solid var(--hairline-soft);
+}
+
+.mdxContent th {
+  font-weight: 600;
+  letter-spacing: -0.008em;
+  background: var(--surface-soft);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.mdxContent thead tr { background: var(--surface-soft); }
+
+.mdxContent tbody tr:last-child > td,
+.mdxContent tbody tr:last-child > th { border-bottom: 0; }
+
+/* Celler som spänner över flera rader läser som etiketter */
+.mdxContent td[rowspan],
+.mdxContent th[rowspan] {
+  border-right: 1px solid var(--hairline-soft);
+  background: var(--surface-soft);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Tabeller inuti en cell ska inte få dubbla ramar */
+.mdxContent td .tableScroll,
+.mdxContent th .tableScroll { border: 0; margin: 0; }
+
+/* Rubrik med ankarlänk */
+
+.anchorHeading {
+  scroll-margin-top: calc(var(--navbar-height) + var(--s-lg));
+  position: relative;
+}
+
+.anchorLink {
+  font-family: var(--font-mono);
+  font-size: 0.7em;
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 0.5em;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+}
+
+.anchorHeading:hover .anchorLink,
+.anchorLink:focus { opacity: 1; }
+
+/* Pastellmarkering */
+
+.mdxHighlight {
+  background: var(--block-lime);
+  color: var(--ink);
+  border-radius: var(--r-sm);
+  padding: 0.1em 0.35em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+h2 .mdxHighlight,
+h3 .mdxHighlight,
+h4 .mdxHighlight { padding: 0.06em 0.3em; }
+
+/* ─── 5. PEDAGOGISKA MARKÖRER ───────────────────────────────────── */
+
+.g-subjekt    { color: var(--g-subjekt);    font-weight: 500; }
+.g-verb       { color: var(--g-verb);       font-weight: 500; }
+.g-objekt     { color: var(--g-objekt);     font-weight: 500; }
+.g-bindeord   { color: var(--g-bindeord);   font-weight: 500; }
+.g-konjunktiv { color: var(--g-konjunktiv); font-weight: 500; }
+
+/* Färgförklaringen: subjekt · verb · objekt */
+
+.subject-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-xs) var(--s-md);
+  background: var(--surface-soft);
+  border-radius: var(--r-pill);
+  padding: 10px 20px;
+  margin: var(--s-md) 0 var(--s-lg);
+  width: fit-content;
+}
+
+.subject-text {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-right: var(--s-xs);
+}
+
+.blue-dot,
+.red-dot,
+.aqua-dot,
+.magenta-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: var(--r-full);
+  flex: none;
+}
+
+.blue-dot    { background: var(--g-subjekt); }
+.red-dot     { background: var(--g-verb); }
+.aqua-dot    { background: var(--g-objekt); }
+.magenta-dot { background: var(--g-bindeord); }
+
+/* Exempelmening med svensk översättning */
+
+.custom-quote {
+  background: var(--block-cream);
+  border-radius: var(--r-md);
+  padding: var(--s-md) var(--s-lg);
+  margin: var(--s-lg) 0;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.custom-quote small {
+  font-size: 0.875rem;
+  color: #4a4a45;
+}
+
+.custom-quote p:last-child { margin-bottom: 0; }
+
+/* Inramad regel */
+
+.regelruta {
+  display: block;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-md);
+  padding: var(--s-md) var(--s-lg);
+  margin: var(--s-lg) 0;
+  font-size: 1.25rem;
+  font-weight: 400;
+  letter-spacing: -0.014em;
+  text-align: center;
+}
+
+/* I en tabellcell ska rutan inte skjuta isär raderna */
+td .regelruta,
+th .regelruta {
+  margin: 0;
+  padding: 6px 10px;
+  font-size: 1rem;
+}
+
+/* Bokstavsrutor i alfabetet */
+
+.bokstavsbox-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s-xs);
+}
+
+.bokstavsbox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 3.25rem;
+  padding: 8px 12px;
+  background: var(--block-lilac);
+  border-radius: var(--r-sm);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.IPA {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 3.25rem;
+  padding: 8px 12px;
+  background: var(--surface-soft);
+  border-radius: var(--r-sm);
+  font-family: var(--font-mono);
+  font-size: 0.9375rem;
+  white-space: nowrap;
+}
+
+/* Länklistor i grammatiken */
+
+.my-special-links {
+  font-weight: 500;
+  text-decoration-color: var(--block-lilac);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+
+.my-special-links:hover {
+  text-decoration-color: var(--ink);
+}
+
+/* Pronomentabellen */
+
+/* Ramen och scrollen sköts av .tableScroll som sveper varje tabell.
+   Här behövs bara den grå inledningsraden. */
+.tablepronomina tr:first-child td {
+  background: var(--surface-soft);
+  font-weight: 600;
+}
+
+/* ─── 6. VÄXLAREN INDIKATIV / KONJUNKTIV ────────────────────────── */
+
+.table-switch { margin: var(--s-lg) 0 var(--s-xl); }
+
+.switch-container {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-sm);
+  background: var(--surface-soft);
+  border-radius: var(--r-pill);
+  padding: 6px 16px 6px 8px;
+  margin-bottom: var(--s-md);
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 24px;
+  flex: none;
+}
+
+.switch input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  background-color: #c9c9c7;
+  border-radius: var(--r-full);
+  transition: background-color 0.18s ease;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: #ffffff;
+  border-radius: var(--r-full);
+  transition: transform 0.18s ease;
+}
+
+.switch input:checked + .slider { background-color: var(--ink); }
+.switch input:checked + .slider::before { transform: translateX(16px); }
+.switch input:focus-visible + .slider { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+.switch-label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.table-container { overflow-x: auto; max-width: 100%; }
+
+.table-content {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  font-size: 0.9375rem;
+}
+
+.table-content td,
+.table-content th {
+  padding: 10px 14px;
+  text-align: left;
+  vertical-align: middle;
+  border: 0;
+  border-bottom: 1px solid var(--hairline-soft);
+}
+
+.table-content tr:last-child td,
+.table-content tr:last-child th { border-bottom: 0; }
+
+.endingCell { background: var(--surface-soft); }
+
+.ending {
+  font-family: var(--font-sans);
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: normal;
+}
+
+
+/* Ram runt inbäddade exempel i grammatiken */
+
+.browser-container {
+  margin: var(--s-lg) 0;
+}
+
+/* Keep conjugated words intact; wide paradigms scroll inside their container. */
+.mdxContent table.conjugationTable,
+.mdxContent table.table-content {
+  width: max-content;
+  min-width: 100%;
+  font-family: var(--font-sans);
+  overflow-wrap: normal;
+}
+
+.mdxContent .conjugationTable td,
+.mdxContent .conjugationTable th,
+.mdxContent .table-content td,
+.mdxContent .table-content th {
+  white-space: nowrap;
+}
+
+.mdxContent .table-content.konjunktiv .verbForm,
+.mdxContent .table-content.konjunktiv .endingCell {
+  font-weight: 700;
+}
+
+.mdxContent .table-content.indikativ .verbForm,
+.mdxContent .table-content.indikativ .endingCell {
+  font-weight: 400;
+}
+
+.mdxContent .table-content .verbForm i,
+.mdxContent .table-content .endingCell b,
+.mdxContent .table-content .ending {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-weight: inherit;
+}
+
+/* ─── 7. RESPEKTERA REDUCERAD RÖRELSE ───────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+}
+
+/* ─── 8. GRAMMATIKLÄGEN (LÄTTSAM vs RIGORÖS) ────────────────────── */
+
+html[data-grammar-mode="lattsam"] .rigoros-only,
+html:not([data-grammar-mode="rigoros"]) .rigoros-only {
+  display: none !important;
+}
+
+html[data-grammar-mode="rigoros"] .lattsam-only {
+  display: none !important;
+}
+
+
+/* Contemporary Spain: warm white, oxblood, coral and saffron. */
+
+body { background:#fffdf9; background-image:none; font-family:var(--font-sans); font-size:17px; line-height:1.65; }
+h1,h2 { font-family:var(--font-display); font-weight:500; letter-spacing:-.05em; }
+h3,h4 { letter-spacing:-.025em; }
+#innehall { max-width:1600px; margin:auto; padding:24px 40px 0; min-height:65vh; }
+#innehall::before,#innehall::after { display:none; }
+.pillButton { font:600 .88rem/1.3 var(--font-sans); padding:13px 20px; min-height:46px; border-radius:4px; border:1px solid var(--hairline); box-shadow:none; }
+.pillButton--primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+.pillButton--primary:hover { background:#84242b; color:#fff; }
+.pillButton--secondary,.pillButton--onColor { background:#fff; color:var(--ink); }
+.eyebrow { font-size:.78rem; }
+.mdxContent { font-family:var(--font-sans); font-size:1.05rem; line-height:1.85; }
+.mdxContent h2 { font-family:var(--font-display); font-size:1.7rem; font-weight:500; background:transparent; border-bottom:0; border-top:1px solid var(--hairline); padding:24px 0 0; margin-top:48px; }
+.mdxContent h3 { font-family:var(--font-display); font-size:1.2rem; }
+.mdxContent table { font-size:.95rem; }
+.mdxContent th { background:var(--surface-soft); font:600 .8rem/1.5 var(--font-sans); }
+.mdxContent td { border-bottom:1px solid var(--hairline-soft); }
+.tableScroll { border:1px solid var(--hairline); background:var(--surface); border-radius:8px; }
+.custom-quote { border:0; border-left:3px solid var(--tube-yellow); background:var(--surface-soft); border-radius:0 6px 6px 0; }
+.regelruta { border:1px solid var(--hairline); border-left:3px solid var(--accent); background:var(--tube-pink-soft); }
+.mdxHighlight { background:linear-gradient(transparent 60%,#f3bf4370 60%); }
+input,textarea,select { accent-color:var(--accent); }
+:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+::selection { background:#f3bf4370; color:var(--ink); }
+@media(max-width:720px) { #innehall { padding:16px 16px 0; } body {font-size:16px;} }
+@media print { body {background:white;} body > header,body > footer {display:none;} }
+
+/* Landscape edition: quiet surfaces, transparent controls, editorial headlines. */
+
+body { background: var(--canvas); }
+#innehall:has(.landscapeHero) { max-width: none; padding: 16px 0 0; }

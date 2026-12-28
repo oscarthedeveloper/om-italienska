@@ -1,0 +1,9 @@
+.toggleGroup { display: inline-flex; align-items: center; padding: 2px; gap: 2px; border: 1px solid var(--hairline); border-radius: 99px; background: transparent; }
+.button { font: 10px var(--font-sans); min-height: 28px; padding: 5px 9px; color: var(--muted); border: 0; border-radius: 99px; background: transparent; cursor: pointer; white-space: nowrap; }
+.buttonActive { color: var(--ink); background: #8a937d18; }
+.icon { display: none; }
+.label { line-height: 1; }
+.mobileContainer { padding: 12px; border: 1px solid var(--hairline); border-radius: 10px; }
+.mobileLabel { font-size: 11px; margin-bottom: 4px; }
+.mobileDesc { font-size: 11px; color: var(--muted); margin: 0 0 10px; }
+@media(max-width:560px) { .toggleGroup { display: none; } .mobileContainer .toggleGroup { display: inline-flex; } }

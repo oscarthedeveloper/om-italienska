@@ -1,0 +1,133 @@
+@font-face {
+  font-family: 'IBM Plex Sans';
+  src: url('./media/fonts/ibm-plex-sans/roman.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  src: url('./media/fonts/ibm-plex-sans/italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 100 700;
+  font-display: swap;
+}
+
+/* One palette for the homepage, learning tools and both document panes. */
+:root {
+  color-scheme: light;
+  --surface: #ffffff;
+  --surface-active: #e9ecdf;
+  --surface-inset: #eceee5;
+  --canvas: #fefefb;
+  --surface-soft: #f1f2ea;
+  --ink: #24281f;
+  --ink-soft: #62685b;
+  --muted: #6d745f;
+  --ink-muted: var(--muted);
+  --hairline: #292f2115;
+  --hairline-soft: #292f210c;
+  --line-strong: #292f2133;
+  --rule: var(--hairline);
+  --line: var(--hairline);
+  --rule-blueprint: var(--hairline);
+  --paper: var(--canvas);
+  --paper-elevated: var(--surface);
+  --accent: #806035;
+  --mark-text: #554729;
+  --mark-bg: #dfc77b4d;
+  --reader-em: #795c46;
+  --button-bg: #252820;
+  --button-ink: #ffffff;
+  --on-brand: #f8f6ec;
+  --selection-bg: #d3ddbb;
+  --nav-bg: #ffffffe0;
+  --nav-border: #282c2010;
+  --success: #346f4a;
+  --success-soft: #e7f0e9;
+  --error: #9a493f;
+  --error-soft: #f4e3df;
+  --info: #6a5a85;
+  --info-soft: #eeebf3;
+  --warning-soft: #f7edda;
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --canvas: #1b1d1a;
+  --surface: #232422;
+  --surface-soft: #2a2d26;
+  --surface-active: #34392e;
+  --surface-inset: #1e201b;
+  --ink: #e3e5dc;
+  --ink-soft: #bac2ae;
+  --muted: #a0a795;
+  --hairline: #ffffff17;
+  --hairline-soft: #ffffff0d;
+  --line-strong: #ffffff25;
+  --accent: #e2bb70;
+  --accent-magenta: #e1b4ac;
+  --tube-yellow: #dfb958;
+  --tube-yellow-soft: #d8b55820;
+  --tube-pink: #ce9c98;
+  --tube-pink-core: #ce9c98;
+  --tube-pink-deep: #e1b4ac;
+  --tube-pink-soft: #ce9c981b;
+  --bar-blue: #33392e;
+  --blue: #33392e;
+  --tube-daylight: #33392e;
+  --flavin-blue: #33392e;
+  --flavin-pink: #ce9c98;
+  --flavin-yellow: #dfb958;
+  --block-lime: #303628;
+  --block-lilac: #302d35;
+  --block-cream: #353326;
+  --block-pink: #3a2c2a;
+  --block-mint: #29372a;
+  --block-coral: #3a2c2a;
+  --inverse-ink: #20231c;
+  --g-subjekt: #c2b5dc;
+  --g-verb: #e7b6ac;
+  --g-objekt: #b8cdb2;
+  --g-bindeord: #c6b7d4;
+  --g-konjunktiv: #b9c9a0;
+  --mark-text: #e8dfc7;
+  --mark-bg: #d2b36925;
+  --reader-em: #d6c6bb;
+  --button-bg: #d6bd82;
+  --button-ink: #20231b;
+  --selection-bg: #a6b88770;
+  --nav-bg: #252822b8;
+  --nav-border: #ffffff13;
+  --success: #b5c990;
+  --success-soft: #34432c;
+  --error: #e1afa2;
+  --error-soft: #4a3330;
+  --info: #bfb1d9;
+  --info-soft: #302d3b;
+  --warning-soft: #3b3426;
+}
+
+body { background: var(--canvas); color: var(--ink); }
+button, input, select, textarea { font-family: var(--font-sans); }
+::selection { background: var(--selection-bg); color: var(--ink); }
+.pillButton--primary { background: var(--button-bg); border-color: var(--button-bg); color: var(--button-ink); }
+.pillButton--primary:hover { background: var(--button-bg); color: var(--button-ink); filter: brightness(.95); }
+.pillButton--secondary, .pillButton--onColor { background: var(--surface); color: var(--ink); }
+.mdxHighlight { background: linear-gradient(transparent 60%, var(--mark-bg) 60%); }
+
+@media print {
+  :root, html[data-theme='dark'] {
+    color-scheme: light;
+    --canvas: #fff;
+    --surface: #fff;
+    --surface-soft: #f1f2ea;
+    --ink: #24281f;
+    --ink-soft: #62685b;
+    --muted: #62685b;
+    --accent: #806035;
+    --mark-text: #554729;
+    --mark-bg: #dfc77b4d;
+    --hairline: #292f2133;
+  }
+}

@@ -1,0 +1,13 @@
+.hero { position: relative; height: clamp(280px, 30vw, 460px); width: 100%; overflow: hidden; background: #e7c7a6; }
+.scene { position: absolute; inset: -2%; animation: countryside 32s ease-in-out infinite alternate; will-change: transform; }
+.scene img { object-fit: cover; object-position: center 57%; }
+.sunlight { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 18% 20%, #fff3bd48, transparent 56%); mix-blend-mode: screen; animation: evening 12s ease-in-out infinite alternate; }
+.birds { position: absolute; width: 54px; height: 24px; top: 24%; left: -60px; color: #58554e; opacity: .7; animation: crossing 48s linear infinite; }
+.motionButton { position: absolute; bottom: 14px; right: 18px; display: flex; align-items: center; gap: 7px; padding: 7px 11px; border: 1px solid #fff6; border-radius: 99px; background: #f9f7e933; backdrop-filter: blur(12px); color: #333a27; font: 10px var(--font-sans); cursor: pointer; }
+.motionButton > span:first-child { font-size: 13px; }
+.hero[data-paused='true'] .scene,.hero[data-paused='true'] .sunlight,.hero[data-paused='true'] .birds { animation-play-state: paused; }
+@keyframes countryside { from { transform: scale(1.015) translateX(-.4%); } to { transform: scale(1.065) translateX(.7%); } }
+@keyframes evening { from { opacity: .25; } to { opacity: .65; } }
+@keyframes crossing { 0% { transform: translateX(0) translateY(3px); } 50% { transform: translateX(54vw) translateY(-14px); } 100% { transform: translateX(110vw) translateY(6px); } }
+@media (max-width: 560px) { .hero { height: 260px; } .scene img { object-position: 54% center; } .motionButton { right: 12px; bottom: 12px; } }
+@media (prefers-reduced-motion: reduce) { .scene,.sunlight,.birds { animation: none; } .motionButton { display: none; } .birds { display: none; } }
