@@ -26,6 +26,86 @@ fs.writeFileSync(path.join(DATA_DIR, "pilot-manifest.json"), JSON.stringify(pilo
 fs.writeFileSync(path.join(DATA_DIR, "edition-manifest.json"), JSON.stringify(editionManifest, null, 2) + "\n", "utf8");
 
 // Kopiera kanoniska böcker till site/data/books/<BOOK_ID>.json OCH skapa .js-versioner för universell åtkomst
+// Webbens läsutgåva. Bokmanuset och de fullständiga MDX-kapitlen finns kvar.
+const lessons = require('../content/lessons.json');
+const simplerTitles = {
+  'IT-MET-10-S04':'Följ ett samtal',
+  'IT-MET-10-S06':'Det kända och det nya i meningen',
+  'IT-MET-10-S07':'Här kan du läsa vidare',
+  'IT-NOM-02-S04':'Ord för kvinnor och män',
+  'IT-NOM-06-S04':'Så böjs ord på -co och -go',
+  'IT-NOM-07-S05':'När ett ord har två pluralformer',
+  'IT-ART-01-S05':'När väljer du lo och gli?',
+  'IT-ART-03-S04':'Preposition och artikel i en tabell',
+  'IT-ART-04-S04':'Alla former från del till delle',
+  'IT-ART-05-S05':'När kommer artikeln tillbaka?',
+  'IT-ART-06-S05':'När du har någon särskild i åtanke',
+  'IT-ART-08-S04':'Artikel med släktskapsord',
+  'IT-ART-12-S04':'Svenska och italienska sida vid sida',
+  'IT-CLI-04-S04':'Vilka verb låter dig flytta pronomenet?',
+  'IT-TAM-09-S05':'Samma verb med olika betydelser',
+  'IT-TAM-18-S04':'Tidsformerna i en tabell',
+  'IT-MOD-07-S04':'Vilket verb står före che?',
+  'IT-VAL-10-S04':'Vem får vem att göra något?'
+};
+function webHeading(section, fallback) {
+  if (simplerTitles[section.sectionId]) return simplerTitles[section.sectionId];
+  if (/^Ortografisk och fonologisk/.test(fallback)) return 'Stavning och uttal';
+  if (/^Fördjupning: syntaktiska/.test(fallback)) return 'Fler sätt att använda formen';
+  if (/paradigm|matris|morfologiska inventariet/i.test(fallback)) return 'Former och exempel';
+  return fallback;
+}
+
+function editLesson(article) {
+  const lesson = lessons[article.articleId];
+  if (!lesson) throw new Error('Missing lesson: ' + article.articleId);
+  article.title = article.h1Title = lesson.title;
+  article.editorialSummary.requiredCoverage = lesson.example;
+
+  const first = article.sections[0];
+  const html = [lesson.rule, lesson.more].filter(Boolean).map(text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
+    .replace(/\*([^*]+)\*/g, '<em>$1</em>')).join('</p><p>');
+  const opening = {
+    articleId: article.articleId, sectionId: first.sectionId,
+    blockId: first.sectionId + '-P01', type: 'paragraph', language: 'sv+it',
+    originKind: 'authored', markdown: [lesson.rule, lesson.more].filter(Boolean).join("\n\n"), text: [lesson.rule, lesson.more].filter(Boolean).join(" ").replaceAll('*', ''),
+    html: '<p>' + html + '</p>'
+  };
+  const sections = [];
+  const add = (source, title, blocks = source.blocks) => {
+    if (!blocks.length) return;
+    sections.push({...source, title: webHeading(source, title), blocks, sectionNumber: sections.length + 1,
+      tableCount: blocks.filter(b => b.type === 'table').length, blockCount: blocks.length});
+  };
+  const tables = section => section.blocks.filter(b => b.type === 'table');
+  add(first, 'Så fungerar det', [opening, ...tables(first)]);
+  const exercises = [];
+  for (const part of article.sections.slice(1)) {
+    const n = part.sectionNumber;
+    if (n === 8 && /svensk/i.test(part.title)) {
+      add(part, 'Jämför med svenska');
+    } else if (/övningar|diagnostisk träning/i.test(part.title)) {
+      exercises.push(part);
+    } else if (/fallgrop|vanliga fel|felanalys/i.test(part.title)) {
+      add(part, 'Vanliga misstag');
+    } else if (n === 4 && tables(part).length && /^Morfologiska och syntaktiska|^Formellt mönster/.test(part.title)) {
+      add(part, 'Översikt med exempel', part.blocks.filter((b, i) => b.type === 'table' || b.type === 'heading' && part.blocks[i + 1]?.type === 'table'));
+    } else if (n === 4 || (n === 5 && !/historisk|diakron/i.test(part.title))) {
+      const title = part.title.replace(/\*/g, '')
+        .replace(/^Morfologiska och syntaktiska (varianter|mönster).*$/, 'Former och användning')
+        .replace(/^Grammatiska kontraster och minimala par$/, 'Jämför meningarna')
+        .replace(/^Den kompletta paradigm-matrisen$/, 'Alla former i en tabell');
+      add(part, title);
+    } else if (tables(part).length) {
+      add(part, 'Översikt', tables(part));
+    }
+  }
+  for (const part of exercises) add(part, 'Prova själv');
+  article.sections = sections;
+  article.sectionCount = sections.length;
+  article.blockCount = sections.reduce((sum, s) => sum + s.blockCount, 0);
+}
+
 const canonicalBooksMap = {};
 for (const b of booksReg.books) {
   const srcBookPath = path.join(CANONICAL_BOOKS_DIR, `${b.id}.json`);
@@ -33,6 +113,12 @@ for (const b of booksReg.books) {
   const dstBookJsPath = path.join(SITE_BOOKS_DIR, `${b.id}.js`);
 
   const bookData = JSON.parse(fs.readFileSync(srcBookPath, "utf8"));
+  if (/^G0[1-7]$/.test(b.id)) {
+    bookData.articles.forEach(editLesson);
+    for (const key of ['blockCount', 'sectionCount']) {
+      bookData[key] = bookData.articles.reduce((sum, a) => sum + a[key], 0);
+    }
+  }
   canonicalBooksMap[b.id] = bookData;
 
   fs.writeFileSync(dstBookJsonPath, JSON.stringify(bookData, null, 2) + "\n", "utf8");
@@ -53,7 +139,10 @@ for (const bId of Object.keys(canonicalBooksMap)) {
 }
 
 // 3. Skapa katalog för sökindex och översikter
-const catalogArticles = docTree.articles.map((art) => {
+const catalogArticles = docTree.articles.map((original) => {
+  const art = lessons[original.articleId]
+    ? canonicalBooksMap[original.bookId].articles.find(a => a.articleId === original.articleId)
+    : original;
   const bSpreads = compactEditionSpreadsByBook[art.bookId] || [];
   const artSpreads = bSpreads.filter((s) => s.articleId === art.articleId);
   const startFolio = artSpreads.length > 0 ? artSpreads[0].folios[0] : 1;
@@ -92,8 +181,8 @@ const catalog = {
   totalBooks: booksReg.books.length,
   totalModules: docTree.counts.modules,
   totalArticles: catalogArticles.length,
-  totalSections: docTree.counts.sections,
-  totalBlocks: docTree.counts.blocks,
+  totalSections: catalogArticles.reduce((sum, a) => sum + a.sectionCount, 0),
+  totalBlocks: catalogArticles.reduce((sum, a) => sum + a.blockCount, 0),
   totalTables: docTree.counts.tables,
   pilotSpreads: pilotManifest.totalSpreads,
   pilotPages: pilotManifest.totalPages,
