@@ -34,7 +34,7 @@ function excerptAround(body: string, term: string) {
   return (start > 0 ? '…' : '') + body.slice(start, start + 150).trim() + '…';
 }
 
-function search(records: SearchRecord[], raw: string, mode: 'lattsam' | 'rigoros'): Hit[] {
+export function search(records: SearchRecord[], raw: string, mode: 'lattsam' | 'rigoros'): Hit[] {
   const terms = fold(raw).split(/\s+/).filter(t => t.length > 1);
   if (terms.length === 0) return [];
 

@@ -30,3 +30,8 @@ const embed='<style id="embedded-oi">.mast,.home-footer{display:none!important}#
 const html=fs.readFileSync(workshop,'utf8');
 if(!html.includes('embedded-oi')) fs.writeFileSync(workshop,html.replace('</head>',embed+'</head>'));
 fs.copyFileSync(index,out+'/las.html');
+const check=require('esbuild').buildSync({entryPoints:['verify.tsx'],bundle:true,jsx:'automatic',
+  platform:'node',write:false,outfile:'verify.js',alias:{'@':__dirname,'next/link':path.resolve('Link.tsx'),'next/navigation':path.resolve('navigation.ts')},
+  nodePaths:(process.env.NODE_PATH||'').split(path.delimiter).filter(Boolean),
+  loader:{'.module.css':'local-css','.txt':'text'},external:['./media/*'],define:{'process.env.NODE_ENV':'"production"'}});
+require('node:child_process').execFileSync(process.execPath,['-'],{input:check.outputFiles.find(f=>f.path.endsWith('.js')).contents,stdio:['pipe','inherit','inherit']});

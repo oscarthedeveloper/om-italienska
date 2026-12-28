@@ -91,7 +91,7 @@ function List({title,items,lead}){
  return <main className={styles.page}><header className={styles.header}><p>OM ITALIENSKA</p><div><h1>{title}</h1><p>{lead}</p></div><span className={styles.edition}>SV / IT</span></header>
  <section className={styles.chapter}><ol className={styles.lessons}>{items.map(d=><li key={d.href}><Link href={d.href}><span className={styles.lessonName}>{d.title}</span><span className={styles.dots}/><span className={styles.folio}>{d.id}</span></Link></li>)}</ol></section></main>
 }
-function App(){
+export function App(){
  const [hash,setHash]=useState(location.hash);
  useEffect(()=>{const go=()=>setHash(location.hash);window.addEventListener('hashchange',go);return()=>window.removeEventListener('hashchange',go)},[]);
  const [path,anchor]=hash.slice(1).split('#'),old=new URLSearchParams(hash.slice(1));
@@ -122,4 +122,4 @@ function App(){
 try {
  document.documentElement.dataset.theme=localStorage.getItem('omitalienska_theme')||'light';
 } catch {}
-createRoot(document.getElementById('app')).render(<App/>);
+if (typeof document !== 'undefined') createRoot(document.getElementById('app')).render(<App/>);

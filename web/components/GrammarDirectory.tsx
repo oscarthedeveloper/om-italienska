@@ -111,7 +111,7 @@ export default function GrammarDirectory({
             onClick={() => setMode('rigoros')}
             className={styles.switchLink}
           >
-            Visa samtliga {docs.length} genomgångar (slå på Rigoröst läge) →
+            Visa fler exempel i rigoröst läge →
           </button>
         </div>
       )}
@@ -119,7 +119,7 @@ export default function GrammarDirectory({
       <section id="kat-E" className={styles.chapter}>
         <header>
           <span>{String(coreCategories.length + 1).padStart(2, '0')}</span>
-          <h3>Valfrågor, konstruktioner & referens</h3>
+          <h3>Svenska fallgropar, språkbruk & historia</h3>
         </header>
         {renderRows(merDocs)}
       </section>
